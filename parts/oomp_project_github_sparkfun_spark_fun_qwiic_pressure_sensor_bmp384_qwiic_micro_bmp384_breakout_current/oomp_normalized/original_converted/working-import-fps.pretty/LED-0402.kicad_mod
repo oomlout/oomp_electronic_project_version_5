@@ -1,0 +1,191 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "LED-0402"
+		(layer "F.Cu")
+		(descr "LED-0402\n\nStandard 0402 sized pads with cathode pin indicator.")
+		(property "Reference" "REF**"
+			(at 0 -0.562 0)
+			(layer "F.SilkS")
+			(uuid "aa51f367-6a78-4ece-9759-2e17ebcea678")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" "LED-0402"
+			(at 0 0.562 0)
+			(layer "F.Fab")
+			(uuid "dca31896-8c67-4d5b-867e-4567a7b34a56")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify top)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c53a0a69-c47e-44c3-8090-2902c99d52d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "407bd55f-e5c1-4f8d-ab40-bc7db8cc8422")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start 1.27 -0.381)
+			(end 1.27 0.381)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d40fa9e6-be94-45fe-b8c9-76b4db5bf78c")
+		)
+		(fp_line
+			(start -0.9262 -0.4262)
+			(end -0.9262 0.4262)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "2f48995a-b0c6-4c8e-bed6-7c6e24589425")
+		)
+		(fp_line
+			(start -0.9262 0.4262)
+			(end 0.9262 0.4262)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "13a3dca4-0374-457d-84ae-5bf22defd0c8")
+		)
+		(fp_line
+			(start 0.9262 -0.4262)
+			(end -0.9262 -0.4262)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "272fa4b3-6a8b-43e4-b7d4-559b46635f3d")
+		)
+		(fp_line
+			(start 0.9262 0.4262)
+			(end 0.9262 -0.4262)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "6a215b13-dd64-419b-ae82-02aed6da4813")
+		)
+		(fp_line
+			(start -0.5 -0.25)
+			(end 0.5 -0.25)
+			(stroke
+				(width 0.00254)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "c4e3821c-967e-4216-b09b-6dd5ab9d71e3")
+		)
+		(fp_line
+			(start -0.5 0.25)
+			(end -0.5 -0.25)
+			(stroke
+				(width 0.00254)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "238d8769-9e78-439d-a89f-a3b89a49257c")
+		)
+		(fp_line
+			(start 0.5 -0.25)
+			(end 0.5 0.25)
+			(stroke
+				(width 0.00254)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "46985c5c-dc4f-417d-9355-c8601299ecbf")
+		)
+		(fp_line
+			(start 0.5 0.25)
+			(end -0.5 0.25)
+			(stroke
+				(width 0.00254)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "c5a6f262-d01d-4742-8792-fe18e9ed33d5")
+		)
+		(fp_poly
+			(pts
+				(xy -0.5 0.25) (xy -0.3 0.25) (xy -0.3 -0.25) (xy -0.5 -0.25)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "84b47288-a3ec-4cba-b942-96fec11e3042")
+		)
+		(fp_poly
+			(pts
+				(xy 0.5 -0.25) (xy 0.3 -0.25) (xy 0.3 0.25) (xy 0.5 0.25)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "fff1258a-3f89-485f-99af-210b139ac1b9")
+		)
+		(pad "A" smd roundrect
+			(at -0.5 0)
+			(size 0.6 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.08466666667)
+			(solder_mask_margin 0.0635)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "4b950ce1-80fe-45c5-bb65-126549a9716a")
+		)
+		(pad "C" smd roundrect
+			(at 0.5 0)
+			(size 0.6 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.08466666667)
+			(solder_mask_margin 0.0635)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "63eb1ed5-f9ca-4e6f-9d20-1f9201177fb8")
+		)
+		(embedded_fonts no)
+	)
+)

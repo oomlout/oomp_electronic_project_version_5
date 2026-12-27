@@ -1,0 +1,256 @@
+{
+  "count": 6,
+  "components": [
+    {
+      "reference": "JP1",
+      "fields": {
+        "reference": "JP1",
+        "value": "Battery",
+        "footprint": "JST-2-PTH",
+        "library_id": "working-eagle-import:M02JST-PTH-2",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "Battery",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/JP1"
+    },
+    {
+      "reference": "JP2",
+      "fields": {
+        "reference": "JP2",
+        "value": "System",
+        "footprint": "JST-2-PTH",
+        "library_id": "working-eagle-import:M02JST-PTH-2",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "System",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/JP2"
+    },
+    {
+      "reference": "LED1",
+      "fields": {
+        "reference": "LED1",
+        "value": "Green",
+        "footprint": "LED10MM-2",
+        "library_id": "working-eagle-import:LED10MM2",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "led",
+          "package_size": null,
+          "value": "Green",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_led_0201_green",
+            "score": 0.2467,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_led_0402_green",
+            "score": 0.2467,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_led_0603_green",
+            "score": 0.2467,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_led_0805_green",
+            "score": 0.2467,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_led_1206_green",
+            "score": 0.2467,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/LED1"
+    },
+    {
+      "reference": "R1",
+      "fields": {
+        "reference": "R1",
+        "value": "330",
+        "footprint": "AXIAL-0.3",
+        "library_id": "working-eagle-import:RESISTORAXIAL-0.3",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "resistor",
+          "package_size": null,
+          "value": "330",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_330_ohm",
+            "score": 0.7054,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_300_ohm",
+            "score": 0.6746,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_390_ohm",
+            "score": 0.6528,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_330_ohm",
+            "score": 0.6483,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_3300_ohm",
+            "score": 0.6481,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/R1"
+    },
+    {
+      "reference": "RADJ0",
+      "fields": {
+        "reference": "RADJ0",
+        "value": "10K",
+        "footprint": "3386U",
+        "library_id": "working-eagle-import:TRIMPOT-PTH-KNOB",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "resistor",
+          "package_size": null,
+          "value": "10K",
+          "mpn": null
+        },
+        "reasons": [
+          "PCB pad count or mounting type conflicts with the inferred part."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/RADJ0"
+    },
+    {
+      "reference": "U1",
+      "fields": {
+        "reference": "U1",
+        "value": "TL431",
+        "footprint": "TO-92",
+        "library_id": "working-eagle-import:TL431PTH",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "TL431",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/U1"
+    }
+  ]
+}

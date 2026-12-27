@@ -1,0 +1,1980 @@
+schema: 1
+project_id: oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current
+short: 0c4fe4
+title: SparkFun BMP384
+owner: sparkfun
+family: qwiic
+era: null
+observations: Two Qwiic ports share the bus with J3, which also exposes CSB, SDO and INT.
+review_required: Verify unmatched U1 and actual jumper states before relying on the default address or pull-ups.
+evidence:
+  manifest: config/part_details/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current/original/source_manifest.yaml
+  upstream_commit: 1c8760b268bb4a6e29c42cfcd8dbe696ea46ce3a
+  board_markings:
+  - v10
+  pcb_sha256: 98cf62a31626c07beb90ca33b49ae45cce5a9e09be22ee52418252b10384905e
+  schematic_sha256: 5bb9da825ca49b02deaebd2d8be9e408be7a39b981600d1b2439d9f1358e1c0d
+  netlist_sha256: 53cd891d3ee8846596bb77ea56c431b14af42aeee573d7ac783eb83d270a548d
+  routing_sha256: 01ea743766d37d922b9d5bf44fdcaf8ecdca1837e6c8c3d6bc5b943c00431c06
+  bom_sha256: 6bb8d3fb337563f3b857eb4633a2006faa1210149261255c816d0cf6bea55aa9
+  layer_manifest_sha256: 7e1393a98b436a8f50f3e0d1eead14294df35a4803ea91e49c47879d4994a3ff
+coordinates: mm from top left of Edge.Cuts, front view, mean of copper pad centres
+size_mm:
+- 25.4
+- 25.4
+blocks:
+- id: B1
+  label: Qwiic ports
+  description: Two right-angle ports
+  category_path: connector/i2c/qwiic
+  design_path:
+  - functional_block
+  - connector
+  - i2c
+  - qwiic
+  - sparkfun
+  - qwiic
+  primary: J1
+  supporting:
+  - J2
+  units: {}
+  role_values:
+  - QWIIC_RIGHT_ANGLE
+  - QWIIC_RIGHT_ANGLE
+  review: inferred
+  confidence: pin_evidence
+  pcb_nets:
+  - GND
+  - SCK/SCL
+  - SDI/SDA
+  - VDD
+  terminals:
+    GND:
+    - J1.1
+    - J2.1
+    SCK/SCL:
+    - J1.4
+    - J2.4
+    SDI/SDA:
+    - J1.3
+    - J2.3
+    VDD:
+    - J1.2
+    - J2.2
+  signatures:
+    topology: 5a26e2f61e90a9f6
+    selection: ca91646d6ddb483c
+    circuit: 37db79bc7b5dbfc8
+    resistor_symmetric: 37db79bc7b5dbfc8
+    placement: 8697377e342d24d5
+  sheet_window_mm:
+  - 26
+  - 154
+  - 77
+  - 199
+  ports:
+    GND:
+    - B2
+    - B3
+    - B5
+    - B6
+    SCK/SCL:
+    - B2
+    - B4
+    - B6
+    SDI/SDA:
+    - B2
+    - B4
+    - B6
+    VDD:
+    - B2
+    - B3
+    - B4
+    - B5
+    - B6
+  family_id: functional_block_connector_i2c_qwiic_sparkfun_qwiic
+  category: physical
+  color: '#315e99'
+  part_id: functional_block_connector_i2c_qwiic_sparkfun_qwiic_spar_19662
+  design_id: functional_block_connector_i2c_qwiic_sparkfun_qwiic_spar_19662
+  design_name: spar_19662
+  layout: layout_001
+  occurrence_id: oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current#B1
+- id: B2
+  label: BMP384
+  description: Sensor and 100 nF
+  category_path: sensor/environmental/bmp384
+  design_path:
+  - functional_block
+  - sensor
+  - environmental
+  - bmp384
+  - sparkfun
+  - qwiic
+  primary: U1
+  supporting:
+  - C1
+  units: {}
+  role_values:
+  - BMP384
+  - 0.1uF
+  review: inferred
+  confidence: pin_evidence
+  pcb_nets:
+  - GND
+  - INT
+  - SCK/SCL
+  - SDI/SDA
+  - SDO/ADR
+  - VDD
+  - ~{CSB}
+  terminals:
+    GND:
+    - U1.3
+    - U1.8
+    - U1.9
+    - C1.2
+    INT:
+    - U1.7
+    SCK/SCL:
+    - U1.2
+    SDI/SDA:
+    - U1.4
+    SDO/ADR:
+    - U1.5
+    VDD:
+    - U1.1
+    - U1.10
+    - C1.1
+    ~{CSB}:
+    - U1.6
+  signatures:
+    topology: d08d3642d0d349d3
+    selection: dfa8a21c32512889
+    circuit: 596b90a6f3988c63
+    resistor_symmetric: 596b90a6f3988c63
+    placement: b5e9a3effaeefef7
+  sheet_window_mm:
+  - 40
+  - 32
+  - 149
+  - 102
+  ports:
+    GND:
+    - B1
+    - B3
+    - B5
+    - B6
+    INT:
+    - B6
+    SCK/SCL:
+    - B1
+    - B4
+    - B6
+    SDI/SDA:
+    - B1
+    - B4
+    - B6
+    SDO/ADR:
+    - B3
+    - B6
+    VDD:
+    - B1
+    - B3
+    - B4
+    - B5
+    - B6
+    ~{CSB}:
+    - B6
+  family_id: functional_block_sensor_environmental_bmp384_sparkfun_qwiic
+  category: analog
+  color: '#74449c'
+  part_id: functional_block_sensor_environmental_bmp384_sparkfun_qwiic_spar_19662
+  design_id: functional_block_sensor_environmental_bmp384_sparkfun_qwiic_spar_19662
+  design_name: spar_19662
+  layout: layout_001
+  occurrence_id: oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current#B2
+- id: B3
+  label: Address select
+  description: Two 10 kOhm branches
+  category_path: communication/handshake/cs_address
+  design_path:
+  - functional_block
+  - communication
+  - handshake
+  - cs_address
+  - sparkfun
+  - qwiic
+  primary: JP1
+  supporting:
+  - R3
+  - R4
+  units: {}
+  role_values:
+  - ADR
+  - 10k
+  - 10k
+  review: inferred
+  confidence: pin_evidence
+  pcb_nets:
+  - GND
+  - N$1
+  - N$2
+  - SDO/ADR
+  - VDD
+  terminals:
+    Net-(JP1-Pad1):
+    - JP1.1
+    - R4.2
+    Net-(JP1-Pad3):
+    - JP1.3
+    - R3.1
+    SDO/ADR:
+    - JP1.2
+    VDD:
+    - R3.2
+    GND:
+    - R4.1
+  signatures:
+    topology: 90af8a24ccfc3994
+    selection: 450a1c6837d657e4
+    circuit: d429578eb73fdfed
+    resistor_symmetric: 46244bdf3503c51a
+    placement: 19fdefc679f8701b
+  sheet_window_mm:
+  - 151
+  - 89
+  - 269
+  - 149
+  nested:
+  - module: address_strap
+    label: SDO address
+    refs:
+    - JP1
+    - R3
+    - R4
+    note: JP1 selects a resistor to VDD or GND. Verify bridge state.
+  ports:
+    SDO/ADR:
+    - B2
+    - B6
+    VDD:
+    - B1
+    - B2
+    - B4
+    - B5
+    - B6
+    GND:
+    - B1
+    - B2
+    - B5
+    - B6
+  family_id: functional_block_communication_handshake_cs_address_sparkfun_qwiic
+  category: digital
+  color: '#006d61'
+  part_id: functional_block_communication_handshake_cs_address_sparkfun_qwiic_spar_19662
+  design_id: functional_block_communication_handshake_cs_address_sparkfun_qwiic_spar_19662
+  design_name: spar_19662
+  layout: layout_001
+  occurrence_id: oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current#B3
+- id: B4
+  label: Bus pull-ups
+  description: Two 2.2 kOhm links
+  category_path: communication/i2c/pullups
+  design_path:
+  - functional_block
+  - communication
+  - i2c
+  - pullups
+  - sparkfun
+  - qwiic
+  primary: R1
+  supporting:
+  - R2
+  - JP2
+  units: {}
+  role_values:
+  - 2.2k
+  - 2.2k
+  - I2C
+  review: inferred
+  confidence: pin_evidence
+  pcb_nets:
+  - N$3
+  - N$4
+  - SCK/SCL
+  - SDI/SDA
+  - VDD
+  terminals:
+    Net-(JP2-Pad3):
+    - R1.2
+    - JP2.3
+    SDI/SDA:
+    - R1.1
+    Net-(JP2-Pad1):
+    - R2.1
+    - JP2.1
+    SCK/SCL:
+    - R2.2
+    VDD:
+    - JP2.2
+  signatures:
+    topology: a3e9d5ae26f28fa3
+    selection: cf1996f30e76630b
+    circuit: 17c87804bf2a358f
+    resistor_symmetric: 7f4c066149b83c9f
+    placement: 0aab1f6809d4cdbe
+  sheet_window_mm:
+  - 165
+  - 26
+  - 266
+  - 72
+  nested:
+  - module: bus_pullup
+    label: SDA pull-up
+    refs:
+    - R1
+    - JP2
+    note: R1 connects the SDA branch through JP2. Verify the bridge.
+  - module: bus_pullup
+    label: SCL pull-up
+    refs:
+    - R2
+    - JP2
+    note: R2 connects the SCL branch through JP2. Verify the bridge.
+  ports:
+    SDI/SDA:
+    - B1
+    - B2
+    - B6
+    SCK/SCL:
+    - B1
+    - B2
+    - B6
+    VDD:
+    - B1
+    - B2
+    - B3
+    - B5
+    - B6
+  family_id: functional_block_communication_i2c_pullups_sparkfun_qwiic
+  category: digital
+  color: '#006d61'
+  part_id: functional_block_communication_i2c_pullups_sparkfun_qwiic_spar_19662
+  design_id: functional_block_communication_i2c_pullups_sparkfun_qwiic_spar_19662
+  design_name: spar_19662
+  layout: layout_001
+  occurrence_id: oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current#B4
+- id: B5
+  label: Power light
+  description: Red LED and 1 kOhm
+  category_path: indicator/status/power
+  design_path:
+  - functional_block
+  - indicator
+  - status
+  - power
+  - sparkfun
+  - qwiic
+  primary: D1
+  supporting:
+  - R5
+  - JP3
+  units: {}
+  role_values:
+  - RED
+  - 1k
+  - LED
+  review: inferred
+  confidence: pin_evidence
+  pcb_nets:
+  - GND
+  - N$5
+  - N$6
+  - VDD
+  terminals:
+    Net-(D1-PadA):
+    - D1.A
+    - JP3.1
+    Net-(D1-PadC):
+    - D1.C
+    - R5.2
+    GND:
+    - R5.1
+    VDD:
+    - JP3.2
+  signatures:
+    topology: f303a131b34dd0e0
+    selection: fbff256e3a6fcac4
+    circuit: 79048063f1b5b892
+    resistor_symmetric: 5cd1c456f68b8eb4
+    placement: d5ca081cb5c17ac0
+  sheet_window_mm:
+  - 96
+  - 133
+  - 154
+  - 195
+  ports:
+    GND:
+    - B1
+    - B2
+    - B3
+    - B6
+    VDD:
+    - B1
+    - B2
+    - B3
+    - B4
+    - B6
+  family_id: functional_block_indicator_status_power_sparkfun_qwiic
+  category: display
+  color: '#b32c60'
+  part_id: functional_block_indicator_status_power_sparkfun_qwiic_spar_19662
+  design_id: functional_block_indicator_status_power_sparkfun_qwiic_spar_19662
+  design_name: spar_19662
+  layout: layout_001
+  occurrence_id: oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current#B5
+- id: B6
+  label: Breakout
+  description: Seven contacts
+  category_path: connector/header/auxiliary
+  design_path:
+  - functional_block
+  - connector
+  - header
+  - auxiliary
+  - sparkfun
+  - qwiic
+  primary: J3
+  supporting: []
+  units: {}
+  role_values:
+  - CONN_07NO_SILK
+  review: inferred
+  confidence: pin_evidence
+  pcb_nets:
+  - GND
+  - INT
+  - SCK/SCL
+  - SDI/SDA
+  - SDO/ADR
+  - VDD
+  - ~{CSB}
+  terminals:
+    GND:
+    - J3.1
+    INT:
+    - J3.7
+    SCK/SCL:
+    - J3.4
+    SDI/SDA:
+    - J3.3
+    SDO/ADR:
+    - J3.5
+    VDD:
+    - J3.2
+    ~{CSB}:
+    - J3.6
+  signatures:
+    topology: e2c2b85a1cbea522
+    selection: 627a9c6d312ec662
+    circuit: d18f4d1676aaee7e
+    resistor_symmetric: d18f4d1676aaee7e
+    placement: b10cee8621361680
+  sheet_window_mm:
+  - 27
+  - 123
+  - 78
+  - 155
+  ports:
+    GND:
+    - B1
+    - B2
+    - B3
+    - B5
+    INT:
+    - B2
+    SCK/SCL:
+    - B1
+    - B2
+    - B4
+    SDI/SDA:
+    - B1
+    - B2
+    - B4
+    SDO/ADR:
+    - B2
+    - B3
+    VDD:
+    - B1
+    - B2
+    - B3
+    - B4
+    - B5
+    ~{CSB}:
+    - B2
+  family_id: functional_block_connector_header_auxiliary_sparkfun_qwiic
+  category: physical
+  color: '#315e99'
+  part_id: functional_block_connector_header_auxiliary_sparkfun_qwiic_spar_19662
+  design_id: functional_block_connector_header_auxiliary_sparkfun_qwiic_spar_19662
+  design_name: spar_19662
+  layout: layout_001
+  occurrence_id: oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current#B6
+diagram_links:
+- nodes:
+  - B1
+  - B2
+  label: SDA / SCL
+  nets:
+  - SDI/SDA
+  - SCK/SCL
+- nodes:
+  - B2
+  - B3
+  label: SDO
+  nets:
+  - SDO/ADR
+- nodes:
+  - B1
+  - B4
+  label: SDA / SCL
+  nets:
+  - SDI/SDA
+  - SCK/SCL
+- nodes:
+  - B2
+  - B5
+  label: VDD
+  nets:
+  - VDD
+- nodes:
+  - B3
+  - B6
+  label: SDO
+  nets:
+  - SDO/ADR
+- nodes:
+  - B4
+  - B5
+  label: VDD
+  nets:
+  - VDD
+- nodes:
+  - B5
+  - B6
+  label: VDD
+  nets:
+  - VDD
+components:
+  C1:
+    value: 0.1uF
+    symbol: working-eagle-import:0.1UF-0603-25V-(+80/-20%)
+    footprint: working-import-fps:0603
+    side: front
+    pad_centroid_mm:
+    - 12.7
+    - 8.255
+    physical_bom: true
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate_id: null
+    part_url: https://oom.lt/electronic_capacitor_0603_100_nano_farad
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_100_nano_farad
+    placements:
+    - page: 1
+      at_mm:
+      - 60.96
+      - 86.36
+      unit: '1'
+      reference: C1
+      value: 0.1uF
+    pins:
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: VDD
+      pcb_nets:
+      - VDD
+    pads:
+    - number: '1'
+      net: VDD
+      angle: -90.0
+      size_mm:
+      - 1.1
+      - 1.0
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 12.7
+      - 9.105
+    - number: '2'
+      net: GND
+      angle: -90.0
+      size_mm:
+      - 1.1
+      - 1.0
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 12.7
+      - 7.405
+  D1:
+    value: RED
+    symbol: working-eagle-import:LED-RED0603
+    footprint: working-import-fps:LED-0603
+    side: front
+    pad_centroid_mm:
+    - 22.606
+    - 6.985
+    physical_bom: true
+    oomp_id: electronic_led_0603_red
+    candidate_id: null
+    part_url: https://oom.lt/electronic_led_0603_red
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_0603_red
+    placements:
+    - page: 1
+      at_mm:
+      - 119.38
+      - 162.56
+      unit: '1'
+      reference: D1
+      value: RED
+    pins:
+    - pin: A
+      name: A
+      unit: A
+      net: Net-(D1-PadA)
+      pcb_nets:
+      - N$5
+    - pin: C
+      name: C
+      unit: A
+      net: Net-(D1-PadC)
+      pcb_nets:
+      - N$6
+    pads:
+    - number: A
+      net: N$5
+      angle: -270.0
+      size_mm:
+      - 1.0
+      - 1.0
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 21.729
+      - 6.985
+    - number: C
+      net: N$6
+      angle: -270.0
+      size_mm:
+      - 1.0
+      - 1.0
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 23.483
+      - 6.985
+  J1:
+    value: QWIIC_RIGHT_ANGLE
+    symbol: working-eagle-import:QWIIC_CONNECTORJS-1MM
+    footprint: working-import-fps:JST04_1MM_RA
+    side: front
+    pad_centroid_mm:
+    - 3.855
+    - 12.7
+    physical_bom: true
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate_id: null
+    part_url: https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    placements:
+    - page: 1
+      at_mm:
+      - 40.64
+      - 165.1
+      unit: '1'
+      reference: J1
+      value: QWIIC_RIGHT_ANGLE
+    pins:
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '4'
+      name: '4'
+      unit: A
+      net: SCK/SCL
+      pcb_nets:
+      - SCK/SCL
+    - pin: '3'
+      name: '3'
+      unit: A
+      net: SDI/SDA
+      pcb_nets:
+      - SDI/SDA
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: VDD
+      pcb_nets:
+      - VDD
+    pads:
+    - number: '2'
+      net: VDD
+      angle: -270.0
+      size_mm:
+      - 0.6
+      - 1.35
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 5.08
+      - 12.2
+    - number: '1'
+      net: GND
+      angle: -270.0
+      size_mm:
+      - 0.6
+      - 1.35
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 5.08
+      - 11.2
+    - number: '3'
+      net: SDI/SDA
+      angle: -270.0
+      size_mm:
+      - 0.6
+      - 1.35
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 5.08
+      - 13.2
+    - number: '4'
+      net: SCK/SCL
+      angle: -270.0
+      size_mm:
+      - 0.6
+      - 1.35
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 5.08
+      - 14.2
+    - number: NC1
+      net: ''
+      angle: -270.0
+      size_mm:
+      - 1.2
+      - 2.0
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 1.405
+      - 15.5
+    - number: NC2
+      net: ''
+      angle: -270.0
+      size_mm:
+      - 1.2
+      - 2.0
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 1.405
+      - 9.9
+  J2:
+    value: QWIIC_RIGHT_ANGLE
+    symbol: working-eagle-import:QWIIC_CONNECTORJS-1MM
+    footprint: working-import-fps:JST04_1MM_RA
+    side: front
+    pad_centroid_mm:
+    - 21.545
+    - 12.7
+    physical_bom: true
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate_id: null
+    part_url: https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    placements:
+    - page: 1
+      at_mm:
+      - 40.64
+      - 185.42
+      unit: '1'
+      reference: J2
+      value: QWIIC_RIGHT_ANGLE
+    pins:
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '4'
+      name: '4'
+      unit: A
+      net: SCK/SCL
+      pcb_nets:
+      - SCK/SCL
+    - pin: '3'
+      name: '3'
+      unit: A
+      net: SDI/SDA
+      pcb_nets:
+      - SDI/SDA
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: VDD
+      pcb_nets:
+      - VDD
+    pads:
+    - number: '2'
+      net: VDD
+      angle: -90.0
+      size_mm:
+      - 0.6
+      - 1.35
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 20.32
+      - 13.2
+    - number: '1'
+      net: GND
+      angle: -90.0
+      size_mm:
+      - 0.6
+      - 1.35
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 20.32
+      - 14.2
+    - number: '3'
+      net: SDI/SDA
+      angle: -90.0
+      size_mm:
+      - 0.6
+      - 1.35
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 20.32
+      - 12.2
+    - number: '4'
+      net: SCK/SCL
+      angle: -90.0
+      size_mm:
+      - 0.6
+      - 1.35
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 20.32
+      - 11.2
+    - number: NC1
+      net: ''
+      angle: -90.0
+      size_mm:
+      - 1.2
+      - 2.0
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 23.995
+      - 9.9
+    - number: NC2
+      net: ''
+      angle: -90.0
+      size_mm:
+      - 1.2
+      - 2.0
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 23.995
+      - 15.5
+  J3:
+    value: ''
+    symbol: working-eagle-import:CONN_07NO_SILK
+    footprint: working-import-fps:1X07_NO_SILK
+    side: front
+    pad_centroid_mm:
+    - 12.7
+    - 24.13
+    physical_bom: true
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+    candidate_id: null
+    part_url: https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+    placements:
+    - page: 1
+      at_mm:
+      - 40.64
+      - 142.24
+      unit: '1'
+      reference: J3
+      value: CONN_07NO_SILK
+    pins:
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '7'
+      name: '7'
+      unit: A
+      net: INT
+      pcb_nets:
+      - INT
+    - pin: '4'
+      name: '4'
+      unit: A
+      net: SCK/SCL
+      pcb_nets:
+      - SCK/SCL
+    - pin: '3'
+      name: '3'
+      unit: A
+      net: SDI/SDA
+      pcb_nets:
+      - SDI/SDA
+    - pin: '5'
+      name: '5'
+      unit: A
+      net: SDO/ADR
+      pcb_nets:
+      - SDO/ADR
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: VDD
+      pcb_nets:
+      - VDD
+    - pin: '6'
+      name: '6'
+      unit: A
+      net: ~{CSB}
+      pcb_nets:
+      - ~{CSB}
+    pads:
+    - number: '2'
+      net: VDD
+      angle: -90.0
+      size_mm:
+      - 1.8796
+      - 1.8796
+      layers:
+      - F.Cu
+      - B.Cu
+      shape: circle
+      xy_mm:
+      - 7.62
+      - 24.13
+    - number: '1'
+      net: GND
+      angle: -90.0
+      size_mm:
+      - 1.8796
+      - 1.8796
+      layers:
+      - F.Cu
+      - B.Cu
+      shape: circle
+      xy_mm:
+      - 5.08
+      - 24.13
+    - number: '3'
+      net: SDI/SDA
+      angle: -90.0
+      size_mm:
+      - 1.8796
+      - 1.8796
+      layers:
+      - F.Cu
+      - B.Cu
+      shape: circle
+      xy_mm:
+      - 10.16
+      - 24.13
+    - number: '4'
+      net: SCK/SCL
+      angle: -90.0
+      size_mm:
+      - 1.8796
+      - 1.8796
+      layers:
+      - F.Cu
+      - B.Cu
+      shape: circle
+      xy_mm:
+      - 12.7
+      - 24.13
+    - number: '5'
+      net: SDO/ADR
+      angle: -90.0
+      size_mm:
+      - 1.8796
+      - 1.8796
+      layers:
+      - F.Cu
+      - B.Cu
+      shape: circle
+      xy_mm:
+      - 15.24
+      - 24.13
+    - number: '7'
+      net: INT
+      angle: -90.0
+      size_mm:
+      - 1.8796
+      - 1.8796
+      layers:
+      - F.Cu
+      - B.Cu
+      shape: circle
+      xy_mm:
+      - 20.32
+      - 24.13
+    - number: '6'
+      net: ~{CSB}
+      angle: -90.0
+      size_mm:
+      - 1.8796
+      - 1.8796
+      layers:
+      - F.Cu
+      - B.Cu
+      shape: circle
+      xy_mm:
+      - 17.78
+      - 24.13
+  JP1:
+    value: ADR
+    symbol: working-eagle-import:JUMPER-SMT_3_1-NC_TRACE_SILK
+    footprint: working:SMT-JUMPER_3_1-NC_TRACE_SILK
+    side: B.Cu
+    pad_centroid_mm:
+    - 12.7
+    - 9.525
+    physical_bom: false
+    oomp_id: null
+    candidate_id: null
+    part_url: null
+    github_url: null
+    placements:
+    - page: 1
+      at_mm:
+      - 195.58
+      - 121.92
+      unit: '1'
+      reference: JP1
+      value: ADR
+    pins:
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: Net-(JP1-Pad1)
+      pcb_nets:
+      - N$2
+    - pin: '3'
+      name: '3'
+      unit: A
+      net: Net-(JP1-Pad3)
+      pcb_nets:
+      - N$1
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: SDO/ADR
+      pcb_nets:
+      - SDO/ADR
+    pads:
+    - number: '2'
+      net: SDO/ADR
+      angle: -180.0
+      size_mm:
+      - 0.6604
+      - 1.27
+      layers:
+      - B.Cu
+      shape: roundrect
+      xy_mm:
+      - 12.7
+      - 9.525
+    - number: '3'
+      net: N$1
+      angle: -180.0
+      size_mm:
+      - 0.6604
+      - 1.27
+      layers:
+      - B.Cu
+      shape: roundrect
+      xy_mm:
+      - 11.6586
+      - 9.525
+    - number: '1'
+      net: N$2
+      angle: -180.0
+      size_mm:
+      - 0.6604
+      - 1.27
+      layers:
+      - B.Cu
+      shape: roundrect
+      xy_mm:
+      - 13.7414
+      - 9.525
+  JP2:
+    value: I2C
+    symbol: working-eagle-import:JUMPER-SMT_3_2-NC_TRACE_SILK
+    footprint: working:SMT-JUMPER_3_2-NC_TRACE_SILK
+    side: B.Cu
+    pad_centroid_mm:
+    - 12.7
+    - 14.605
+    physical_bom: false
+    oomp_id: null
+    candidate_id: null
+    part_url: null
+    github_url: null
+    placements:
+    - page: 1
+      at_mm:
+      - 210.82
+      - 58.42
+      unit: '1'
+      reference: JP2
+      value: I2C
+    pins:
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: Net-(JP2-Pad1)
+      pcb_nets:
+      - N$3
+    - pin: '3'
+      name: '3'
+      unit: A
+      net: Net-(JP2-Pad3)
+      pcb_nets:
+      - N$4
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: VDD
+      pcb_nets:
+      - VDD
+    pads:
+    - number: '2'
+      net: VDD
+      angle: -180.0
+      size_mm:
+      - 0.6604
+      - 1.27
+      layers:
+      - B.Cu
+      shape: roundrect
+      xy_mm:
+      - 12.7
+      - 14.605
+    - number: '1'
+      net: N$3
+      angle: -180.0
+      size_mm:
+      - 0.6604
+      - 1.27
+      layers:
+      - B.Cu
+      shape: roundrect
+      xy_mm:
+      - 13.7414
+      - 14.605
+    - number: '3'
+      net: N$4
+      angle: -180.0
+      size_mm:
+      - 0.6604
+      - 1.27
+      layers:
+      - B.Cu
+      shape: roundrect
+      xy_mm:
+      - 11.6586
+      - 14.605
+  JP3:
+    value: LED
+    symbol: working-eagle-import:JUMPER-SMT_2_NC_TRACE_SILK
+    footprint: working:SMT-JUMPER_2_NC_TRACE_SILK
+    side: B.Cu
+    pad_centroid_mm:
+    - 20.955
+    - 10.16
+    physical_bom: false
+    oomp_id: null
+    candidate_id: null
+    part_url: null
+    github_url: null
+    placements:
+    - page: 1
+      at_mm:
+      - 119.38
+      - 152.4
+      unit: '1'
+      reference: JP3
+      value: LED
+    pins:
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: Net-(D1-PadA)
+      pcb_nets:
+      - N$5
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: VDD
+      pcb_nets:
+      - VDD
+    pads:
+    - number: '2'
+      net: VDD
+      angle: 0
+      size_mm:
+      - 0.6604
+      - 1.27
+      layers:
+      - B.Cu
+      shape: roundrect
+      xy_mm:
+      - 21.4757
+      - 10.16
+    - number: '1'
+      net: N$5
+      angle: 0
+      size_mm:
+      - 0.6604
+      - 1.27
+      layers:
+      - B.Cu
+      shape: roundrect
+      xy_mm:
+      - 20.4343
+      - 10.16
+  R1:
+    value: 2.2k
+    symbol: working-eagle-import:2.2KOHM-0603-1/10W-1%
+    footprint: working-import-fps:0603
+    side: front
+    pad_centroid_mm:
+    - 11.43
+    - 17.907
+    physical_bom: true
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate_id: null
+    part_url: https://oom.lt/electronic_resistor_0603_2200_ohm
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_2200_ohm
+    placements:
+    - page: 1
+      at_mm:
+      - 198.12
+      - 58.42
+      unit: '1'
+      reference: R1
+      value: 2.2k
+    pins:
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: Net-(JP2-Pad3)
+      pcb_nets:
+      - N$4
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: SDI/SDA
+      pcb_nets:
+      - SDI/SDA
+    pads:
+    - number: '1'
+      net: SDI/SDA
+      angle: -90.0
+      size_mm:
+      - 1.1
+      - 1.0
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 11.43
+      - 18.757
+    - number: '2'
+      net: N$4
+      angle: -90.0
+      size_mm:
+      - 1.1
+      - 1.0
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 11.43
+      - 17.057
+  R2:
+    value: 2.2k
+    symbol: working-eagle-import:2.2KOHM-0603-1/10W-1%
+    footprint: working-import-fps:0603
+    side: front
+    pad_centroid_mm:
+    - 13.97
+    - 17.907
+    physical_bom: true
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate_id: null
+    part_url: https://oom.lt/electronic_resistor_0603_2200_ohm
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_2200_ohm
+    placements:
+    - page: 1
+      at_mm:
+      - 223.52
+      - 58.42
+      unit: '1'
+      reference: R2
+      value: 2.2k
+    pins:
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: Net-(JP2-Pad1)
+      pcb_nets:
+      - N$3
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: SCK/SCL
+      pcb_nets:
+      - SCK/SCL
+    pads:
+    - number: '2'
+      net: SCK/SCL
+      angle: -270.0
+      size_mm:
+      - 1.1
+      - 1.0
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 13.97
+      - 18.757
+    - number: '1'
+      net: N$3
+      angle: -270.0
+      size_mm:
+      - 1.1
+      - 1.0
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 13.97
+      - 17.057
+  R3:
+    value: 10k
+    symbol: working-eagle-import:10KOHM-0603-1/10W-1%
+    footprint: working-import-fps:0603
+    side: front
+    pad_centroid_mm:
+    - 10.795
+    - 8.255
+    physical_bom: true
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate_id: null
+    part_url: https://oom.lt/electronic_resistor_0603_10000_ohm
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_10000_ohm
+    placements:
+    - page: 1
+      at_mm:
+      - 195.58
+      - 109.22
+      unit: '1'
+      reference: R3
+      value: 10k
+    pins:
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: Net-(JP1-Pad3)
+      pcb_nets:
+      - N$1
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: VDD
+      pcb_nets:
+      - VDD
+    pads:
+    - number: '2'
+      net: VDD
+      angle: -270.0
+      size_mm:
+      - 1.1
+      - 1.0
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 10.795
+      - 9.105
+    - number: '1'
+      net: N$1
+      angle: -270.0
+      size_mm:
+      - 1.1
+      - 1.0
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 10.795
+      - 7.405
+  R4:
+    value: 10k
+    symbol: working-eagle-import:10KOHM-0603-1/10W-1%
+    footprint: working-import-fps:0603
+    side: front
+    pad_centroid_mm:
+    - 14.605
+    - 8.255
+    physical_bom: true
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate_id: null
+    part_url: https://oom.lt/electronic_resistor_0603_10000_ohm
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_10000_ohm
+    placements:
+    - page: 1
+      at_mm:
+      - 195.58
+      - 134.62
+      unit: '1'
+      reference: R4
+      value: 10k
+    pins:
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: Net-(JP1-Pad1)
+      pcb_nets:
+      - N$2
+    pads:
+    - number: '1'
+      net: GND
+      angle: -90.0
+      size_mm:
+      - 1.1
+      - 1.0
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 14.605
+      - 9.105
+    - number: '2'
+      net: N$2
+      angle: -90.0
+      size_mm:
+      - 1.1
+      - 1.0
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 14.605
+      - 7.405
+  R5:
+    value: 1k
+    symbol: working-eagle-import:1KOHM-0603-1/10W-1%
+    footprint: working-import-fps:0603
+    side: front
+    pad_centroid_mm:
+    - 22.606
+    - 8.255
+    physical_bom: true
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate_id: null
+    part_url: https://oom.lt/electronic_resistor_0603_1000_ohm
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_1000_ohm
+    placements:
+    - page: 1
+      at_mm:
+      - 119.38
+      - 175.26
+      unit: '1'
+      reference: R5
+      value: 1k
+    pins:
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: Net-(D1-PadC)
+      pcb_nets:
+      - N$6
+    pads:
+    - number: '1'
+      net: GND
+      angle: 0
+      size_mm:
+      - 1.1
+      - 1.0
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 21.756
+      - 8.255
+    - number: '2'
+      net: N$6
+      angle: 0
+      size_mm:
+      - 1.1
+      - 1.0
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 23.456
+      - 8.255
+  U1:
+    value: BMP384
+    symbol: working-eagle-import:BMP384
+    footprint: working-import-fps:LGA-10
+    side: front
+    pad_centroid_mm:
+    - 12.691
+    - 12.6955
+    physical_bom: true
+    oomp_id: null
+    candidate_id: null
+    part_url: null
+    github_url: null
+    placements:
+    - page: 1
+      at_mm:
+      - 91.44
+      - 76.2
+      unit: '1'
+      reference: U1
+      value: BMP384
+    pins:
+    - pin: '3'
+      name: GND
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '8'
+      name: GND
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '9'
+      name: GND
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '7'
+      name: INT
+      unit: A
+      net: INT
+      pcb_nets:
+      - INT
+    - pin: '2'
+      name: SCK/SCL
+      unit: A
+      net: SCK/SCL
+      pcb_nets:
+      - SCK/SCL
+    - pin: '4'
+      name: SDI/SDA
+      unit: A
+      net: SDI/SDA
+      pcb_nets:
+      - SDI/SDA
+    - pin: '5'
+      name: SDO/ADR
+      unit: A
+      net: SDO/ADR
+      pcb_nets:
+      - SDO/ADR
+    - pin: '1'
+      name: VDDIO
+      unit: A
+      net: VDD
+      pcb_nets:
+      - VDD
+    - pin: '10'
+      name: VDD
+      unit: A
+      net: VDD
+      pcb_nets:
+      - VDD
+    - pin: '6'
+      name: CSB
+      unit: A
+      net: ~{CSB}
+      pcb_nets:
+      - ~{CSB}
+    pads:
+    - number: '1'
+      net: VDD
+      angle: -90.0
+      size_mm:
+      - 0.27
+      - 0.285
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 11.9335
+      - 12.4455
+    - number: '10'
+      net: VDD
+      angle: -90.0
+      size_mm:
+      - 0.285
+      - 0.27
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 12.191
+      - 11.938
+    - number: '3'
+      net: GND
+      angle: -90.0
+      size_mm:
+      - 0.285
+      - 0.27
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 12.191
+      - 13.453
+    - number: '8'
+      net: GND
+      angle: -90.0
+      size_mm:
+      - 0.285
+      - 0.27
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 13.191
+      - 11.938
+    - number: '9'
+      net: GND
+      angle: -90.0
+      size_mm:
+      - 0.285
+      - 0.27
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 12.691
+      - 11.938
+    - number: '4'
+      net: SDI/SDA
+      angle: -90.0
+      size_mm:
+      - 0.285
+      - 0.27
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 12.691
+      - 13.453
+    - number: '2'
+      net: SCK/SCL
+      angle: -90.0
+      size_mm:
+      - 0.27
+      - 0.285
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 11.9335
+      - 12.9455
+    - number: '5'
+      net: SDO/ADR
+      angle: -90.0
+      size_mm:
+      - 0.285
+      - 0.27
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 13.191
+      - 13.453
+    - number: '7'
+      net: INT
+      angle: -90.0
+      size_mm:
+      - 0.27
+      - 0.285
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 13.4485
+      - 12.4455
+    - number: '6'
+      net: ~{CSB}
+      angle: -90.0
+      size_mm:
+      - 0.27
+      - 0.285
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 13.4485
+      - 12.9455
+non_electrical_symbols:
+  FD1: FIDUCIAL1X2
+  FD2: FIDUCIAL1X2
+  FD3: FIDUCIAL1X2
+  FD4: FIDUCIAL1X2
+  FRAME1: FRAME-LETTER
+  H1: STAND-OFF
+  H2: STAND-OFF
+  LOGO1: OSHW-LOGOS
+  LOGO2: SFE_LOGO_FLAME.2_INCH
+  LOGO3: QWIIC_LOGO_5MM
+  LOGO4: SFE_LOGO_NAME_FLAME.1_INCH
+routing:
+  scope: Complete net segment lengths in mm. Excludes zones and via barrels. No continuity claim.
+  terminals: 47
+  unassigned_net: []
+  pcb_only:
+  - FD1.1
+  - FD2.1
+  - FD3.1
+  - FD4.1
+  - J1.NC1
+  - J1.NC2
+  - J2.NC1
+  - J2.NC2
+  routes:
+    GND:
+      pcb: GND
+      terminals:
+      - C1.2
+      - J1.1
+      - J2.1
+      - J3.1
+      - R4.1
+      - R5.1
+      - U1.3
+      - U1.8
+      - U1.9
+      segments: 4
+      vias: 28
+      length_mm: 2.024
+      layer_mm:
+        F.Cu: 2.024
+    INT:
+      pcb: INT
+      terminals:
+      - J3.7
+      - U1.7
+      segments: 4
+      vias: 0
+      length_mm: 14.9848
+      layer_mm:
+        F.Cu: 14.9848
+    Net-(D1-PadA):
+      pcb: N$5
+      terminals:
+      - D1.A
+      - JP3.1
+      segments: 3
+      vias: 1
+      length_mm: 4.4623
+      layer_mm:
+        B.Cu: 3.1803
+        F.Cu: 1.282
+    Net-(D1-PadC):
+      pcb: N$6
+      terminals:
+      - D1.C
+      - R5.2
+      segments: 2
+      vias: 0
+      length_mm: 1.2812
+      layer_mm:
+        F.Cu: 1.2812
+    Net-(JP1-Pad1):
+      pcb: N$2
+      terminals:
+      - JP1.1
+      - R4.2
+      segments: 4
+      vias: 1
+      length_mm: 3.5492
+      layer_mm:
+        B.Cu: 2.2995
+        F.Cu: 1.2497
+    Net-(JP1-Pad3):
+      pcb: N$1
+      terminals:
+      - JP1.3
+      - R3.1
+      segments: 4
+      vias: 1
+      length_mm: 3.5492
+      layer_mm:
+        B.Cu: 2.2995
+        F.Cu: 1.2497
+    Net-(JP2-Pad1):
+      pcb: N$3
+      terminals:
+      - JP2.1
+      - R2.1
+      segments: 3
+      vias: 1
+      length_mm: 2.5467
+      layer_mm:
+        B.Cu: 1.3647
+        F.Cu: 1.182
+    Net-(JP2-Pad3):
+      pcb: N$4
+      terminals:
+      - JP2.3
+      - R1.2
+      segments: 3
+      vias: 1
+      length_mm: 2.5467
+      layer_mm:
+        B.Cu: 1.3647
+        F.Cu: 1.182
+    SCK/SCL:
+      pcb: SCK/SCL
+      terminals:
+      - J1.4
+      - J2.4
+      - J3.4
+      - R2.2
+      - U1.2
+      segments: 15
+      vias: 3
+      length_mm: 35.9918
+      layer_mm:
+        B.Cu: 21.4496
+        F.Cu: 14.5422
+    SDI/SDA:
+      pcb: SDI/SDA
+      terminals:
+      - J1.3
+      - J2.3
+      - J3.3
+      - R1.1
+      - U1.4
+      segments: 17
+      vias: 3
+      length_mm: 32.524
+      layer_mm:
+        B.Cu: 15.7227
+        F.Cu: 16.8013
+    SDO/ADR:
+      pcb: SDO/ADR
+      terminals:
+      - J3.5
+      - JP1.2
+      - U1.5
+      segments: 11
+      vias: 1
+      length_mm: 19.5021
+      layer_mm:
+        B.Cu: 6.6401
+        F.Cu: 12.862
+    VDD:
+      pcb: VDD
+      terminals:
+      - C1.1
+      - J1.2
+      - J2.2
+      - J3.2
+      - JP2.2
+      - JP3.2
+      - R3.2
+      - U1.1
+      - U1.10
+      segments: 26
+      vias: 2
+      length_mm: 46.1189
+      layer_mm:
+        B.Cu: 6.8644
+        F.Cu: 39.2544
+    ~{CSB}:
+      pcb: ~{CSB}
+      terminals:
+      - J3.6
+      - U1.6
+      segments: 3
+      vias: 0
+      length_mm: 13.3536
+      layer_mm:
+        F.Cu: 13.3536
+board_pattern: board_pattern_sensor_breakout_i2c_sparkfun
+source_label: spar_19662

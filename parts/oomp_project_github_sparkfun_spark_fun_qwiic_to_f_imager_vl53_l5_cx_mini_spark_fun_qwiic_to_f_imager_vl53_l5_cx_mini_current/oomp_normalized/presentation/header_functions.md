@@ -1,0 +1,38 @@
+# Spark Fun Qwiic To F Imager VL53 L5 CX Mini · header functions
+
+[Board](../../README.md) · [Pin evidence](../analysis/header_functions.yaml) · [Functional diagram](functional_blocks.html)
+
+Types describe the signals available here. The package and circuit design retain their original IDs. A connection in CAD does not confirm assembly or a working interface.
+
+## J1 · I²C access
+
+Connect a controller to the clock and data pair · Exposes 3.3V, GND, SCL, SDA · connects to J2 Vertical Qwiic Connector / J4 Vertical Qwiic Connector
+
+[Highlight B1](functional_blocks.html#B1) · Physical role `connector/i2c/qwiic`
+
+| Contact | Net | Other contacts on the net |
+|---|---|---|
+| 2 | 3.3V | C1.1, C4.1, I2C0.2, J2.2, J4.2, JP7.2, JP9.2, R2.2, R7.2, U1.A4 (IOVDD), U1.B1 (AVDD), U1.B7 (AVDD) |
+| 1 | GND | C1.2, C4.2, D1.C, J2.1, J4.1, R6.2, U1.A2 (GND), U1.A6 (GND), U1.A7 (GND), U1.B4 (GND), U1.C1 (GND), U1.C6 (GND) and 1 more in the pin evidence |
+| 4 | SCL | J2.4, J4.4, R5.1, U1.C4 (SCL) |
+| 3 | SDA | J2.3, J4.3, R4.1, U1.C3 (SDA) |
+
+## J5 · Control and status
+
+Use the control or status pins · Exposes INT · connects to U1 VL53L5CX
+
+[Highlight B10](functional_blocks.html#B10) · Physical role `connector/header`
+
+| Contact | Net | Other contacts on the net |
+|---|---|---|
+| 1 | INT | R1.1, U1.A3 (INT) |
+
+## J6 · Control and status
+
+Use the control or status pins · Exposes RST · connects to U1 VL53L5CX
+
+[Highlight B11](functional_blocks.html#B11) · Physical role `connector/header`
+
+| Contact | Net | Other contacts on the net |
+|---|---|---|
+| 1 | RST | R6.1, U1.A1 (I2C_RST) |

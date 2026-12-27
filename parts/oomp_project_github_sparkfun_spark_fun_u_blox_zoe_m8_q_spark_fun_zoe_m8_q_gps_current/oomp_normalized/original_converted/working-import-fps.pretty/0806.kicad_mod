@@ -1,0 +1,179 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "0806"
+		(layer "F.Cu")
+		(descr "2.2uH, 1.2A, Shielded 0806 Inductor  Physical Characteristics:\n\n• 0806 Package (2016 metric)\n• Landing Pads: 1.8 X .8mm")
+		(property "Reference" "REF**"
+			(at -1.27 -1.27 0)
+			(layer "F.SilkS")
+			(uuid "79dd9ee8-97a1-4128-a118-44ace440fd71")
+			(effects
+				(font
+					(size 0.35052 0.35052)
+					(thickness 0.03048)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "0806"
+			(at -1.27 1.524 0)
+			(layer "F.Fab")
+			(uuid "4bcd9a53-b4de-40ce-90fe-c2448c027938")
+			(effects
+				(font
+					(size 0.35052 0.35052)
+					(thickness 0.03048)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fb38b6ec-d2cf-401d-b139-01b932c0ff04")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "76728d79-4080-41c5-aed2-ae99edf76f20")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.48 -0.87)
+			(end -1.48 0.87)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "0f39ab75-bcff-4694-be9f-635545e1f10e")
+		)
+		(fp_line
+			(start -1.48 0.87)
+			(end 0.68 0.87)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "43d44309-dd97-4f7c-9aa4-df5e2e4ae229")
+		)
+		(fp_line
+			(start 0.68 -0.87)
+			(end -1.48 -0.87)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "51658e17-b346-4121-9792-20124be178de")
+		)
+		(fp_line
+			(start 0.68 0.87)
+			(end 0.68 -0.87)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "91702f58-d377-4567-af7d-a2bc522b9dff")
+		)
+		(fp_line
+			(start -1.4 -0.8)
+			(end -1.4 0.8)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "946c611f-d35a-41c7-bf47-c0b2ec294318")
+		)
+		(fp_line
+			(start -1.4 0.8)
+			(end 0.6 0.8)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "d1514a1a-9297-4e0d-8b7f-c565130aa67e")
+		)
+		(fp_line
+			(start 0.6 -0.8)
+			(end -1.4 -0.8)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "36bf12d8-e302-4c74-b83a-c4dcf900d711")
+		)
+		(fp_line
+			(start 0.6 0.8)
+			(end 0.6 -0.8)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "434a7a8b-af7c-4e7d-9e3c-3449d17c8202")
+		)
+		(fp_poly
+			(pts
+				(xy -1.41 0.81) (xy -0.88 0.81) (xy -0.88 -0.81) (xy -1.41 -0.81)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "3c54abd9-1b20-43fa-be23-a2e9e9c21d7c")
+		)
+		(fp_poly
+			(pts
+				(xy 0.08 0.81) (xy 0.61 0.81) (xy 0.61 -0.82) (xy 0.08 -0.82)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "50a8dce4-2e75-4315-ae5b-a3c659b7e608")
+		)
+		(pad "1" smd rect
+			(at -1.3 0 90)
+			(size 1.8 0.8)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "a8c5694e-6771-4747-9013-8cc1254ddc9d")
+		)
+		(pad "2" smd rect
+			(at 0.5 0 90)
+			(size 1.8 0.8)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "3c69e85b-3793-43eb-8508-02d2b317eaf1")
+		)
+		(embedded_fonts no)
+	)
+)

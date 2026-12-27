@@ -1,0 +1,196 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "WS2812-2020"
+		(layer "F.Cu")
+		(descr "WS2812-2020 - 2020 package for the WS2812\n\nSpecifications:\n\n• Pin count: 4\n• Pin pitch: 1 mm\n• Area: 2.2 mm x 2.0 mm\n\nDatasheet referenced for footprint")
+		(property "Reference" "REF**"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(uuid "3bb38cb7-915f-4c88-bf55-83b1cf8f6a7d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "7c92cf21-a709-402c-b133-03596556f7a9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "de75ade3-10b2-49e1-8239-07bd6e14e38a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ade4fc9a-25da-4634-91ba-d2389c9a1c90")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.1 -1.1)
+			(end 1.1 -1.1)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "edd43585-b4cc-4631-b406-fa9c14e21357")
+		)
+		(fp_line
+			(start -1.1 0.1)
+			(end -1.1 -0.1)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "cd7c4e42-6bcb-413a-929d-b994918beaea")
+		)
+		(fp_line
+			(start 1.1 0.1)
+			(end 1.1 -0.1)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b9fe3cb3-eca2-4ebb-b24e-7dd2078dca81")
+		)
+		(fp_line
+			(start 1.1 1.1)
+			(end -1.1 1.1)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "fe35a001-206a-4d70-a9e6-05413bfca2c8")
+		)
+		(fp_circle
+			(center 1.3 1.3)
+			(end 1.37 1.3)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "96b242e9-8c03-49db-b972-25759e49648c")
+		)
+		(fp_line
+			(start -1.1 -1)
+			(end -1.1 1)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a69e8b15-c1f2-4b12-8357-4ef8a9052043")
+		)
+		(fp_line
+			(start -1.1 1)
+			(end 1.1 1)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "74d27180-13fe-4d59-915a-748dbaea2990")
+		)
+		(fp_line
+			(start 1.1 -1)
+			(end -1.1 -1)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "bfc89e49-5310-4cae-9478-7f188d21d21e")
+		)
+		(fp_line
+			(start 1.1 1)
+			(end 1.1 -1)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "e909b7b6-a467-4bea-b40f-345405216f8e")
+		)
+		(fp_poly
+			(pts
+				(xy 0 1) (xy 0.5 1) (xy 0.5 -1) (xy 0 -1)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "0bda2bfc-78f6-460a-a0a7-8d14224ac793")
+		)
+		(pad "DI" smd roundrect
+			(at -0.915 -0.55)
+			(size 0.7 0.7)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.07257142857)
+			(solder_mask_margin 0.0635)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "03c4b350-a0f3-43af-ba83-6bc89afcfdd2")
+		)
+		(pad "DO" smd roundrect
+			(at 0.915 0.55)
+			(size 0.7 0.7)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.07257142857)
+			(solder_mask_margin 0.0635)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "ea49996e-6e02-4b98-9325-aa85deafcceb")
+		)
+		(pad "GND" smd roundrect
+			(at 0.915 -0.55)
+			(size 0.7 0.7)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.07257142857)
+			(solder_mask_margin 0.0635)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "d9daa447-8d94-4a94-8c9e-c95ae5f7cca8")
+		)
+		(pad "VCC" smd roundrect
+			(at -0.915 0.55)
+			(size 0.7 0.7)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.07257142857)
+			(solder_mask_margin 0.0635)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "ffdf532d-43ea-48f5-84c6-0321ed34811b")
+		)
+		(embedded_fonts no)
+	)
+)

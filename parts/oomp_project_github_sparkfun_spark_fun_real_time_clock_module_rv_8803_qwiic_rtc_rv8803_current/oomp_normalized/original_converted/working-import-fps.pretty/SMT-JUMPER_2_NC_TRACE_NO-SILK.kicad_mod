@@ -1,0 +1,96 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "SMT-JUMPER_2_NC_TRACE_NO-SILK"
+		(layer "F.Cu")
+		(property "Reference" "REF**"
+			(at 0 -1.143 0)
+			(layer "F.SilkS")
+			(uuid "4efd8096-722a-4be7-a092-823df27fdc4b")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" "SMT-JUMPER_2_NC_TRACE_NO-SILK"
+			(at 0 1.143 0)
+			(layer "F.Fab")
+			(uuid "608b9bab-6a19-41b2-9b62-8ae25c74b595")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify top)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "60779352-05d1-4d3a-8f77-982d76905ec1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "54ab8550-65b2-42cb-9f45-cc222c33c5b3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.508 0)
+			(end 0.508 0)
+			(stroke
+				(width 0.254)
+				(type solid)
+			)
+			(layer "F.Cu")
+			(uuid "3b4f793e-5a9e-4f8b-aaeb-0b5f55982b49")
+		)
+		(fp_poly
+			(pts
+				(xy -0.1905 -0.127) (xy 0.1905 -0.127) (xy 0.1905 0.127) (xy -0.1905 0.127)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Mask")
+			(uuid "f4c94e92-758e-4288-a4cd-385302458499")
+		)
+		(pad "1" smd rect
+			(at -0.508 0)
+			(size 0.635 1.27)
+			(layers "F.Cu" "F.Mask")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "0f994e47-7104-4234-b1d2-0f1b58597e0e")
+		)
+		(pad "2" smd rect
+			(at 0.508 0)
+			(size 0.635 1.27)
+			(layers "F.Cu" "F.Mask")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "7c2ab031-d73b-4221-8c96-e5dc3bccadf8")
+		)
+		(embedded_fonts no)
+	)
+)

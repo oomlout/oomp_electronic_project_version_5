@@ -1,0 +1,80 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "TP_15TH"
+		(layer "F.Cu")
+		(descr "Electrically Conductive Via 0.015\" Drill Used as a test point connection for pogo pins or other debugging tools.\n\nSpecifications:\n• Area:0.015\"\n\nExample device(s):\n\n• TEST_POINT")
+		(property "Reference" "REF**"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d788e4ac-6dad-4445-b6ed-72c07c0995aa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TEST-POINTTP_15TH_THRU"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0f6e922d-7c98-4039-ba9d-ed3a406f478c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "99b04338-e968-483d-b8b3-708add971070")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e06c5796-f374-4959-bc1f-d20e1f57d033")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 0.1905 0)
+			(stroke
+				(width 0.381)
+				(type solid)
+			)
+			(fill yes)
+			(layer "B.Mask")
+			(uuid "5881d34e-044c-4ffb-996e-735fc0e5f425")
+		)
+		(pad "P$1" thru_hole circle
+			(at 0 0)
+			(size 0.889 0.889)
+			(drill 0.381)
+			(layers "*.Cu")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "52144fd9-aace-4c38-852d-10840a82e307")
+		)
+		(embedded_fonts no)
+	)
+)

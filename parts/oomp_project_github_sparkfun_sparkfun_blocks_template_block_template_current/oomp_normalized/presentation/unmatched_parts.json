@@ -1,0 +1,99 @@
+{
+  "count": 2,
+  "components": [
+    {
+      "reference": "J1",
+      "fields": {
+        "reference": "J1",
+        "value": "EDISON_CONNECTOR_FULLMOUNTING_HOLES",
+        "footprint": "EDISON_DAUGHTER",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "EDISON_CONNECTOR_FULLMOUNTING_HOLES",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/J1"
+    },
+    {
+      "reference": "J2",
+      "fields": {
+        "reference": "J2",
+        "value": "EDISON_CONNECTOR_FULLHEADER",
+        "footprint": "DF40C-70DP-0.4(51)",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "EDISON_CONNECTOR_FULLHEADER",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_4_pin",
+            "score": 0.2374,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_header_long_2_54_mm_pitch_through_hole_4_pin",
+            "score": 0.2244,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_sma_edge_mount",
+            "score": 0.2235,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_header_oobb_2_54_mm_pitch_motor_4_position_2_contact",
+            "score": 0.2122,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_header_oobb_2_54_mm_pitch_i2c_7_position_4_contact",
+            "score": 0.2113,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/J2"
+    }
+  ]
+}

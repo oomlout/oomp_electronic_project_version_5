@@ -1,7 +1,18 @@
-format: missing
+format: kicad
 upstream_repository: https://github.com/sparkfun/SparkFun_Thing_Plus_ESP32-S3.git
 upstream_ref: main
 upstream_design: Hardware/SparkFun_Thing_Plus_ESP32-S3
-files: []
-warnings:
-- No saved board design found; source acquisition required.
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_Thing_Plus_ESP32-S3/main/Hardware/SparkFun_Thing_Plus_ESP32-S3.kicad_pcb
+  sha256: 38dbc5e1b5ebdc0f622ec8591afb2f30244c49ccfe7c8545d302fa5eb0cce3fc
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_Thing_Plus_ESP32-S3/main/Hardware/SparkFun_Thing_Plus_ESP32-S3.kicad_sch
+  sha256: 3d846c16c067a87dfea3dac4a258ab5f51054414b766be45f935a45d63c39c22
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_Thing_Plus_ESP32-S3/main/Hardware/SparkFun_Thing_Plus_ESP32-S3.kicad_pro
+  sha256: ae5573559c0be77988636ff722c7efdd4468f4cc4295be039a844d4452f509ec
+- path: SparkFun_Thing_Plus_ESP32-S3_Peripherals.kicad_sch
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_Thing_Plus_ESP32-S3/main/Hardware/SparkFun_Thing_Plus_ESP32-S3_Peripherals.kicad_sch
+  sha256: f26e5bc409347af22baf7f4c05d229033e94ea5d76cf18559e3eb395b71ecfe5
+warnings: []

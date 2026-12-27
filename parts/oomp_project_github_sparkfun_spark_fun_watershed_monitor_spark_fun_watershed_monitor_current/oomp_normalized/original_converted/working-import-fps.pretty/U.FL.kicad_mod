@@ -1,0 +1,210 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "U.FL"
+		(layer "F.Cu")
+		(descr "U.FL SMD Antenna Connector\n\nSpecifications:\n• Area: 3.0mm x 2.5mm\n\nDatasheet referenced for footprint\n\nExample device(s):\n\n• U.FL")
+		(property "Reference" "REF**"
+			(at -1.27 -2.54 0)
+			(layer "F.SilkS")
+			(uuid "58a9d949-38cb-4f30-a95e-18be91e7ca53")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "U.FL"
+			(at -1.27 2.54 0)
+			(layer "F.Fab")
+			(uuid "9a8833b7-779d-4171-b1ba-1ffaa15d8379")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0e78073c-408e-4c00-bf03-60b977419420")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5e239e92-2495-4bbe-a324-b2e6f1629783")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.524 -1.778)
+			(end -1.016 -2.286)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "3ce5f728-67f4-47a2-9012-a84f2bb97371")
+		)
+		(fp_line
+			(start -1.524 -1.016)
+			(end -1.524 -1.778)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "dc311531-11e9-45c5-b2a3-f5b5bfe13993")
+		)
+		(fp_line
+			(start -1.016 -2.286)
+			(end -0.254 -2.286)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "abc4cb7e-0fb5-450c-a850-7c046606d7b8")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 0.127 0)
+			(stroke
+				(width 0.254)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "a10bdf04-53ea-4c27-a6ff-70f9541cf2a7")
+		)
+		(fp_poly
+			(pts
+				(xy 0.889 0.508) (xy 0.889 -0.508) (xy 0.254 -0.508) (xy 0.254 0.508)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "b4efb6bd-712c-48b9-8464-698e51a3616d")
+		)
+		(pad "1" smd roundrect
+			(at 0 -1.375)
+			(size 2.2 0.85)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.05976470588)
+			(solder_mask_margin 0.0635)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "3ad53d0d-7c80-444b-a5b9-06d97f46169f")
+		)
+		(pad "2" smd roundrect
+			(at 0 1.375)
+			(size 2.2 0.85)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.05976470588)
+			(solder_mask_margin 0.0635)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "33d3c259-e494-49da-94c4-03d773471a6a")
+		)
+		(pad "FEED" smd roundrect
+			(at 1.525 0)
+			(size 1.05 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.0508)
+			(solder_mask_margin 0.0635)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "eeac6f36-c0ae-4f42-bdca-0a785d001dcd")
+		)
+		(pad "NC" smd roundrect
+			(at -1.525 0)
+			(size 1.05 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.0508)
+			(solder_mask_margin 0.0635)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "4d322cca-da64-4c6a-a780-ce46c08b7cc0")
+		)
+		(zone
+			(layer "F.Cu")
+			(uuid "7e03e352-ba3e-4afc-9fdf-95e79d5a2357")
+			(hatch edge 0.5)
+			(connect_pads
+				(clearance 0)
+			)
+			(min_thickness 0.25)
+			(keepout
+				(tracks not_allowed)
+				(vias not_allowed)
+				(pads not_allowed)
+				(copperpour not_allowed)
+				(footprints allowed)
+			)
+			(placement
+				(enabled no)
+				(sheetname "")
+			)
+			(fill
+				(thermal_gap 0.5)
+				(thermal_bridge_width 0.5)
+				(island_removal_mode 0)
+			)
+			(polygon
+				(pts
+					(xy -0.8 0.8) (xy 0.8 0.8) (xy 0.8 -0.8) (xy -0.8 -0.8)
+				)
+			)
+		)
+		(zone
+			(layer "B.Cu")
+			(uuid "6bcd417b-1e51-494c-b9e2-47538f5a989d")
+			(hatch edge 0.5)
+			(connect_pads
+				(clearance 0)
+			)
+			(min_thickness 0.25)
+			(keepout
+				(tracks not_allowed)
+				(vias not_allowed)
+				(pads not_allowed)
+				(copperpour not_allowed)
+				(footprints allowed)
+			)
+			(placement
+				(enabled no)
+				(sheetname "")
+			)
+			(fill
+				(thermal_gap 0.5)
+				(thermal_bridge_width 0.5)
+				(island_removal_mode 0)
+			)
+			(polygon
+				(pts
+					(xy -0.8 0.8) (xy 0.8 0.8) (xy 0.8 -0.8) (xy -0.8 -0.8)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+)

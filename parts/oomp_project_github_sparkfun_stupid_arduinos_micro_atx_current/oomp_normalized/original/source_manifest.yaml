@@ -1,0 +1,23 @@
+format: kicad
+upstream_repository: https://github.com/sparkfun/StupidArduinos.git
+upstream_ref: master
+upstream_design: Pro Micro-ATX/Micro-ATX
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/sparkfun/StupidArduinos/901e298f2fe3a1247f4fb0c0e9b670276e24b3ae/Pro%20Micro-ATX/Micro-ATX.kicad_pcb
+  sha256: 79884faefdfb333c4a602ec65e1b6829040cfef68e0e9075e36776f44b64494a
+- path: legacy_kicad/Micro-ATX.pro
+  source_url: https://raw.githubusercontent.com/sparkfun/StupidArduinos/901e298f2fe3a1247f4fb0c0e9b670276e24b3ae/Pro%20Micro-ATX/Micro-ATX.pro
+  sha256: 66e982841325e33894386b0bc04a83c84c20c7b936d4c7c9c7b1ea53c3d2da76
+- path: legacy_kicad/Micro-ATX.sch
+  source_url: https://raw.githubusercontent.com/sparkfun/StupidArduinos/901e298f2fe3a1247f4fb0c0e9b670276e24b3ae/Pro%20Micro-ATX/Micro-ATX.sch
+  sha256: 4987e4acc1d641578f53eebc91aa629f3335b0acd4f7c231233aa47f3089e09a
+  role: root
+  symbol_records: 87
+  sheet_references: 0
+- path: README.upstream.md
+  source_url: https://raw.githubusercontent.com/sparkfun/StupidArduinos/901e298f2fe3a1247f4fb0c0e9b670276e24b3ae/README.md
+  sha256: 8f5ffaec3c07d0bac73c5c14ae99a0b1d5bf43f592845531c3d57841d72af2dc
+warnings:
+- Legacy Eeschema source preserved in legacy_kicad. Verify symbols and hierarchy before conversion.
+upstream_commit: 901e298f2fe3a1247f4fb0c0e9b670276e24b3ae

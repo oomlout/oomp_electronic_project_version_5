@@ -1,0 +1,52 @@
+(version 2)
+(rule "class 2:1"
+  (condition "A.NetClass == 'CLK signals' && B.NetClass == 'CLK grounds'")
+  (constraint clearance (min 0.15mm)))
+
+(rule "class 2:2"
+  (condition "A.NetClass == 'CLK signals' && B.NetClass == 'CLK signals'")
+  (constraint clearance (min 0.15mm)))
+
+(rule "class 3:1"
+  (condition "A.NetClass == 'Analog Ground' && B.NetClass == 'CLK grounds'")
+  (constraint clearance (min 0.2mm)))
+
+(rule "class 3:2"
+  (condition "A.NetClass == 'Analog Ground' && B.NetClass == 'CLK signals'")
+  (constraint clearance (min 0.3mm)))
+
+(rule "class 4:1"
+  (condition "A.NetClass == 'Power' && B.NetClass == 'CLK grounds'")
+  (constraint clearance (min 0.1mm)))
+
+(rule "class 4:2"
+  (condition "A.NetClass == 'Power' && B.NetClass == 'CLK signals'")
+  (constraint clearance (min 0.15mm)))
+
+(rule "class 4:3"
+  (condition "A.NetClass == 'Power' && B.NetClass == 'Analog Ground'")
+  (constraint clearance (min 0.2mm)))
+
+(rule "class 4:4"
+  (condition "A.NetClass == 'Power' && B.NetClass == 'Power'")
+  (constraint clearance (min 0.2mm)))
+
+(rule "class 5:1"
+  (condition "A.NetClass == 'USB diff' && B.NetClass == 'CLK grounds'")
+  (constraint clearance (min 0.3mm)))
+
+(rule "class 5:2"
+  (condition "A.NetClass == 'USB diff' && B.NetClass == 'CLK signals'")
+  (constraint clearance (min 0.3mm)))
+
+(rule "class 5:3"
+  (condition "A.NetClass == 'USB diff' && B.NetClass == 'Analog Ground'")
+  (constraint clearance (min 0.3mm)))
+
+(rule "class 5:4"
+  (condition "A.NetClass == 'USB diff' && B.NetClass == 'Power'")
+  (constraint clearance (min 0.2mm)))
+
+(rule "class 5:5"
+  (condition "A.NetClass == 'USB diff' && B.NetClass == 'USB diff'")
+  (constraint clearance (min 0.22mm)))
