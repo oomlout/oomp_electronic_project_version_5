@@ -1,0 +1,28 @@
+
+
+<!-- catalogue-blocks:start -->
+# Boot control
+
+**6 boards** · 6 examples · No ideal selected
+
+[functional_block_programming_boot_control](../../../../parts/functional_block_programming_boot_control/README.md)
+
+[![Example from 16a614](../../../../parts/oomp_project_github_sparkfun_esp32_s2_thing_plus_esp32_s2_thing_plus_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_esp32_s2_thing_plus_esp32_s2_thing_plus_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../README.md)
+
+### Subcategories
+
+- [sparkfun](sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [ESP32 S2 Thing Plus · 16a614](../../../../parts/oomp_project_github_sparkfun_esp32_s2_thing_plus_esp32_s2_thing_plus_current/README.md) | [B42](../../../../parts/oomp_project_github_sparkfun_esp32_s2_thing_plus_esp32_s2_thing_plus_current/oomp_normalized/presentation/functional_blocks.html#B42) | layout_001 | proposed |
+| [ESP32 Thing Plus · c6839c](../../../../parts/oomp_project_github_sparkfun_esp32_thing_plus_esp32_thing_plus_current/README.md) | [B24](../../../../parts/oomp_project_github_sparkfun_esp32_thing_plus_esp32_thing_plus_current/oomp_normalized/presentation/functional_blocks.html#B24) | layout_001 | proposed |
+| [ESP32 Thing Plus UFL · 0fbcce](../../../../parts/oomp_project_github_sparkfun_esp32_thing_plus_u_fl_esp32_thing_plus_ufl_current/README.md) | [B27](../../../../parts/oomp_project_github_sparkfun_esp32_thing_plus_u_fl_esp32_thing_plus_ufl_current/oomp_normalized/presentation/functional_blocks.html#B27) | layout_001 | proposed |
+| [ESP8266 Thing Dev · c48b8c](../../../../parts/oomp_project_github_sparkfun_esp8266_thing_dev_esp8266_thing_dev_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_esp8266_thing_dev_esp8266_thing_dev_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
+| [ESP8266 Thing Dev 4 H · f32cdc](../../../../parts/oomp_project_github_sparkfun_esp8266_thing_dev_4_h_esp8266_thing_dev_4_h_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_esp8266_thing_dev_4_h_esp8266_thing_dev_4_h_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
+| [Spark Fun Azure Wave Module Thing Plus AW CU488 · 113898](../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_aw_cu488_spark_fun_azure_wave_module_thing_plus_aw_cu488_current/README.md) | [B39](../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_aw_cu488_spark_fun_azure_wave_module_thing_plus_aw_cu488_current/oomp_normalized/presentation/functional_blocks.html#B39) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

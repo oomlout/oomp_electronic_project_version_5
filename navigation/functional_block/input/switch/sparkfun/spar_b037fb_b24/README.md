@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Switch
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_input_switch_sparkfun_spar_b037fb_b24](../../../../../../parts/functional_block_input_switch_sparkfun_spar_b037fb_b24/README.md)
+
+[![Example from b037fb](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_usb_c_host_shield_usb_c_host_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_usb_c_host_shield_usb_c_host_shield_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [USB C Host Shield · b037fb](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_usb_c_host_shield_usb_c_host_shield_current/README.md) | [B24](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_usb_c_host_shield_usb_c_host_shield_current/oomp_normalized/presentation/functional_blocks.html#B24) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

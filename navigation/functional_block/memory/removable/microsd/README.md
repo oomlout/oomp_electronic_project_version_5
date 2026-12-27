@@ -1,0 +1,24 @@
+
+
+<!-- catalogue-blocks:start -->
+# Microsd
+
+**2 boards** · 2 examples · No ideal selected
+
+[functional_block_memory_removable_microsd](../../../../../parts/functional_block_memory_removable_microsd/README.md)
+
+[![Example from 4cad27](../../../../../parts/oomp_project_github_adafruit_adafruit_0_96_160x80_tft_display_breakout_pcb_adafruit_0_96in_160x80_tft_display_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_0_96_160x80_tft_display_breakout_pcb_adafruit_0_96in_160x80_tft_display_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../README.md)
+
+### Subcategories
+
+- [spi](spi/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit 160x80 TFT · 4cad27](../../../../../parts/oomp_project_github_adafruit_adafruit_0_96_160x80_tft_display_breakout_pcb_adafruit_0_96in_160x80_tft_display_current/README.md) | [B7](../../../../../parts/oomp_project_github_adafruit_adafruit_0_96_160x80_tft_display_breakout_pcb_adafruit_0_96in_160x80_tft_display_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
+| [adalogger featherwing · 4f0b62](../../../../../parts/oomp_project_github_adafruit_adafruit_adalogger_feather_wing_pcb_adalogger_featherwing_current/README.md) | [B12](../../../../../parts/oomp_project_github_adafruit_adafruit_adalogger_feather_wing_pcb_adalogger_featherwing_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

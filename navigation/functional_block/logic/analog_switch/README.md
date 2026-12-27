@@ -1,0 +1,23 @@
+
+
+<!-- catalogue-blocks:start -->
+# Analog switch
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_logic_analog_switch](../../../../parts/functional_block_logic_analog_switch/README.md)
+
+[![Example from e46747](../../../../parts/oomp_project_github_sparkfun_spectacle_audio_output_board_spectacle_audio_output_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_spectacle_audio_output_board_spectacle_audio_output_board_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../README.md)
+
+### Subcategories
+
+- [sparkfun](sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Spectacle Audio Output Board · e46747](../../../../parts/oomp_project_github_sparkfun_spectacle_audio_output_board_spectacle_audio_output_board_current/README.md) | [B4](../../../../parts/oomp_project_github_sparkfun_spectacle_audio_output_board_spectacle_audio_output_board_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

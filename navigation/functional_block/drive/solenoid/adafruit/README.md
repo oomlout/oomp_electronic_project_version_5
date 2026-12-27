@@ -1,0 +1,30 @@
+
+
+<!-- catalogue-blocks:start -->
+# Adafruit
+
+**1 boards** · 8 examples · No ideal selected
+
+[functional_block_drive_solenoid_adafruit](../../../../../parts/functional_block_drive_solenoid_adafruit/README.md)
+
+[![Example from 8e789c](../../../../../parts/oomp_project_github_adafruit_adafruit_i2_c_to_8_channel_solenoid_driver_pcb_adafruit_i2_c_to_8_channel_solenoid_driver_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_i2_c_to_8_channel_solenoid_driver_pcb_adafruit_i2_c_to_8_channel_solenoid_driver_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../README.md)
+
+### Subcategories
+
+- [adaf_8e789c](adaf_8e789c/README.md)
+- [adaf_8e789c_b2](adaf_8e789c_b2/README.md)
+- [adaf_8e789c_b3](adaf_8e789c_b3/README.md)
+- [adaf_8e789c_b4](adaf_8e789c_b4/README.md)
+- [adaf_8e789c_b5](adaf_8e789c_b5/README.md)
+- [adaf_8e789c_b6](adaf_8e789c_b6/README.md)
+- [adaf_8e789c_b7](adaf_8e789c_b7/README.md)
+- [adaf_8e789c_b8](adaf_8e789c_b8/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit I2 C to 8 Channel Solenoid Driver · 8e789c](../../../../../parts/oomp_project_github_adafruit_adafruit_i2_c_to_8_channel_solenoid_driver_pcb_adafruit_i2_c_to_8_channel_solenoid_driver_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_i2_c_to_8_channel_solenoid_driver_pcb_adafruit_i2_c_to_8_channel_solenoid_driver_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
+<!-- catalogue-blocks:end -->
