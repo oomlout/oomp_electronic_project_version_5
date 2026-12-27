@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Transistor
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_analog_transistor_sparkfun_spar_f97338_b71](README.md)
+
+[![Example from f97338](../oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/analog/transistor/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Spark Fun XRP Controller · f97338](../oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/README.md) | [B71](../oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/oomp_normalized/presentation/functional_blocks.html#B71) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

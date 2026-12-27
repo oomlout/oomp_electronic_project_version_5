@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Resistor
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_analog_resistor_electrolama_elec_4512f5_b8](README.md)
+
+[![Example from 4512f5](../oomp_project_github_electrolama_nandcat_nand_cat_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_electrolama_nandcat_nand_cat_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/analog/resistor/electrolama/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [NAND Cat · 4512f5](../oomp_project_github_electrolama_nandcat_nand_cat_current/README.md) | [B8](../oomp_project_github_electrolama_nandcat_nand_cat_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | partial |
+<!-- catalogue-blocks:end -->

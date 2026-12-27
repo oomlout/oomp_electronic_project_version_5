@@ -1,0 +1,23 @@
+
+
+<!-- catalogue-blocks:start -->
+# Pcm5100
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_audio_dac_pcm5100](README.md)
+
+[![Example from 68b822](../oomp_project_github_sparkfun_wav_trigger_wavtrigger_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_wav_trigger_wavtrigger_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/audio/dac/README.md)
+
+### Subcategories
+
+- [sparkfun](../../navigation/functional_block/audio/dac/pcm5100/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [wavtrigger · 68b822](../oomp_project_github_sparkfun_wav_trigger_wavtrigger_current/README.md) | [B78](../oomp_project_github_sparkfun_wav_trigger_wavtrigger_current/oomp_normalized/presentation/functional_blocks.html#B78) | layout_001 | partial |
+<!-- catalogue-blocks:end -->

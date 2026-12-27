@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Rail bias
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_analog_rail_bias_sparkfun_spar_ee3a4c](README.md)
+
+[![Example from ee3a4c](../oomp_project_github_sparkfun_mcp4725_breakout_mcp4725_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_mcp4725_breakout_mcp4725_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/analog/rail_bias/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [MCP4725 Breakout · ee3a4c](../oomp_project_github_sparkfun_mcp4725_breakout_mcp4725_breakout_current/README.md) | [B4](../oomp_project_github_sparkfun_mcp4725_breakout_mcp4725_breakout_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

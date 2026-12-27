@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Resistor
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_analog_resistor_adafruit_adaf_406e63](README.md)
+
+[![Example from 406e63](../oomp_project_github_adafruit_adafruit_vl53_l7_cx_time_of_flight_pcb_adafruit_vl53_l7_cx_rev_b_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_vl53_l7_cx_time_of_flight_pcb_adafruit_vl53_l7_cx_rev_b_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/analog/resistor/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit VL53L7CX Time-of-Flight Distance 8x8 Pixel Camera - STEMMA QT / Qwiic · 406e63](../oomp_project_github_adafruit_adafruit_vl53_l7_cx_time_of_flight_pcb_adafruit_vl53_l7_cx_rev_b_current/README.md) | [B9](../oomp_project_github_adafruit_adafruit_vl53_l7_cx_time_of_flight_pcb_adafruit_vl53_l7_cx_rev_b_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | partial |
+<!-- catalogue-blocks:end -->
