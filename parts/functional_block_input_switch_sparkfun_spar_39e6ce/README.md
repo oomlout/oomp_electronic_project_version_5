@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Switch
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_input_switch_sparkfun_spar_39e6ce](README.md)
+
+[![Example from 39e6ce](../oomp_project_github_sparkfun_rotary_switch_breakout_rotary_switch_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_rotary_switch_breakout_rotary_switch_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/input/switch/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Rotary Switch Breakout · 39e6ce](../oomp_project_github_sparkfun_rotary_switch_breakout_rotary_switch_breakout_current/README.md) | [B2](../oomp_project_github_sparkfun_rotary_switch_breakout_rotary_switch_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

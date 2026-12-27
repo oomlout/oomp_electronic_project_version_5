@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Status
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_indicator_status_adafruit_adaf_baccbe_b103](README.md)
+
+[![Example from baccbe](../oomp_project_github_adafruit_adafruit_is31_fl3741_pcb_adafruit_is31_fl3741_matrix_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_is31_fl3741_pcb_adafruit_is31_fl3741_matrix_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/indicator/status/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit IS31 FL3741 Matrix · baccbe](../oomp_project_github_adafruit_adafruit_is31_fl3741_pcb_adafruit_is31_fl3741_matrix_current/README.md) | [B103](../oomp_project_github_adafruit_adafruit_is31_fl3741_pcb_adafruit_is31_fl3741_matrix_current/oomp_normalized/presentation/functional_blocks.html#B103) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Switch
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_input_switch_adafruit_adaf_480f35_b9](README.md)
+
+[![Example from 480f35](../oomp_project_github_adafruit_adafruit_2_13in_e_ink_bonnet_pcb_adafruit_2_13in_e_ink_bonnet_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_2_13in_e_ink_bonnet_pcb_adafruit_2_13in_e_ink_bonnet_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/input/switch/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit 2.13in e Ink Bonnet · 480f35](../oomp_project_github_adafruit_adafruit_2_13in_e_ink_bonnet_pcb_adafruit_2_13in_e_ink_bonnet_current/README.md) | [B9](../oomp_project_github_adafruit_adafruit_2_13in_e_ink_bonnet_pcb_adafruit_2_13in_e_ink_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

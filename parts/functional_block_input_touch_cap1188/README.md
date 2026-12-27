@@ -1,0 +1,23 @@
+
+
+<!-- catalogue-blocks:start -->
+# Cap1188
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_input_touch_cap1188](README.md)
+
+[![Example from ac2a45](../oomp_project_github_adafruit_adafruit_cap1188_pcb_adafruit_cap1188_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_cap1188_pcb_adafruit_cap1188_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/input/touch/README.md)
+
+### Subcategories
+
+- [adafruit](../../navigation/functional_block/input/touch/cap1188/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit CAP1188 · ac2a45](../oomp_project_github_adafruit_adafruit_cap1188_pcb_adafruit_cap1188_current/README.md) | [B18](../oomp_project_github_adafruit_adafruit_cap1188_pcb_adafruit_cap1188_current/oomp_normalized/presentation/functional_blocks.html#B18) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

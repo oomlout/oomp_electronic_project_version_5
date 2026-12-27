@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Switch
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_input_switch_adafruit_adaf_033b43](README.md)
+
+[![Example from 033b43](../oomp_project_github_adafruit_pico_dvi_pmod_qspi_psram_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_pico_dvi_pmod_qspi_psram_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/input/switch/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [pmod qspi psram · 033b43](../oomp_project_github_adafruit_pico_dvi_pmod_qspi_psram_current/README.md) | [B5](../oomp_project_github_adafruit_pico_dvi_pmod_qspi_psram_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | partial |
+<!-- catalogue-blocks:end -->

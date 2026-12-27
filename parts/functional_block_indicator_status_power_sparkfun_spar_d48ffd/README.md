@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Indicator
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_indicator_status_power_sparkfun_spar_d48ffd](README.md)
+
+[![Example from d48ffd](../oomp_project_github_sparkfun_ir_thermometer_evaluation_board_mlx90614_spark_fun_ir_thermometer_eval_mlx90614_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_ir_thermometer_evaluation_board_mlx90614_spark_fun_ir_thermometer_eval_mlx90614_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/indicator/status/power/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Spark Fun IR Thermometer Eval MLX90614 · d48ffd](../oomp_project_github_sparkfun_ir_thermometer_evaluation_board_mlx90614_spark_fun_ir_thermometer_eval_mlx90614_current/README.md) | [B3](../oomp_project_github_sparkfun_ir_thermometer_evaluation_board_mlx90614_spark_fun_ir_thermometer_eval_mlx90614_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

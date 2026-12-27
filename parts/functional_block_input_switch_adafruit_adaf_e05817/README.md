@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Switch
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_input_switch_adafruit_adaf_e05817](README.md)
+
+[![Example from e05817](../oomp_project_github_adafruit_adafruit_3_5in_capacitive_touch_tft_feather_wing_pcb_adafruit_3_5in_480x320_feather_wing_capacitive_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_3_5in_capacitive_touch_tft_feather_wing_pcb_adafruit_3_5in_480x320_feather_wing_capacitive_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/input/switch/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit 3.5in 480x320 Feather Wing Capacitive · e05817](../oomp_project_github_adafruit_adafruit_3_5in_capacitive_touch_tft_feather_wing_pcb_adafruit_3_5in_480x320_feather_wing_capacitive_current/README.md) | [B15](../oomp_project_github_adafruit_adafruit_3_5in_capacitive_touch_tft_feather_wing_pcb_adafruit_3_5in_480x320_feather_wing_capacitive_current/oomp_normalized/presentation/functional_blocks.html#B15) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

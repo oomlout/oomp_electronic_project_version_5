@@ -1,0 +1,20 @@
+
+
+<!-- catalogue-blocks:start -->
+# Indicator
+
+**2 boards** · 2 examples · No ideal selected
+
+[functional_block_indicator_status_power_sparkfun_spar_edd1bf](README.md)
+
+[![Example from edd1bf](../oomp_project_github_sparkfun_spark_fun_qwiic_12_bit_adc_4_channel_ads1015_spark_fun_qwiic_12_bit_adc_4_channel_ads1015_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_qwiic_12_bit_adc_4_channel_ads1015_spark_fun_qwiic_12_bit_adc_4_channel_ads1015_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/indicator/status/power/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Spark Fun Qwiic 12 Bit ADC 4 Channel ADS1015 · edd1bf](../oomp_project_github_sparkfun_spark_fun_qwiic_12_bit_adc_4_channel_ads1015_spark_fun_qwiic_12_bit_adc_4_channel_ads1015_current/README.md) | [B3](../oomp_project_github_sparkfun_spark_fun_qwiic_12_bit_adc_4_channel_ads1015_spark_fun_qwiic_12_bit_adc_4_channel_ads1015_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
+| [Qwiic Flex Glove Controller · 7f454c](../oomp_project_github_sparkfun_qwiic_flex_glove_controller_qwiic_flex_glove_controller_current/README.md) | [B4](../oomp_project_github_sparkfun_qwiic_flex_glove_controller_qwiic_flex_glove_controller_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_002 | proposed |
+<!-- catalogue-blocks:end -->

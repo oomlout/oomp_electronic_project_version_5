@@ -1,0 +1,20 @@
+
+
+<!-- catalogue-blocks:start -->
+# Switch
+
+**2 boards** · 2 examples · No ideal selected
+
+[functional_block_input_switch_sparkfun_spar_6b5ee6_b42](README.md)
+
+[![Example from 6b5ee6](../oomp_project_github_sparkfun_red_bot_with_optical_encoder_red_bot_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_red_bot_with_optical_encoder_red_bot_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/input/switch/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Red Bot · 6b5ee6](../oomp_project_github_sparkfun_red_bot_with_optical_encoder_red_bot_current/README.md) | [B42](../oomp_project_github_sparkfun_red_bot_with_optical_encoder_red_bot_current/oomp_normalized/presentation/functional_blocks.html#B42) | layout_001 | proposed |
+| [Red Bot · bef3a8](../oomp_project_github_sparkfun_red_bot_red_bot_current/README.md) | [B42](../oomp_project_github_sparkfun_red_bot_red_bot_current/oomp_normalized/presentation/functional_blocks.html#B42) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->
