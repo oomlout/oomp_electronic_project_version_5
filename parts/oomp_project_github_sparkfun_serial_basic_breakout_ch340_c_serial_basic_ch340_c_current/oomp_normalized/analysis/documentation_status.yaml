@@ -1,0 +1,94 @@
+id: oomp_project_github_sparkfun_serial_basic_breakout_ch340_c_serial_basic_ch340_c_current
+title: Serial Basic CH340 C
+manufacturer: sparkfun
+revision: current
+function:
+- interface
+- breakout
+function_source: inferred
+complexity: moderate
+interface:
+- UART
+- USB
+form_factor:
+- Landscape
+block_part_id:
+- functional_block_communication_usb_uart_ch340c_sparkfun_serial_basic_design_6e9a9b54f5247da5_layout_efd41e1b6fa0a18e
+- functional_block_connector_header_uart_six_sparkfun_serial_basic_design_60dca9c05de7ff19_layout_50c3e4f1d827a13f
+- functional_block_connector_usb_type_c_dual_rd_sparkfun_serial_basic_design_e681a495b9eb36f6_layout_844e766b60a7fe9c
+- functional_block_indicator_activity_dual_direct_sparkfun_serial_basic_design_f633d3be430b7b04_layout_4a6870c2fa2f5d09
+- functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_sparkfun_serial_basic_design_95c8c024cab35ed0_layout_98794e183c6f3a85
+- functional_block_power_supply_rail_selector_three_pad_trace_sparkfun_serial_basic_design_75e4871274a3c7b2_layout_e768efe212d0a204
+functional_blocks: available
+width: 21.59
+height: 16.51
+components: 14
+pins: 30
+layers: 2
+tracks: 159
+vias: 25
+sheet_count: 1
+net_count: 16
+plots:
+- F.Cu
+- B.Cu
+- F.Silkscreen
+- B.Silkscreen
+- Edge.Cuts
+schematic_scope: project
+source_hashes_match: true
+source_files: 2
+pcb_hashes_agree: true
+interface_nets:
+  UART:
+  - RXI
+  - TXO
+  USB:
+  - D+
+  - D-
+status:
+  identification:
+    state: verified
+    evidence:
+    - config/part_details/oomp_project_github_sparkfun_serial_basic_breakout_ch340_c_serial_basic_ch340_c_current/working.yaml
+    - config/part_details/oomp_project_github_sparkfun_serial_basic_breakout_ch340_c_serial_basic_ch340_c_current/original/source_manifest.yaml
+    - parts/oomp_project_github_sparkfun_serial_basic_breakout_ch340_c_serial_basic_ch340_c_current/oomp_normalized/presentation/bom.csv
+    next_action: Confirm the board marking against the source revision.
+  mechanical:
+    state: verified
+    evidence:
+    - config/part_details/oomp_project_github_sparkfun_serial_basic_breakout_ch340_c_serial_basic_ch340_c_current/working.yaml
+    - parts/oomp_project_github_sparkfun_serial_basic_breakout_ch340_c_serial_basic_ch340_c_current/oomp_normalized/presentation/images/dimensions_a4.pdf
+    - parts/oomp_project_github_sparkfun_serial_basic_breakout_ch340_c_serial_basic_ch340_c_current/oomp_normalized/generated_reference.json
+    - parts/oomp_project_github_sparkfun_serial_basic_breakout_ch340_c_serial_basic_ch340_c_current/oomp_normalized/mcp_assets/layers.json
+    next_action: Check printed dimensions and hole centres against the physical board.
+  electrical:
+    state: partial
+    evidence:
+    - parts/oomp_project_github_sparkfun_serial_basic_breakout_ch340_c_serial_basic_ch340_c_current/oomp_normalized/presentation/bom.csv
+    - parts/oomp_project_github_sparkfun_serial_basic_breakout_ch340_c_serial_basic_ch340_c_current/oomp_normalized/presentation/pinout.csv
+    - parts/oomp_project_github_sparkfun_serial_basic_breakout_ch340_c_serial_basic_ch340_c_current/oomp_normalized/mcp_assets/schematic/sheets.pdf
+    - parts/oomp_project_github_sparkfun_serial_basic_breakout_ch340_c_serial_basic_ch340_c_current/oomp_normalized/mcp_assets/schematic/netlist.json
+    - parts/oomp_project_github_sparkfun_serial_basic_breakout_ch340_c_serial_basic_ch340_c_current/oomp_normalized/mcp_assets/layers.json
+    - parts/oomp_project_github_sparkfun_serial_basic_breakout_ch340_c_serial_basic_ch340_c_current/oomp_normalized/mcp_assets/routing.json
+    next_action: Resolve blank pin nets against the schematic.
+  explanation:
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_sparkfun_serial_basic_breakout_ch340_c_serial_basic_ch340_c_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_sparkfun_serial_basic_breakout_ch340_c_serial_basic_ch340_c_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
+  illustrations:
+    state: partial
+    evidence:
+    - parts/oomp_project_github_sparkfun_serial_basic_breakout_ch340_c_serial_basic_ch340_c_current/oomp_normalized/presentation/previews/board.webp
+    - parts/oomp_project_github_sparkfun_serial_basic_breakout_ch340_c_serial_basic_ch340_c_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_sparkfun_serial_basic_breakout_ch340_c_serial_basic_ch340_c_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Assess pad and net evidence for an identification guide after the pilot.
+  review:
+    state: missing
+    evidence: []
+    next_action: Obtain a named, dated documentation review with scope and findings.
+applicability:
+  sheet_annotations: pending
+  outline_overlay: pending

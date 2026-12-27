@@ -1,0 +1,29 @@
+format: kicad
+upstream_repository: https://github.com/sparkfun/Qwiic_Distance_RFD77402.git
+upstream_ref: master
+upstream_design: Hardware/RFD77402_ToF_Sensor
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/sparkfun/Qwiic_Distance_RFD77402/29ba96c681d2a097533f635ce68c0cf99b0a71cd/Hardware/RFD77402_ToF_Sensor.kicad_pcb
+  sha256: d088b683295a491e4c30b6e2d5f615f615a0380038fab5b416b9def0e1fe10d2
+- path: legacy_kicad/RFD77402_ToF_Sensor-cache.lib
+  source_url: https://raw.githubusercontent.com/sparkfun/Qwiic_Distance_RFD77402/29ba96c681d2a097533f635ce68c0cf99b0a71cd/Hardware/RFD77402_ToF_Sensor-cache.lib
+  sha256: b10e51659b0af9f5cb1b32969fb9390e2d3b4c440d3a602941d13c0bc6d356e5
+- path: legacy_kicad/RFD77402_ToF_Sensor.pro
+  source_url: https://raw.githubusercontent.com/sparkfun/Qwiic_Distance_RFD77402/29ba96c681d2a097533f635ce68c0cf99b0a71cd/Hardware/RFD77402_ToF_Sensor.pro
+  sha256: 945b370affe1cdcba98d741d065d8ac0eafae9f2a06a6b148b7d52d77c6dd355
+- path: legacy_kicad/RFD77402_ToF_Sensor.sch
+  source_url: https://raw.githubusercontent.com/sparkfun/Qwiic_Distance_RFD77402/29ba96c681d2a097533f635ce68c0cf99b0a71cd/Hardware/RFD77402_ToF_Sensor.sch
+  sha256: 6d2dce57a5899206251b5eb9fc4a08e5dfadc49bcf5c77aedb02ad5043dc18ee
+  role: root
+  symbol_records: 33
+  sheet_references: 0
+- path: LICENSE.md
+  source_url: https://raw.githubusercontent.com/sparkfun/Qwiic_Distance_RFD77402/29ba96c681d2a097533f635ce68c0cf99b0a71cd/LICENSE.md
+  sha256: 6532771f09b24eadc3e75b9c2ecb035c38ebea295542833e892fab9018c678da
+- path: README.upstream.md
+  source_url: https://raw.githubusercontent.com/sparkfun/Qwiic_Distance_RFD77402/29ba96c681d2a097533f635ce68c0cf99b0a71cd/README.md
+  sha256: b0c4aeca374901d26eb916293c910489b8c39b863e9fcdc44d2994a03b8899e2
+warnings:
+- Legacy Eeschema source preserved in legacy_kicad. Verify symbols and hierarchy before conversion.
+upstream_commit: 29ba96c681d2a097533f635ce68c0cf99b0a71cd

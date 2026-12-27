@@ -1,0 +1,150 @@
+connector_overrides:
+  U4:
+    include: true
+    pins:
+      3.3V:
+        description: Unused on this board
+        name: 3.3V
+      5V:
+        description: Board net VCC
+        name: 5V
+      A0:
+        description: Unused on this board
+        name: A0
+      A1:
+        description: Unused on this board
+        name: A1
+      A2:
+        description: Unused on this board
+        name: A2
+      A3:
+        description: Unused on this board
+        name: A3
+      A4:
+        description: Unused on this board
+        name: A4
+      A5:
+        description: Unused on this board
+        name: A5
+      AREF:
+        description: Unused on this board
+        name: AREF
+      D10:
+        description: To SJ1.1 via N$2
+        name: D10
+      D11:
+        description: Board net 5V-MOSI to U3.14
+        name: D11
+      D12:
+        description: Board net 3V-MISO to U2.10
+        name: D12
+      D13:
+        description: Board net 5V-SCK to U3.11
+        name: D13
+      D2:
+        description: To SJ4.1 via N$17
+        name: D2
+      D3:
+        description: To SJ3.1 via N$5
+        name: D3
+      D4:
+        description: Unused on this board
+        name: D4
+      D5:
+        description: Unused on this board
+        name: D5
+      D6:
+        description: Unused on this board
+        name: D6
+      D7:
+        description: Unused on this board
+        name: D7
+      D8:
+        description: Unused on this board
+        name: D8
+      D9:
+        description: Unused on this board
+        name: D9
+      GND@0:
+        description: Ground return
+        name: GND
+      GND@1:
+        description: Ground return
+        name: GND
+      GND@2:
+        description: Ground return
+        name: GND
+      RES:
+        description: Board net ARST to S2.3
+        name: RESET
+      RX:
+        description: Unused on this board
+        name: RX
+      TX:
+        description: Unused on this board
+        name: TX
+      VIN:
+        description: Unused on this board
+        name: VIN
+distributors: []
+generation_command: python action_generate.py --filter oomp_project_github_sparkfun_rfm22_shield_434_mhz_spark_fun_rfm22_shield_current
+id: oomp_project_github_sparkfun_rfm22_shield_434_mhz_spark_fun_rfm22_shield_current
+link_github: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_rfm22_shield_434_mhz_spark_fun_rfm22_shield_current
+link_main: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_rfm22_shield_434_mhz_spark_fun_rfm22_shield_current
+link_redirect: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_rfm22_shield_434_mhz_spark_fun_rfm22_shield_current
+manufacturers: []
+name: oomp_project_github_sparkfun_rfm22_shield_434_mhz_spark_fun_rfm22_shield_current
+name_proper: Project sparkfun/RFM22_Shield-434MHz Spark Fun RFM22 SHield current
+name_readable: Project sparkfun/RFM22_Shield-434MHz Spark Fun RFM22 SHield current
+name_short: Project sparkfun/RFM22_Shield-434MHz Spark Fun RFM22 SHield current
+name_space: oomp project github sparkfun rfm22 shield 434 mhz spark fun rfm22 shield
+  current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: spark_fun_rfm22_shield
+project_board_name: Spark Fun RFM22 SHield
+project_board_url: https://github.com/sparkfun/RFM22_Shield-434MHz/blob/master/Hardware/SparkFun_RFM22_SHield.brd
+project_file_basename: SparkFun_RFM22_SHield
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: Hardware
+project_file_path: Hardware/SparkFun_RFM22_SHield
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/RFM22_Shield-434MHz.git
+project_github_repository: RFM22_Shield-434MHz
+project_github_url: https://github.com/sparkfun/RFM22_Shield-434MHz
+project_github_user: sparkfun
+project_match_blocked: {}
+project_match_overrides: {}
+project_products:
+- product_id: '11018'
+  product_url: https://www.sparkfun.com/products/11018
+  provider: sparkfun
+  title: SparkFun RFM22 Shield - 434MHz
+project_review_notes:
+- U4 is the Arduino Duemilanove interface. 11 of its 28 positions have a board net.
+project_source_format: eagle
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: rfm22_shield_434_mhz
+taxonomy_6: spark_fun_rfm22_shield
+taxonomy_7: current

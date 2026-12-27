@@ -1,0 +1,21 @@
+﻿reference,pin,name,description,net,side,x,y
+JP2,CD1,CD1,Switch to VDD_IO via R3,CDSDSD,front,13.7869,17.1895
+JP2,CD2,CD,Detect switch to JP1 pad 2,CD,front,8.0869,17.1895
+JP2,CS,!CS,Select from U1 pad 2,~{CS_3V3},front,7.9969,7.2895
+JP2,DI,MOSI,Data into card via U1 pad 3,DI_3V3,front,9.0969,6.8895
+JP2,DO,MISO,Card output to U1 pad 5,DO_3V3,front,13.4969,6.8895
+JP2,GND,GND,Card ground,GND,front,12.3969,6.6895
+JP2,GND1,GND,Shield return,GND,front,2.2369,3.0395
+JP2,GND3,GND,Shield return,GND,front,15.3869,4.0395
+JP2,RSV1,RSV1,Reserved card contact,RSV@1,front,6.8969,6.8895
+JP2,RSV2,RSV2,Reserved card contact,RSV@2,front,14.5969,6.8895
+JP2,SCLK,SCK,Clock from U1 pad 4,SCK_3V3,front,11.2969,6.8895
+JP2,VCC,3V3,Regulated card supply,3V3,front,10.1969,6.6895
+JP1,1,GND,Ground return,GND,front,16.51,22.86
+JP1,2,CD,Card detect at JP2 pad CD2,CD,front,13.97,22.86
+JP1,3,MISO,Card data out via U1 channel 4,DO,front,11.43,22.86
+JP1,4,SCK,SPI clock via U1 channel 3,N$3,front,8.89,22.86
+JP1,5,MOSI,Card data in via U1 channel 2,DI,front,6.35,22.86
+JP1,6,!CS,Card select via U1 channel 1,N$1,front,3.81,22.86
+JP1,7,VDD_IO,Host supply to U1 and U2,VDD_IO,front,1.27,22.86
+TP1,P$1,3V3,Probe the output of regulator U2,3V3,back,1.27,3.81

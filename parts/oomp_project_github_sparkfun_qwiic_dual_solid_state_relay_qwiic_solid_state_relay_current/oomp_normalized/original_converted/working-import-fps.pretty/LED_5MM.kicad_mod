@@ -1,0 +1,195 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "LED_5MM"
+		(layer "F.Cu")
+		(descr "LED 5mm PTH\n\n5 mm, round\n\nSpecifications:\n\n• Pin count: 2\n• Pin pitch: 0.1inch\n• Diameter: 5mm\n\nExample device(s):\n\n• LED-IR-THRU")
+		(property "Reference" "REF**"
+			(at 0 -3.3909 0)
+			(layer "F.SilkS")
+			(uuid "3c74a8f3-12ef-4cdb-85be-94a6ccde40ed")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" "LED_5MM"
+			(at 0.0254 3.3909 0)
+			(layer "F.Fab")
+			(uuid "84a5f199-f166-4307-b606-03ae4ca06901")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify top)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ad6b3342-3dc0-43cb-8acd-a7d399646639")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9cc48157-f64e-4db1-b507-9efb38e4574d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start 2.54 1.905)
+			(end 2.54 -1.905)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "3a243af6-4010-4113-aea2-f3377a024415")
+		)
+		(fp_arc
+			(start 2.54 1.905)
+			(mid -3.175 0)
+			(end 2.54 -1.905)
+			(stroke
+				(width 0.254)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "2ef913c8-8d81-4b88-8376-059dea735576")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 2.54 0)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "29f6b4f7-a044-45f4-9a7a-4b0aca2f81ea")
+		)
+		(fp_line
+			(start 2.54 1.905)
+			(end 2.54 -1.905)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "ae6aded9-5d86-4daa-a975-db40a0856aea")
+		)
+		(fp_line
+			(start 2.54 1.905)
+			(end 2.54 -1.905)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "395e6420-73f5-4b4c-847b-eb48e980bbab")
+		)
+		(fp_arc
+			(start -2.159 0)
+			(mid -1.526644 -1.526644)
+			(end 0 -2.159)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "8bbade68-53e8-40f2-b8fe-55889834553a")
+		)
+		(fp_arc
+			(start -1.651 0)
+			(mid -1.167433 -1.167433)
+			(end 0 -1.651)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a616e09e-d401-4370-ae32-425b658f637b")
+		)
+		(fp_arc
+			(start -1.143 0)
+			(mid -0.808223 -0.808223)
+			(end 0 -1.143)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "26f41613-d5b0-4019-b2a8-b213ac7eff7e")
+		)
+		(fp_arc
+			(start 1.143 0)
+			(mid 0.808223 0.808223)
+			(end 0 1.143)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "c7ff3f54-8da8-41a4-adb7-174ef9dfcf36")
+		)
+		(fp_arc
+			(start 1.651 0)
+			(mid 1.167433 1.167433)
+			(end 0 1.651)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "c1464a43-6082-45a9-9b94-e550d4dc48ec")
+		)
+		(fp_arc
+			(start 2.159 0)
+			(mid 1.526644 1.526644)
+			(end 0 2.159)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "6756b443-abd2-4304-9fec-3e1c14c23342")
+		)
+		(pad "A" thru_hole circle
+			(at -1.27 0)
+			(size 1.8796 1.8796)
+			(drill 0.8128)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "675ee745-8830-4b42-a08f-cbec9c99726a")
+		)
+		(pad "K" thru_hole circle
+			(at 1.27 0)
+			(size 1.8796 1.8796)
+			(drill 0.8128)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "5968fc57-82b3-48dd-ab91-121a033d2ded")
+		)
+		(embedded_fonts no)
+	)
+)

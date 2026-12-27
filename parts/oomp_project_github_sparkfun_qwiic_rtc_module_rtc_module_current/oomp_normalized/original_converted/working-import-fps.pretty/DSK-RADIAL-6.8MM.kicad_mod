@@ -1,0 +1,84 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "DSK-RADIAL-6.8MM"
+		(layer "F.Cu")
+		(descr "DSK-621 - 6.8mm Radial package for SuperCapacitor\n\nSpecifications:\n\n• Pin count: 2\n• Pin pitch: 10.15mm\n• Area: 6.8mm x 11.7mm\n\nDatasheet referenced for footprint")
+		(property "Reference" "REF**"
+			(at 0 6.445 0)
+			(layer "F.SilkS")
+			(uuid "c73b575c-3395-42aa-bf46-d03ff6929cd2")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+			)
+		)
+		(property "Value" "DSK-RADIAL-6.8MM"
+			(at 0 -7.08 0)
+			(layer "F.Fab")
+			(uuid "53b02a9d-7ba7-44c1-8961-a5040400c6fa")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4cd2ea3c-1615-40d9-ab8b-b222f443bd4b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1cfe9e27-cff2-4eb3-8d3f-f10ef3c8a33c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 3.4 0)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "2d3a930b-1b53-4ed7-ade4-9591de0e725e")
+		)
+		(pad "+" smd rect
+			(at 0 -5.15)
+			(size 5 2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "86cd15bb-63e2-46aa-9aef-6859e0acaef8")
+		)
+		(pad "-" smd rect
+			(at 0 5)
+			(size 4 1.7)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "21b07c06-22b0-4ec0-b63f-3b907c616f20")
+		)
+		(embedded_fonts no)
+	)
+)

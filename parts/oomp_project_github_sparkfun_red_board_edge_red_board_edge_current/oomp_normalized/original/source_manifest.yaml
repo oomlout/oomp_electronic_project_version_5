@@ -1,0 +1,32 @@
+format: kicad
+upstream_repository: https://github.com/sparkfun/RedBoard_Edge.git
+upstream_ref: master
+upstream_design: Hardware/RedBoard_Edge
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/sparkfun/RedBoard_Edge/186dc531b1e939833299b7234856fb3991a4389b/Hardware/RedBoard_Edge.kicad_pcb
+  sha256: a9daaf134e7441af64169ea496244ce90c704dd47f8a864fefdb1947307dcd43
+- path: legacy_kicad/RedBoard_Edge-cache.lib
+  source_url: https://raw.githubusercontent.com/sparkfun/RedBoard_Edge/186dc531b1e939833299b7234856fb3991a4389b/Hardware/RedBoard_Edge-cache.lib
+  sha256: dff2d1cb00575f90932f22b0205ccec89d6b5b09aab72a9f563963286931f966
+- path: legacy_kicad/RedBoard_Edge-rescue.lib
+  source_url: https://raw.githubusercontent.com/sparkfun/RedBoard_Edge/186dc531b1e939833299b7234856fb3991a4389b/Hardware/RedBoard_Edge-rescue.lib
+  sha256: a07c870ef19a13e03c6066bc300ca829ee713bbdc96fa8c83acd7043f678f306
+- path: legacy_kicad/RedBoard_Edge.pro
+  source_url: https://raw.githubusercontent.com/sparkfun/RedBoard_Edge/186dc531b1e939833299b7234856fb3991a4389b/Hardware/RedBoard_Edge.pro
+  sha256: b3e2888a556994983f220fadfdaa7a14c68e788f1e5fdc26c34b01e3d40e58ba
+- path: legacy_kicad/RedBoard_Edge.sch
+  source_url: https://raw.githubusercontent.com/sparkfun/RedBoard_Edge/186dc531b1e939833299b7234856fb3991a4389b/Hardware/RedBoard_Edge.sch
+  sha256: 19122fd20f39a9edfc3c64d105aa0a280bffa625d40acbbc37fcaa115b0fd351
+  role: root
+  symbol_records: 125
+  sheet_references: 0
+- path: LICENSE.md
+  source_url: https://raw.githubusercontent.com/sparkfun/RedBoard_Edge/186dc531b1e939833299b7234856fb3991a4389b/LICENSE.md
+  sha256: 6532771f09b24eadc3e75b9c2ecb035c38ebea295542833e892fab9018c678da
+- path: README.upstream.md
+  source_url: https://raw.githubusercontent.com/sparkfun/RedBoard_Edge/186dc531b1e939833299b7234856fb3991a4389b/README.md
+  sha256: 97032b44eb99f8cde7c45cc09818a33d7f31b57d5b1df0c37db7bf0e3e6605df
+warnings:
+- Legacy Eeschema source preserved in legacy_kicad. Verify symbols and hierarchy before conversion.
+upstream_commit: 186dc531b1e939833299b7234856fb3991a4389b

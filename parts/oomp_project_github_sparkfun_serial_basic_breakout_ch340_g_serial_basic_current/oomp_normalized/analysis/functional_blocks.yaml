@@ -1,0 +1,2198 @@
+schema: 1
+project_id: oomp_project_github_sparkfun_serial_basic_breakout_ch340_g_serial_basic_current
+short: dac161
+title: Serial Basic CH340G
+owner: sparkfun
+family: serial_basic
+era: null
+observations: A 12 MHz crystal clocks U2. U4 buffers RXI for the receive light.
+review_required: The JP1 paste bridge selects VCC. Confirm the fitted state before use.
+evidence:
+  manifest: config/part_details/oomp_project_github_sparkfun_serial_basic_breakout_ch340_g_serial_basic_current/original/source_manifest.yaml
+  upstream_commit: 19004d8256151ac61e5502eeaa41979b48e95c62
+  board_markings:
+  - v10
+  pcb_sha256: 874d21de2a264e5cc238fc9823567a0fae05afd10c4ea1d87a47e1a67771157f
+  schematic_sha256: db55e11e0b564d99fe3b4d75e4c0ae26293e642eae3f0b91082f1ebb6ac59a82
+  netlist_sha256: c92425037ccba9076fccbe2182b44604238a31d2d4b9dd13e4d8484698f030bb
+  routing_sha256: 18207953b269ae8118da0cf75a69791c89c81d4320f634eb4b6a2344d51804dc
+  bom_sha256: 78f3f48385ac1ceb1f53f14b7cee344096388cf7832a8b3a1e5ec8631bafcd5e
+coordinates: mm from top left of Edge.Cuts, front view, mean of copper pad centres
+size_mm:
+- 22.86
+- 17.272
+blocks:
+- id: B1
+  label: Micro-B
+  description: USB input
+  category_path: connector/usb/micro_b
+  design_path:
+  - functional_block
+  - connector
+  - usb
+  - micro_b
+  - sparkfun
+  - serial_basic
+  primary: J1
+  supporting: []
+  units: {}
+  role_values:
+  - microB
+  review: inferred
+  confidence: pin_evidence
+  pcb_nets:
+  - 5V
+  - GND
+  - N$6
+  - N$7
+  - SHLD
+  terminals:
+    5V:
+    - J1.VBUS
+    GND:
+    - J1.GND
+    Net-(U2-UD+):
+    - J1.D+
+    Net-(U2-UD-):
+    - J1.D-
+    SHLD:
+    - J1.SHIELD1
+    - J1.SHIELD2
+    - J1.SHIELD3
+  signatures:
+    topology: 6c55206f7d8bd0bc
+    selection: 242002ca02f347b7
+    circuit: 6c0510e95e32cbdb
+    resistor_symmetric: 6c0510e95e32cbdb
+    placement: af52881ade01af1f
+  ports:
+    5V:
+    - B4
+    - B5
+    GND:
+    - B2
+    - B3
+    - B4
+    - B6
+    - B7
+    Net-(U2-UD+):
+    - B2
+    Net-(U2-UD-):
+    - B2
+  family_id: functional_block_connector_usb_micro_b_sparkfun_serial_basic
+  category: physical
+  color: '#315e99'
+  part_id: functional_block_connector_usb_micro_b_sparkfun_serial_basic_spar_14050
+  design_id: functional_block_connector_usb_micro_b_sparkfun_serial_basic_spar_14050
+  design_name: spar_14050
+  layout: layout_001
+  occurrence_id: oomp_project_github_sparkfun_serial_basic_breakout_ch340_g_serial_basic_current#B1
+- id: B2
+  label: CH340G
+  description: V3 and VCC bypass
+  category_path: communication/usb_uart/ch340g
+  design_path:
+  - functional_block
+  - communication
+  - usb_uart
+  - ch340g
+  - sparkfun
+  - serial_basic
+  primary: U2
+  supporting:
+  - C6
+  - C3
+  units: {}
+  role_values:
+  - CH340G
+  - 10nF
+  - 0.1uF
+  review: inferred
+  confidence: pin_evidence
+  pcb_nets:
+  - GND
+  - N$3
+  - N$4
+  - N$6
+  - N$7
+  - RXI
+  - TXO
+  - V3
+  - VCC
+  - ~{CTS}
+  - ~{DTR}
+  terminals:
+    GND:
+    - U2.1
+    - C6.2
+    - C3.2
+    Net-(U2-UD+):
+    - U2.5
+    Net-(U2-UD-):
+    - U2.6
+    Net-(U2-XI):
+    - U2.7
+    Net-(U2-XO):
+    - U2.8
+    RXI:
+    - U2.3
+    TXO:
+    - U2.2
+    V3:
+    - U2.4
+    - C6.1
+    VCC:
+    - U2.16
+    - C3.1
+    ~{CTS}:
+    - U2.9
+    ~{DTR}:
+    - U2.13
+  signatures:
+    topology: ddc363c15204cfdc
+    selection: ab42a99c503717bd
+    circuit: 3216d649a858c409
+    resistor_symmetric: 3216d649a858c409
+    placement: 5a6532b2155b7cda
+  ports:
+    GND:
+    - B1
+    - B3
+    - B4
+    - B6
+    - B7
+    Net-(U2-UD+):
+    - B1
+    Net-(U2-UD-):
+    - B1
+    Net-(U2-XI):
+    - B7
+    Net-(U2-XO):
+    - B7
+    RXI:
+    - B3
+    - B6
+    TXO:
+    - B3
+    - B6
+    VCC:
+    - B3
+    - B5
+    - B6
+    ~{CTS}:
+    - B3
+    ~{DTR}:
+    - B3
+  family_id: functional_block_communication_usb_uart_ch340g_sparkfun_serial_basic
+  category: digital
+  color: '#006d61'
+  part_id: functional_block_communication_usb_uart_ch340g_sparkfun_serial_basic_spar_14050
+  design_id: functional_block_communication_usb_uart_ch340g_sparkfun_serial_basic_spar_14050
+  design_name: spar_14050
+  layout: layout_001
+  occurrence_id: oomp_project_github_sparkfun_serial_basic_breakout_ch340_g_serial_basic_current#B2
+- id: B3
+  label: Serial header
+  description: Six contacts
+  category_path: connector/header/uart_six
+  design_path:
+  - functional_block
+  - connector
+  - header
+  - uart_six
+  - sparkfun
+  - serial_basic
+  primary: J2
+  supporting: []
+  units: {}
+  role_values:
+  - M06SMD-FEMALE-V2
+  review: inferred
+  confidence: pin_evidence
+  pcb_nets:
+  - GND
+  - RXI
+  - TXO
+  - VCC
+  - ~{CTS}
+  - ~{DTR}
+  terminals:
+    GND:
+    - J2.1
+    RXI:
+    - J2.5
+    TXO:
+    - J2.4
+    VCC:
+    - J2.3
+    ~{CTS}:
+    - J2.2
+    ~{DTR}:
+    - J2.6
+  signatures:
+    topology: 117766cc19d51b7e
+    selection: 23fc005401165122
+    circuit: 4a30f92ffc6269b9
+    resistor_symmetric: 4a30f92ffc6269b9
+    placement: b90604575c07dd34
+  ports:
+    GND:
+    - B1
+    - B2
+    - B4
+    - B6
+    - B7
+    RXI:
+    - B2
+    - B6
+    TXO:
+    - B2
+    - B6
+    VCC:
+    - B2
+    - B5
+    - B6
+    ~{CTS}:
+    - B2
+    ~{DTR}:
+    - B2
+  family_id: functional_block_connector_header_uart_six_sparkfun_serial_basic
+  category: physical
+  color: '#315e99'
+  part_id: functional_block_connector_header_uart_six_sparkfun_serial_basic_spar_14050
+  design_id: functional_block_connector_header_uart_six_sparkfun_serial_basic_spar_14050
+  design_name: spar_14050
+  layout: layout_001
+  occurrence_id: oomp_project_github_sparkfun_serial_basic_breakout_ch340_g_serial_basic_current#B3
+- id: B4
+  label: AP2112K
+  description: 1 uF on each rail
+  category_path: power_supply/linear_regulator/3_3_volt/ap2112k
+  design_path:
+  - functional_block
+  - power_supply
+  - linear_regulator
+  - 3_3_volt
+  - ap2112k
+  - sparkfun
+  - serial_basic
+  primary: U1
+  supporting:
+  - C1
+  - C2
+  units: {}
+  role_values:
+  - AP2112K-3.3
+  - 1uF
+  - 1uF
+  review: inferred
+  confidence: pin_evidence
+  pcb_nets:
+  - 3.3V
+  - 5V
+  - GND
+  terminals:
+    3.3V:
+    - U1.5
+    - C2.1
+    5V:
+    - U1.1
+    - U1.3
+    - C1.1
+    GND:
+    - U1.2
+    - C1.2
+    - C2.2
+  signatures:
+    topology: 2427b1727e0cf00d
+    selection: 22a2668a64206d20
+    circuit: 95c8c024cab35ed0
+    resistor_symmetric: 95c8c024cab35ed0
+    placement: d51aa4712ed592df
+  ports:
+    3.3V:
+    - B5
+    5V:
+    - B1
+    - B5
+    GND:
+    - B1
+    - B2
+    - B3
+    - B6
+    - B7
+  family_id: functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_sparkfun_serial_basic
+  category: power
+  color: '#ae500d'
+  part_id: functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_sparkfun_serial_basic_spar_14050
+  design_id: functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_sparkfun_serial_basic_spar_14050
+  design_name: spar_14050
+  layout: layout_001
+  occurrence_id: oomp_project_github_sparkfun_serial_basic_breakout_ch340_g_serial_basic_current#B4
+- id: B5
+  label: VCC select
+  description: Paste bridge
+  category_path: power_supply/rail_selector/three_pad/paste
+  design_path:
+  - functional_block
+  - power_supply
+  - rail_selector
+  - three_pad
+  - paste
+  - sparkfun
+  - serial_basic
+  primary: JP1
+  supporting: []
+  units: {}
+  role_values:
+  - JUMPER-PAD-3-2OF3_NC_BY_PASTE
+  review: inferred
+  confidence: pin_evidence
+  pcb_nets:
+  - 3.3V
+  - 5V
+  - VCC
+  terminals:
+    3.3V:
+    - JP1.3
+    5V:
+    - JP1.1
+    VCC:
+    - JP1.2
+  signatures:
+    topology: cc1f0803e5543ec1
+    selection: ebfdd26e5e359948
+    circuit: 3c70042782d8e989
+    resistor_symmetric: 3c70042782d8e989
+    placement: 02ac1325b58c29e5
+  ports:
+    3.3V:
+    - B4
+    5V:
+    - B1
+    - B4
+    VCC:
+    - B2
+    - B3
+    - B6
+  family_id: functional_block_power_supply_rail_selector_three_pad_paste_sparkfun_serial_basic
+  category: power
+  color: '#ae500d'
+  part_id: functional_block_power_supply_rail_selector_three_pad_paste_sparkfun_serial_basic_spar_14050
+  design_id: functional_block_power_supply_rail_selector_three_pad_paste_sparkfun_serial_basic_spar_14050
+  design_name: spar_14050
+  layout: layout_001
+  occurrence_id: oomp_project_github_sparkfun_serial_basic_breakout_ch340_g_serial_basic_current#B5
+- id: B6
+  label: Activity
+  description: Buffered receive LED
+  category_path: indicator/activity/dual/buffered_rx
+  design_path:
+  - functional_block
+  - indicator
+  - activity
+  - dual
+  - buffered_rx
+  - sparkfun
+  - serial_basic
+  primary: D1
+  supporting:
+  - R3
+  - D2
+  - R2
+  - U4
+  units: {}
+  role_values:
+  - GREEN
+  - '330'
+  - Yellow
+  - 1K
+  - 74LVC1G08SE
+  review: inferred
+  confidence: pin_evidence
+  pcb_nets:
+  - GND
+  - N$1
+  - N$2
+  - N$5
+  - RXI
+  - TXO
+  - VCC
+  terminals:
+    Net-(D1-PadA):
+    - D1.A
+    - R3.1
+    TXO:
+    - D1.C
+    VCC:
+    - R3.2
+    - R2.2
+    - U4.5
+    Net-(D2-PadA):
+    - D2.A
+    - R2.1
+    Net-(U4A-Y):
+    - D2.C
+    - U4.4
+    GND:
+    - U4.3
+    RXI:
+    - U4.1
+    - U4.2
+  signatures:
+    topology: 19990f3337b094e2
+    selection: 44c0f603f1a55e91
+    circuit: 160cafdad6e0b8a5
+    resistor_symmetric: f2f1fb610d0faf66
+    placement: 1efd76425e3b2139
+  ports:
+    TXO:
+    - B2
+    - B3
+    VCC:
+    - B2
+    - B3
+    - B5
+    GND:
+    - B1
+    - B2
+    - B3
+    - B4
+    - B7
+    RXI:
+    - B2
+    - B3
+  family_id: functional_block_indicator_activity_dual_buffered_rx_sparkfun_serial_basic
+  category: display
+  color: '#b32c60'
+  part_id: functional_block_indicator_activity_dual_buffered_rx_sparkfun_serial_basic_spar_14050
+  design_id: functional_block_indicator_activity_dual_buffered_rx_sparkfun_serial_basic_spar_14050
+  design_name: spar_14050
+  layout: layout_001
+  occurrence_id: oomp_project_github_sparkfun_serial_basic_breakout_ch340_g_serial_basic_current#B6
+- id: B7
+  label: 12 MHz clock
+  description: Two 10 pF caps
+  category_path: clock/crystal/12_mhz
+  design_path:
+  - functional_block
+  - clock
+  - crystal
+  - 12_mhz
+  - sparkfun
+  - serial_basic
+  primary: Y2
+  supporting:
+  - C4
+  - C5
+  units: {}
+  role_values:
+  - 12MHz
+  - 10pF
+  - 10pF
+  review: inferred
+  confidence: pin_evidence
+  pcb_nets:
+  - GND
+  - N$3
+  - N$4
+  terminals:
+    GND:
+    - Y2.2
+    - Y2.4
+    - C4.1
+    - C5.1
+    Net-(U2-XI):
+    - Y2.1
+    - C4.2
+    Net-(U2-XO):
+    - Y2.3
+    - C5.2
+  signatures:
+    topology: bb8100b89d1fe16f
+    selection: 7796dcfabdd24e47
+    circuit: 0cce5730be873219
+    resistor_symmetric: 0cce5730be873219
+    placement: 7b5f084771c9e875
+  ports:
+    GND:
+    - B1
+    - B2
+    - B3
+    - B4
+    - B6
+    Net-(U2-XI):
+    - B2
+    Net-(U2-XO):
+    - B2
+  family_id: functional_block_clock_crystal_12_mhz_sparkfun_serial_basic
+  category: digital
+  color: '#006d61'
+  part_id: functional_block_clock_crystal_12_mhz_sparkfun_serial_basic_spar_14050
+  design_id: functional_block_clock_crystal_12_mhz_sparkfun_serial_basic_spar_14050
+  design_name: spar_14050
+  layout: layout_001
+  occurrence_id: oomp_project_github_sparkfun_serial_basic_breakout_ch340_g_serial_basic_current#B7
+diagram_links:
+- nodes:
+  - B1
+  - B2
+  label: D+ / D-
+  nets:
+  - Net-(U2-UD+)
+  - Net-(U2-UD-)
+- nodes:
+  - B2
+  - B3
+  label: UART
+  nets:
+  - RXI
+  - TXO
+  - ~{CTS}
+  - ~{DTR}
+- nodes:
+  - B1
+  - B4
+  label: 5 V
+  nets:
+  - 5V
+- nodes:
+  - B4
+  - B5
+  label: 3.3 V
+  nets:
+  - 3.3V
+- nodes:
+  - B2
+  - B5
+  label: VCC
+  nets:
+  - VCC
+- nodes:
+  - B3
+  - B6
+  label: TX / RX
+  nets:
+  - TXO
+  - RXI
+- nodes:
+  - B5
+  - B6
+  label: VCC
+  nets:
+  - VCC
+- nodes:
+  - B2
+  - B7
+  label: XI / XO
+  nets:
+  - Net-(U2-XI)
+  - Net-(U2-XO)
+components:
+  C1:
+    value: 1.0uF
+    symbol: working-eagle-import:1.0UF-16V-10%(0603)
+    footprint: working-import-fps:0603-CAP
+    side: front
+    pad_centroid_mm:
+    - 7.62
+    - 1.397
+    physical_bom: true
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate_id: null
+    part_url: https://oom.lt/electronic_capacitor_0603_1_micro_farad
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_1_micro_farad
+    placements:
+    - page: 1
+      at_mm:
+      - 223.52
+      - 134.62
+      unit: '1'
+      reference: C1
+      value: 1.0uF
+    pins:
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: 5V
+      pcb_nets:
+      - 5V
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    pads:
+    - number: '2'
+      net: GND
+      angle: -180.0
+      size_mm:
+      - 1.1
+      - 1.0
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 6.77
+      - 1.397
+    - number: '1'
+      net: 5V
+      angle: -180.0
+      size_mm:
+      - 1.1
+      - 1.0
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 8.47
+      - 1.397
+  C2:
+    value: 1.0uF
+    symbol: working-eagle-import:1.0UF-16V-10%(0603)
+    footprint: working-import-fps:0603-CAP
+    side: front
+    pad_centroid_mm:
+    - 7.62
+    - 6.731
+    physical_bom: true
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate_id: null
+    part_url: https://oom.lt/electronic_capacitor_0603_1_micro_farad
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_1_micro_farad
+    placements:
+    - page: 1
+      at_mm:
+      - 259.08
+      - 134.62
+      unit: '1'
+      reference: C2
+      value: 1.0uF
+    pins:
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: 3.3V
+      pcb_nets:
+      - 3.3V
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    pads:
+    - number: '2'
+      net: GND
+      angle: -180.0
+      size_mm:
+      - 1.1
+      - 1.0
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 6.77
+      - 6.731
+    - number: '1'
+      net: 3.3V
+      angle: -180.0
+      size_mm:
+      - 1.1
+      - 1.0
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 8.47
+      - 6.731
+  C3:
+    value: 0.1uF
+    symbol: working-eagle-import:0.1UF-25V(+80/-20%)(0603)
+    footprint: working-import-fps:0603-CAP
+    side: front
+    pad_centroid_mm:
+    - 13.335
+    - 2.286
+    physical_bom: true
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate_id: null
+    part_url: https://oom.lt/electronic_capacitor_0603_100_nano_farad
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_100_nano_farad
+    placements:
+    - page: 1
+      at_mm:
+      - 180.34
+      - 119.38
+      unit: '1'
+      reference: C3
+      value: 0.1uF
+    pins:
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: VCC
+      pcb_nets:
+      - VCC
+    pads:
+    - number: '2'
+      net: GND
+      angle: -180.0
+      size_mm:
+      - 1.1
+      - 1.0
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 12.485
+      - 2.286
+    - number: '1'
+      net: VCC
+      angle: -180.0
+      size_mm:
+      - 1.1
+      - 1.0
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 14.185
+      - 2.286
+  C4:
+    value: 10pF
+    symbol: working-eagle-import:10PF-50V-5%(0603)
+    footprint: working-import-fps:0603-CAP
+    side: front
+    pad_centroid_mm:
+    - 7.62
+    - 9.271
+    physical_bom: true
+    oomp_id: electronic_capacitor_0603_10_pico_farad
+    candidate_id: null
+    part_url: https://oom.lt/electronic_capacitor_0603_10_pico_farad
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_10_pico_farad
+    placements:
+    - page: 1
+      at_mm:
+      - 124.46
+      - 127.0
+      unit: '1'
+      reference: C4
+      value: 10pF
+    pins:
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: Net-(U2-XI)
+      pcb_nets:
+      - N$4
+    pads:
+    - number: '1'
+      net: GND
+      angle: 0
+      size_mm:
+      - 1.1
+      - 1.0
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 6.77
+      - 9.271
+    - number: '2'
+      net: N$4
+      angle: 0
+      size_mm:
+      - 1.1
+      - 1.0
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 8.47
+      - 9.271
+  C5:
+    value: 10pF
+    symbol: working-eagle-import:10PF-50V-5%(0603)
+    footprint: working-import-fps:0603-CAP
+    side: front
+    pad_centroid_mm:
+    - 7.62
+    - 14.351
+    physical_bom: true
+    oomp_id: electronic_capacitor_0603_10_pico_farad
+    candidate_id: null
+    part_url: https://oom.lt/electronic_capacitor_0603_10_pico_farad
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_10_pico_farad
+    placements:
+    - page: 1
+      at_mm:
+      - 124.46
+      - 132.08
+      unit: '1'
+      reference: C5
+      value: 10pF
+    pins:
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: Net-(U2-XO)
+      pcb_nets:
+      - N$3
+    pads:
+    - number: '1'
+      net: GND
+      angle: -180.0
+      size_mm:
+      - 1.1
+      - 1.0
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 8.47
+      - 14.351
+    - number: '2'
+      net: N$3
+      angle: -180.0
+      size_mm:
+      - 1.1
+      - 1.0
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 6.77
+      - 14.351
+  C6:
+    value: 10nF
+    symbol: working-eagle-import:10NF/10000PF-50V-10%(0603)
+    footprint: working-import-fps:0603-CAP
+    side: front
+    pad_centroid_mm:
+    - 7.62
+    - 8.001
+    physical_bom: true
+    oomp_id: electronic_capacitor_0603_10_nano_farad
+    candidate_id: null
+    part_url: https://oom.lt/electronic_capacitor_0603_10_nano_farad
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_10_nano_farad
+    placements:
+    - page: 1
+      at_mm:
+      - 142.24
+      - 137.16
+      unit: '1'
+      reference: C6
+      value: 10nF
+    pins:
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: V3
+      pcb_nets:
+      - V3
+    pads:
+    - number: '2'
+      net: GND
+      angle: -180.0
+      size_mm:
+      - 1.1
+      - 1.0
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 6.77
+      - 8.001
+    - number: '1'
+      net: V3
+      angle: -180.0
+      size_mm:
+      - 1.1
+      - 1.0
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 8.47
+      - 8.001
+  D1:
+    value: GREEN
+    symbol: working-eagle-import:LED-GREEN0603
+    footprint: working-import-fps:LED-0603
+    side: front
+    pad_centroid_mm:
+    - 2.54
+    - 9.144
+    physical_bom: true
+    oomp_id: electronic_led_0603_green
+    candidate_id: null
+    part_url: https://oom.lt/electronic_led_0603_green
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_0603_green
+    placements:
+    - page: 1
+      at_mm:
+      - 121.92
+      - 106.68
+      unit: '1'
+      reference: D1
+      value: GREEN
+    pins:
+    - pin: A
+      name: A
+      unit: A
+      net: Net-(D1-PadA)
+      pcb_nets:
+      - N$1
+    - pin: C
+      name: C
+      unit: A
+      net: TXO
+      pcb_nets:
+      - TXO
+    pads:
+    - number: A
+      net: N$1
+      angle: 0
+      size_mm:
+      - 1.0
+      - 1.0
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 2.54
+      - 10.021
+    - number: C
+      net: TXO
+      angle: 0
+      size_mm:
+      - 1.0
+      - 1.0
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 2.54
+      - 8.267
+  D2:
+    value: Yellow
+    symbol: working-eagle-import:LED-YELLOW0603
+    footprint: working-import-fps:LED-0603
+    side: front
+    pad_centroid_mm:
+    - 2.54
+    - 12.192
+    physical_bom: true
+    oomp_id: electronic_led_0603_yellow
+    candidate_id: null
+    part_url: https://oom.lt/electronic_led_0603_yellow
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_0603_yellow
+    placements:
+    - page: 1
+      at_mm:
+      - 83.82
+      - 81.28
+      unit: '1'
+      reference: D2
+      value: Yellow
+    pins:
+    - pin: A
+      name: A
+      unit: A
+      net: Net-(D2-PadA)
+      pcb_nets:
+      - N$2
+    - pin: C
+      name: C
+      unit: A
+      net: Net-(U4A-Y)
+      pcb_nets:
+      - N$5
+    pads:
+    - number: A
+      net: N$2
+      angle: -180.0
+      size_mm:
+      - 1.0
+      - 1.0
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 2.54
+      - 11.315
+    - number: C
+      net: N$5
+      angle: -180.0
+      size_mm:
+      - 1.0
+      - 1.0
+      layers:
+      - F.Cu
+      shape: roundrect
+      xy_mm:
+      - 2.54
+      - 13.069
+  J1:
+    value: microB
+    symbol: working-eagle-import:USB-MICROB{dblquote}
+    footprint: working-import-fps:USB-B-MICRO-SMD_V03
+    side: front
+    pad_centroid_mm:
+    - 19.2519
+    - 8.636
+    physical_bom: true
+    oomp_id: null
+    candidate_id: null
+    part_url: null
+    github_url: null
+    placements:
+    - page: 1
+      at_mm:
+      - 53.34
+      - 121.92
+      unit: '1'
+      reference: J1
+      value: microB
+    pins:
+    - pin: VBUS
+      name: VBUS
+      unit: A
+      net: 5V
+      pcb_nets:
+      - 5V
+    - pin: GND
+      name: GND
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: D+
+      name: D+
+      unit: A
+      net: Net-(U2-UD+)
+      pcb_nets:
+      - N$7
+    - pin: D-
+      name: D-
+      unit: A
+      net: Net-(U2-UD-)
+      pcb_nets:
+      - N$6
+    - pin: SHIELD1
+      name: SHIELD
+      unit: A
+      net: SHLD
+      pcb_nets:
+      - SHLD
+    - pin: SHIELD2
+      name: SHIELD
+      unit: A
+      net: SHLD
+      pcb_nets:
+      - SHLD
+    - pin: SHIELD3
+      name: SHIELD
+      unit: A
+      net: SHLD
+      pcb_nets:
+      - SHLD
+    - pin: ID
+      name: USBID
+      unit: A
+      net: unconnected-(J1-USBID-PadID)
+      pcb_nets: []
+    pads:
+    - number: GND
+      net: GND
+      angle: -270.0
+      size_mm:
+      - 0.4
+      - 1.45
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 18.23
+      - 7.336
+    - number: VBUS
+      net: 5V
+      angle: -270.0
+      size_mm:
+      - 0.4
+      - 1.45
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 18.23
+      - 9.936
+    - number: D-
+      net: N$6
+      angle: -270.0
+      size_mm:
+      - 0.4
+      - 1.45
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 18.23
+      - 9.286
+    - number: D+
+      net: N$7
+      angle: -270.0
+      size_mm:
+      - 0.4
+      - 1.45
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 18.23
+      - 8.636
+    - number: SHIELD1
+      net: SHLD
+      angle: -270.0
+      size_mm:
+      - 1.8
+      - 1.5
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 20.955
+      - 12.321
+    - number: SHIELD2
+      net: SHLD
+      angle: -270.0
+      size_mm:
+      - 1.8
+      - 1.5
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 20.955
+      - 4.951
+    - number: SHIELD3
+      net: SHLD
+      angle: -270.0
+      size_mm:
+      - 2.5
+      - 1.5
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 20.955
+      - 8.636
+    - number: ID
+      net: ''
+      angle: -270.0
+      size_mm:
+      - 0.4
+      - 1.45
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 18.23
+      - 7.986
+  J2:
+    value: ''
+    symbol: working-eagle-import:M06SMD-FEMALE-V2
+    footprint: working-import-fps:1X06-SMD-FEMALE-V2
+    side: back
+    pad_centroid_mm:
+    - 11.553
+    - 8.636
+    physical_bom: true
+    oomp_id: null
+    candidate_id: null
+    part_url: null
+    github_url: null
+    placements:
+    - page: 1
+      at_mm:
+      - 228.6
+      - 71.12
+      unit: '1'
+      reference: J2
+      value: M06SMD-FEMALE-V2
+    pins:
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '5'
+      name: '5'
+      unit: A
+      net: RXI
+      pcb_nets:
+      - RXI
+    - pin: '4'
+      name: '4'
+      unit: A
+      net: TXO
+      pcb_nets:
+      - TXO
+    - pin: '3'
+      name: '3'
+      unit: A
+      net: VCC
+      pcb_nets:
+      - VCC
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: ~{CTS}
+      pcb_nets:
+      - ~{CTS}
+    - pin: '6'
+      name: '6'
+      unit: A
+      net: ~{DTR}
+      pcb_nets:
+      - ~{DTR}
+    pads:
+    - number: '1'
+      net: GND
+      angle: -270.0
+      size_mm:
+      - 1.25
+      - 3.0
+      layers:
+      - B.Cu
+      shape: rect
+      xy_mm:
+      - 11.553
+      - 2.286
+    - number: '2'
+      net: ~{CTS}
+      angle: -270.0
+      size_mm:
+      - 1.25
+      - 3.0
+      layers:
+      - B.Cu
+      shape: rect
+      xy_mm:
+      - 11.553
+      - 4.826
+    - number: '6'
+      net: ~{DTR}
+      angle: -270.0
+      size_mm:
+      - 1.25
+      - 3.0
+      layers:
+      - B.Cu
+      shape: rect
+      xy_mm:
+      - 11.553
+      - 14.986
+    - number: '4'
+      net: TXO
+      angle: -270.0
+      size_mm:
+      - 1.25
+      - 3.0
+      layers:
+      - B.Cu
+      shape: rect
+      xy_mm:
+      - 11.553
+      - 9.906
+    - number: '5'
+      net: RXI
+      angle: -270.0
+      size_mm:
+      - 1.25
+      - 3.0
+      layers:
+      - B.Cu
+      shape: rect
+      xy_mm:
+      - 11.553
+      - 12.446
+    - number: '3'
+      net: VCC
+      angle: -270.0
+      size_mm:
+      - 1.25
+      - 3.0
+      layers:
+      - B.Cu
+      shape: rect
+      xy_mm:
+      - 11.553
+      - 7.366
+  JP1:
+    value: JUMPER-PAD-3-2OF3_NC_BY_PASTE
+    symbol: working-eagle-import:JUMPER-PAD-3-2OF3_NC_BY_PASTE
+    footprint: working:PAD-JUMPER-3-2OF3_NC_BY_PASTE_YES_SILK_FULL_BOX
+    side: B.Cu
+    pad_centroid_mm:
+    - 17.78
+    - 8.636
+    physical_bom: false
+    oomp_id: null
+    candidate_id: null
+    part_url: null
+    github_url: null
+    placements:
+    - page: 1
+      at_mm:
+      - 259.08
+      - 63.5
+      unit: '1'
+      reference: JP1
+      value: JUMPER-PAD-3-2OF3_NC_BY_PASTE
+    pins:
+    - pin: '3'
+      name: '3'
+      unit: A
+      net: 3.3V
+      pcb_nets:
+      - 3.3V
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: 5V
+      pcb_nets:
+      - 5V
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: VCC
+      pcb_nets:
+      - VCC
+    pads:
+    - number: '3'
+      net: 3.3V
+      angle: -270.0
+      size_mm:
+      - 0.635
+      - 1.27
+      layers:
+      - B.Cu
+      shape: rect
+      xy_mm:
+      - 17.78
+      - 9.4488
+    - number: '2'
+      net: VCC
+      angle: -270.0
+      size_mm:
+      - 0.635
+      - 1.27
+      layers:
+      - B.Cu
+      shape: rect
+      xy_mm:
+      - 17.78
+      - 8.636
+    - number: '1'
+      net: 5V
+      angle: -270.0
+      size_mm:
+      - 0.635
+      - 1.27
+      layers:
+      - B.Cu
+      shape: rect
+      xy_mm:
+      - 17.78
+      - 7.8232
+  R2:
+    value: 1K
+    symbol: working-eagle-import:1KOHM-1/10W-1%(0603)
+    footprint: working-import-fps:0603-RES
+    side: front
+    pad_centroid_mm:
+    - 3.81
+    - 12.192
+    physical_bom: true
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate_id: null
+    part_url: https://oom.lt/electronic_resistor_0603_1000_ohm
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_1000_ohm
+    placements:
+    - page: 1
+      at_mm:
+      - 83.82
+      - 71.12
+      unit: '1'
+      reference: R2
+      value: 1K
+    pins:
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: Net-(D2-PadA)
+      pcb_nets:
+      - N$2
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: VCC
+      pcb_nets:
+      - VCC
+    pads:
+    - number: '1'
+      net: N$2
+      angle: -270.0
+      size_mm:
+      - 1.1
+      - 1.0
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 3.81
+      - 11.342
+    - number: '2'
+      net: VCC
+      angle: -270.0
+      size_mm:
+      - 1.1
+      - 1.0
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 3.81
+      - 13.042
+  R3:
+    value: '330'
+    symbol: working-eagle-import:330OHM1/10W1%(0603)
+    footprint: working-import-fps:0603-RES
+    side: front
+    pad_centroid_mm:
+    - 3.81
+    - 9.144
+    physical_bom: true
+    oomp_id: electronic_resistor_0603_330_ohm
+    candidate_id: null
+    part_url: https://oom.lt/electronic_resistor_0603_330_ohm
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_330_ohm
+    placements:
+    - page: 1
+      at_mm:
+      - 121.92
+      - 96.52
+      unit: '1'
+      reference: R3
+      value: '330'
+    pins:
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: Net-(D1-PadA)
+      pcb_nets:
+      - N$1
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: VCC
+      pcb_nets:
+      - VCC
+    pads:
+    - number: '1'
+      net: N$1
+      angle: -90.0
+      size_mm:
+      - 1.1
+      - 1.0
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 3.81
+      - 9.994
+    - number: '2'
+      net: VCC
+      angle: -90.0
+      size_mm:
+      - 1.1
+      - 1.0
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 3.81
+      - 8.294
+  U1:
+    value: AP2112-3.3V
+    symbol: working-eagle-import:V_REG_AP2112K-3.3V
+    footprint: working-import-fps:SOT23-5
+    side: front
+    pad_centroid_mm:
+    - 7.62
+    - 3.804
+    physical_bom: true
+    oomp_id: electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3
+    candidate_id: null
+    part_url: https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3
+    placements:
+    - page: 1
+      at_mm:
+      - 246.38
+      - 132.08
+      unit: '1'
+      reference: U1
+      value: AP2112-3.3V
+    pins:
+    - pin: '5'
+      name: OUT
+      unit: A
+      net: 3.3V
+      pcb_nets:
+      - 3.3V
+    - pin: '1'
+      name: IN
+      unit: A
+      net: 5V
+      pcb_nets:
+      - 5V
+    - pin: '3'
+      name: EN
+      unit: A
+      net: 5V
+      pcb_nets:
+      - 5V
+    - pin: '2'
+      name: GND
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '4'
+      name: NC
+      unit: A
+      net: unconnected-(U1-NC-Pad4)
+      pcb_nets: []
+    pads:
+    - number: '2'
+      net: GND
+      angle: -180.0
+      size_mm:
+      - 0.55
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 7.62
+      - 2.7639
+    - number: '5'
+      net: 3.3V
+      angle: -180.0
+      size_mm:
+      - 0.55
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 8.57
+      - 5.3641
+    - number: '1'
+      net: 5V
+      angle: -180.0
+      size_mm:
+      - 0.55
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 8.57
+      - 2.7639
+    - number: '3'
+      net: 5V
+      angle: -180.0
+      size_mm:
+      - 0.55
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 6.67
+      - 2.7639
+    - number: '4'
+      net: ''
+      angle: -180.0
+      size_mm:
+      - 0.55
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 6.67
+      - 5.3641
+  U2:
+    value: CH340G
+    symbol: working-eagle-import:CH340GSMD
+    footprint: working-import-fps:SO016
+    side: front
+    pad_centroid_mm:
+    - 13.335
+    - 8.636
+    physical_bom: true
+    oomp_id: null
+    candidate_id: null
+    part_url: null
+    github_url: null
+    placements:
+    - page: 1
+      at_mm:
+      - 157.48
+      - 119.38
+      unit: '1'
+      reference: U2
+      value: CH340G
+    pins:
+    - pin: '1'
+      name: GND
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '5'
+      name: UD+
+      unit: A
+      net: Net-(U2-UD+)
+      pcb_nets:
+      - N$7
+    - pin: '6'
+      name: UD-
+      unit: A
+      net: Net-(U2-UD-)
+      pcb_nets:
+      - N$6
+    - pin: '7'
+      name: XI
+      unit: A
+      net: Net-(U2-XI)
+      pcb_nets:
+      - N$4
+    - pin: '8'
+      name: XO
+      unit: A
+      net: Net-(U2-XO)
+      pcb_nets:
+      - N$3
+    - pin: '3'
+      name: RXD
+      unit: A
+      net: RXI
+      pcb_nets:
+      - RXI
+    - pin: '2'
+      name: TXD
+      unit: A
+      net: TXO
+      pcb_nets:
+      - TXO
+    - pin: '4'
+      name: V3
+      unit: A
+      net: V3
+      pcb_nets:
+      - V3
+    - pin: '16'
+      name: VCC
+      unit: A
+      net: VCC
+      pcb_nets:
+      - VCC
+    - pin: '15'
+      name: R232
+      unit: A
+      net: unconnected-(U2-R232-Pad15)
+      pcb_nets: []
+    - pin: '12'
+      name: ~{DCD}
+      unit: A
+      net: unconnected-(U2-~{DCD}-Pad12)
+      pcb_nets: []
+    - pin: '10'
+      name: ~{DSR}
+      unit: A
+      net: unconnected-(U2-~{DSR}-Pad10)
+      pcb_nets: []
+    - pin: '11'
+      name: ~{RI}
+      unit: A
+      net: unconnected-(U2-~{RI}-Pad11)
+      pcb_nets: []
+    - pin: '14'
+      name: ~{RTS}
+      unit: A
+      net: unconnected-(U2-~{RTS}-Pad14)
+      pcb_nets: []
+    - pin: '9'
+      name: ~{CTS}
+      unit: A
+      net: ~{CTS}
+      pcb_nets:
+      - ~{CTS}
+    - pin: '13'
+      name: ~{DTR}
+      unit: A
+      net: ~{DTR}
+      pcb_nets:
+      - ~{DTR}
+    pads:
+    - number: '1'
+      net: GND
+      angle: -270.0
+      size_mm:
+      - 0.6
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 10.535
+      - 4.191
+    - number: '9'
+      net: ~{CTS}
+      angle: -270.0
+      size_mm:
+      - 0.6
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 16.135
+      - 13.081
+    - number: '13'
+      net: ~{DTR}
+      angle: -270.0
+      size_mm:
+      - 0.6
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 16.135
+      - 8.001
+    - number: '2'
+      net: TXO
+      angle: -270.0
+      size_mm:
+      - 0.6
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 10.535
+      - 5.461
+    - number: '3'
+      net: RXI
+      angle: -270.0
+      size_mm:
+      - 0.6
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 10.535
+      - 6.731
+    - number: '16'
+      net: VCC
+      angle: -270.0
+      size_mm:
+      - 0.6
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 16.135
+      - 4.191
+    - number: '8'
+      net: N$3
+      angle: -270.0
+      size_mm:
+      - 0.6
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 10.535
+      - 13.081
+    - number: '7'
+      net: N$4
+      angle: -270.0
+      size_mm:
+      - 0.6
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 10.535
+      - 11.811
+    - number: '6'
+      net: N$6
+      angle: -270.0
+      size_mm:
+      - 0.6
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 10.535
+      - 10.541
+    - number: '5'
+      net: N$7
+      angle: -270.0
+      size_mm:
+      - 0.6
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 10.535
+      - 9.271
+    - number: '4'
+      net: V3
+      angle: -270.0
+      size_mm:
+      - 0.6
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 10.535
+      - 8.001
+    - number: '10'
+      net: ''
+      angle: -270.0
+      size_mm:
+      - 0.6
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 16.135
+      - 11.811
+    - number: '11'
+      net: ''
+      angle: -270.0
+      size_mm:
+      - 0.6
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 16.135
+      - 10.541
+    - number: '12'
+      net: ''
+      angle: -270.0
+      size_mm:
+      - 0.6
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 16.135
+      - 9.271
+    - number: '14'
+      net: ''
+      angle: -270.0
+      size_mm:
+      - 0.6
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 16.135
+      - 6.731
+    - number: '15'
+      net: ''
+      angle: -270.0
+      size_mm:
+      - 0.6
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 16.135
+      - 5.461
+  U4:
+    value: 74LVC1G08SE
+    symbol: working-eagle-import:7408
+    footprint: working-import-fps:SOT353
+    side: front
+    pad_centroid_mm:
+    - 4.508
+    - 14.986
+    physical_bom: true
+    oomp_id: null
+    candidate_id: null
+    part_url: null
+    github_url: null
+    placements:
+    - page: 1
+      at_mm:
+      - 96.52
+      - 78.74
+      unit: '2'
+      reference: U4
+      value: 74LVC1G08SE
+    - page: 1
+      at_mm:
+      - 73.66
+      - 88.9
+      unit: '1'
+      reference: U4
+      value: 74LVC1G08SE
+    pins:
+    - pin: '3'
+      name: P$V-
+      unit: B
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '4'
+      name: Y
+      unit: A
+      net: Net-(U4A-Y)
+      pcb_nets:
+      - N$5
+    - pin: '1'
+      name: A
+      unit: A
+      net: RXI
+      pcb_nets:
+      - RXI
+    - pin: '2'
+      name: B
+      unit: A
+      net: RXI
+      pcb_nets:
+      - RXI
+    - pin: '5'
+      name: P$V+
+      unit: B
+      net: VCC
+      pcb_nets:
+      - VCC
+    pads:
+    - number: '3'
+      net: GND
+      angle: -90.0
+      size_mm:
+      - 0.42
+      - 0.7
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 5.268
+      - 14.336
+    - number: '1'
+      net: RXI
+      angle: -90.0
+      size_mm:
+      - 0.42
+      - 0.7
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 5.268
+      - 15.636
+    - number: '2'
+      net: RXI
+      angle: -90.0
+      size_mm:
+      - 0.42
+      - 0.7
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 5.268
+      - 14.986
+    - number: '5'
+      net: VCC
+      angle: -90.0
+      size_mm:
+      - 0.42
+      - 0.7
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 3.368
+      - 15.636
+    - number: '4'
+      net: N$5
+      angle: -90.0
+      size_mm:
+      - 0.42
+      - 0.7
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 3.368
+      - 14.336
+  Y2:
+    value: 12MHz
+    symbol: working-eagle-import:CRYSTAL-GROUNDED3.2X2.5
+    footprint: working-import-fps:CRYSTAL-SMD-3.2X2.5
+    side: front
+    pad_centroid_mm:
+    - 7.62
+    - 11.811
+    physical_bom: true
+    oomp_id: null
+    candidate_id: null
+    part_url: null
+    github_url: null
+    placements:
+    - page: 1
+      at_mm:
+      - 129.54
+      - 129.54
+      unit: '1'
+      reference: Y2
+      value: 12MHz
+    pins:
+    - pin: '2'
+      name: GND
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '4'
+      name: GND
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: Net-(U2-XI)
+      pcb_nets:
+      - N$4
+    - pin: '3'
+      name: '2'
+      unit: A
+      net: Net-(U2-XO)
+      pcb_nets:
+      - N$3
+    pads:
+    - number: '2'
+      net: GND
+      angle: -180.0
+      size_mm:
+      - 1.2
+      - 1.1
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 6.445
+      - 10.936
+    - number: '4'
+      net: GND
+      angle: 0
+      size_mm:
+      - 1.2
+      - 1.1
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 8.795
+      - 12.686
+    - number: '3'
+      net: N$3
+      angle: -180.0
+      size_mm:
+      - 1.2
+      - 1.1
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 6.445
+      - 12.686
+    - number: '1'
+      net: N$4
+      angle: 0
+      size_mm:
+      - 1.2
+      - 1.1
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 8.795
+      - 10.936
+non_electrical_symbols:
+  FRAME1: FRAME-LETTER
+  JP3: FIDUCIAL1X2
+  JP4: FIDUCIAL1X2
+  JP5: FIDUCIAL1X2
+  JP6: FIDUCIAL1X2
+  LOGO1: OSHW-LOGOS
+  LOGO2: SFE_LOGO_FLAME.1_INCH
+  LOGO3: SFE_LOGO_NAME.1_INCH
+source_label: spar_14050

@@ -1,0 +1,136 @@
+connector_overrides:
+  JP1:
+    include: true
+    pins:
+      '1':
+        description: Ground return
+        name: GND
+      '2':
+        description: Card detect at JP2 pad CD2
+        name: CD
+      '3':
+        description: Card data out via U1 channel 4
+        name: MISO
+      '4':
+        description: SPI clock via U1 channel 3
+        name: SCK
+      '5':
+        description: Card data in via U1 channel 2
+        name: MOSI
+      '6':
+        description: Card select via U1 channel 1
+        name: '!CS'
+      '7':
+        description: Host supply to U1 and U2
+        name: VDD_IO
+  JP2:
+    include: true
+    pins:
+      CD1:
+        description: Switch to VDD_IO via R3
+        name: CD1
+      CD2:
+        description: Detect switch to JP1 pad 2
+        name: CD
+      CS:
+        description: Select from U1 pad 2
+        name: '!CS'
+      DI:
+        description: Data into card via U1 pad 3
+        name: MOSI
+      DO:
+        description: Card output to U1 pad 5
+        name: MISO
+      GND:
+        description: Card ground
+        name: GND
+      GND1:
+        description: Shield return
+        name: GND
+      GND3:
+        description: Shield return
+        name: GND
+      RSV1:
+        description: Reserved card contact
+        name: RSV1
+      RSV2:
+        description: Reserved card contact
+        name: RSV2
+      SCLK:
+        description: Clock from U1 pad 4
+        name: SCK
+      VCC:
+        description: Regulated card supply
+        name: 3V3
+  TP1:
+    include: true
+    pins:
+      P$1:
+        description: Probe the output of regulator U2
+        name: 3V3
+distributors: []
+generation_command: python action_generate.py --filter oomp_project_github_sparkfun_shifting_micro_sd_shifting_micro_sd_current
+id: oomp_project_github_sparkfun_shifting_micro_sd_shifting_micro_sd_current
+link_github: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_shifting_micro_sd_shifting_micro_sd_current
+link_main: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_shifting_micro_sd_shifting_micro_sd_current
+link_redirect: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_shifting_micro_sd_shifting_micro_sd_current
+manufacturers: []
+name: oomp_project_github_sparkfun_shifting_micro_sd_shifting_micro_sd_current
+name_proper: Project sparkfun/Shifting_microSD Shifting micro SD current
+name_readable: Project sparkfun/Shifting_microSD Shifting micro SD current
+name_short: Project sparkfun/Shifting_microSD Shifting micro SD current
+name_space: oomp project github sparkfun shifting micro sd shifting micro sd current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: shifting_micro_sd
+project_board_features:
+- common_net: true
+  footprint: working-import-fps:PAD.03X.03
+  reason: Single exposed 0.762 mm copper probe pad on 3V3, without paste.
+  references:
+  - TP1
+project_board_name: Shifting micro SD
+project_board_url: https://github.com/sparkfun/Shifting_microSD/blob/master/Hardware/Shifting_microSD.brd
+project_file_basename: Shifting_microSD
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: Hardware
+project_file_path: Hardware/Shifting_microSD
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/Shifting_microSD.git
+project_github_repository: Shifting_microSD
+project_github_url: https://github.com/sparkfun/Shifting_microSD
+project_github_user: sparkfun
+project_match_blocked: {}
+project_match_overrides: {}
+project_review_notes:
+- The TXB0104 at U1 translates four SPI signals. JP1 pad 4 uses N$3 to U1 B3 and SCK_3V3
+  from A3. Pad 6 uses N$1 to B1 and !CS_3V3 from A1. DI and DO are named from the
+  card perspective.
+- JP1 pad 2 goes to the card switch CD2. CD1 goes through 100 kOhm R3 to VDD_IO. TP1
+  is an exposed 0.762 mm copper probe pad on the regulated 3V3 rail.
+project_source_format: eagle
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: shifting_micro_sd
+taxonomy_6: shifting_micro_sd
+taxonomy_7: current

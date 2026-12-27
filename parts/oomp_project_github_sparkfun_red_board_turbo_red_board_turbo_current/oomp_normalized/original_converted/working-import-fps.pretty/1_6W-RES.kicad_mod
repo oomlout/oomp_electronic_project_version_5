@@ -1,0 +1,117 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "1_6W-RES"
+		(layer "F.Cu")
+		(descr "1/6W Thru-hole Resistor - *UNPROVEN*")
+		(property "Reference" "REF**"
+			(at -1.2662 -0.9552 0)
+			(layer "F.SilkS")
+			(uuid "b3f36584-0907-45b6-a00e-962d7c9475ec")
+			(effects
+				(font
+					(size 0.560832 0.560832)
+					(thickness 0.048768)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1_6W-RES"
+			(at -1.423 0.4286 0)
+			(layer "F.SilkS")
+			(uuid "c51f1a7b-60d7-4ed7-a164-256a0a767a78")
+			(effects
+				(font
+					(size 0.69088 0.69088)
+					(thickness 0.12192)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2b354d25-fec4-4811-bf20-f0a8ed341c2e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "35aa5ba6-cb97-4e60-888e-c7e1c795c488")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.55 -0.85)
+			(end -1.55 0.85)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "280cb7a5-ebd4-4013-ae75-a93b70d91eb8")
+		)
+		(fp_line
+			(start -1.55 0.85)
+			(end 1.55 0.85)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b46e5457-b28f-405f-9cbf-7d1e9548100e")
+		)
+		(fp_line
+			(start 1.55 -0.85)
+			(end -1.55 -0.85)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "cf36649a-0257-4444-99ed-cbeebb323a91")
+		)
+		(fp_line
+			(start 1.55 0.85)
+			(end 1.55 -0.85)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "662b4462-4647-4d57-82aa-85f00647fc78")
+		)
+		(pad "1" thru_hole circle
+			(at -2.5 0)
+			(size 1.143 1.143)
+			(drill 0.762)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "17680512-af77-40a9-ba5d-3c4f5ae095a4")
+		)
+		(pad "2" thru_hole circle
+			(at 2.5 0)
+			(size 1.143 1.143)
+			(drill 0.762)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "54e3563f-f066-4240-b362-762d54cd3953")
+		)
+		(embedded_fonts no)
+	)
+)

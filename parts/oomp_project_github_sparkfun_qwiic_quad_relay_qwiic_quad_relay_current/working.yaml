@@ -1,0 +1,189 @@
+connector_overrides:
+  J1:
+    include: true
+    pins:
+      '1':
+        description: I2C and SPI clock on U4 pad 9
+        name: SCL
+      '2':
+        description: I2C data and MOSI on U4 pad 7
+        name: SDA
+      '3':
+        description: 3.3 V logic rail
+        name: 3V3
+      '4':
+        description: Ground return
+        name: GND
+  J2:
+    include: true
+    pins:
+      '1':
+        description: Ground return
+        name: GND
+      '2':
+        description: 3.3 V logic rail
+        name: 3V3
+      '3':
+        description: I2C data and MOSI on U4 pad 7
+        name: SDA
+      '4':
+        description: I2C and SPI clock on U4 pad 9
+        name: SCL
+  J3:
+    include: true
+    pins:
+      '1':
+        description: Ground return
+        name: GND
+      '2':
+        description: 3.3 V logic rail
+        name: 3V3
+      '3':
+        description: I2C data and MOSI on U4 pad 7
+        name: SDA
+      '4':
+        description: I2C and SPI clock on U4 pad 9
+        name: SCL
+  J4:
+    include: true
+    pins:
+      GND:
+        description: Ground return
+        name: GND
+      GNDBREAK:
+        description: Jack switch pad tied to ground
+        name: GND
+      PWR:
+        description: Power input to VIN rail
+        name: VIN
+  J5:
+    include: true
+    pins:
+      '1':
+        description: Connected to COM1 with K1 on
+        name: NO1
+      '2':
+        description: Common contact of relay K1
+        name: COM1
+      '3':
+        description: Connected to COM1 with K1 off
+        name: NC1
+  J6:
+    include: true
+    pins:
+      '1':
+        description: Connected to COM2 with K2 on
+        name: NO2
+      '2':
+        description: Common contact of relay K2
+        name: COM2
+      '3':
+        description: Connected to COM2 with K2 off
+        name: NC2
+  J7:
+    include: true
+    pins:
+      '1':
+        description: Connected to COM3 with K3 on
+        name: NO3
+      '2':
+        description: Common contact of relay K3
+        name: COM3
+      '3':
+        description: Connected to COM3 with K3 off
+        name: NC3
+  J8:
+    include: true
+    pins:
+      '1':
+        description: Connected to COM4 with K4 on
+        name: NO4
+      '2':
+        description: Common contact of relay K4
+        name: COM4
+      '3':
+        description: Connected to COM4 with K4 off
+        name: NC4
+  J9:
+    include: true
+    pins:
+      '1':
+        description: Program data out from U4 pad 8
+        name: MISO
+      '2':
+        description: 3.3 V logic rail
+        name: 3V3
+      '3':
+        description: Programming clock shared with SCL
+        name: SCK
+      '4':
+        description: Program data in shared with SDA
+        name: MOSI
+      '5':
+        description: Active-low reset on U4 pad 4
+        name: '!RESET'
+      '6':
+        description: Ground return
+        name: GND
+distributors: []
+generation_command: python action_generate.py --filter oomp_project_github_sparkfun_qwiic_quad_relay_qwiic_quad_relay_current
+id: oomp_project_github_sparkfun_qwiic_quad_relay_qwiic_quad_relay_current
+link_github: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_qwiic_quad_relay_qwiic_quad_relay_current
+link_main: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_qwiic_quad_relay_qwiic_quad_relay_current
+link_redirect: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_qwiic_quad_relay_qwiic_quad_relay_current
+manufacturers: []
+name: oomp_project_github_sparkfun_qwiic_quad_relay_qwiic_quad_relay_current
+name_proper: Project sparkfun/Qwiic_Quad_Relay Qwiic Quad Relay current
+name_readable: Project sparkfun/Qwiic_Quad_Relay Qwiic Quad Relay current
+name_short: Project sparkfun/Qwiic_Quad_Relay Qwiic Quad Relay current
+name_space: oomp project github sparkfun qwiic quad relay qwiic quad relay current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: qwiic_quad_relay
+project_board_name: Qwiic Quad Relay
+project_board_url: https://github.com/sparkfun/Qwiic_Quad_Relay/blob/master/Hardware/Qwiic_Quad_Relay.brd
+project_file_basename: Qwiic_Quad_Relay
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: Hardware
+project_file_path: Hardware/Qwiic_Quad_Relay
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/Qwiic_Quad_Relay.git
+project_github_repository: Qwiic_Quad_Relay
+project_github_url: https://github.com/sparkfun/Qwiic_Quad_Relay
+project_github_user: sparkfun
+project_match_blocked: {}
+project_match_overrides: {}
+project_review_notes:
+- J5 through J8 switch K1 through K4 respectively. On each terminal block, pad 1 goes
+  to relay pad 3 (normally open), pad 2 to relay pad 4 (common) and pad 3 to relay
+  pad 2 (normally closed). Both board legends agree. The common contact switches from
+  NC to NO when the coil energizes.
+- U4 pads 10–13 carry RELAY_CTRL1 through RELAY_CTRL4. J1 uses the opposite order
+  to J2 and J3. J9 is a six-pad AVR programming pattern with 0.508 mm drills. The
+  SCK and MOSI contacts share the I2C clock and data lines.
+project_source_format: eagle
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: qwiic_quad_relay
+taxonomy_6: qwiic_quad_relay
+taxonomy_7: current
