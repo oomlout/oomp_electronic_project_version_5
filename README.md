@@ -2,11 +2,19 @@
 
 Explore open hardware one board at a time. Follow a trace, find a component in the bill of materials, or download the original design alongside its KiCad conversion.
 
+For local model training, see [KiCad fundamentals and starter workflows](dataset_generator/fundamentals/README.md) and [KiCad with OOMP](boards/kicad_with_oomp/README.md).
+
 **[Browse all projects](navigation/oomp/project/github/README.md)** · **[Open a board explorer][explorer]** · **[Try an interactive BOM][bom]** · **[Find boards by component][usage]**
 
 [![Eight PCB assemblies rendered together in Blender, with a round Circuit Playground Express on the left, Bus Pirate 5 in the centre and Metro RP2350 on the right](docs/project-gallery.png)](docs/project-gallery.png)
 
 *Eight boards at the same scale, rendered together in Blender. The colours are illustrative. Components appear where a matching 3D model could be placed.*
+
+## Inspect a design
+
+The [local board inspector and MCP server](mcp_server/README.md) let you search by purpose, complexity, part, schematic symbol or signal. Open a [schematic](mcp_server/README.md#inspect-a-schematic), zoom in on an IC and follow its pins to the copper layers. Check [schematic coverage](report/mcp_schematics.md) and [PCB coverage](report/mcp_assets.md).
+
+For local training, [build the KiCad dataset](dataset_generator/README.md) from saved schematics and board geometry with [action_generate_dataset.bat](action_generate_dataset.bat).
 
 ## Pick a board
 
@@ -24,24 +32,28 @@ Also in the render · [Metro RP2350][metro] · [CharliePlex LED grid][grid] · [
 ## Collection progress
 
 <!-- project-status:start -->
-**14 December 2026** · 967 board records, including revisions. 906 have a source PCB (756 Eagle and 150 KiCad). 61 still need source files.
+**26 December 2026** · 1,883 board records, including revisions. 1,883 have a source PCB (1,677 Eagle and 206 KiCad). 0 still need source files.
 
 | Available in this checkout | Boards |
 | --- | ---: |
-| Converted or native KiCad PCB | 905 |
-| Component match and exception reports | 904 |
-| Board README | 525 |
-| Board explorer and interactive BOM | 521 |
-| OOMP KiCad PCB | 521 |
-| Gerber archive, assembly BOM and placement file | 521 |
-| Blender studio render | 516 |
+| Converted or native KiCad PCB | 1,883 |
+| Component match and exception reports | 1,883 |
+| Board README | 1,883 |
+| Printable board reference | 1,883 |
+| Dimensioned outline and connector guide | 1,879 |
+| Board explorer and interactive BOM | 523 |
+| OOMP KiCad PCB | 523 |
+| Gerber archive, assembly BOM and placement file | 523 |
+| Blender studio render | 907 |
 
-Across the saved reports, OOMP matched **18,028 of 24,965 eligible references (72.2%)**. **6,937** remain unmatched. Each occurrence counts separately, even when several boards use the same part.
+Across the saved reports, OOMP matched **34,433 of 48,458 eligible references (71.1%)**. **14,025** remain unmatched. Each occurrence counts separately, even when several boards use the same part.
 <!-- project-status:end -->
 
 A board can appear in several rows. Conversion and matching run ahead of the drawings, interactive pages and renders. Each board README shows the available outputs and explains which references still need a match.
 
 ## Inside a project
+
+Each [board definition](config/part_details/README.md) keeps its original design, source details and CAD measurements together. Open the ADXL345 [one-page reference][reference], [dimensioned drawing][dimensions] or [pin guide][pinout]. Connector descriptions are AI-assisted and need checking against the schematic.
 
 Open a folder under [`parts/`](parts/) to find its README and `oomp_normalized/` directory. The links below use the ADXL345 as a worked example.
 
@@ -51,12 +63,14 @@ Open a folder under [`parts/`](parts/) to find its README and `oomp_normalized/`
 | [`original_converted/`][converted] | A KiCad copy of the design before OOMP matching. |
 | [`oomp/`][oomp] | Matching evidence, the OOMP KiCad design, local libraries, validation and [fabrication files][production]. |
 | [`presentation/`][media] | Placement drawings, render, schematic, web viewers, part counts and [unmatched references][exceptions]. |
+| [`mcp_assets/`][inspection] | [Schematic sheets][circuit], logical netlist, measured routes and aligned [front][front-cu] and [back copper][back-cu]. |
 
 **Before ordering boards**, review the [design-rule report][drc], part substitutions and [missing LCSC codes][lcsc]. A generated fabrication package can still contain unresolved issues.
 
 ## Build or contribute
 
 - [Set up a checkout](BUILDING.md#set-up-a-local-checkout) and run `python action_doctor.py` to check your tools.
+- Run `make.bat <id>` for [one local build](BUILDING.md#local-board-builds). See the [AI guide](README_AI.md) and [asset report](report/board_assets.md).
 - [Build a selected board](BUILDING.md#build-a-selected-project) or [match components without rendering](BUILDING.md#extract-and-match-without-rendering). The Windows launchers default to the full queue. Several actions commit and push after 100 distinct completed boards.
 - [Add a project](ADDING_PROJECTS.md), [edit board definitions](config/README.md) or [link a verified holder](config/README.md#board-holders).
 - [Refresh these counts and the Blender gallery](BUILDING.md#refresh-the-repository-overview) after generating new outputs.
@@ -67,6 +81,9 @@ Open a folder under [`parts/`](parts/) to find its README and `oomp_normalized/`
 [circuit]: parts/oomp_project_github_adafruit_adafruit_circuit_playground_express_pcb_adafruit_circuit_playground_express_current/README.md
 [feather]: parts/oomp_project_github_adafruit_adafruit_feather_rp2040_pcb_adafruit_feather_rp2040_current/README.md
 [motion]: parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/README.md
+[reference]: parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/presentation/board_reference.pdf
+[dimensions]: parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/presentation/images/dimensions_a4.pdf
+[pinout]: parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/presentation/images/pinout.pdf
 [metro]: parts/oomp_project_github_adafruit_adafruit_metro_rp2350_pcb_adafruit_metro_rp2350_current/README.md
 [grid]: parts/oomp_project_github_adafruit_adafruit_is31_fl3731_charlie_plex_led_breakout_pcb_adafruit_is31_fl3731_charlie_plex_grid_current/README.md
 [pwm]: parts/oomp_project_github_adafruit_adafruit_16_channel_pwm_servo_driver_pcb_adafruit_pca9685_current/README.md
@@ -85,6 +102,20 @@ Open a folder under [`parts/`](parts/) to find its README and `oomp_normalized/`
 [oomp]: parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/oomp/
 [production]: parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/oomp/production/
 [media]: parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/presentation/
+[inspection]: parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/mcp_assets/
+[circuit]: parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/mcp_assets/schematic/sheets.pdf
+[front-cu]: parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/mcp_assets/layers/F.Cu.png
+[back-cu]: parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/mcp_assets/layers/B.Cu.png
 [exceptions]: parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/presentation/unmatched_parts.json
 [drc]: parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/oomp/production/data/drc.json
 [lcsc]: parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/oomp/production/bom_missing_lcsc.csv
+
+## Circuit catalogue
+
+[Browse board patterns](navigation/board_pattern/CATALOGUE.md) · [Compare circuit blocks](navigation/functional_block/CATALOGUE.md) · [Check review status](report/functional_blocks/harvest/catalogue/dashboard.md)
+
+Open a board’s local functional diagram to highlight the parts behind each block. The catalogue includes provisional examples. Review status covers CAD evidence only.
+
+[Find headers by function](navigation/functional_block/connector/header/BY_FUNCTION.md) to see what each header exposes and which pins it connects.
+
+[Catalogue results](report/functional_blocks/harvest/catalogue/reviews/M.md) · [Open board questions](report/functional_blocks/harvest/catalogue/reconciliation/decisions.md) · [Compare manufacturers](report/functional_blocks/harvest/catalogue/reconciliation/vendor_comparisons.csv)

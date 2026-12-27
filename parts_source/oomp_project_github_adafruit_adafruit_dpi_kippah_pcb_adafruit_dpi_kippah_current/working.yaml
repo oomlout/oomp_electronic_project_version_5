@@ -1,0 +1,176 @@
+connector_overrides:
+  RPI1:
+    include: true
+    pins:
+      '1':
+        description: 3.3 V supply
+        name: 3.3V
+      '10':
+        description: Host RXD, net G7 to R9.4
+        name: G7
+      '11':
+        description: Host GPIO17, net R3 to R6.6
+        name: R3
+      '12':
+        description: Host GPIO18, net R4 to R6.7
+        name: R4
+      '13':
+        description: GPIO27 to TP1.TP
+        name: GPIO27
+      '14':
+        description: Ground return
+        name: GND
+      '15':
+        description: GPIO22 to TP2.TP
+        name: GPIO22
+      '16':
+        description: GPIO23 to TP3.TP
+        name: GPIO23
+      '17':
+        description: 3.3 V supply
+        name: 3.3V
+      '18':
+        description: GPIO24 to TP4.TP
+        name: GPIO24
+      '19':
+        description: Host MOSI, net G2 to R8.3
+        name: G2
+      '2':
+        description: 5 V supply
+        name: 5.0V
+      '20':
+        description: Ground return
+        name: GND
+      '21':
+        description: Host MISO, net B7 to R11.2
+        name: B7
+      '22':
+        description: GPIO25 to TP12.TP
+        name: GPIO25
+      '23':
+        description: Host SCLK, net G3 to R8.4
+        name: G3
+      '24':
+        description: Host CE0, net B6 to R11.1
+        name: B6
+      '25':
+        description: Ground return
+        name: GND
+      '26':
+        description: Host CE1, net B5 to R10.4
+        name: B5
+      '27':
+        description: Host EEDATA, net CLK to R12.1
+        name: CLK
+      '28':
+        description: Host EECLK, net DE to R12.4
+        name: DE
+      '29':
+        description: Host GPIO5, net B3 to R10.2
+        name: B3
+      '3':
+        description: Host SDA, net VSYNC to R12.3
+        name: VSYNC
+      '30':
+        description: Ground return
+        name: GND
+      '31':
+        description: Host GPIO6, net B4 to R10.3
+        name: B4
+      '32':
+        description: Host GPIO12, net G4 to R9.1
+        name: G4
+      '33':
+        description: Host GPIO13, net G5 to R9.2
+        name: G5
+      '34':
+        description: Ground return
+        name: GND
+      '35':
+        description: Host GPIO19, net R5 to R6.8
+        name: R5
+      '36':
+        description: Host GPIO16, net R2 to R6.5
+        name: R2
+      '37':
+        description: GPIO26 to TP13.TP
+        name: GPIO26
+      '38':
+        description: Host GPIO20, net R6 to R8.1
+        name: R6
+      '39':
+        description: Ground return
+        name: GND
+      '4':
+        description: 5 V supply
+        name: 5.0V
+      '40':
+        description: Host GPIO21, net R7 to R8.2
+        name: R7
+      '5':
+        description: Host SCL, net HSYNC to R12.2
+        name: HSYNC
+      '6':
+        description: Ground return
+        name: GND
+      '7':
+        description: Host GPIO4, net B2 to R10.1
+        name: B2
+      '8':
+        description: Host TXD, net G6 to R9.3
+        name: G6
+      '9':
+        description: Ground return
+        name: GND
+distributors: []
+manufacturers: []
+name_proper: Project adafruit/Adafruit-DPI-Kippah-PCB Adafruit DPI Kippah current
+name_readable: Project adafruit/Adafruit-DPI-Kippah-PCB Adafruit DPI Kippah current
+name_short: Project adafruit/Adafruit-DPI-Kippah-PCB Adafruit DPI Kippah current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: adafruit_dpi_kippah
+project_board_name: Adafruit DPI Kippah
+project_board_url: https://github.com/adafruit/Adafruit-DPI-Kippah-PCB/blob/master/Adafruit%20DPI%20Kippah.brd
+project_file_basename: Adafruit DPI Kippah
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: ''
+project_file_path: Adafruit DPI Kippah
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/adafruit/Adafruit-DPI-Kippah-PCB.git
+project_github_repository: Adafruit-DPI-Kippah-PCB
+project_github_url: https://github.com/adafruit/Adafruit-DPI-Kippah-PCB
+project_github_user: adafruit
+project_match_blocked: {}
+project_match_overrides: {}
+project_review_notes:
+- RPI1 uses the PI_HAT_SMT_SLOTS footprint. The Eagle board and schematic agree on
+  40 mapped lands.
+- The display uses parallel RGB signals. Host pads 3 and 5 carry VSYNC and HSYNC.
+  Pads 27 and 28 carry CLK and DE. Follow the display nets on this revision.
+project_source_format: eagle
+project_sparse_checkout: false
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_dpi_kippah_pcb
+taxonomy_6: adafruit_dpi_kippah
+taxonomy_7: current

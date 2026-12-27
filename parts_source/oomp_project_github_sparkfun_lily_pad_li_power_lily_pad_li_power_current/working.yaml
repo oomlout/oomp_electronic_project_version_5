@@ -1,0 +1,98 @@
+connector_overrides:
+  U$1:
+    include: true
+    pins:
+      '1':
+        description: Output via resettable fuse
+        name: +
+  U$2:
+    include: true
+    pins:
+      '1':
+        description: D1 anode contact
+        name: C
+  U$3:
+    include: true
+    pins:
+      '1':
+        description: S1 and inductor L1 node
+        name: B
+  U$4:
+    include: true
+    pins:
+      '1':
+        description: Ground sewing contact
+        name: GND
+  U$5:
+    include: true
+    pins:
+      '1':
+        description: Ground sewing contact
+        name: GND
+distributors: []
+manufacturers: []
+name_proper: Project sparkfun/LilyPad_LiPower Lily Pad Li Power current
+name_readable: Project sparkfun/LilyPad_LiPower Lily Pad Li Power current
+name_short: Project sparkfun/LilyPad_LiPower Lily Pad Li Power current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: lily_pad_li_power
+project_board_features:
+- common_net: true
+  footprint: working-import-fps:PETAL-LONG-2-2SIDE
+  reason: Plated sewing contacts in the board.
+  references:
+  - U$1
+  - U$2
+  - U$4
+  - U$5
+  - U$3
+project_board_name: Lily Pad Li Power
+project_board_url: https://github.com/sparkfun/LilyPad_LiPower/blob/master/Hardware/LilyPad_LiPower.brd
+project_file_basename: LilyPad_LiPower
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: Hardware
+project_file_path: Hardware/LilyPad_LiPower
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/LilyPad_LiPower.git
+project_github_repository: LilyPad_LiPower
+project_github_url: https://github.com/sparkfun/LilyPad_LiPower
+project_github_user: sparkfun
+project_match_blocked: {}
+project_match_overrides: {}
+project_products:
+- product_id: '11260'
+  product_url: https://www.sparkfun.com/products/11260
+  provider: sparkfun
+  title: LilyPad LiPower
+project_review_notes:
+- The B contact reaches L1 and S1. C reaches the anode of D1. Only the + pad connects
+  to the output side of the PTC.
+- The sewing contacts are plated holes in the PCB. The guide keeps their Eagle nets
+  and uses the converted references.
+project_source_format: eagle
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: lily_pad_li_power
+taxonomy_6: lily_pad_li_power
+taxonomy_7: current

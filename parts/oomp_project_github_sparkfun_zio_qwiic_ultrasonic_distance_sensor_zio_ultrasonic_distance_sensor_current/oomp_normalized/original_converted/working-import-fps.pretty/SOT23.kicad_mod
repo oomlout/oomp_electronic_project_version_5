@@ -1,0 +1,194 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "SOT23"
+		(layer "F.Cu")
+		(descr "SOT23")
+		(property "Reference" "REF**"
+			(at -1.905 -0.635 0)
+			(layer "F.SilkS")
+			(uuid "fcc478a5-3153-4e85-b826-d2d24eb4a0ab")
+			(effects
+				(font
+					(size 0.73152 0.73152)
+					(thickness 0.08128)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "SOT23"
+			(at -1.27 0.635 0)
+			(layer "F.Fab")
+			(uuid "ca73d61f-76e2-407d-b79b-ff37646ef104")
+			(effects
+				(font
+					(size 0.5715 0.5715)
+					(thickness 0.0635)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e41806f6-e5be-4b68-a7c4-95c902a67bfb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d6e2c05a-c502-468e-a0d2-01474887ef14")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.4605 -0.635)
+			(end -1.4605 0.254)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f6b24c1d-3a3c-4fd1-97d0-fd878250a041")
+		)
+		(fp_line
+			(start -0.6985 -0.635)
+			(end -1.4605 -0.635)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d09490f1-0849-424e-85ab-3733053c33d6")
+		)
+		(fp_line
+			(start -0.1905 0.635)
+			(end 0.1905 0.635)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "224d250a-a032-4c03-b228-6b69fe0b0b34")
+		)
+		(fp_line
+			(start 1.4605 -0.635)
+			(end 0.6985 -0.635)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b74a4b61-8b7b-47d7-83a5-6879f3e75abb")
+		)
+		(fp_line
+			(start 1.4605 0.254)
+			(end 1.4605 -0.635)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "e5a4077a-567e-429b-a407-a974026c4b4c")
+		)
+		(fp_poly
+			(pts
+				(xy -1.397 1.651) (xy 1.397 1.651) (xy 1.397 -0.635) (xy -1.397 -0.635)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.CrtYd")
+			(uuid "55f17d38-6894-4a0a-83e0-c6019a13a1e7")
+		)
+		(fp_poly
+			(pts
+				(xy -1.1684 1.2954) (xy -0.7112 1.2954) (xy -0.7112 0.7112) (xy -1.1684 0.7112)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "511c6e68-741d-4313-811a-6577bab6d619")
+		)
+		(fp_poly
+			(pts
+				(xy -0.2286 -0.7112) (xy 0.2286 -0.7112) (xy 0.2286 -1.2954) (xy -0.2286 -1.2954)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "96f9d935-8e97-4b05-b61b-058f52e74ac9")
+		)
+		(fp_poly
+			(pts
+				(xy 0.7112 1.2954) (xy 1.1684 1.2954) (xy 1.1684 0.7112) (xy 0.7112 0.7112)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "e8e5d217-c093-4ea4-913c-9fe8ec3e23df")
+		)
+		(fp_text user "${REFERENCE}"
+			(at -1.27 0 0)
+			(layer "F.Mask")
+			(uuid "94bf8de2-55fe-4dbc-880d-ab04c9f721ba")
+			(effects
+				(font
+					(size 0.5715 0.5715)
+					(thickness 0.0635)
+				)
+				(justify left bottom)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.95 1.016 180)
+			(size 0.889 1.143)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.0508)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "8f3f17c4-8d47-4678-a528-bf4a110075d0")
+		)
+		(pad "2" smd rect
+			(at 0.95 1.016)
+			(size 0.889 1.143)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.0508)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "d0fbb449-f1b2-49e2-ac94-a9d2745c7db9")
+		)
+		(pad "3" smd rect
+			(at 0 -1.016)
+			(size 0.889 1.143)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.0508)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "09d77440-0b7e-40ef-a69f-ca62b1d27512")
+		)
+		(embedded_fonts no)
+	)
+)

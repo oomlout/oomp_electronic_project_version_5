@@ -1,0 +1,100 @@
+connector_overrides:
+  J1:
+    include: true
+    pins:
+      '1':
+        description: Ground return
+        name: GND
+      '2':
+        description: LED data input to U1 pad 1
+        name: DI
+      '3':
+        description: Clock input to U1 pad 2
+        name: CI
+      '4':
+        description: 5 V supply shared with J2
+        name: +5V
+  J2:
+    include: true
+    pins:
+      '1':
+        description: 5 V supply shared with J1
+        name: +5V
+      '2':
+        description: Clock from U3 via JP1
+        name: CO
+      '3':
+        description: Data from U3 via JP2
+        name: DO
+      '4':
+        description: Ground return
+        name: GND
+distributors: []
+manufacturers: []
+name_proper: Project sparkfun/Lumenati_90R Lumenati 90 R current
+name_readable: Project sparkfun/Lumenati_90R Lumenati 90 R current
+name_short: Project sparkfun/Lumenati_90R Lumenati 90 R current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: lumenati_90_r
+project_board_features:
+- footprint: Pete:SMT-JUMPER_2_NC_TRACE_SILK
+  reason: Normally closed trace links for the clock and data outputs.
+  references:
+  - JP1
+  - JP2
+project_board_name: Lumenati 90 R
+project_board_url: https://github.com/sparkfun/Lumenati_90R/blob/master/Hardware/Lumenati_90R.kicad_pcb
+project_file_basename: Lumenati_90R
+project_file_extensions:
+- .kicad_pcb
+project_file_folder: Hardware
+project_file_path: Hardware/Lumenati_90R
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/Lumenati_90R.git
+project_github_repository: Lumenati_90R
+project_github_url: https://github.com/sparkfun/Lumenati_90R
+project_github_user: sparkfun
+project_legacy_kicad_sources:
+- Hardware/Lumenati_90R.pro
+- Hardware/Lumenati_90R.sch
+project_match_blocked: {}
+project_match_overrides: {}
+project_products:
+- product_id: '14358'
+  product_url: https://www.sparkfun.com/products/14358
+  provider: sparkfun
+  title: SparkFun Lumenati 90R
+project_review_notes:
+- The 3 APA102 devices run from U1 to U3. J1 is the input and J2 the output. The supply
+  and ground positions reverse between the two headers. Check JP1 and JP2 for continuity
+  on the clock and data outputs.
+- At a6feea0020a168ff8686f5dd5cdf0f7a252b982b the legacy sheet agrees on reference,
+  value and path for all 14 non-power records. Footprint identifiers differ for JP1,
+  JP2. Check pin mapping and connectivity before conversion.
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.kicad_pcb
+  - legacy_kicad/Lumenati_90R.pro
+  - legacy_kicad/Lumenati_90R.sch
+  - LICENSE.md
+  - README.upstream.md
+  folder: original
+  format: kicad
+  warnings:
+  - Legacy Eeschema source preserved in legacy_kicad. Verify symbols and hierarchy
+    before conversion.
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: lumenati_90_r
+taxonomy_6: lumenati_90_r
+taxonomy_7: current

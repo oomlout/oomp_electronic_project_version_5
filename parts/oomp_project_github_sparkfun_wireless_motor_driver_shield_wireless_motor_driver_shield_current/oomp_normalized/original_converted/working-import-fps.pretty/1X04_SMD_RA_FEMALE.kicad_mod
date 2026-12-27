@@ -1,0 +1,181 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "1X04_SMD_RA_FEMALE"
+		(layer "F.Cu")
+		(descr "SMD - 4 Pin Right-Angle Female Header Silk outline shows header location.\n\nSpecifications:\n\n• Pin count:4\n• Pin pitch:0.1\"\n\nExample device(s):\n\n• CONN_04")
+		(property "Reference" "REF**"
+			(at -1.397 -0.762 0)
+			(layer "F.SilkS")
+			(uuid "37006bd3-dd77-4318-bf7e-261c9d798b79")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1X04_SMD_RA_FEMALE"
+			(at -1.524 1.27 0)
+			(layer "F.Fab")
+			(uuid "7f26095b-ff67-43b9-b2d2-ce8c8478b9e5")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "09c1341d-4ee3-40ab-888b-fe2f85edf680")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4ac44b37-c9c6-49c5-a6fc-7d1b10a32483")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -5.205 -4.25)
+			(end -5.205 4.25)
+			(stroke
+				(width 0.1778)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b2f61976-9d9a-4ab1-bdab-2cdd8dcce0b4")
+		)
+		(fp_line
+			(start -5.205 4.25)
+			(end 5.205 4.25)
+			(stroke
+				(width 0.1778)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "48bc25f8-ce0f-408c-829f-de3d2e867518")
+		)
+		(fp_line
+			(start 5.205 -4.25)
+			(end -5.205 -4.25)
+			(stroke
+				(width 0.1778)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "c8b2428a-9205-42ec-a919-32b7d4308e85")
+		)
+		(fp_line
+			(start 5.205 4.25)
+			(end 5.205 -4.25)
+			(stroke
+				(width 0.1778)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "196f2d8e-ab9b-4047-a432-a839b11ca3f9")
+		)
+		(fp_poly
+			(pts
+				(xy -4.13 -6.8) (xy -3.49 -6.8) (xy -3.49 -7.65) (xy -4.13 -7.65)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "ec9f4ddd-24af-4177-aebc-93c9c9cce002")
+		)
+		(fp_poly
+			(pts
+				(xy -1.59 -6.8) (xy -0.95 -6.8) (xy -0.95 -7.65) (xy -1.59 -7.65)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "a5a51c18-a9f1-4233-b8ce-54c4f0826194")
+		)
+		(fp_poly
+			(pts
+				(xy 0.95 -6.8) (xy 1.59 -6.8) (xy 1.59 -7.65) (xy 0.95 -7.65)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "5676706a-fd58-469c-90bd-6ad9b141d3ec")
+		)
+		(fp_poly
+			(pts
+				(xy 3.49 -6.8) (xy 4.13 -6.8) (xy 4.13 -7.65) (xy 3.49 -7.65)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "b1705edc-8120-4d51-80e3-b45f4f995b70")
+		)
+		(pad "1" smd rect
+			(at -3.81 -7.225 180)
+			(size 1.25 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "7abd223e-53dd-4cb5-bee3-c2c7294418ff")
+		)
+		(pad "2" smd rect
+			(at -1.27 -7.225 180)
+			(size 1.25 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "6fb9d4d8-1539-453e-82b3-a2a54022f6f2")
+		)
+		(pad "3" smd rect
+			(at 1.27 -7.225 180)
+			(size 1.25 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "c50cbd09-91e9-495b-98d1-9460628157b4")
+		)
+		(pad "4" smd rect
+			(at 3.81 -7.225 180)
+			(size 1.25 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "3774fe5e-e5bc-4b84-9262-2c648111ce64")
+		)
+		(embedded_fonts no)
+	)
+)

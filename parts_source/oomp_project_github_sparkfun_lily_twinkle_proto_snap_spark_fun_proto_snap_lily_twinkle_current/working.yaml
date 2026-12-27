@@ -1,0 +1,185 @@
+connector_overrides:
+  B1+0:
+    include: true
+    pins:
+      '1':
+        description: Positive supply contact
+        name: V+
+  B1-0:
+    include: true
+    pins:
+      '1':
+        description: Ground sewing contact
+        name: GND
+  B2+0:
+    include: true
+    pins:
+      '1':
+        description: Positive supply contact
+        name: V+
+  B2-0:
+    include: true
+    pins:
+      '1':
+        description: Ground sewing contact
+        name: GND
+  UNK1_U$2:
+    include: true
+    pins:
+      '1':
+        description: Ground sewing contact
+        name: GND
+  UNK1_U$3:
+    include: true
+    pins:
+      '1':
+        description: LED2 anode on U1 output
+        name: LED2+
+  UNK1_U$4:
+    include: true
+    pins:
+      '1':
+        description: LED3 anode on U1 output
+        name: LED3+
+  UNK1_U$5:
+    include: true
+    pins:
+      '1':
+        description: Positive supply contact
+        name: V+
+  UNK1_U$6:
+    include: true
+    pins:
+      '1':
+        description: LED4 anode on U1 output
+        name: LED4+
+  UNK1_U$7:
+    include: true
+    pins:
+      '1':
+        description: LED1 anode on U1 output
+        name: LED1+
+  UNK3_LED+0:
+    include: true
+    pins:
+      '1':
+        description: LED3 anode on U1 output
+        name: LED3+
+  UNK3_LED-0:
+    include: true
+    pins:
+      '1':
+        description: Ground sewing contact
+        name: GND
+  UNK4_LED+0:
+    include: true
+    pins:
+      '1':
+        description: LED4 anode on U1 output
+        name: LED4+
+  UNK4_LED-0:
+    include: true
+    pins:
+      '1':
+        description: Ground sewing contact
+        name: GND
+  UNK5_LED+0:
+    include: true
+    pins:
+      '1':
+        description: LED2 anode on U1 output
+        name: LED2+
+  UNK5_LED-0:
+    include: true
+    pins:
+      '1':
+        description: Ground sewing contact
+        name: GND
+  UNK6_LED+0:
+    include: true
+    pins:
+      '1':
+        description: LED1 anode on U1 output
+        name: LED1+
+  UNK6_LED-0:
+    include: true
+    pins:
+      '1':
+        description: Ground sewing contact
+        name: GND
+distributors: []
+manufacturers: []
+name_proper: Project sparkfun/LilyTwinkle_ProtoSnap Spark Fun Proto Snap Lily Twinkle
+  current
+name_readable: Project sparkfun/LilyTwinkle_ProtoSnap Spark Fun Proto Snap Lily Twinkle
+  current
+name_short: Project sparkfun/LilyTwinkle_ProtoSnap Spark Fun Proto Snap Lily Twinkle
+  current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: spark_fun_proto_snap_lily_twinkle
+project_board_features:
+- common_net: true
+  footprint: working-import-fps:PETAL-SMALL
+  reason: Plated sewing contacts in the board.
+  references:
+  - UNK3_LED+0
+  - UNK3_LED-0
+  - UNK4_LED-0
+  - UNK5_LED+0
+  - UNK5_LED-0
+  - UNK6_LED+0
+- common_net: true
+  footprint: working-import-fps:PETAL-SMALL_1
+  reason: Plated sewing contacts in the board.
+  references:
+  - UNK4_LED+0
+  - UNK6_LED-0
+project_board_name: Spark Fun Proto Snap Lily Twinkle
+project_board_url: https://github.com/sparkfun/LilyTwinkle_ProtoSnap/blob/master/Hardware/SparkFun_ProtoSnap-LilyTwinkle.brd
+project_file_basename: SparkFun_ProtoSnap-LilyTwinkle
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: Hardware
+project_file_path: Hardware/SparkFun_ProtoSnap-LilyTwinkle
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/LilyTwinkle_ProtoSnap.git
+project_github_repository: LilyTwinkle_ProtoSnap
+project_github_url: https://github.com/sparkfun/LilyTwinkle_ProtoSnap
+project_github_user: sparkfun
+project_match_blocked: {}
+project_match_overrides: {}
+project_products:
+- product_id: '11590'
+  product_url: https://www.sparkfun.com/products/11590
+  provider: sparkfun
+  title: LilyTwinkle ProtoSnap
+project_review_notes:
+- Nets describe the intact panel. Separating the boards changes the connections.
+- The sewing contacts are plated holes in the PCB. The guide keeps their Eagle nets
+  and uses the converted references.
+project_source_format: eagle
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: lily_twinkle_proto_snap
+taxonomy_6: spark_fun_proto_snap_lily_twinkle
+taxonomy_7: current

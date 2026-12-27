@@ -1,0 +1,148 @@
+distributors: []
+manufacturers: []
+name_proper: Project adafruit/Adafruit-Prop-Maker-FeatherWing-PCB Adafruit Prop Maker
+  Feather Wing current
+name_readable: Project adafruit/Adafruit-Prop-Maker-FeatherWing-PCB Adafruit Prop
+  Maker Feather Wing current
+name_short: Project adafruit/Adafruit-Prop-Maker-FeatherWing-PCB Adafruit Prop Maker
+  Feather Wing current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: adafruit_prop_maker_feather_wing
+project_board_name: Adafruit Prop Maker Feather Wing
+project_board_url: https://github.com/adafruit/Adafruit-Prop-Maker-FeatherWing-PCB/blob/master/Adafruit%20Prop%20Maker%20FeatherWing.brd
+project_file_basename: Adafruit Prop Maker FeatherWing
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: ''
+project_file_path: Adafruit Prop Maker FeatherWing
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/adafruit/Adafruit-Prop-Maker-FeatherWing-PCB.git
+project_github_repository: Adafruit-Prop-Maker-FeatherWing-PCB
+project_github_url: https://github.com/adafruit/Adafruit-Prop-Maker-FeatherWing-PCB
+project_github_user: adafruit
+project_match_blocked: {}
+project_match_overrides: {}
+project_products:
+- board_type: breakout
+  product_id: '3988'
+  product_url: https://www.adafruit.com/product/3988
+  provider: adafruit
+  title: Adafruit Prop-Maker FeatherWing
+project_review_notes:
+- The Eagle schematic and PCB agree on 28 host signals per header at MS1. P$1 and P$2 are mounting holes. The pin
+  table follows the numbered contacts.
+project_source_format: eagle
+project_sparse_checkout: false
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_prop_maker_feather_wing_pcb
+taxonomy_6: adafruit_prop_maker_feather_wing
+taxonomy_7: current
+connector_overrides:
+  MS1:
+    include: true
+    pins:
+      '1':
+        name: '!RESET'
+        description: Feather reset
+      '2':
+        name: 3V3
+        description: 3.3 V rail
+      '3':
+        name: AREF
+        description: Analog reference
+      '4':
+        name: GND
+        description: Ground return
+      '5':
+        name: A0
+        description: Board net A0
+      '6':
+        name: A1
+        description: Board net A1
+      '7':
+        name: A2
+        description: Board net A2
+      '8':
+        name: A3
+        description: Board net A3
+      '9':
+        name: A4
+        description: Board net A4
+      '10':
+        name: A5
+        description: Board net A5
+      '11':
+        name: SCK
+        description: SPI clock
+      '12':
+        name: MOSI
+        description: SPI data from host
+      '13':
+        name: MISO
+        description: SPI data to host
+      '14':
+        name: RX
+        description: Board net RX
+      '15':
+        name: TX
+        description: Board net TX
+      '16':
+        name: RESERVED
+        description: Also routed to JP4.1
+      '17':
+        name: SDA
+        description: I2C data
+      '18':
+        name: SCL
+        description: I2C clock
+      '19':
+        name: D5
+        description: Board net NEOPIXEL
+      '20':
+        name: D6
+        description: Board net IRQ
+      '21':
+        name: D9
+        description: Board net SWITCH
+      '22':
+        name: D10
+        description: Board net POWER
+      '23':
+        name: D11
+        description: Board net RED
+      '24':
+        name: D12
+        description: Board net GREEN
+      '25':
+        name: D13
+        description: Board net BLUE
+      '26':
+        name: USB
+        description: USB supply
+      '27':
+        name: EN
+        description: Board net ENABLE
+      '28':
+        name: VBAT
+        description: Feather battery rail
+

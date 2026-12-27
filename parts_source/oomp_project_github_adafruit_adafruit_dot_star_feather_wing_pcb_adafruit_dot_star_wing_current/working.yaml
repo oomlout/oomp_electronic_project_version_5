@@ -1,0 +1,148 @@
+connector_overrides:
+  MS1:
+    include: true
+    pins:
+      '1':
+        description: Active-low reset via SW1
+        name: '!RESET'
+      '10':
+        description: Test pad TP7
+        name: A5
+      '11':
+        description: Test pad TP5
+        name: SCK
+      '12':
+        description: Test pad TP6
+        name: MOSI
+      '13':
+        description: No other PCB contact
+        name: MISO
+      '14':
+        description: No other PCB contact
+        name: RX
+      '15':
+        description: No other PCB contact
+        name: TX
+      '16':
+        description: No other PCB contact
+        name: NC
+      '17':
+        description: No other PCB contact
+        name: SDA
+      '18':
+        description: No other PCB contact
+        name: SCL
+      '19':
+        description: Test pad TP1
+        name: D5
+      '2':
+        description: No other PCB contact
+        name: 3V
+      '20':
+        description: Test pad TP3
+        name: D6
+      '21':
+        description: Test pad TP2
+        name: D9
+      '22':
+        description: Test pad TP4
+        name: D10
+      '23':
+        description: LED data via SJ2
+        name: D11
+      '24':
+        description: No other PCB contact
+        name: D12
+      '25':
+        description: LED clock via SJ1
+        name: D13
+      '26':
+        description: USB supply via D1
+        name: USB
+      '27':
+        description: Enable via Q1
+        name: EN
+      '28':
+        description: Battery supply via D2
+        name: VBAT
+      '3':
+        description: No other PCB contact
+        name: AREF
+      '4':
+        description: Ground return
+        name: GND
+      '5':
+        description: Test pad TP8
+        name: A0
+      '6':
+        description: Test pad TP11
+        name: A1
+      '7':
+        description: Test pad TP10
+        name: A2
+      '8':
+        description: No other PCB contact
+        name: A3
+      '9':
+        description: Test pad TP9
+        name: A4
+distributors: []
+manufacturers: []
+name_proper: Project adafruit/Adafruit-DotStar-FeatherWing-PCB Adafruit Dot Star Wing
+  current
+name_readable: Project adafruit/Adafruit-DotStar-FeatherWing-PCB Adafruit Dot Star
+  Wing current
+name_short: Project adafruit/Adafruit-DotStar-FeatherWing-PCB Adafruit Dot Star Wing
+  current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: adafruit_dot_star_wing
+project_board_name: Adafruit Dot Star Wing
+project_board_url: https://github.com/adafruit/Adafruit-DotStar-FeatherWing-PCB/blob/master/Adafruit%20DotStar%20Wing.brd
+project_file_basename: Adafruit DotStar Wing
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: ''
+project_file_path: Adafruit DotStar Wing
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/adafruit/Adafruit-DotStar-FeatherWing-PCB.git
+project_github_repository: Adafruit-DotStar-FeatherWing-PCB
+project_github_url: https://github.com/adafruit/Adafruit-DotStar-FeatherWing-PCB
+project_github_user: adafruit
+project_match_blocked: {}
+project_match_overrides: {}
+project_products:
+- product_id: '3449'
+  product_url: https://www.adafruit.com/product/3449
+  provider: adafruit
+  title: Adafruit DotStar FeatherWing
+project_review_notes:
+- MS1 supplies the 28 Feather positions. The Eagle schematic and PCB agree on the
+  net for each pad. P$1 and P$2 are mechanical holes.
+- D11 and D13 lead to LED data and clock through SJ2 and SJ1. Several other host signals
+  only reach test pads.
+project_source_format: eagle
+project_sparse_checkout: false
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_dot_star_feather_wing_pcb
+taxonomy_6: adafruit_dot_star_wing
+taxonomy_7: current

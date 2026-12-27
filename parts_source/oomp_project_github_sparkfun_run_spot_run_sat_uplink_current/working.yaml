@@ -1,0 +1,142 @@
+distributors: []
+manufacturers: []
+name_proper: Project sparkfun/Run-SPOT-Run Sat Uplink current
+name_readable: Project sparkfun/Run-SPOT-Run Sat Uplink current
+name_short: Project sparkfun/Run-SPOT-Run Sat Uplink current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: sat_uplink
+project_board_name: Sat Uplink
+project_board_url: https://github.com/sparkfun/Run-SPOT-Run/blob/master/Hardware/SatUplink.brd
+project_file_basename: SatUplink
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: Hardware
+project_file_path: Hardware/SatUplink
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/Run-SPOT-Run.git
+project_github_repository: Run-SPOT-Run
+project_github_url: https://github.com/sparkfun/Run-SPOT-Run
+project_github_user: sparkfun
+project_match_blocked: {}
+project_match_overrides: {}
+project_products:
+- product_id: '11088'
+  product_url: https://www.sparkfun.com/products/11088
+  provider: sparkfun
+  title: SatUpLink Shield
+project_review_notes:
+- U5 is the Arduino Duemilanove interface. 10 of its 28 positions have a board net.
+project_source_format: eagle
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: run_spot_run
+taxonomy_6: sat_uplink
+taxonomy_7: current
+connector_overrides:
+  U5:
+    include: true
+    pins:
+      RES:
+        name: RESET
+        description: Unused on this board
+      3.3V:
+        name: 3.3V
+        description: Unused on this board
+      5V:
+        name: 5V
+        description: Supply on 5V
+      GND@0:
+        name: GND
+        description: Ground return
+      GND@1:
+        name: GND
+        description: Ground return
+      VIN:
+        name: VIN
+        description: Unused on this board
+      A0:
+        name: A0
+        description: Unused on this board
+      A1:
+        name: A1
+        description: Unused on this board
+      A2:
+        name: A2
+        description: Unused on this board
+      A3:
+        name: A3
+        description: Unused on this board
+      A4:
+        name: A4
+        description: Unused on this board
+      A5:
+        name: A5
+        description: Unused on this board
+      RX:
+        name: RX
+        description: Unused on this board
+      TX:
+        name: TX
+        description: Unused on this board
+      D2:
+        name: D2
+        description: Board net SPOT-TX-3V
+      D3:
+        name: D3
+        description: Board net SPOT-RX-5V
+      D4:
+        name: D4
+        description: Board net !ON-5V
+      D5:
+        name: D5
+        description: Board net PWRCTL
+      D6:
+        name: D6
+        description: Unused on this board
+      D7:
+        name: D7
+        description: Unused on this board
+      D8:
+        name: D8
+        description: To SJ1.1 via N$7
+      D9:
+        name: D9
+        description: To SJ2.1 via N$8
+      D10:
+        name: D10
+        description: Unused on this board
+      D11:
+        name: D11
+        description: Unused on this board
+      D12:
+        name: D12
+        description: Unused on this board
+      D13:
+        name: D13
+        description: Unused on this board
+      GND@2:
+        name: GND
+        description: Ground return
+      AREF:
+        name: AREF
+        description: Unused on this board
+

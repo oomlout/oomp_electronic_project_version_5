@@ -1,0 +1,495 @@
+connector_overrides:
+  U2:
+    include: true
+    pins:
+      '1':
+        description: Back / Ground return
+        name: GND
+      '10':
+        description: Back / 3.3V supply rail
+        name: 3.3V
+      '11':
+        description: Back / Ground return
+        name: GND
+      '12':
+        description: Back / 1.8V supply rail
+        name: 1.8V
+      '13':
+        description: Back / Ground return
+        name: GND
+      '14':
+        description: Back / To U3.14
+        name: DCIN
+      '15':
+        description: Back / Ground return
+        name: GND
+      '16':
+        description: Back / To U3.16
+        name: USB_DP
+      '17':
+        description: Back / To U3.17
+        name: PWRBTN#
+      '18':
+        description: Back / To U3.18
+        name: USB_DN
+      '19':
+        description: Back / To U3.19
+        name: FAULT
+      '2':
+        description: Back / VSYS supply rail
+        name: VSYS
+      '20':
+        description: Back / To U3.20
+        name: USB_VBUS
+      '21':
+        description: Back / To U3.21
+        name: PSW
+      '22':
+        description: Back / To U3.22
+        name: GP134_UART_2_RX
+      '23':
+        description: Back / To U3.23
+        name: V_BAT_BKUP
+      '24':
+        description: Back / To U3.24 and U1.10
+        name: GP44
+      '25':
+        description: Back / To U3.25
+        name: GP165
+      '26':
+        description: Back / To U3.26 and U1.9
+        name: GP45
+      '27':
+        description: Back / To U3.27
+        name: GP135_UART_2_TX
+      '28':
+        description: Back / To U3.28 and U1.8
+        name: GP46
+      '29':
+        description: Back / No symbol pin or board net
+        name: NC
+      '3':
+        description: Back / To U3.3
+        name: USB_ID
+      '30':
+        description: Back / To U3.30 and U1.7
+        name: GP47
+      '31':
+        description: Back / To U3.31
+        name: RCVR_MODE
+      '32':
+        description: Back / To U3.32 and U1.4
+        name: GP48
+      '33':
+        description: Back / To U3.33 and U4.10
+        name: GP13_PWM1
+      '34':
+        description: Back / To U3.34 and U1.3
+        name: GP49
+      '35':
+        description: Back / To U3.35 and U4.9
+        name: GP12_PWM0
+      '36':
+        description: Back / To U3.36
+        name: RESET_OUT#
+      '37':
+        description: Back / To U3.37 and U4.8
+        name: GP182_PWM2
+      '38':
+        description: Back / No symbol pin or board net
+        name: NC
+      '39':
+        description: Back / To U3.39 and U4.7
+        name: GP183_PWM3
+      '4':
+        description: Back / VSYS supply rail
+        name: VSYS
+      '40':
+        description: Back / No symbol pin or board net
+        name: NC
+      '41':
+        description: Back / To U3.41
+        name: GP19_I2C_1_SCL
+      '42':
+        description: Back / To U3.42 and U1.2
+        name: GP15
+      '43':
+        description: Back / To U3.43
+        name: GP20_I2C_1_SDA
+      '44':
+        description: Back / To U3.44
+        name: GP84_SD_CLK_FB
+      '45':
+        description: Back / To U3.45
+        name: GP27_I2C_6_SCL
+      '46':
+        description: Back / To U3.46 and U4.1
+        name: GP131_UART_1_TX
+      '47':
+        description: Back / To U3.47
+        name: GP28_I2C_6_SDA
+      '48':
+        description: Back / To U3.48 and U1.1
+        name: GP14
+      '49':
+        description: Back / No symbol pin or board net
+        name: NC
+      '5':
+        description: Back / Ground return
+        name: GND
+      '50':
+        description: Back / To U3.50
+        name: GP42_I2S_2_RXD
+      '51':
+        description: Back / To U3.51
+        name: GP111_SPI_2_FS1
+      '52':
+        description: Back / To U3.52
+        name: GP40_I2S_2_CLK
+      '53':
+        description: Back / To U3.53
+        name: GP110_SPI_2_FS0
+      '54':
+        description: Back / To U3.54
+        name: GP41_I2S_2_FS
+      '55':
+        description: Back / To U3.55
+        name: GP109_SPI_2_CLK
+      '56':
+        description: Back / To U3.56
+        name: GP43_I2S_2_TXD
+      '57':
+        description: Back / To U3.57
+        name: GP115_SPI_2_TXD
+      '58':
+        description: Back / To U3.58
+        name: GP78_SD_0_CLK
+      '59':
+        description: Back / To U3.59
+        name: GP114_SPI_2_RXD
+      '6':
+        description: Back / VSYS supply rail
+        name: VSYS
+      '60':
+        description: Back / To U3.60
+        name: GP77_SD_0_CD#
+      '61':
+        description: Back / To U3.61 and U4.2
+        name: GP130_UART_1_RX
+      '62':
+        description: Back / To U3.62
+        name: GP79_SD_0_CMD
+      '63':
+        description: Back / To U3.63 and U4.3
+        name: GP129_UART_1_RTS
+      '64':
+        description: Back / To U3.64
+        name: GP82_SD_0_DAT2
+      '65':
+        description: Back / To U3.65 and U4.4
+        name: GP128_UART_1_CTS
+      '66':
+        description: Back / To U3.66
+        name: GP80_SD_0_DAT0
+      '67':
+        description: Back / To U3.67
+        name: OSC_CLK_OUT
+      '68':
+        description: Back / To U3.68
+        name: GP83_SD_0_DAT3
+      '69':
+        description: Back / To U3.69
+        name: FW_RCVR
+      '7':
+        description: Back / To U3.7
+        name: MSIC_SLP_CLK
+      '70':
+        description: Back / To U3.70
+        name: GP81_SD_0_DAT1
+      '8':
+        description: Back / 3.3V supply rail
+        name: 3.3V
+      '9':
+        description: Back / Ground return
+        name: GND
+  U3:
+    include: true
+    pins:
+      '1':
+        description: Front / Ground return
+        name: GND
+      '10':
+        description: Front / 3.3V supply rail
+        name: 3.3V
+      '11':
+        description: Front / Ground return
+        name: GND
+      '12':
+        description: Front / 1.8V supply rail
+        name: 1.8V
+      '13':
+        description: Front / Ground return
+        name: GND
+      '14':
+        description: Front / To U2.14
+        name: DCIN
+      '15':
+        description: Front / Ground return
+        name: GND
+      '16':
+        description: Front / To U2.16
+        name: USB_DP
+      '17':
+        description: Front / To U2.17
+        name: PWRBTN#
+      '18':
+        description: Front / To U2.18
+        name: USB_DN
+      '19':
+        description: Front / To U2.19
+        name: FAULT
+      '2':
+        description: Front / VSYS supply rail
+        name: VSYS
+      '20':
+        description: Front / To U2.20
+        name: USB_VBUS
+      '21':
+        description: Front / To U2.21
+        name: PSW
+      '22':
+        description: Front / To U2.22
+        name: GP134_UART_2_RX
+      '23':
+        description: Front / To U2.23
+        name: V_BAT_BKUP
+      '24':
+        description: Front / To U2.24 and U1.10
+        name: GP44
+      '25':
+        description: Front / To U2.25
+        name: GP165
+      '26':
+        description: Front / To U2.26 and U1.9
+        name: GP45
+      '27':
+        description: Front / To U2.27
+        name: GP135_UART_2_TX
+      '28':
+        description: Front / To U2.28 and U1.8
+        name: GP46
+      '29':
+        description: Front / No symbol pin or board net
+        name: NC
+      '3':
+        description: Front / To U2.3
+        name: USB_ID
+      '30':
+        description: Front / To U2.30 and U1.7
+        name: GP47
+      '31':
+        description: Front / To U2.31
+        name: RCVR_MODE
+      '32':
+        description: Front / To U2.32 and U1.4
+        name: GP48
+      '33':
+        description: Front / To U2.33 and U4.10
+        name: GP13_PWM1
+      '34':
+        description: Front / To U2.34 and U1.3
+        name: GP49
+      '35':
+        description: Front / To U2.35 and U4.9
+        name: GP12_PWM0
+      '36':
+        description: Front / To U2.36
+        name: RESET_OUT#
+      '37':
+        description: Front / To U2.37 and U4.8
+        name: GP182_PWM2
+      '38':
+        description: Front / No symbol pin or board net
+        name: NC
+      '39':
+        description: Front / To U2.39 and U4.7
+        name: GP183_PWM3
+      '4':
+        description: Front / VSYS supply rail
+        name: VSYS
+      '40':
+        description: Front / No symbol pin or board net
+        name: NC
+      '41':
+        description: Front / To U2.41
+        name: GP19_I2C_1_SCL
+      '42':
+        description: Front / To U2.42 and U1.2
+        name: GP15
+      '43':
+        description: Front / To U2.43
+        name: GP20_I2C_1_SDA
+      '44':
+        description: Front / To U2.44
+        name: GP84_SD_CLK_FB
+      '45':
+        description: Front / To U2.45
+        name: GP27_I2C_6_SCL
+      '46':
+        description: Front / To U2.46 and U4.1
+        name: GP131_UART_1_TX
+      '47':
+        description: Front / To U2.47
+        name: GP28_I2C_6_SDA
+      '48':
+        description: Front / To U2.48 and U1.1
+        name: GP14
+      '49':
+        description: Front / No symbol pin or board net
+        name: NC
+      '5':
+        description: Front / Ground return
+        name: GND
+      '50':
+        description: Front / To U2.50
+        name: GP42_I2S_2_RXD
+      '51':
+        description: Front / To U2.51
+        name: GP111_SPI_2_FS1
+      '52':
+        description: Front / To U2.52
+        name: GP40_I2S_2_CLK
+      '53':
+        description: Front / To U2.53
+        name: GP110_SPI_2_FS0
+      '54':
+        description: Front / To U2.54
+        name: GP41_I2S_2_FS
+      '55':
+        description: Front / To U2.55
+        name: GP109_SPI_2_CLK
+      '56':
+        description: Front / To U2.56
+        name: GP43_I2S_2_TXD
+      '57':
+        description: Front / To U2.57
+        name: GP115_SPI_2_TXD
+      '58':
+        description: Front / To U2.58
+        name: GP78_SD_0_CLK
+      '59':
+        description: Front / To U2.59
+        name: GP114_SPI_2_RXD
+      '6':
+        description: Front / VSYS supply rail
+        name: VSYS
+      '60':
+        description: Front / To U2.60
+        name: GP77_SD_0_CD#
+      '61':
+        description: Front / To U2.61 and U4.2
+        name: GP130_UART_1_RX
+      '62':
+        description: Front / To U2.62
+        name: GP79_SD_0_CMD
+      '63':
+        description: Front / To U2.63 and U4.3
+        name: GP129_UART_1_RTS
+      '64':
+        description: Front / To U2.64
+        name: GP82_SD_0_DAT2
+      '65':
+        description: Front / To U2.65 and U4.4
+        name: GP128_UART_1_CTS
+      '66':
+        description: Front / To U2.66
+        name: GP80_SD_0_DAT0
+      '67':
+        description: Front / To U2.67
+        name: OSC_CLK_OUT
+      '68':
+        description: Front / To U2.68
+        name: GP83_SD_0_DAT3
+      '69':
+        description: Front / To U2.69
+        name: FW_RCVR
+      '7':
+        description: Front / To U2.7
+        name: MSIC_SLP_CLK
+      '70':
+        description: Front / To U2.70
+        name: GP81_SD_0_DAT1
+      '8':
+        description: Front / 3.3V supply rail
+        name: 3.3V
+      '9':
+        description: Front / Ground return
+        name: GND
+      NC1:
+        description: Front / Unmapped end pad, no net
+        name: NC1
+      NC2:
+        description: Front / Unmapped end pad, no net
+        name: NC2
+      NC3:
+        description: Front / Unmapped end pad, no net
+        name: NC3
+      NC4:
+        description: Front / Unmapped end pad, no net
+        name: NC4
+distributors: []
+manufacturers: []
+name_proper: Project sparkfun/Edison_GPIO_Block GPIO Block current
+name_readable: Project sparkfun/Edison_GPIO_Block GPIO Block current
+name_short: Project sparkfun/Edison_GPIO_Block GPIO Block current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: gpio_block
+project_board_name: GPIO Block
+project_board_url: https://github.com/sparkfun/Edison_GPIO_Block/blob/master/Hardware/GPIO_Block.brd
+project_file_basename: GPIO_Block
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: Hardware
+project_file_path: Hardware/GPIO_Block
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/Edison_GPIO_Block.git
+project_github_repository: Edison_GPIO_Block
+project_github_url: https://github.com/sparkfun/Edison_GPIO_Block
+project_github_user: sparkfun
+project_match_blocked: {}
+project_match_overrides: {}
+project_products:
+- product_id: '13038'
+  product_url: https://www.sparkfun.com/products/13038
+  provider: sparkfun
+  title: SparkFun Edison GPIO Breakout
+project_review_notes:
+- U2 on the back and U3 on the front share the same projected positions for contacts
+  1 through 70. The 66 wired positions have the same net on each face. Positions 29,
+  38, 40 and 49 have no device connection. U3 also has four extra end pads NC1 through
+  NC4 with no net.
+project_source_format: eagle
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: edison_gpio_block
+taxonomy_6: gpio_block
+taxonomy_7: current

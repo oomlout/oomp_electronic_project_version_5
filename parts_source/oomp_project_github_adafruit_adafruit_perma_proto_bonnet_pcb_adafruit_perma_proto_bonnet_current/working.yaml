@@ -1,0 +1,179 @@
+connector_overrides:
+  RPI1:
+    include: true
+    pins:
+      '1':
+        description: Local header pads only
+        name: 3.3V
+      '10':
+        description: RXD to CONN1.4
+        name: RXD
+      '11':
+        description: GPIO17 to CONN1.6
+        name: GPIO17
+      '12':
+        description: GPIO18 to CONN1.7
+        name: GPIO18
+      '13':
+        description: GPIO27 to CONN1.8
+        name: GPIO27
+      '14':
+        description: Local header pads only
+        name: GND
+      '15':
+        description: GPIO22 to CONN1.9
+        name: GPIO22
+      '16':
+        description: GPIO23 to CONN1.10
+        name: GPIO23
+      '17':
+        description: Local header pads only
+        name: 3.3V
+      '18':
+        description: GPIO24 to CONN1.11
+        name: GPIO24
+      '19':
+        description: Host MOSI, net SPI_MOSI
+        name: SPI_MOSI
+      '2':
+        description: Local header pads only
+        name: 5.0V
+      '20':
+        description: Local header pads only
+        name: GND
+      '21':
+        description: Host MISO, net SPI_MISO
+        name: SPI_MISO
+      '22':
+        description: GPIO25 to CONN1.12
+        name: GPIO25
+      '23':
+        description: Host SCLK, net SPI_SCLK
+        name: SPI_SCLK
+      '24':
+        description: Host CE0, net SPI_CE0
+        name: SPI_CE0
+      '25':
+        description: Local header pads only
+        name: GND
+      '26':
+        description: Host CE1, net SPI_CE1
+        name: SPI_CE1
+      '27':
+        description: No external pad on this net
+        name: EEDATA
+      '28':
+        description: No external pad on this net
+        name: EECLK
+      '29':
+        description: GPIO5 to CONN1.18
+        name: GPIO5
+      '3':
+        description: SDA to CONN1.1
+        name: SDA
+      '30':
+        description: Local header pads only
+        name: GND
+      '31':
+        description: GPIO6 to CONN1.19
+        name: GPIO6
+      '32':
+        description: GPIO12 to CONN1.20
+        name: GPIO12
+      '33':
+        description: GPIO13 to CONN1.21
+        name: GPIO13
+      '34':
+        description: Local header pads only
+        name: GND
+      '35':
+        description: GPIO19 to CONN1.23
+        name: GPIO19
+      '36':
+        description: GPIO16 to CONN1.22
+        name: GPIO16
+      '37':
+        description: No external pad on this net
+        name: GPIO26
+      '38':
+        description: GPIO20 to CONN1.24
+        name: GPIO20
+      '39':
+        description: Local header pads only
+        name: GND
+      '4':
+        description: Local header pads only
+        name: 5.0V
+      '40':
+        description: GPIO21 to CONN1.25
+        name: GPIO21
+      '5':
+        description: SCL to CONN1.2
+        name: SCL
+      '6':
+        description: Local header pads only
+        name: GND
+      '7':
+        description: GPIO4 to CONN1.5
+        name: GPIO4
+      '8':
+        description: TXD to CONN1.3
+        name: TXD
+      '9':
+        description: Local header pads only
+        name: GND
+distributors: []
+manufacturers: []
+name_proper: Project adafruit/Adafruit-Perma-Proto-Bonnet-PCB Adafruit Perma Proto
+  Bonnet current
+name_readable: Project adafruit/Adafruit-Perma-Proto-Bonnet-PCB Adafruit Perma Proto
+  Bonnet current
+name_short: Project adafruit/Adafruit-Perma-Proto-Bonnet-PCB Adafruit Perma Proto
+  Bonnet current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: adafruit_perma_proto_bonnet
+project_board_name: Adafruit Perma Proto Bonnet
+project_board_url: https://github.com/adafruit/Adafruit-Perma-Proto-Bonnet-PCB/blob/master/Adafruit%20Perma%20Proto%20Bonnet.brd
+project_file_basename: Adafruit Perma Proto Bonnet
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: ''
+project_file_path: Adafruit Perma Proto Bonnet
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/adafruit/Adafruit-Perma-Proto-Bonnet-PCB.git
+project_github_repository: Adafruit-Perma-Proto-Bonnet-PCB
+project_github_url: https://github.com/adafruit/Adafruit-Perma-Proto-Bonnet-PCB
+project_github_user: adafruit
+project_match_blocked: {}
+project_match_overrides: {}
+project_review_notes:
+- RPI1 uses the PI_BONNET_NODIM footprint. The Eagle board and schematic agree on
+  40 mapped lands.
+- CONN1 routes GPIO signals to a second row with its own numbering. RPI1 pads 3 and
+  5 reach CONN1 pads 1 and 2.
+project_source_format: eagle
+project_sparse_checkout: false
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_perma_proto_bonnet_pcb
+taxonomy_6: adafruit_perma_proto_bonnet
+taxonomy_7: current

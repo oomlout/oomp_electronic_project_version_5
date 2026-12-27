@@ -1,0 +1,95 @@
+connector_overrides:
+  J5:
+    include: true
+    pins:
+      P$2:
+        description: Data terminal ready
+        name: DTR
+  J6:
+    include: true
+    pins:
+      P$2:
+        description: Ground return
+        name: GND
+  J7:
+    include: true
+    pins:
+      P$2:
+        description: Via Q3 to 3.3 V rail
+        name: 3V3 IN
+  J8:
+    include: true
+    pins:
+      P$2:
+        description: Serial input
+        name: RXI
+  J9:
+    include: true
+    pins:
+      P$2:
+        description: Serial output
+        name: TXO
+distributors: []
+manufacturers: []
+name_proper: Project sparkfun/gator_log Gator Log current
+name_readable: Project sparkfun/gator_log Gator Log current
+name_short: Project sparkfun/gator_log Gator Log current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: gator_log
+project_board_features:
+- common_net: true
+  footprint: working-import-fps:GATOR_MINI
+  reason: Plated alligator clip contact in the PCB.
+  references:
+  - J5
+- common_net: true
+  footprint: working-import-fps:GATOR_MINI_1
+  reason: Plated alligator clip contact in the PCB.
+  references:
+  - J6
+  - J7
+  - J8
+  - J9
+project_board_name: Gator Log
+project_board_url: https://github.com/sparkfun/gator_log/blob/master/Hardware/GatorLog.brd
+project_file_basename: GatorLog
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: Hardware
+project_file_path: Hardware/GatorLog
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/gator_log.git
+project_github_repository: gator_log
+project_github_url: https://github.com/sparkfun/gator_log
+project_github_user: sparkfun
+project_match_blocked: {}
+project_match_overrides: {}
+project_review_notes:
+- Plated clip contacts are part of the PCB. The guide shows both holes where one clip
+  contact spans two pads.
+project_source_format: eagle
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - License.md
+  - README.upstream.md
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: gator_log
+taxonomy_6: gator_log
+taxonomy_7: current

@@ -1,0 +1,146 @@
+distributors: []
+manufacturers: []
+name_proper: Project sparkfun/DangerShield Danger Shield current
+name_readable: Project sparkfun/DangerShield Danger Shield current
+name_short: Project sparkfun/DangerShield Danger Shield current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: danger_shield
+project_board_name: Danger Shield
+project_board_url: https://github.com/sparkfun/DangerShield/blob/master/Hardware/Danger_Shield-v17.brd
+project_file_basename: Danger_Shield-v17
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: Hardware
+project_file_path: Hardware/Danger_Shield-v17
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/DangerShield.git
+project_github_repository: DangerShield
+project_github_url: https://github.com/sparkfun/DangerShield
+project_github_user: sparkfun
+project_match_blocked: {}
+project_match_overrides: {}
+project_review_notes:
+- Reviewed sparkfun product 10570. The v17 design is the Danger Shield. The vendor identifies DEV-10570 as current
+  and marks both other IDs retired.
+- Historical product link checked 2026-12-26. SparkFun returned HTTP 404 for the pinned product URL. Retain the
+  original SKU for reference only.
+- U1 is the Arduino Duemilanove interface. 21 of its 28 positions have a board net.
+project_source_format: eagle
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: danger_shield
+taxonomy_6: danger_shield
+taxonomy_7: current
+project_products:
+- provider: sparkfun
+  product_id: '10570'
+  title: Danger Shield
+  product_url: https://www.sparkfun.com/products/10570
+connector_overrides:
+  U1:
+    include: true
+    pins:
+      RES:
+        name: RESET
+        description: To S4.3 via N$1
+      3.3V:
+        name: 3.3V
+        description: Unused on this board
+      5V:
+        name: 5V
+        description: Board net VCC
+      GND@0:
+        name: GND
+        description: Ground return
+      GND@1:
+        name: GND
+        description: Ground return
+      VIN:
+        name: VIN
+        description: Unused on this board
+      A0:
+        name: A0
+        description: To R8.2A
+      A1:
+        name: A1
+        description: To R7.2A
+      A2:
+        name: A2
+        description: To R6.2A
+      A3:
+        name: A3
+        description: To R30.P$2, R5.1
+      A4:
+        name: A4
+        description: To U4.2
+      A5:
+        name: A5
+        description: Unused on this board
+      RX:
+        name: RX
+        description: Unused on this board
+      TX:
+        name: TX
+        description: Unused on this board
+      D2:
+        name: D2
+        description: To R4.P$2
+      D3:
+        name: D3
+        description: Board net BUZZER to SG1.+
+      D4:
+        name: D4
+        description: Board net SERIAL_IN to U2.14
+      D5:
+        name: D5
+        description: To LED2.A
+      D6:
+        name: D6
+        description: To LED3.A
+      D7:
+        name: D7
+        description: Board net LATCH
+      D8:
+        name: D8
+        description: Board net CLOCK
+      D9:
+        name: D9
+        description: To R4.P$1
+      D10:
+        name: D10
+        description: To S1.3
+      D11:
+        name: D11
+        description: To S2.3
+      D12:
+        name: D12
+        description: To S3.3
+      D13:
+        name: D13
+        description: Unused on this board
+      GND@2:
+        name: GND
+        description: Ground return
+      AREF:
+        name: AREF
+        description: Unused on this board
+

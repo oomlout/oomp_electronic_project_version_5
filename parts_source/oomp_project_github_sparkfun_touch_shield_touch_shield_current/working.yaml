@@ -1,0 +1,149 @@
+connector_overrides:
+  U1:
+    include: true
+    pins:
+      3.3V:
+        description: Supply on 3.3V
+        name: 3.3V
+      5V:
+        description: Supply on 5V
+        name: 5V
+      A0:
+        description: Net A0, no other pad
+        name: A0
+      A1:
+        description: Net A1, no other pad
+        name: A1
+      A2:
+        description: Net A2, no other pad
+        name: A2
+      A3:
+        description: Net A3, no other pad
+        name: A3
+      A4:
+        description: Board net SDA_H
+        name: A4
+      A5:
+        description: Board net SCL_H
+        name: A5
+      AREF:
+        description: Net AREF, no other pad
+        name: AREF
+      D10:
+        description: Net D10, no other pad
+        name: D10
+      D11:
+        description: Net D11, no other pad
+        name: D11
+      D12:
+        description: Net D12, no other pad
+        name: D12
+      D13:
+        description: Net D13, no other pad
+        name: D13
+      D2:
+        description: Board net *IRQ to IC1.1
+        name: D2
+      D3:
+        description: Net D3, no other pad
+        name: D3
+      D4:
+        description: Net D4, no other pad
+        name: D4
+      D5:
+        description: Net D5, no other pad
+        name: D5
+      D6:
+        description: Net D6, no other pad
+        name: D6
+      D7:
+        description: Net D7, no other pad
+        name: D7
+      D8:
+        description: Net D8, no other pad
+        name: D8
+      D9:
+        description: Net D9, no other pad
+        name: D9
+      GND@0:
+        description: Ground return
+        name: GND
+      GND@1:
+        description: Ground return
+        name: GND
+      GND@2:
+        description: Ground return
+        name: GND
+      IOREF:
+        description: Net IOREF, no other pad
+        name: IOREF
+      NC:
+        description: Reserved position, no symbol pin
+        name: NC
+      RES:
+        description: Net RESET, no other pad
+        name: RESET
+      RX:
+        description: Net RX, no other pad
+        name: RX
+      SCL:
+        description: Board net SCL_H
+        name: SCL
+      SDA:
+        description: Board net SDA_H
+        name: SDA
+      TX:
+        description: Net TX, no other pad
+        name: TX
+      VIN:
+        description: Net VIN, no other pad
+        name: VIN
+distributors: []
+manufacturers: []
+name_proper: Project sparkfun/Touch_Shield Touch Shield current
+name_readable: Project sparkfun/Touch_Shield Touch Shield current
+name_short: Project sparkfun/Touch_Shield Touch Shield current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: touch_shield
+project_board_name: Touch Shield
+project_board_url: https://github.com/sparkfun/Touch_Shield/blob/master/Hardware/Touch_Shield.brd
+project_file_basename: Touch_Shield
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: Hardware
+project_file_path: Hardware/Touch_Shield
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/Touch_Shield.git
+project_github_repository: Touch_Shield
+project_github_url: https://github.com/sparkfun/Touch_Shield
+project_github_user: sparkfun
+project_match_blocked: {}
+project_match_overrides: {}
+project_review_notes:
+- U1 is the Arduino R3 interface. 31 of its 32 positions have a board net. The reserved
+  NC position has a physical pad and no mapped symbol pin.
+project_source_format: eagle
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: touch_shield
+taxonomy_6: touch_shield
+taxonomy_7: current

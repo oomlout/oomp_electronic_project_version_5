@@ -1,0 +1,150 @@
+connector_overrides:
+  U1:
+    include: true
+    pins:
+      3.3V:
+        description: Supply on 3.3V
+        name: 3.3V
+      5V:
+        description: Board net VCC
+        name: 5V
+      A0:
+        description: To JP14.3
+        name: A0
+      A1:
+        description: To JP15.3
+        name: A1
+      A2:
+        description: To JP16.3
+        name: A2
+      A3:
+        description: To JP17.3
+        name: A3
+      A4:
+        description: To JP18.3, SJ3.3
+        name: A4
+      A5:
+        description: To JP19.3, SJ4.3
+        name: A5
+      AREF:
+        description: Unused on this board
+        name: AREF
+      D10:
+        description: To JP10.3
+        name: D10
+      D11:
+        description: To JP11.3
+        name: D11
+      D12:
+        description: To JP12.3
+        name: D12
+      D13:
+        description: To JP13.3, LED5.A and others
+        name: D13
+      D2:
+        description: To JP2.3
+        name: D2
+      D3:
+        description: Board net PWMA
+        name: D3
+      D4:
+        description: Board net AIN1
+        name: D4
+      D5:
+        description: Board net AIN2
+        name: D5
+      D6:
+        description: Board net PWMB
+        name: D6
+      D7:
+        description: Board net BIN1
+        name: D7
+      D8:
+        description: Board net BIN2
+        name: D8
+      D9:
+        description: To JP9.3
+        name: D9
+      GND@0:
+        description: Ground return
+        name: GND
+      GND@1:
+        description: Ground return
+        name: GND
+      GND@2:
+        description: Ground return
+        name: GND
+      IOREF:
+        description: Unused on this board
+        name: IOREF
+      NC:
+        description: Reserved position, no symbol pin
+        name: NC
+      RES:
+        description: To S4.3, S4.4 and others
+        name: RESET
+      RX:
+        description: Board net D0 to JP0.3
+        name: RX
+      SCL:
+        description: I2C clock on SCL
+        name: SCL
+      SDA:
+        description: I2C data on SDA
+        name: SDA
+      TX:
+        description: Board net D1 to JP1.3
+        name: TX
+      VIN:
+        description: Supply on VIN
+        name: VIN
+distributors: []
+manufacturers: []
+name_proper: Project sparkfun/Ludus_ProtoShield ludus Proto Shield current
+name_readable: Project sparkfun/Ludus_ProtoShield ludus Proto Shield current
+name_short: Project sparkfun/Ludus_ProtoShield ludus Proto Shield current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: ludus_proto_shield
+project_board_name: ludus Proto Shield
+project_board_url: https://github.com/sparkfun/Ludus_ProtoShield/blob/master/hardware/ludusProtoShield.brd
+project_file_basename: ludusProtoShield
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: hardware
+project_file_path: hardware/ludusProtoShield
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/Ludus_ProtoShield.git
+project_github_repository: Ludus_ProtoShield
+project_github_url: https://github.com/sparkfun/Ludus_ProtoShield
+project_github_user: sparkfun
+project_match_blocked: {}
+project_match_overrides: {}
+project_review_notes:
+- U1 is the Arduino R3 interface. 29 of its 32 positions have a board net. The reserved
+  NC position has a physical pad and no mapped symbol pin.
+project_source_format: eagle
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: ludus_proto_shield
+taxonomy_6: ludus_proto_shield
+taxonomy_7: current

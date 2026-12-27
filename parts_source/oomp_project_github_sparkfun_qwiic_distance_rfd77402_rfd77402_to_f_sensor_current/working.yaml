@@ -1,0 +1,71 @@
+connector_overrides:
+  J3:
+    include: true
+    pins:
+      '1':
+        description: Active-low interrupt from U1
+        name: ~INT
+distributors: []
+manufacturers: []
+name_proper: Project sparkfun/Qwiic_Distance_RFD77402 RFD77402 To F Sensor current
+name_readable: Project sparkfun/Qwiic_Distance_RFD77402 RFD77402 To F Sensor current
+name_short: Project sparkfun/Qwiic_Distance_RFD77402 RFD77402 To F Sensor current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: rfd77402_to_f_sensor
+project_board_features:
+- footprint: SparkFun-Jumpers:SMT-JUMPER_3_2-NC_PASTE_SILK
+  reason: Three copper lands form the I2C pull-up solder jumper.
+  references:
+  - JP1
+project_board_name: RFD77402 To F Sensor
+project_board_url: https://github.com/sparkfun/Qwiic_Distance_RFD77402/blob/master/Hardware/RFD77402_ToF_Sensor.kicad_pcb
+project_file_basename: RFD77402_ToF_Sensor
+project_file_extensions:
+- .kicad_pcb
+project_file_folder: Hardware
+project_file_path: Hardware/RFD77402_ToF_Sensor
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/Qwiic_Distance_RFD77402.git
+project_github_repository: Qwiic_Distance_RFD77402
+project_github_url: https://github.com/sparkfun/Qwiic_Distance_RFD77402
+project_github_user: sparkfun
+project_legacy_kicad_sources:
+- Hardware/RFD77402_ToF_Sensor-cache.lib
+- Hardware/RFD77402_ToF_Sensor.pro
+- Hardware/RFD77402_ToF_Sensor.sch
+project_match_blocked: {}
+project_match_overrides: {}
+project_review_notes:
+- At 29ba96c681d2a097533f635ce68c0cf99b0a71cd the root sheet has 20 non-power records
+  matching the PCB. The cache contains all 15 requested names including its +3.3V
+  alias. Verify the pin maps and electrical netlist before a modern conversion.
+- J1, J2 and J4 share ground, +3V3, SDA and SCL in that order. The separate active-low
+  interrupt at J3 leads to U1 pin 1.
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.kicad_pcb
+  - legacy_kicad/RFD77402_ToF_Sensor-cache.lib
+  - legacy_kicad/RFD77402_ToF_Sensor.pro
+  - legacy_kicad/RFD77402_ToF_Sensor.sch
+  - LICENSE.md
+  - README.upstream.md
+  folder: original
+  format: kicad
+  warnings:
+  - Legacy Eeschema source preserved in legacy_kicad. Verify symbols and hierarchy
+    before conversion.
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: qwiic_distance_rfd77402
+taxonomy_6: rfd77402_to_f_sensor
+taxonomy_7: current

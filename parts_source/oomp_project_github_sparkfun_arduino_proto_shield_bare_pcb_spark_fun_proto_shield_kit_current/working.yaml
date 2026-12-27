@@ -1,0 +1,153 @@
+connector_overrides:
+  JP8:
+    include: true
+    pins:
+      3.3V:
+        description: Board net 3.3 to JP11.5
+        name: 3.3V
+      5V:
+        description: Supply on 5V
+        name: 5V
+      A0:
+        description: To JP10.6 via N$2
+        name: A0
+      A1:
+        description: To JP10.5
+        name: A1
+      A2:
+        description: To JP10.4
+        name: A2
+      A3:
+        description: To JP10.3 via N$4
+        name: A3
+      A4:
+        description: To JP10.2 via N$3
+        name: A4
+      A5:
+        description: To JP10.1
+        name: A5
+      AREF:
+        description: To JP1.8
+        name: AREF
+      D10:
+        description: To JP1.3, SJ2.2
+        name: D10
+      D11:
+        description: To JP1.4, SJ1.2
+        name: D11
+      D12:
+        description: To JP1.5
+        name: D12
+      D13:
+        description: To JP1.6
+        name: D13
+      D2:
+        description: To JP12.3
+        name: D2
+      D3:
+        description: To JP12.4
+        name: D3
+      D4:
+        description: To JP12.5
+        name: D4
+      D5:
+        description: To JP12.6
+        name: D5
+      D6:
+        description: To JP12.7
+        name: D6
+      D7:
+        description: To JP12.8
+        name: D7
+      D8:
+        description: To JP1.1
+        name: D8
+      D9:
+        description: To JP1.2
+        name: D9
+      GND@0:
+        description: Ground return
+        name: GND
+      GND@1:
+        description: Ground return
+        name: GND
+      GND@2:
+        description: Ground return
+        name: GND
+      IOREF:
+        description: To JP11.7 via N$1
+        name: IOREF
+      NC:
+        description: Reserved position, no symbol pin
+        name: NC
+      RES:
+        description: To ICSP.5, JP11.6 and others
+        name: RESET
+      RX:
+        description: To JP12.1
+        name: RX
+      SCL:
+        description: I2C clock on SCL
+        name: SCL
+      SDA:
+        description: I2C data on SDA
+        name: SDA
+      TX:
+        description: To JP12.2
+        name: TX
+      VIN:
+        description: Supply on VIN
+        name: VIN
+distributors: []
+manufacturers: []
+name_proper: Project sparkfun/Arduino_ProtoShield_Bare_PCB Spark Fun Proto Shield
+  Kit current
+name_readable: Project sparkfun/Arduino_ProtoShield_Bare_PCB Spark Fun Proto Shield
+  Kit current
+name_short: Project sparkfun/Arduino_ProtoShield_Bare_PCB Spark Fun Proto Shield Kit
+  current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: spark_fun_proto_shield_kit
+project_board_name: Spark Fun Proto Shield Kit
+project_board_url: https://github.com/sparkfun/Arduino_ProtoShield_Bare_PCB/blob/master/Hardware/SparkFun_ProtoShield_Kit_rev40.brd
+project_file_basename: SparkFun_ProtoShield_Kit_rev40
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: Hardware
+project_file_path: Hardware/SparkFun_ProtoShield_Kit_rev40
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/Arduino_ProtoShield_Bare_PCB.git
+project_github_repository: Arduino_ProtoShield_Bare_PCB
+project_github_url: https://github.com/sparkfun/Arduino_ProtoShield_Bare_PCB
+project_github_user: sparkfun
+project_match_blocked: {}
+project_match_overrides: {}
+project_review_notes:
+- JP8 is the Arduino R3 interface. 31 of its 32 positions have a board net. The reserved
+  NC position has a physical pad and no mapped symbol pin.
+project_source_format: eagle
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: arduino_proto_shield_bare_pcb
+taxonomy_6: spark_fun_proto_shield_kit
+taxonomy_7: current

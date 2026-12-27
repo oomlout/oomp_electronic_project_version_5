@@ -1,0 +1,86 @@
+connector_overrides:
+  JP1:
+    include: true
+    pins:
+      '1':
+        description: Ground return
+        name: GND
+      '2':
+        description: Supply to U2 pin 8
+        name: VCC
+  U4:
+    include: true
+    pins:
+      '1':
+        description: U2 PB1, LED2 group
+        name: MISO
+      '2':
+        description: Target supply rail
+        name: VCC
+      '3':
+        description: U2 PB2, clock and LED6
+        name: SCK
+      '4':
+        description: U2 PB0, LED1 group
+        name: MOSI
+      '5':
+        description: U2 reset, pull-up R1
+        name: RESET
+      '6':
+        description: Ground return
+        name: GND
+distributors: []
+manufacturers: []
+name_proper: Project sparkfun/Through-Hole_Christmas_Kit Christmas Kit current
+name_readable: Project sparkfun/Through-Hole_Christmas_Kit Christmas Kit current
+name_short: Project sparkfun/Through-Hole_Christmas_Kit Christmas Kit current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: christmas_kit
+project_board_name: Christmas Kit
+project_board_url: https://github.com/sparkfun/Through-Hole_Christmas_Kit/blob/master/Hardware/Christmas_Kit.brd
+project_eagle_dimension_raster:
+  pitch_mm: 0.1016
+  tiles: 29105
+project_file_basename: Christmas_Kit
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: Hardware
+project_file_path: Hardware/Christmas_Kit
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/Through-Hole_Christmas_Kit.git
+project_github_repository: Through-Hole_Christmas_Kit
+project_github_url: https://github.com/sparkfun/Through-Hole_Christmas_Kit
+project_github_user: sparkfun
+project_match_blocked: {}
+project_match_overrides: {}
+project_review_notes:
+- Reference only. The tree outline follows the outer boundary of 29,105 squares on
+  Eagle layer 20. It is an approximate visual extent and cannot establish a milling
+  path.
+- U4 is the six-pad AVR programming header. The ATtiny13 shares MISO, SCK and MOSI
+  with the LED2 group, LED6 and LED1 group respectively. JP1 supplies power.
+project_source_format: eagle
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: through_hole_christmas_kit
+taxonomy_6: christmas_kit
+taxonomy_7: current

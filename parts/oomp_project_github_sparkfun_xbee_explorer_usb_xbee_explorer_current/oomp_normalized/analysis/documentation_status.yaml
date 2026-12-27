@@ -1,0 +1,96 @@
+id: oomp_project_github_sparkfun_xbee_explorer_usb_xbee_explorer_current
+title: XBee Explorer
+manufacturer: sparkfun
+revision: current
+function:
+- radio
+- interface
+function_source: inferred
+complexity: moderate
+interface: []
+form_factor:
+- Landscape
+block_part_id:
+- functional_block_communication_handshake_xbee_sparkfun_xbee_explorer_design_462024126416a962_layout_1918b344e1c8af66
+- functional_block_communication_radio_xbee_sparkfun_xbee_explorer_design_3b4ca5859a776d78_layout_fdcde6bf74d9c55c
+- functional_block_communication_usb_filter_dual_rc_sparkfun_xbee_explorer_design_11f68b6f943494bd_layout_041c114a4b8c2a39
+- functional_block_communication_usb_uart_ft231xs_sparkfun_xbee_explorer_design_997123f4ea65b9f1_layout_bdedc42e48c61601
+- functional_block_connector_header_xbee_sparkfun_xbee_explorer_design_091e7fcd6cca01ae_layout_a2dd97db8e7a0683
+- functional_block_connector_usb_mini_b_sparkfun_xbee_explorer_design_fd241f9c565f1485_layout_e5ef8174b9a01840
+- functional_block_indicator_status_xbee_sparkfun_xbee_explorer_design_e789c96ca2920bb8_layout_c2139e10c47399d8
+- functional_block_power_supply_linear_regulator_3_3_volt_mic5219_sparkfun_xbee_explorer_design_dd2708c4b63d91b8_layout_09f55fe6ee6f29f2
+functional_blocks: available
+width: 35.56
+height: 27.94
+components: 23
+pins: 31
+layers: 2
+tracks: 201
+vias: 22
+sheet_count: 1
+net_count: 36
+plots:
+- F.Cu
+- B.Cu
+- F.Paste
+- B.Paste
+- F.Silkscreen
+- B.Silkscreen
+- F.Mask
+- B.Mask
+- Edge.Cuts
+- F.CrtYd
+- B.CrtYd
+- F.Fab
+- B.Fab
+schematic_scope: project
+source_hashes_match: true
+source_files: 3
+pcb_hashes_agree: true
+interface_nets: {}
+status:
+  identification:
+    state: verified
+    evidence:
+    - config/part_details/oomp_project_github_sparkfun_xbee_explorer_usb_xbee_explorer_current/working.yaml
+    - config/part_details/oomp_project_github_sparkfun_xbee_explorer_usb_xbee_explorer_current/original/source_manifest.yaml
+    - parts/oomp_project_github_sparkfun_xbee_explorer_usb_xbee_explorer_current/oomp_normalized/presentation/bom.csv
+    next_action: Confirm the board marking against the source revision.
+  mechanical:
+    state: verified
+    evidence:
+    - config/part_details/oomp_project_github_sparkfun_xbee_explorer_usb_xbee_explorer_current/working.yaml
+    - parts/oomp_project_github_sparkfun_xbee_explorer_usb_xbee_explorer_current/oomp_normalized/presentation/images/dimensions_a4.pdf
+    - parts/oomp_project_github_sparkfun_xbee_explorer_usb_xbee_explorer_current/oomp_normalized/generated_reference.json
+    - parts/oomp_project_github_sparkfun_xbee_explorer_usb_xbee_explorer_current/oomp_normalized/mcp_assets/layers.json
+    next_action: Check printed dimensions and hole centres against the physical board.
+  electrical:
+    state: partial
+    evidence:
+    - parts/oomp_project_github_sparkfun_xbee_explorer_usb_xbee_explorer_current/oomp_normalized/presentation/bom.csv
+    - parts/oomp_project_github_sparkfun_xbee_explorer_usb_xbee_explorer_current/oomp_normalized/presentation/pinout.csv
+    - parts/oomp_project_github_sparkfun_xbee_explorer_usb_xbee_explorer_current/oomp_normalized/mcp_assets/schematic/sheets.pdf
+    - parts/oomp_project_github_sparkfun_xbee_explorer_usb_xbee_explorer_current/oomp_normalized/mcp_assets/schematic/netlist.json
+    - parts/oomp_project_github_sparkfun_xbee_explorer_usb_xbee_explorer_current/oomp_normalized/mcp_assets/layers.json
+    - parts/oomp_project_github_sparkfun_xbee_explorer_usb_xbee_explorer_current/oomp_normalized/mcp_assets/routing.json
+    next_action: Resolve blank pin nets against the schematic.
+  explanation:
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_sparkfun_xbee_explorer_usb_xbee_explorer_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_sparkfun_xbee_explorer_usb_xbee_explorer_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
+  illustrations:
+    state: partial
+    evidence:
+    - parts/oomp_project_github_sparkfun_xbee_explorer_usb_xbee_explorer_current/oomp_normalized/presentation/previews/survey.webp
+    - parts/oomp_project_github_sparkfun_xbee_explorer_usb_xbee_explorer_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_sparkfun_xbee_explorer_usb_xbee_explorer_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Assess pad and net evidence for an identification guide after the pilot.
+  review:
+    state: missing
+    evidence: []
+    next_action: Obtain a named, dated documentation review with scope and findings.
+applicability:
+  sheet_annotations: pending
+  outline_overlay: pending

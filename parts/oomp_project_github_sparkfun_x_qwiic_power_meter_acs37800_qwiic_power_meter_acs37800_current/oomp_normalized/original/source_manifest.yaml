@@ -1,7 +1,12 @@
-format: missing
+format: eagle
 upstream_repository: https://github.com/sparkfunX/Qwiic_Power_Meter-ACS37800.git
 upstream_ref: master
 upstream_design: Hardware/Qwiic_Power_Meter-ACS37800
-files: []
-warnings:
-- No saved board design found; source acquisition required.
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/sparkfunX/Qwiic_Power_Meter-ACS37800/master/Hardware/Qwiic_Power_Meter-ACS37800.brd
+  sha256: 388c45180de6dd5a3817a892e2ea26ca6afcc4ba24a0894da303216dab6fcbdf
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/sparkfunX/Qwiic_Power_Meter-ACS37800/master/Hardware/Qwiic_Power_Meter-ACS37800.sch
+  sha256: de9934eec37a2e82701fccb1cd57d381fece9bae2c389be4b6756a46790089f2
+warnings: []

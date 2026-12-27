@@ -1,0 +1,145 @@
+distributors: []
+manufacturers: []
+name_proper: Project sparkfun/MagJack_Breakout Mag Jack Breakout current
+name_readable: Project sparkfun/MagJack_Breakout Mag Jack Breakout current
+name_short: Project sparkfun/MagJack_Breakout Mag Jack Breakout current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: mag_jack_breakout
+project_board_name: Mag Jack Breakout
+project_board_url: https://github.com/sparkfun/MagJack_Breakout/blob/master/Hardware/MagJack_Breakout.brd
+project_file_basename: MagJack_Breakout
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: Hardware
+project_file_path: Hardware/MagJack_Breakout
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/MagJack_Breakout.git
+project_github_repository: MagJack_Breakout
+project_github_url: https://github.com/sparkfun/MagJack_Breakout
+project_github_user: sparkfun
+project_match_blocked: {}
+project_match_overrides: {}
+project_products:
+- product_id: '13021'
+  product_url: https://www.sparkfun.com/products/13021
+  provider: sparkfun
+  title: SparkFun RJ45 MagJack Breakout
+project_review_notes:
+- JP1 pad 1 ties both jack shield contacts together. Pads 2–5 expose the green and yellow LED pairs. Pads 6–13 reach
+  J1 pads 8–1 in reverse order. These are footprint connections. Verify the jack pinout separately before inferring
+  cable signals.
+project_source_format: eagle
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: mag_jack_breakout
+taxonomy_6: mag_jack_breakout
+taxonomy_7: current
+connector_overrides:
+  JP1:
+    include: true
+    pins:
+      '1':
+        name: SH
+        description: Jack shield to J1.M1/M2
+      '2':
+        name: G-
+        description: Green LED cathode to J1.12
+      '3':
+        name: G+
+        description: Green LED anode to J1.11
+      '4':
+        name: Y-
+        description: Yellow LED cathode to J1.10
+      '5':
+        name: Y+
+        description: Yellow LED anode to J1.9
+      '6':
+        name: P8
+        description: Jack signal to J1.8
+      '7':
+        name: P7
+        description: Jack signal to J1.7
+      '8':
+        name: P6
+        description: Jack signal to J1.6
+      '9':
+        name: P5
+        description: Jack signal to J1.5
+      '10':
+        name: P4
+        description: Jack signal to J1.4
+      '11':
+        name: P3
+        description: Jack signal to J1.3
+      '12':
+        name: P2
+        description: Jack signal to J1.2
+      '13':
+        name: P1
+        description: Jack signal to J1.1
+  J1:
+    include: true
+    pins:
+      '8':
+        name: P8
+        description: Jack signal to JP1.6
+      '7':
+        name: P7
+        description: Jack signal to JP1.7
+      '6':
+        name: P6
+        description: Jack signal to JP1.8
+      '4':
+        name: P4
+        description: Jack signal to JP1.10
+      '2':
+        name: P2
+        description: Jack signal to JP1.12
+      '5':
+        name: P5
+        description: Jack signal to JP1.9
+      '3':
+        name: P3
+        description: Jack signal to JP1.11
+      '1':
+        name: P1
+        description: Jack signal to JP1.13
+      M1:
+        name: SH
+        description: Jack shield to JP1.1
+      M2:
+        name: SH
+        description: Jack shield to JP1.1
+      '9':
+        name: Y+
+        description: Yellow LED anode to JP1.5
+      '12':
+        name: G-
+        description: Green LED cathode to JP1.2
+      '11':
+        name: G+
+        description: Green LED anode to JP1.3
+      '10':
+        name: Y-
+        description: Yellow LED cathode to JP1.4
+

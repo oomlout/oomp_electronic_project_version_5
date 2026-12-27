@@ -1,0 +1,80 @@
+connector_overrides:
+  BATB-0:
+    include: true
+    pins:
+      '1':
+        description: Coin cell negative return
+        name: '- GND'
+  BATB-2:
+    include: true
+    pins:
+      '1':
+        description: Coin cell negative return
+        name: '- GND'
+  BATT+0:
+    include: true
+    pins:
+      '1':
+        description: Switched positive from S1 on N$2
+        name: + OUT
+  BATT+2:
+    include: true
+    pins:
+      '1':
+        description: Switched positive from S1 on N$2
+        name: + OUT
+distributors: []
+manufacturers: []
+name_proper: Project sparkfun/LilyPad_Coin_Cell_Battery_Holder-Switched Sparkfun Lily
+  Pad Switched Battery current
+name_readable: Project sparkfun/LilyPad_Coin_Cell_Battery_Holder-Switched Sparkfun
+  Lily Pad Switched Battery current
+name_short: Project sparkfun/LilyPad_Coin_Cell_Battery_Holder-Switched Sparkfun Lily
+  Pad Switched Battery current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: sparkfun_lily_pad_switched_battery
+project_board_name: Sparkfun Lily Pad Switched Battery
+project_board_url: https://github.com/sparkfun/LilyPad_Coin_Cell_Battery_Holder-Switched/blob/master/Hardware/Sparkfun_LilyPad-Switched-Battery.brd
+project_file_basename: Sparkfun_LilyPad-Switched-Battery
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: Hardware
+project_file_path: Hardware/Sparkfun_LilyPad-Switched-Battery
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/LilyPad_Coin_Cell_Battery_Holder-Switched.git
+project_github_repository: LilyPad_Coin_Cell_Battery_Holder-Switched
+project_github_url: https://github.com/sparkfun/LilyPad_Coin_Cell_Battery_Holder-Switched
+project_github_user: sparkfun
+project_match_blocked: {}
+project_match_overrides: {}
+project_review_notes:
+- The two case variants of the board filename have identical v13 CAD bytes and share
+  the Sparkfun schematic. This filename matches the schematic exactly. The alternate
+  ID is oomp_project_github_sparkfun_lily_pad_coin_cell_battery_holder_switched_spark_fun_lily_pad_switched_battery_current.
+- Eagle BATT+ and BATB- are BATT+0 and BATB-0 in KiCad. S1 connects battery positive
+  to N$2. All four SEWTAP6 contacts are copper sewing pads.
+project_source_format: eagle
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: lily_pad_coin_cell_battery_holder_switched
+taxonomy_6: sparkfun_lily_pad_switched_battery
+taxonomy_7: current

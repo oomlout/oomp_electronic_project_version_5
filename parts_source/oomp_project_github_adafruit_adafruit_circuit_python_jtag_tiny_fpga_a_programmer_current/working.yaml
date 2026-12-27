@@ -1,0 +1,170 @@
+connector_overrides:
+  D+:
+    include: true
+    pins:
+      '1':
+        description: USB data plus test pad
+        name: D+
+  D-:
+    include: true
+    pins:
+      '1':
+        description: USB data minus test pad
+        name: D-
+  J1:
+    include: true
+    pins:
+      '1':
+        description: USB 5 V supply
+        name: VBUS
+      '2':
+        description: USB data minus to U1 pin 11
+        name: D-
+      '3':
+        description: USB data plus to U1 pin 12
+        name: D+
+      '4':
+        description: USB ID contact
+        name: ID
+      '5':
+        description: Ground return
+        name: GND
+      '6':
+        description: Grounded USB shell land
+        name: Shield
+  J2:
+    include: true
+    pins:
+      '1':
+        description: JTAG mode select on RC5
+        name: TMS
+      '2':
+        description: JTAG clock on RC4
+        name: TCK
+      '3':
+        description: JTAG data into target on RC3
+        name: TDI
+      '4':
+        description: Ground reference
+        name: GND
+      '5':
+        description: JTAG data from target on RC2
+        name: TDO
+  J3:
+    include: true
+    pins:
+      '1':
+        description: Programming voltage and reset
+        name: VPP
+      '2':
+        description: 3.3 V rail
+        name: +3V3
+      '3':
+        description: Ground return
+        name: GND
+      '4':
+        description: Programming data on RC0
+        name: ICSPDAT
+      '5':
+        description: Programming clock on RC1
+        name: ICSPCLK
+      '6':
+        description: No other connected PCB pad
+  J4:
+    include: true
+    pins:
+      '1':
+        description: Ground return
+        name: GND
+      '2':
+        description: 3.3 V rail
+        name: +3V3
+      '3':
+        description: U1 general purpose I/O
+        name: RA5
+      '4':
+        description: U1 general purpose I/O
+        name: RA4
+      '5':
+        description: Shared with programming data
+        name: RC0
+      '6':
+        description: Shared with programming clock
+        name: RC1
+  VUSB:
+    include: true
+    pins:
+      '1':
+        description: USB supply test pad
+        name: VBUS
+distributors: []
+manufacturers: []
+name_proper: Project adafruit/Adafruit_CircuitPython_JTAG Tiny FPGA A Programmer current
+name_readable: Project adafruit/Adafruit_CircuitPython_JTAG Tiny FPGA A Programmer
+  current
+name_short: Project adafruit/Adafruit_CircuitPython_JTAG Tiny FPGA A Programmer current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: tiny_fpga_a_programmer
+project_board_features:
+- common_net: true
+  footprint: Measurement_Points:Measurement_Point_Round-SMD-Pad_Small
+  reason: Single exposed copper probe pads for USB data and supply.
+  references:
+  - D+
+  - D-
+  - VUSB
+project_board_name: Tiny FPGA A Programmer
+project_board_url: https://github.com/adafruit/Adafruit_CircuitPython_JTAG/blob/main/board/TinyFPGA-A-Programmer.kicad_pcb
+project_file_basename: TinyFPGA-A-Programmer
+project_file_extensions:
+- .kicad_pcb
+project_file_folder: board
+project_file_path: board/TinyFPGA-A-Programmer
+project_file_path_original: ''
+project_git_ref: main
+project_git_url: https://github.com/adafruit/Adafruit_CircuitPython_JTAG.git
+project_github_repository: Adafruit_CircuitPython_JTAG
+project_github_url: https://github.com/adafruit/Adafruit_CircuitPython_JTAG
+project_github_user: adafruit
+project_legacy_kicad_sources:
+- board/TinyFPGA-A-Programmer-cache.lib
+- board/TinyFPGA-A-Programmer.pro
+- board/TinyFPGA-A-Programmer.sch
+project_match_blocked: {}
+project_match_overrides: {}
+project_review_notes:
+- At 5b5dea36851d35875de9edec2523eaacf0cae461 the cache contains all ten symbol types
+  in the root sheet. Verify electrical connectivity before accepting a modern conversion.
+- J2 has a single schematic path /598412AC and four physical locations. One surface
+  mount and three through-hole footprints share the five nets. The guide shows all
+  four locations. Check the intended assembly before ordering headers.
+- TP1, TP2 and TP3 correspond by schematic path to D+, D- and VUSB on the PCB. These
+  are smaller test pads than the schematic footprint names indicate. The six J1 lands
+  numbered 6 are grounded shield connections.
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.kicad_pcb
+  - legacy_kicad/TinyFPGA-A-Programmer-cache.lib
+  - legacy_kicad/TinyFPGA-A-Programmer.pro
+  - legacy_kicad/TinyFPGA-A-Programmer.sch
+  - LICENSE
+  - README.upstream.md
+  folder: original
+  format: kicad
+  warnings:
+  - Legacy Eeschema source preserved in legacy_kicad. Verify symbols and hierarchy
+    before conversion.
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_circuit_python_jtag
+taxonomy_6: tiny_fpga_a_programmer
+taxonomy_7: current

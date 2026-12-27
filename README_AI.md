@@ -1,0 +1,85 @@
+# OOMP electronic projects for agents
+
+Start with [the human overview](README.md), [the board schema](config/part_details/README.md) and [asset coverage](report/board_assets.md). This is an AI-assisted reference collection. Keep original evidence, generated facts, inferred descriptions and human review decisions distinguishable.
+
+## Rebuild one board
+
+For queue ingestion see [Terra's runbook](boards/ingestion/README.md). The [source worker](boards/ingestion/sources/working.py) consumes completed import packets and preserves the inspected Git commit alongside each source hash.
+
+The [December 2026 ingestion report](report/board_ingestion_2026_12_26.md) lists the 916 additions and links to the original manifests for each schematic exception. Use the [full asset inventory](report/board_assets.md) for collection-wide counts.
+
+For an acquired Eagle pair use `py -3 -m boards.ingestion.eagle.contacts.working <id> <reference> --check-guide` to compare a published pin table with the source PCB and schematic. See [host contacts](boards/ingestion/README.md#raspberry-pi-and-pico-host-contacts) for limitations and examples.
+
+To audit completed ingestion records use `py -3 -m boards.ingestion.status.working --verify-sources --verify-pinouts --json`. The [contact audit](boards/ingestion/audit/pinouts/working.py) compares generated tables with authored connector overrides. Retain the independent review of physical connectors and page previews.
+
+Use `.\.venv\Scripts\python.exe -m boards.ingestion.audit.features.working` to [check current feature rules](boards/ingestion/audit/features/working.py) against saved analyses, published bills of materials, host contacts and SMD copper faces. Append one or more board IDs for a targeted check.
+
+Read the current queue with `py -3 -m boards.ingestion.status.working`. Use the [serial importer](boards/ingestion/intake/working.py) for repository discovery, the [publisher](boards/ingestion/publish/working.py) for verified reference and MCP builds, and the [full build audit](boards/ingestion/audit/working.py) for exported models, assembly files and electrical findings. A successful repository import only establishes that the queue was processed.
+
+From the repository root, use the exact folder name from `config/part_details/`.
+
+```powershell
+$id = 'oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current'
+.\make.bat $id
+.\make.bat $id --assets-only
+.\action_generate_board_assets.bat $id --extract-only
+```
+
+The first command populates, converts, matches and publishes. The second just redraws changed references from existing results. The third updates the generated CAD block alone. None of these commands publish to Git. For a missing upstream source set add `--fetch` to the first command. Use `--full` for the established normalized production and Blender workflow. Add `--cad-exports` when STEP and KiCad checks are needed. Some older batch launchers include Git checkpoints.
+
+## Functional block research
+
+See the [Wave A report](report/functional_blocks/harvest/wave_a/README.md), [agent instructions](boards/functional_blocks/AGENTS.md) and [build guide](boards/functional_blocks/README.md). Run `python -m boards.functional_blocks.working --check` to verify the ten approved board partitions. Query `search_functional_blocks` for assigned examples. Keep source-only examples separate from completed partitions.
+
+## Module map
+
+For schematic research use the [MCP workflow](mcp_server/AI.md#follow-a-schematic-before-inspecting-copper). Generate saved netlists and sheet PDFs with `action_generate_mcp_schematics.bat <id>`. See [coverage and source limitations](report/mcp_schematics.md). Read schematic pin assignments before using PCB trace lengths.
+
+Keep new capabilities in a named folder with a small `working.py`. Keep entry points thin. Use package imports from the repository root.
+
+| Responsibility | Implementation |
+| --- | --- |
+| Circuit inspection | [KiCad netlist and sheet parser](boards/cad/schematic/working.py), [MCP cache](mcp_server/schematic/working.py), [schematic and PCB comparison](mcp_server/schematic/compare/working.py) |
+| One-board orchestration | [boards/build](boards/build/working.py) |
+| Offline KiCad dataset | [Windows build and validation commands](dataset_generator/README.md), [source adapter](boards/dataset/working.py), [generator](dataset_generator/working.py) |
+| KiCad fundamentals | [Local commands and test procedure](dataset_generator/fundamentals/README.md), [practice recorder](boards/practice/working.py), [offline generator](dataset_generator/fundamentals/working.py), [curriculum preparation](boards/curriculum/working.py) |
+| Combined Hugging Face dataset | [Publication instructions](boards/huggingface/curriculum/README.md), [release audit](boards/huggingface/curriculum/audit.py), [card and examples](boards/huggingface/curriculum/working.py) |
+| KiCad with OOMP | [Generation, offline replay and testing](boards/kicad_with_oomp/README.md), [CLI](boards/kicad_with_oomp/working.py), [MCP evidence](dataset_generator/kicad_with_oomp/evidence.py), [geometric preferences](dataset_generator/kicad_with_oomp/layout.py) |
+| Taxonomy and portable YAML | [definitions](boards/definitions/working.py), [GitHub fields](boards/definitions/github/working.py), [harvest](boards/definitions/harvest/working.py) |
+| Original CAD | [acquisition](boards/definitions/download/working.py), [materialization](boards/definitions/sources/working.py), [legacy migration](boards/definitions/migrate/working.py) |
+| Saved records | [population](boards/population/working.py), [inventory](working_oomp_board_index.py) |
+| Conversion, matching and rendering | [normalized runner](action_run_normalized_eagle.py), [stage adapter](kicad_agents/project_stages.py), [matcher](kicad_agents/oomp_matching_agent.py) |
+| CAD evidence | [extraction](boards/cad/working.py), [outline](boards/cad/outline/working.py), [connectors](boards/cad/connectors/working.py), [YAML update](boards/cad/record/working.py) |
+| Sheets and previews | [package](boards/presentation/working.py), [drawing frame](boards/presentation/sheet/working.py), [dimensions](boards/presentation/dimensions/working.py), [pinout](boards/presentation/pinout/working.py), [overview](boards/presentation/reference/working.py) |
+| Optional manufacturing references | [KiCad exports](boards/cad/exports/working.py) |
+| Publishing | [managed assets](boards/presentation/publication/working.py), [board documentation](boards/documentation/working.py), [verification](boards/verification/working.py) |
+
+## Ownership and evidence
+
+- Keep authored changes above the generated CAD marker in `config/part_details/<id>/working.yaml`. Preserve the ID and previous reviews. The top-level `cad` field is reserved. Use quoted pad numbers in `connector_overrides`.
+- Original data belongs in the same definition folder under `original/`. Preserve hierarchical paths. Check hashes and capture the upstream URL and revision. Keep product evidence in `config/harvested/`. The shortlist in `config/boards.yaml` may contain products without CAD.
+- Population derives `parts_source/<id>/working.yaml` and `parts/<id>/working.yaml`. Preserve `original/`, use `original_converted/` for the pre-match KiCad design, keep linked CAD and reports under `oomp/`, publish human-facing assets under `presentation/`, and store routing and layer caches under `mcp_assets/`.
+- For design research read the [MCP agent guide](mcp_server/AI.md) and [setup instructions](mcp_server/README.md). Start with `catalog_summary` and `search_boards`. Refresh the server index after changing project inputs. Distinguish total routed copper on a net from a path between pads.
+- The [component library](BUILDING.md#component-library-setup) is read-only here. Accepted matches link to `https://oom.lt/<oomp_id>`. Keep proposed IDs separate. Review match failures in `oomp/matches.json` and `presentation/unmatched_parts.json`.
+- CAD geometry comes from Edge.Cuts. Connector detection is heuristic. Keep native numbering and check views against both faces. Distinguish signal pads from numbered shield tabs. Treat missing net names, ambiguous supply levels and unlabelled pins as unresolved.
+- `board_reference.pdf` is one page. `contact_sheet.pdf` contains every drawing and pin table page. PNG and SVG drawings preview page one. CSV files preserve complete values. `survey.png` combines the sheets and an available board view.
+- Check `oomp_normalized/generated_reference.json` for file hashes and `generated_exports.json` for the optional KiCad source and version. Temporary builds, local publication ledgers and analysis stay under `data_not_in_git/`. Resolve edits before replacing a managed asset.
+
+## Validation
+
+Run `python -m pytest -q tests/test_modular_boards.py tests/test_project_definitions.py tests/test_harvested_projects.py`. For a batch use `action_generate_board_assets.bat all --jobs 3`, then `python -m boards.verification.working` and `python tools/update_readme_status.py`. Inspect `build/board_assets/verified.json` and the coverage report. Visually inspect a portrait board, a circular outline, a multi-page header and any edited example. An exported check report alone does not establish manufacturability.
+
+## Local functional catalogue
+
+The [dashboard](report/functional_blocks/harvest/catalogue/dashboard.md) tracks the [frozen assignments](report/functional_blocks/harvest/catalogue/queue.csv), independently of the ten baseline projects. The per-ID ledger records the latest acceptance decision. Generated proposals, search results and nearby layouts are evidence for review. They do not imply approval, an ideal or hardware testing.
+
+Run `.venv\Scripts\python.exe -m boards.functional_blocks.catalogue.working --check` before resuming with `--resume`. The lead holds the local generation lock. An unfinished review stops automatic advancement at the wave boundary. Use `--targets SHORT ...` for local repairs. Run the `audit.working`, `verify.working` and `review.working` modules inside `boards.functional_blocks.catalogue` with the wave letter in that order. The review needs the independent electrical and visual receipts. See the [guide](boards/functional_blocks/AGENTS.md) for evidence requirements and the [wave reviews](report/functional_blocks/harvest/catalogue/reviews) for corrections.
+
+For Wave G onward, run `python -m boards.functional_blocks.catalogue.headers.index.working G` with the current wave before review. Without a wave it checks all generated boards. Browse [headers by function](navigation/functional_block/connector/header/BY_FUNCTION.md) or call `search_functional_blocks(board="abac98", header_type="spi")`. A single header can expose several buses. Check `header_evidence` for the net, peer references and pins and `catalogue_status` for incomplete evidence.
+
+### Frozen catalogue verification
+
+Start with [the review and restart notes](report/functional_blocks/harvest/catalogue/README.md#restart-and-correction-checks). For an inspection use the full project ID and `search_functional_blocks`. Check `board_review` even on a zero-hit result. An isolated sheet or an unassigned pad cannot establish an external connection. For a split component use the numeric sheet and unit from its schematic placements. The MCP layer supplements verified cross-sheet locations and returns shield warnings without changing the XML cache.
+
+Use `python -m boards.functional_blocks.catalogue.headers.verify.working` to verify functions and pin links. After all wave receipts are present, run `python -m boards.functional_blocks.catalogue.reconcile.working` and then `python -m boards.functional_blocks.catalogue.restart.working --closed`. The first command rebuilds the local inventory and decision reports. The second compares hashes and timestamps across an actual resume. Keep the working tree quiet during these checks. An error requires inspecting the identified file or board before targeting a rebuild.
+

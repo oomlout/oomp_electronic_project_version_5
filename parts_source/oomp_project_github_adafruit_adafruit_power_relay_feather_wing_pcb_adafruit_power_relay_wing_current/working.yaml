@@ -1,0 +1,170 @@
+connector_overrides:
+  JP1:
+    include: true
+    pins:
+      '1':
+        description: Linked to COM with coil off
+        name: NC
+      '2':
+        description: Common switched contact
+        name: COM
+      '3':
+        description: Linked to COM with coil on
+        name: 'NO'
+  JP2:
+    include: true
+    pins:
+      '1':
+        description: Relay drive via R1 to Q1 base
+        name: CTRL
+  MS2:
+    include: true
+    pins:
+      '1':
+        description: Active-low reset via SW1
+        name: '!RESET'
+      '10':
+        description: Relay control via SJ7
+        name: A5
+      '11':
+        description: Relay control via SJ8
+        name: SCK
+      '12':
+        description: Relay control via SJ9
+        name: MOSI
+      '13':
+        description: No other PCB contact
+        name: MISO
+      '14':
+        description: No other PCB contact
+        name: RX
+      '15':
+        description: No other PCB contact
+        name: TX
+      '16':
+        description: No other PCB contact
+        name: NC
+      '17':
+        description: No other PCB contact
+        name: SDA
+      '18':
+        description: No other PCB contact
+        name: SCL
+      '19':
+        description: No other PCB contact
+        name: D5
+      '2':
+        description: Supply rail on 3.3V
+        name: 3V
+      '20':
+        description: No other PCB contact
+        name: D6
+      '21':
+        description: Relay control via SJ16
+        name: D9
+      '22':
+        description: Relay control via SJ17
+        name: D10
+      '23':
+        description: Relay control via SJ19
+        name: D11
+      '24':
+        description: Relay control via SJ18
+        name: D12
+      '25':
+        description: Relay control via SJ20
+        name: D13
+      '26':
+        description: No other PCB contact
+        name: USB
+      '27':
+        description: No other PCB contact
+        name: EN
+      '28':
+        description: No other PCB contact
+        name: VBAT
+      '3':
+        description: No other PCB contact
+        name: AREF
+      '4':
+        description: Ground return
+        name: GND
+      '5':
+        description: Relay control via SJ2
+        name: A0
+      '6':
+        description: Relay control via SJ3
+        name: A1
+      '7':
+        description: Relay control via SJ4
+        name: A2
+      '8':
+        description: No other PCB contact
+        name: A3
+      '9':
+        description: No other PCB contact
+        name: A4
+distributors: []
+manufacturers: []
+name_proper: Project adafruit/Adafruit-Power-Relay-FeatherWing-PCB Adafruit Power
+  Relay Wing current
+name_readable: Project adafruit/Adafruit-Power-Relay-FeatherWing-PCB Adafruit Power
+  Relay Wing current
+name_short: Project adafruit/Adafruit-Power-Relay-FeatherWing-PCB Adafruit Power Relay
+  Wing current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: adafruit_power_relay_wing
+project_board_name: Adafruit Power Relay Wing
+project_board_url: https://github.com/adafruit/Adafruit-Power-Relay-FeatherWing-PCB/blob/master/Adafruit%20PowerRelay%20Wing.brd
+project_file_basename: Adafruit PowerRelay Wing
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: ''
+project_file_path: Adafruit PowerRelay Wing
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/adafruit/Adafruit-Power-Relay-FeatherWing-PCB.git
+project_github_repository: Adafruit-Power-Relay-FeatherWing-PCB
+project_github_url: https://github.com/adafruit/Adafruit-Power-Relay-FeatherWing-PCB
+project_github_user: adafruit
+project_match_blocked: {}
+project_match_overrides: {}
+project_products:
+- board_type: breakout
+  product_id: '3191'
+  product_url: https://www.adafruit.com/product/3191
+  provider: adafruit
+  title: Adafruit Power Relay FeatherWing
+project_review_notes:
+- MS2 supplies the 28 Feather positions. The Eagle schematic and PCB agree on the
+  net for each pad. P$1 and P$2 are mechanical holes.
+- The relay uses MS2. Check solder links to RELAYSIGNAL before selecting the control
+  pin. The JP1 legend and relay U$1 contacts identify pin 1 as NC, pin 2 as common
+  and pin 3 as NO.
+- JP2.1 is the RELAYSIGNAL input to R1 and the Q1 base. It shares the control line
+  with the Feather solder selectors. SJ1 links the indicator LED to the coil driver.
+project_source_format: eagle
+project_sparse_checkout: false
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_power_relay_feather_wing_pcb
+taxonomy_6: adafruit_power_relay_wing
+taxonomy_7: current

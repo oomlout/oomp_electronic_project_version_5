@@ -1,0 +1,124 @@
+connector_overrides:
+  J1:
+    include: true
+    pins:
+      '1':
+        description: 5 V supply shared with J7
+        name: +5V
+  J2:
+    include: true
+    pins:
+      '1':
+        description: Clock input to U1 pad 2
+        name: CI
+  J3:
+    include: true
+    pins:
+      '1':
+        description: Data input to U1 pad 1
+        name: DI
+  J4:
+    include: true
+    pins:
+      '1':
+        description: Ground shared with J8
+        name: GND
+  J5:
+    include: true
+    pins:
+      '1':
+        description: Clock output from U4 pad 5
+        name: CO
+  J6:
+    include: true
+    pins:
+      '1':
+        description: Data output from U4 pad 6
+        name: DO
+  J7:
+    include: true
+    pins:
+      '1':
+        description: 5 V supply shared with J1
+        name: +5V
+  J8:
+    include: true
+    pins:
+      '1':
+        description: Ground shared with J4
+        name: GND
+distributors: []
+manufacturers: []
+name_proper: Project sparkfun/Lumenati_4-pack Lumenati 4 pack current
+name_readable: Project sparkfun/Lumenati_4-pack Lumenati 4 pack current
+name_short: Project sparkfun/Lumenati_4-pack Lumenati 4 pack current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: lumenati_4_pack
+project_board_features:
+- common_net: true
+  footprint: Pete:solder_pad_2
+  reason: Individual back copper pads provide power and daisy chain connections.
+  references:
+  - J1
+  - J2
+  - J3
+  - J4
+  - J5
+  - J6
+  - J7
+  - J8
+project_board_name: Lumenati 4 pack
+project_board_url: https://github.com/sparkfun/Lumenati_4-pack/blob/master/Hardware/Lumenati_4-pack.kicad_pcb
+project_file_basename: Lumenati_4-pack
+project_file_extensions:
+- .kicad_pcb
+project_file_folder: Hardware
+project_file_path: Hardware/Lumenati_4-pack
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/Lumenati_4-pack.git
+project_github_repository: Lumenati_4-pack
+project_github_url: https://github.com/sparkfun/Lumenati_4-pack
+project_github_user: sparkfun
+project_legacy_kicad_sources:
+- Hardware/Lumenati_4-pack.pro
+- Hardware/Lumenati_4-pack.sch
+project_match_blocked: {}
+project_match_overrides: {}
+project_products:
+- product_id: '14353'
+  product_url: https://www.sparkfun.com/products/14353
+  provider: sparkfun
+  title: SparkFun Lumenati 4-pack
+project_review_notes:
+- At 20f09e72a070a05e63a345e0f908985e3df78dd2 all four LED and eight connector records
+  agree. C1 to C4 read C on the PCB and 0.1uF in the schematic, with different footprint
+  identifiers. Check connectivity and library pins before accepting a conversion.
+- The 4-pack places 5 V on J1. Input clock and data start at J2 and J3. The LED chain
+  ends at U4.
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.kicad_pcb
+  - legacy_kicad/Lumenati_4-pack.pro
+  - legacy_kicad/Lumenati_4-pack.sch
+  - LICENSE.md
+  - README.upstream.md
+  folder: original
+  format: kicad
+  warnings:
+  - Legacy Eeschema source preserved in legacy_kicad. Verify symbols and hierarchy
+    before conversion.
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: lumenati_4_pack
+taxonomy_6: lumenati_4_pack
+taxonomy_7: current

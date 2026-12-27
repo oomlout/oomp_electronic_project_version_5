@@ -1,0 +1,247 @@
+connector_overrides:
+  J1:
+    include: true
+    pins:
+      '1':
+        description: Left speaker negative
+        name: OUT_LEFT-
+      '2':
+        description: Left speaker positive
+        name: OUT_LEFT+
+  J2:
+    include: true
+    pins:
+      '1':
+        description: Right speaker positive
+        name: OUT_RIGHT+
+      '2':
+        description: Right speaker negative
+        name: OUT_RIGHT-
+  JP1:
+    include: true
+    pins:
+      '1':
+        description: Feather battery rail
+        name: VBAT
+      '10':
+        description: microSD chip select
+        name: D5
+      '11':
+        description: I2C clock
+        name: SCL
+      '12':
+        description: I2C data
+        name: SDA
+      '2':
+        description: Feather regulator enable
+        name: EN
+      '3':
+        description: USB supply
+        name: USB
+      '4':
+        description: Digital pin D13
+        name: D13
+      '5':
+        description: Digital pin D12
+        name: D12
+      '6':
+        description: Digital pin D11
+        name: D11
+      '7':
+        description: VS1053 data select
+        name: D10
+      '8':
+        description: VS1053 data request
+        name: D9
+      '9':
+        description: VS1053 command select
+        name: D6
+  JP3:
+    include: true
+    pins:
+      '1':
+        description: Reserved host position
+        name: NC
+      '10':
+        description: Analog pin A2
+        name: A2
+      '11':
+        description: Analog pin A1
+        name: A1
+      '12':
+        description: Analog pin A0
+        name: A0
+      '13':
+        description: Ground return
+        name: GND
+      '2':
+        description: Host TX to VS1053 RX
+        name: TX
+      '3':
+        description: Host serial receive
+        name: RX
+      '4':
+        description: Codec or microSD to host
+        name: MISO
+      '5':
+        description: Host to codec or microSD
+        name: MOSI
+      '6':
+        description: Codec and microSD clock
+        name: SCK
+      '7':
+        description: Analog pin A5
+        name: A5
+      '8':
+        description: Analog pin A4
+        name: A4
+      '9':
+        description: Analog pin A3
+        name: A3
+  JP5:
+    include: true
+    pins:
+      '1':
+        description: VS1053 reset
+        name: MP3RST
+  MS1:
+    include: true
+    pins:
+      '1':
+        description: Feather reset
+        name: '!RESET'
+      '10':
+        description: Analog pin A5
+        name: A5
+      '11':
+        description: Codec and microSD clock
+        name: SCK
+      '12':
+        description: Host to codec or microSD
+        name: MOSI
+      '13':
+        description: Codec or microSD to host
+        name: MISO
+      '14':
+        description: Host serial receive
+        name: RX
+      '15':
+        description: Host TX to VS1053 RX
+        name: TX
+      '16':
+        description: Reserved host position
+        name: NC
+      '17':
+        description: I2C data
+        name: SDA
+      '18':
+        description: I2C clock
+        name: SCL
+      '19':
+        description: microSD chip select
+        name: D5
+      '2':
+        description: 3.3 V rail
+        name: 3V3
+      '20':
+        description: VS1053 command select
+        name: D6
+      '21':
+        description: VS1053 data request
+        name: D9
+      '22':
+        description: VS1053 data select
+        name: D10
+      '23':
+        description: Digital pin D11
+        name: D11
+      '24':
+        description: Digital pin D12
+        name: D12
+      '25':
+        description: Digital pin D13
+        name: D13
+      '26':
+        description: USB supply
+        name: USB
+      '27':
+        description: Feather regulator enable
+        name: EN
+      '28':
+        description: Feather battery rail
+        name: VBAT
+      '3':
+        description: Analog reference
+        name: AREF
+      '4':
+        description: Ground return
+        name: GND
+      '5':
+        description: Analog pin A0
+        name: A0
+      '6':
+        description: Analog pin A1
+        name: A1
+      '7':
+        description: Analog pin A2
+        name: A2
+      '8':
+        description: Analog pin A3
+        name: A3
+      '9':
+        description: Analog pin A4
+        name: A4
+distributors: []
+manufacturers: []
+name_proper: Project adafruit/Adafruit-Music-Maker-FeatherWing-PCB Adafruit VS1053
+  Amp Feather Wing current
+name_readable: Project adafruit/Adafruit-Music-Maker-FeatherWing-PCB Adafruit VS1053
+  Amp Feather Wing current
+name_short: Project adafruit/Adafruit-Music-Maker-FeatherWing-PCB Adafruit VS1053
+  Amp Feather Wing current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: adafruit_vs1053_amp_feather_wing
+project_board_name: Adafruit VS1053 Amp Feather Wing
+project_board_url: https://github.com/adafruit/Adafruit-Music-Maker-FeatherWing-PCB/blob/master/Adafruit%20VS1053%20Amp%20FeatherWing.brd
+project_file_basename: Adafruit VS1053 Amp FeatherWing
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: ''
+project_file_path: Adafruit VS1053 Amp FeatherWing
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/adafruit/Adafruit-Music-Maker-FeatherWing-PCB.git
+project_github_repository: Adafruit-Music-Maker-FeatherWing-PCB
+project_github_url: https://github.com/adafruit/Adafruit-Music-Maker-FeatherWing-PCB
+project_github_user: adafruit
+project_match_blocked: {}
+project_match_overrides: {}
+project_review_notes:
+- The amplifier board has opposite speaker terminal orders. J1 runs left negative
+  then positive and J2 runs right positive then negative. Neither negative terminal
+  is a ground connection.
+project_source_format: eagle
+project_sparse_checkout: false
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_music_maker_feather_wing_pcb
+taxonomy_6: adafruit_vs1053_amp_feather_wing
+taxonomy_7: current

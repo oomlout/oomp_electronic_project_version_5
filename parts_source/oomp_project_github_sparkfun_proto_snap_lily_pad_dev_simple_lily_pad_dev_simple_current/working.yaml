@@ -1,0 +1,238 @@
+connector_overrides:
+  A2/16:
+    include: true
+    pins:
+      '1':
+        description: Sewing contact on A2
+        name: A2
+  A3/17:
+    include: true
+    pins:
+      '1':
+        description: Sewing contact on A3
+        name: A3
+  A4/18:
+    include: true
+    pins:
+      '1':
+        description: Sewing contact on A4
+        name: A4
+  A5/19:
+    include: true
+    pins:
+      '1':
+        description: Sewing contact on A5
+        name: A5
+  LED+0:
+    include: true
+    pins:
+      '1':
+        description: Sewing contact on D5
+        name: D5
+  LED+1:
+    include: true
+    pins:
+      '1':
+        description: Sewing contact on D11
+        name: D11
+  LED+2:
+    include: true
+    pins:
+      '1':
+        description: Sewing contact on D10
+        name: D10
+  LED+3:
+    include: true
+    pins:
+      '1':
+        description: Sewing contact on D6
+        name: D6
+  LED-0:
+    include: true
+    pins:
+      '1':
+        description: Ground sewing contact
+        name: GND
+  LED-1:
+    include: true
+    pins:
+      '1':
+        description: Ground sewing contact
+        name: GND
+  LED-2:
+    include: true
+    pins:
+      '1':
+        description: Ground sewing contact
+        name: GND
+  LED-3:
+    include: true
+    pins:
+      '1':
+        description: Ground sewing contact
+        name: GND
+  PP-GND0:
+    include: true
+    pins:
+      P$1:
+        description: Programming pad on GND
+        name: GND
+  PP-MISO0:
+    include: true
+    pins:
+      P$1:
+        description: Programming pad on D12
+        name: MISO
+  PP-RST0:
+    include: true
+    pins:
+      P$1:
+        description: Programming pad on RST
+        name: RST
+  PP-SCK0:
+    include: true
+    pins:
+      P$1:
+        description: Programming pad on D13
+        name: SCK
+  TP-DTR0:
+    include: true
+    pins:
+      P$1:
+        description: Test pad on DTR
+        name: DTR
+  TP-RX0:
+    include: true
+    pins:
+      P$1:
+        description: Test pad on RXI
+        name: RXI
+  TP-TX0:
+    include: true
+    pins:
+      P$1:
+        description: Test pad on TXO
+        name: TXO
+  TP1:
+    include: true
+    pins:
+      P$1:
+        description: Test pad on FTDI_VCC
+        name: FTDI_VCC
+  TP2:
+    include: true
+    pins:
+      P$1:
+        description: Test pad on VBATT
+        name: VBATT
+  U$1:
+    include: true
+    pins:
+      '1':
+        description: Sewing contact on D6
+        name: D6
+  U$32-0:
+    include: true
+    pins:
+      '1':
+        description: Ground sewing contact
+        name: GND
+  U$33+0:
+    include: true
+    pins:
+      '1':
+        description: Sewing contact on D9
+        name: D9
+  U$37:
+    include: true
+    pins:
+      '1':
+        description: Sewing contact on D9
+        name: D9
+  U$39:
+    include: true
+    pins:
+      '1':
+        description: Sewing contact on D10
+        name: D10
+  U$4:
+    include: true
+    pins:
+      '1':
+        description: Sewing contact on D11
+        name: D11
+  U$41:
+    include: true
+    pins:
+      '1':
+        description: Sewing contact on D5
+        name: D5
+  U$43:
+    include: true
+    pins:
+      '1':
+        description: Ground sewing contact
+        name: GND
+  U$45:
+    include: true
+    pins:
+      '1':
+        description: Supply rail sewing contact
+        name: VCC
+distributors: []
+manufacturers: []
+name_proper: Project sparkfun/ProtoSnap-LilyPad_Dev_Simple Lily Pad Dev Simple current
+name_readable: Project sparkfun/ProtoSnap-LilyPad_Dev_Simple Lily Pad Dev Simple current
+name_short: Project sparkfun/ProtoSnap-LilyPad_Dev_Simple Lily Pad Dev Simple current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: lily_pad_dev_simple
+project_board_name: Lily Pad Dev Simple
+project_board_url: https://github.com/sparkfun/ProtoSnap-LilyPad_Dev_Simple/blob/master/Hardware/LilyPad-Dev-Simple-v12.brd
+project_file_basename: LilyPad-Dev-Simple-v12
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: Hardware
+project_file_path: Hardware/LilyPad-Dev-Simple-v12
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/ProtoSnap-LilyPad_Dev_Simple.git
+project_github_repository: ProtoSnap-LilyPad_Dev_Simple
+project_github_url: https://github.com/sparkfun/ProtoSnap-LilyPad_Dev_Simple
+project_github_user: sparkfun
+project_match_blocked: {}
+project_match_overrides: {}
+project_products:
+- product_id: '11201'
+  product_url: https://www.sparkfun.com/products/11201
+  provider: sparkfun
+  title: SparkFun ProtoSnap - LilyPad Development Simple
+project_review_notes:
+- Nets describe the intact panel. Separating the boards changes the connections.
+- The sewing contacts are plated holes in the PCB. The guide keeps their Eagle nets
+  and uses the converted references.
+- U$32- and U$33+ use PETAL-SMALL in the schematic and PETAL-SMALL-2SIDE in the PCB.
+  Pin 1 has the same GND or D9 net in both. The guide follows the actual plated positions.
+project_source_format: eagle
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: proto_snap_lily_pad_dev_simple
+taxonomy_6: lily_pad_dev_simple
+taxonomy_7: current

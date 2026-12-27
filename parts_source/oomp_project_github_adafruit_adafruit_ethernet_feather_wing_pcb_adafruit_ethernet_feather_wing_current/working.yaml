@@ -1,0 +1,275 @@
+connector_overrides:
+  JP1:
+    include: true
+    pins:
+      '1':
+        description: Chip select via SJ4 to D10
+        name: CS
+      '2':
+        description: Controller interrupt output
+        name: IRQ
+      '3':
+        description: Ethernet controller reset
+        name: RESET
+  JP2:
+    include: true
+    pins:
+      '1':
+        description: Feather MISO on MS1 pad 13
+        name: MISO
+      '10':
+        description: Feather GND on MS1 pad 4
+        name: GND
+      '11':
+        description: Feather AREF on MS1 pad 3
+        name: AREF
+      '12':
+        description: Feather 3V on MS1 pad 2
+        name: 3V
+      '13':
+        description: Feather !RESET on MS1 pad 1
+        name: '!RESET'
+      '2':
+        description: Feather MOSI on MS1 pad 12
+        name: MOSI
+      '3':
+        description: Feather SCK on MS1 pad 11
+        name: SCK
+      '4':
+        description: Feather A5 on MS1 pad 10
+        name: A5
+      '5':
+        description: Feather A4 on MS1 pad 9
+        name: A4
+      '6':
+        description: Feather A3 on MS1 pad 8
+        name: A3
+      '7':
+        description: Feather A2 on MS1 pad 7
+        name: A2
+      '8':
+        description: Feather A1 on MS1 pad 6
+        name: A1
+      '9':
+        description: Feather A0 on MS1 pad 5
+        name: A0
+  JP4:
+    include: true
+    pins:
+      '1':
+        description: Feather VBAT on MS1 pad 28
+        name: VBAT
+      '2':
+        description: Feather EN on MS1 pad 27
+        name: EN
+      '3':
+        description: Feather USB on MS1 pad 26
+        name: USB
+      '4':
+        description: Feather D13 on MS1 pad 25
+        name: D13
+      '5':
+        description: Feather D12 on MS1 pad 24
+        name: D12
+      '6':
+        description: Feather D11 on MS1 pad 23
+        name: D11
+      '7':
+        description: Feather D10 on MS1 pad 22
+        name: D10
+      '8':
+        description: Feather D9 on MS1 pad 21
+        name: D9
+      '9':
+        description: Feather D6 on MS1 pad 20
+        name: D6
+  MS1:
+    include: true
+    pins:
+      '1':
+        description: Active-low reset via SW1
+        name: '!RESET'
+      '10':
+        description: Connected to JP2 pad 4
+        name: A5
+      '11':
+        description: SPI clock to U$1 pin 33
+        name: SCK
+      '12':
+        description: SPI data to U$1 pin 35
+        name: MOSI
+      '13':
+        description: SPI return via IC1
+        name: MISO
+      '14':
+        description: No other PCB contact
+        name: RX
+      '15':
+        description: No other PCB contact
+        name: TX
+      '16':
+        description: No other PCB contact
+        name: NC
+      '17':
+        description: No other PCB contact
+        name: SDA
+      '18':
+        description: No other PCB contact
+        name: SCL
+      '19':
+        description: No other PCB contact
+        name: D5
+      '2':
+        description: Supply rail on 3.3V
+        name: 3V
+      '20':
+        description: Connected to JP4 pad 9
+        name: D6
+      '21':
+        description: Connected to JP4 pad 8
+        name: D9
+      '22':
+        description: Chip select via SJ4
+        name: D10
+      '23':
+        description: Connected to JP4 pad 6
+        name: D11
+      '24':
+        description: Connected to JP4 pad 5
+        name: D12
+      '25':
+        description: Connected to JP4 pad 4
+        name: D13
+      '26':
+        description: Connected to JP4 pad 3
+        name: USB
+      '27':
+        description: Connected to JP4 pad 2
+        name: EN
+      '28':
+        description: Connected to JP4 pad 1
+        name: VBAT
+      '3':
+        description: Connected to JP2 pad 11
+        name: AREF
+      '4':
+        description: Ground return
+        name: GND
+      '5':
+        description: Connected to JP2 pad 9
+        name: A0
+      '6':
+        description: Connected to JP2 pad 8
+        name: A1
+      '7':
+        description: Connected to JP2 pad 7
+        name: A2
+      '8':
+        description: Connected to JP2 pad 6
+        name: A3
+      '9':
+        description: Connected to JP2 pad 5
+        name: A4
+  X1:
+    include: true
+    pins:
+      '1':
+        description: Transmit pair, positive
+        name: TX+
+      '10':
+        description: Jack LED supply on pad 10
+        name: 3V3
+      '11':
+        description: Yellow indicator via R13
+        name: YELLOW
+      '12':
+        description: Jack LED supply on pad 12
+        name: 3V3
+      '2':
+        description: Transmit pair, negative
+        name: TX-
+      '3':
+        description: Transmit centre tap to C6, R12
+        name: TCT
+      '4':
+        description: Jack ground return
+        name: GND
+      '5':
+        description: Jack ground return
+        name: GND
+      '6':
+        description: Receive centre tap to C5, R10, R11
+        name: RCT
+      '7':
+        description: Receive positive via C3
+        name: RX+
+      '8':
+        description: Receive negative via C4
+        name: RX-
+      '9':
+        description: Green indicator via R14
+        name: GREEN
+distributors: []
+manufacturers: []
+name_proper: Project adafruit/Adafruit-Ethernet-FeatherWing-PCB Adafruit Ethernet
+  Feather Wing current
+name_readable: Project adafruit/Adafruit-Ethernet-FeatherWing-PCB Adafruit Ethernet
+  Feather Wing current
+name_short: Project adafruit/Adafruit-Ethernet-FeatherWing-PCB Adafruit Ethernet Feather
+  Wing current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: adafruit_ethernet_feather_wing
+project_board_name: Adafruit Ethernet Feather Wing
+project_board_url: https://github.com/adafruit/Adafruit-Ethernet-FeatherWing-PCB/blob/master/Adafruit%20Ethernet%20FeatherWing.brd
+project_file_basename: Adafruit Ethernet FeatherWing
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: ''
+project_file_path: Adafruit Ethernet FeatherWing
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/adafruit/Adafruit-Ethernet-FeatherWing-PCB.git
+project_github_repository: Adafruit-Ethernet-FeatherWing-PCB
+project_github_url: https://github.com/adafruit/Adafruit-Ethernet-FeatherWing-PCB
+project_github_user: adafruit
+project_match_blocked: {}
+project_match_overrides: {}
+project_products:
+- board_type: breakout
+  product_id: '3201'
+  product_url: https://www.adafruit.com/product/3201
+  provider: adafruit
+  title: Adafruit Ethernet FeatherWing
+project_review_notes:
+- MS1 supplies the 28 Feather positions. The Eagle schematic and PCB agree on the
+  net for each pad. P$1 and P$2 are mechanical holes.
+- The Ethernet controller uses SPI. D10 reaches CS through SJ4. JP2 and JP4 bring
+  additional signals out to separate positions.
+- X1 uses the PulseJack PCB pad numbers, separate from the cable contacts. P$5 and
+  P$6 are anchors. JP1.3 resets the Ethernet controller separately from the host reset
+  on JP2.13. The CS path from D10 through SJ4 is closed in the layout.
+project_source_format: eagle
+project_sparse_checkout: false
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_ethernet_feather_wing_pcb
+taxonomy_6: adafruit_ethernet_feather_wing
+taxonomy_7: current
