@@ -1,0 +1,20 @@
+
+
+<!-- catalogue-blocks:start -->
+# Adafruit
+
+**2 boards** · 2 examples · No ideal selected
+
+[board_pattern_programmer_updi_adafruit](README.md)
+
+[![Example from 4261b2](../oomp_project_github_adafruit_adafruit_updi_friend_pcb_adafruit_updi_friend_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_updi_friend_pcb_adafruit_updi_friend_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/board_pattern/programmer/updi/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit UPDI Friend · 4261b2](../oomp_project_github_adafruit_adafruit_updi_friend_pcb_adafruit_updi_friend_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_updi_friend_pcb_adafruit_updi_friend_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
+| [Adafruit High Voltage UPDI Friend · b4da2b](../oomp_project_github_adafruit_adafruit_high_voltage_updi_friend_pcb_adafruit_high_voltage_updi_friend_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_high_voltage_updi_friend_pcb_adafruit_high_voltage_updi_friend_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

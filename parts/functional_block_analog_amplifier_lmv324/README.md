@@ -1,0 +1,23 @@
+
+
+<!-- catalogue-blocks:start -->
+# Lmv324
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_analog_amplifier_lmv324](README.md)
+
+[![Example from 15a576](../oomp_project_github_sparkfun_zio_qwiic_ultrasonic_distance_sensor_zio_ultrasonic_distance_sensor_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_zio_qwiic_ultrasonic_distance_sensor_zio_ultrasonic_distance_sensor_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/analog/amplifier/README.md)
+
+### Subcategories
+
+- [sparkfun](../../navigation/functional_block/analog/amplifier/lmv324/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Zio Ultrasonic Distance Sensor · 15a576](../oomp_project_github_sparkfun_zio_qwiic_ultrasonic_distance_sensor_zio_ultrasonic_distance_sensor_current/README.md) | [B5](../oomp_project_github_sparkfun_zio_qwiic_ultrasonic_distance_sensor_zio_ultrasonic_distance_sensor_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

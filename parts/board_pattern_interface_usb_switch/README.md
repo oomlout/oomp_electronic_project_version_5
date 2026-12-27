@@ -1,0 +1,23 @@
+
+
+<!-- catalogue-blocks:start -->
+# Usb switch
+
+**1 boards** · 1 examples · No ideal selected
+
+[board_pattern_interface_usb_switch](README.md)
+
+[![Example from 873d63](../oomp_project_github_adafruit_adafruit_switchable_usb_type_a_to_c_breakout_board_pcb_adafruit_switchable_usb_type_a_to_c_breakout_board_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_switchable_usb_type_a_to_c_breakout_board_pcb_adafruit_switchable_usb_type_a_to_c_breakout_board_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/board_pattern/interface/README.md)
+
+### Subcategories
+
+- [adafruit](../../navigation/board_pattern/interface/usb_switch/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit Switchable USB Type A to C Breakout Board · 873d63](../oomp_project_github_adafruit_adafruit_switchable_usb_type_a_to_c_breakout_board_pcb_adafruit_switchable_usb_type_a_to_c_breakout_board_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_switchable_usb_type_a_to_c_breakout_board_pcb_adafruit_switchable_usb_type_a_to_c_breakout_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

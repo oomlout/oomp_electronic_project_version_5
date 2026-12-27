@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Capacitor
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_analog_capacitor_adafruit_adaf_6dc38a](README.md)
+
+[![Example from 6dc38a](../oomp_project_github_adafruit_adafruit_bno055_breakout_pcb_adafruit_bno055_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_bno055_breakout_pcb_adafruit_bno055_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/analog/capacitor/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit BNO055 · 6dc38a](../oomp_project_github_adafruit_adafruit_bno055_breakout_pcb_adafruit_bno055_current/README.md) | [B5](../oomp_project_github_adafruit_adafruit_bno055_breakout_pcb_adafruit_bno055_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

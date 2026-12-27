@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Adafruit
+
+**1 boards** · 1 examples · No ideal selected
+
+[board_pattern_touch_controller_i2c_adafruit](README.md)
+
+[![Example from daa10f](../oomp_project_github_adafruit_adafruit_tsc2007_pcb_adafruit_tsc2007_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_tsc2007_pcb_adafruit_tsc2007_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/board_pattern/touch_controller/i2c/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit TSC2007 · daa10f](../oomp_project_github_adafruit_adafruit_tsc2007_pcb_adafruit_tsc2007_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_tsc2007_pcb_adafruit_tsc2007_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_005 | proposed |
+<!-- catalogue-blocks:end -->

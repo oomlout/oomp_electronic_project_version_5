@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Adafruit
+
+**1 boards** · 1 examples · No ideal selected
+
+[board_pattern_controller_game_adafruit](README.md)
+
+[![Example from 6d7cd2](../oomp_project_github_adafruit_adafruit_py_gamer_pcb_adafruit_py_gamer_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_py_gamer_pcb_adafruit_py_gamer_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/board_pattern/controller/game/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit Py Gamer · 6d7cd2](../oomp_project_github_adafruit_adafruit_py_gamer_pcb_adafruit_py_gamer_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_py_gamer_pcb_adafruit_py_gamer_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
+<!-- catalogue-blocks:end -->

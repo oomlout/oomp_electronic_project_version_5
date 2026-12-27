@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Capacitor
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_analog_capacitor_adafruit_adaf_dc82e3_b8](README.md)
+
+[![Example from dc82e3](../oomp_project_github_adafruit_adafruit_9_dof_and_10_dof_pcbs_adafuit_9_dof_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_9_dof_and_10_dof_pcbs_adafuit_9_dof_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/analog/capacitor/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafuit 9 DOF · dc82e3](../oomp_project_github_adafruit_adafruit_9_dof_and_10_dof_pcbs_adafuit_9_dof_current/README.md) | [B8](../oomp_project_github_adafruit_adafruit_9_dof_and_10_dof_pcbs_adafuit_9_dof_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | partial |
+<!-- catalogue-blocks:end -->

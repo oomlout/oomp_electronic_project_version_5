@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Amplifier
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_analog_amplifier_sparkfun_spar_1b639e_b2](README.md)
+
+[![Example from 1b639e](../oomp_project_github_sparkfun_zx_distance_and_gesture_sensor_zx_distance_and_gesture_sensor_pth_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_zx_distance_and_gesture_sensor_zx_distance_and_gesture_sensor_pth_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/analog/amplifier/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [ZX Distance and Gesture Sensor PTH · 1b639e](../oomp_project_github_sparkfun_zx_distance_and_gesture_sensor_zx_distance_and_gesture_sensor_pth_current/README.md) | [B2](../oomp_project_github_sparkfun_zx_distance_and_gesture_sensor_zx_distance_and_gesture_sensor_pth_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | partial |
+<!-- catalogue-blocks:end -->

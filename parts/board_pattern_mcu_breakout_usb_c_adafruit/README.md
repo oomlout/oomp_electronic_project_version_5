@@ -1,0 +1,21 @@
+
+
+<!-- catalogue-blocks:start -->
+# Adafruit
+
+**3 boards** · 3 examples · No ideal selected
+
+[board_pattern_mcu_breakout_usb_c_adafruit](README.md)
+
+[![Example from bd018a](../oomp_project_github_adafruit_ch55xduino_ch549_type_c_power_delivery_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_ch55xduino_ch549_type_c_power_delivery_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/board_pattern/mcu_breakout/usb_c/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [CH549 type C Power Delivery · bd018a](../oomp_project_github_adafruit_ch55xduino_ch549_type_c_power_delivery_current/README.md) | [B1](../oomp_project_github_adafruit_ch55xduino_ch549_type_c_power_delivery_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
+| [CH552 type C Power Delivery · 52a5d4](../oomp_project_github_adafruit_ch55xduino_ch552_type_c_power_delivery_current/README.md) | [B1](../oomp_project_github_adafruit_ch55xduino_ch552_type_c_power_delivery_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
+| [Adafruit CH552 QT Py · 5fe10d](../oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

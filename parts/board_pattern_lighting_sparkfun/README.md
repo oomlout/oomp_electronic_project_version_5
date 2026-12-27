@@ -1,0 +1,23 @@
+
+
+<!-- catalogue-blocks:start -->
+# Sparkfun
+
+**5 boards** · 5 examples · No ideal selected
+
+[board_pattern_lighting_sparkfun](README.md)
+
+[![Example from 9cb623](../oomp_project_github_sparkfun_ws2812_breakout_spark_funws2812b_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_ws2812_breakout_spark_funws2812b_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/board_pattern/lighting/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Spark Funws2812b Breakout · 9cb623](../oomp_project_github_sparkfun_ws2812_breakout_spark_funws2812b_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_ws2812_breakout_spark_funws2812b_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
+| [Flashlight · 8aeb4f](../oomp_project_github_sparkfun_flashlight_flashlight_current/README.md) | [B1](../oomp_project_github_sparkfun_flashlight_flashlight_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
+| [Spark Fun Lily Pad Tricolor LED · 2838d1](../oomp_project_github_sparkfun_lily_pad_tri_color_led_spark_fun_lily_pad_tricolor_led_current/README.md) | [B1](../oomp_project_github_sparkfun_lily_pad_tri_color_led_spark_fun_lily_pad_tricolor_led_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
+| [Spark Fun Lily Pixel · e8843d](../oomp_project_github_sparkfun_lily_pixel_spark_fun_lily_pixel_current/README.md) | [B1](../oomp_project_github_sparkfun_lily_pixel_spark_fun_lily_pixel_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
+| [EL Sequencer · 5cf2a6](../oomp_project_github_sparkfun_el_sequencer_el_sequencer_current/README.md) | [B1](../oomp_project_github_sparkfun_el_sequencer_el_sequencer_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

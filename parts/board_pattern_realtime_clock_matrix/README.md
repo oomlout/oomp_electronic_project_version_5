@@ -1,0 +1,23 @@
+
+
+<!-- catalogue-blocks:start -->
+# Matrix
+
+**1 boards** · 1 examples · No ideal selected
+
+[board_pattern_realtime_clock_matrix](README.md)
+
+[![Example from 573d45](../oomp_project_github_adafruit_timesquare_diy_watch_kit_adafruit_timesquare_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_timesquare_diy_watch_kit_adafruit_timesquare_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/board_pattern/realtime_clock/README.md)
+
+### Subcategories
+
+- [adafruit](../../navigation/board_pattern/realtime_clock/matrix/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit TIMESQUARE · 573d45](../oomp_project_github_adafruit_timesquare_diy_watch_kit_adafruit_timesquare_current/README.md) | [B1](../oomp_project_github_adafruit_timesquare_diy_watch_kit_adafruit_timesquare_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->
