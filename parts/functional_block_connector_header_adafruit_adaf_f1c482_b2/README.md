@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Header
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_connector_header_adafruit_adaf_f1c482_b2](README.md)
+
+[![Example from f1c482](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_6_pin_sot_23_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_6_pin_sot_23_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/connector/header/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [6 pin SOT 23 · f1c482](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_6_pin_sot_23_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_6_pin_sot_23_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

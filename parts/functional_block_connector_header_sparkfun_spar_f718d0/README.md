@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Amplifier I/O
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_connector_header_sparkfun_spar_f718d0](README.md)
+
+[![Example from f718d0](../oomp_project_github_sparkfun_op_amp_breakout_lmv358_spark_fun_op_amp_breakout_lmv358_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_op_amp_breakout_lmv358_spark_fun_op_amp_breakout_lmv358_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/connector/header/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Spark Fun Op Amp Breakout LMV358 · f718d0](../oomp_project_github_sparkfun_op_amp_breakout_lmv358_spark_fun_op_amp_breakout_lmv358_current/README.md) | [B2](../oomp_project_github_sparkfun_op_amp_breakout_lmv358_spark_fun_op_amp_breakout_lmv358_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

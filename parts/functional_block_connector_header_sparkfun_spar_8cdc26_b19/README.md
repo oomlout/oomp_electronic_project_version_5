@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# I²C access + SPI access + UART serial
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_connector_header_sparkfun_spar_8cdc26_b19](README.md)
+
+[![Example from 8cdc26](../oomp_project_github_sparkfun_qduino_mini_qduino_mini_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_qduino_mini_qduino_mini_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/connector/header/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Qduino Mini · 8cdc26](../oomp_project_github_sparkfun_qduino_mini_qduino_mini_current/README.md) | [B19](../oomp_project_github_sparkfun_qduino_mini_qduino_mini_current/oomp_normalized/presentation/functional_blocks.html#B19) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

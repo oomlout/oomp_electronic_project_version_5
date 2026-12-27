@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Header
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_connector_header_adafruit_adaf_bfcb4b](README.md)
+
+[![Example from bfcb4b](../oomp_project_github_adafruit_adafruit_pi_grrl_pcb_pi_grrl_button_pcb_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_pi_grrl_pcb_pi_grrl_button_pcb_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/connector/header/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Pi GRRL Button PCB · bfcb4b](../oomp_project_github_adafruit_adafruit_pi_grrl_pcb_pi_grrl_button_pcb_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_pi_grrl_pcb_pi_grrl_button_pcb_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

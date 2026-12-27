@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# I2C access
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_connector_i2c_stemma_qt_adafruit_adaf_c39d42](README.md)
+
+[![Example from c39d42](../oomp_project_github_adafruit_adafruit_pc_joystick_to_seesaw_pcb_adafruit_pc_joystick_seesaw_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_pc_joystick_to_seesaw_pcb_adafruit_pc_joystick_seesaw_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/connector/i2c/stemma_qt/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit PC Joystick seesaw Breakout · c39d42](../oomp_project_github_adafruit_adafruit_pc_joystick_to_seesaw_pcb_adafruit_pc_joystick_seesaw_breakout_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_pc_joystick_to_seesaw_pcb_adafruit_pc_joystick_seesaw_breakout_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

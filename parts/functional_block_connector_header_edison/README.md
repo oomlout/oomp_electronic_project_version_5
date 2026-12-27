@@ -1,0 +1,36 @@
+
+
+<!-- catalogue-blocks:start -->
+# Edison
+
+**14 boards** · 14 examples · No ideal selected
+
+[functional_block_connector_header_edison](README.md)
+
+[![Example from 239f55](../oomp_project_github_sparkfun_edison_i2_c_breakout_block_i2_c_breakout_block_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_edison_i2_c_breakout_block_i2_c_breakout_block_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/connector/header/README.md)
+
+### Subcategories
+
+- [sparkfun](../../navigation/functional_block/connector/header/edison/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [I2 C Breakout Block · 239f55](../oomp_project_github_sparkfun_edison_i2_c_breakout_block_i2_c_breakout_block_current/README.md) | [B5](../oomp_project_github_sparkfun_edison_i2_c_breakout_block_i2_c_breakout_block_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
+| [UART Block · 754d32](../oomp_project_github_sparkfun_edison_uart_block_uart_block_current/README.md) | [B7](../oomp_project_github_sparkfun_edison_uart_block_uart_block_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
+| [arduino block · 0020e4](../oomp_project_github_sparkfun_edison_arduino_block_arduino_block_current/README.md) | [B15](../oomp_project_github_sparkfun_edison_arduino_block_arduino_block_current/oomp_normalized/presentation/functional_blocks.html#B15) | layout_001 | proposed |
+| [Dual H Bridge Block · 168772](../oomp_project_github_sparkfun_edison_h_bridge_block_dual_h_bridge_block_current/README.md) | [B8](../oomp_project_github_sparkfun_edison_h_bridge_block_dual_h_bridge_block_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
+| [ADC Block · 89d6be](../oomp_project_github_sparkfun_edison_adc_block_adc_block_current/README.md) | [B8](../oomp_project_github_sparkfun_edison_adc_block_adc_block_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
+| [Block Template · 049b61](../oomp_project_github_sparkfun_sparkfun_blocks_template_block_template_current/README.md) | [B1](../oomp_project_github_sparkfun_sparkfun_blocks_template_block_template_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
+| [Console Block · 82a277](../oomp_project_github_sparkfun_edison_console_block_console_block_current/README.md) | [B8](../oomp_project_github_sparkfun_edison_console_block_console_block_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
+| [GPIO Block · 4b4b51](../oomp_project_github_sparkfun_edison_gpio_block_gpio_block_current/README.md) | [B6](../oomp_project_github_sparkfun_edison_gpio_block_gpio_block_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
+| [PWM Block · 0fade8](../oomp_project_github_sparkfun_edison_pwm_block_pwm_block_current/README.md) | [B16](../oomp_project_github_sparkfun_edison_pwm_block_pwm_block_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | proposed |
+| [Battery Block · 544594](../oomp_project_github_sparkfun_edison_battery_block_battery_block_current/README.md) | [B5](../oomp_project_github_sparkfun_edison_battery_block_battery_block_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
+| [9dof block · 929288](../oomp_project_github_sparkfun_edison_9_dof_block_9dof_block_current/README.md) | [B12](../oomp_project_github_sparkfun_edison_9_dof_block_9dof_block_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
+| [Micro SD Block · cc993e](../oomp_project_github_sparkfun_edison_micro_sd_block_micro_sd_block_current/README.md) | [B2](../oomp_project_github_sparkfun_edison_micro_sd_block_micro_sd_block_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
+| [Base Block · ff5855](../oomp_project_github_sparkfun_edison_base_block_base_block_current/README.md) | [B12](../oomp_project_github_sparkfun_edison_base_block_base_block_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | partial |
+| [Pi Block · 63581b](../oomp_project_github_sparkfun_edison_pi_block_pi_block_current/README.md) | [B12](../oomp_project_github_sparkfun_edison_pi_block_pi_block_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->
