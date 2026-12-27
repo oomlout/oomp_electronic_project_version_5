@@ -1,0 +1,23 @@
+
+
+<!-- catalogue-blocks:start -->
+# Lps28
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_sensor_environmental_lps28](README.md)
+
+[![Example from fe1d7b](../oomp_project_github_adafruit_adafruit_lps28_pressure_sensor_pcb_adafruit_lps28_pressure_sensor_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_lps28_pressure_sensor_pcb_adafruit_lps28_pressure_sensor_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/sensor/environmental/README.md)
+
+### Subcategories
+
+- [adafruit](../../navigation/functional_block/sensor/environmental/lps28/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit LPS28 Pressure Sensor · fe1d7b](../oomp_project_github_adafruit_adafruit_lps28_pressure_sensor_pcb_adafruit_lps28_pressure_sensor_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_lps28_pressure_sensor_pcb_adafruit_lps28_pressure_sensor_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

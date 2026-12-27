@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# LIGHT_TSL2561
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_sensor_optical_tsl2561_adafruit_adaf_581591](README.md)
+
+[![Example from 581591](../oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_5v_rev_a_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_5v_rev_a_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/sensor/optical/tsl2561/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [TSL2561 5V Rev A · 581591](../oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_5v_rev_a_current/README.md) | [B4](../oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_5v_rev_a_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

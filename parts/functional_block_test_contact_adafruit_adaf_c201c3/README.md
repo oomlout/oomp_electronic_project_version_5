@@ -1,0 +1,20 @@
+
+
+<!-- catalogue-blocks:start -->
+# Contact
+
+**2 boards** · 2 examples · No ideal selected
+
+[functional_block_test_contact_adafruit_adaf_c201c3](README.md)
+
+[![Example from 4ccab6](../oomp_project_github_adafruit_adafruit_py_ruler_pcb_adafruit_py_ruler_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_py_ruler_pcb_adafruit_py_ruler_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/test/contact/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit Py Ruler · 4ccab6](../oomp_project_github_adafruit_adafruit_py_ruler_pcb_adafruit_py_ruler_current/README.md) | [B17](../oomp_project_github_adafruit_adafruit_py_ruler_pcb_adafruit_py_ruler_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_002 | proposed |
+| [Trinket M0 · c201c3](../oomp_project_github_adafruit_adafruit_trinket_m0_pcb_trinket_m0_current/README.md) | [B13](../oomp_project_github_adafruit_adafruit_trinket_m0_pcb_trinket_m0_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Zener
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_protection_zener_adafruit_adaf_2ed476](README.md)
+
+[![Example from 2ed476](../oomp_project_github_adafruit_adafruit_fona_808_breakout_pcb_adafruit_sim808_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_fona_808_breakout_pcb_adafruit_sim808_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/protection/zener/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit SIM808 Breakout · 2ed476](../oomp_project_github_adafruit_adafruit_fona_808_breakout_pcb_adafruit_sim808_breakout_current/README.md) | [B32](../oomp_project_github_adafruit_adafruit_fona_808_breakout_pcb_adafruit_sim808_breakout_current/oomp_normalized/presentation/functional_blocks.html#B32) | layout_001 | partial |
+<!-- catalogue-blocks:end -->

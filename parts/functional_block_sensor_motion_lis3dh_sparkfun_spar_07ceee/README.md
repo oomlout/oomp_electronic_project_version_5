@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# LIS3DH
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_sensor_motion_lis3dh_sparkfun_spar_07ceee](README.md)
+
+[![Example from 07ceee](../oomp_project_github_sparkfun_spark_fun_triple_axis_acclerometer_lis3_dh_lis3dh_qwiic_micro_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_triple_axis_acclerometer_lis3_dh_lis3dh_qwiic_micro_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/sensor/motion/lis3dh/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [LIS3DH Qwiic Micro · 07ceee](../oomp_project_github_sparkfun_spark_fun_triple_axis_acclerometer_lis3_dh_lis3dh_qwiic_micro_current/README.md) | [B4](../oomp_project_github_sparkfun_spark_fun_triple_axis_acclerometer_lis3_dh_lis3dh_qwiic_micro_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

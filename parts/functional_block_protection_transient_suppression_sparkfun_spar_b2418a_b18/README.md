@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Transient suppression
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_protection_transient_suppression_sparkfun_spar_b2418a_b18](README.md)
+
+[![Example from b2418a](../oomp_project_github_sparkfun_power_delivery_board_usb_c_spark_fun_stusb4500_usb_pd_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_power_delivery_board_usb_c_spark_fun_stusb4500_usb_pd_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/protection/transient_suppression/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Spark Fun STUSB4500 USB PD · b2418a](../oomp_project_github_sparkfun_power_delivery_board_usb_c_spark_fun_stusb4500_usb_pd_current/README.md) | [B18](../oomp_project_github_sparkfun_power_delivery_board_usb_c_spark_fun_stusb4500_usb_pd_current/oomp_normalized/presentation/functional_blocks.html#B18) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

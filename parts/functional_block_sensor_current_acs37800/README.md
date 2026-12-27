@@ -1,0 +1,23 @@
+
+
+<!-- catalogue-blocks:start -->
+# Acs37800
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_sensor_current_acs37800](README.md)
+
+[![Example from a706c6](../oomp_project_github_sparkfun_x_qwiic_power_meter_acs37800_qwiic_power_meter_acs37800_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_x_qwiic_power_meter_acs37800_qwiic_power_meter_acs37800_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/sensor/current/README.md)
+
+### Subcategories
+
+- [sparkfun_x](../../navigation/functional_block/sensor/current/acs37800/sparkfun_x/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [SparkFun Power Meter - ACS37800 (Qwiic) · a706c6](../oomp_project_github_sparkfun_x_qwiic_power_meter_acs37800_qwiic_power_meter_acs37800_current/README.md) | [B5](../oomp_project_github_sparkfun_x_qwiic_power_meter_acs37800_qwiic_power_meter_acs37800_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

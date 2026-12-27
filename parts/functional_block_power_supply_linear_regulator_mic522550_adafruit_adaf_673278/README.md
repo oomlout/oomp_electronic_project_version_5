@@ -1,0 +1,20 @@
+
+
+<!-- catalogue-blocks:start -->
+# MIC5225-5.0v
+
+**2 boards** · 2 examples · No ideal selected
+
+[functional_block_power_supply_linear_regulator_mic522550_adafruit_adaf_673278](README.md)
+
+[![Example from 673278](../oomp_project_github_adafruit_adafruit_trinket_pcb_adafruit_trinket_5_v_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_trinket_pcb_adafruit_trinket_5_v_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/power_supply/linear_regulator/mic522550/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit Trinket 5 V · 673278](../oomp_project_github_adafruit_adafruit_trinket_pcb_adafruit_trinket_5_v_current/README.md) | [B5](../oomp_project_github_adafruit_adafruit_trinket_pcb_adafruit_trinket_5_v_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
+| [Adafruit Trinket 5 V micro USB · 29a3fd](../oomp_project_github_adafruit_adafruit_trinket_pcb_adafruit_trinket_5_v_micro_usb_current/README.md) | [B5](../oomp_project_github_adafruit_adafruit_trinket_pcb_adafruit_trinket_5_v_micro_usb_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_002 | proposed |
+<!-- catalogue-blocks:end -->

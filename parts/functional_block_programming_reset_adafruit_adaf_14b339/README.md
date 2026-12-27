@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Reset
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_programming_reset_adafruit_adaf_14b339](README.md)
+
+[![Example from 14b339](../oomp_project_github_adafruit_adafruit_samd09_breakout_pcb_atsamd09_d14_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_samd09_breakout_pcb_atsamd09_d14_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/programming/reset/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [ATSAMD09 D14 Breakout · 14b339](../oomp_project_github_adafruit_adafruit_samd09_breakout_pcb_atsamd09_d14_breakout_current/README.md) | [B10](../oomp_project_github_adafruit_adafruit_samd09_breakout_pcb_atsamd09_d14_breakout_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

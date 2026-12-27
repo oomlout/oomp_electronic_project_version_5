@@ -1,0 +1,23 @@
+
+
+<!-- catalogue-blocks:start -->
+# Max31850
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_sensor_thermocouple_max31850](README.md)
+
+[![Example from b77209](../oomp_project_github_adafruit_adafruit_max31850_thermocouple_breakout_board_adafruit_max31850_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_max31850_thermocouple_breakout_board_adafruit_max31850_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/sensor/thermocouple/README.md)
+
+### Subcategories
+
+- [adafruit](../../navigation/functional_block/sensor/thermocouple/max31850/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit MAX31850 · b77209](../oomp_project_github_adafruit_adafruit_max31850_thermocouple_breakout_board_adafruit_max31850_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_max31850_thermocouple_breakout_board_adafruit_max31850_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Bridge excitation
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_power_supply_rc_filter_soldered_electronics_sold_6af9ea](README.md)
+
+[![Example from 6af9ea](../oomp_project_github_soldered_electronics_load_cell_ampfilier_hx711_board_hardware_design_sensor_load_cell_hx711_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_soldered_electronics_load_cell_ampfilier_hx711_board_hardware_design_sensor_load_cell_hx711_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/power_supply/rc_filter/soldered_electronics/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [HX711 Load Cell · 6af9ea](../oomp_project_github_soldered_electronics_load_cell_ampfilier_hx711_board_hardware_design_sensor_load_cell_hx711_current/README.md) | [B3](../oomp_project_github_soldered_electronics_load_cell_ampfilier_hx711_board_hardware_design_sensor_load_cell_hx711_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->
