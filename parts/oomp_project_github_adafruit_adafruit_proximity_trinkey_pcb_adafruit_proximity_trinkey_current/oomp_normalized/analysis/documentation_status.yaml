@@ -1,0 +1,92 @@
+id: oomp_project_github_adafruit_adafruit_proximity_trinkey_pcb_adafruit_proximity_trinkey_current
+title: Adafruit Proximity Trinkey
+manufacturer: adafruit
+revision: current
+function:
+- sensor_breakout
+- microcontroller
+- breakout
+function_source: inferred
+complexity: moderate
+interface:
+- I2C
+- USB
+form_factor:
+- Landscape
+block_part_id: []
+functional_blocks: pending
+width: 32.7785
+height: 12.0651
+components: 13
+pins: 4
+layers: 2
+tracks: 242
+vias: 26
+sheet_count: 1
+net_count: 17
+plots:
+- F.Cu
+- B.Cu
+- F.Paste
+- F.Silkscreen
+- B.Silkscreen
+- F.Mask
+- B.Mask
+- Edge.Cuts
+- F.CrtYd
+- F.Fab
+- B.Fab
+schematic_scope: project
+source_hashes_match: true
+source_files: 4
+pcb_hashes_agree: true
+interface_nets:
+  I2C:
+  - SCL
+  - SDA
+  USB:
+  - D+
+  - D-
+status:
+  identification:
+    state: verified
+    evidence:
+    - config/part_details/oomp_project_github_adafruit_adafruit_proximity_trinkey_pcb_adafruit_proximity_trinkey_current/working.yaml
+    - config/part_details/oomp_project_github_adafruit_adafruit_proximity_trinkey_pcb_adafruit_proximity_trinkey_current/original/source_manifest.yaml
+    - parts/oomp_project_github_adafruit_adafruit_proximity_trinkey_pcb_adafruit_proximity_trinkey_current/oomp_normalized/presentation/bom.csv
+    next_action: Confirm the board marking against the source revision.
+  mechanical:
+    state: verified
+    evidence:
+    - config/part_details/oomp_project_github_adafruit_adafruit_proximity_trinkey_pcb_adafruit_proximity_trinkey_current/working.yaml
+    - parts/oomp_project_github_adafruit_adafruit_proximity_trinkey_pcb_adafruit_proximity_trinkey_current/oomp_normalized/presentation/images/dimensions_a4.pdf
+    - parts/oomp_project_github_adafruit_adafruit_proximity_trinkey_pcb_adafruit_proximity_trinkey_current/oomp_normalized/generated_reference.json
+    - parts/oomp_project_github_adafruit_adafruit_proximity_trinkey_pcb_adafruit_proximity_trinkey_current/oomp_normalized/mcp_assets/layers.json
+    next_action: Check printed dimensions and hole centres against the physical board.
+  electrical:
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_adafruit_adafruit_proximity_trinkey_pcb_adafruit_proximity_trinkey_current/oomp_normalized/presentation/bom.csv
+    - parts/oomp_project_github_adafruit_adafruit_proximity_trinkey_pcb_adafruit_proximity_trinkey_current/oomp_normalized/presentation/pinout.csv
+    - parts/oomp_project_github_adafruit_adafruit_proximity_trinkey_pcb_adafruit_proximity_trinkey_current/oomp_normalized/mcp_assets/schematic/sheets.pdf
+    - parts/oomp_project_github_adafruit_adafruit_proximity_trinkey_pcb_adafruit_proximity_trinkey_current/oomp_normalized/mcp_assets/schematic/netlist.json
+    - parts/oomp_project_github_adafruit_adafruit_proximity_trinkey_pcb_adafruit_proximity_trinkey_current/oomp_normalized/mcp_assets/layers.json
+    - parts/oomp_project_github_adafruit_adafruit_proximity_trinkey_pcb_adafruit_proximity_trinkey_current/oomp_normalized/mcp_assets/routing.json
+    next_action: Cross-check connector numbering, signal roles and supplies against schematic pins.
+  explanation:
+    state: missing
+    evidence: []
+    next_action: Await the functional block analysis and diagram, then check their references.
+  illustrations:
+    state: partial
+    evidence:
+    - parts/oomp_project_github_adafruit_adafruit_proximity_trinkey_pcb_adafruit_proximity_trinkey_current/oomp_normalized/presentation/previews/survey.webp
+    - parts/oomp_project_github_adafruit_adafruit_proximity_trinkey_pcb_adafruit_proximity_trinkey_current/oomp_normalized/presentation/board_reference.pdf
+    next_action: Assess pad and net evidence for an identification guide after the pilot.
+  review:
+    state: missing
+    evidence: []
+    next_action: Obtain a named, dated documentation review with scope and findings.
+applicability:
+  sheet_annotations: pending
+  outline_overlay: pending

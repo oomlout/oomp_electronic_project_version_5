@@ -1,0 +1,67 @@
+﻿reference,pin,name,description,net,side,x,y
+JP2,1,3.3V,"PCB net, function unverified",3.3V,front,13.066,21.59
+JP2,2,+5V,"Supply rail, verify voltage and direction",+5V,front,13.066,17.272
+JP2,3,SDA,I2C data (inferred),SDA,front,15.606,21.59
+JP2,4,+5V,"Supply rail, verify voltage and direction",+5V,front,15.606,17.272
+JP2,5,SCL,I2C clock (inferred),SCL,front,18.146,21.59
+JP2,6,GND,Ground reference,GND,front,18.146,17.272
+JP2,7,GPIO4,"PCB net, function unverified",GPIO4,front,20.686,21.59
+JP2,8,TXD,"PCB net, function unverified",TXD,front,20.686,17.272
+JP2,9,GND,Ground reference,GND,front,23.226,21.59
+JP2,10,RXD,"PCB net, function unverified",RXD,front,23.226,17.272
+JP2,11,GPIO17,"PCB net, function unverified",GPIO17,front,25.766,21.59
+JP2,12,GPIO18,"PCB net, function unverified",GPIO18,front,25.766,17.272
+JP2,13,GPIO27,"PCB net, function unverified",GPIO27,front,28.306,21.59
+JP2,14,GND,Ground reference,GND,front,28.306,17.272
+JP2,15,GPIO22,"PCB net, function unverified",GPIO22,front,30.846,21.59
+JP2,16,GPIO23,"PCB net, function unverified",GPIO23,front,30.846,17.272
+JP2,17,3.3V,"PCB net, function unverified",3.3V,front,33.386,21.59
+JP2,18,RT_INT,Interrupt (inferred),RT_INT,front,33.386,17.272
+JP2,19,MOSI_3V,SPI controller data out (inferred),MOSI_3V,front,35.926,21.59
+JP2,20,GND,Ground reference,GND,front,35.926,17.272
+JP2,21,MISO,SPI controller data in (inferred),MISO,front,38.466,21.59
+JP2,22,TFT_DC_3V,"PCB net, function unverified",TFT_DC_3V,front,38.466,17.272
+JP2,23,SCLK_3V,"PCB net, function unverified",SCLK_3V,front,41.006,21.59
+JP2,24,TFT_CS_3V,Chip select (inferred),TFT_CS_3V,front,41.006,17.272
+JP2,25,GND,Ground reference,GND,front,43.546,21.59
+JP2,26,RT_CS_3V,Chip select (inferred),RT_CS_3V,front,43.546,17.272
+RPI1,1,3.3V,3.3 V supply,3.3V,back,5.27,8.37
+RPI1,2,5.0V,5 V supply,+5V,back,2.73,8.37
+RPI1,3,SDA,SDA to JP2.3,SDA,back,5.27,10.91
+RPI1,4,5.0V,5 V supply,+5V,back,2.73,10.91
+RPI1,5,SCL,SCL to JP2.5,SCL,back,5.27,13.45
+RPI1,6,GND,Ground return,GND,back,2.73,13.45
+RPI1,7,GPIO4,GPIO4 to JP2.7,GPIO4,back,5.27,15.99
+RPI1,8,TXD,TXD to JP2.8,TXD,back,2.73,15.99
+RPI1,9,GND,Ground return,GND,back,5.27,18.53
+RPI1,10,RXD,RXD to JP2.10,RXD,back,2.73,18.53
+RPI1,11,GPIO17,GPIO17 to JP2.11,GPIO17,back,5.27,21.07
+RPI1,12,GPIO18,GPIO18 to JP2.12,GPIO18,back,2.73,21.07
+RPI1,13,GPIO27,GPIO27 to JP2.13,GPIO27,back,5.27,23.61
+RPI1,14,GND,Ground return,GND,back,2.73,23.61
+RPI1,15,GPIO22,GPIO22 to JP2.15,GPIO22,back,5.27,26.15
+RPI1,16,GPIO23,GPIO23 to JP2.16,GPIO23,back,2.73,26.15
+RPI1,17,3.3V,3.3 V supply,3.3V,back,5.27,28.69
+RPI1,18,RT_INT,"Host GPIO24, net RT_INT",RT_INT,back,2.73,28.69
+RPI1,19,MOSI_3V,"Host MOSI, net MOSI_3V to JP2.19",MOSI_3V,back,5.27,31.23
+RPI1,20,GND,Ground return,GND,back,2.73,31.23
+RPI1,21,MISO,MISO to JP2.21,MISO,back,5.27,33.77
+RPI1,22,TFT_DC_3V,"Host GPIO25, net TFT_DC_3V",TFT_DC_3V,back,2.73,33.77
+RPI1,23,SCLK_3V,"Host SCLK, net SCLK_3V to JP2.23",SCLK_3V,back,5.27,36.31
+RPI1,24,TFT_CS_3V,"Host CE0, net TFT_CS_3V",TFT_CS_3V,back,2.73,36.31
+RPI1,25,GND,Ground return,GND,back,5.27,38.85
+RPI1,26,RT_CS_3V,"Host CE1, net RT_CS_3V to JP2.26",RT_CS_3V,back,2.73,38.85
+RPI1,27,EEDATA,EEDATA to R5.1,EEDATA,back,5.27,41.39
+RPI1,28,EECLK,EECLK to R9.1,EECLK,back,2.73,41.39
+RPI1,29,GPIO5,GPIO5 to SW2.P$1,GPIO5,back,5.27,43.93
+RPI1,30,GND,Ground return,GND,back,2.73,43.93
+RPI1,31,GPIO6,GPIO6 to SW3.P$1,GPIO6,back,5.27,46.47
+RPI1,32,GPIO12,GPIO12 to SW1.P$1,GPIO12,back,2.73,46.47
+RPI1,33,GPIO13,GPIO13 to SW4.P$1,GPIO13,back,5.27,49.01
+RPI1,34,GND,Ground return,GND,back,2.73,49.01
+RPI1,35,GPIO19,No external pad on this net,GPIO19,back,5.27,51.55
+RPI1,36,GPIO16,GPIO16 to SW5.P$1,GPIO16,back,2.73,51.55
+RPI1,37,GPIO26,No external pad on this net,GPIO26,back,5.27,54.09
+RPI1,38,GPIO20,No external pad on this net,GPIO20,back,2.73,54.09
+RPI1,39,GND,Ground return,GND,back,5.27,56.63
+RPI1,40,GPIO21,No external pad on this net,GPIO21,back,2.73,56.63

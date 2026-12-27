@@ -1,0 +1,89 @@
+﻿reference,pin,name,description,net,side,x,y
+CONN1,1,GND,Ground reference,GND,front,5.054,8.66
+CONN1,2,3.3V,"PCB net, function unverified",3.3V,front,5.054,9.66
+CONN1,3,SDA,I2C data (inferred),SDA,front,5.054,10.66
+CONN1,4,SCL,I2C clock (inferred),SCL,front,5.054,11.66
+JP3,1,IO11,"PCB net, function unverified",IO11,front,37.465,16.51
+JP3,2,IO10,"PCB net, function unverified",IO10,front,34.925,16.51
+JP3,3,GND,Ground reference,GND,front,32.385,16.51
+JP3,4,IO9,"PCB net, function unverified",IO9,front,29.845,16.51
+JP3,5,IO8,"PCB net, function unverified",IO8,front,27.305,16.51
+JP3,6,IO7,"PCB net, function unverified",IO7,front,24.765,16.51
+JP3,7,IO6,"PCB net, function unverified",IO6,front,22.225,16.51
+JP3,8,GND,Ground reference,GND,front,19.685,16.51
+JP3,9,SCL,I2C clock (inferred),SCL,front,17.145,16.51
+JP3,10,SDA,I2C data (inferred),SDA,front,14.605,16.51
+JP3,11,IO3,"PCB net, function unverified",IO3,front,12.065,16.51
+JP3,12,IO2,"PCB net, function unverified",IO2,front,9.525,16.51
+JP3,13,GND,Ground reference,GND,front,6.985,16.51
+JP3,14,IO1,"PCB net, function unverified",IO1,front,4.445,16.51
+JP3,15,IO0,"PCB net, function unverified",IO0,front,1.905,16.51
+JP4,1,VBUS,"Supply rail, verify voltage and direction",VBUS,front,1.905,3.81
+JP4,2,VSYS,"PCB net, function unverified",VSYS,front,4.445,3.81
+JP4,3,GND,Ground reference,GND,front,6.985,3.81
+JP4,4,~{EN},Enable (inferred),~{EN},front,9.525,3.81
+JP4,5,3.3V,"PCB net, function unverified",3.3V,front,12.065,3.81
+JP4,6,VREF,"PCB net, function unverified",VREF,front,14.605,3.81
+JP4,7,AD2,"PCB net, function unverified",AD2,front,17.145,3.81
+JP4,8,GND,Ground reference,GND,front,19.685,3.81
+JP4,9,AD1,"PCB net, function unverified",AD1,front,22.225,3.81
+JP4,10,AD0,"PCB net, function unverified",AD0,front,24.765,3.81
+JP4,11,~{RESET},Reset (inferred),~{RESET},front,27.305,3.81
+JP4,12,IO22,"PCB net, function unverified",IO22,front,29.845,3.81
+JP4,13,GND,Ground reference,GND,front,32.385,3.81
+JP4,14,IO21,"PCB net, function unverified",IO21,front,34.925,3.81
+JP4,15,IO20,"PCB net, function unverified",IO20,front,37.465,3.81
+CB1,1,IO0,"Host GPIO0, net IO0 to JP3.15",IO0,front,1.905,19.05
+CB1,2,IO1,"Host GPIO1, net IO1 to JP3.14",IO1,front,4.445,19.05
+CB1,3,GND,Ground return,GND,front,6.985,19.05
+CB1,4,IO2,"Host GPIO2, net IO2 to JP3.12",IO2,front,9.525,19.05
+CB1,5,IO3,"Host GPIO3, net IO3 to JP3.11",IO3,front,12.065,19.05
+CB1,6,SDA,"Host GPIO4, net SDA to CONN1.3",SDA,front,14.605,19.05
+CB1,7,SCL,"Host GPIO5, net SCL to CONN1.4",SCL,front,17.145,19.05
+CB1,8,GND,Ground return,GND,front,19.685,19.05
+CB1,9,IO6,"Host GPIO6, net IO6 to JP3.7",IO6,front,22.225,19.05
+CB1,10,IO7,"Host GPIO7, net IO7 to JP3.6",IO7,front,24.765,19.05
+CB1,11,IO8,"Host GPIO8, net IO8 to JP3.5",IO8,front,27.305,19.05
+CB1,12,IO9,"Host GPIO9, net IO9 to JP3.4",IO9,front,29.845,19.05
+CB1,13,GND,Ground return,GND,front,32.385,19.05
+CB1,14,IO10,"Host GPIO10, net IO10 to JP3.2",IO10,front,34.925,19.05
+CB1,15,IO11,"Host GPIO11, net IO11 to JP3.1",IO11,front,37.465,19.05
+CB1,16,GPIO12,No external pad on this net,IO12,front,40.005,19.05
+CB1,17,GPIO13,No external pad on this net,IO13,front,42.545,19.05
+CB1,18,GND,Ground return,GND,front,45.085,19.05
+CB1,19,GPIO14,No external pad on this net,IO14,front,47.625,19.05
+CB1,20,GPIO15,GPIO15 to SJ1.2,N$1,front,50.165,19.05
+CB1,21,MISO,"Host GPIO16, net MISO to X1.7",MISO,front,50.165,1.27
+CB1,22,CARD_CS,"Host GPIO17, net CARD_CS to R4.2",CARD_CS,front,47.625,1.27
+CB1,23,GND,Ground return,GND,front,45.085,1.27
+CB1,24,SCK,"Host GPIO18, net SCK to X1.5",SCK,front,42.545,1.27
+CB1,25,MOSI,"Host GPIO19, net MOSI to X1.3",MOSI,front,40.005,1.27
+CB1,26,IO20,"Host GPIO20, net IO20 to JP4.15",IO20,front,37.465,1.27
+CB1,27,IO21,"Host GPIO21, net IO21 to JP4.14",IO21,front,34.925,1.27
+CB1,28,GND,Ground return,GND,front,32.385,1.27
+CB1,29,IO22,"Host GPIO22, net IO22 to JP4.12",IO22,front,29.845,1.27
+CB1,30,!RESET,"Host /RUN, net !RESET to JP4.11",~{RESET},front,27.305,1.27
+CB1,31,AD0,"Host GPIO26/AD0, net AD0",AD0,front,24.765,1.27
+CB1,32,AD1,"Host GPIO27/AD1, net AD1",AD1,front,22.225,1.27
+CB1,33,GND,Ground return,GND,front,19.685,1.27
+CB1,34,AD2,"Host GPIO28/AD2, net AD2",AD2,front,17.145,1.27
+CB1,35,VREF,"Host ADC_VREF, net VREF to JP4.6",VREF,front,14.605,1.27
+CB1,36,3.3V,3.3 V supply,3.3V,front,12.065,1.27
+CB1,37,!EN,"Host 3.3V_EN, net !EN to JP4.4",~{EN},front,9.525,1.27
+CB1,38,GND,Ground return,GND,front,6.985,1.27
+CB1,39,VSYS,VSYS to JP4.2,VSYS,front,4.445,1.27
+CB1,40,VBUS,VBUS to JP4.1,VBUS,front,1.905,1.27
+X1,1,—,No named connection in PCB,,front,50.789,7.055
+X1,2,CARD_CS,Chip select (inferred),CARD_CS,front,50.789,8.155
+X1,3,MOSI,SPI controller data out (inferred),MOSI,front,50.789,9.255
+X1,4,3.3V,"PCB net, function unverified",3.3V,front,50.789,10.355
+X1,5,SCK,Serial clock (inferred),SCK,front,50.789,11.455
+X1,6,GND,Ground reference,GND,front,50.789,12.555
+X1,7,MISO,SPI controller data in (inferred),MISO,front,50.789,13.655
+X1,8,—,No named connection in PCB,,front,50.789,14.705
+X1,9,CARD_DET,"PCB net, function unverified",CARD_DET,front,44.639,4.42
+X1,10,GND,Ground reference,GND,front,40.939,4.42
+X1,G1,GND,Ground reference,GND,front,50.664,4.595
+X1,G2,GND,Ground reference,GND,front,50.439,15.915
+X1,G3,GND,Ground reference,GND,front,39.964,13.89
+X1,G4,GND,Ground reference,GND,front,39.964,7.92

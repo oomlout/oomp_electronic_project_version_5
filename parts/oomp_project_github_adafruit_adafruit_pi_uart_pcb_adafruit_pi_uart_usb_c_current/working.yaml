@@ -1,0 +1,124 @@
+distributors: []
+generation_command: python action_generate.py --filter oomp_project_github_adafruit_adafruit_pi_uart_pcb_adafruit_pi_uart_usb_c_current
+id: oomp_project_github_adafruit_adafruit_pi_uart_pcb_adafruit_pi_uart_usb_c_current
+link_github: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_adafruit_adafruit_pi_uart_pcb_adafruit_pi_uart_usb_c_current
+link_main: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_adafruit_adafruit_pi_uart_pcb_adafruit_pi_uart_usb_c_current
+link_redirect: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_adafruit_adafruit_pi_uart_pcb_adafruit_pi_uart_usb_c_current
+manufacturers: []
+name: oomp_project_github_adafruit_adafruit_pi_uart_pcb_adafruit_pi_uart_usb_c_current
+name_proper: Project adafruit/Adafruit-PiUART-PCB Adafruit Pi UART USB C current
+name_readable: Project adafruit/Adafruit-PiUART-PCB Adafruit Pi UART USB C current
+name_short: Project adafruit/Adafruit-PiUART-PCB Adafruit Pi UART USB C current
+name_space: oomp project github adafruit adafruit pi uart pcb adafruit pi uart usb
+  c current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: adafruit_pi_uart_usb_c
+project_board_name: Adafruit Pi UART USB C
+project_board_url: https://github.com/adafruit/Adafruit-PiUART-PCB/blob/master/Adafruit%20PiUART%20USB%20C.brd
+project_file_basename: Adafruit PiUART USB C
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: ''
+project_file_path: Adafruit PiUART USB C
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/adafruit/Adafruit-PiUART-PCB.git
+project_github_repository: Adafruit-PiUART-PCB
+project_github_url: https://github.com/adafruit/Adafruit-PiUART-PCB
+project_github_user: adafruit
+project_match_blocked: {}
+project_match_overrides: {}
+project_review_notes:
+- U$9 uses the RASPBERRYPI_2X5_THMSMT footprint. The Eagle board and schematic agree on 20 mapped lands. Numbered
+  and primed pads share the same host signals.
+- Host TXD and RXD reach U1 pads 20 and 21. Positions 1, 3, 5 and 7 only connect locally to their paired lands.
+project_source_format: eagle
+project_sparse_checkout: false
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_pi_uart_pcb
+taxonomy_6: adafruit_pi_uart_usb_c
+taxonomy_7: current
+connector_overrides:
+  U$9:
+    include: true
+    pins:
+      '1':
+        name: Unused
+        description: No external PCB connection
+      '2':
+        name: +5V
+        description: 5 V supply
+      '3':
+        name: Unused
+        description: No external PCB connection
+      '4':
+        name: +5V
+        description: 5 V supply
+      '5':
+        name: Unused
+        description: No external PCB connection
+      '6':
+        name: GND
+        description: Ground return
+      2':
+        name: +5V
+        description: 5 V supply
+      4':
+        name: +5V
+        description: 5 V supply
+      6':
+        name: GND
+        description: Ground return
+      1':
+        name: Unused
+        description: No external PCB connection
+      3':
+        name: Unused
+        description: No external PCB connection
+      5':
+        name: Unused
+        description: No external PCB connection
+      7':
+        name: Unused
+        description: No external PCB connection
+      8':
+        name: TXD
+        description: TXD to U1.20
+      10':
+        name: RXD
+        description: RXD to U1.21
+      9':
+        name: GND
+        description: Ground return
+      '7':
+        name: Unused
+        description: No external PCB connection
+      '8':
+        name: TXD
+        description: TXD to U1.20
+      '9':
+        name: GND
+        description: Ground return
+      '10':
+        name: RXD
+        description: RXD to U1.21
+
