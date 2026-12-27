@@ -1,0 +1,103 @@
+id: oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current
+title: ADXL345 STEMMA QT
+manufacturer: adafruit
+revision: current
+function:
+- sensor_breakout
+- breakout
+function_source: inferred
+complexity: moderate
+interface:
+- I2C
+form_factor:
+- STEMMA QT
+- Landscape
+block_part_id:
+- functional_block_connector_header_mode_adafruit_stemma_qt_design_4687d5acbb27097a_layout_06ca5300f78708e1
+- functional_block_connector_i2c_stemma_qt_adafruit_stemma_qt_design_dd050eeb5ef34172_layout_de5ba0bb1256c589
+- functional_block_indicator_status_power_adafruit_stemma_qt_design_20a5ef7d3bdedf01_layout_8a8855157e5ddeff
+- functional_block_level_translation_mosfet_dual_i2c_adafruit_stemma_qt_design_d9dada724857581f_layout_2b47b9cc2271a7b9
+- functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_adafruit_stemma_qt_design_e3421d849bccc305_layout_449732b9ce08e055
+- functional_block_sensor_motion_accelerometer_adxl343_adafruit_stemma_qt_design_eaf4e3377a40813d_layout_7ddcb87a1873ece7
+functional_blocks: available
+width: 25.4
+height: 17.78
+components: 14
+pins: 22
+layers: 2
+tracks: 208
+vias: 26
+sheet_count: 1
+net_count: 14
+plots:
+- F.Cu
+- B.Cu
+- F.Paste
+- B.Paste
+- F.Silkscreen
+- B.Silkscreen
+- F.Mask
+- B.Mask
+- Edge.Cuts
+- F.CrtYd
+- B.CrtYd
+- F.Fab
+- B.Fab
+schematic_scope: project
+source_hashes_match: true
+source_files: 2
+pcb_hashes_agree: true
+interface_nets:
+  I2C:
+  - SCL
+  - SDA/SDIO
+status:
+  identification:
+    state: verified
+    evidence:
+    - config/part_details/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/working.yaml
+    - config/part_details/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/original/source_manifest.yaml
+    - parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/presentation/bom.csv
+    next_action: Confirm the board marking against the source revision.
+  mechanical:
+    state: verified
+    evidence:
+    - config/part_details/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/working.yaml
+    - parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/presentation/images/dimensions_a4.pdf
+    - parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/generated_reference.json
+    - parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/mcp_assets/layers.json
+    next_action: Check printed dimensions and hole centres against the physical board.
+  electrical:
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/presentation/bom.csv
+    - parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/presentation/pinout.csv
+    - parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/mcp_assets/schematic/sheets.pdf
+    - parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/mcp_assets/schematic/netlist.json
+    - parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/mcp_assets/layers.json
+    - parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/mcp_assets/routing.json
+    next_action: Cross-check connector numbering, signal roles and supplies against schematic pins.
+  explanation:
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
+  illustrations:
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/presentation/previews/board.webp
+    - parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/presentation/functional_blocks.png
+    - parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/presentation/atlas/guide.pdf
+    next_action: Compare highlighted pads with both copper faces.
+  review:
+    state: missing
+    evidence: []
+    next_action: Obtain a named, dated documentation review with scope and findings.
+applicability:
+  Annotated schematic: 4
+  Bus overlay: 3
+  Component identification: 1
+  Decoupling detail: 5
+  Power map: 2

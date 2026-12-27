@@ -1,0 +1,66 @@
+﻿reference,pin,name,description,net,side,x,y
+JP4,1,VBAT,Feather VBAT on MS1 pad 28,VBAT,front,16.51,3.429
+JP4,2,EN,Feather EN on MS1 pad 27,N$15,front,19.05,3.429
+JP4,3,USB,Feather USB on MS1 pad 26,USB,front,21.59,3.429
+JP4,4,D13,Feather D13 on MS1 pad 25,N$16,front,24.13,3.429
+JP4,5,D12,Feather D12 on MS1 pad 24,N$17,front,26.67,3.429
+JP4,6,D11,Feather D11 on MS1 pad 23,N$18,front,29.21,3.429
+JP4,7,D10,Feather D10 on MS1 pad 22,N$19,front,31.75,3.429
+JP4,8,D9,Feather D9 on MS1 pad 21,N$20,front,34.29,3.429
+JP4,9,D6,Feather D6 on MS1 pad 20,N$21,front,36.83,3.429
+JP1,1,CS,Chip select via SJ4 to D10,CS,front,2.54,8.89
+JP1,2,IRQ,Controller interrupt output,IRQ,front,2.54,11.43
+JP1,3,RESET,Ethernet controller reset,RESET,front,2.54,13.97
+JP2,1,MISO,Feather MISO on MS1 pad 13,MISO_MCU,front,36.83,19.558
+JP2,2,MOSI,Feather MOSI on MS1 pad 12,MOSI,front,34.29,19.558
+JP2,3,SCK,Feather SCK on MS1 pad 11,SCK,front,31.75,19.558
+JP2,4,A5,Feather A5 on MS1 pad 10,N$28,front,29.21,19.558
+JP2,5,A4,Feather A4 on MS1 pad 9,N$29,front,26.67,19.558
+JP2,6,A3,Feather A3 on MS1 pad 8,N$30,front,24.13,19.558
+JP2,7,A2,Feather A2 on MS1 pad 7,N$31,front,21.59,19.558
+JP2,8,A1,Feather A1 on MS1 pad 6,N$32,front,19.05,19.558
+JP2,9,A0,Feather A0 on MS1 pad 5,N$33,front,16.51,19.558
+JP2,10,GND,Feather GND on MS1 pad 4,GND,front,13.97,19.558
+JP2,11,AREF,Feather AREF on MS1 pad 3,N$34,front,11.43,19.558
+JP2,12,3V,Feather 3V on MS1 pad 2,3.3V,front,8.89,19.558
+JP2,13,!RESET,Feather !RESET on MS1 pad 1,N$22,front,6.35,19.558
+X1,1,TX+,"Transmit pair, positive",TX+,front,42.418,15.875
+X1,2,TX-,"Transmit pair, negative",TX-,front,39.878,14.605
+X1,3,TCT,"Transmit centre tap to C6, R12",N$10,front,42.418,13.335
+X1,4,GND,Jack ground return,GND,front,39.878,12.065
+X1,5,GND,Jack ground return,GND,front,42.418,10.795
+X1,6,RCT,"Receive centre tap to C5, R10, R11",N$9,front,39.878,9.525
+X1,7,RX+,Receive positive via C3,N$7,front,42.418,8.255
+X1,8,RX-,Receive negative via C4,N$8,front,39.878,6.985
+X1,9,GREEN,Green indicator via R14,GREENLED,front,53.668,17.755
+X1,10,3V3,Jack LED supply on pad 10,3.3V,front,52.148,15.215
+X1,11,YELLOW,Yellow indicator via R13,YELLOWLED,front,53.668,7.645
+X1,12,3V3,Jack LED supply on pad 12,3.3V,front,52.148,5.105
+MS1,1,!RESET,Active-low reset via SW1,N$22,front,6.35,21.59
+MS1,2,3V,Supply rail on 3.3V,3.3V,front,8.89,21.59
+MS1,3,AREF,Connected to JP2 pad 11,N$34,front,11.43,21.59
+MS1,4,GND,Ground return,GND,front,13.97,21.59
+MS1,5,A0,Connected to JP2 pad 9,N$33,front,16.51,21.59
+MS1,6,A1,Connected to JP2 pad 8,N$32,front,19.05,21.59
+MS1,7,A2,Connected to JP2 pad 7,N$31,front,21.59,21.59
+MS1,8,A3,Connected to JP2 pad 6,N$30,front,24.13,21.59
+MS1,9,A4,Connected to JP2 pad 5,N$29,front,26.67,21.59
+MS1,10,A5,Connected to JP2 pad 4,N$28,front,29.21,21.59
+MS1,11,SCK,SPI clock to U$1 pin 33,SCK,front,31.75,21.59
+MS1,12,MOSI,SPI data to U$1 pin 35,MOSI,front,34.29,21.59
+MS1,13,MISO,SPI return via IC1,MISO_MCU,front,36.83,21.59
+MS1,14,RX,No other PCB contact,,front,39.37,21.59
+MS1,15,TX,No other PCB contact,,front,41.91,21.59
+MS1,16,NC,No other PCB contact,,front,44.45,21.59
+MS1,17,SDA,No other PCB contact,,front,44.45,1.27
+MS1,18,SCL,No other PCB contact,,front,41.91,1.27
+MS1,19,D5,No other PCB contact,,front,39.37,1.27
+MS1,20,D6,Connected to JP4 pad 9,N$21,front,36.83,1.27
+MS1,21,D9,Connected to JP4 pad 8,N$20,front,34.29,1.27
+MS1,22,D10,Chip select via SJ4,N$19,front,31.75,1.27
+MS1,23,D11,Connected to JP4 pad 6,N$18,front,29.21,1.27
+MS1,24,D12,Connected to JP4 pad 5,N$17,front,26.67,1.27
+MS1,25,D13,Connected to JP4 pad 4,N$16,front,24.13,1.27
+MS1,26,USB,Connected to JP4 pad 3,USB,front,21.59,1.27
+MS1,27,EN,Connected to JP4 pad 2,N$15,front,19.05,1.27
+MS1,28,VBAT,Connected to JP4 pad 1,VBAT,front,16.51,1.27

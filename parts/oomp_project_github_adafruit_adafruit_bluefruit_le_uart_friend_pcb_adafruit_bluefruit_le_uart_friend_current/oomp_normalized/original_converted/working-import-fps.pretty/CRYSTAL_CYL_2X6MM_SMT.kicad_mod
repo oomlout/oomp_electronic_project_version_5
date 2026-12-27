@@ -1,0 +1,124 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "CRYSTAL_CYL_2X6MM_SMT"
+		(layer "F.Cu")
+		(descr "32.768KHz Crystal - SMT Cylinder")
+		(property "Reference" "REF**"
+			(at -6.85 -3.04 0)
+			(layer "F.SilkS")
+			(uuid "bd0c366b-61f8-44a7-ae5e-435aca424ee6")
+			(effects
+				(font
+					(size 0.666496 0.666496)
+					(thickness 0.146304)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "CRYSTAL_CYL_2X6MM_SMT"
+			(at -6.85 3.294 0)
+			(layer "F.Fab")
+			(uuid "fe551311-4133-44fd-8613-5a593dc51125")
+			(effects
+				(font
+					(size 0.36576 0.36576)
+					(thickness 0.04064)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e93eb7b0-45fb-48d1-9e90-dcc188631cfd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "64997c16-7136-451b-ae7f-3993ef23fdeb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -7.5 -2.5)
+			(end -7.5 2.5)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "059e96a5-f7f0-408a-994d-2f793da8de01")
+		)
+		(fp_line
+			(start -7.5 2.5)
+			(end 4 2.5)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7f383cdf-1b84-49ca-8760-b5cfd5a92544")
+		)
+		(fp_line
+			(start 4 -2.5)
+			(end -7.5 -2.5)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "db72cd25-51b9-44ca-9db3-faf9a6218068")
+		)
+		(fp_line
+			(start 4 2.5)
+			(end 4 -2.5)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f1d86c2e-f434-4eda-88de-4dcc0761b3ed")
+		)
+		(pad "1" smd rect
+			(at 2.125 -1.27)
+			(size 2.5 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.0508)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "e0fccd8d-872f-416a-abf2-ee45fecab533")
+		)
+		(pad "2" smd rect
+			(at 2.125 1.27)
+			(size 2.5 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.0508)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "8833419b-3a55-482f-812e-4130a73d226a")
+		)
+		(pad "CYLINDER" smd rect
+			(at -3.875 0)
+			(size 6 2.5)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.0508)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "c68d73fc-b135-46d9-be25-114eeac4c47d")
+		)
+		(embedded_fonts no)
+	)
+)

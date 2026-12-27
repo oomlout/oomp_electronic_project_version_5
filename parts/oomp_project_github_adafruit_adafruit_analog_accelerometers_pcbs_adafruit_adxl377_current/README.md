@@ -2,21 +2,34 @@
 
 [Board explorer](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl377_current/board_explorer.html) · [Interactive BOM](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl377_current/data/interactivehtmlbom/ibom.html) · [Schematic](oomp_normalized/presentation/data/generated_data/src/schematic.svg) · [Front](oomp_normalized/presentation/images/pcb_front.png) · [Back](oomp_normalized/presentation/images/pcb_back.png) · [OOBB holder catalogue](https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5)
 
-![Studio render of the populated PCB](oomp_normalized/presentation/images/pcb_studio.png)
+[![Studio render of the populated PCB](oomp_normalized/presentation/previews/pcb_studio.webp)](oomp_normalized/presentation/images/pcb_studio.png)
+
+<!-- oomp:reference:start -->
+## Board reference
+
+[Printable A4](oomp_normalized/presentation/board_reference.pdf) · [All sheets](oomp_normalized/presentation/contact_sheet.pdf) · [Dimensions](oomp_normalized/presentation/images/dimensions_a4.pdf) · [Connector guide](oomp_normalized/presentation/images/pinout.pdf) · [Pin table](oomp_normalized/presentation/pinout.csv) · [Parts list](oomp_normalized/presentation/bom.csv) · [Survey](oomp_normalized/presentation/survey.png) · [AI notes](README_AI.md)
+
+AI-assisted CAD reference. Check connector functions and orientation against the hardware.
+
+| Board | Drawing | Connectors |
+| :---: | :---: | :---: |
+| [![Overview](oomp_normalized/presentation/previews/contact_sheet.webp)](oomp_normalized/presentation/contact_sheet.png) | [![Dimensions](oomp_normalized/presentation/previews/dimensions_a4.webp)](oomp_normalized/presentation/images/dimensions_a4.png) | [![Pinout](oomp_normalized/presentation/previews/pinout.webp)](oomp_normalized/presentation/images/pinout.png) |
+<!-- oomp:reference:end -->
+
 
 ## OOMP component placement
 
-![OOMP component placement](oomp_normalized/presentation/data/generated_data/src/board.png)
+[![OOMP component placement](oomp_normalized/presentation/previews/board.webp)](oomp_normalized/presentation/data/generated_data/src/board.png)
 
 ## Other board views
 
 | KiCad populated view | Isometric view |
 | :---: | :---: |
-| ![KiCad populated view](oomp_normalized/presentation/images/pcb_3d_populated.png) | ![Isometric view](oomp_normalized/presentation/images/pcb_isometric.png) |
+| [![KiCad populated view](oomp_normalized/presentation/previews/pcb_3d_populated.webp)](oomp_normalized/presentation/images/pcb_3d_populated.png) | [![Isometric view](oomp_normalized/presentation/previews/pcb_isometric.webp)](oomp_normalized/presentation/images/pcb_isometric.png) |
 
 | Back placement | Mechanical drawing |
 | :---: | :---: |
-| ![Back placement](oomp_normalized/presentation/data/generated_data/src/board_bottom.png) | ![Mechanical drawing](oomp_normalized/presentation/data/generated_data/src/board_mechanical.png) |
+| [![Back placement](oomp_normalized/presentation/previews/board_bottom.webp)](oomp_normalized/presentation/data/generated_data/src/board_bottom.png) | [![Mechanical drawing](oomp_normalized/presentation/previews/board_mechanical.webp)](oomp_normalized/presentation/data/generated_data/src/board_mechanical.png) |
 
 | Front pin labels |
 | :---: |
@@ -30,10 +43,10 @@ OOMP matched **10 of 12 eligible references (83.3%)**. Those matches cover 4 dis
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
-| C1, C2, C3 | 3 | `electronic_capacitor_0805_10_nano_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| C4, C5 | 2 | `electronic_capacitor_0805_10_micro_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| JP2 | 1 | `electronic_connector_header_2_54_mm_pitch_through_hole_7_pin` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| U$2, U$3, U$17, U$18 | 4 | `mechanical_mounting_hole_2_5_mm_round_plated` | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
+| C1, C2, C3 | 3 | [`electronic_capacitor_0805_10_nano_farad`](https://oom.lt/electronic_capacitor_0805_10_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C4, C5 | 2 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| JP2 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_7_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U$2, U$3, U$17, U$18 | 4 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
 ### Unmatched parts
 
@@ -53,3 +66,36 @@ The last fabrication report lists **39 DRC violations** (5 errors and 34 warning
 [DRC report](oomp_normalized/oomp/production/data/drc.json) · [Missing order codes](oomp_normalized/oomp/production/bom_missing_lcsc.csv) · [Fabrication outputs](oomp_normalized/oomp/production/)
 
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-Analog-Accelerometers-PCBs)
+
+
+<!-- catalogue-blocks:start -->
+## Functional blocks
+
+U1 pins 5/4/16 and 10 nF per axis match 3c068a. This version also grounds reserved pins 1 and 3, exposes SELFTEST before Z/Y/X, and adds RT9193 from VIN to 3.3V.
+
+[![Functional overview](oomp_normalized/presentation/functional_blocks.png)](oomp_normalized/presentation/functional_blocks.pdf)
+
+3 blocks · 38 terminals · proposed
+
+[Open locally](oomp_normalized/presentation/functional_blocks.html) · [PDF](oomp_normalized/presentation/functional_blocks.pdf) · [Analysis](oomp_normalized/analysis/functional_blocks.yaml)
+
+Confirm functional roles, device identity and assembly options from the source.
+
+### Header functions
+
+| Header | Function | Signal access |
+|---|---|---|
+| [JP2](oomp_normalized/presentation/functional_blocks.html#B3) | Acceleration and self-test | Pins 1–7 carry VIN, 3.3V, GND, SELFTEST, ZOUT, YOUT and XOUT. Each axis has its own 10 nF shunt capacitor. |
+
+### Signal connections
+
+Each row follows one net. Length covers all track segments on that net, excluding arcs, zones and via barrels.
+
+| Contact | Signal | Direct contacts | Resistor and capacitor branches | Track mm |
+|---|---|---|---|---:|
+| JP2.2 | 3.3V | U1.14 (VCC), U1.15 (VCC), U2.5 (OUT) | C4 10µF to GND | 36.23 |
+| JP2.4 | SELFTEST | U1.2 (SELFTEST) | — | 9.08 |
+| JP2.7 | XOUT | U1.5 (XOUT) | C3 0.01uF to GND | 12.99 |
+| JP2.6 | YOUT | U1.4 (YOUT) | C2 0.01uF to GND | 12.86 |
+| JP2.5 | ZOUT | U1.16 (ZOUT) | C1 0.01uF to GND | 14.74 |
+<!-- catalogue-blocks:end -->

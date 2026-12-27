@@ -1,0 +1,2340 @@
+schema: 1
+project_id: oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current
+short: 6afc22
+title: ADXL345 STEMMA QT
+owner: adafruit
+family: stemma_qt
+era: null
+observations: Q2 translates two bus lines. R3 supplies pull-ups on both sides. The LED and mode pins share R1.
+review_required: The board title says ADXL345. Both the schematic and BOM identify U1 as ADXL343. Verify the fitted sensor.
+evidence:
+  manifest: config/part_details/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/original/source_manifest.yaml
+  upstream_commit: null
+  board_markings: []
+  pcb_sha256: 5928bdfea758eacfad32e57c7c8b2e52a44d1d164a8affa5adf546b99db90659
+  schematic_sha256: 4f1bb8853216ca0f697cc453e6b5feae496f330828e1d9ff5e62b24e7ea01f32
+  netlist_sha256: ea75b9c8b085138ccb03c1ca060de47b139192420c7cf0aafa328ea60dd14ede
+  routing_sha256: eeb2212e3dcabe826a60e73c5adc24d2f7ca3016f4880b7ddf042e699e992f34
+  bom_sha256: 9a01b532cfdf8cab67e75714b77c6caacd6752dfde690af81d86445b6aa8253c
+coordinates: mm from top left of Edge.Cuts, front view, mean of copper pad centres
+size_mm:
+- 25.4
+- 17.78
+blocks:
+- id: B1
+  label: Bus access
+  description: Two QT ports and JP1
+  category_path: connector/i2c/stemma_qt
+  design_path:
+  - functional_block
+  - connector
+  - i2c
+  - stemma_qt
+  - adafruit
+  - stemma_qt
+  primary: CONN3
+  supporting:
+  - CONN4
+  - JP1
+  units: {}
+  role_values:
+  - STEMMA_I2C_QT
+  - STEMMA_I2C_QT
+  - HEADER-1X670MIL
+  review: inferred
+  confidence: pin_evidence
+  pcb_nets:
+  - 3.3V
+  - GND
+  - INT1
+  - SCL
+  - SDA/SDIO
+  - VCC
+  terminals:
+    GND:
+    - CONN3.1
+    - CONN3.MT1
+    - CONN3.MT2
+    - CONN4.1
+    - CONN4.MT1
+    - CONN4.MT2
+    - JP1.3
+    SCL:
+    - CONN3.4
+    - CONN4.4
+    - JP1.4
+    SDA/SDIO:
+    - CONN3.3
+    - CONN4.3
+    - JP1.5
+    VCC:
+    - CONN3.2
+    - CONN4.2
+    - JP1.1
+    3.3V:
+    - JP1.2
+    INT1:
+    - JP1.6
+  signatures:
+    topology: c2fdb140833bde64
+    selection: dae02e328f2c5646
+    circuit: dd050eeb5ef34172
+    resistor_symmetric: dd050eeb5ef34172
+    placement: de5ba0bb1256c589
+  ports:
+    GND:
+    - B3
+    - B4
+    - B5
+    - B6
+    SCL:
+    - B2
+    SDA/SDIO:
+    - B2
+    VCC:
+    - B2
+    - B4
+    3.3V:
+    - B2
+    - B3
+    - B4
+    - B5
+    - B6
+    INT1:
+    - B3
+  family_id: functional_block_connector_i2c_stemma_qt_adafruit_stemma_qt
+  category: physical
+  color: '#315e99'
+  part_id: functional_block_connector_i2c_stemma_qt_adafruit_stemma_qt_adaf_1231
+  design_id: functional_block_connector_i2c_stemma_qt_adafruit_stemma_qt_adaf_1231
+  design_name: adaf_1231
+  layout: layout_001
+  occurrence_id: oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current#B1
+- id: B2
+  label: Level shift
+  description: Dual FET and pull-ups
+  category_path: level_translation/mosfet/dual_i2c
+  design_path:
+  - functional_block
+  - level_translation
+  - mosfet
+  - dual_i2c
+  - adafruit
+  - stemma_qt
+  primary: Q2
+  supporting:
+  - R3
+  units: {}
+  role_values:
+  - BSS138
+  - 10K
+  review: inferred
+  confidence: pin_evidence
+  pcb_nets:
+  - 3.3V
+  - SCL
+  - SCL_3V
+  - SDA/SDIO
+  - SDA/SDIO_3V
+  - VCC
+  terminals:
+    3.3V:
+    - Q2.2
+    - Q2.5
+    - R3.2
+    - R3.4
+    SCL:
+    - Q2.6
+    - R3.8
+    SCL_3V:
+    - Q2.1
+    - R3.7
+    SDA/SDIO:
+    - Q2.3
+    - R3.6
+    SDA/SDIO_3V:
+    - Q2.4
+    - R3.5
+    VCC:
+    - R3.1
+    - R3.3
+  signatures:
+    topology: 541ff3a6430c403d
+    selection: 5d57119aec2f25be
+    circuit: d9dada724857581f
+    resistor_symmetric: d9dada724857581f
+    placement: 2b47b9cc2271a7b9
+  ports:
+    3.3V:
+    - B1
+    - B3
+    - B4
+    - B5
+    - B6
+    SCL:
+    - B1
+    SCL_3V:
+    - B3
+    SDA/SDIO:
+    - B1
+    SDA/SDIO_3V:
+    - B3
+    VCC:
+    - B1
+    - B4
+  family_id: functional_block_level_translation_mosfet_dual_i2c_adafruit_stemma_qt
+  category: digital
+  color: '#006d61'
+  part_id: functional_block_level_translation_mosfet_dual_i2c_adafruit_stemma_qt_adaf_1231
+  design_id: functional_block_level_translation_mosfet_dual_i2c_adafruit_stemma_qt_adaf_1231
+  design_name: adaf_1231
+  layout: layout_001
+  occurrence_id: oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current#B2
+- id: B3
+  label: ADXL343
+  description: Sensor and bypass
+  category_path: sensor/motion/accelerometer/adxl343
+  design_path:
+  - functional_block
+  - sensor
+  - motion
+  - accelerometer
+  - adxl343
+  - adafruit
+  - stemma_qt
+  primary: U1
+  supporting:
+  - C1
+  units: {}
+  role_values:
+  - ADXL343
+  - 0.1uF
+  review: inferred
+  confidence: check_identity
+  pcb_nets:
+  - 3.3V
+  - CS_3V
+  - GND
+  - INT1
+  - INT2
+  - SCL_3V
+  - SDA/SDIO_3V
+  - SDO
+  terminals:
+    3.3V:
+    - U1.1
+    - U1.6
+    - C1.1
+    CS_3V:
+    - U1.7
+    GND:
+    - U1.2
+    - U1.4
+    - U1.5
+    - C1.2
+    INT1:
+    - U1.8
+    INT2:
+    - U1.9
+    SCL_3V:
+    - U1.14
+    SDA/SDIO_3V:
+    - U1.13
+    SDO:
+    - U1.12
+  signatures:
+    topology: 28d50270f0aeaa89
+    selection: 52be6506b4936fa7
+    circuit: eaf4e3377a40813d
+    resistor_symmetric: eaf4e3377a40813d
+    placement: 7ddcb87a1873ece7
+  ports:
+    3.3V:
+    - B1
+    - B2
+    - B4
+    - B5
+    - B6
+    CS_3V:
+    - B6
+    GND:
+    - B1
+    - B4
+    - B5
+    - B6
+    INT1:
+    - B1
+    INT2:
+    - B6
+    SCL_3V:
+    - B2
+    SDA/SDIO_3V:
+    - B2
+    SDO:
+    - B6
+  family_id: functional_block_sensor_motion_accelerometer_adxl343_adafruit_stemma_qt
+  category: analog
+  color: '#74449c'
+  part_id: functional_block_sensor_motion_accelerometer_adxl343_adafruit_stemma_qt_adaf_1231
+  design_id: functional_block_sensor_motion_accelerometer_adxl343_adafruit_stemma_qt_adaf_1231
+  design_name: adaf_1231
+  layout: layout_001
+  occurrence_id: oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current#B3
+- id: B4
+  label: AP2112K
+  description: 10 uF on each rail
+  category_path: power_supply/linear_regulator/3_3_volt/ap2112k
+  design_path:
+  - functional_block
+  - power_supply
+  - linear_regulator
+  - 3_3_volt
+  - ap2112k
+  - adafruit
+  - stemma_qt
+  primary: U2
+  supporting:
+  - C2
+  - C3
+  units: {}
+  role_values:
+  - AP2112K-3.3
+  - 10uF
+  - 10uF
+  review: inferred
+  confidence: pin_evidence
+  pcb_nets:
+  - 3.3V
+  - GND
+  - VCC
+  terminals:
+    3.3V:
+    - U2.5
+    - C3.1
+    GND:
+    - U2.2
+    - C2.2
+    - C3.2
+    VCC:
+    - U2.1
+    - U2.3
+    - C2.1
+  signatures:
+    topology: 2427b1727e0cf00d
+    selection: aedae48ef304b268
+    circuit: e3421d849bccc305
+    resistor_symmetric: e3421d849bccc305
+    placement: 449732b9ce08e055
+  ports:
+    3.3V:
+    - B1
+    - B2
+    - B3
+    - B5
+    - B6
+    GND:
+    - B1
+    - B3
+    - B5
+    - B6
+    VCC:
+    - B1
+    - B2
+  family_id: functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_adafruit_stemma_qt
+  category: power
+  color: '#ae500d'
+  part_id: functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_adafruit_stemma_qt_adaf_1231
+  design_id: functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_adafruit_stemma_qt_adaf_1231
+  design_name: adaf_1231
+  layout: layout_001
+  occurrence_id: oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current#B4
+- id: B5
+  label: Power light
+  description: R1 unit A and SJ1
+  category_path: indicator/status/power
+  design_path:
+  - functional_block
+  - indicator
+  - status
+  - power
+  - adafruit
+  - stemma_qt
+  primary: D1
+  supporting:
+  - SJ1
+  - R1
+  units:
+    R1:
+    - A
+  role_values:
+  - GREEN
+  - SOLDERJUMPERCLOSED
+  - 10K
+  review: inferred
+  confidence: pin_evidence
+  pcb_nets:
+  - 3.3V
+  - GND
+  - N$1
+  - N$2
+  terminals:
+    GND:
+    - D1.C
+    Net-(D1-PadA):
+    - D1.A
+    - SJ1.1
+    Net-(R1A-2):
+    - SJ1.2
+    - R1.8
+    3.3V:
+    - R1.1
+  signatures:
+    topology: 915e02c2f0bafe6d
+    selection: ced32d6b691c40a7
+    circuit: 20a5ef7d3bdedf01
+    resistor_symmetric: 20a5ef7d3bdedf01
+    placement: 8a8855157e5ddeff
+  ports:
+    GND:
+    - B1
+    - B3
+    - B4
+    - B6
+    3.3V:
+    - B1
+    - B2
+    - B3
+    - B4
+    - B6
+  family_id: functional_block_indicator_status_power_adafruit_stemma_qt
+  category: display
+  color: '#b32c60'
+  part_id: functional_block_indicator_status_power_adafruit_stemma_qt_adaf_1231
+  design_id: functional_block_indicator_status_power_adafruit_stemma_qt_adaf_1231
+  design_name: adaf_1231
+  layout: layout_001
+  occurrence_id: oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current#B5
+- id: B6
+  label: Mode pins
+  description: CS and SDO bias
+  category_path: connector/header/mode
+  design_path:
+  - functional_block
+  - connector
+  - header
+  - mode
+  - adafruit
+  - stemma_qt
+  primary: JP2
+  supporting:
+  - D2
+  - R1
+  units:
+    R1:
+    - B
+    - C
+    - D
+  role_values:
+  - HEADER-1X4ROUND
+  - 1N4148
+  - 10K
+  review: inferred
+  confidence: pin_evidence
+  pcb_nets:
+  - 3.3V
+  - CS
+  - CS_3V
+  - GND
+  - INT2
+  - SDO
+  terminals:
+    CS:
+    - JP2.4
+    - D2.C
+    GND:
+    - JP2.1
+    - R1.4
+    INT2:
+    - JP2.2
+    SDO:
+    - JP2.3
+    - R1.5
+    CS_3V:
+    - D2.A
+    - R1.3
+    - R1.6
+    - R1.7
+    3.3V:
+    - R1.2
+  signatures:
+    topology: d46804044b7aff8c
+    selection: d0263280549c9ece
+    circuit: 4687d5acbb27097a
+    resistor_symmetric: 4687d5acbb27097a
+    placement: 06ca5300f78708e1
+  ports:
+    GND:
+    - B1
+    - B3
+    - B4
+    - B5
+    INT2:
+    - B3
+    SDO:
+    - B3
+    CS_3V:
+    - B3
+    3.3V:
+    - B1
+    - B2
+    - B3
+    - B4
+    - B5
+  family_id: functional_block_connector_header_mode_adafruit_stemma_qt
+  category: physical
+  color: '#315e99'
+  part_id: functional_block_connector_header_mode_adafruit_stemma_qt_adaf_1231
+  design_id: functional_block_connector_header_mode_adafruit_stemma_qt_adaf_1231
+  design_name: adaf_1231
+  layout: layout_001
+  occurrence_id: oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current#B6
+diagram_links:
+- nodes:
+  - B1
+  - B2
+  label: SDA / SCL
+  nets:
+  - SDA/SDIO
+  - SCL
+- nodes:
+  - B2
+  - B3
+  label: Bus
+  nets:
+  - SDA/SDIO_3V
+  - SCL_3V
+- nodes:
+  - B1
+  - B4
+  label: VCC
+  nets:
+  - VCC
+- nodes:
+  - B4
+  - B5
+  label: 3.3 V
+  nets:
+  - 3.3V
+- nodes:
+  - B2
+  - B5
+  label: 3.3 V
+  nets:
+  - 3.3V
+- nodes:
+  - B3
+  - B6
+  label: CS / SDO
+  nets:
+  - CS_3V
+  - SDO
+  - INT2
+components:
+  C1:
+    value: 0.1uF
+    symbol: working-eagle-import:CAP_CERAMIC0603_NO
+    footprint: working-import-fps:0603-NO
+    side: front
+    pad_centroid_mm:
+    - 12.954
+    - 6.604
+    physical_bom: true
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate_id: null
+    part_url: https://oom.lt/electronic_capacitor_0603_100_nano_farad
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_100_nano_farad
+    placements:
+    - page: 1
+      at_mm:
+      - 78.74
+      - 43.18
+      unit: '1'
+      reference: C1
+      value: 0.1uF
+    pins:
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: 3.3V
+      pcb_nets:
+      - 3.3V
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    pads:
+    - number: '2'
+      net: GND
+      angle: 0
+      size_mm:
+      - 1.075
+      - 1.0
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 13.804
+      - 6.604
+    - number: '1'
+      net: 3.3V
+      angle: 0
+      size_mm:
+      - 1.075
+      - 1.0
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 12.104
+      - 6.604
+  C2:
+    value: 10uF
+    symbol: working-eagle-import:CAP_CERAMIC_0805MP
+    footprint: working-import-fps:_0805MP
+    side: front
+    pad_centroid_mm:
+    - 7.366
+    - 12.2555
+    physical_bom: true
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate_id: null
+    part_url: https://oom.lt/electronic_capacitor_0805_10_micro_farad
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0805_10_micro_farad
+    placements:
+    - page: 1
+      at_mm:
+      - 27.94
+      - 40.64
+      unit: '1'
+      reference: C2
+      value: 10uF
+    pins:
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: VCC
+      pcb_nets:
+      - VCC
+    pads:
+    - number: '2'
+      net: GND
+      angle: 0
+      size_mm:
+      - 1.2
+      - 1.3
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 8.382
+      - 12.2555
+    - number: '1'
+      net: VCC
+      angle: 0
+      size_mm:
+      - 1.2
+      - 1.3
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 6.35
+      - 12.2555
+  C3:
+    value: 10uF
+    symbol: working-eagle-import:CAP_CERAMIC0805-NOOUTLINE
+    footprint: working-import-fps:0805-NO
+    side: front
+    pad_centroid_mm:
+    - 5.842
+    - 5.207
+    physical_bom: true
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate_id: null
+    part_url: https://oom.lt/electronic_capacitor_0805_10_micro_farad
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0805_10_micro_farad
+    placements:
+    - page: 1
+      at_mm:
+      - 68.58
+      - 43.18
+      unit: '1'
+      reference: C3
+      value: 10uF
+    pins:
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: 3.3V
+      pcb_nets:
+      - 3.3V
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    pads:
+    - number: '2'
+      net: GND
+      angle: -90.0
+      size_mm:
+      - 1.24
+      - 1.5
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 5.842
+      - 4.257
+    - number: '1'
+      net: 3.3V
+      angle: -90.0
+      size_mm:
+      - 1.24
+      - 1.5
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 5.842
+      - 6.157
+  CONN3:
+    value: STEMMA_I2C_QT
+    symbol: working-eagle-import:STEMMA_I2C_QT
+    footprint: working-import-fps:JST_SH4
+    side: front
+    pad_centroid_mm:
+    - 21.519
+    - 8.89
+    physical_bom: true
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate_id: null
+    part_url: https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    placements:
+    - page: 1
+      at_mm:
+      - 223.52
+      - 30.48
+      unit: '2'
+      reference: CONN3
+      value: STEMMA_I2C_QT
+    - page: 1
+      at_mm:
+      - 223.52
+      - 45.72
+      unit: '1'
+      reference: CONN3
+      value: STEMMA_I2C_QT
+    - page: 1
+      at_mm:
+      - 223.52
+      - 27.94
+      unit: '3'
+      reference: CONN3
+      value: STEMMA_I2C_QT
+    pins:
+    - pin: '1'
+      name: GND
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: MT1
+      name: MT
+      unit: B
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: MT2
+      name: MT
+      unit: C
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '4'
+      name: SCL
+      unit: A
+      net: SCL
+      pcb_nets:
+      - SCL
+    - pin: '3'
+      name: SDA
+      unit: A
+      net: SDA/SDIO
+      pcb_nets:
+      - SDA/SDIO
+    - pin: '2'
+      name: V+
+      unit: A
+      net: VCC
+      pcb_nets:
+      - VCC
+    pads:
+    - number: '1'
+      net: GND
+      angle: -180.0
+      size_mm:
+      - 1.55
+      - 0.6
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 20.219
+      - 10.39
+    - number: MT1
+      net: GND
+      angle: -180.0
+      size_mm:
+      - 1.8
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 24.119
+      - 11.69
+    - number: MT2
+      net: GND
+      angle: -180.0
+      size_mm:
+      - 1.8
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 24.119
+      - 6.09
+    - number: '4'
+      net: SCL
+      angle: -180.0
+      size_mm:
+      - 1.55
+      - 0.6
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 20.219
+      - 7.39
+    - number: '2'
+      net: VCC
+      angle: -180.0
+      size_mm:
+      - 1.55
+      - 0.6
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 20.219
+      - 9.39
+    - number: '3'
+      net: SDA/SDIO
+      angle: -180.0
+      size_mm:
+      - 1.55
+      - 0.6
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 20.219
+      - 8.39
+  CONN4:
+    value: STEMMA_I2C_QT
+    symbol: working-eagle-import:STEMMA_I2C_QT
+    footprint: working-import-fps:JST_SH4
+    side: front
+    pad_centroid_mm:
+    - 3.881
+    - 8.89
+    physical_bom: true
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate_id: null
+    part_url: https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    placements:
+    - page: 1
+      at_mm:
+      - 254.0
+      - 27.94
+      unit: '3'
+      reference: CONN4
+      value: STEMMA_I2C_QT
+    - page: 1
+      at_mm:
+      - 256.54
+      - 45.72
+      unit: '1'
+      reference: CONN4
+      value: STEMMA_I2C_QT
+    - page: 1
+      at_mm:
+      - 254.0
+      - 30.48
+      unit: '2'
+      reference: CONN4
+      value: STEMMA_I2C_QT
+    pins:
+    - pin: '1'
+      name: GND
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: MT1
+      name: MT
+      unit: B
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: MT2
+      name: MT
+      unit: C
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '4'
+      name: SCL
+      unit: A
+      net: SCL
+      pcb_nets:
+      - SCL
+    - pin: '3'
+      name: SDA
+      unit: A
+      net: SDA/SDIO
+      pcb_nets:
+      - SDA/SDIO
+    - pin: '2'
+      name: V+
+      unit: A
+      net: VCC
+      pcb_nets:
+      - VCC
+    pads:
+    - number: '1'
+      net: GND
+      angle: 0
+      size_mm:
+      - 1.55
+      - 0.6
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 5.181
+      - 7.39
+    - number: MT1
+      net: GND
+      angle: 0
+      size_mm:
+      - 1.8
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 1.281
+      - 6.09
+    - number: MT2
+      net: GND
+      angle: 0
+      size_mm:
+      - 1.8
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 1.281
+      - 11.69
+    - number: '4'
+      net: SCL
+      angle: 0
+      size_mm:
+      - 1.55
+      - 0.6
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 5.181
+      - 10.39
+    - number: '2'
+      net: VCC
+      angle: 0
+      size_mm:
+      - 1.55
+      - 0.6
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 5.181
+      - 8.39
+    - number: '3'
+      net: SDA/SDIO
+      angle: 0
+      size_mm:
+      - 1.55
+      - 0.6
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 5.181
+      - 9.39
+  D1:
+    value: GREEN
+    symbol: working-eagle-import:LED0603_NOOUTLINE
+    footprint: working-import-fps:CHIPLED_0603_NOOUTLINE
+    side: front
+    pad_centroid_mm:
+    - 3.556
+    - 5.207
+    physical_bom: true
+    oomp_id: electronic_led_0603_green
+    candidate_id: null
+    part_url: https://oom.lt/electronic_led_0603_green
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_0603_green
+    placements:
+    - page: 1
+      at_mm:
+      - 96.52
+      - 53.34
+      unit: '1'
+      reference: D1
+      value: GREEN
+    pins:
+    - pin: C
+      name: C
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: A
+      name: A
+      unit: A
+      net: Net-(D1-PadA)
+      pcb_nets:
+      - N$2
+    pads:
+    - number: C
+      net: GND
+      angle: -90.0
+      size_mm:
+      - 0.8
+      - 0.8
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 2.806
+      - 5.207
+    - number: A
+      net: N$2
+      angle: -90.0
+      size_mm:
+      - 0.8
+      - 0.8
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 4.306
+      - 5.207
+  D2:
+    value: 1N4148
+    symbol: working-eagle-import:DIODESOD-323
+    footprint: working-import-fps:SOD-323
+    side: front
+    pad_centroid_mm:
+    - 19.685
+    - 5.08
+    physical_bom: true
+    oomp_id: electronic_diode_switching_sod_323_onsemi_1n4148ws
+    candidate_id: null
+    part_url: https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_switching_sod_323_onsemi_1n4148ws
+    placements:
+    - page: 1
+      at_mm:
+      - 116.84
+      - 134.62
+      unit: '1'
+      reference: D2
+      value: 1N4148
+    pins:
+    - pin: C
+      name: C
+      unit: A
+      net: CS
+      pcb_nets:
+      - CS
+    - pin: A
+      name: A
+      unit: A
+      net: CS_3V
+      pcb_nets:
+      - CS_3V
+    pads:
+    - number: A
+      net: CS_3V
+      angle: 0
+      size_mm:
+      - 1.35
+      - 0.8
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 20.955
+      - 5.08
+    - number: C
+      net: CS
+      angle: 0
+      size_mm:
+      - 1.35
+      - 0.8
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 18.415
+      - 5.08
+  JP1:
+    value: ''
+    symbol: working-eagle-import:HEADER-1X670MIL
+    footprint: working-import-fps:1X06_ROUND_70
+    side: front
+    pad_centroid_mm:
+    - 12.7
+    - 15.24
+    physical_bom: true
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate_id: null
+    part_url: https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    placements:
+    - page: 1
+      at_mm:
+      - 60.96
+      - 93.98
+      unit: '1'
+      reference: JP1
+      value: HEADER-1X670MIL
+    pins:
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: 3.3V
+      pcb_nets:
+      - 3.3V
+    - pin: '3'
+      name: '3'
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '6'
+      name: '6'
+      unit: A
+      net: INT1
+      pcb_nets:
+      - INT1
+    - pin: '4'
+      name: '4'
+      unit: A
+      net: SCL
+      pcb_nets:
+      - SCL
+    - pin: '5'
+      name: '5'
+      unit: A
+      net: SDA/SDIO
+      pcb_nets:
+      - SDA/SDIO
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: VCC
+      pcb_nets:
+      - VCC
+    pads:
+    - number: '3'
+      net: GND
+      angle: -90.0
+      size_mm:
+      - 1.778
+      - 1.778
+      layers:
+      - F.Cu
+      - B.Cu
+      shape: circle
+      xy_mm:
+      - 11.43
+      - 15.24
+    - number: '4'
+      net: SCL
+      angle: -90.0
+      size_mm:
+      - 1.778
+      - 1.778
+      layers:
+      - F.Cu
+      - B.Cu
+      shape: circle
+      xy_mm:
+      - 13.97
+      - 15.24
+    - number: '2'
+      net: 3.3V
+      angle: -90.0
+      size_mm:
+      - 1.778
+      - 1.778
+      layers:
+      - F.Cu
+      - B.Cu
+      shape: circle
+      xy_mm:
+      - 8.89
+      - 15.24
+    - number: '1'
+      net: VCC
+      angle: -90.0
+      size_mm:
+      - 1.778
+      - 1.778
+      layers:
+      - F.Cu
+      - B.Cu
+      shape: circle
+      xy_mm:
+      - 6.35
+      - 15.24
+    - number: '6'
+      net: INT1
+      angle: -90.0
+      size_mm:
+      - 1.778
+      - 1.778
+      layers:
+      - F.Cu
+      - B.Cu
+      shape: circle
+      xy_mm:
+      - 19.05
+      - 15.24
+    - number: '5'
+      net: SDA/SDIO
+      angle: -90.0
+      size_mm:
+      - 1.778
+      - 1.778
+      layers:
+      - F.Cu
+      - B.Cu
+      shape: circle
+      xy_mm:
+      - 16.51
+      - 15.24
+  JP2:
+    value: ''
+    symbol: working-eagle-import:HEADER-1X4ROUND
+    footprint: working-import-fps:1X04_ROUND
+    side: front
+    pad_centroid_mm:
+    - 12.7
+    - 2.54
+    physical_bom: true
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate_id: null
+    part_url: https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    placements:
+    - page: 1
+      at_mm:
+      - 91.44
+      - 93.98
+      unit: '1'
+      reference: JP2
+      value: HEADER-1X4ROUND
+    pins:
+    - pin: '4'
+      name: '4'
+      unit: A
+      net: CS
+      pcb_nets:
+      - CS
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: INT2
+      pcb_nets:
+      - INT2
+    - pin: '3'
+      name: '3'
+      unit: A
+      net: SDO
+      pcb_nets:
+      - SDO
+    pads:
+    - number: '1'
+      net: GND
+      angle: -90.0
+      size_mm:
+      - 1.778
+      - 1.778
+      layers:
+      - F.Cu
+      - B.Cu
+      shape: circle
+      xy_mm:
+      - 8.89
+      - 2.54
+    - number: '2'
+      net: INT2
+      angle: -90.0
+      size_mm:
+      - 1.778
+      - 1.778
+      layers:
+      - F.Cu
+      - B.Cu
+      shape: circle
+      xy_mm:
+      - 11.43
+      - 2.54
+    - number: '3'
+      net: SDO
+      angle: -90.0
+      size_mm:
+      - 1.778
+      - 1.778
+      layers:
+      - F.Cu
+      - B.Cu
+      shape: circle
+      xy_mm:
+      - 13.97
+      - 2.54
+    - number: '4'
+      net: CS
+      angle: -90.0
+      size_mm:
+      - 1.778
+      - 1.778
+      layers:
+      - F.Cu
+      - B.Cu
+      shape: circle
+      xy_mm:
+      - 16.51
+      - 2.54
+  Q2:
+    value: BSS138
+    symbol: working-eagle-import:MOSFET-N_DUAL
+    footprint: working-import-fps:SOT363
+    side: front
+    pad_centroid_mm:
+    - 17.78
+    - 11.684
+    physical_bom: true
+    oomp_id: electronic_transistor_sot_363_6_mosfet_n_channel_dual
+    candidate_id: null
+    part_url: https://oom.lt/electronic_transistor_sot_363_6_mosfet_n_channel_dual
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_transistor_sot_363_6_mosfet_n_channel_dual
+    placements:
+    - page: 1
+      at_mm:
+      - 154.94
+      - 53.34
+      unit: '1'
+      reference: Q2
+      value: BSS138
+    - page: 1
+      at_mm:
+      - 165.1
+      - 43.18
+      unit: '2'
+      reference: Q2
+      value: BSS138
+    pins:
+    - pin: '2'
+      name: G
+      unit: A
+      net: 3.3V
+      pcb_nets:
+      - 3.3V
+    - pin: '5'
+      name: G
+      unit: B
+      net: 3.3V
+      pcb_nets:
+      - 3.3V
+    - pin: '6'
+      name: D
+      unit: A
+      net: SCL
+      pcb_nets:
+      - SCL
+    - pin: '1'
+      name: S
+      unit: A
+      net: SCL_3V
+      pcb_nets:
+      - SCL_3V
+    - pin: '3'
+      name: D
+      unit: B
+      net: SDA/SDIO
+      pcb_nets:
+      - SDA/SDIO
+    - pin: '4'
+      name: S
+      unit: B
+      net: SDA/SDIO_3V
+      pcb_nets:
+      - SDA/SDIO_3V
+    pads:
+    - number: '6'
+      net: SCL
+      angle: -90.0
+      size_mm:
+      - 0.5
+      - 0.5
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 16.88
+      - 12.434
+    - number: '1'
+      net: SCL_3V
+      angle: -90.0
+      size_mm:
+      - 0.5
+      - 0.5
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 18.68
+      - 12.434
+    - number: '2'
+      net: 3.3V
+      angle: -90.0
+      size_mm:
+      - 0.4
+      - 0.5
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 18.68
+      - 11.684
+    - number: '5'
+      net: 3.3V
+      angle: -90.0
+      size_mm:
+      - 0.4
+      - 0.5
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 16.88
+      - 11.684
+    - number: '4'
+      net: SDA/SDIO_3V
+      angle: -90.0
+      size_mm:
+      - 0.5
+      - 0.5
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 16.88
+      - 10.934
+    - number: '3'
+      net: SDA/SDIO
+      angle: -90.0
+      size_mm:
+      - 0.5
+      - 0.5
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 18.68
+      - 10.934
+  R1:
+    value: 10K
+    symbol: working-eagle-import:RESISTOR_4PACK
+    footprint: working-import-fps:RESPACK_4X0603
+    side: front
+    pad_centroid_mm:
+    - 8.636
+    - 5.715
+    physical_bom: true
+    oomp_id: electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin
+    candidate_id: null
+    part_url: https://oom.lt/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin
+    placements:
+    - page: 1
+      at_mm:
+      - 109.22
+      - 162.56
+      unit: '4'
+      reference: R1
+      value: 10K
+    - page: 1
+      at_mm:
+      - 109.22
+      - 127.0
+      unit: '2'
+      reference: R1
+      value: 10K
+    - page: 1
+      at_mm:
+      - 96.52
+      - 33.02
+      unit: '1'
+      reference: R1
+      value: 10K
+    - page: 1
+      at_mm:
+      - 121.92
+      - 124.46
+      unit: '3'
+      reference: R1
+      value: 10K
+    pins:
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: 3.3V
+      pcb_nets:
+      - 3.3V
+    - pin: '2'
+      name: '1'
+      unit: B
+      net: 3.3V
+      pcb_nets:
+      - 3.3V
+    - pin: '3'
+      name: '1'
+      unit: C
+      net: CS_3V
+      pcb_nets:
+      - CS_3V
+    - pin: '6'
+      name: '2'
+      unit: C
+      net: CS_3V
+      pcb_nets:
+      - CS_3V
+    - pin: '7'
+      name: '2'
+      unit: B
+      net: CS_3V
+      pcb_nets:
+      - CS_3V
+    - pin: '4'
+      name: '1'
+      unit: D
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '8'
+      name: '2'
+      unit: A
+      net: Net-(R1A-2)
+      pcb_nets:
+      - N$1
+    - pin: '5'
+      name: '2'
+      unit: D
+      net: SDO
+      pcb_nets:
+      - SDO
+    pads:
+    - number: '4'
+      net: GND
+      angle: 0
+      size_mm:
+      - 0.45
+      - 0.9
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 9.936
+      - 6.565
+    - number: '1'
+      net: 3.3V
+      angle: 0
+      size_mm:
+      - 0.45
+      - 0.9
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 7.336
+      - 6.565
+    - number: '2'
+      net: 3.3V
+      angle: 0
+      size_mm:
+      - 0.45
+      - 0.9
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 8.236
+      - 6.565
+    - number: '8'
+      net: N$1
+      angle: 0
+      size_mm:
+      - 0.45
+      - 0.9
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 7.336
+      - 4.865
+    - number: '3'
+      net: CS_3V
+      angle: 0
+      size_mm:
+      - 0.45
+      - 0.9
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 9.036
+      - 6.565
+    - number: '6'
+      net: CS_3V
+      angle: 0
+      size_mm:
+      - 0.45
+      - 0.9
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 9.036
+      - 4.865
+    - number: '7'
+      net: CS_3V
+      angle: 0
+      size_mm:
+      - 0.45
+      - 0.9
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 8.236
+      - 4.865
+    - number: '5'
+      net: SDO
+      angle: 0
+      size_mm:
+      - 0.45
+      - 0.9
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 9.936
+      - 4.865
+  R3:
+    value: 10K
+    symbol: working-eagle-import:RESISTOR_4PACK
+    footprint: working-import-fps:RESPACK_4X0603
+    side: front
+    pad_centroid_mm:
+    - 17.7165
+    - 8.0645
+    physical_bom: true
+    oomp_id: electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin
+    candidate_id: null
+    part_url: https://oom.lt/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin
+    placements:
+    - page: 1
+      at_mm:
+      - 139.7
+      - 38.1
+      unit: '1'
+      reference: R3
+      value: 10K
+    - page: 1
+      at_mm:
+      - 175.26
+      - 38.1
+      unit: '2'
+      reference: R3
+      value: 10K
+    - page: 1
+      at_mm:
+      - 182.88
+      - 38.1
+      unit: '4'
+      reference: R3
+      value: 10K
+    - page: 1
+      at_mm:
+      - 147.32
+      - 38.1
+      unit: '3'
+      reference: R3
+      value: 10K
+    pins:
+    - pin: '2'
+      name: '1'
+      unit: B
+      net: 3.3V
+      pcb_nets:
+      - 3.3V
+    - pin: '4'
+      name: '1'
+      unit: D
+      net: 3.3V
+      pcb_nets:
+      - 3.3V
+    - pin: '8'
+      name: '2'
+      unit: A
+      net: SCL
+      pcb_nets:
+      - SCL
+    - pin: '7'
+      name: '2'
+      unit: B
+      net: SCL_3V
+      pcb_nets:
+      - SCL_3V
+    - pin: '6'
+      name: '2'
+      unit: C
+      net: SDA/SDIO
+      pcb_nets:
+      - SDA/SDIO
+    - pin: '5'
+      name: '2'
+      unit: D
+      net: SDA/SDIO_3V
+      pcb_nets:
+      - SDA/SDIO_3V
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: VCC
+      pcb_nets:
+      - VCC
+    - pin: '3'
+      name: '1'
+      unit: C
+      net: VCC
+      pcb_nets:
+      - VCC
+    pads:
+    - number: '8'
+      net: SCL
+      angle: -270.0
+      size_mm:
+      - 0.45
+      - 0.9
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 18.5665
+      - 6.7645
+    - number: '7'
+      net: SCL_3V
+      angle: -270.0
+      size_mm:
+      - 0.45
+      - 0.9
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 18.5665
+      - 7.6645
+    - number: '2'
+      net: 3.3V
+      angle: -270.0
+      size_mm:
+      - 0.45
+      - 0.9
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 16.8665
+      - 7.6645
+    - number: '4'
+      net: 3.3V
+      angle: -270.0
+      size_mm:
+      - 0.45
+      - 0.9
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 16.8665
+      - 9.3645
+    - number: '1'
+      net: VCC
+      angle: -270.0
+      size_mm:
+      - 0.45
+      - 0.9
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 16.8665
+      - 6.7645
+    - number: '3'
+      net: VCC
+      angle: -270.0
+      size_mm:
+      - 0.45
+      - 0.9
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 16.8665
+      - 8.4645
+    - number: '5'
+      net: SDA/SDIO_3V
+      angle: -270.0
+      size_mm:
+      - 0.45
+      - 0.9
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 18.5665
+      - 9.3645
+    - number: '6'
+      net: SDA/SDIO
+      angle: -270.0
+      size_mm:
+      - 0.45
+      - 0.9
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 18.5665
+      - 8.4645
+  SJ1:
+    value: SOLDERJUMPERCLOSED
+    symbol: working-eagle-import:SOLDERJUMPERCLOSED
+    footprint: working:SOLDERJUMPER_CLOSEDWIRE
+    side: B.Cu
+    pad_centroid_mm:
+    - 6.604
+    - 5.08
+    physical_bom: false
+    oomp_id: null
+    candidate_id: null
+    part_url: null
+    github_url: null
+    placements:
+    - page: 1
+      at_mm:
+      - 96.52
+      - 43.18
+      unit: '1'
+      reference: SJ1
+      value: SOLDERJUMPERCLOSED
+    pins:
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: Net-(D1-PadA)
+      pcb_nets:
+      - N$2
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: Net-(R1A-2)
+      pcb_nets:
+      - N$1
+    pads:
+    - number: '2'
+      net: N$1
+      angle: 0
+      size_mm:
+      - 1.1684
+      - 1.6002
+      layers:
+      - B.Cu
+      shape: rect
+      xy_mm:
+      - 7.366
+      - 5.08
+    - number: '1'
+      net: N$2
+      angle: 0
+      size_mm:
+      - 1.1684
+      - 1.6002
+      layers:
+      - B.Cu
+      shape: rect
+      xy_mm:
+      - 5.842
+      - 5.08
+    - number: WIRE
+      net: ''
+      angle: -180.0
+      size_mm:
+      - 0.635
+      - 0.2032
+      layers:
+      - B.Cu
+      shape: rect
+      xy_mm:
+      - 6.604
+      - 5.08
+  U1:
+    value: ADXL343
+    symbol: working-eagle-import:ACCEL_ADXL343
+    footprint: working-import-fps:LGA14
+    side: front
+    pad_centroid_mm:
+    - 12.7
+    - 9.144
+    physical_bom: true
+    oomp_id: electronic_sensor_accelerometer_lga_14_analog_devices_adxl343
+    candidate_id: null
+    part_url: https://oom.lt/electronic_sensor_accelerometer_lga_14_analog_devices_adxl343
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_sensor_accelerometer_lga_14_analog_devices_adxl343
+    placements:
+    - page: 1
+      at_mm:
+      - 76.2
+      - 144.78
+      unit: '1'
+      reference: U1
+      value: ADXL343
+    pins:
+    - pin: '1'
+      name: VDD(I/O)
+      unit: A
+      net: 3.3V
+      pcb_nets:
+      - 3.3V
+    - pin: '6'
+      name: VIN
+      unit: A
+      net: 3.3V
+      pcb_nets:
+      - 3.3V
+    - pin: '7'
+      name: CS
+      unit: A
+      net: CS_3V
+      pcb_nets:
+      - CS_3V
+    - pin: '2'
+      name: GND
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '4'
+      name: GND
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '5'
+      name: GND
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '8'
+      name: INT1
+      unit: A
+      net: INT1
+      pcb_nets:
+      - INT1
+    - pin: '9'
+      name: INT2
+      unit: A
+      net: INT2
+      pcb_nets:
+      - INT2
+    - pin: '14'
+      name: SCL
+      unit: A
+      net: SCL_3V
+      pcb_nets:
+      - SCL_3V
+    - pin: '13'
+      name: SDA
+      unit: A
+      net: SDA/SDIO_3V
+      pcb_nets:
+      - SDA/SDIO_3V
+    - pin: '12'
+      name: ADDR/SDO
+      unit: A
+      net: SDO
+      pcb_nets:
+      - SDO
+    - pin: '10'
+      name: NC
+      unit: A
+      net: unconnected-(U1-NC-Pad10)
+      pcb_nets: []
+    - pin: '3'
+      name: RSV
+      unit: A
+      net: unconnected-(U1-RSV-Pad3)
+      pcb_nets: []
+    - pin: '11'
+      name: RSV
+      unit: A
+      net: unconnected-(U1-RSV-Pad11)
+      pcb_nets: []
+    pads:
+    - number: '2'
+      net: GND
+      angle: -180.0
+      size_mm:
+      - 0.5
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 13.9
+      - 8.044
+    - number: '4'
+      net: GND
+      angle: -180.0
+      size_mm:
+      - 0.5
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 12.3
+      - 8.044
+    - number: '5'
+      net: GND
+      angle: -180.0
+      size_mm:
+      - 0.5
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 11.5
+      - 8.044
+    - number: '14'
+      net: SCL_3V
+      angle: -90.0
+      size_mm:
+      - 0.5
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 14.8
+      - 9.144
+    - number: '1'
+      net: 3.3V
+      angle: 0
+      size_mm:
+      - 0.5
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 14.7
+      - 8.044
+    - number: '6'
+      net: 3.3V
+      angle: -180.0
+      size_mm:
+      - 0.5
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 10.7
+      - 8.044
+    - number: '7'
+      net: CS_3V
+      angle: -270.0
+      size_mm:
+      - 0.5
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 10.6
+      - 9.144
+    - number: '8'
+      net: INT1
+      angle: -180.0
+      size_mm:
+      - 0.5
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 10.7
+      - 10.244
+    - number: '9'
+      net: INT2
+      angle: -180.0
+      size_mm:
+      - 0.5
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 11.5
+      - 10.244
+    - number: '13'
+      net: SDA/SDIO_3V
+      angle: 0
+      size_mm:
+      - 0.5
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 14.7
+      - 10.244
+    - number: '12'
+      net: SDO
+      angle: 0
+      size_mm:
+      - 0.5
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 13.9
+      - 10.244
+    - number: '3'
+      net: ''
+      angle: -180.0
+      size_mm:
+      - 0.5
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 13.1
+      - 8.044
+    - number: '10'
+      net: ''
+      angle: 0
+      size_mm:
+      - 0.5
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 12.3
+      - 10.244
+    - number: '11'
+      net: ''
+      angle: 0
+      size_mm:
+      - 0.5
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 13.1
+      - 10.244
+  U2:
+    value: AP2112K-3.3
+    symbol: working-eagle-import:VREG_SOT23-5
+    footprint: working-import-fps:SOT23-5
+    side: front
+    pad_centroid_mm:
+    - 7.747
+    - 9.531
+    physical_bom: true
+    oomp_id: electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3
+    candidate_id: null
+    part_url: https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3
+    github_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3
+    placements:
+    - page: 1
+      at_mm:
+      - 50.8
+      - 38.1
+      unit: '1'
+      reference: U2
+      value: AP2112K-3.3
+    pins:
+    - pin: '5'
+      name: OUT
+      unit: A
+      net: 3.3V
+      pcb_nets:
+      - 3.3V
+    - pin: '2'
+      name: GND
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '1'
+      name: IN
+      unit: A
+      net: VCC
+      pcb_nets:
+      - VCC
+    - pin: '3'
+      name: EN
+      unit: A
+      net: VCC
+      pcb_nets:
+      - VCC
+    - pin: '4'
+      name: P4
+      unit: A
+      net: unconnected-(U2-P4-Pad4)
+      pcb_nets: []
+    pads:
+    - number: '2'
+      net: GND
+      angle: 0
+      size_mm:
+      - 0.55
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 7.747
+      - 10.5711
+    - number: '5'
+      net: 3.3V
+      angle: 0
+      size_mm:
+      - 0.55
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 6.797
+      - 7.9709
+    - number: '1'
+      net: VCC
+      angle: 0
+      size_mm:
+      - 0.55
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 6.797
+      - 10.5711
+    - number: '3'
+      net: VCC
+      angle: 0
+      size_mm:
+      - 0.55
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 8.697
+      - 10.5711
+    - number: '4'
+      net: ''
+      angle: 0
+      size_mm:
+      - 0.55
+      - 1.2
+      layers:
+      - F.Cu
+      shape: rect
+      xy_mm:
+      - 8.697
+      - 7.9709
+non_electrical_symbols:
+  FID3: FIDUCIAL_1MM
+  FID4: FIDUCIAL_1MM
+  U$1: MOUNTINGHOLE2.5
+  U$17: MOUNTINGHOLE2.5
+  U$19: MOUNTINGHOLE2.5
+  U$21: MOUNTINGHOLE2.5
+source_label: adaf_1231

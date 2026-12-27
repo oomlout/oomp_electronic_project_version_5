@@ -1,0 +1,69 @@
+# board/TinyFPGA-A-Programmer
+
+[OOBB holder catalogue](https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5)
+
+<!-- oomp:reference:start -->
+## Board reference
+
+[Printable A4](oomp_normalized/presentation/board_reference.pdf) · [All sheets](oomp_normalized/presentation/contact_sheet.pdf) · [Dimensions](oomp_normalized/presentation/images/dimensions_a4.pdf) · [Connector guide](oomp_normalized/presentation/images/pinout.pdf) · [Pin table](oomp_normalized/presentation/pinout.csv) · [Parts list](oomp_normalized/presentation/bom.csv) · [Survey](oomp_normalized/presentation/survey.png) · [AI notes](README_AI.md)
+
+AI-assisted CAD reference. Check connector functions and orientation against the hardware.
+
+| Board | Drawing | Connectors |
+| :---: | :---: | :---: |
+| [![Overview](oomp_normalized/presentation/previews/contact_sheet.webp)](oomp_normalized/presentation/contact_sheet.png) | [![Dimensions](oomp_normalized/presentation/previews/dimensions_a4.webp)](oomp_normalized/presentation/images/dimensions_a4.png) | [![Pinout](oomp_normalized/presentation/previews/pinout.webp)](oomp_normalized/presentation/images/pinout.png) |
+<!-- oomp:reference:end -->
+
+
+## Component matching
+
+OOMP matched **5 of 10 eligible references (50.0%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 4 other references. The PCB contains 17 footprints. Assembly placement coverage is unavailable.
+
+### Matched parts
+
+| Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
+| --- | ---: | --- | --- | --- |
+| C1, C2, C4 | 3 | [`electronic_capacitor_0603_1_micro_farad`](https://oom.lt/electronic_capacitor_0603_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| C3 | 1 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| J1 | 1 | [`electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb`](https://oom.lt/electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+
+### Unmatched parts
+
+| Reference | Source value | Footprint | Why the match failed |
+| --- | --- | --- | --- |
+| J2 | JTAG | TinyFPGA:Pin_Header_Straight_1x05_Pitch2.54mm_SMD | Component family was inferred, but package size was not. |
+| J3 | ICSP | Pin_Headers:Pin_Header_Straight_1x06_Pitch2.54mm | Component family was inferred, but package size was not. |
+| J4 | CONN_01X06 | Pin_Headers:Pin_Header_Straight_1x06_Pitch2.54mm | Component family was inferred, but package size was not. |
+| U1 | PIC16F1455-QFN16 | Housings_DFN_QFN:QFN-16-1EP_4x4mm_Pitch0.65mm | No supported OOMP component family could be inferred. |
+| U2 | MIC5504-3.3YM5-TR | TinyFPGA:SOT23 | No supported OOMP component family could be inferred. |
+
+[Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
+
+## Conversion and fabrication
+
+Fabrication outputs have not been generated.
+
+[Original KICAD files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit_CircuitPython_JTAG)
+
+
+<!-- catalogue-blocks:start -->
+## Functional blocks
+
+J2 shares five JTAG contacts across one SMD and three staggered through-hole sites. Assembly unknown. U2 pin 4 marked NC joins VOUT on +3V3.
+
+[![Functional overview](oomp_normalized/presentation/functional_blocks.png)](oomp_normalized/presentation/functional_blocks.pdf)
+
+6 blocks · 53 terminals · proposed
+
+[Open locally](oomp_normalized/presentation/functional_blocks.html) · [PDF](oomp_normalized/presentation/functional_blocks.pdf) · [Analysis](oomp_normalized/analysis/functional_blocks.yaml)
+
+Confirm functional roles, device identity and assembly options from the source.
+
+### Header functions
+
+| Header | Function | Signal access |
+|---|---|---|
+| [J4](oomp_normalized/presentation/functional_blocks.html#B4) | PIC GPIO | GND and +3V3 accompany RA5, RA4, RC0 and RC1. The last pair shares J3 programming data and clock. VPP is absent. |
+| [J3](oomp_normalized/presentation/functional_blocks.html#B5) | PIC programming | VPP reaches U1 MCLR. ICSPDAT and ICSPCLK share RC0 and RC1 with J4. Pins 2 and 3 carry +3V3 and GND. Pin 6 is isolated. |
+| [J2](oomp_normalized/presentation/functional_blocks.html#B6) | Target JTAG | All four sites expose TMS, TCK, TDI, GND and TDO in order. U1 RC5 through RC2 carry the four signals. |
+<!-- catalogue-blocks:end -->

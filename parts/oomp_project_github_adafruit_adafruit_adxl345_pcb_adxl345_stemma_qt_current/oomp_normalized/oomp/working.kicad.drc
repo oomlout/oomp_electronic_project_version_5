@@ -1,0 +1,1367 @@
+** Drc report for working.kicad_pcb **
+** Created on 2026-12-23T12:43:49 **
+** Report includes: Errors, Warnings **
+
+** Found 284 DRC violations **
+[items_not_allowed]: Items not allowed (keepout area of U$1)
+    Rule: keepout area of U$1; error
+    @(199.8345 mm, 142.1511 mm): PTH pad P$1 [<no net>] of U$1
+[items_not_allowed]: Items not allowed (keepout area of U$19)
+    Rule: keepout area of U$19; error
+    @(199.8345 mm, 154.8511 mm): PTH pad P$1 [<no net>] of U$19
+[items_not_allowed]: Items not allowed (keepout area of U$17)
+    Rule: keepout area of U$17; error
+    @(220.1545 mm, 142.1511 mm): PTH pad P$1 [<no net>] of U$17
+[items_not_allowed]: Items not allowed (keepout area of U$21)
+    Rule: keepout area of U$21; error
+    @(220.1545 mm, 154.8511 mm): PTH pad P$1 [<no net>] of U$21
+[clearance]: Clearance violation (board minimum clearance 0.2032 mm; actual 0.0000 mm)
+    Local override; error
+    @(203.8985 mm, 144.6911 mm): Pad WIRE [<no net>] of SJ1 on B.Cu
+    @(203.1365 mm, 144.6911 mm): Pad 1 [N$2] of SJ1 on B.Cu
+[clearance]: Clearance violation (board minimum clearance 0.2032 mm; actual 0.0000 mm)
+    Local override; error
+    @(203.8985 mm, 144.6911 mm): Pad WIRE [<no net>] of SJ1 on B.Cu
+    @(204.6605 mm, 144.6911 mm): Pad 2 [N$1] of SJ1 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)
+    Rule: board setup constraints edge; error
+    @(197.2945 mm, 142.1511 mm): Segment on Edge.Cuts
+    @(198.5755 mm, 145.7011 mm): Pad MT1 [GND] of CONN4 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)
+    Rule: board setup constraints edge; error
+    @(197.2945 mm, 142.1511 mm): Segment on Edge.Cuts
+    @(198.5755 mm, 151.3011 mm): Pad MT2 [GND] of CONN4 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3255 mm)
+    Rule: board setup constraints edge; error
+    @(199.8345 mm, 157.3911 mm): Segment on Edge.Cuts
+    @(217.5510 mm, 156.5656 mm): Pad 1 [<no net>] of FID3 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)
+    Rule: board setup constraints edge; error
+    @(222.6945 mm, 154.8511 mm): Segment on Edge.Cuts
+    @(221.4135 mm, 145.7011 mm): Pad MT2 [GND] of CONN3 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)
+    Rule: board setup constraints edge; error
+    @(222.6945 mm, 154.8511 mm): Segment on Edge.Cuts
+    @(221.4135 mm, 151.3011 mm): Pad MT1 [GND] of CONN3 on F.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(202.6285 mm, 145.4531 mm): Polygon of SJ1 on B.Mask
+    @(204.6605 mm, 143.2941 mm): Track [N$1] on B.Cu, length 1.3970 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(202.6285 mm, 145.4531 mm): Polygon of SJ1 on B.Mask
+    @(204.6605 mm, 143.2941 mm): Track [N$1] on B.Cu, length 1.3970 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(202.6285 mm, 145.4531 mm): Polygon of SJ1 on B.Mask
+    @(204.6605 mm, 143.2941 mm): Track [N$1] on B.Cu, length 1.3970 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(202.6285 mm, 145.4531 mm): Polygon of SJ1 on B.Mask
+    @(203.1365 mm, 144.6911 mm): Pad 1 [N$2] of SJ1 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(202.6285 mm, 145.4531 mm): Polygon of SJ1 on B.Mask
+    @(203.0088 mm, 144.6911 mm): Track [N$2] on B.Cu, length 0.1277 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(202.6285 mm, 145.4531 mm): Polygon of SJ1 on B.Mask
+    @(204.6605 mm, 144.6911 mm): Pad 2 [N$1] of SJ1 on B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(218.9480 mm, 150.2791 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(198.6915 mm, 147.1041 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(221.7420 mm, 152.6921 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(215.0745 mm, 150.5331 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(198.6915 mm, 149.8981 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(207.0100 mm, 150.1521 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(221.2975 mm, 149.8981 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(221.2975 mm, 147.1041 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(202.6920 mm, 142.4686 mm): Via [GND] on F.Cu - B.Cu
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(220.1545 mm, 139.6111 mm): Segment on Edge.Cuts
+    @(203.5651 mm, 139.6143 mm): Polygon of U$4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(220.1545 mm, 139.6111 mm): Segment on Edge.Cuts
+    @(204.8383 mm, 140.3223 mm): Reference field of JP2
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(220.1545 mm, 139.6111 mm): Segment on Edge.Cuts
+    @(216.6588 mm, 139.6143 mm): Polygon of U$11 on B.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)
+    Rule: board setup constraints silk text height; warning
+    @(207.0735 mm, 148.3201 mm): Reference field of U2
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)
+    Rule: board setup constraints silk text height; warning
+    @(215.8795 mm, 143.6911 mm): Reference field of D2
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)
+    Rule: board setup constraints silk text height; warning
+    @(216.6110 mm, 146.0756 mm): Reference field of R3
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)
+    Rule: board setup constraints silk text height; warning
+    @(207.9625 mm, 146.5961 mm): Reference field of U1
+[line_width]: Line width out of range (board setup constraints silk line width min thickness 0.0800 mm; actual 0.0748 mm)
+    Rule: board setup constraints silk line width; warning
+    @(214.1275 mm, 153.1011 mm): Reference field of CONN3
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)
+    Rule: board setup constraints silk text height; warning
+    @(214.9475 mm, 149.6441 mm): Reference field of Q2
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)
+    Rule: board setup constraints silk text height; warning
+    @(202.2983 mm, 153.0223 mm): Reference field of JP1
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)
+    Rule: board setup constraints silk text height; warning
+    @(206.5655 mm, 151.1046 mm): Reference field of C2
+[line_width]: Line width out of range (board setup constraints silk line width min thickness 0.0800 mm; actual 0.0748 mm)
+    Rule: board setup constraints silk line width; warning
+    @(205.8615 mm, 143.9011 mm): Reference field of CONN4
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)
+    Rule: board setup constraints silk text height; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)
+    Rule: board setup constraints silk text height; warning
+    @(204.8383 mm, 140.3223 mm): Reference field of JP2
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)
+    Rule: board setup constraints silk text height; warning
+    @(202.1205 mm, 145.5801 mm): Reference field of D1
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)
+    Rule: board setup constraints silk text height; warning
+    @(204.3305 mm, 143.7261 mm): Reference field of R1
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)
+    Rule: board setup constraints silk text height; warning
+    @(209.4865 mm, 145.3261 mm): Reference field of C1
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)
+    Rule: board setup constraints silk text height; warning
+    @(202.1205 mm, 145.9611 mm): Reference field of SJ1
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(201.9967 mm, 142.7067 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(201.9967 mm, 142.7131 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(201.9967 mm, 142.7194 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(201.9903 mm, 142.7258 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(201.9903 mm, 142.7321 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(201.9903 mm, 142.7385 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(201.9840 mm, 142.7448 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(201.9840 mm, 142.7575 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(201.9840 mm, 142.7512 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(201.9840 mm, 142.7639 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(201.9776 mm, 142.7766 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(201.9840 mm, 142.7702 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.5397 mm, 142.7639 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(203.5461 mm, 142.7702 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(203.5524 mm, 142.7766 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.5588 mm, 142.7829 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.5842 mm, 142.8020 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(203.5651 mm, 142.7893 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.5715 mm, 142.7956 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.5905 mm, 142.8083 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(203.5969 mm, 142.8147 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.5080 mm, 142.7321 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.5143 mm, 142.7385 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.5207 mm, 142.7448 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.5270 mm, 142.7512 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.5334 mm, 142.7575 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(203.6032 mm, 142.8210 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.6159 mm, 142.8274 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.6223 mm, 142.8337 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.6286 mm, 142.8401 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.5016 mm, 142.7258 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.4889 mm, 142.7131 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(203.4826 mm, 142.7067 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(203.4762 mm, 142.7004 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.4953 mm, 142.7194 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.4508 mm, 142.6686 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.4508 mm, 142.6623 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.4381 mm, 142.6496 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.4445 mm, 142.6559 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.4318 mm, 142.6432 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.4318 mm, 142.6369 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(203.4254 mm, 142.6305 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.4572 mm, 142.6750 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.4635 mm, 142.6813 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(203.4699 mm, 142.6877 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.4762 mm, 142.6940 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.4064 mm, 142.5988 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.4064 mm, 142.6051 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.4191 mm, 142.6178 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.4191 mm, 142.6242 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.4127 mm, 142.6115 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.4000 mm, 142.5924 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.4000 mm, 142.5861 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3873 mm, 142.5734 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(203.3937 mm, 142.5797 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3873 mm, 142.5670 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3683 mm, 142.5353 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3746 mm, 142.5416 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(203.3810 mm, 142.5543 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(203.3746 mm, 142.5480 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3810 mm, 142.5607 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3556 mm, 142.5035 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3556 mm, 142.4972 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3619 mm, 142.5099 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3619 mm, 142.5162 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3619 mm, 142.5226 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(203.3683 mm, 142.5289 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3429 mm, 142.4654 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(203.3492 mm, 142.4718 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3492 mm, 142.4781 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3492 mm, 142.4845 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3492 mm, 142.4908 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3429 mm, 142.4591 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3365 mm, 142.4464 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(203.3365 mm, 142.4527 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3365 mm, 142.4400 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3365 mm, 142.4337 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3238 mm, 142.3638 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3238 mm, 142.3702 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3238 mm, 142.3765 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3238 mm, 142.3829 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(203.3238 mm, 142.3892 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3302 mm, 142.4146 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3302 mm, 142.4210 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(203.3365 mm, 142.4273 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3302 mm, 142.4083 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3302 mm, 142.4019 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3238 mm, 142.3956 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3238 mm, 142.3448 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(203.3238 mm, 142.3511 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3238 mm, 142.3575 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3175 mm, 142.3384 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3175 mm, 142.3321 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3175 mm, 142.3257 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(203.3175 mm, 142.3194 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3175 mm, 142.3130 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(203.3175 mm, 142.3067 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3175 mm, 142.3003 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3175 mm, 142.2940 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3238 mm, 142.2368 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3238 mm, 142.2305 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3238 mm, 142.2432 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(203.3175 mm, 142.2495 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3175 mm, 142.2559 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3175 mm, 142.2686 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3175 mm, 142.2749 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3175 mm, 142.2622 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3175 mm, 142.2876 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(203.3175 mm, 142.2813 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.2062 mm, 142.0844 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.1935 mm, 142.1162 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.1935 mm, 142.1098 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.1999 mm, 142.0971 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.1935 mm, 142.1035 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.1999 mm, 142.0908 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.1935 mm, 142.1225 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.1872 mm, 142.1289 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.1808 mm, 142.1606 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.1745 mm, 142.1670 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.1745 mm, 142.1733 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.1745 mm, 142.1797 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.1808 mm, 142.1543 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.1808 mm, 142.1479 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.1872 mm, 142.1416 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.1872 mm, 142.1352 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3238 mm, 142.1860 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3238 mm, 142.1987 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3238 mm, 142.1924 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3238 mm, 142.2051 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3238 mm, 142.2178 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(203.3238 mm, 142.2241 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(203.3238 mm, 142.2114 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0030 mm, 142.7004 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0094 mm, 142.6686 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0030 mm, 142.6877 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0030 mm, 142.6940 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.0094 mm, 142.6813 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0094 mm, 142.6750 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0157 mm, 142.6623 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0157 mm, 142.6559 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0157 mm, 142.6496 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0221 mm, 142.6432 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.0221 mm, 142.6369 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0284 mm, 142.6115 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0284 mm, 142.6051 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.0348 mm, 142.5988 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.0284 mm, 142.6178 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0284 mm, 142.6242 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.0221 mm, 142.6305 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0411 mm, 142.5670 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.0411 mm, 142.5734 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0348 mm, 142.5924 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0411 mm, 142.5861 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0411 mm, 142.5797 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0475 mm, 142.5607 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.0475 mm, 142.5543 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.0538 mm, 142.5480 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0538 mm, 142.5416 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0538 mm, 142.5353 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0602 mm, 142.5226 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0602 mm, 142.5162 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0538 mm, 142.5289 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0665 mm, 142.5099 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.0665 mm, 142.5035 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0665 mm, 142.4972 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0792 mm, 142.4654 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0729 mm, 142.4781 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0729 mm, 142.4718 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.0729 mm, 142.4845 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.0665 mm, 142.4908 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0919 mm, 142.4273 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0919 mm, 142.4210 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0919 mm, 142.4146 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0983 mm, 142.4083 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.0983 mm, 142.4019 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0983 mm, 142.3956 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.1110 mm, 142.3638 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.1110 mm, 142.3702 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.1046 mm, 142.3765 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.1046 mm, 142.3829 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.1046 mm, 142.3892 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0792 mm, 142.4527 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0792 mm, 142.4591 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0856 mm, 142.4464 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0856 mm, 142.4400 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.0856 mm, 142.4337 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.1173 mm, 142.3448 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.1173 mm, 142.3511 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.1110 mm, 142.3575 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.1173 mm, 142.3384 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.1237 mm, 142.3321 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.1237 mm, 142.3257 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.1237 mm, 142.3194 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.1364 mm, 142.2940 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.1300 mm, 142.3003 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.1300 mm, 142.3067 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.1300 mm, 142.3130 mm): Polygon of U$4 on F.Silkscreen
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.1364 mm, 142.2876 mm): Polygon of U$4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.3745 mm, 142.9131 mm): Reference field of C3
+    @(202.1364 mm, 142.2813 mm): Polygon of U$4 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(204.0305 mm, 146.7261 mm): Segment of R1 on F.Silkscreen
+    @(203.1365 mm, 145.7681 mm): Pad 1 [3.3V] of C3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(204.0305 mm, 146.7261 mm): Segment of R1 on F.Silkscreen
+    @(203.1365 mm, 143.8681 mm): Pad 2 [GND] of C3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(205.8615 mm, 143.9011 mm): Reference field of CONN4
+    @(206.3305 mm, 146.1761 mm): Pad 3 [CS_3V] of R1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(205.8615 mm, 143.9011 mm): Reference field of CONN4
+    @(207.2305 mm, 146.1761 mm): Pad 4 [GND] of R1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(205.8615 mm, 143.9011 mm): Reference field of CONN4
+    @(206.3305 mm, 144.4761 mm): Pad 6 [CS_3V] of R1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(205.8615 mm, 143.9011 mm): Reference field of CONN4
+    @(207.2305 mm, 144.4761 mm): Pad 5 [SDO] of R1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(207.9625 mm, 146.5961 mm): Reference field of U1
+    @(209.3985 mm, 146.2151 mm): Pad 1 [3.3V] of C1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(205.8615 mm, 143.9011 mm): Reference field of CONN4
+    @(205.9915 mm, 147.5820 mm): Pad 4 [<no net>] of U2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(202.1755 mm, 145.5011 mm): Segment of CONN4 on F.Silkscreen
+    @(202.4755 mm, 147.0011 mm): Pad 1 [GND] of CONN4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(199.5755 mm, 145.5011 mm): Segment of CONN4 on F.Silkscreen
+    @(198.5755 mm, 145.7011 mm): Pad MT1 [GND] of CONN4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(197.8755 mm, 146.4011 mm): Segment of CONN4 on F.Silkscreen
+    @(198.5755 mm, 145.7011 mm): Pad MT1 [GND] of CONN4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(197.8755 mm, 146.4011 mm): Segment of CONN4 on F.Silkscreen
+    @(198.5755 mm, 151.3011 mm): Pad MT2 [GND] of CONN4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(203.3915 mm, 148.0821 mm): Segment of U2 on F.Silkscreen
+    @(202.4755 mm, 149.0011 mm): Pad 3 [SDA/SDIO] of CONN4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(203.3915 mm, 148.0821 mm): Segment of U2 on F.Silkscreen
+    @(202.4755 mm, 148.0011 mm): Pad 2 [VCC] of CONN4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(203.3915 mm, 148.0821 mm): Segment of U2 on F.Silkscreen
+    @(202.4755 mm, 150.0011 mm): Pad 4 [SCL] of CONN4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(202.1755 mm, 150.4011 mm): Segment of CONN4 on F.Silkscreen
+    @(202.4755 mm, 150.0011 mm): Pad 4 [SCL] of CONN4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(202.2983 mm, 153.0223 mm): Reference field of JP1
+    @(203.6445 mm, 151.8666 mm): Pad 1 [VCC] of C2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(202.1755 mm, 151.6011 mm): Segment of CONN4 on F.Silkscreen
+    @(198.5755 mm, 151.3011 mm): Pad MT2 [GND] of CONN4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(205.8615 mm, 143.9011 mm): Reference field of CONN4
+    @(205.6765 mm, 151.8666 mm): Pad 2 [GND] of C2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(205.8615 mm, 143.9011 mm): Reference field of CONN4
+    @(205.9915 mm, 150.1822 mm): Pad 3 [VCC] of U2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(205.8615 mm, 143.9011 mm): Reference field of CONN4
+    @(207.8945 mm, 148.7551 mm): Pad 7 [CS_3V] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(207.0735 mm, 148.3201 mm): Reference field of U2
+    @(207.8945 mm, 148.7551 mm): Pad 7 [CS_3V] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(207.0735 mm, 148.3201 mm): Reference field of U2
+    @(207.9945 mm, 149.8551 mm): Pad 8 [INT1] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(214.1275 mm, 153.1011 mm): Reference field of CONN3
+    @(211.9945 mm, 149.8551 mm): Pad 13 [SDA/SDIO_3V] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(214.1275 mm, 153.1011 mm): Reference field of CONN3
+    @(214.1610 mm, 148.0756 mm): Pad 3 [VCC] of R3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(214.1275 mm, 153.1011 mm): Reference field of CONN3
+    @(212.0945 mm, 148.7551 mm): Pad 14 [SCL_3V] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(214.1275 mm, 153.1011 mm): Reference field of CONN3
+    @(214.1610 mm, 148.9756 mm): Pad 4 [3.3V] of R3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(214.9475 mm, 149.6441 mm): Reference field of Q2
+    @(214.1610 mm, 148.9756 mm): Pad 4 [3.3V] of R3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(214.9475 mm, 149.6441 mm): Reference field of Q2
+    @(214.1610 mm, 148.0756 mm): Pad 3 [VCC] of R3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(214.1275 mm, 153.1011 mm): Reference field of CONN3
+    @(214.1745 mm, 150.5451 mm): Pad 4 [SDA/SDIO_3V] of Q2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(214.1275 mm, 153.1011 mm): Reference field of CONN3
+    @(214.1745 mm, 152.0451 mm): Pad 6 [SCL] of Q2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(220.4135 mm, 151.5011 mm): Segment of CONN3 on F.Silkscreen
+    @(221.4135 mm, 151.3011 mm): Pad MT1 [GND] of CONN3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(217.8135 mm, 151.5011 mm): Segment of CONN3 on F.Silkscreen
+    @(217.5135 mm, 150.0011 mm): Pad 1 [GND] of CONN3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(222.1135 mm, 150.6011 mm): Segment of CONN3 on F.Silkscreen
+    @(221.4135 mm, 151.3011 mm): Pad MT1 [GND] of CONN3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(222.1135 mm, 150.6011 mm): Segment of CONN3 on F.Silkscreen
+    @(221.4135 mm, 145.7011 mm): Pad MT2 [GND] of CONN3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(217.8135 mm, 145.4011 mm): Segment of CONN3 on F.Silkscreen
+    @(221.4135 mm, 145.7011 mm): Pad MT2 [GND] of CONN3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(217.8135 mm, 146.6011 mm): Segment of CONN3 on F.Silkscreen
+    @(217.5135 mm, 147.0011 mm): Pad 4 [SCL] of CONN3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(216.6110 mm, 146.0756 mm): Reference field of R3
+    @(217.5135 mm, 147.0011 mm): Pad 4 [SCL] of CONN3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(214.1275 mm, 153.1011 mm): Reference field of CONN3
+    @(214.1610 mm, 146.3756 mm): Pad 1 [VCC] of R3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(214.1275 mm, 153.1011 mm): Reference field of CONN3
+    @(211.9945 mm, 147.6551 mm): Pad 1 [3.3V] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(214.1275 mm, 153.1011 mm): Reference field of CONN3
+    @(214.1610 mm, 147.2756 mm): Pad 2 [3.3V] of R3 on F.Cu
+
+** Found 22 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(198.5755 mm, 145.7011 mm): Pad MT1 [GND] of CONN4 on F.Cu
+    @(198.6915 mm, 147.1041 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(198.5755 mm, 151.3011 mm): Pad MT2 [GND] of CONN4 on F.Cu
+    @(198.6915 mm, 149.8981 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(198.6915 mm, 147.1041 mm): Via [GND] on F.Cu - B.Cu
+    @(198.6915 mm, 149.8981 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(200.1005 mm, 144.8181 mm): Pad C [GND] of D1 on F.Cu
+    @(198.5755 mm, 145.7011 mm): Pad MT1 [GND] of CONN4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(202.4755 mm, 147.0011 mm): Pad 1 [GND] of CONN4 on F.Cu
+    @(205.0415 mm, 150.1822 mm): Track [GND] on F.Cu, length 0.0898 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(202.6920 mm, 142.4686 mm): Via [GND] on F.Cu - B.Cu
+    @(203.1365 mm, 143.8681 mm): Pad 2 [GND] of C3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(203.1365 mm, 143.8681 mm): Pad 2 [GND] of C3 on F.Cu
+    @(200.1005 mm, 144.8181 mm): Pad C [GND] of D1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(203.1365 mm, 143.8681 mm): Pad 2 [GND] of C3 on F.Cu
+    @(202.4755 mm, 147.0011 mm): Pad 1 [GND] of CONN4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(205.1050 mm, 150.2457 mm): Track [GND] on F.Cu, length 1.2399 mm
+    @(207.0100 mm, 150.1521 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(206.1845 mm, 142.1511 mm): PTH pad 1 [GND] of JP2
+    @(203.1365 mm, 143.8681 mm): Pad 2 [GND] of C3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(207.0100 mm, 150.1521 mm): Via [GND] on F.Cu - B.Cu
+    @(209.5945 mm, 148.6091 mm): Track [GND] on F.Cu, length 0.9540 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(207.2305 mm, 146.1761 mm): Pad 4 [GND] of R1 on F.Cu
+    @(208.7945 mm, 147.6551 mm): Pad 5 [GND] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(208.7245 mm, 154.8511 mm): PTH pad 3 [GND] of JP1
+    @(205.4860 mm, 151.8666 mm): Track [GND] on F.Cu, length 0.1905 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(209.5945 mm, 148.6091 mm): Track [GND] on F.Cu, length 0.9540 mm
+    @(208.7945 mm, 147.6551 mm): Pad 5 [GND] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(211.1945 mm, 147.6551 mm): Track [GND] on F.Cu, length 0.6471 mm
+    @(211.0985 mm, 146.2151 mm): Pad 2 [GND] of C1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(215.6460 mm, 149.7711 mm): Track [GND] on F.Cu, length 0.8082 mm
+    @(211.1389 mm, 148.3578 mm): Track [GND] on F.Cu, length 0.0784 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(218.9480 mm, 150.2791 mm): Via [GND] on F.Cu - B.Cu
+    @(216.8285 mm, 150.0011 mm): Track [GND] on F.Cu, length 0.6850 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(221.2975 mm, 149.8981 mm): Via [GND] on F.Cu - B.Cu
+    @(218.9480 mm, 150.2791 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(221.2975 mm, 149.8981 mm): Via [GND] on F.Cu - B.Cu
+    @(221.2975 mm, 147.1041 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(221.4135 mm, 145.7011 mm): Pad MT2 [GND] of CONN3 on F.Cu
+    @(221.2975 mm, 147.1041 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(221.4135 mm, 151.3011 mm): Pad MT1 [GND] of CONN3 on F.Cu
+    @(221.2975 mm, 149.8981 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(221.7420 mm, 152.6921 mm): Via [GND] on F.Cu - B.Cu
+    @(221.4135 mm, 151.3011 mm): Pad MT1 [GND] of CONN3 on F.Cu
+
+** Found 51 Footprint errors **
+[footprint_symbol_mismatch]: working-import-fps:0603-NO doesn't match footprint given by symbol (working:0603-NO)
+    Local override; warning
+    @(210.2485 mm, 146.2151 mm): Footprint C1
+[footprint_symbol_mismatch]: working-import-fps:_0805MP doesn't match footprint given by symbol (working:_0805MP)
+    Local override; warning
+    @(204.6605 mm, 151.8666 mm): Footprint C2
+[footprint_symbol_mismatch]: working-import-fps:0805-NO doesn't match footprint given by symbol (working:0805-NO)
+    Local override; warning
+    @(203.1365 mm, 144.8181 mm): Footprint C3
+[footprint_symbol_mismatch]: working-import-fps:JST_SH4 doesn't match footprint given by symbol (working:JST_SH4)
+    Local override; warning
+    @(220.0275 mm, 148.5011 mm): Footprint CONN3
+[net_conflict]: Pad net (SDA/SDIO) doesn't match net given by schematic (SDA{slash}SDIO)
+    Local override; warning
+    @(217.5135 mm, 148.0011 mm): Pad 3 [SDA/SDIO] of CONN3 on F.Cu
+[footprint_symbol_mismatch]: working-import-fps:JST_SH4 doesn't match footprint given by symbol (working:JST_SH4)
+    Local override; warning
+    @(199.9615 mm, 148.5011 mm): Footprint CONN4
+[net_conflict]: Pad net (SDA/SDIO) doesn't match net given by schematic (SDA{slash}SDIO)
+    Local override; warning
+    @(202.4755 mm, 149.0011 mm): Pad 3 [SDA/SDIO] of CONN4 on F.Cu
+[footprint_symbol_mismatch]: working-import-fps:CHIPLED_0603_NOOUTLINE doesn't match footprint given by symbol (working:CHIPLED_0603_NOOUTLINE)
+    Local override; warning
+    @(200.8505 mm, 144.8181 mm): Footprint D1
+[net_conflict]: Pad net (N$2) doesn't match net given by schematic (Net-(D1-PadA))
+    Local override; warning
+    @(201.6005 mm, 144.8181 mm): Pad A [N$2] of D1 on F.Cu
+[footprint_symbol_mismatch]: working-import-fps:SOD-323 doesn't match footprint given by symbol (working:SOD-323)
+    Local override; warning
+    @(216.9795 mm, 144.6911 mm): Footprint D2
+[footprint_symbol_mismatch]: working-import-fps:FIDUCIAL_1MM doesn't match footprint given by symbol (working:FIDUCIAL_1MM)
+    Local override; warning
+    @(217.5510 mm, 156.5656 mm): Footprint FID3
+[footprint_symbol_field_mismatch]: Missing symbol field 'BOM' in footprint
+    Local override; warning
+    @(217.5510 mm, 156.5656 mm): Footprint FID3
+[footprint_symbol_mismatch]: working-import-fps:FIDUCIAL_1MM doesn't match footprint given by symbol (working:FIDUCIAL_1MM)
+    Local override; warning
+    @(199.2630 mm, 148.5011 mm): Footprint FID4
+[footprint_symbol_field_mismatch]: Missing symbol field 'BOM' in footprint
+    Local override; warning
+    @(199.2630 mm, 148.5011 mm): Footprint FID4
+[footprint_symbol_mismatch]: Value () doesn't match symbol value (HEADER-1X670MIL)
+    Local override; warning
+    @(209.9945 mm, 154.8511 mm): Footprint JP1
+[footprint_symbol_mismatch]: working-import-fps:1X06_ROUND_70 doesn't match footprint given by symbol (working:1X06_ROUND_70)
+    Local override; warning
+    @(209.9945 mm, 154.8511 mm): Footprint JP1
+[net_conflict]: Pad net (SDA/SDIO) doesn't match net given by schematic (SDA{slash}SDIO)
+    Local override; warning
+    @(213.8045 mm, 154.8511 mm): PTH pad 5 [SDA/SDIO] of JP1
+[footprint_symbol_mismatch]: Value () doesn't match symbol value (HEADER-1X4ROUND)
+    Local override; warning
+    @(209.9945 mm, 142.1511 mm): Footprint JP2
+[footprint_symbol_mismatch]: working-import-fps:1X04_ROUND doesn't match footprint given by symbol (working:1X04_ROUND)
+    Local override; warning
+    @(209.9945 mm, 142.1511 mm): Footprint JP2
+[footprint_symbol_mismatch]: working-import-fps:SOT363 doesn't match footprint given by symbol (working:SOT363)
+    Local override; warning
+    @(215.0745 mm, 151.2951 mm): Footprint Q2
+[net_conflict]: Pad net (SDA/SDIO) doesn't match net given by schematic (SDA{slash}SDIO)
+    Local override; warning
+    @(215.9745 mm, 150.5451 mm): Pad 3 [SDA/SDIO] of Q2 on F.Cu
+[net_conflict]: Pad net (SDA/SDIO_3V) doesn't match net given by schematic (SDA{slash}SDIO_3V)
+    Local override; warning
+    @(214.1745 mm, 150.5451 mm): Pad 4 [SDA/SDIO_3V] of Q2 on F.Cu
+[footprint_symbol_mismatch]: working-import-fps:RESPACK_4X0603 doesn't match footprint given by symbol (working:RESPACK_4X0603)
+    Local override; warning
+    @(205.9305 mm, 145.3261 mm): Footprint R1
+[net_conflict]: Pad net (N$1) doesn't match net given by schematic (Net-(R1A-2))
+    Local override; warning
+    @(204.6305 mm, 144.4761 mm): Pad 8 [N$1] of R1 on F.Cu
+[footprint_symbol_mismatch]: working-import-fps:RESPACK_4X0603 doesn't match footprint given by symbol (working:RESPACK_4X0603)
+    Local override; warning
+    @(215.0110 mm, 147.6756 mm): Footprint R3
+[net_conflict]: Pad net (SDA/SDIO_3V) doesn't match net given by schematic (SDA{slash}SDIO_3V)
+    Local override; warning
+    @(215.8610 mm, 148.9756 mm): Pad 5 [SDA/SDIO_3V] of R3 on F.Cu
+[net_conflict]: Pad net (SDA/SDIO) doesn't match net given by schematic (SDA{slash}SDIO)
+    Local override; warning
+    @(215.8610 mm, 148.0756 mm): Pad 6 [SDA/SDIO] of R3 on F.Cu
+[footprint_symbol_mismatch]: Value () doesn't match symbol value (SOLDERJUMPERCLOSED)
+    Local override; warning
+    @(203.8985 mm, 144.6911 mm): Footprint SJ1
+[footprint_symbol_mismatch]: working-import-fps:SOLDERJUMPER_CLOSEDWIRE doesn't match footprint given by symbol (working:SOLDERJUMPER_CLOSEDWIRE)
+    Local override; warning
+    @(203.8985 mm, 144.6911 mm): Footprint SJ1
+[net_conflict]: Pad net (N$2) doesn't match net given by schematic (Net-(D1-PadA))
+    Local override; warning
+    @(203.1365 mm, 144.6911 mm): Pad 1 [N$2] of SJ1 on B.Cu
+[net_conflict]: Pad net (N$1) doesn't match net given by schematic (Net-(R1A-2))
+    Local override; warning
+    @(204.6605 mm, 144.6911 mm): Pad 2 [N$1] of SJ1 on B.Cu
+[footprint_symbol_mismatch]: working-import-fps:MOUNTINGHOLE_2.5_PLATED doesn't match footprint given by symbol (working:MOUNTINGHOLE_2.5_PLATED)
+    Local override; warning
+    @(199.8345 mm, 142.1511 mm): Footprint U$1
+[footprint_symbol_field_mismatch]: Missing symbol field 'BOM' in footprint
+    Local override; warning
+    @(199.8345 mm, 142.1511 mm): Footprint U$1
+[footprint_symbol_mismatch]: working-import-fps:MOUNTINGHOLE_2.5_PLATED doesn't match footprint given by symbol (working:MOUNTINGHOLE_2.5_PLATED)
+    Local override; warning
+    @(220.1545 mm, 142.1511 mm): Footprint U$17
+[footprint_symbol_field_mismatch]: Missing symbol field 'BOM' in footprint
+    Local override; warning
+    @(220.1545 mm, 142.1511 mm): Footprint U$17
+[footprint_symbol_mismatch]: working-import-fps:MOUNTINGHOLE_2.5_PLATED doesn't match footprint given by symbol (working:MOUNTINGHOLE_2.5_PLATED)
+    Local override; warning
+    @(199.8345 mm, 154.8511 mm): Footprint U$19
+[footprint_symbol_field_mismatch]: Missing symbol field 'BOM' in footprint
+    Local override; warning
+    @(199.8345 mm, 154.8511 mm): Footprint U$19
+[footprint_symbol_mismatch]: working-import-fps:MOUNTINGHOLE_2.5_PLATED doesn't match footprint given by symbol (working:MOUNTINGHOLE_2.5_PLATED)
+    Local override; warning
+    @(220.1545 mm, 154.8511 mm): Footprint U$21
+[footprint_symbol_field_mismatch]: Missing symbol field 'BOM' in footprint
+    Local override; warning
+    @(220.1545 mm, 154.8511 mm): Footprint U$21
+[footprint_symbol_mismatch]: working-import-fps:LGA14 doesn't match footprint given by symbol (working:LGA14)
+    Local override; warning
+    @(209.9945 mm, 148.7551 mm): Footprint U1
+[net_conflict]: Pad missing net given by schematic (unconnected-(U1-RSV-Pad3))
+    Local override; warning
+    @(210.3945 mm, 147.6551 mm): Pad 3 [<no net>] of U1 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(U1-NC-Pad10))
+    Local override; warning
+    @(209.5945 mm, 149.8551 mm): Pad 10 [<no net>] of U1 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(U1-RSV-Pad11))
+    Local override; warning
+    @(210.3945 mm, 149.8551 mm): Pad 11 [<no net>] of U1 on F.Cu
+[net_conflict]: Pad net (SDA/SDIO_3V) doesn't match net given by schematic (SDA{slash}SDIO_3V)
+    Local override; warning
+    @(211.9945 mm, 149.8551 mm): Pad 13 [SDA/SDIO_3V] of U1 on F.Cu
+[footprint_symbol_mismatch]: working-import-fps:SOT23-5 doesn't match footprint given by symbol (working:SOT23-5)
+    Local override; warning
+    @(205.0415 mm, 148.8821 mm): Footprint U2
+[net_conflict]: Pad missing net given by schematic (unconnected-(U2-P4-Pad4))
+    Local override; warning
+    @(205.9915 mm, 147.5820 mm): Pad 4 [<no net>] of U2 on F.Cu
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(201.6125 mm, 143.2941 mm): Footprint U$4
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(200.2155 mm, 144.0561 mm): Footprint U$31
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(218.5670 mm, 143.2306 mm): Footprint U$11
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(201.0410 mm, 151.1046 mm): Footprint U$25
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(219.7735 mm, 152.9461 mm): Footprint U$30
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
