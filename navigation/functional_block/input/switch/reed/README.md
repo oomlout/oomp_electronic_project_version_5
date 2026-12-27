@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Reed
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [input](../../README.md) / [switch](../README.md) / [reed](README.md)
 
-[functional_block_input_switch_reed](../../../../../parts/functional_block_input_switch_reed/README.md)
+[Part record](../../../../../parts/functional_block_input_switch_reed/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 161694](../../../../../parts/oomp_project_github_sparkfun_qtechknow_ardu_sensor_learning_kit_sensor_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_qtechknow_ardu_sensor_learning_kit_sensor_board_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_input_switch_reed/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Sensor Board · 161694](../../../../../parts/oomp_project_github_sparkfun_qtechknow_ardu_sensor_learning_kit_sensor_board_current/README.md) | [B4](../../../../../parts/oomp_project_github_sparkfun_qtechknow_ardu_sensor_learning_kit_sensor_board_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_input_switch_reed/example/example_0001/README.md) · Sensor Board · B4
+<!-- block-examples:end -->

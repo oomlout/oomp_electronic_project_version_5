@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tlc5947
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [lighting](../../README.md) / [led_driver](../README.md) / [tlc5947](README.md)
 
-[functional_block_lighting_led_driver_tlc5947](../../../../../parts/functional_block_lighting_led_driver_tlc5947/README.md)
+[Part record](../../../../../parts/functional_block_lighting_led_driver_tlc5947/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from a14eab](../../../../../parts/oomp_project_github_adafruit_adafruit_tlc5947_pcb_adafruit_tlc5947_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_tlc5947_pcb_adafruit_tlc5947_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_lighting_led_driver_tlc5947/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TLC5947 · a14eab](../../../../../parts/oomp_project_github_adafruit_adafruit_tlc5947_pcb_adafruit_tlc5947_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_tlc5947_pcb_adafruit_tlc5947_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_lighting_led_driver_tlc5947/example/example_0001/README.md) · Adafruit TLC5947 · B1
+<!-- block-examples:end -->

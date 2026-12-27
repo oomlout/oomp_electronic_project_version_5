@@ -1,22 +1,30 @@
+<!-- block-examples:start -->
 # Drive
 
-<!-- square:start -->
-[Browse by function](../../../docs/functional_blocks/drive/README.md) · [functional_block](../README.md) / [drive](README.md)
+[functional_block](../README.md) / [drive](README.md)
 
-[<img width="360" src="../../../parts/oomp_project_github_sparkfun_motor_driver_dual_tb6612_fng_spark_fun_motor_driver_tb6612_fng_current/oomp_normalized/presentation/module_square.svg" alt="69ca77 modules">](../../../parts/oomp_project_github_sparkfun_motor_driver_dual_tb6612_fng_spark_fun_motor_driver_tb6612_fng_current/README.md#inside-the-board)
+[Part record](../../../parts/functional_block_drive/README.md) · [Browse by function](../../../docs/functional_blocks/README.md)
 
-[SparkFun TB6612FNG v11 · 69ca77](../../../parts/oomp_project_github_sparkfun_motor_driver_dual_tb6612_fng_spark_fun_motor_driver_tb6612_fng_current/README.md#inside-the-board) · [Open B2 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69ca77&block=B2)
-<!-- square:end -->
+## More specific functions
 
-
-
-[Up one level](../README.md) · [Module record](../../../parts/functional_block_drive/README.md)
-
-**Power** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[drive](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/drive)
-
-### Awaiting examples
-
-[Motor](motor/README.md) · [Relay](relay/README.md)
-
-Awaiting an assigned design.
-
+- [Backlight](backlight/README.md)
+- [Current sink](current_sink/README.md)
+- [Darlington array](darlington_array/README.md)
+- [Fan](fan/README.md)
+- [Haptic](haptic/README.md)
+- [Illumination](illumination/README.md)
+- [Led](led/README.md)
+- [Led data](led_data/README.md)
+- [Low side mosfet](low_side_mosfet/README.md)
+- [Low side transistor](low_side_transistor/README.md)
+- [Mosfet](mosfet/README.md)
+- [Motor](motor/README.md)
+- [Piezo](piezo/README.md)
+- [Pwm](pwm/README.md)
+- [Relay](relay/README.md)
+- [Series resistor](series_resistor/README.md)
+- [Solenoid](solenoid/README.md)
+- [Stepper](stepper/README.md)
+- [Triac](triac/README.md)
+- [Ultrasonic](ultrasonic/README.md)
+<!-- block-examples:end -->

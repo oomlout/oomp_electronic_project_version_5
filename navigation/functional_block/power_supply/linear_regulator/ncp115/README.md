@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ncp115
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [power_supply](../../README.md) / [linear_regulator](../README.md) / [ncp115](README.md)
 
-[functional_block_power_supply_linear_regulator_ncp115](../../../../../parts/functional_block_power_supply_linear_regulator_ncp115/README.md)
+[Part record](../../../../../parts/functional_block_power_supply_linear_regulator_ncp115/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from caf987](../../../../../parts/oomp_project_github_adafruit_pico_dvi_mini_board_picodvi_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_pico_dvi_mini_board_picodvi_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_power_supply_linear_regulator_ncp115/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [picodvi · caf987](../../../../../parts/oomp_project_github_adafruit_pico_dvi_mini_board_picodvi_current/README.md) | [B7](../../../../../parts/oomp_project_github_adafruit_pico_dvi_mini_board_picodvi_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_power_supply_linear_regulator_ncp115/example/example_0001/README.md) · picodvi · B7
+<!-- block-examples:end -->

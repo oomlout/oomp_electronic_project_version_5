@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply inductor
 
+[Parent function](../../../../../../parts/functional_block_power_supply_inductor/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_inductor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Inductor
+[example_0069 · SAMD21 Pro RF](../../../../../../parts/functional_block_power_supply_inductor/example/example_0069/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_inductor_sparkfun_spar_94df72](../../../../../../parts/functional_block_power_supply_inductor_sparkfun_spar_94df72/README.md)
-
-[![Example from 94df72](../../../../../../parts/oomp_project_github_sparkfun_samd21_pro_rf_samd21_pro_rf_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_samd21_pro_rf_samd21_pro_rf_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SAMD21 Pro RF · 94df72](../../../../../../parts/oomp_project_github_sparkfun_samd21_pro_rf_samd21_pro_rf_current/README.md) | [B46](../../../../../../parts/oomp_project_github_sparkfun_samd21_pro_rf_samd21_pro_rf_current/oomp_normalized/presentation/functional_blocks.html#B46) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_inductor_sparkfun_spar_94df72`
+<!-- block-examples:end -->

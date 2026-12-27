@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Power supply bypass
 
+[Parent function](../../../../../../parts/functional_block_power_supply_bypass/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_bypass/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bypass
+[example_0962 · sparkpunk](../../../../../../parts/functional_block_power_supply_bypass/example/example_0962/README.md)
 
-**1 boards** · 2 examples · No ideal selected
-
-[functional_block_power_supply_bypass_sparkfun_spar_135f0c](../../../../../../parts/functional_block_power_supply_bypass_sparkfun_spar_135f0c/README.md)
-
-[![Example from 135f0c](../../../../../../parts/oomp_project_github_sparkfun_sparkpunk_sparkpunk_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_sparkpunk_sparkpunk_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [sparkpunk · 135f0c](../../../../../../parts/oomp_project_github_sparkfun_sparkpunk_sparkpunk_current/README.md) | [B30](../../../../../../parts/oomp_project_github_sparkfun_sparkpunk_sparkpunk_current/oomp_normalized/presentation/functional_blocks.html#B30) | layout_001 | proposed |
-| [sparkpunk · 135f0c](../../../../../../parts/oomp_project_github_sparkfun_sparkpunk_sparkpunk_current/README.md) | [B31](../../../../../../parts/oomp_project_github_sparkfun_sparkpunk_sparkpunk_current/oomp_normalized/presentation/functional_blocks.html#B31) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_bypass_sparkfun_spar_135f0c`
+<!-- block-examples:end -->

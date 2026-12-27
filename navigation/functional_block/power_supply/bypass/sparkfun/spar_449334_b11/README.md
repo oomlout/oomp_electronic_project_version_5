@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply bypass
 
+[Parent function](../../../../../../parts/functional_block_power_supply_bypass/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_bypass/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bypass
+[example_1055 · RFID USB Reader](../../../../../../parts/functional_block_power_supply_bypass/example/example_1055/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_bypass_sparkfun_spar_449334_b11](../../../../../../parts/functional_block_power_supply_bypass_sparkfun_spar_449334_b11/README.md)
-
-[![Example from 449334](../../../../../../parts/oomp_project_github_sparkfun_rfid_usb_reader_rfid_usb_reader_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_rfid_usb_reader_rfid_usb_reader_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [RFID USB Reader · 449334](../../../../../../parts/oomp_project_github_sparkfun_rfid_usb_reader_rfid_usb_reader_current/README.md) | [B11](../../../../../../parts/oomp_project_github_sparkfun_rfid_usb_reader_rfid_usb_reader_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_bypass_sparkfun_spar_449334_b11`
+<!-- block-examples:end -->

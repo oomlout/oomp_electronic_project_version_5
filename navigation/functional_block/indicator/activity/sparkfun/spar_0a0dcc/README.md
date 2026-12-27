@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator activity
 
+[Parent function](../../../../../../parts/functional_block_indicator_activity/README.md) · [All examples](../../../../../../parts/functional_block_indicator_activity/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Indicator
+[example_0368 · Pi Servo p HAT](../../../../../../parts/functional_block_indicator_activity/example/example_0368/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_activity_sparkfun_spar_0a0dcc](../../../../../../parts/functional_block_indicator_activity_sparkfun_spar_0a0dcc/README.md)
-
-[![Example from 0a0dcc](../../../../../../parts/oomp_project_github_sparkfun_pi_servo_hat_pi_servo_p_hat_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_pi_servo_hat_pi_servo_p_hat_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Pi Servo p HAT · 0a0dcc](../../../../../../parts/oomp_project_github_sparkfun_pi_servo_hat_pi_servo_p_hat_current/README.md) | [B4](../../../../../../parts/oomp_project_github_sparkfun_pi_servo_hat_pi_servo_p_hat_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_activity_sparkfun_spar_0a0dcc`
+<!-- block-examples:end -->

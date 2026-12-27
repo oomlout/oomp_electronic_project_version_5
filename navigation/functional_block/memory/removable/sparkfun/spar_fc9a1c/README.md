@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Memory removable
 
+[Parent function](../../../../../../parts/functional_block_memory_removable/README.md) · [All examples](../../../../../../parts/functional_block_memory_removable/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Removable
+[example_0113 · Spark Fun Thing Plus NORA W306](../../../../../../parts/functional_block_memory_removable/example/example_0113/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_memory_removable_sparkfun_spar_fc9a1c](../../../../../../parts/functional_block_memory_removable_sparkfun_spar_fc9a1c/README.md)
-
-[![Example from fc9a1c](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_nora_w306_spark_fun_thing_plus_nora_w306_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_nora_w306_spark_fun_thing_plus_nora_w306_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Thing Plus NORA W306 · fc9a1c](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_nora_w306_spark_fun_thing_plus_nora_w306_current/README.md) | [B54](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_nora_w306_spark_fun_thing_plus_nora_w306_current/oomp_normalized/presentation/functional_blocks.html#B54) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_memory_removable_sparkfun_spar_fc9a1c`
+<!-- block-examples:end -->

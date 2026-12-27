@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Interface usb switch
 
+[Parent function](../../../../../../parts/functional_block_interface_usb_switch/README.md) · [All examples](../../../../../../parts/functional_block_interface_usb_switch/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb switch
+[example_0001 · ESP32 S2 Thing Plus](../../../../../../parts/functional_block_interface_usb_switch/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_interface_usb_switch_sparkfun_spar_16a614](../../../../../../parts/functional_block_interface_usb_switch_sparkfun_spar_16a614/README.md)
-
-[![Example from 16a614](../../../../../../parts/oomp_project_github_sparkfun_esp32_s2_thing_plus_esp32_s2_thing_plus_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_esp32_s2_thing_plus_esp32_s2_thing_plus_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ESP32 S2 Thing Plus · 16a614](../../../../../../parts/oomp_project_github_sparkfun_esp32_s2_thing_plus_esp32_s2_thing_plus_current/README.md) | [B39](../../../../../../parts/oomp_project_github_sparkfun_esp32_s2_thing_plus_esp32_s2_thing_plus_current/oomp_normalized/presentation/functional_blocks.html#B39) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_interface_usb_switch_sparkfun_spar_16a614`
+<!-- block-examples:end -->

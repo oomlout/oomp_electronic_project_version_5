@@ -1,28 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Debug controller
 
-**6 boards** · 6 examples · No ideal selected
+[functional_block](../../README.md) / [programming](../README.md) / [debug_controller](README.md)
 
-[functional_block_programming_debug_controller](../../../../parts/functional_block_programming_debug_controller/README.md)
+[Part record](../../../../parts/functional_block_programming_debug_controller/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from a081ce](../../../../parts/oomp_project_github_sparkfun_artemis_dev_kit_artemis_dev_kit_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_artemis_dev_kit_artemis_dev_kit_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 4](../../../../parts/functional_block_programming_debug_controller/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Artemis Dev Kit · a081ce](../../../../parts/oomp_project_github_sparkfun_artemis_dev_kit_artemis_dev_kit_current/README.md) | [B50](../../../../parts/oomp_project_github_sparkfun_artemis_dev_kit_artemis_dev_kit_current/oomp_normalized/presentation/functional_blocks.html#B50) | layout_001 | proposed |
-| [Micro Mod Teensy · 3339c7](../../../../parts/oomp_project_github_sparkfun_micro_mod_teensy_processor_micro_mod_teensy_current/README.md) | [B30](../../../../parts/oomp_project_github_sparkfun_micro_mod_teensy_processor_micro_mod_teensy_current/oomp_normalized/presentation/functional_blocks.html#B30) | layout_001 | proposed |
-| [Micro Mod Teensy Lockable · 521f34](../../../../parts/oomp_project_github_sparkfun_micro_mod_teensy_processor_micro_mod_teensy_lockable_current/README.md) | [B30](../../../../parts/oomp_project_github_sparkfun_micro_mod_teensy_processor_micro_mod_teensy_lockable_current/oomp_normalized/presentation/functional_blocks.html#B30) | layout_002 | proposed |
-| [Red VThing Plus · a80b4f](../../../../parts/oomp_project_github_sparkfun_spark_fun_red_v_thing_plus_red_vthing_plus_current/README.md) | [B2](../../../../parts/oomp_project_github_sparkfun_spark_fun_red_v_thing_plus_red_vthing_plus_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Red Five · f86e88](../../../../parts/oomp_project_github_sparkfun_red_v_red_five_current/README.md) | [B2](../../../../parts/oomp_project_github_sparkfun_red_v_red_five_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_002 | proposed |
-| [Spark Fun Free So C2 · c8cbe4](../../../../parts/oomp_project_github_sparkfun_free_soc2_spark_fun_free_so_c2_current/README.md) | [B89](../../../../parts/oomp_project_github_sparkfun_free_soc2_spark_fun_free_so_c2_current/oomp_normalized/presentation/functional_blocks.html#B89) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_programming_debug_controller/example/example_0001/README.md) · Micro Mod Teensy · B30
+- [example_0002](../../../../parts/functional_block_programming_debug_controller/example/example_0002/README.md) · Artemis Dev Kit · B50
+- [example_0003](../../../../parts/functional_block_programming_debug_controller/example/example_0003/README.md) · Red VThing Plus · B2
+- [example_0004](../../../../parts/functional_block_programming_debug_controller/example/example_0004/README.md) · Spark Fun Free So C2 · B89
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply linear regulator mic522533
 
+[Parent function](../../../../../../../parts/functional_block_power_supply_linear_regulator_mic522533/README.md) · [All examples](../../../../../../../parts/functional_block_power_supply_linear_regulator_mic522533/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# mic5225-3.3
+[example_0008 · AMG8833](../../../../../../../parts/functional_block_power_supply_linear_regulator_mic522533/example/example_0008/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_linear_regulator_mic522533_adafruit_adaf_3e8013](../../../../../../../parts/functional_block_power_supply_linear_regulator_mic522533_adafruit_adaf_3e8013/README.md)
-
-[![Example from 3e8013](../../../../../../../parts/oomp_project_github_adafruit_adafruit_amg8833_breakout_pcb_amg8833_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_amg8833_breakout_pcb_amg8833_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [AMG8833 · 3e8013](../../../../../../../parts/oomp_project_github_adafruit_adafruit_amg8833_breakout_pcb_amg8833_current/README.md) | [B4](../../../../../../../parts/oomp_project_github_adafruit_adafruit_amg8833_breakout_pcb_amg8833_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_linear_regulator_mic522533_adafruit_adaf_3e8013`
+<!-- block-examples:end -->

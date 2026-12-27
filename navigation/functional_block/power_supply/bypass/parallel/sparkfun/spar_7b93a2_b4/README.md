@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply bypass parallel
 
+[Parent function](../../../../../../../parts/functional_block_power_supply_bypass_parallel/README.md) · [All examples](../../../../../../../parts/functional_block_power_supply_bypass_parallel/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Output bank
+[example_0003 · Spark Fun Buck Boost](../../../../../../../parts/functional_block_power_supply_bypass_parallel/example/example_0003/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_bypass_parallel_sparkfun_spar_7b93a2_b4](../../../../../../../parts/functional_block_power_supply_bypass_parallel_sparkfun_spar_7b93a2_b4/README.md)
-
-[![Example from 7b93a2](../../../../../../../parts/oomp_project_github_sparkfun_buck_boost_spark_fun_buck_boost_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_buck_boost_spark_fun_buck_boost_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Buck Boost · 7b93a2](../../../../../../../parts/oomp_project_github_sparkfun_buck_boost_spark_fun_buck_boost_current/README.md) | [B4](../../../../../../../parts/oomp_project_github_sparkfun_buck_boost_spark_fun_buck_boost_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_bypass_parallel_sparkfun_spar_7b93a2_b4`
+<!-- block-examples:end -->

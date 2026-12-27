@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Programming reset bias
 
+[Parent function](../../../../../../parts/functional_block_programming_reset_bias/README.md) · [All examples](../../../../../../parts/functional_block_programming_reset_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Reset bias
+[example_0108 · AVR ISP Shield](../../../../../../parts/functional_block_programming_reset_bias/example/example_0108/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_programming_reset_bias_sparkfun_spar_52b35e](../../../../../../parts/functional_block_programming_reset_bias_sparkfun_spar_52b35e/README.md)
-
-[![Example from 52b35e](../../../../../../parts/oomp_project_github_sparkfun_avr_isp_shield_avr_isp_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_avr_isp_shield_avr_isp_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [AVR ISP Shield · 52b35e](../../../../../../parts/oomp_project_github_sparkfun_avr_isp_shield_avr_isp_shield_current/README.md) | [B13](../../../../../../parts/oomp_project_github_sparkfun_avr_isp_shield_avr_isp_shield_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_programming_reset_bias_sparkfun_spar_52b35e`
+<!-- block-examples:end -->

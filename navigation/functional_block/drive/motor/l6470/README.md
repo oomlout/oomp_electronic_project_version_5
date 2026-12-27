@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # L6470
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [drive](../../README.md) / [motor](../README.md) / [l6470](README.md)
 
-[functional_block_drive_motor_l6470](../../../../../parts/functional_block_drive_motor_l6470/README.md)
+[Part record](../../../../../parts/functional_block_drive_motor_l6470/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 3f2b60](../../../../../parts/oomp_project_github_sparkfun_l6470_auto_driver_l6470_auto_driver_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_l6470_auto_driver_l6470_auto_driver_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_drive_motor_l6470/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [L6470 Auto Driver · 3f2b60](../../../../../parts/oomp_project_github_sparkfun_l6470_auto_driver_l6470_auto_driver_current/README.md) | [B3](../../../../../parts/oomp_project_github_sparkfun_l6470_auto_driver_l6470_auto_driver_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_drive_motor_l6470/example/example_0001/README.md) · L6470 Auto Driver · B3
+<!-- block-examples:end -->

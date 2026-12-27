@@ -1,25 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ams1117
 
-**3 boards** · 4 examples · No ideal selected
+[functional_block](../../../README.md) / [power_supply](../../README.md) / [linear_regulator](../README.md) / [ams1117](README.md)
 
-[functional_block_power_supply_linear_regulator_ams1117](../../../../../parts/functional_block_power_supply_linear_regulator_ams1117/README.md)
+[Part record](../../../../../parts/functional_block_power_supply_linear_regulator_ams1117/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 63cfd7](../../../../../parts/oomp_project_github_hanqaqa_easyduino_esp32_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_hanqaqa_easyduino_esp32_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 4](../../../../../parts/functional_block_power_supply_linear_regulator_ams1117/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [hanqaqa](hanqaqa/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ESP32 · 63cfd7](../../../../../parts/oomp_project_github_hanqaqa_easyduino_esp32_current/README.md) | [B4](../../../../../parts/oomp_project_github_hanqaqa_easyduino_esp32_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [ATmega328P Arduino Uno · c82784](../../../../../parts/oomp_project_github_hanqaqa_easyduino_atmega328p_arduino_uno_current/README.md) | [B6](../../../../../parts/oomp_project_github_hanqaqa_easyduino_atmega328p_arduino_uno_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [ESP32S3 · b2b6b3](../../../../../parts/oomp_project_github_hanqaqa_easyduino_esp32s3_current/README.md) | [B6](../../../../../parts/oomp_project_github_hanqaqa_easyduino_esp32s3_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_power_supply_linear_regulator_ams1117/example/example_0001/README.md) · ESP32 · B4
+- [example_0002](../../../../../parts/functional_block_power_supply_linear_regulator_ams1117/example/example_0002/README.md) · ESP32S3 · B6
+- [example_0003](../../../../../parts/functional_block_power_supply_linear_regulator_ams1117/example/example_0003/README.md) · ATmega328P Arduino Uno · B6
+- [example_0004](../../../../../parts/functional_block_power_supply_linear_regulator_ams1117/example/example_0004/README.md) · ATmega328P Arduino Uno · B7
+<!-- block-examples:end -->

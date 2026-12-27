@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Stspin220
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [drive](../../README.md) / [motor](../README.md) / [stspin220](README.md)
 
-[functional_block_drive_motor_stspin220](../../../../../parts/functional_block_drive_motor_stspin220/README.md)
+[Part record](../../../../../parts/functional_block_drive_motor_stspin220/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 6a1dc0](../../../../../parts/oomp_project_github_adafruit_adafruit_stspin220_stepper_motor_driver_breakout_board_pcb_adafruit_stspin220_stepper_motor_driver_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_stspin220_stepper_motor_driver_breakout_board_pcb_adafruit_stspin220_stepper_motor_driver_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_drive_motor_stspin220/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit STSPIN220 Stepper Motor Driver · 6a1dc0](../../../../../parts/oomp_project_github_adafruit_adafruit_stspin220_stepper_motor_driver_breakout_board_pcb_adafruit_stspin220_stepper_motor_driver_current/README.md) | [B7](../../../../../parts/oomp_project_github_adafruit_adafruit_stspin220_stepper_motor_driver_breakout_board_pcb_adafruit_stspin220_stepper_motor_driver_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_drive_motor_stspin220/example/example_0001/README.md) · Adafruit STSPIN220 Stepper Motor Driver · B7
+<!-- block-examples:end -->

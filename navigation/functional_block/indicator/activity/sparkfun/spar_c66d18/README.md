@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator activity
 
+[Parent function](../../../../../../parts/functional_block_indicator_activity/README.md) · [All examples](../../../../../../parts/functional_block_indicator_activity/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Indicator
+[example_0838 · F9 P Carrier Board](../../../../../../parts/functional_block_indicator_activity/example/example_0838/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_activity_sparkfun_spar_c66d18](../../../../../../parts/functional_block_indicator_activity_sparkfun_spar_c66d18/README.md)
-
-[![Example from c66d18](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_gnss_f9_p_carrier_board_f9_p_carrier_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_gnss_f9_p_carrier_board_f9_p_carrier_board_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [F9 P Carrier Board · c66d18](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_gnss_f9_p_carrier_board_f9_p_carrier_board_current/README.md) | [B7](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_gnss_f9_p_carrier_board_f9_p_carrier_board_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_activity_sparkfun_spar_c66d18`
+<!-- block-examples:end -->

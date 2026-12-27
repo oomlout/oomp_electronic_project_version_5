@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply switching converter boost tps61040
 
+[Parent function](../../../../../../../../parts/functional_block_power_supply_switching_converter_boost_tps61040/README.md) · [All examples](../../../../../../../../parts/functional_block_power_supply_switching_converter_boost_tps61040/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# DAC supply
+[example_0001 · Adafruit GP8403 Breakout Board](../../../../../../../../parts/functional_block_power_supply_switching_converter_boost_tps61040/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_switching_converter_boost_tps61040_adafruit_adaf_7f8f78](../../../../../../../../parts/functional_block_power_supply_switching_converter_boost_tps61040_adafruit_adaf_7f8f78/README.md)
-
-[![Example from 7f8f78](../../../../../../../../parts/oomp_project_github_adafruit_adafruit_gp8403_breakout_board_pcb_adafruit_gp8403_breakout_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../../parts/oomp_project_github_adafruit_adafruit_gp8403_breakout_board_pcb_adafruit_gp8403_breakout_board_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit GP8403 Breakout Board · 7f8f78](../../../../../../../../parts/oomp_project_github_adafruit_adafruit_gp8403_breakout_board_pcb_adafruit_gp8403_breakout_board_current/README.md) | [B2](../../../../../../../../parts/oomp_project_github_adafruit_adafruit_gp8403_breakout_board_pcb_adafruit_gp8403_breakout_board_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_switching_converter_boost_tps61040_adafruit_adaf_7f8f78`
+<!-- block-examples:end -->

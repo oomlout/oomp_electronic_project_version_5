@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Memory removable
 
+[Parent function](../../../../../../parts/functional_block_memory_removable/README.md) · [All examples](../../../../../../parts/functional_block_memory_removable/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Removable
+[example_0032 · Adafruit Feather STM32 F405 Express](../../../../../../parts/functional_block_memory_removable/example/example_0032/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_memory_removable_adafruit_adaf_8c696e](../../../../../../parts/functional_block_memory_removable_adafruit_adaf_8c696e/README.md)
-
-[![Example from 8c696e](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_stm32_f405_express_pcb_adafruit_feather_stm32_f405_express_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_stm32_f405_express_pcb_adafruit_feather_stm32_f405_express_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Feather STM32 F405 Express · 8c696e](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_stm32_f405_express_pcb_adafruit_feather_stm32_f405_express_current/README.md) | [B33](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_stm32_f405_express_pcb_adafruit_feather_stm32_f405_express_current/oomp_normalized/presentation/functional_blocks.html#B33) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_memory_removable_adafruit_adaf_8c696e`
+<!-- block-examples:end -->

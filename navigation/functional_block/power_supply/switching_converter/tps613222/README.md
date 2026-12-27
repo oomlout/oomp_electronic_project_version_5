@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tps613222
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [power_supply](../../README.md) / [switching_converter](../README.md) / [tps613222](README.md)
 
-[functional_block_power_supply_switching_converter_tps613222](../../../../../parts/functional_block_power_supply_switching_converter_tps613222/README.md)
+[Part record](../../../../../parts/functional_block_power_supply_switching_converter_tps613222/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 2e25e9](../../../../../parts/oomp_project_github_soldered_electronics_pms7003_sensor_adapter_hardware_design_sensor_pms7003_adapter_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_soldered_electronics_pms7003_sensor_adapter_hardware_design_sensor_pms7003_adapter_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_power_supply_switching_converter_tps613222/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [soldered_electronics](soldered_electronics/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [PMS7003 Adapter · 2e25e9](../../../../../parts/oomp_project_github_soldered_electronics_pms7003_sensor_adapter_hardware_design_sensor_pms7003_adapter_current/README.md) | [B1](../../../../../parts/oomp_project_github_soldered_electronics_pms7003_sensor_adapter_hardware_design_sensor_pms7003_adapter_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_power_supply_switching_converter_tps613222/example/example_0001/README.md) · PMS7003 Adapter · B1
+<!-- block-examples:end -->

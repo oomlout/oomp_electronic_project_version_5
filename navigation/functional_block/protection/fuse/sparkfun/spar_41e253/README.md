@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Protection fuse
 
+[Parent function](../../../../../../parts/functional_block_protection_fuse/README.md) · [All examples](../../../../../../parts/functional_block_protection_fuse/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Fuse
+[example_0017 · Spark Fun Fuse Breakout Board](../../../../../../parts/functional_block_protection_fuse/example/example_0017/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_protection_fuse_sparkfun_spar_41e253](../../../../../../parts/functional_block_protection_fuse_sparkfun_spar_41e253/README.md)
-
-[![Example from 41e253](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_fuse_breakout_board_spark_fun_fuse_breakout_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_fuse_breakout_board_spark_fun_fuse_breakout_board_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Fuse Breakout Board · 41e253](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_fuse_breakout_board_spark_fun_fuse_breakout_board_current/README.md) | [B4](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_fuse_breakout_board_spark_fun_fuse_breakout_board_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_protection_fuse_sparkfun_spar_41e253`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator activity
 
+[Parent function](../../../../../../parts/functional_block_indicator_activity/README.md) · [All examples](../../../../../../parts/functional_block_indicator_activity/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Indicator
+[example_0073 · Adafruit Feather RP2040 USB Host](../../../../../../parts/functional_block_indicator_activity/example/example_0073/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_activity_adafruit_adaf_358d68](../../../../../../parts/functional_block_indicator_activity_adafruit_adaf_358d68/README.md)
-
-[![Example from 358d68](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_usb_host_pcb_adafruit_feather_rp2040_usb_host_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_usb_host_pcb_adafruit_feather_rp2040_usb_host_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Feather RP2040 USB Host · 358d68](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_usb_host_pcb_adafruit_feather_rp2040_usb_host_current/README.md) | [B9](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_usb_host_pcb_adafruit_feather_rp2040_usb_host_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_activity_adafruit_adaf_358d68`
+<!-- block-examples:end -->

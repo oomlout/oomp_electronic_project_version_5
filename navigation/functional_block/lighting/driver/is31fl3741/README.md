@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Is31fl3741
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [lighting](../../README.md) / [driver](../README.md) / [is31fl3741](README.md)
 
-[functional_block_lighting_driver_is31fl3741](../../../../../parts/functional_block_lighting_driver_is31fl3741/README.md)
+[Part record](../../../../../parts/functional_block_lighting_driver_is31fl3741/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from baccbe](../../../../../parts/oomp_project_github_adafruit_adafruit_is31_fl3741_pcb_adafruit_is31_fl3741_matrix_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_is31_fl3741_pcb_adafruit_is31_fl3741_matrix_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_lighting_driver_is31fl3741/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit IS31 FL3741 Matrix · baccbe](../../../../../parts/oomp_project_github_adafruit_adafruit_is31_fl3741_pcb_adafruit_is31_fl3741_matrix_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_is31_fl3741_pcb_adafruit_is31_fl3741_matrix_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_lighting_driver_is31fl3741/example/example_0001/README.md) · Adafruit IS31 FL3741 Matrix · B1
+<!-- block-examples:end -->

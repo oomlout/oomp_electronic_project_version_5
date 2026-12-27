@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Level translation mosfet bus channel
 
+[Parent function](../../../../../../../parts/functional_block_level_translation_mosfet_bus_channel/README.md) · [All examples](../../../../../../../parts/functional_block_level_translation_mosfet_bus_channel/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bus translation
+[example_0095 · Touch Shield](../../../../../../../parts/functional_block_level_translation_mosfet_bus_channel/example/example_0095/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_level_translation_mosfet_bus_channel_sparkfun_spar_897d5d](../../../../../../../parts/functional_block_level_translation_mosfet_bus_channel_sparkfun_spar_897d5d/README.md)
-
-[![Example from 897d5d](../../../../../../../parts/oomp_project_github_sparkfun_touch_shield_touch_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_touch_shield_touch_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Touch Shield · 897d5d](../../../../../../../parts/oomp_project_github_sparkfun_touch_shield_touch_shield_current/README.md) | [B2](../../../../../../../parts/oomp_project_github_sparkfun_touch_shield_touch_shield_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_level_translation_mosfet_bus_channel_sparkfun_spar_897d5d`
+<!-- block-examples:end -->

@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Programming auto reset
 
+[Parent function](../../../../../../parts/functional_block_programming_auto_reset/README.md) · [All examples](../../../../../../parts/functional_block_programming_auto_reset/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Serial control
+[example_0006 · Spark Fun Data Logger Io T](../../../../../../parts/functional_block_programming_auto_reset/example/example_0006/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_programming_auto_reset_sparkfun_spar_1fc599](../../../../../../parts/functional_block_programming_auto_reset_sparkfun_spar_1fc599/README.md)
-
-[![Example from 1fc599](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_data_logger_io_t_spark_fun_data_logger_io_t_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_data_logger_io_t_spark_fun_data_logger_io_t_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Data Logger Io T · 1fc599](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_data_logger_io_t_spark_fun_data_logger_io_t_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_data_logger_io_t_spark_fun_data_logger_io_t_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Spark Fun Data Logger Io T 9 DOF · b4395f](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_data_logger_io_t_9_do_f_spark_fun_data_logger_io_t_9_dof_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_data_logger_io_t_9_do_f_spark_fun_data_logger_io_t_9_dof_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_programming_auto_reset_sparkfun_spar_1fc599`
+<!-- block-examples:end -->

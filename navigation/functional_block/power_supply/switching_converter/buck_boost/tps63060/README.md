@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tps63060
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../../README.md) / [power_supply](../../../README.md) / [switching_converter](../../README.md) / [buck_boost](../README.md) / [tps63060](README.md)
 
-[functional_block_power_supply_switching_converter_buck_boost_tps63060](../../../../../../parts/functional_block_power_supply_switching_converter_buck_boost_tps63060/README.md)
+[Part record](../../../../../../parts/functional_block_power_supply_switching_converter_buck_boost_tps63060/README.md) · [Browse by function](../../../../../../docs/functional_blocks/README.md)
 
-[![Example from 35dcd4](../../../../../../parts/oomp_project_github_adafruit_adafruit_verter_pcb_adafruit_verter_tps63060_2_a_boost_buck_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_verter_pcb_adafruit_verter_tps63060_2_a_boost_buck_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../../parts/functional_block_power_supply_switching_converter_buck_boost_tps63060/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Verter TPS63060 2 A Boost Buck · 35dcd4](../../../../../../parts/oomp_project_github_adafruit_adafruit_verter_pcb_adafruit_verter_tps63060_2_a_boost_buck_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_verter_pcb_adafruit_verter_tps63060_2_a_boost_buck_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../../parts/functional_block_power_supply_switching_converter_buck_boost_tps63060/example/example_0001/README.md) · Adafruit Verter TPS63060 2 A Boost Buck · B1
+<!-- block-examples:end -->

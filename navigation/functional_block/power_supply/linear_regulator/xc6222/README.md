@@ -1,31 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Xc6222
 
-**9 boards** · 11 examples · No ideal selected
+[functional_block](../../../README.md) / [power_supply](../../README.md) / [linear_regulator](../README.md) / [xc6222](README.md)
 
-[functional_block_power_supply_linear_regulator_xc6222](../../../../../parts/functional_block_power_supply_linear_regulator_xc6222/README.md)
+[Part record](../../../../../parts/functional_block_power_supply_linear_regulator_xc6222/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 1e04fb](../../../../../parts/oomp_project_github_sparkfun_spark_fun_audio_codec_breakout_wm8960_stereo_audio_codec_breakout_wm8960_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_spark_fun_audio_codec_breakout_wm8960_stereo_audio_codec_breakout_wm8960_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 10](../../../../../parts/functional_block_power_supply_linear_regulator_xc6222/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Stereo Audio Codec Breakout WM8960 · 1e04fb](../../../../../parts/oomp_project_github_sparkfun_spark_fun_audio_codec_breakout_wm8960_stereo_audio_codec_breakout_wm8960_current/README.md) | [B11](../../../../../parts/oomp_project_github_sparkfun_spark_fun_audio_codec_breakout_wm8960_stereo_audio_codec_breakout_wm8960_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-| [DA16200 Thing Plus · d1a3bf](../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_da16200_da16200_thing_plus_current/README.md) | [B7](../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_da16200_da16200_thing_plus_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [Spark Fun Azure Wave Module Thing Plus AW CU488 · 113898](../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_aw_cu488_spark_fun_azure_wave_module_thing_plus_aw_cu488_current/README.md) | [B6](../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_aw_cu488_spark_fun_azure_wave_module_thing_plus_aw_cu488_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Spark Fun Thing Plus NINA B306 · 39c3ab](../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_nina_b306_spark_fun_thing_plus_nina_b306_current/README.md) | [B9](../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_nina_b306_spark_fun_thing_plus_nina_b306_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-| [Spark Fun Thing Plus NORA W306 · fc9a1c](../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_nora_w306_spark_fun_thing_plus_nora_w306_current/README.md) | [B9](../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_nora_w306_spark_fun_thing_plus_nora_w306_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_002 | proposed |
-| [Thing Plus MGM240 P · c84430](../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_mgm240_p_thing_plus_mgm240_p_current/README.md) | [B10](../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_mgm240_p_thing_plus_mgm240_p_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [Spark Fun Io T Red Board ESP32 · 3ccaa4](../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_spark_fun_io_t_red_board_esp32_current/README.md) | [B13](../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_spark_fun_io_t_red_board_esp32_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | proposed |
-| [Reference Station · b441a6](../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_reference_station_reference_station_current/README.md) | [B9](../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_reference_station_reference_station_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-| [Spark Fun RTK EVK · 01de2e](../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_evk_spark_fun_rtk_evk_current/README.md) | [B12](../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_evk_spark_fun_rtk_evk_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_power_supply_linear_regulator_xc6222/example/example_0001/README.md) · Spark Fun RTK EVK · B12
+- [example_0002](../../../../../parts/functional_block_power_supply_linear_regulator_xc6222/example/example_0002/README.md) · Spark Fun RTK EVK · B13
+- [example_0003](../../../../../parts/functional_block_power_supply_linear_regulator_xc6222/example/example_0003/README.md) · Spark Fun Azure Wave Module Thing Plus AW CU488 · B6
+- [example_0004](../../../../../parts/functional_block_power_supply_linear_regulator_xc6222/example/example_0004/README.md) · Stereo Audio Codec Breakout WM8960 · B11
+- [example_0005](../../../../../parts/functional_block_power_supply_linear_regulator_xc6222/example/example_0005/README.md) · Spark Fun Thing Plus NINA B306 · B9
+- [example_0006](../../../../../parts/functional_block_power_supply_linear_regulator_xc6222/example/example_0006/README.md) · Spark Fun Io T Red Board ESP32 · B13
+<!-- block-examples:end -->

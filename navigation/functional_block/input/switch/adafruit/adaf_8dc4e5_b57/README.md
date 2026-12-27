@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Input switch
 
+[Parent function](../../../../../../parts/functional_block_input_switch/README.md) · [All examples](../../../../../../parts/functional_block_input_switch/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Switch
+[example_0245 · Adafruit Py Badge](../../../../../../parts/functional_block_input_switch/example/example_0245/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_input_switch_adafruit_adaf_8dc4e5_b57](../../../../../../parts/functional_block_input_switch_adafruit_adaf_8dc4e5_b57/README.md)
-
-[![Example from 8dc4e5](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_badge_pcb_adafruit_py_badge_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_badge_pcb_adafruit_py_badge_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Py Badge · 8dc4e5](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_badge_pcb_adafruit_py_badge_current/README.md) | [B57](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_badge_pcb_adafruit_py_badge_current/oomp_normalized/presentation/functional_blocks.html#B57) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_input_switch_adafruit_adaf_8dc4e5_b57`
+<!-- block-examples:end -->

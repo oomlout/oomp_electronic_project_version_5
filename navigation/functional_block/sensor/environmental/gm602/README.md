@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Gm602
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [environmental](../README.md) / [gm602](README.md)
 
-[functional_block_sensor_environmental_gm602](../../../../../parts/functional_block_sensor_environmental_gm602/README.md)
+[Part record](../../../../../parts/functional_block_sensor_environmental_gm602/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from deffe6](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_602_b_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_602_b_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_sensor_environmental_gm602/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Hydrogen Sulfide Gas Sensor - GM-602B (Qwiic) · deffe6](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_602_b_current/README.md) | [B5](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_602_b_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_environmental_gm602/example/example_0001/README.md) · SparkFun Hydrogen Sulfide Gas Sensor - GM-602B (Qwiic) · B5
+<!-- block-examples:end -->

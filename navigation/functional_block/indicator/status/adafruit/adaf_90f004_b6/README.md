@@ -1,7 +1,7 @@
+<!-- block-examples:start -->
+# Superseded example
 
+Previous ID · `functional_block_indicator_status_adafruit_adaf_90f004_b6`
 
-<!-- catalogue-blocks:start -->
-# Superseded proposal
-
-The current evidence no longer supports this assignment. See the [live inventory](../../../../../../report/functional_blocks/harvest/catalogue/parts.json).
-<!-- catalogue-blocks:end -->
+[Historical record](../../../../../../report/functional_blocks/harvest/catalogue/superseded.json) · [Functional blocks](../../../../README.md)
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply linear regulator
 
+[Parent function](../../../../../../parts/functional_block_power_supply_linear_regulator/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_linear_regulator/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# 3.3V
+[example_0083 · Spark Fun IMU Fusion Board](../../../../../../parts/functional_block_power_supply_linear_regulator/example/example_0083/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_linear_regulator_sparkfun_spar_7a2636](../../../../../../parts/functional_block_power_supply_linear_regulator_sparkfun_spar_7a2636/README.md)
-
-[![Example from 7a2636](../../../../../../parts/oomp_project_github_sparkfun_imu_fusion_board_spark_fun_imu_fusion_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_imu_fusion_board_spark_fun_imu_fusion_board_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun IMU Fusion Board · 7a2636](../../../../../../parts/oomp_project_github_sparkfun_imu_fusion_board_spark_fun_imu_fusion_board_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_imu_fusion_board_spark_fun_imu_fusion_board_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_linear_regulator_sparkfun_spar_7a2636`
+<!-- block-examples:end -->

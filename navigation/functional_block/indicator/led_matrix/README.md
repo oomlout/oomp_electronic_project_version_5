@@ -1,26 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Led matrix
 
-**3 boards** · 5 examples · No ideal selected
+[functional_block](../../README.md) / [indicator](../README.md) / [led_matrix](README.md)
 
-[functional_block_indicator_led_matrix](../../../../parts/functional_block_indicator_led_matrix/README.md)
+[Part record](../../../../parts/functional_block_indicator_led_matrix/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 8e0c24](../../../../parts/oomp_project_github_adafruit_adafruit_trellis_adafruit_trellis_4x4_3mm_ht16_k33_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_trellis_adafruit_trellis_4x4_3mm_ht16_k33_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 5](../../../../parts/functional_block_indicator_led_matrix/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Trellis 4x4 3mm HT16 K33 · 8e0c24](../../../../parts/oomp_project_github_adafruit_adafruit_trellis_adafruit_trellis_4x4_3mm_ht16_k33_current/README.md) | [B25](../../../../parts/oomp_project_github_adafruit_adafruit_trellis_adafruit_trellis_4x4_3mm_ht16_k33_current/oomp_normalized/presentation/functional_blocks.html#B25) | layout_001 | proposed |
-| [Ardu Sensor Shield · 31485b](../../../../parts/oomp_project_github_sparkfun_qtechknow_ardu_sensor_learning_kit_ardu_sensor_shield_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_qtechknow_ardu_sensor_learning_kit_ardu_sensor_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Bar Graph Breakout · 29d15f](../../../../parts/oomp_project_github_sparkfun_bar_graph_breakout_kit_spark_fun_bar_graph_breakout_current/README.md) | [B5](../../../../parts/oomp_project_github_sparkfun_bar_graph_breakout_kit_spark_fun_bar_graph_breakout_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_indicator_led_matrix/example/example_0001/README.md) · Adafruit Trellis 4x4 3mm HT16 K33 · B25
+- [example_0002](../../../../parts/functional_block_indicator_led_matrix/example/example_0002/README.md) · Spark Fun Bar Graph Breakout · B5
+- [example_0003](../../../../parts/functional_block_indicator_led_matrix/example/example_0003/README.md) · Spark Fun Bar Graph Breakout · B6
+- [example_0004](../../../../parts/functional_block_indicator_led_matrix/example/example_0004/README.md) · Spark Fun Bar Graph Breakout · B7
+- [example_0005](../../../../parts/functional_block_indicator_led_matrix/example/example_0005/README.md) · Ardu Sensor Shield · B1
+<!-- block-examples:end -->

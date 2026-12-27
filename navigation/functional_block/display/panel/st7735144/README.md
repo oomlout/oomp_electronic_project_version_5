@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # St7735144
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [display](../../README.md) / [panel](../README.md) / [st7735144](README.md)
 
-[functional_block_display_panel_st7735144](../../../../../parts/functional_block_display_panel_st7735144/README.md)
+[Part record](../../../../../parts/functional_block_display_panel_st7735144/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 4d8396](../../../../../parts/oomp_project_github_adafruit_adafruit_hallowing_m0_pcb_adafruit_hallowing_m0_express_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_hallowing_m0_pcb_adafruit_hallowing_m0_express_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_display_panel_st7735144/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Hallowing M0 Express · 4d8396](../../../../../parts/oomp_project_github_adafruit_adafruit_hallowing_m0_pcb_adafruit_hallowing_m0_express_current/README.md) | [B8](../../../../../parts/oomp_project_github_adafruit_adafruit_hallowing_m0_pcb_adafruit_hallowing_m0_express_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_display_panel_st7735144/example/example_0001/README.md) · Adafruit Hallowing M0 Express · B8
+<!-- block-examples:end -->

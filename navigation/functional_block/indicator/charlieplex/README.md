@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Charlieplex
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../README.md) / [indicator](../README.md) / [charlieplex](README.md)
 
-[functional_block_indicator_charlieplex](../../../../parts/functional_block_indicator_charlieplex/README.md)
+[Part record](../../../../parts/functional_block_indicator_charlieplex/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from c29c2f](../../../../parts/oomp_project_github_adafruit_adafruit_usb_power_gauge_pcb_adafruit_usb_power_gauge_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_usb_power_gauge_pcb_adafruit_usb_power_gauge_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/functional_block_indicator_charlieplex/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit USB Power Gauge · c29c2f](../../../../parts/oomp_project_github_adafruit_adafruit_usb_power_gauge_pcb_adafruit_usb_power_gauge_current/README.md) | [B2](../../../../parts/oomp_project_github_adafruit_adafruit_usb_power_gauge_pcb_adafruit_usb_power_gauge_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_indicator_charlieplex/example/example_0001/README.md) · Adafruit USB Power Gauge · B2
+<!-- block-examples:end -->

@@ -1,16 +1,25 @@
+<!-- block-examples:start -->
 # Status
 
-[Up one level](../README.md) · [Module record](../../../../parts/functional_block_indicator_status/README.md)
+[functional_block](../../README.md) / [indicator](../README.md) / [status](README.md)
 
-**Display** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[indicator](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/indicator)\_[status](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/indicator/status)
+[Part record](../../../../parts/functional_block_indicator_status/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-**Example** · [XBee Explorer USB · Indicators · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_indicator_status_xbee_sparkfun_xbee_explorer_spar_11812/index.html#ab2406/B6)
+## [Examples · 428](../../../../parts/functional_block_indicator_status/example/README.md)
 
-[<img src="../../../../parts/functional_block_indicator_status_xbee_sparkfun_xbee_explorer_spar_11812/oomp_normalized/presentation/layout_001_ab2406.webp" width="520" alt="XBee Explorer USB · Indicators · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_indicator_status_xbee_sparkfun_xbee_explorer_spar_11812/index.html#ab2406/B6)
+- [example_0001](../../../../parts/functional_block_indicator_status/example/example_0001/README.md) · Adafruit LIS3 MDL + LSM6 DSOX · B12
+- [example_0002](../../../../parts/functional_block_indicator_status/example/example_0002/README.md) · feather five · B24
+- [example_0003](../../../../parts/functional_block_indicator_status/example/example_0003/README.md) · Adafruit MCP3421 ADC · B5
+- [example_0004](../../../../parts/functional_block_indicator_status/example/example_0004/README.md) · Adafruit Eye Lights LED Glasses · B45
+- [example_0005](../../../../parts/functional_block_indicator_status/example/example_0005/README.md) · Adafruit Eye Lights LED Glasses · B100
+- [example_0006](../../../../parts/functional_block_indicator_status/example/example_0006/README.md) · Adafruit Eye Lights LED Glasses · B101
 
-## Explore
+## More specific functions
 
-| [Power](power/README.md) · Display · 6 | [Xbee](xbee/README.md) · Display · 2 |
-| :---: | :---: |
-| [<img width="245" src="../../../../parts/functional_block_indicator_status_power_adafruit_stemma_qt_adaf_1231/oomp_normalized/presentation/layout_001_6afc22.webp" alt="ADXL345 STEMMA QT">](power/README.md) | [<img width="245" src="../../../../parts/functional_block_indicator_status_xbee_sparkfun_xbee_explorer_spar_11812/oomp_normalized/presentation/layout_001_ab2406.webp" alt="XBee Explorer USB">](xbee/README.md) |
-
+- [Charge](charge/README.md)
+- [Low battery](low_battery/README.md)
+- [Output](output/README.md)
+- [Power](power/README.md)
+- [Power good](power_good/README.md)
+- [Xbee](xbee/README.md)
+<!-- block-examples:end -->

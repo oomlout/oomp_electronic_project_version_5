@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor environmental bme688
 
+[Parent function](../../../../../../../parts/functional_block_sensor_environmental_bme688/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_environmental_bme688/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# BME688LGA
+[example_0001 · Qwiic BME688](../../../../../../../parts/functional_block_sensor_environmental_bme688/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_environmental_bme688_sparkfun_spar_acbc76](../../../../../../../parts/functional_block_sensor_environmental_bme688_sparkfun_spar_acbc76/README.md)
-
-[![Example from acbc76](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_environmental_sensor_bme688_qwiic_bme688_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_environmental_sensor_bme688_qwiic_bme688_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic BME688 · acbc76](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_environmental_sensor_bme688_qwiic_bme688_current/README.md) | [B5](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_environmental_sensor_bme688_qwiic_bme688_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_environmental_bme688_sparkfun_spar_acbc76`
+<!-- block-examples:end -->

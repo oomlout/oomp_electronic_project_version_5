@@ -1,31 +1,9 @@
+<!-- block-examples:start -->
+# Programming boot
 
+[Parent function](../../../../../../parts/functional_block_programming_boot/README.md) · [All examples](../../../../../../parts/functional_block_programming_boot/example/README.md)
 
-<!-- square:start -->
-## Browse this branch
+[example_0009 · Adafruit CH552 QT Py](../../../../../../parts/functional_block_programming_boot/example/example_0009/README.md)
 
-[Browse by function](../../../../../../docs/functional_blocks/programming/README.md) · [functional_block](../../../../README.md) / [programming](../../../README.md) / [boot](../../README.md) / [adafruit](../README.md) / [adaf_5fe10d](README.md)
-
-[<img width="360" src="../../../../../../parts/oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/oomp_normalized/presentation/module_square.svg" alt="5fe10d modules">](../../../../../../parts/oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board)
-
-[Adafruit CH552 QT Py · 5fe10d](../../../../../../parts/oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board) · [Open B3 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5fe10d&block=B3)
-<!-- square:end -->
-
-
-
-<!-- catalogue-blocks:start -->
-# Boot
-
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_programming_boot_adafruit_adaf_5fe10d](../../../../../../parts/functional_block_programming_boot_adafruit_adaf_5fe10d/README.md)
-
-[![Example from 5fe10d](../../../../../../parts/oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit CH552 QT Py · 5fe10d](../../../../../../parts/oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md) | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_programming_boot_adafruit_adaf_5fe10d`
+<!-- block-examples:end -->

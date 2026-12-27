@@ -1,21 +1,9 @@
+<!-- block-examples:start -->
+# Programming auto reset
 
+[Parent function](../../../../../../parts/functional_block_programming_auto_reset/README.md) · [All examples](../../../../../../parts/functional_block_programming_auto_reset/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Serial control
+[example_0010 · Spark Fun GPS RTK Surveyor](../../../../../../parts/functional_block_programming_auto_reset/example/example_0010/README.md)
 
-**3 boards** · 3 examples · No ideal selected
-
-[functional_block_programming_auto_reset_sparkfun_spar_8f7450](../../../../../../parts/functional_block_programming_auto_reset_sparkfun_spar_8f7450/README.md)
-
-[![Example from 8f7450](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_surveyor_spark_fun_gps_rtk_surveyor_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_surveyor_spark_fun_gps_rtk_surveyor_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun GPS RTK Surveyor · 8f7450](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_surveyor_spark_fun_gps_rtk_surveyor_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_surveyor_spark_fun_gps_rtk_surveyor_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Spark Fun RTK Express · e8310f](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_express_spark_fun_rtk_express_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_express_spark_fun_rtk_express_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_002 | proposed |
-| [Spark Fun RTK Express Plus · fd6c1b](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_express_plus_spark_fun_rtk_express_plus_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_express_plus_spark_fun_rtk_express_plus_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_003 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_programming_auto_reset_sparkfun_spar_8f7450`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Programming auto reset
 
+[Parent function](../../../../../../parts/functional_block_programming_auto_reset/README.md) · [All examples](../../../../../../parts/functional_block_programming_auto_reset/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Serial control
+[example_0011 · esp32 thing](../../../../../../parts/functional_block_programming_auto_reset/example/example_0011/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_programming_auto_reset_sparkfun_spar_968dca](../../../../../../parts/functional_block_programming_auto_reset_sparkfun_spar_968dca/README.md)
-
-[![Example from 968dca](../../../../../../parts/oomp_project_github_sparkfun_esp32_thing_esp32_thing_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_esp32_thing_esp32_thing_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [esp32 thing · 968dca](../../../../../../parts/oomp_project_github_sparkfun_esp32_thing_esp32_thing_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_esp32_thing_esp32_thing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_programming_auto_reset_sparkfun_spar_968dca`
+<!-- block-examples:end -->

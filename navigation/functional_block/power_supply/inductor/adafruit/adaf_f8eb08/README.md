@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply inductor
 
+[Parent function](../../../../../../parts/functional_block_power_supply_inductor/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_inductor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Inductor
+[example_0026 · Adafruit Qualia Driver](../../../../../../parts/functional_block_power_supply_inductor/example/example_0026/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_inductor_adafruit_adaf_f8eb08](../../../../../../parts/functional_block_power_supply_inductor_adafruit_adaf_f8eb08/README.md)
-
-[![Example from f8eb08](../../../../../../parts/oomp_project_github_adafruit_adafruit_qualia_driver_pcb_adafruit_qualia_driver_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_qualia_driver_pcb_adafruit_qualia_driver_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Qualia Driver · f8eb08](../../../../../../parts/oomp_project_github_adafruit_adafruit_qualia_driver_pcb_adafruit_qualia_driver_current/README.md) | [B47](../../../../../../parts/oomp_project_github_adafruit_adafruit_qualia_driver_pcb_adafruit_qualia_driver_current/oomp_normalized/presentation/functional_blocks.html#B47) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_inductor_adafruit_adaf_f8eb08`
+<!-- block-examples:end -->

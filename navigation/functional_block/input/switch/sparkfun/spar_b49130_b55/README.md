@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Input switch
 
+[Parent function](../../../../../../parts/functional_block_input_switch/README.md) · [All examples](../../../../../../parts/functional_block_input_switch/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Switch
+[example_0647 · SparkFun OpenScale - IoT](../../../../../../parts/functional_block_input_switch/example/example_0647/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_input_switch_sparkfun_spar_b49130_b55](../../../../../../parts/functional_block_input_switch_sparkfun_spar_b49130_b55/README.md)
-
-[![Example from b49130](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_open_scale_io_t_spark_fun_open_scale_bt_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_open_scale_io_t_spark_fun_open_scale_bt_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun OpenScale - IoT · b49130](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_open_scale_io_t_spark_fun_open_scale_bt_current/README.md) | [B55](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_open_scale_io_t_spark_fun_open_scale_bt_current/oomp_normalized/presentation/functional_blocks.html#B55) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_input_switch_sparkfun_spar_b49130_b55`
+<!-- block-examples:end -->

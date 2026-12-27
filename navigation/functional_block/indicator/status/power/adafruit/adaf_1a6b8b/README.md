@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator status power
 
+[Parent function](../../../../../../../parts/functional_block_indicator_status_power/README.md) · [All examples](../../../../../../../parts/functional_block_indicator_status_power/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Power
+[example_0012 · Adafruit ST25 DV16](../../../../../../../parts/functional_block_indicator_status_power/example/example_0012/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_status_power_adafruit_adaf_1a6b8b](../../../../../../../parts/functional_block_indicator_status_power_adafruit_adaf_1a6b8b/README.md)
-
-[![Example from 1a6b8b](../../../../../../../parts/oomp_project_github_adafruit_adafruit_st25_dv16_pcb_adafruit_st25_dv16_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_st25_dv16_pcb_adafruit_st25_dv16_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit ST25 DV16 · 1a6b8b](../../../../../../../parts/oomp_project_github_adafruit_adafruit_st25_dv16_pcb_adafruit_st25_dv16_current/README.md) | [B5](../../../../../../../parts/oomp_project_github_adafruit_adafruit_st25_dv16_pcb_adafruit_st25_dv16_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_status_power_adafruit_adaf_1a6b8b`
+<!-- block-examples:end -->

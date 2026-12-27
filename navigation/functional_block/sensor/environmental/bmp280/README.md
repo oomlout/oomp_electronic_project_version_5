@@ -1,27 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Bmp280
 
-**5 boards** · 5 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [environmental](../README.md) / [bmp280](README.md)
 
-[functional_block_sensor_environmental_bmp280](../../../../../parts/functional_block_sensor_environmental_bmp280/README.md)
+[Part record](../../../../../parts/functional_block_sensor_environmental_bmp280/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 18cbbd](../../../../../parts/oomp_project_github_adafruit_adafruit_bmp280_breakout_pcb_adafruit_bmp280_stemma_qt_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_bmp280_breakout_pcb_adafruit_bmp280_stemma_qt_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 5](../../../../../parts/functional_block_sensor_environmental_bmp280/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit BMP280 STEMMA QT · 18cbbd](../../../../../parts/oomp_project_github_adafruit_adafruit_bmp280_breakout_pcb_adafruit_bmp280_stemma_qt_current/README.md) | [B3](../../../../../parts/oomp_project_github_adafruit_adafruit_bmp280_breakout_pcb_adafruit_bmp280_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit DPS310 · 95a7a2](../../../../../parts/oomp_project_github_adafruit_adafruit_dps310_pcb_adafruit_dps310_current/README.md) | [B6](../../../../../parts/oomp_project_github_adafruit_adafruit_dps310_pcb_adafruit_dps310_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | partial |
-| [Adafruit BNO055 and BMP280 BFF · f03a49](../../../../../parts/oomp_project_github_adafruit_adafruit_bno055_bmp280_bff_pcb_adafruit_bno055_and_bmp280_bff_current/README.md) | [B2](../../../../../parts/oomp_project_github_adafruit_adafruit_bno055_bmp280_bff_pcb_adafruit_bno055_and_bmp280_bff_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Adafruit Feather n RF52840 Sense · 09ee16](../../../../../parts/oomp_project_github_adafruit_adafruit_feather_n_rf52840_sense_pcb_adafruit_feather_n_rf52840_sense_current/README.md) | [B8](../../../../../parts/oomp_project_github_adafruit_adafruit_feather_n_rf52840_sense_pcb_adafruit_feather_n_rf52840_sense_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-| [Adafruit CLUE n RF52840 Express · 60de65](../../../../../parts/oomp_project_github_adafruit_adafruit_clue_pcb_adafruit_clue_n_rf52840_express_current/README.md) | [B7](../../../../../parts/oomp_project_github_adafruit_adafruit_clue_pcb_adafruit_clue_n_rf52840_express_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_environmental_bmp280/example/example_0001/README.md) · Adafruit Feather n RF52840 Sense · B8
+- [example_0002](../../../../../parts/functional_block_sensor_environmental_bmp280/example/example_0002/README.md) · Adafruit BMP280 STEMMA QT · B3
+- [example_0003](../../../../../parts/functional_block_sensor_environmental_bmp280/example/example_0003/README.md) · Adafruit CLUE n RF52840 Express · B7
+- [example_0004](../../../../../parts/functional_block_sensor_environmental_bmp280/example/example_0004/README.md) · Adafruit DPS310 · B6
+- [example_0005](../../../../../parts/functional_block_sensor_environmental_bmp280/example/example_0005/README.md) · Adafruit BNO055 and BMP280 BFF · B2
+<!-- block-examples:end -->

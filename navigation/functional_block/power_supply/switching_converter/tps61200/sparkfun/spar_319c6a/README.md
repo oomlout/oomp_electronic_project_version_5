@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply switching converter tps61200
 
+[Parent function](../../../../../../../parts/functional_block_power_supply_switching_converter_tps61200/README.md) · [All examples](../../../../../../../parts/functional_block_power_supply_switching_converter_tps61200/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Tps61200
+[example_0001 · Spark Fun Li Power Shield](../../../../../../../parts/functional_block_power_supply_switching_converter_tps61200/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_switching_converter_tps61200_sparkfun_spar_319c6a](../../../../../../../parts/functional_block_power_supply_switching_converter_tps61200_sparkfun_spar_319c6a/README.md)
-
-[![Example from 319c6a](../../../../../../../parts/oomp_project_github_sparkfun_li_power_shield_spark_fun_li_power_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_li_power_shield_spark_fun_li_power_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Li Power Shield · 319c6a](../../../../../../../parts/oomp_project_github_sparkfun_li_power_shield_spark_fun_li_power_shield_current/README.md) | [B39](../../../../../../../parts/oomp_project_github_sparkfun_li_power_shield_spark_fun_li_power_shield_current/oomp_normalized/presentation/functional_blocks.html#B39) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_switching_converter_tps61200_sparkfun_spar_319c6a`
+<!-- block-examples:end -->

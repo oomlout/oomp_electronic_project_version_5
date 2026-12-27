@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Lp298533
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [power_supply](../../README.md) / [linear_regulator](../README.md) / [lp298533](README.md)
 
-[functional_block_power_supply_linear_regulator_lp298533](../../../../../parts/functional_block_power_supply_linear_regulator_lp298533/README.md)
+[Part record](../../../../../parts/functional_block_power_supply_linear_regulator_lp298533/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from c3475d](../../../../../parts/oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_power_supply_linear_regulator_lp298533/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [adafruit flora mainboard · c3475d](../../../../../parts/oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_current/README.md) | [B10](../../../../../parts/oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_power_supply_linear_regulator_lp298533/example/example_0001/README.md) · adafruit flora mainboard · B10
+<!-- block-examples:end -->

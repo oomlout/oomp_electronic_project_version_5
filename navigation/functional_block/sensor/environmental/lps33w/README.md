@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Lps33w
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [environmental](../README.md) / [lps33w](README.md)
 
-[functional_block_sensor_environmental_lps33w](../../../../../parts/functional_block_sensor_environmental_lps33w/README.md)
+[Part record](../../../../../parts/functional_block_sensor_environmental_lps33w/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 8e6160](../../../../../parts/oomp_project_github_adafruit_adafruit_lps3_x_pcb_adafruit_lps3_x_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_lps3_x_pcb_adafruit_lps3_x_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_sensor_environmental_lps33w/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit LPS3 X · 8e6160](../../../../../parts/oomp_project_github_adafruit_adafruit_lps3_x_pcb_adafruit_lps3_x_current/README.md) | [B8](../../../../../parts/oomp_project_github_adafruit_adafruit_lps3_x_pcb_adafruit_lps3_x_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_environmental_lps33w/example/example_0001/README.md) · Adafruit LPS3 X · B8
+<!-- block-examples:end -->

@@ -1,24 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Sk6812
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [lighting](../../README.md) / [addressable_led](../README.md) / [sk6812](README.md)
 
-[functional_block_lighting_addressable_led_sk6812](../../../../../parts/functional_block_lighting_addressable_led_sk6812/README.md)
+[Part record](../../../../../parts/functional_block_lighting_addressable_led_sk6812/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from a452a8](../../../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_lighting_addressable_led_sk6812/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [dangerousprototypes](dangerousprototypes/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [buspirate5_hardware · a452a8](../../../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/README.md) | [B2](../../../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | partial |
-| [buspirate5_hardware · ac0d97](../../../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_current/README.md) | [B2](../../../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_lighting_addressable_led_sk6812/example/example_0001/README.md) · buspirate5_hardware · B2
+- [example_0002](../../../../../parts/functional_block_lighting_addressable_led_sk6812/example/example_0002/README.md) · buspirate5_hardware · B2
+<!-- block-examples:end -->

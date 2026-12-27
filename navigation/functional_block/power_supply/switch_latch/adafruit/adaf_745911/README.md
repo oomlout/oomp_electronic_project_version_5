@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply switch latch
 
+[Parent function](../../../../../../parts/functional_block_power_supply_switch_latch/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_switch_latch/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Button latch
+[example_0001 · Adafruit Power Switch](../../../../../../parts/functional_block_power_supply_switch_latch/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_switch_latch_adafruit_adaf_745911](../../../../../../parts/functional_block_power_supply_switch_latch_adafruit_adaf_745911/README.md)
-
-[![Example from 745911](../../../../../../parts/oomp_project_github_adafruit_adafruit_push_button_power_switch_pcb_adafruit_power_switch_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_push_button_power_switch_pcb_adafruit_power_switch_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Power Switch · 745911](../../../../../../parts/oomp_project_github_adafruit_adafruit_push_button_power_switch_pcb_adafruit_power_switch_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_push_button_power_switch_pcb_adafruit_power_switch_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_switch_latch_adafruit_adaf_745911`
+<!-- block-examples:end -->

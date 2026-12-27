@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # 74ahct245
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [level_translation](../../README.md) / [integrated](../README.md) / [74ahct245](README.md)
 
-[functional_block_level_translation_integrated_74ahct245](../../../../../parts/functional_block_level_translation_integrated_74ahct245/README.md)
+[Part record](../../../../../parts/functional_block_level_translation_integrated_74ahct245/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 040a10](../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_scorpio_pcb_adafruit_feather_rp2040_scorpio_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_scorpio_pcb_adafruit_feather_rp2040_scorpio_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_level_translation_integrated_74ahct245/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Feather RP2040 Scorpio · 040a10](../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_scorpio_pcb_adafruit_feather_rp2040_scorpio_current/README.md) | [B2](../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_scorpio_pcb_adafruit_feather_rp2040_scorpio_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_level_translation_integrated_74ahct245/example/example_0001/README.md) · Adafruit Feather RP2040 Scorpio · B2
+<!-- block-examples:end -->

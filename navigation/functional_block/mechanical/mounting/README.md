@@ -1,23 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Mounting
 
-**1 boards** · 4 examples · No ideal selected
+[functional_block](../../README.md) / [mechanical](../README.md) / [mounting](README.md)
 
-[functional_block_mechanical_mounting](../../../../parts/functional_block_mechanical_mounting/README.md)
+[Part record](../../../../parts/functional_block_mechanical_mounting/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 16958c](../../../../parts/oomp_project_github_adafruit_adafruit_macro_pad_rp2040_pcb_adafruit_macro_pad_2040_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_macro_pad_rp2040_pcb_adafruit_macro_pad_2040_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 4](../../../../parts/functional_block_mechanical_mounting/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Macro Pad 2040 · 16958c](../../../../parts/oomp_project_github_adafruit_adafruit_macro_pad_rp2040_pcb_adafruit_macro_pad_2040_current/README.md) | [B31](../../../../parts/oomp_project_github_adafruit_adafruit_macro_pad_rp2040_pcb_adafruit_macro_pad_2040_current/oomp_normalized/presentation/functional_blocks.html#B31) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_mechanical_mounting/example/example_0001/README.md) · Adafruit Macro Pad 2040 · B31
+- [example_0002](../../../../parts/functional_block_mechanical_mounting/example/example_0002/README.md) · Adafruit Macro Pad 2040 · B32
+- [example_0003](../../../../parts/functional_block_mechanical_mounting/example/example_0003/README.md) · Adafruit Macro Pad 2040 · B33
+- [example_0004](../../../../parts/functional_block_mechanical_mounting/example/example_0004/README.md) · Adafruit Macro Pad 2040 · B34
+<!-- block-examples:end -->

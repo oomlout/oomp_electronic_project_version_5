@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Protection efuse
 
+[Parent function](../../../../../../parts/functional_block_protection_efuse/README.md) · [All examples](../../../../../../parts/functional_block_protection_efuse/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Efuse
+[example_0002 · Adafruit Crickit for Circuit Playground](../../../../../../parts/functional_block_protection_efuse/example/example_0002/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_protection_efuse_adafruit_adaf_af2ccb](../../../../../../parts/functional_block_protection_efuse_adafruit_adaf_af2ccb/README.md)
-
-[![Example from af2ccb](../../../../../../parts/oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_for_circuit_playground_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_for_circuit_playground_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Crickit for Circuit Playground · af2ccb](../../../../../../parts/oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_for_circuit_playground_current/README.md) | [B65](../../../../../../parts/oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_for_circuit_playground_current/oomp_normalized/presentation/functional_blocks.html#B65) | layout_001 | proposed |
-| [Adafruit Crickit for microbit · c74f2b](../../../../../../parts/oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_for_microbit_current/README.md) | [B68](../../../../../../parts/oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_for_microbit_current/oomp_normalized/presentation/functional_blocks.html#B68) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_protection_efuse_adafruit_adaf_af2ccb`
+<!-- block-examples:end -->

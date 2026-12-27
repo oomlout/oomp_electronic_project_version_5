@@ -1,26 +1,15 @@
+<!-- block-examples:start -->
+# Bme680
 
+[functional_block](../../../README.md) / [sensor](../../README.md) / [environmental](../README.md) / [bme680](README.md)
 
-<!-- catalogue-blocks:start -->
-## Catalogue examples
+[Part record](../../../../../parts/functional_block_sensor_environmental_bme680/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-**3 boards** · 3 examples · No ideal selected
+## [Examples · 5](../../../../../parts/functional_block_sensor_environmental_bme680/example/README.md)
 
-[functional_block_sensor_environmental_bme680](../../../../../parts/functional_block_sensor_environmental_bme680/README.md)
-
-[![Example from 3b32ea](../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s2_tft_feather_pcb_adafruit_esp32_s2_tft_feather_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s2_tft_feather_pcb_adafruit_esp32_s2_tft_feather_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit ESP32 S2 TFT Feather · 3b32ea](../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s2_tft_feather_pcb_adafruit_esp32_s2_tft_feather_current/README.md) | [B12](../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s2_tft_feather_pcb_adafruit_esp32_s2_tft_feather_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | partial |
-| [Adafruit ESP32 S3 TFT Feather · 3e8138](../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s3_tft_feather_pcb_adafruit_esp32_s3_tft_feather_current/README.md) | [B12](../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s3_tft_feather_pcb_adafruit_esp32_s3_tft_feather_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | partial |
-| [Spark Fun Watershed Monitor · 02bc7c](../../../../../parts/oomp_project_github_sparkfun_spark_fun_watershed_monitor_spark_fun_watershed_monitor_current/README.md) | [B12](../../../../../parts/oomp_project_github_sparkfun_spark_fun_watershed_monitor_spark_fun_watershed_monitor_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_environmental_bme680/example/example_0001/README.md) · Adafruit ESP32 S2 TFT Feather · B12
+- [example_0002](../../../../../parts/functional_block_sensor_environmental_bme680/example/example_0002/README.md) · Adafruit ESP32 S3 TFT Feather · B12
+- [example_0003](../../../../../parts/functional_block_sensor_environmental_bme680/example/example_0003/README.md) · Adafruit BME680 · B3
+- [example_0004](../../../../../parts/functional_block_sensor_environmental_bme680/example/example_0004/README.md) · SparkFun BME680 · B2
+- [example_0005](../../../../../parts/functional_block_sensor_environmental_bme680/example/example_0005/README.md) · Spark Fun Watershed Monitor · B12
+<!-- block-examples:end -->

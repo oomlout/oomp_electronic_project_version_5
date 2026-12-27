@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tsc2046
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [input](../../README.md) / [touch](../README.md) / [tsc2046](README.md)
 
-[functional_block_input_touch_tsc2046](../../../../../parts/functional_block_input_touch_tsc2046/README.md)
+[Part record](../../../../../parts/functional_block_input_touch_tsc2046/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 4ca6db](../../../../../parts/oomp_project_github_adafruit_adafruit_tsc2046_pcb_adafruit_tsc2046_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_tsc2046_pcb_adafruit_tsc2046_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_input_touch_tsc2046/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TSC2046 Breakout · 4ca6db](../../../../../parts/oomp_project_github_adafruit_adafruit_tsc2046_pcb_adafruit_tsc2046_breakout_current/README.md) | [B6](../../../../../parts/oomp_project_github_adafruit_adafruit_tsc2046_pcb_adafruit_tsc2046_breakout_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_input_touch_tsc2046/example/example_0001/README.md) · Adafruit TSC2046 Breakout · B6
+<!-- block-examples:end -->

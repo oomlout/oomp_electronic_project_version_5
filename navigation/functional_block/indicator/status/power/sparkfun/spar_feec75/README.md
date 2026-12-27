@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator status power
 
+[Parent function](../../../../../../../parts/functional_block_indicator_status_power/README.md) · [All examples](../../../../../../../parts/functional_block_indicator_status_power/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Indicator
+[example_0372 · Spark Fun Thing Plus ESP32 WROOM C](../../../../../../../parts/functional_block_indicator_status_power/example/example_0372/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_status_power_sparkfun_spar_feec75](../../../../../../../parts/functional_block_indicator_status_power_sparkfun_spar_feec75/README.md)
-
-[![Example from feec75](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_wroom_c_spark_fun_thing_plus_esp32_wroom_c_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_wroom_c_spark_fun_thing_plus_esp32_wroom_c_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Thing Plus ESP32 WROOM C · feec75](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_wroom_c_spark_fun_thing_plus_esp32_wroom_c_current/README.md) | [B6](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_wroom_c_spark_fun_thing_plus_esp32_wroom_c_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_status_power_sparkfun_spar_feec75`
+<!-- block-examples:end -->

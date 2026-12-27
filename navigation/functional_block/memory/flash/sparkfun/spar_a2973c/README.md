@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Memory flash
 
+[Parent function](../../../../../../parts/functional_block_memory_flash/README.md) · [All examples](../../../../../../parts/functional_block_memory_flash/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Flash
+[example_0052 · Micro Mod Processor Board n RF52840](../../../../../../parts/functional_block_memory_flash/example/example_0052/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_memory_flash_sparkfun_spar_a2973c](../../../../../../parts/functional_block_memory_flash_sparkfun_spar_a2973c/README.md)
-
-[![Example from a2973c](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_processor_board_n_rf52840_micro_mod_processor_board_n_rf52840_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_processor_board_n_rf52840_micro_mod_processor_board_n_rf52840_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Micro Mod Processor Board n RF52840 · a2973c](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_processor_board_n_rf52840_micro_mod_processor_board_n_rf52840_current/README.md) | [B11](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_processor_board_n_rf52840_micro_mod_processor_board_n_rf52840_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_memory_flash_sparkfun_spar_a2973c`
+<!-- block-examples:end -->

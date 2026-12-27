@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply mosfet
 
+[Parent function](../../../../../../parts/functional_block_power_supply_mosfet/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_mosfet/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Mosfet
+[example_0006 · Adafruit DC+Stepper Wing](../../../../../../parts/functional_block_power_supply_mosfet/example/example_0006/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_mosfet_adafruit_adaf_d6f34a](../../../../../../parts/functional_block_power_supply_mosfet_adafruit_adaf_d6f34a/README.md)
-
-[![Example from d6f34a](../../../../../../parts/oomp_project_github_adafruit_adafruit_dc_stepper_motor_feather_wing_pcb_adafruit_dc_stepper_wing_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_dc_stepper_motor_feather_wing_pcb_adafruit_dc_stepper_wing_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit DC+Stepper Wing · d6f34a](../../../../../../parts/oomp_project_github_adafruit_adafruit_dc_stepper_motor_feather_wing_pcb_adafruit_dc_stepper_wing_current/README.md) | [B25](../../../../../../parts/oomp_project_github_adafruit_adafruit_dc_stepper_motor_feather_wing_pcb_adafruit_dc_stepper_wing_current/oomp_normalized/presentation/functional_blocks.html#B25) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_mosfet_adafruit_adaf_d6f34a`
+<!-- block-examples:end -->

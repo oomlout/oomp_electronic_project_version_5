@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply bypass
 
+[Parent function](../../../../../../parts/functional_block_power_supply_bypass/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_bypass/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bypass
+[example_1319 · F9 P Carrier Board](../../../../../../parts/functional_block_power_supply_bypass/example/example_1319/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_bypass_sparkfun_spar_c66d18_b48](../../../../../../parts/functional_block_power_supply_bypass_sparkfun_spar_c66d18_b48/README.md)
-
-[![Example from c66d18](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_gnss_f9_p_carrier_board_f9_p_carrier_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_gnss_f9_p_carrier_board_f9_p_carrier_board_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [F9 P Carrier Board · c66d18](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_gnss_f9_p_carrier_board_f9_p_carrier_board_current/README.md) | [B48](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_gnss_f9_p_carrier_board_f9_p_carrier_board_current/oomp_normalized/presentation/functional_blocks.html#B48) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_bypass_sparkfun_spar_c66d18_b48`
+<!-- block-examples:end -->

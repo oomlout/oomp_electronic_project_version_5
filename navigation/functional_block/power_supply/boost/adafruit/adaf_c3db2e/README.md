@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply boost
 
+[Parent function](../../../../../../parts/functional_block_power_supply_boost/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_boost/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Display boost
+[example_0002 · Ice Tube Clock](../../../../../../parts/functional_block_power_supply_boost/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_boost_adafruit_adaf_c3db2e](../../../../../../parts/functional_block_power_supply_boost_adafruit_adaf_c3db2e/README.md)
-
-[![Example from c3db2e](../../../../../../parts/oomp_project_github_adafruit_ice_tube_clock_ice_tube_clock_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_ice_tube_clock_ice_tube_clock_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Ice Tube Clock · c3db2e](../../../../../../parts/oomp_project_github_adafruit_ice_tube_clock_ice_tube_clock_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_ice_tube_clock_ice_tube_clock_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_boost_adafruit_adaf_c3db2e`
+<!-- block-examples:end -->

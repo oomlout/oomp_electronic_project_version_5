@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply linear regulator
 
+[Parent function](../../../../../../parts/functional_block_power_supply_linear_regulator/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_linear_regulator/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Adjustable rail
+[example_0118 · RN41 Rootooth](../../../../../../parts/functional_block_power_supply_linear_regulator/example/example_0118/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_linear_regulator_sparkfun_spar_e63b88](../../../../../../parts/functional_block_power_supply_linear_regulator_sparkfun_spar_e63b88/README.md)
-
-[![Example from e63b88](../../../../../../parts/oomp_project_github_sparkfun_roo_tooth_rn41_rootooth_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_roo_tooth_rn41_rootooth_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [RN41 Rootooth · e63b88](../../../../../../parts/oomp_project_github_sparkfun_roo_tooth_rn41_rootooth_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_roo_tooth_rn41_rootooth_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_linear_regulator_sparkfun_spar_e63b88`
+<!-- block-examples:end -->

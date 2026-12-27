@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Drive led data
 
+[Parent function](../../../../../../parts/functional_block_drive_led_data/README.md) · [All examples](../../../../../../parts/functional_block_drive_led_data/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Pixel drivers
+[example_0003 · Adafruit Neo PXL8 M4 Wing](../../../../../../parts/functional_block_drive_led_data/example/example_0003/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_drive_led_data_adafruit_adaf_c3a957](../../../../../../parts/functional_block_drive_led_data_adafruit_adaf_c3a957/README.md)
-
-[![Example from c3a957](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_m4_wing_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_m4_wing_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Neo PXL8 M4 Wing · c3a957](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_m4_wing_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_m4_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_drive_led_data_adafruit_adaf_c3a957`
+<!-- block-examples:end -->

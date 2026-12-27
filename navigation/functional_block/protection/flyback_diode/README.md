@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Flyback diode
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../README.md) / [protection](../README.md) / [flyback_diode](README.md)
 
-[functional_block_protection_flyback_diode](../../../../parts/functional_block_protection_flyback_diode/README.md)
+[Part record](../../../../parts/functional_block_protection_flyback_diode/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 805be8](../../../../parts/oomp_project_github_adafruit_adafruit_mosfet_driver_stemma_pcb_adafruit_mosfet_driver_stemma_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_mosfet_driver_stemma_pcb_adafruit_mosfet_driver_stemma_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/functional_block_protection_flyback_diode/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MOSFET Driver STEMMA Breakout · 805be8](../../../../parts/oomp_project_github_adafruit_adafruit_mosfet_driver_stemma_pcb_adafruit_mosfet_driver_stemma_breakout_current/README.md) | [B10](../../../../parts/oomp_project_github_adafruit_adafruit_mosfet_driver_stemma_pcb_adafruit_mosfet_driver_stemma_breakout_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_protection_flyback_diode/example/example_0001/README.md) · Adafruit MOSFET Driver STEMMA Breakout · B10
+<!-- block-examples:end -->

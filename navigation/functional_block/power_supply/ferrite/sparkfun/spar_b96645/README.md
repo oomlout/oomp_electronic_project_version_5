@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply ferrite
 
+[Parent function](../../../../../../parts/functional_block_power_supply_ferrite/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_ferrite/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Ferrite
+[example_0150 · SparkFun Thing Plus - RP2350 (Ding and Dent)](../../../../../../parts/functional_block_power_supply_ferrite/example/example_0150/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_ferrite_sparkfun_spar_b96645](../../../../../../parts/functional_block_power_supply_ferrite_sparkfun_spar_b96645/README.md)
-
-[![Example from b96645](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_rp2350_spark_fun_thing_plus_rp2350_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_rp2350_spark_fun_thing_plus_rp2350_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Thing Plus - RP2350 (Ding and Dent) · b96645](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_rp2350_spark_fun_thing_plus_rp2350_current/README.md) | [B49](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_rp2350_spark_fun_thing_plus_rp2350_current/oomp_normalized/presentation/functional_blocks.html#B49) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_ferrite_sparkfun_spar_b96645`
+<!-- block-examples:end -->

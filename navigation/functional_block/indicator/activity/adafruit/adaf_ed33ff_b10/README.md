@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Indicator activity
 
+[Parent function](../../../../../../parts/functional_block_indicator_activity/README.md) · [All examples](../../../../../../parts/functional_block_indicator_activity/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Indicator
+[example_0327 · Adafruit EZ SFX Mini](../../../../../../parts/functional_block_indicator_activity/example/example_0327/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_indicator_activity_adafruit_adaf_ed33ff_b10](../../../../../../parts/functional_block_indicator_activity_adafruit_adaf_ed33ff_b10/README.md)
-
-[![Example from ed33ff](../../../../../../parts/oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_mini_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_mini_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit EZ SFX Mini · ed33ff](../../../../../../parts/oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_mini_current/README.md) | [B10](../../../../../../parts/oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_mini_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [Adafruit EZ SFX with Headphone · a451b6](../../../../../../parts/oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_with_headphone_current/README.md) | [B11](../../../../../../parts/oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_with_headphone_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_activity_adafruit_adaf_ed33ff_b10`
+<!-- block-examples:end -->

@@ -1,25 +1,7 @@
+<!-- block-examples:start -->
+# Display seven segment
 
+[Parent function](../../../../../parts/functional_block_display_seven_segment/README.md) · [All examples](../../../../../parts/functional_block_display_seven_segment/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Sparkfun
-
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_display_seven_segment_sparkfun](../../../../../parts/functional_block_display_seven_segment_sparkfun/README.md)
-
-[![Example from e4f940](../../../../../parts/oomp_project_github_sparkfun_open_segment_open_segment_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_open_segment_open_segment_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Subcategories
-
-- [spar_9831a2](spar_9831a2/README.md)
-- [spar_e4f940](spar_e4f940/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Open Segment · e4f940](../../../../../parts/oomp_project_github_sparkfun_open_segment_open_segment_current/README.md) | [B2](../../../../../parts/oomp_project_github_sparkfun_open_segment_open_segment_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Danger Shield · 9831a2](../../../../../parts/oomp_project_github_sparkfun_danger_shield_danger_shield_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_danger_shield_danger_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_display_seven_segment_sparkfun`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply feedback divider selectable
 
+[Parent function](../../../../../../../../parts/functional_block_power_supply_feedback_divider_selectable/README.md) · [All examples](../../../../../../../../parts/functional_block_power_supply_feedback_divider_selectable/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Feedback
+[example_0004 · Boost](../../../../../../../../parts/functional_block_power_supply_feedback_divider_selectable/example/example_0004/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_feedback_divider_selectable_sparkfun_spar_a03977](../../../../../../../../parts/functional_block_power_supply_feedback_divider_selectable_sparkfun_spar_a03977/README.md)
-
-[![Example from a03977](../../../../../../../../parts/oomp_project_github_sparkfun_li_po_charger_booster_5_v_1_a_boost_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../../parts/oomp_project_github_sparkfun_li_po_charger_booster_5_v_1_a_boost_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Boost · a03977](../../../../../../../../parts/oomp_project_github_sparkfun_li_po_charger_booster_5_v_1_a_boost_current/README.md) | [B2](../../../../../../../../parts/oomp_project_github_sparkfun_li_po_charger_booster_5_v_1_a_boost_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_feedback_divider_selectable_sparkfun_spar_a03977`
+<!-- block-examples:end -->

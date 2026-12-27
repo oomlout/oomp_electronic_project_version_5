@@ -1,24 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Al8860
 
-**2 boards** · 4 examples · No ideal selected
+[functional_block](../../../../README.md) / [lighting](../../../README.md) / [led_driver](../../README.md) / [buck](../README.md) / [al8860](README.md)
 
-[functional_block_lighting_led_driver_buck_al8860](../../../../../../parts/functional_block_lighting_led_driver_buck_al8860/README.md)
+[Part record](../../../../../../parts/functional_block_lighting_led_driver_buck_al8860/README.md) · [Browse by function](../../../../../../docs/functional_blocks/README.md)
 
-[![Example from 8a377d](../../../../../../parts/oomp_project_github_sparkfun_femto_buck_femtobuck_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_femto_buck_femtobuck_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 4](../../../../../../parts/functional_block_lighting_led_driver_buck_al8860/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [femtobuck · 8a377d](../../../../../../parts/oomp_project_github_sparkfun_femto_buck_femtobuck_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_femto_buck_femtobuck_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [pico Buck · 60a77e](../../../../../../parts/oomp_project_github_sparkfun_pico_buck_pico_buck_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_pico_buck_pico_buck_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../../parts/functional_block_lighting_led_driver_buck_al8860/example/example_0001/README.md) · pico Buck · B1
+- [example_0002](../../../../../../parts/functional_block_lighting_led_driver_buck_al8860/example/example_0002/README.md) · pico Buck · B3
+- [example_0003](../../../../../../parts/functional_block_lighting_led_driver_buck_al8860/example/example_0003/README.md) · pico Buck · B5
+- [example_0004](../../../../../../parts/functional_block_lighting_led_driver_buck_al8860/example/example_0004/README.md) · femtobuck · B1
+<!-- block-examples:end -->

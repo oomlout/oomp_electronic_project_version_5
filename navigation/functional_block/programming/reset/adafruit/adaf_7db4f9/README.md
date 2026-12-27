@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Programming reset
 
+[Parent function](../../../../../../parts/functional_block_programming_reset/README.md) · [All examples](../../../../../../parts/functional_block_programming_reset/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Reset
+[example_0048 · Adafruit TRRS Trinkey](../../../../../../parts/functional_block_programming_reset/example/example_0048/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_programming_reset_adafruit_adaf_7db4f9](../../../../../../parts/functional_block_programming_reset_adafruit_adaf_7db4f9/README.md)
-
-[![Example from 7db4f9](../../../../../../parts/oomp_project_github_adafruit_adafruit_trrs_trinkey_pcb_adafruit_trrs_trinkey_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_trrs_trinkey_pcb_adafruit_trrs_trinkey_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TRRS Trinkey · 7db4f9](../../../../../../parts/oomp_project_github_adafruit_adafruit_trrs_trinkey_pcb_adafruit_trrs_trinkey_current/README.md) | [B7](../../../../../../parts/oomp_project_github_adafruit_adafruit_trrs_trinkey_pcb_adafruit_trrs_trinkey_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [Adafruit SHT4x Trinkey · 31c2ca](../../../../../../parts/oomp_project_github_adafruit_adafruit_sht4x_trinkey_pcb_adafruit_sht4x_trinkey_current/README.md) | [B7](../../../../../../parts/oomp_project_github_adafruit_adafruit_sht4x_trinkey_pcb_adafruit_sht4x_trinkey_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_programming_reset_adafruit_adaf_7db4f9`
+<!-- block-examples:end -->

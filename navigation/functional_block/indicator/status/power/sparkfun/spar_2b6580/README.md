@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator status power
 
+[Parent function](../../../../../../../parts/functional_block_indicator_status_power/README.md) · [All examples](../../../../../../../parts/functional_block_indicator_status_power/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Indicator
+[example_0187 · Spark Fun ZED F9 R u FL](../../../../../../../parts/functional_block_indicator_status_power/example/example_0187/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_status_power_sparkfun_spar_2b6580](../../../../../../../parts/functional_block_indicator_status_power_sparkfun_spar_2b6580/README.md)
-
-[![Example from 2b6580](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gps_dead_reckoning_zed_f9_r_spark_fun_zed_f9_r_u_fl_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gps_dead_reckoning_zed_f9_r_spark_fun_zed_f9_r_u_fl_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun ZED F9 R u FL · 2b6580](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gps_dead_reckoning_zed_f9_r_spark_fun_zed_f9_r_u_fl_current/README.md) | [B12](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gps_dead_reckoning_zed_f9_r_spark_fun_zed_f9_r_u_fl_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_status_power_sparkfun_spar_2b6580`
+<!-- block-examples:end -->

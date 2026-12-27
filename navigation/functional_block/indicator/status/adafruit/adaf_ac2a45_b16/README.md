@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator status
 
+[Parent function](../../../../../../parts/functional_block_indicator_status/README.md) · [All examples](../../../../../../parts/functional_block_indicator_status/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Status
+[example_0187 · Adafruit CAP1188](../../../../../../parts/functional_block_indicator_status/example/example_0187/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_status_adafruit_adaf_ac2a45_b16](../../../../../../parts/functional_block_indicator_status_adafruit_adaf_ac2a45_b16/README.md)
-
-[![Example from ac2a45](../../../../../../parts/oomp_project_github_adafruit_adafruit_cap1188_pcb_adafruit_cap1188_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_cap1188_pcb_adafruit_cap1188_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit CAP1188 · ac2a45](../../../../../../parts/oomp_project_github_adafruit_adafruit_cap1188_pcb_adafruit_cap1188_current/README.md) | [B16](../../../../../../parts/oomp_project_github_adafruit_adafruit_cap1188_pcb_adafruit_cap1188_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_status_adafruit_adaf_ac2a45_b16`
+<!-- block-examples:end -->

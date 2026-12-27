@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Bulk capacitor
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../README.md) / [power_supply](../README.md) / [bulk_capacitor](README.md)
 
-[functional_block_power_supply_bulk_capacitor](../../../../parts/functional_block_power_supply_bulk_capacitor/README.md)
+[Part record](../../../../parts/functional_block_power_supply_bulk_capacitor/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from f63960](../../../../parts/oomp_project_github_adafruit_adafruit_grand_central_pcb_adafruit_grand_central_m4_express_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_grand_central_pcb_adafruit_grand_central_m4_express_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/functional_block_power_supply_bulk_capacitor/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Grand Central M4 Express · f63960](../../../../parts/oomp_project_github_adafruit_adafruit_grand_central_pcb_adafruit_grand_central_m4_express_current/README.md) | [B32](../../../../parts/oomp_project_github_adafruit_adafruit_grand_central_pcb_adafruit_grand_central_m4_express_current/oomp_normalized/presentation/functional_blocks.html#B32) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_power_supply_bulk_capacitor/example/example_0001/README.md) · Adafruit Grand Central M4 Express · B32
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator status power
 
+[Parent function](../../../../../../../parts/functional_block_indicator_status_power/README.md) · [All examples](../../../../../../../parts/functional_block_indicator_status_power/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Indicator
+[example_0272 · micro SD Shield](../../../../../../../parts/functional_block_indicator_status_power/example/example_0272/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_status_power_sparkfun_spar_85d77b](../../../../../../../parts/functional_block_indicator_status_power_sparkfun_spar_85d77b/README.md)
-
-[![Example from 85d77b](../../../../../../../parts/oomp_project_github_sparkfun_micro_sd_shield_micro_sd_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_micro_sd_shield_micro_sd_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [micro SD Shield · 85d77b](../../../../../../../parts/oomp_project_github_sparkfun_micro_sd_shield_micro_sd_shield_current/README.md) | [B1](../../../../../../../parts/oomp_project_github_sparkfun_micro_sd_shield_micro_sd_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_status_power_sparkfun_spar_85d77b`
+<!-- block-examples:end -->

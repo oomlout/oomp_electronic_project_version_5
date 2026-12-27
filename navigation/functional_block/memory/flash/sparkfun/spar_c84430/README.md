@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Memory flash
 
+[Parent function](../../../../../../parts/functional_block_memory_flash/README.md) · [All examples](../../../../../../parts/functional_block_memory_flash/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Flash
+[example_0061 · Thing Plus MGM240 P](../../../../../../parts/functional_block_memory_flash/example/example_0061/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_memory_flash_sparkfun_spar_c84430](../../../../../../parts/functional_block_memory_flash_sparkfun_spar_c84430/README.md)
-
-[![Example from c84430](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_mgm240_p_thing_plus_mgm240_p_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_mgm240_p_thing_plus_mgm240_p_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Thing Plus MGM240 P · c84430](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_mgm240_p_thing_plus_mgm240_p_current/README.md) | [B53](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_mgm240_p_thing_plus_mgm240_p_current/oomp_normalized/presentation/functional_blocks.html#B53) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_memory_flash_sparkfun_spar_c84430`
+<!-- block-examples:end -->

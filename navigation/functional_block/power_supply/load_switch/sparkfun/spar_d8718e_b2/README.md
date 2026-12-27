@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply load switch
 
+[Parent function](../../../../../../parts/functional_block_power_supply_load_switch/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_load_switch/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# V2 switch
+[example_0025 · The Flying Jalapeno](../../../../../../parts/functional_block_power_supply_load_switch/example/example_0025/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_load_switch_sparkfun_spar_d8718e_b2](../../../../../../parts/functional_block_power_supply_load_switch_sparkfun_spar_d8718e_b2/README.md)
-
-[![Example from d8718e](../../../../../../parts/oomp_project_github_sparkfun_the_flying_jalapeno_the_flying_jalapeno_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_the_flying_jalapeno_the_flying_jalapeno_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [The Flying Jalapeno · d8718e](../../../../../../parts/oomp_project_github_sparkfun_the_flying_jalapeno_the_flying_jalapeno_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_the_flying_jalapeno_the_flying_jalapeno_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_load_switch_sparkfun_spar_d8718e_b2`
+<!-- block-examples:end -->

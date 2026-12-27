@@ -1,16 +1,16 @@
+<!-- block-examples:start -->
 # Bme280
 
-[Up one level](../README.md) · [Module record](../../../../../parts/functional_block_sensor_environmental_bme280/README.md)
+[functional_block](../../../README.md) / [sensor](../../README.md) / [environmental](../README.md) / [bme280](README.md)
 
-**Analog** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[sensor](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/sensor)\_[environmental](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/sensor/environmental)\_[bme280](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/sensor/environmental/bme280)
+[Part record](../../../../../parts/functional_block_sensor_environmental_bme280/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-**Example** · [SparkFun Qwiic BME280 · BME280 · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_sensor_environmental_bme280_sparkfun_qwiic_spar_15440/index.html#655b72/B2)
+## [Examples · 17](../../../../../parts/functional_block_sensor_environmental_bme280/example/README.md)
 
-[<img src="../../../../../parts/functional_block_sensor_environmental_bme280_sparkfun_qwiic_spar_15440/oomp_normalized/presentation/layout_001_655b72.webp" width="520" alt="SparkFun Qwiic BME280 · BME280 · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_sensor_environmental_bme280_sparkfun_qwiic_spar_15440/index.html#655b72/B2)
-
-## Explore
-
-| [Sparkfun](sparkfun/README.md) · Analog · 1 |
-| :---: |
-| [<img width="245" src="../../../../../parts/functional_block_sensor_environmental_bme280_sparkfun_qwiic_spar_15440/oomp_normalized/presentation/layout_001_655b72.webp" alt="SparkFun Qwiic BME280">](sparkfun/README.md) |
-
+- [example_0001](../../../../../parts/functional_block_sensor_environmental_bme280/example/example_0001/README.md) · Adafruit BME680 Original · B4
+- [example_0002](../../../../../parts/functional_block_sensor_environmental_bme280/example/example_0002/README.md) · Adafruit ESP32 S3rse TFT Feather · B11
+- [example_0003](../../../../../parts/functional_block_sensor_environmental_bme280/example/example_0003/README.md) · Adafruit ESP32 S2 TFT Feather · B11
+- [example_0004](../../../../../parts/functional_block_sensor_environmental_bme280/example/example_0004/README.md) · Adafruit ESP32 S3 TFT Feather · B11
+- [example_0005](../../../../../parts/functional_block_sensor_environmental_bme280/example/example_0005/README.md) · Adafruit ESP32 S3 8 MB No PSRAM · B9
+- [example_0006](../../../../../parts/functional_block_sensor_environmental_bme280/example/example_0006/README.md) · Adafruit Feather ESP32 S2rse TFT · B11
+<!-- block-examples:end -->

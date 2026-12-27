@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Drv8830
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [drive](../../README.md) / [motor](../README.md) / [drv8830](README.md)
 
-[functional_block_drive_motor_drv8830](../../../../../parts/functional_block_drive_motor_drv8830/README.md)
+[Part record](../../../../../parts/functional_block_drive_motor_drv8830/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from d5fb5a](../../../../../parts/oomp_project_github_sparkfun_mini_moto_spark_fun_mini_moto_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_mini_moto_spark_fun_mini_moto_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_drive_motor_drv8830/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Mini Moto · d5fb5a](../../../../../parts/oomp_project_github_sparkfun_mini_moto_spark_fun_mini_moto_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_mini_moto_spark_fun_mini_moto_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_drive_motor_drv8830/example/example_0001/README.md) · Spark Fun Mini Moto · B1
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Memory flash
 
+[Parent function](../../../../../../parts/functional_block_memory_flash/README.md) · [All examples](../../../../../../parts/functional_block_memory_flash/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Flash
+[example_0027 · Metro M4 Express Air Lift](../../../../../../parts/functional_block_memory_flash/example/example_0027/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_memory_flash_adafruit_adaf_c2218f](../../../../../../parts/functional_block_memory_flash_adafruit_adaf_c2218f/README.md)
-
-[![Example from c2218f](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_m4_express_air_lift_pcb_metro_m4_express_air_lift_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_m4_express_air_lift_pcb_metro_m4_express_air_lift_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Metro M4 Express Air Lift · c2218f](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_m4_express_air_lift_pcb_metro_m4_express_air_lift_current/README.md) | [B41](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_m4_express_air_lift_pcb_metro_m4_express_air_lift_current/oomp_normalized/presentation/functional_blocks.html#B41) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_memory_flash_adafruit_adaf_c2218f`
+<!-- block-examples:end -->

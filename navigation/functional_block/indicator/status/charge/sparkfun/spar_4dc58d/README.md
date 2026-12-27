@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator status charge
 
+[Parent function](../../../../../../../parts/functional_block_indicator_status_charge/README.md) · [All examples](../../../../../../../parts/functional_block_indicator_status_charge/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Charge status
+[example_0017 · Li Po Charger Booster5 V1 A](../../../../../../../parts/functional_block_indicator_status_charge/example/example_0017/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_status_charge_sparkfun_spar_4dc58d](../../../../../../../parts/functional_block_indicator_status_charge_sparkfun_spar_4dc58d/README.md)
-
-[![Example from 4dc58d](../../../../../../../parts/oomp_project_github_sparkfun_li_po_charger_booster_5_v_1_a_li_po_charger_booster5_v1_a_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_li_po_charger_booster_5_v_1_a_li_po_charger_booster5_v1_a_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Li Po Charger Booster5 V1 A · 4dc58d](../../../../../../../parts/oomp_project_github_sparkfun_li_po_charger_booster_5_v_1_a_li_po_charger_booster5_v1_a_current/README.md) | [B4](../../../../../../../parts/oomp_project_github_sparkfun_li_po_charger_booster_5_v_1_a_li_po_charger_booster5_v1_a_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_status_charge_sparkfun_spar_4dc58d`
+<!-- block-examples:end -->

@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tps563201
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [power_supply](../../README.md) / [switching_converter](../README.md) / [tps563201](README.md)
 
-[functional_block_power_supply_switching_converter_tps563201](../../../../../parts/functional_block_power_supply_switching_converter_tps563201/README.md)
+[Part record](../../../../../parts/functional_block_power_supply_switching_converter_tps563201/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 001761](../../../../../parts/oomp_project_github_adafruit_adafruit_metro_rp2350_pcb_adafruit_metro_rp2350_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_metro_rp2350_pcb_adafruit_metro_rp2350_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_power_supply_switching_converter_tps563201/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Metro RP2350 · 001761](../../../../../parts/oomp_project_github_adafruit_adafruit_metro_rp2350_pcb_adafruit_metro_rp2350_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_metro_rp2350_pcb_adafruit_metro_rp2350_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_power_supply_switching_converter_tps563201/example/example_0001/README.md) · Adafruit Metro RP2350 · B1
+<!-- block-examples:end -->

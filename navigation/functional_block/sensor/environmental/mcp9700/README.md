@@ -1,24 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Mcp9700
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [environmental](../README.md) / [mcp9700](README.md)
 
-[functional_block_sensor_environmental_mcp9700](../../../../../parts/functional_block_sensor_environmental_mcp9700/README.md)
+[Part record](../../../../../parts/functional_block_sensor_environmental_mcp9700/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 10c6e0](../../../../../parts/oomp_project_github_sparkfun_lily_pad_temperature_sensor_lily_pad_temperature_sensor_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_lily_pad_temperature_sensor_lily_pad_temperature_sensor_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_sensor_environmental_mcp9700/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Lily Pad Temperature Sensor · 10c6e0](../../../../../parts/oomp_project_github_sparkfun_lily_pad_temperature_sensor_lily_pad_temperature_sensor_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_lily_pad_temperature_sensor_lily_pad_temperature_sensor_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [gator Bytes Sensor board · a26beb](../../../../../parts/oomp_project_github_sparkfun_gator_starter_gator_bytes_sensor_board_current/README.md) | [B3](../../../../../parts/oomp_project_github_sparkfun_gator_starter_gator_bytes_sensor_board_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_environmental_mcp9700/example/example_0001/README.md) · Lily Pad Temperature Sensor · B1
+- [example_0002](../../../../../parts/functional_block_sensor_environmental_mcp9700/example/example_0002/README.md) · gator Bytes Sensor board · B3
+<!-- block-examples:end -->

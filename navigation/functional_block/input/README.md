@@ -1,22 +1,30 @@
+<!-- block-examples:start -->
 # Input
 
-<!-- square:start -->
-[Browse by function](../../../docs/functional_blocks/input/README.md) · [functional_block](../README.md) / [input](README.md)
+[functional_block](../README.md) / [input](README.md)
 
-[<img width="360" src="../../../parts/oomp_project_github_sparkfun_spark_fun_capacitive_soil_moisture_sensor_cy8_cmbr3102_capacitive_soil_moisture_cy8cmbr3102_current/oomp_normalized/presentation/module_square.svg" alt="4dc7a7 modules">](../../../parts/oomp_project_github_sparkfun_spark_fun_capacitive_soil_moisture_sensor_cy8_cmbr3102_capacitive_soil_moisture_cy8cmbr3102_current/README.md#inside-the-board)
+[Part record](../../../parts/functional_block_input/README.md) · [Browse by function](../../../docs/functional_blocks/README.md)
 
-[Capacitive Soil Moisture Sensor CY8CMBR3102 · 4dc7a7](../../../parts/oomp_project_github_sparkfun_spark_fun_capacitive_soil_moisture_sensor_cy8_cmbr3102_capacitive_soil_moisture_cy8cmbr3102_current/README.md#inside-the-board) · [Open B13 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4dc7a7&block=B13)
-<!-- square:end -->
+## More specific functions
 
-
-
-[Up one level](../README.md) · [Module record](../../../parts/functional_block_input/README.md)
-
-**Physical** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[input](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/input)
-
-### Awaiting examples
-
-[Switch](switch/README.md) · [Touch](touch/README.md)
-
-Awaiting an assigned design.
-
+- [Contact array](contact_array/README.md)
+- [Encoder](encoder/README.md)
+- [Illuminated encoder](illuminated_encoder/README.md)
+- [Illuminated switch](illuminated_switch/README.md)
+- [Infrared](infrared/README.md)
+- [Joystick](joystick/README.md)
+- [Key matrix](key_matrix/README.md)
+- [Keypad](keypad/README.md)
+- [Keypad controller](keypad_controller/README.md)
+- [Optical](optical/README.md)
+- [Potentiometer](potentiometer/README.md)
+- [Pulse](pulse/README.md)
+- [Resistance](resistance/README.md)
+- [Rotary encoder](rotary_encoder/README.md)
+- [Rotary switch](rotary_switch/README.md)
+- [Slider potentiometer](slider_potentiometer/README.md)
+- [Switch](switch/README.md)
+- [Switch matrix](switch_matrix/README.md)
+- [Touch](touch/README.md)
+- [Trimmer](trimmer/README.md)
+<!-- block-examples:end -->

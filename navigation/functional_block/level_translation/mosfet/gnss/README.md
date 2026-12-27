@@ -1,23 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Gnss
 
-**1 boards** · 4 examples · No ideal selected
+[functional_block](../../../README.md) / [level_translation](../../README.md) / [mosfet](../README.md) / [gnss](README.md)
 
-[functional_block_level_translation_mosfet_gnss](../../../../../parts/functional_block_level_translation_mosfet_gnss/README.md)
+[Part record](../../../../../parts/functional_block_level_translation_mosfet_gnss/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 55b93e](../../../../../parts/oomp_project_github_sparkfun_gps_evaluation_board_gp_2106_spark_fun_gps_evaluation_board_gp_2106_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_gps_evaluation_board_gp_2106_spark_fun_gps_evaluation_board_gp_2106_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 4](../../../../../parts/functional_block_level_translation_mosfet_gnss/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun GPS Evaluation Board GP 2106 · 55b93e](../../../../../parts/oomp_project_github_sparkfun_gps_evaluation_board_gp_2106_spark_fun_gps_evaluation_board_gp_2106_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_gps_evaluation_board_gp_2106_spark_fun_gps_evaluation_board_gp_2106_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_level_translation_mosfet_gnss/example/example_0001/README.md) · Spark Fun GPS Evaluation Board GP 2106 · B1
+- [example_0002](../../../../../parts/functional_block_level_translation_mosfet_gnss/example/example_0002/README.md) · Spark Fun GPS Evaluation Board GP 2106 · B2
+- [example_0003](../../../../../parts/functional_block_level_translation_mosfet_gnss/example/example_0003/README.md) · Spark Fun GPS Evaluation Board GP 2106 · B3
+- [example_0004](../../../../../parts/functional_block_level_translation_mosfet_gnss/example/example_0004/README.md) · Spark Fun GPS Evaluation Board GP 2106 · B4
+<!-- block-examples:end -->

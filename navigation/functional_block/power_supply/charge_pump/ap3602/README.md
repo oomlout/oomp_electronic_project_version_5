@@ -1,24 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ap3602
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [power_supply](../../README.md) / [charge_pump](../README.md) / [ap3602](README.md)
 
-[functional_block_power_supply_charge_pump_ap3602](../../../../../parts/functional_block_power_supply_charge_pump_ap3602/README.md)
+[Part record](../../../../../parts/functional_block_power_supply_charge_pump_ap3602/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 03d93b](../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_friend_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_friend_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_power_supply_charge_pump_ap3602/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Neo PXL8 Friend · 03d93b](../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_friend_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_friend_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Pixel Shifter · f8ff1a](../../../../../parts/oomp_project_github_adafruit_adafruit_pixel_shifter_pcb_adafruit_pixel_shifter_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_pixel_shifter_pcb_adafruit_pixel_shifter_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_power_supply_charge_pump_ap3602/example/example_0001/README.md) · Adafruit Neo PXL8 Friend · B1
+- [example_0002](../../../../../parts/functional_block_power_supply_charge_pump_ap3602/example/example_0002/README.md) · Adafruit Pixel Shifter · B1
+<!-- block-examples:end -->

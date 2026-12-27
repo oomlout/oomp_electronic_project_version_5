@@ -1,26 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Mcp1700
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../../../README.md) / [power_supply](../../README.md) / [linear_regulator](../README.md) / [mcp1700](README.md)
 
-[functional_block_power_supply_linear_regulator_mcp1700](../../../../../parts/functional_block_power_supply_linear_regulator_mcp1700/README.md)
+[Part record](../../../../../parts/functional_block_power_supply_linear_regulator_mcp1700/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from a8a860](../../../../../parts/oomp_project_github_adafruit_adafruit_menta_pcb_menta_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_menta_pcb_menta_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../../parts/functional_block_power_supply_linear_regulator_mcp1700/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-- [electrolama](electrolama/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Menta · a8a860](../../../../../parts/oomp_project_github_adafruit_adafruit_menta_pcb_menta_current/README.md) | [B6](../../../../../parts/oomp_project_github_adafruit_adafruit_menta_pcb_menta_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | partial |
-| [Datalogger Shield · 92bf95](../../../../../parts/oomp_project_github_adafruit_data_logger_shield_datalogger_shield_current/README.md) | [B5](../../../../../parts/oomp_project_github_adafruit_data_logger_shield_datalogger_shield_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | partial |
-| [Tiny Reflow Controller · 72705e](../../../../../parts/oomp_project_github_electrolama_tiny_reflow_controller_tiny_reflow_controller_current/README.md) | [B6](../../../../../parts/oomp_project_github_electrolama_tiny_reflow_controller_tiny_reflow_controller_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_power_supply_linear_regulator_mcp1700/example/example_0001/README.md) · Datalogger Shield · B5
+- [example_0002](../../../../../parts/functional_block_power_supply_linear_regulator_mcp1700/example/example_0002/README.md) · Menta · B6
+- [example_0003](../../../../../parts/functional_block_power_supply_linear_regulator_mcp1700/example/example_0003/README.md) · Tiny Reflow Controller · B6
+<!-- block-examples:end -->

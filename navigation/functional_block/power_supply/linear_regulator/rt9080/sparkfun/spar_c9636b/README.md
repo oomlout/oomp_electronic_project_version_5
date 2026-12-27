@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply linear regulator rt9080
 
+[Parent function](../../../../../../../parts/functional_block_power_supply_linear_regulator_rt9080/README.md) · [All examples](../../../../../../../parts/functional_block_power_supply_linear_regulator_rt9080/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# RT9080-3.3
+[example_0030 · GNSS DAN-F10N](../../../../../../../parts/functional_block_power_supply_linear_regulator_rt9080/example/example_0030/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_linear_regulator_rt9080_sparkfun_spar_c9636b](../../../../../../../parts/functional_block_power_supply_linear_regulator_rt9080_sparkfun_spar_c9636b/README.md)
-
-[![Example from c9636b](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_dan_f10_n_gnss_dan_f10n_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_dan_f10_n_gnss_dan_f10n_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [GNSS DAN-F10N · c9636b](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_dan_f10_n_gnss_dan_f10n_current/README.md) | [B5](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_dan_f10_n_gnss_dan_f10n_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_linear_regulator_rt9080_sparkfun_spar_c9636b`
+<!-- block-examples:end -->

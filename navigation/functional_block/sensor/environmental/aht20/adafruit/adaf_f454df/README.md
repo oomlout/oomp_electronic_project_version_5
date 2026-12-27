@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor environmental aht20
 
+[Parent function](../../../../../../../parts/functional_block_sensor_environmental_aht20/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_environmental_aht20/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# AHT20-F
+[example_0003 · Adafruit Feather ESP32 C6](../../../../../../../parts/functional_block_sensor_environmental_aht20/example/example_0003/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_environmental_aht20_adafruit_adaf_f454df](../../../../../../../parts/functional_block_sensor_environmental_aht20_adafruit_adaf_f454df/README.md)
-
-[![Example from f454df](../../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_c6_feather_pcb_adafruit_feather_esp32_c6_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_c6_feather_pcb_adafruit_feather_esp32_c6_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Feather ESP32 C6 · f454df](../../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_c6_feather_pcb_adafruit_feather_esp32_c6_current/README.md) | [B9](../../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_c6_feather_pcb_adafruit_feather_esp32_c6_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_environmental_aht20_adafruit_adaf_f454df`
+<!-- block-examples:end -->

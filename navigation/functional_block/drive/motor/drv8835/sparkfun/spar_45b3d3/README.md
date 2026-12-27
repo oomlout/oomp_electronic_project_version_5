@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Drive motor drv8835
 
+[Parent function](../../../../../../../parts/functional_block_drive_motor_drv8835/README.md) · [All examples](../../../../../../../parts/functional_block_drive_motor_drv8835/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# DRV8835
+[example_0001 · Spark Fun Micro Bit Moto Bit](../../../../../../../parts/functional_block_drive_motor_drv8835/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_drive_motor_drv8835_sparkfun_spar_45b3d3](../../../../../../../parts/functional_block_drive_motor_drv8835_sparkfun_spar_45b3d3/README.md)
-
-[![Example from 45b3d3](../../../../../../../parts/oomp_project_github_sparkfun_micro_bit_moto_bit_spark_fun_micro_bit_moto_bit_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_micro_bit_moto_bit_spark_fun_micro_bit_moto_bit_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Micro Bit Moto Bit · 45b3d3](../../../../../../../parts/oomp_project_github_sparkfun_micro_bit_moto_bit_spark_fun_micro_bit_moto_bit_current/README.md) | [B4](../../../../../../../parts/oomp_project_github_sparkfun_micro_bit_moto_bit_spark_fun_micro_bit_moto_bit_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_drive_motor_drv8835_sparkfun_spar_45b3d3`
+<!-- block-examples:end -->

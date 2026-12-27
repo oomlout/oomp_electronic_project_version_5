@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Atecc608
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [security](../../README.md) / [secure_element](../README.md) / [atecc608](README.md)
 
-[functional_block_security_secure_element_atecc608](../../../../../parts/functional_block_security_secure_element_atecc608/README.md)
+[Part record](../../../../../parts/functional_block_security_secure_element_atecc608/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 446bc1](../../../../../parts/oomp_project_github_adafruit_adafruit_atecc608_pcb_adafruit_atecc608_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_atecc608_pcb_adafruit_atecc608_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_security_secure_element_atecc608/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit ATECC608 · 446bc1](../../../../../parts/oomp_project_github_adafruit_adafruit_atecc608_pcb_adafruit_atecc608_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_atecc608_pcb_adafruit_atecc608_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_security_secure_element_atecc608/example/example_0001/README.md) · Adafruit ATECC608 · B1
+<!-- block-examples:end -->

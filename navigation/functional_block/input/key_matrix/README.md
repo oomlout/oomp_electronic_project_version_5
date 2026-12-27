@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Key matrix
 
-**1 boards** · 32 examples · No ideal selected
+[functional_block](../../README.md) / [input](../README.md) / [key_matrix](README.md)
 
-[functional_block_input_key_matrix](../../../../parts/functional_block_input_key_matrix/README.md)
+[Part record](../../../../parts/functional_block_input_key_matrix/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 726526](../../../../parts/oomp_project_github_adafruit_adafruit_neo_trellis_m4_pcb_and_enclosure_adafruit_neo_trellis_m4_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_neo_trellis_m4_pcb_and_enclosure_adafruit_neo_trellis_m4_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 32](../../../../parts/functional_block_input_key_matrix/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Neo Trellis M4 · 726526](../../../../parts/oomp_project_github_adafruit_adafruit_neo_trellis_m4_pcb_and_enclosure_adafruit_neo_trellis_m4_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_neo_trellis_m4_pcb_and_enclosure_adafruit_neo_trellis_m4_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_input_key_matrix/example/example_0001/README.md) · Adafruit Neo Trellis M4 · B1
+- [example_0002](../../../../parts/functional_block_input_key_matrix/example/example_0002/README.md) · Adafruit Neo Trellis M4 · B10
+- [example_0003](../../../../parts/functional_block_input_key_matrix/example/example_0003/README.md) · Adafruit Neo Trellis M4 · B11
+- [example_0004](../../../../parts/functional_block_input_key_matrix/example/example_0004/README.md) · Adafruit Neo Trellis M4 · B12
+- [example_0005](../../../../parts/functional_block_input_key_matrix/example/example_0005/README.md) · Adafruit Neo Trellis M4 · B13
+- [example_0006](../../../../parts/functional_block_input_key_matrix/example/example_0006/README.md) · Adafruit Neo Trellis M4 · B14
+<!-- block-examples:end -->

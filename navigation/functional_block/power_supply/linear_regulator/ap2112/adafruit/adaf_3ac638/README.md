@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply linear regulator ap2112
 
+[Parent function](../../../../../../../parts/functional_block_power_supply_linear_regulator_ap2112/README.md) · [All examples](../../../../../../../parts/functional_block_power_supply_linear_regulator_ap2112/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# AP2112-3.3K
+[example_0009 · Adafruit I2 S Audio UDA1334 Bonnet](../../../../../../../parts/functional_block_power_supply_linear_regulator_ap2112/example/example_0009/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_linear_regulator_ap2112_adafruit_adaf_3ac638](../../../../../../../parts/functional_block_power_supply_linear_regulator_ap2112_adafruit_adaf_3ac638/README.md)
-
-[![Example from 3ac638](../../../../../../../parts/oomp_project_github_adafruit_adafruit_i2_s_audio_bonnet_for_raspberry_pi_pcb_adafruit_i2_s_audio_uda1334_bonnet_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_i2_s_audio_bonnet_for_raspberry_pi_pcb_adafruit_i2_s_audio_uda1334_bonnet_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit I2 S Audio UDA1334 Bonnet · 3ac638](../../../../../../../parts/oomp_project_github_adafruit_adafruit_i2_s_audio_bonnet_for_raspberry_pi_pcb_adafruit_i2_s_audio_uda1334_bonnet_current/README.md) | [B5](../../../../../../../parts/oomp_project_github_adafruit_adafruit_i2_s_audio_bonnet_for_raspberry_pi_pcb_adafruit_i2_s_audio_uda1334_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_linear_regulator_ap2112_adafruit_adaf_3ac638`
+<!-- block-examples:end -->

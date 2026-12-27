@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply bypass
 
+[Parent function](../../../../../../parts/functional_block_power_supply_bypass/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_bypass/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bypass
+[example_0708 · Adafruit Newxie Nine Controller Board - No Displays Included](../../../../../../parts/functional_block_power_supply_bypass/example/example_0708/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_bypass_adafruit_adaf_cef1e7_b48](../../../../../../parts/functional_block_power_supply_bypass_adafruit_adaf_cef1e7_b48/README.md)
-
-[![Example from cef1e7](../../../../../../parts/oomp_project_github_adafruit_adafruit_newxie_nine_controller_board_pcb_adafruit_newxie_nine_controller_board_rev_a_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_newxie_nine_controller_board_pcb_adafruit_newxie_nine_controller_board_rev_a_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Newxie Nine Controller Board - No Displays Included · cef1e7](../../../../../../parts/oomp_project_github_adafruit_adafruit_newxie_nine_controller_board_pcb_adafruit_newxie_nine_controller_board_rev_a_current/README.md) | [B48](../../../../../../parts/oomp_project_github_adafruit_adafruit_newxie_nine_controller_board_pcb_adafruit_newxie_nine_controller_board_rev_a_current/oomp_normalized/presentation/functional_blocks.html#B48) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_bypass_adafruit_adaf_cef1e7_b48`
+<!-- block-examples:end -->

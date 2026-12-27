@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # At42qt1070
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [input](../../README.md) / [touch](../README.md) / [at42qt1070](README.md)
 
-[functional_block_input_touch_at42qt1070](../../../../../parts/functional_block_input_touch_at42qt1070/README.md)
+[Part record](../../../../../parts/functional_block_input_touch_at42qt1070/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 05aa0a](../../../../../parts/oomp_project_github_adafruit_adafruit_standalone_capacitive_sensor_pcb_adafruit_at42_qt1070_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_standalone_capacitive_sensor_pcb_adafruit_at42_qt1070_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_input_touch_at42qt1070/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit AT42 QT1070 Breakout · 05aa0a](../../../../../parts/oomp_project_github_adafruit_adafruit_standalone_capacitive_sensor_pcb_adafruit_at42_qt1070_breakout_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_standalone_capacitive_sensor_pcb_adafruit_at42_qt1070_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_input_touch_at42qt1070/example/example_0001/README.md) · Adafruit AT42 QT1070 Breakout · B1
+<!-- block-examples:end -->

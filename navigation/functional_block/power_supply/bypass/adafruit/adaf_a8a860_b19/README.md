@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply bypass
 
+[Parent function](../../../../../../parts/functional_block_power_supply_bypass/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_bypass/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bypass
+[example_0609 · Menta](../../../../../../parts/functional_block_power_supply_bypass/example/example_0609/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_bypass_adafruit_adaf_a8a860_b19](../../../../../../parts/functional_block_power_supply_bypass_adafruit_adaf_a8a860_b19/README.md)
-
-[![Example from a8a860](../../../../../../parts/oomp_project_github_adafruit_adafruit_menta_pcb_menta_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_menta_pcb_menta_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Menta · a8a860](../../../../../../parts/oomp_project_github_adafruit_adafruit_menta_pcb_menta_current/README.md) | [B19](../../../../../../parts/oomp_project_github_adafruit_adafruit_menta_pcb_menta_current/oomp_normalized/presentation/functional_blocks.html#B19) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_bypass_adafruit_adaf_a8a860_b19`
+<!-- block-examples:end -->

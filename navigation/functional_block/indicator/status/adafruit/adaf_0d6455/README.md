@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator status
 
+[Parent function](../../../../../../parts/functional_block_indicator_status/README.md) · [All examples](../../../../../../parts/functional_block_indicator_status/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Status
+[example_0105 · picodvi](../../../../../../parts/functional_block_indicator_status/example/example_0105/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_status_adafruit_adaf_0d6455](../../../../../../parts/functional_block_indicator_status_adafruit_adaf_0d6455/README.md)
-
-[![Example from 0d6455](../../../../../../parts/oomp_project_github_adafruit_pico_dvi_picodvi_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_pico_dvi_picodvi_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [picodvi · 0d6455](../../../../../../parts/oomp_project_github_adafruit_pico_dvi_picodvi_current/README.md) | [B8](../../../../../../parts/oomp_project_github_adafruit_pico_dvi_picodvi_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_status_adafruit_adaf_0d6455`
+<!-- block-examples:end -->

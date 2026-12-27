@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Programming debug port
 
+[Parent function](../../../../../../parts/functional_block_programming_debug_port/README.md) · [All examples](../../../../../../parts/functional_block_programming_debug_port/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Debug port
+[example_0035 · Lily Pad MP3a](../../../../../../parts/functional_block_programming_debug_port/example/example_0035/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_programming_debug_port_sparkfun_spar_7b2a26](../../../../../../parts/functional_block_programming_debug_port_sparkfun_spar_7b2a26/README.md)
-
-[![Example from 7b2a26](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Lily Pad MP3a · 7b2a26](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/README.md) | [B61](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/oomp_normalized/presentation/functional_blocks.html#B61) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_programming_debug_port_sparkfun_spar_7b2a26`
+<!-- block-examples:end -->

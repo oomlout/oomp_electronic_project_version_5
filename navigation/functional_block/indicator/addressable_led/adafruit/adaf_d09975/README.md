@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator addressable led
 
+[Parent function](../../../../../../parts/functional_block_indicator_addressable_led/README.md) · [All examples](../../../../../../parts/functional_block_indicator_addressable_led/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Pixel chain
+[example_0078 · Adafruit Neo Pixel Ring 24](../../../../../../parts/functional_block_indicator_addressable_led/example/example_0078/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_addressable_led_adafruit_adaf_d09975](../../../../../../parts/functional_block_indicator_addressable_led_adafruit_adaf_d09975/README.md)
-
-[![Example from d09975](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pixel_ring_adafruit_neo_pixel_ring_24_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pixel_ring_adafruit_neo_pixel_ring_24_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Neo Pixel Ring 24 · d09975](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pixel_ring_adafruit_neo_pixel_ring_24_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pixel_ring_adafruit_neo_pixel_ring_24_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_addressable_led_adafruit_adaf_d09975`
+<!-- block-examples:end -->

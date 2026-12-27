@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator status
 
+[Parent function](../../../../../../parts/functional_block_indicator_status/README.md) · [All examples](../../../../../../parts/functional_block_indicator_status/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Status
+[example_0375 · Bus Piratea](../../../../../../parts/functional_block_indicator_status/example/example_0375/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_status_sparkfun_spar_347e59_b31](../../../../../../parts/functional_block_indicator_status_sparkfun_spar_347e59_b31/README.md)
-
-[![Example from 347e59](../../../../../../parts/oomp_project_github_sparkfun_bus_pirate_bus_piratea_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_bus_pirate_bus_piratea_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Bus Piratea · 347e59](../../../../../../parts/oomp_project_github_sparkfun_bus_pirate_bus_piratea_current/README.md) | [B31](../../../../../../parts/oomp_project_github_sparkfun_bus_pirate_bus_piratea_current/oomp_normalized/presentation/functional_blocks.html#B31) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_status_sparkfun_spar_347e59_b31`
+<!-- block-examples:end -->

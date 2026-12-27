@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply linear regulator mic522533
 
+[Parent function](../../../../../../../parts/functional_block_power_supply_linear_regulator_mic522533/README.md) · [All examples](../../../../../../../parts/functional_block_power_supply_linear_regulator_mic522533/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# mic5225-3.3
+[example_0006 · Adafruit Crickit Feather Wing](../../../../../../../parts/functional_block_power_supply_linear_regulator_mic522533/example/example_0006/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_linear_regulator_mic522533_adafruit_adaf_398290](../../../../../../../parts/functional_block_power_supply_linear_regulator_mic522533_adafruit_adaf_398290/README.md)
-
-[![Example from 398290](../../../../../../../parts/oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Crickit Feather Wing · 398290](../../../../../../../parts/oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_feather_wing_current/README.md) | [B9](../../../../../../../parts/oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_linear_regulator_mic522533_adafruit_adaf_398290`
+<!-- block-examples:end -->

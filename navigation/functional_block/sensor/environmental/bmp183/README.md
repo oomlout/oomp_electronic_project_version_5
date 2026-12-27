@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Bmp183
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [environmental](../README.md) / [bmp183](README.md)
 
-[functional_block_sensor_environmental_bmp183](../../../../../parts/functional_block_sensor_environmental_bmp183/README.md)
+[Part record](../../../../../parts/functional_block_sensor_environmental_bmp183/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from d6cbe3](../../../../../parts/oomp_project_github_adafruit_adafruit_bmp183_breakout_pcb_adafruit_bmp183_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_bmp183_breakout_pcb_adafruit_bmp183_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_sensor_environmental_bmp183/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit BMP183 Breakout · d6cbe3](../../../../../parts/oomp_project_github_adafruit_adafruit_bmp183_breakout_pcb_adafruit_bmp183_breakout_current/README.md) | [B4](../../../../../parts/oomp_project_github_adafruit_adafruit_bmp183_breakout_pcb_adafruit_bmp183_breakout_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_environmental_bmp183/example/example_0001/README.md) · Adafruit BMP183 Breakout · B4
+<!-- block-examples:end -->

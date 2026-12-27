@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply buck
 
+[Parent function](../../../../../../parts/functional_block_power_supply_buck/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_buck/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Buck
+[example_0002 · Spark Fun XRP Controller](../../../../../../parts/functional_block_power_supply_buck/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_buck_sparkfun_spar_f97338](../../../../../../parts/functional_block_power_supply_buck_sparkfun_spar_f97338/README.md)
-
-[![Example from f97338](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun XRP Controller · f97338](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/README.md) | [B105](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/oomp_normalized/presentation/functional_blocks.html#B105) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_buck_sparkfun_spar_f97338`
+<!-- block-examples:end -->

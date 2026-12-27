@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator status power
 
+[Parent function](../../../../../../../parts/functional_block_indicator_status_power/README.md) · [All examples](../../../../../../../parts/functional_block_indicator_status_power/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Indicator
+[example_0083 · Adafruit Matrix Portal M4](../../../../../../../parts/functional_block_indicator_status_power/example/example_0083/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_status_power_adafruit_adaf_a7e35e](../../../../../../../parts/functional_block_indicator_status_power_adafruit_adaf_a7e35e/README.md)
-
-[![Example from a7e35e](../../../../../../../parts/oomp_project_github_adafruit_adafruit_matrix_portal_m4_pcb_adafruit_matrix_portal_m4_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_matrix_portal_m4_pcb_adafruit_matrix_portal_m4_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Matrix Portal M4 · a7e35e](../../../../../../../parts/oomp_project_github_adafruit_adafruit_matrix_portal_m4_pcb_adafruit_matrix_portal_m4_current/README.md) | [B4](../../../../../../../parts/oomp_project_github_adafruit_adafruit_matrix_portal_m4_pcb_adafruit_matrix_portal_m4_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_status_power_adafruit_adaf_a7e35e`
+<!-- block-examples:end -->

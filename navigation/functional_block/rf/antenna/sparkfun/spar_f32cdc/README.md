@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Rf antenna
 
+[Parent function](../../../../../../parts/functional_block_rf_antenna/README.md) · [All examples](../../../../../../parts/functional_block_rf_antenna/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Antenna
+[example_0007 · ESP8266 Thing Dev 4 H](../../../../../../parts/functional_block_rf_antenna/example/example_0007/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_rf_antenna_sparkfun_spar_f32cdc](../../../../../../parts/functional_block_rf_antenna_sparkfun_spar_f32cdc/README.md)
-
-[![Example from f32cdc](../../../../../../parts/oomp_project_github_sparkfun_esp8266_thing_dev_4_h_esp8266_thing_dev_4_h_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_esp8266_thing_dev_4_h_esp8266_thing_dev_4_h_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ESP8266 Thing Dev 4 H · f32cdc](../../../../../../parts/oomp_project_github_sparkfun_esp8266_thing_dev_4_h_esp8266_thing_dev_4_h_current/README.md) | [B48](../../../../../../parts/oomp_project_github_sparkfun_esp8266_thing_dev_4_h_esp8266_thing_dev_4_h_current/oomp_normalized/presentation/functional_blocks.html#B48) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_rf_antenna_sparkfun_spar_f32cdc`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply diode or
 
+[Parent function](../../../../../../parts/functional_block_power_supply_diode_or/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_diode_or/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Diode or
+[example_0022 · Adafruit Itsy Bitsy n RF52840 Express](../../../../../../parts/functional_block_power_supply_diode_or/example/example_0022/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_diode_or_adafruit_adaf_e5aa26_b1](../../../../../../parts/functional_block_power_supply_diode_or_adafruit_adaf_e5aa26_b1/README.md)
-
-[![Example from e5aa26](../../../../../../parts/oomp_project_github_adafruit_adafruit_itsy_bitsy_n_rf52840_express_pcb_adafruit_itsy_bitsy_n_rf52840_express_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_itsy_bitsy_n_rf52840_express_pcb_adafruit_itsy_bitsy_n_rf52840_express_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Itsy Bitsy n RF52840 Express · e5aa26](../../../../../../parts/oomp_project_github_adafruit_adafruit_itsy_bitsy_n_rf52840_express_pcb_adafruit_itsy_bitsy_n_rf52840_express_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_itsy_bitsy_n_rf52840_express_pcb_adafruit_itsy_bitsy_n_rf52840_express_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_diode_or_adafruit_adaf_e5aa26_b1`
+<!-- block-examples:end -->

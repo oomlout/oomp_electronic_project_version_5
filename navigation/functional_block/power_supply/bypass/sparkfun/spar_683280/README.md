@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply bypass
 
+[Parent function](../../../../../../parts/functional_block_power_supply_bypass/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_bypass/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bypass
+[example_1125 · Arduino Fio](../../../../../../parts/functional_block_power_supply_bypass/example/example_1125/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_bypass_sparkfun_spar_683280](../../../../../../parts/functional_block_power_supply_bypass_sparkfun_spar_683280/README.md)
-
-[![Example from 683280](../../../../../../parts/oomp_project_github_sparkfun_arduino_fio_arduino_fio_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_arduino_fio_arduino_fio_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Arduino Fio · 683280](../../../../../../parts/oomp_project_github_sparkfun_arduino_fio_arduino_fio_current/README.md) | [B24](../../../../../../parts/oomp_project_github_sparkfun_arduino_fio_arduino_fio_current/oomp_normalized/presentation/functional_blocks.html#B24) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_bypass_sparkfun_spar_683280`
+<!-- block-examples:end -->

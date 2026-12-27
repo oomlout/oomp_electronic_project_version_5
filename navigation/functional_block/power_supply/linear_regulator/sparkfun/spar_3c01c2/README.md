@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply linear regulator
 
+[Parent function](../../../../../../parts/functional_block_power_supply_linear_regulator/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_linear_regulator/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# AP7361C-33FGE
+[example_0055 · Spark Fun LTE GNSS Breakout SARA R510 M8 S](../../../../../../parts/functional_block_power_supply_linear_regulator/example/example_0055/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_linear_regulator_sparkfun_spar_3c01c2](../../../../../../parts/functional_block_power_supply_linear_regulator_sparkfun_spar_3c01c2/README.md)
-
-[![Example from 3c01c2](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_lte_gnss_breakout_sara_r510_m8_s_spark_fun_lte_gnss_breakout_sara_r510_m8_s_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_lte_gnss_breakout_sara_r510_m8_s_spark_fun_lte_gnss_breakout_sara_r510_m8_s_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun LTE GNSS Breakout SARA R510 M8 S · 3c01c2](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_lte_gnss_breakout_sara_r510_m8_s_spark_fun_lte_gnss_breakout_sara_r510_m8_s_current/README.md) | [B12](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_lte_gnss_breakout_sara_r510_m8_s_spark_fun_lte_gnss_breakout_sara_r510_m8_s_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_linear_regulator_sparkfun_spar_3c01c2`
+<!-- block-examples:end -->

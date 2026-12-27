@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Display seven segment
 
+[Parent function](../../../../../../parts/functional_block_display_seven_segment/README.md) · [All examples](../../../../../../parts/functional_block_display_seven_segment/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# BL-Q120X-41
+[example_0003 · Adafruit 1.2in 7 segment](../../../../../../parts/functional_block_display_seven_segment/example/example_0003/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_display_seven_segment_adafruit_adaf_7c3364](../../../../../../parts/functional_block_display_seven_segment_adafruit_adaf_7c3364/README.md)
-
-[![Example from 7c3364](../../../../../../parts/oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_1_2in_7_segment_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_1_2in_7_segment_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit 1.2in 7 segment · 7c3364](../../../../../../parts/oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_1_2in_7_segment_current/README.md) | [B4](../../../../../../parts/oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_1_2in_7_segment_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_display_seven_segment_adafruit_adaf_7c3364`
+<!-- block-examples:end -->

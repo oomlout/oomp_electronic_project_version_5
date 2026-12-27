@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply bypass
 
+[Parent function](../../../../../../parts/functional_block_power_supply_bypass/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_bypass/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bypass
+[example_1455 · ADXL362 Wake On Shake](../../../../../../parts/functional_block_power_supply_bypass/example/example_1455/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_bypass_sparkfun_spar_fd0a22](../../../../../../parts/functional_block_power_supply_bypass_sparkfun_spar_fd0a22/README.md)
-
-[![Example from fd0a22](../../../../../../parts/oomp_project_github_sparkfun_wake_on_shake_adxl362_wake_on_shake_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_wake_on_shake_adxl362_wake_on_shake_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ADXL362 Wake On Shake · fd0a22](../../../../../../parts/oomp_project_github_sparkfun_wake_on_shake_adxl362_wake_on_shake_current/README.md) | [B11](../../../../../../parts/oomp_project_github_sparkfun_wake_on_shake_adxl362_wake_on_shake_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_bypass_sparkfun_spar_fd0a22`
+<!-- block-examples:end -->

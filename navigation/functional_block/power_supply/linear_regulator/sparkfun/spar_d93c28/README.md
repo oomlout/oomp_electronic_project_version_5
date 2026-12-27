@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply linear regulator
 
+[Parent function](../../../../../../parts/functional_block_power_supply_linear_regulator/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_linear_regulator/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# LM1117
+[example_0113 · CC3000 Wi Fi Shield](../../../../../../parts/functional_block_power_supply_linear_regulator/example/example_0113/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_linear_regulator_sparkfun_spar_d93c28](../../../../../../parts/functional_block_power_supply_linear_regulator_sparkfun_spar_d93c28/README.md)
-
-[![Example from d93c28](../../../../../../parts/oomp_project_github_sparkfun_cc3000_wi_fi_shield_cc3000_wi_fi_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_cc3000_wi_fi_shield_cc3000_wi_fi_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [CC3000 Wi Fi Shield · d93c28](../../../../../../parts/oomp_project_github_sparkfun_cc3000_wi_fi_shield_cc3000_wi_fi_shield_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_cc3000_wi_fi_shield_cc3000_wi_fi_shield_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_linear_regulator_sparkfun_spar_d93c28`
+<!-- block-examples:end -->

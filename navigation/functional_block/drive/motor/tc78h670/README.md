@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tc78h670
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [drive](../../README.md) / [motor](../README.md) / [tc78h670](README.md)
 
-[functional_block_drive_motor_tc78h670](../../../../../parts/functional_block_drive_motor_tc78h670/README.md)
+[Part record](../../../../../parts/functional_block_drive_motor_tc78h670/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 89dc16](../../../../../parts/oomp_project_github_sparkfun_spark_fun_pro_driver_tc78_h670_ftg_spark_fun_pro_driver_tc78_h670_ftg_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_spark_fun_pro_driver_tc78_h670_ftg_spark_fun_pro_driver_tc78_h670_ftg_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_drive_motor_tc78h670/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Pro Driver TC78 H670 FTG · 89dc16](../../../../../parts/oomp_project_github_sparkfun_spark_fun_pro_driver_tc78_h670_ftg_spark_fun_pro_driver_tc78_h670_ftg_current/README.md) | [B4](../../../../../parts/oomp_project_github_sparkfun_spark_fun_pro_driver_tc78_h670_ftg_spark_fun_pro_driver_tc78_h670_ftg_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_drive_motor_tc78h670/example/example_0001/README.md) · Spark Fun Pro Driver TC78 H670 FTG · B4
+<!-- block-examples:end -->

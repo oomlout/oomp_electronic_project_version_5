@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Input touch
 
+[Parent function](../../../../../../parts/functional_block_input_touch/README.md) · [All examples](../../../../../../parts/functional_block_input_touch/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Touch
+[example_0011 · MPR121 Cap Touch Keypad](../../../../../../parts/functional_block_input_touch/example/example_0011/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_input_touch_sparkfun_spar_94dbeb](../../../../../../parts/functional_block_input_touch_sparkfun_spar_94dbeb/README.md)
-
-[![Example from 94dbeb](../../../../../../parts/oomp_project_github_sparkfun_mpr121_capacitive_touch_keypad_mpr121_cap_touch_keypad_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_mpr121_capacitive_touch_keypad_mpr121_cap_touch_keypad_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [MPR121 Cap Touch Keypad · 94dbeb](../../../../../../parts/oomp_project_github_sparkfun_mpr121_capacitive_touch_keypad_mpr121_cap_touch_keypad_current/README.md) | [B6](../../../../../../parts/oomp_project_github_sparkfun_mpr121_capacitive_touch_keypad_mpr121_cap_touch_keypad_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_input_touch_sparkfun_spar_94dbeb`
+<!-- block-examples:end -->

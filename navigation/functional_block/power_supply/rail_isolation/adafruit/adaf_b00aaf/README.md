@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply rail isolation
 
+[Parent function](../../../../../../parts/functional_block_power_supply_rail_isolation/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_rail_isolation/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Rail isolation
+[example_0004 · MCP73871 Solar Charger v4](../../../../../../parts/functional_block_power_supply_rail_isolation/example/example_0004/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_rail_isolation_adafruit_adaf_b00aaf](../../../../../../parts/functional_block_power_supply_rail_isolation_adafruit_adaf_b00aaf/README.md)
-
-[![Example from b00aaf](../../../../../../parts/oomp_project_github_adafruit_usb_dc_solar_lithium_ion_polymer_charger_mcp73871_solar_charger_v4_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_usb_dc_solar_lithium_ion_polymer_charger_mcp73871_solar_charger_v4_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [MCP73871 Solar Charger v4 · b00aaf](../../../../../../parts/oomp_project_github_adafruit_usb_dc_solar_lithium_ion_polymer_charger_mcp73871_solar_charger_v4_current/README.md) | [B17](../../../../../../parts/oomp_project_github_adafruit_usb_dc_solar_lithium_ion_polymer_charger_mcp73871_solar_charger_v4_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_rail_isolation_adafruit_adaf_b00aaf`
+<!-- block-examples:end -->

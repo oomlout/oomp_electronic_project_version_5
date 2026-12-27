@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator activity
 
+[Parent function](../../../../../../parts/functional_block_indicator_activity/README.md) · [All examples](../../../../../../parts/functional_block_indicator_activity/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Indicator
+[example_0865 · Qwiic GPS Titan X1](../../../../../../parts/functional_block_indicator_activity/example/example_0865/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_activity_sparkfun_spar_d0db7f](../../../../../../parts/functional_block_indicator_activity_sparkfun_spar_d0db7f/README.md)
-
-[![Example from d0db7f](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gps_breakout_xa1110_qwiic_qwiic_gps_titan_x1_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gps_breakout_xa1110_qwiic_qwiic_gps_titan_x1_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic GPS Titan X1 · d0db7f](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gps_breakout_xa1110_qwiic_qwiic_gps_titan_x1_current/README.md) | [B4](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gps_breakout_xa1110_qwiic_qwiic_gps_titan_x1_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_activity_sparkfun_spar_d0db7f`
+<!-- block-examples:end -->

@@ -1,25 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tps61090
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../../../../README.md) / [power_supply](../../../README.md) / [switching_converter](../../README.md) / [boost](../README.md) / [tps61090](README.md)
 
-[functional_block_power_supply_switching_converter_boost_tps61090](../../../../../../parts/functional_block_power_supply_switching_converter_boost_tps61090/README.md)
+[Part record](../../../../../../parts/functional_block_power_supply_switching_converter_boost_tps61090/README.md) · [Browse by function](../../../../../../docs/functional_blocks/README.md)
 
-[![Example from a88429](../../../../../../parts/oomp_project_github_adafruit_adafruit_power_boost_500_basic_pcb_adafruit_power_boost_500_basic_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_power_boost_500_basic_pcb_adafruit_power_boost_500_basic_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../../../parts/functional_block_power_supply_switching_converter_boost_tps61090/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Power Boost 500 Basic · a88429](../../../../../../parts/oomp_project_github_adafruit_adafruit_power_boost_500_basic_pcb_adafruit_power_boost_500_basic_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_power_boost_500_basic_pcb_adafruit_power_boost_500_basic_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit Power Boost 1000 C · c4fbf5](../../../../../../parts/oomp_project_github_adafruit_adafruit_power_boost_1000_c_adafruit_power_boost_1000_c_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_power_boost_1000_c_adafruit_power_boost_1000_c_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit Power Boost 500 C · ab4e62](../../../../../../parts/oomp_project_github_adafruit_adafruit_power_boost_500_charger_pcb_adafruit_power_boost_500_c_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_power_boost_500_charger_pcb_adafruit_power_boost_500_c_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../../parts/functional_block_power_supply_switching_converter_boost_tps61090/example/example_0001/README.md) · Adafruit Power Boost 500 Basic · B1
+- [example_0002](../../../../../../parts/functional_block_power_supply_switching_converter_boost_tps61090/example/example_0002/README.md) · Adafruit Power Boost 500 C · B1
+- [example_0003](../../../../../../parts/functional_block_power_supply_switching_converter_boost_tps61090/example/example_0003/README.md) · Adafruit Power Boost 1000 C · B1
+<!-- block-examples:end -->

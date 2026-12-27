@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Max7456
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [display](../../README.md) / [video_overlay](../README.md) / [max7456](README.md)
 
-[functional_block_display_video_overlay_max7456](../../../../../parts/functional_block_display_video_overlay_max7456/README.md)
+[Part record](../../../../../parts/functional_block_display_video_overlay_max7456/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from f6adaf](../../../../../parts/oomp_project_github_sparkfun_on_screen_display_breakout_max7456_spark_fun_on_screen_display_max7456_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_on_screen_display_breakout_max7456_spark_fun_on_screen_display_max7456_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_display_video_overlay_max7456/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun On Screen Display MAX7456 · f6adaf](../../../../../parts/oomp_project_github_sparkfun_on_screen_display_breakout_max7456_spark_fun_on_screen_display_max7456_current/README.md) | [B4](../../../../../parts/oomp_project_github_sparkfun_on_screen_display_breakout_max7456_spark_fun_on_screen_display_max7456_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_display_video_overlay_max7456/example/example_0001/README.md) · Spark Fun On Screen Display MAX7456 · B4
+<!-- block-examples:end -->

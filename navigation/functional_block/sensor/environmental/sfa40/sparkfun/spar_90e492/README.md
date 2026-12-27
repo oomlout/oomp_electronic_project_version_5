@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor environmental sfa40
 
+[Parent function](../../../../../../../parts/functional_block_sensor_environmental_sfa40/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_environmental_sfa40/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# SFA40
+[example_0001 · SparkFun Formaldehyde Sensor - SFA40 (Qwiic)](../../../../../../../parts/functional_block_sensor_environmental_sfa40/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_environmental_sfa40_sparkfun_spar_90e492](../../../../../../../parts/functional_block_sensor_environmental_sfa40_sparkfun_spar_90e492/README.md)
-
-[![Example from 90e492](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_formaldehyde_sensor_sfa40_spark_fun_qwiic_formaldehyde_sensor_sfa40_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_formaldehyde_sensor_sfa40_spark_fun_qwiic_formaldehyde_sensor_sfa40_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Formaldehyde Sensor - SFA40 (Qwiic) · 90e492](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_formaldehyde_sensor_sfa40_spark_fun_qwiic_formaldehyde_sensor_sfa40_current/README.md) | [B4](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_formaldehyde_sensor_sfa40_spark_fun_qwiic_formaldehyde_sensor_sfa40_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_environmental_sfa40_sparkfun_spar_90e492`
+<!-- block-examples:end -->

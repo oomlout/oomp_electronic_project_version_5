@@ -1,24 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tps63070
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../../README.md) / [power_supply](../../../README.md) / [switching_converter](../../README.md) / [buck_boost](../README.md) / [tps63070](README.md)
 
-[functional_block_power_supply_switching_converter_buck_boost_tps63070](../../../../../../parts/functional_block_power_supply_switching_converter_buck_boost_tps63070/README.md)
+[Part record](../../../../../../parts/functional_block_power_supply_switching_converter_buck_boost_tps63070/README.md) · [Browse by function](../../../../../../docs/functional_blocks/README.md)
 
-[![Example from 7b93a2](../../../../../../parts/oomp_project_github_sparkfun_buck_boost_spark_fun_buck_boost_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_buck_boost_spark_fun_buck_boost_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../../parts/functional_block_power_supply_switching_converter_buck_boost_tps63070/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Buck Boost · 7b93a2](../../../../../../parts/oomp_project_github_sparkfun_buck_boost_spark_fun_buck_boost_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_buck_boost_spark_fun_buck_boost_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [gator bit · 5d778d](../../../../../../parts/oomp_project_github_sparkfun_gator_bit_gator_bit_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_gator_bit_gator_bit_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../../parts/functional_block_power_supply_switching_converter_buck_boost_tps63070/example/example_0001/README.md) · gator bit · B2
+- [example_0002](../../../../../../parts/functional_block_power_supply_switching_converter_buck_boost_tps63070/example/example_0002/README.md) · Spark Fun Buck Boost · B1
+<!-- block-examples:end -->

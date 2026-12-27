@@ -1,25 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Parallel
 
-**2 boards** · 3 examples · No ideal selected
+[functional_block](../../../README.md) / [power_supply](../../README.md) / [bypass](../README.md) / [parallel](README.md)
 
-[functional_block_power_supply_bypass_parallel](../../../../../parts/functional_block_power_supply_bypass_parallel/README.md)
+[Part record](../../../../../parts/functional_block_power_supply_bypass_parallel/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from af098b](../../../../../parts/oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../../parts/functional_block_power_supply_bypass_parallel/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [electrolama](electrolama/README.md)
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Electrolama 12-pin SPI TPM A1 · af098b](../../../../../parts/oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/README.md) | [B4](../../../../../parts/oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Spark Fun Buck Boost · 7b93a2](../../../../../parts/oomp_project_github_sparkfun_buck_boost_spark_fun_buck_boost_current/README.md) | [B3](../../../../../parts/oomp_project_github_sparkfun_buck_boost_spark_fun_buck_boost_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_power_supply_bypass_parallel/example/example_0001/README.md) · Electrolama 12-pin SPI TPM A1 · B4
+- [example_0002](../../../../../parts/functional_block_power_supply_bypass_parallel/example/example_0002/README.md) · Spark Fun Buck Boost · B3
+- [example_0003](../../../../../parts/functional_block_power_supply_bypass_parallel/example/example_0003/README.md) · Spark Fun Buck Boost · B4
+<!-- block-examples:end -->

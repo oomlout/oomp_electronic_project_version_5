@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Gm512b
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [environmental](../README.md) / [gm512b](README.md)
 
-[functional_block_sensor_environmental_gm512b](../../../../../parts/functional_block_sensor_environmental_gm512b/README.md)
+[Part record](../../../../../parts/functional_block_sensor_environmental_gm512b/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from d94306](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_512_b_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_512_b_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_sensor_environmental_gm512b/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Bad Breath Gas Sensor - GM-512B (Qwiic) · d94306](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_512_b_current/README.md) | [B5](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_512_b_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_environmental_gm512b/example/example_0001/README.md) · SparkFun Bad Breath Gas Sensor - GM-512B (Qwiic) · B5
+<!-- block-examples:end -->

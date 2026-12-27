@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply inductor
 
+[Parent function](../../../../../../parts/functional_block_power_supply_inductor/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_inductor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Inductor
+[example_0030 · ATmega328P Arduino Uno](../../../../../../parts/functional_block_power_supply_inductor/example/example_0030/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_inductor_hanqaqa_hanq_c82784](../../../../../../parts/functional_block_power_supply_inductor_hanqaqa_hanq_c82784/README.md)
-
-[![Example from c82784](../../../../../../parts/oomp_project_github_hanqaqa_easyduino_atmega328p_arduino_uno_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_hanqaqa_easyduino_atmega328p_arduino_uno_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ATmega328P Arduino Uno · c82784](../../../../../../parts/oomp_project_github_hanqaqa_easyduino_atmega328p_arduino_uno_current/README.md) | [B25](../../../../../../parts/oomp_project_github_hanqaqa_easyduino_atmega328p_arduino_uno_current/oomp_normalized/presentation/functional_blocks.html#B25) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_inductor_hanqaqa_hanq_c82784`
+<!-- block-examples:end -->

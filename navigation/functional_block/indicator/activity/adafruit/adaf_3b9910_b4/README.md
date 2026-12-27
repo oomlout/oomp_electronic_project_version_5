@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator activity
 
+[Parent function](../../../../../../parts/functional_block_indicator_activity/README.md) · [All examples](../../../../../../parts/functional_block_indicator_activity/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Indicator
+[example_0086 · Adafrruit Bluefruit LE USB Friend CP2102 N](../../../../../../parts/functional_block_indicator_activity/example/example_0086/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_activity_adafruit_adaf_3b9910_b4](../../../../../../parts/functional_block_indicator_activity_adafruit_adaf_3b9910_b4/README.md)
-
-[![Example from 3b9910](../../../../../../parts/oomp_project_github_adafruit_adafruit_bluefruit_le_usb_friend_and_sniffer_pcb_adafrruit_bluefruit_le_usb_friend_cp2102_n_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_bluefruit_le_usb_friend_and_sniffer_pcb_adafrruit_bluefruit_le_usb_friend_cp2102_n_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafrruit Bluefruit LE USB Friend CP2102 N · 3b9910](../../../../../../parts/oomp_project_github_adafruit_adafruit_bluefruit_le_usb_friend_and_sniffer_pcb_adafrruit_bluefruit_le_usb_friend_cp2102_n_current/README.md) | [B4](../../../../../../parts/oomp_project_github_adafruit_adafruit_bluefruit_le_usb_friend_and_sniffer_pcb_adafrruit_bluefruit_le_usb_friend_cp2102_n_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_activity_adafruit_adaf_3b9910_b4`
+<!-- block-examples:end -->

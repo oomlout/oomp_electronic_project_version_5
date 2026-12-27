@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator status
 
+[Parent function](../../../../../../parts/functional_block_indicator_status/README.md) · [All examples](../../../../../../parts/functional_block_indicator_status/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Status
+[example_0358 · Adafruit Feather RP2040 Original](../../../../../../parts/functional_block_indicator_status/example/example_0358/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_status_adafruit_adaf_faf9a0](../../../../../../parts/functional_block_indicator_status_adafruit_adaf_faf9a0/README.md)
-
-[![Example from faf9a0](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_pcb_adafruit_feather_rp2040_original_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_pcb_adafruit_feather_rp2040_original_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Feather RP2040 Original · faf9a0](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_pcb_adafruit_feather_rp2040_original_current/README.md) | [B26](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_pcb_adafruit_feather_rp2040_original_current/oomp_normalized/presentation/functional_blocks.html#B26) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_status_adafruit_adaf_faf9a0`
+<!-- block-examples:end -->

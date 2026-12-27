@@ -1,24 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Scd4x
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [environmental](../README.md) / [scd4x](README.md)
 
-[functional_block_sensor_environmental_scd4x](../../../../../parts/functional_block_sensor_environmental_scd4x/README.md)
+[Part record](../../../../../parts/functional_block_sensor_environmental_scd4x/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 31610c](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_scd4_x_spark_fun_qwiic_co2_sensor_scd40_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_scd4_x_spark_fun_qwiic_co2_sensor_scd40_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_sensor_environmental_scd4x/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Qwiic CO2 Sensor SCD40 · 31610c](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_scd4_x_spark_fun_qwiic_co2_sensor_scd40_current/README.md) | [B4](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_scd4_x_spark_fun_qwiic_co2_sensor_scd40_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | partial |
-| [Spark Fun Qwiic CO2 Sensor SCD41 · a4c0ba](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_scd4_x_spark_fun_qwiic_co2_sensor_scd41_current/README.md) | [B4](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_scd4_x_spark_fun_qwiic_co2_sensor_scd41_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_environmental_scd4x/example/example_0001/README.md) · Spark Fun Qwiic CO2 Sensor SCD40 · B4
+- [example_0002](../../../../../parts/functional_block_sensor_environmental_scd4x/example/example_0002/README.md) · Spark Fun Qwiic CO2 Sensor SCD41 · B4
+<!-- block-examples:end -->

@@ -1,25 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Xc6206
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../../../README.md) / [power_supply](../../README.md) / [linear_regulator](../README.md) / [xc6206](README.md)
 
-[functional_block_power_supply_linear_regulator_xc6206](../../../../../parts/functional_block_power_supply_linear_regulator_xc6206/README.md)
+[Part record](../../../../../parts/functional_block_power_supply_linear_regulator_xc6206/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 10a0b7](../../../../../parts/oomp_project_github_hanqaqa_easyduino_atmega328p_arduino_nano_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_hanqaqa_easyduino_atmega328p_arduino_nano_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../../parts/functional_block_power_supply_linear_regulator_xc6206/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [hanqaqa](hanqaqa/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ATmega328P Arduino Nano · 10a0b7](../../../../../parts/oomp_project_github_hanqaqa_easyduino_atmega328p_arduino_nano_current/README.md) | [B6](../../../../../parts/oomp_project_github_hanqaqa_easyduino_atmega328p_arduino_nano_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Raspberry Pi Pico 2040 · 231741](../../../../../parts/oomp_project_github_hanqaqa_easyduino_raspberry_pi_pico_2040_current/README.md) | [B7](../../../../../parts/oomp_project_github_hanqaqa_easyduino_raspberry_pi_pico_2040_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [STM32F103 Bluepill · d245e1](../../../../../parts/oomp_project_github_hanqaqa_easyduino_stm32f103_bluepill_current/README.md) | [B7](../../../../../parts/oomp_project_github_hanqaqa_easyduino_stm32f103_bluepill_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_power_supply_linear_regulator_xc6206/example/example_0001/README.md) · ATmega328P Arduino Nano · B6
+- [example_0002](../../../../../parts/functional_block_power_supply_linear_regulator_xc6206/example/example_0002/README.md) · Raspberry Pi Pico 2040 · B7
+- [example_0003](../../../../../parts/functional_block_power_supply_linear_regulator_xc6206/example/example_0003/README.md) · STM32F103 Bluepill · B7
+<!-- block-examples:end -->

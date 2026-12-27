@@ -1,25 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Encoder
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../README.md) / [input](../README.md) / [encoder](README.md)
 
-[functional_block_input_encoder](../../../../parts/functional_block_input_encoder/README.md)
+[Part record](../../../../parts/functional_block_input_encoder/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 7b2a26](../../../../parts/oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../parts/functional_block_input_encoder/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Lily Pad MP3a · 7b2a26](../../../../parts/oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/README.md) | [B52](../../../../parts/oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/oomp_normalized/presentation/functional_blocks.html#B52) | layout_001 | proposed |
-| [Adafruit Macro Pad 2040 · 16958c](../../../../parts/oomp_project_github_adafruit_adafruit_macro_pad_rp2040_pcb_adafruit_macro_pad_2040_current/README.md) | [B16](../../../../parts/oomp_project_github_adafruit_adafruit_macro_pad_rp2040_pcb_adafruit_macro_pad_2040_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_input_encoder/example/example_0001/README.md) · Adafruit Macro Pad 2040 · B16
+- [example_0002](../../../../parts/functional_block_input_encoder/example/example_0002/README.md) · Lily Pad MP3a · B52
+<!-- block-examples:end -->

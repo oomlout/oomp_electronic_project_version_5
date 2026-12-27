@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Input switch
 
+[Parent function](../../../../../../parts/functional_block_input_switch/README.md) · [All examples](../../../../../../parts/functional_block_input_switch/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Switch
+[example_0254 · Adafruit Qualia S3 RGB666](../../../../../../parts/functional_block_input_switch/example/example_0254/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_input_switch_adafruit_adaf_9d26c0_b36](../../../../../../parts/functional_block_input_switch_adafruit_adaf_9d26c0_b36/README.md)
-
-[![Example from 9d26c0](../../../../../../parts/oomp_project_github_adafruit_adafruit_qualia_s3_rgb666_pcb_adafruit_qualia_s3_rgb666_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_qualia_s3_rgb666_pcb_adafruit_qualia_s3_rgb666_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Qualia S3 RGB666 · 9d26c0](../../../../../../parts/oomp_project_github_adafruit_adafruit_qualia_s3_rgb666_pcb_adafruit_qualia_s3_rgb666_current/README.md) | [B36](../../../../../../parts/oomp_project_github_adafruit_adafruit_qualia_s3_rgb666_pcb_adafruit_qualia_s3_rgb666_current/oomp_normalized/presentation/functional_blocks.html#B36) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_input_switch_adafruit_adaf_9d26c0_b36`
+<!-- block-examples:end -->

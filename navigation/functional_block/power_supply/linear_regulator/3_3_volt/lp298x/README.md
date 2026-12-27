@@ -1,24 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Lp298x
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../../README.md) / [power_supply](../../../README.md) / [linear_regulator](../../README.md) / [3_3_volt](../README.md) / [lp298x](README.md)
 
-[functional_block_power_supply_linear_regulator_3_3_volt_lp298x](../../../../../../parts/functional_block_power_supply_linear_regulator_3_3_volt_lp298x/README.md)
+[Part record](../../../../../../parts/functional_block_power_supply_linear_regulator_3_3_volt_lp298x/README.md) · [Browse by function](../../../../../../docs/functional_blocks/README.md)
 
-[![Example from 43ba0d](../../../../../../parts/oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl326_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl326_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../../parts/functional_block_power_supply_linear_regulator_3_3_volt_lp298x/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit ADXL326 · 43ba0d](../../../../../../parts/oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl326_current/README.md) | [B3](../../../../../../parts/oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl326_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit ADXL335 · ff6864](../../../../../../parts/oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl335_current/README.md) | [B3](../../../../../../parts/oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl335_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../../parts/functional_block_power_supply_linear_regulator_3_3_volt_lp298x/example/example_0001/README.md) · Adafruit ADXL326 · B3
+<!-- block-examples:end -->

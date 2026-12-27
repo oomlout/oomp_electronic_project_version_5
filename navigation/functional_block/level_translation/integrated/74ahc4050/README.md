@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # 74ahc4050
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [level_translation](../../README.md) / [integrated](../README.md) / [74ahc4050](README.md)
 
-[functional_block_level_translation_integrated_74ahc4050](../../../../../parts/functional_block_level_translation_integrated_74ahc4050/README.md)
+[Part record](../../../../../parts/functional_block_level_translation_integrated_74ahc4050/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from f923a1](../../../../../parts/oomp_project_github_adafruit_adafruit_air_lift_breakout_pcb_adafruit_air_lift_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_air_lift_breakout_pcb_adafruit_air_lift_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_level_translation_integrated_74ahc4050/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Air Lift Breakout · f923a1](../../../../../parts/oomp_project_github_adafruit_adafruit_air_lift_breakout_pcb_adafruit_air_lift_breakout_current/README.md) | [B7](../../../../../parts/oomp_project_github_adafruit_adafruit_air_lift_breakout_pcb_adafruit_air_lift_breakout_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_level_translation_integrated_74ahc4050/example/example_0001/README.md) · Adafruit Air Lift Breakout · B7
+<!-- block-examples:end -->

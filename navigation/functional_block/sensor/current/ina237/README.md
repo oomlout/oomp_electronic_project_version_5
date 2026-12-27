@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ina237
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [current](../README.md) / [ina237](README.md)
 
-[functional_block_sensor_current_ina237](../../../../../parts/functional_block_sensor_current_ina237/README.md)
+[Part record](../../../../../parts/functional_block_sensor_current_ina237/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 717cfa](../../../../../parts/oomp_project_github_adafruit_adafruit_ina237_power_monitor_pcb_adafruit_ina237_power_monitor_pcb_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_ina237_power_monitor_pcb_adafruit_ina237_power_monitor_pcb_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_sensor_current_ina237/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit INA237 Power Monitor PCB · 717cfa](../../../../../parts/oomp_project_github_adafruit_adafruit_ina237_power_monitor_pcb_adafruit_ina237_power_monitor_pcb_current/README.md) | [B5](../../../../../parts/oomp_project_github_adafruit_adafruit_ina237_power_monitor_pcb_adafruit_ina237_power_monitor_pcb_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_current_ina237/example/example_0001/README.md) · Adafruit INA237 Power Monitor PCB · B5
+<!-- block-examples:end -->

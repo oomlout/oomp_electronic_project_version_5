@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Lmr14010a
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [power_supply](../../README.md) / [switching_converter](../README.md) / [lmr14010a](README.md)
 
-[functional_block_power_supply_switching_converter_lmr14010a](../../../../../parts/functional_block_power_supply_switching_converter_lmr14010a/README.md)
+[Part record](../../../../../parts/functional_block_power_supply_switching_converter_lmr14010a/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 449dd6](../../../../../parts/oomp_project_github_sparkfun_qwiic_quad_relay_qwiic_quad_relay_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_qwiic_quad_relay_qwiic_quad_relay_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_power_supply_switching_converter_lmr14010a/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic Quad Relay · 449dd6](../../../../../parts/oomp_project_github_sparkfun_qwiic_quad_relay_qwiic_quad_relay_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_qwiic_quad_relay_qwiic_quad_relay_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_power_supply_switching_converter_lmr14010a/example/example_0001/README.md) · Qwiic Quad Relay · B1
+<!-- block-examples:end -->

@@ -1,27 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Mpl3115a2
 
-**4 boards** · 4 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [environmental](../README.md) / [mpl3115a2](README.md)
 
-[functional_block_sensor_environmental_mpl3115a2](../../../../../parts/functional_block_sensor_environmental_mpl3115a2/README.md)
+[Part record](../../../../../parts/functional_block_sensor_environmental_mpl3115a2/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 27abe3](../../../../../parts/oomp_project_github_sparkfun_mpl3115_a2_breakout_mpl3115_a2_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_mpl3115_a2_breakout_mpl3115_a2_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 4](../../../../../parts/functional_block_sensor_environmental_mpl3115a2/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [MPL3115 A2 breakout · 27abe3](../../../../../parts/oomp_project_github_sparkfun_mpl3115_a2_breakout_mpl3115_a2_breakout_current/README.md) | [B2](../../../../../parts/oomp_project_github_sparkfun_mpl3115_a2_breakout_mpl3115_a2_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [MPL3115 A2 · 6d2494](../../../../../parts/oomp_project_github_adafruit_adafruit_mpl3115_a2_pcb_mpl3115_a2_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_mpl3115_a2_pcb_mpl3115_a2_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Photon Weather Shield · 6d244f](../../../../../parts/oomp_project_github_sparkfun_photon_weather_shield_spark_fun_photon_weather_shield_current/README.md) | [B7](../../../../../parts/oomp_project_github_sparkfun_photon_weather_shield_spark_fun_photon_weather_shield_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [Weather Shield · 59aae8](../../../../../parts/oomp_project_github_sparkfun_weather_shield_weather_shield_current/README.md) | [B10](../../../../../parts/oomp_project_github_sparkfun_weather_shield_weather_shield_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_environmental_mpl3115a2/example/example_0001/README.md) · MPL3115 A2 · B1
+- [example_0002](../../../../../parts/functional_block_sensor_environmental_mpl3115a2/example/example_0002/README.md) · MPL3115 A2 breakout · B2
+- [example_0003](../../../../../parts/functional_block_sensor_environmental_mpl3115a2/example/example_0003/README.md) · Weather Shield · B10
+- [example_0004](../../../../../parts/functional_block_sensor_environmental_mpl3115a2/example/example_0004/README.md) · Spark Fun Photon Weather Shield · B7
+<!-- block-examples:end -->

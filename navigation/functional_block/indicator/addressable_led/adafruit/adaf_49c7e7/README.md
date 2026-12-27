@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator addressable led
 
+[Parent function](../../../../../../parts/functional_block_indicator_addressable_led/README.md) · [All examples](../../../../../../parts/functional_block_indicator_addressable_led/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Addressable led
+[example_0015 · Adafruit Neo Pot Breakout](../../../../../../parts/functional_block_indicator_addressable_led/example/example_0015/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_addressable_led_adafruit_adaf_49c7e7](../../../../../../parts/functional_block_indicator_addressable_led_adafruit_adaf_49c7e7/README.md)
-
-[![Example from 49c7e7](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pot_pcb_adafruit_neo_pot_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pot_pcb_adafruit_neo_pot_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Neo Pot Breakout · 49c7e7](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pot_pcb_adafruit_neo_pot_breakout_current/README.md) | [B5](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pot_pcb_adafruit_neo_pot_breakout_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_addressable_led_adafruit_adaf_49c7e7`
+<!-- block-examples:end -->

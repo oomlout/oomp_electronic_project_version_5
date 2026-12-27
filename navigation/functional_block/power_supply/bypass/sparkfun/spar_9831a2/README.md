@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply bypass
 
+[Parent function](../../../../../../parts/functional_block_power_supply_bypass/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_bypass/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bypass
+[example_1233 · Danger Shield](../../../../../../parts/functional_block_power_supply_bypass/example/example_1233/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_bypass_sparkfun_spar_9831a2](../../../../../../parts/functional_block_power_supply_bypass_sparkfun_spar_9831a2/README.md)
-
-[![Example from 9831a2](../../../../../../parts/oomp_project_github_sparkfun_danger_shield_danger_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_danger_shield_danger_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Danger Shield · 9831a2](../../../../../../parts/oomp_project_github_sparkfun_danger_shield_danger_shield_current/README.md) | [B18](../../../../../../parts/oomp_project_github_sparkfun_danger_shield_danger_shield_current/oomp_normalized/presentation/functional_blocks.html#B18) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_bypass_sparkfun_spar_9831a2`
+<!-- block-examples:end -->

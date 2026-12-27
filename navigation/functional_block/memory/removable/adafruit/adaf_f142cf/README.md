@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Memory removable
 
+[Parent function](../../../../../../parts/functional_block_memory_removable/README.md) · [All examples](../../../../../../parts/functional_block_memory_removable/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Removable
+[example_0053 · Adafruit tfttouchshield](../../../../../../parts/functional_block_memory_removable/example/example_0053/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_memory_removable_adafruit_adaf_f142cf](../../../../../../parts/functional_block_memory_removable_adafruit_adaf_f142cf/README.md)
-
-[![Example from f142cf](../../../../../../parts/oomp_project_github_adafruit_adafruit_2_8_tft_shield_v2_pcb_adafruit_tfttouchshield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_2_8_tft_shield_v2_pcb_adafruit_tfttouchshield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit tfttouchshield · f142cf](../../../../../../parts/oomp_project_github_adafruit_adafruit_2_8_tft_shield_v2_pcb_adafruit_tfttouchshield_current/README.md) | [B18](../../../../../../parts/oomp_project_github_adafruit_adafruit_2_8_tft_shield_v2_pcb_adafruit_tfttouchshield_current/oomp_normalized/presentation/functional_blocks.html#B18) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_memory_removable_adafruit_adaf_f142cf`
+<!-- block-examples:end -->

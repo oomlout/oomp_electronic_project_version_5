@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply inductor
 
+[Parent function](../../../../../../parts/functional_block_power_supply_inductor/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_inductor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Inductor
+[example_0003 · Minimal P4](../../../../../../parts/functional_block_power_supply_inductor/example/example_0003/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_inductor_adafruit_adaf_12377b](../../../../../../parts/functional_block_power_supply_inductor_adafruit_adaf_12377b/README.md)
-
-[![Example from 12377b](../../../../../../parts/oomp_project_github_adafruit_kicad_libraries_minimal_p4_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_kicad_libraries_minimal_p4_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Minimal P4 · 12377b](../../../../../../parts/oomp_project_github_adafruit_kicad_libraries_minimal_p4_current/README.md) | [B17](../../../../../../parts/oomp_project_github_adafruit_kicad_libraries_minimal_p4_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_inductor_adafruit_adaf_12377b`
+<!-- block-examples:end -->

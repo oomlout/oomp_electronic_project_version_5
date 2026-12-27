@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Programming isp
 
+[Parent function](../../../../../../parts/functional_block_programming_isp/README.md) · [All examples](../../../../../../parts/functional_block_programming_isp/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Isp
+[example_0007 · Adafruit 6 ISP AVR](../../../../../../parts/functional_block_programming_isp/example/example_0007/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_programming_isp_adafruit_adaf_ede7ba](../../../../../../parts/functional_block_programming_isp_adafruit_adaf_ede7ba/README.md)
-
-[![Example from ede7ba](../../../../../../parts/oomp_project_github_adafruit_adafruit_isp_swd_and_jtag_breakout_pcbs_adafruit_6_isp_avr_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_isp_swd_and_jtag_breakout_pcbs_adafruit_6_isp_avr_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit 6 ISP AVR · ede7ba](../../../../../../parts/oomp_project_github_adafruit_adafruit_isp_swd_and_jtag_breakout_pcbs_adafruit_6_isp_avr_current/README.md) | [B3](../../../../../../parts/oomp_project_github_adafruit_adafruit_isp_swd_and_jtag_breakout_pcbs_adafruit_6_isp_avr_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_programming_isp_adafruit_adaf_ede7ba`
+<!-- block-examples:end -->

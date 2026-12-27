@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Programming isp
 
+[Parent function](../../../../../../parts/functional_block_programming_isp/README.md) · [All examples](../../../../../../parts/functional_block_programming_isp/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Isp
+[example_0029 · Red Board](../../../../../../parts/functional_block_programming_isp/example/example_0029/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_programming_isp_sparkfun_spar_ef4e7d](../../../../../../parts/functional_block_programming_isp_sparkfun_spar_ef4e7d/README.md)
-
-[![Example from ef4e7d](../../../../../../parts/oomp_project_github_sparkfun_red_board_edge_red_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_red_board_edge_red_board_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Red Board · ef4e7d](../../../../../../parts/oomp_project_github_sparkfun_red_board_edge_red_board_current/README.md) | [B30](../../../../../../parts/oomp_project_github_sparkfun_red_board_edge_red_board_current/oomp_normalized/presentation/functional_blocks.html#B30) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_programming_isp_sparkfun_spar_ef4e7d`
+<!-- block-examples:end -->

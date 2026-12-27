@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Protection flyback
 
+[Parent function](../../../../../../parts/functional_block_protection_flyback/README.md) · [All examples](../../../../../../parts/functional_block_protection_flyback/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Output 3
+[example_0003 · Spark Fun Ardumoto](../../../../../../parts/functional_block_protection_flyback/example/example_0003/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_protection_flyback_sparkfun_spar_6efdcc_b5](../../../../../../parts/functional_block_protection_flyback_sparkfun_spar_6efdcc_b5/README.md)
-
-[![Example from 6efdcc](../../../../../../parts/oomp_project_github_sparkfun_ardumoto_motor_driver_shield_spark_fun_ardumoto_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_ardumoto_motor_driver_shield_spark_fun_ardumoto_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Ardumoto · 6efdcc](../../../../../../parts/oomp_project_github_sparkfun_ardumoto_motor_driver_shield_spark_fun_ardumoto_current/README.md) | [B5](../../../../../../parts/oomp_project_github_sparkfun_ardumoto_motor_driver_shield_spark_fun_ardumoto_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_protection_flyback_sparkfun_spar_6efdcc_b5`
+<!-- block-examples:end -->

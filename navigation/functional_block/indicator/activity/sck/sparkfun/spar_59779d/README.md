@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator activity sck
 
+[Parent function](../../../../../../../parts/functional_block_indicator_activity_sck/README.md) · [All examples](../../../../../../../parts/functional_block_indicator_activity_sck/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Green LED
+[example_0001 · SparkFun Arduino Pro Mini 328](../../../../../../../parts/functional_block_indicator_activity_sck/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_activity_sck_sparkfun_spar_59779d](../../../../../../../parts/functional_block_indicator_activity_sck_sparkfun_spar_59779d/README.md)
-
-[![Example from 59779d](../../../../../../../parts/oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Arduino Pro Mini 328 · 59779d](../../../../../../../parts/oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/README.md) | [B10](../../../../../../../parts/oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_activity_sck_sparkfun_spar_59779d`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply bypass
 
+[Parent function](../../../../../../parts/functional_block_power_supply_bypass/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_bypass/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bypass
+[example_0645 · Adafruit Py Portal](../../../../../../parts/functional_block_power_supply_bypass/example/example_0645/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_bypass_adafruit_adaf_b20408_b52](../../../../../../parts/functional_block_power_supply_bypass_adafruit_adaf_b20408_b52/README.md)
-
-[![Example from b20408](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Py Portal · b20408](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_current/README.md) | [B52](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_current/oomp_normalized/presentation/functional_blocks.html#B52) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_bypass_adafruit_adaf_b20408_b52`
+<!-- block-examples:end -->

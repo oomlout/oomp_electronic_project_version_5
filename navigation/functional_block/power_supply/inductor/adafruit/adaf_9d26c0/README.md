@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply inductor
 
+[Parent function](../../../../../../parts/functional_block_power_supply_inductor/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_inductor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Inductor
+[example_0018 · Adafruit Qualia S3 RGB666](../../../../../../parts/functional_block_power_supply_inductor/example/example_0018/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_inductor_adafruit_adaf_9d26c0](../../../../../../parts/functional_block_power_supply_inductor_adafruit_adaf_9d26c0/README.md)
-
-[![Example from 9d26c0](../../../../../../parts/oomp_project_github_adafruit_adafruit_qualia_s3_rgb666_pcb_adafruit_qualia_s3_rgb666_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_qualia_s3_rgb666_pcb_adafruit_qualia_s3_rgb666_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Qualia S3 RGB666 · 9d26c0](../../../../../../parts/oomp_project_github_adafruit_adafruit_qualia_s3_rgb666_pcb_adafruit_qualia_s3_rgb666_current/README.md) | [B55](../../../../../../parts/oomp_project_github_adafruit_adafruit_qualia_s3_rgb666_pcb_adafruit_qualia_s3_rgb666_current/oomp_normalized/presentation/functional_blocks.html#B55) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_inductor_adafruit_adaf_9d26c0`
+<!-- block-examples:end -->

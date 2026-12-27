@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator status
 
+[Parent function](../../../../../../parts/functional_block_indicator_status/README.md) · [All examples](../../../../../../parts/functional_block_indicator_status/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Status
+[example_0122 · Adafruit PA1010 D Mini GPS](../../../../../../parts/functional_block_indicator_status/example/example_0122/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_status_adafruit_adaf_252cb3](../../../../../../parts/functional_block_indicator_status_adafruit_adaf_252cb3/README.md)
-
-[![Example from 252cb3](../../../../../../parts/oomp_project_github_adafruit_adafruit_pa1010_d_mini_gps_pcb_adafruit_pa1010_d_mini_gps_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_pa1010_d_mini_gps_pcb_adafruit_pa1010_d_mini_gps_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit PA1010 D Mini GPS · 252cb3](../../../../../../parts/oomp_project_github_adafruit_adafruit_pa1010_d_mini_gps_pcb_adafruit_pa1010_d_mini_gps_current/README.md) | [B9](../../../../../../parts/oomp_project_github_adafruit_adafruit_pa1010_d_mini_gps_pcb_adafruit_pa1010_d_mini_gps_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_status_adafruit_adaf_252cb3`
+<!-- block-examples:end -->

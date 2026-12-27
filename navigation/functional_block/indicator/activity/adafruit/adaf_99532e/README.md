@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator activity
 
+[Parent function](../../../../../../parts/functional_block_indicator_activity/README.md) · [All examples](../../../../../../parts/functional_block_indicator_activity/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Indicator
+[example_0219 · TV-B-Gone 3](../../../../../../parts/functional_block_indicator_activity/example/example_0219/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_activity_adafruit_adaf_99532e](../../../../../../parts/functional_block_indicator_activity_adafruit_adaf_99532e/README.md)
-
-[![Example from 99532e](../../../../../../parts/oomp_project_github_adafruit_tv_b_gone_kit_tv_b_gone_3_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_tv_b_gone_kit_tv_b_gone_3_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [TV-B-Gone 3 · 99532e](../../../../../../parts/oomp_project_github_adafruit_tv_b_gone_kit_tv_b_gone_3_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_tv_b_gone_kit_tv_b_gone_3_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_activity_adafruit_adaf_99532e`
+<!-- block-examples:end -->

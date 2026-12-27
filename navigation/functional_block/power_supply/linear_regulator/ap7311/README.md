@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ap7311
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [power_supply](../../README.md) / [linear_regulator](../README.md) / [ap7311](README.md)
 
-[functional_block_power_supply_linear_regulator_ap7311](../../../../../parts/functional_block_power_supply_linear_regulator_ap7311/README.md)
+[Part record](../../../../../parts/functional_block_power_supply_linear_regulator_ap7311/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 501c71](../../../../../parts/oomp_project_github_sparkfun_run_spot_run_sat_uplink_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_run_spot_run_sat_uplink_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_power_supply_linear_regulator_ap7311/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Sat Uplink · 501c71](../../../../../parts/oomp_project_github_sparkfun_run_spot_run_sat_uplink_current/README.md) | [B3](../../../../../parts/oomp_project_github_sparkfun_run_spot_run_sat_uplink_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_power_supply_linear_regulator_ap7311/example/example_0001/README.md) · Sat Uplink · B3
+<!-- block-examples:end -->

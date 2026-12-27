@@ -1,25 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Infrared
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../../README.md) / [input](../README.md) / [infrared](README.md)
 
-[functional_block_input_infrared](../../../../parts/functional_block_input_infrared/README.md)
+[Part record](../../../../parts/functional_block_input_infrared/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from a893dc](../../../../parts/oomp_project_github_adafruit_adafruit_sparkle_motion_pcb_adafruit_sparkle_motion_wled_friend_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_sparkle_motion_pcb_adafruit_sparkle_motion_wled_friend_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../parts/functional_block_input_infrared/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Sparkle Motion WLED Friend · a893dc](../../../../parts/oomp_project_github_adafruit_adafruit_sparkle_motion_pcb_adafruit_sparkle_motion_wled_friend_current/README.md) | [B33](../../../../parts/oomp_project_github_adafruit_adafruit_sparkle_motion_pcb_adafruit_sparkle_motion_wled_friend_current/oomp_normalized/presentation/functional_blocks.html#B33) | layout_001 | partial |
-| [Adafruit Circuit Playground Express · c074e0](../../../../parts/oomp_project_github_adafruit_adafruit_circuit_playground_express_pcb_adafruit_circuit_playground_express_current/README.md) | [B36](../../../../parts/oomp_project_github_adafruit_adafruit_circuit_playground_express_pcb_adafruit_circuit_playground_express_current/oomp_normalized/presentation/functional_blocks.html#B36) | layout_001 | proposed |
-| [Adafruit Fruit Jam · 1eab69](../../../../parts/oomp_project_github_adafruit_adafruit_fruit_jam_pcb_adafruit_fruit_jam_current/README.md) | [B67](../../../../parts/oomp_project_github_adafruit_adafruit_fruit_jam_pcb_adafruit_fruit_jam_current/oomp_normalized/presentation/functional_blocks.html#B67) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_input_infrared/example/example_0001/README.md) · Adafruit Fruit Jam · B67
+- [example_0002](../../../../parts/functional_block_input_infrared/example/example_0002/README.md) · Adafruit Sparkle Motion WLED Friend · B33
+- [example_0003](../../../../parts/functional_block_input_infrared/example/example_0003/README.md) · Adafruit Circuit Playground Express · B36
+<!-- block-examples:end -->

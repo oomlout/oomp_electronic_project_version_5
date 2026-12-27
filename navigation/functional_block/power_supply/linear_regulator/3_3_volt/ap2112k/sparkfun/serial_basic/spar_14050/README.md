@@ -1,12 +1,9 @@
-# spar_14050 · AP2112K
+<!-- block-examples:start -->
+# Power supply linear regulator 3.3 V ap2112k
 
-[Up one level](../README.md) · [Module record](../../../../../../../../../parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_sparkfun_serial_basic_spar_14050/README.md)
+[Parent function](../../../../../../../../../parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k/README.md) · [All examples](../../../../../../../../../parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k/example/README.md)
 
-**Power** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[power_supply](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply)\_[linear_regulator](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/linear_regulator)\_[3_3_volt](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/linear_regulator/3_3_volt)\_[ap2112k](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/linear_regulator/3_3_volt/ap2112k)\_[sparkfun](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/linear_regulator/3_3_volt/ap2112k/sparkfun)\_[serial_basic](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/linear_regulator/3_3_volt/ap2112k/sparkfun/serial_basic)\_[spar_14050](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/linear_regulator/3_3_volt/ap2112k/sparkfun/serial_basic/spar_14050)
+[example_0003 · Serial Basic CH340G](../../../../../../../../../parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k/example/example_0003/README.md)
 
-**Example** · [Serial Basic CH340G · AP2112K · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_sparkfun_serial_basic_spar_14050/index.html#dac161/B4)
-
-[<img src="../../../../../../../../../parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" width="520" alt="Serial Basic CH340G · AP2112K · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_sparkfun_serial_basic_spar_14050/index.html#dac161/B4)
-
-- [spar_14050 · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_sparkfun_serial_basic_spar_14050/index.html#dac161/B4)
-- [spar_d44969 · layout_002](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_sparkfun_serial_basic_spar_14050/index.html#d44969/B4)
+Former path · `functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_sparkfun_serial_basic_spar_14050`
+<!-- block-examples:end -->

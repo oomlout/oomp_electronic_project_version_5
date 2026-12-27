@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Power supply diode or
 
+[Parent function](../../../../../../parts/functional_block_power_supply_diode_or/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_diode_or/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Input paths
+[example_0004 · Adafruit bq25185 Breakout](../../../../../../parts/functional_block_power_supply_diode_or/example/example_0004/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_power_supply_diode_or_adafruit_adaf_3246a5](../../../../../../parts/functional_block_power_supply_diode_or_adafruit_adaf_3246a5/README.md)
-
-[![Example from 3246a5](../../../../../../parts/oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit bq25185 Breakout · 3246a5](../../../../../../parts/oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Adafruit bq25185 Breakout1 · 917c75](../../../../../../parts/oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout1_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout1_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_diode_or_adafruit_adaf_3246a5`
+<!-- block-examples:end -->

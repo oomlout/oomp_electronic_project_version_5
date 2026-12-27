@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Programming test points
 
+[Parent function](../../../../../../parts/functional_block_programming_test_points/README.md) · [All examples](../../../../../../parts/functional_block_programming_test_points/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Test points
+[example_0004 · Spark Fun Micro Mod Input and Display Carrier](../../../../../../parts/functional_block_programming_test_points/example/example_0004/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_programming_test_points_sparkfun_spar_eaa3a9](../../../../../../parts/functional_block_programming_test_points_sparkfun_spar_eaa3a9/README.md)
-
-[![Example from eaa3a9](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_input_and_display_carrier_spark_fun_micro_mod_input_and_display_carrier_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_input_and_display_carrier_spark_fun_micro_mod_input_and_display_carrier_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Micro Mod Input and Display Carrier · eaa3a9](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_input_and_display_carrier_spark_fun_micro_mod_input_and_display_carrier_current/README.md) | [B32](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_input_and_display_carrier_spark_fun_micro_mod_input_and_display_carrier_current/oomp_normalized/presentation/functional_blocks.html#B32) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_programming_test_points_sparkfun_spar_eaa3a9`
+<!-- block-examples:end -->

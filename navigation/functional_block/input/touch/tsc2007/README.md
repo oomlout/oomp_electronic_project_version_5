@@ -1,25 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tsc2007
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../../../README.md) / [input](../../README.md) / [touch](../README.md) / [tsc2007](README.md)
 
-[functional_block_input_touch_tsc2007](../../../../../parts/functional_block_input_touch_tsc2007/README.md)
+[Part record](../../../../../parts/functional_block_input_touch_tsc2007/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from e177d4](../../../../../parts/oomp_project_github_adafruit_adafruit_2_4_tft_feather_wing_pcb_adafruit_2_4in_tft_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_2_4_tft_feather_wing_pcb_adafruit_2_4in_tft_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../../parts/functional_block_input_touch_tsc2007/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit 2.4in TFT Feather Wing · e177d4](../../../../../parts/oomp_project_github_adafruit_adafruit_2_4_tft_feather_wing_pcb_adafruit_2_4in_tft_feather_wing_current/README.md) | [B23](../../../../../parts/oomp_project_github_adafruit_adafruit_2_4_tft_feather_wing_pcb_adafruit_2_4in_tft_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B23) | layout_001 | proposed |
-| [Adafruit TSC2007 · daa10f](../../../../../parts/oomp_project_github_adafruit_adafruit_tsc2007_pcb_adafruit_tsc2007_current/README.md) | [B15](../../../../../parts/oomp_project_github_adafruit_adafruit_tsc2007_pcb_adafruit_tsc2007_current/oomp_normalized/presentation/functional_blocks.html#B15) | layout_001 | proposed |
-| [Adafruit TFT 2.8in Resistive Touchshield · 5e9daf](../../../../../parts/oomp_project_github_adafruit_adafruit_2_8_tft_shield_v2_pcb_adafruit_tft_2_8in_resistive_touchshield_current/README.md) | [B34](../../../../../parts/oomp_project_github_adafruit_adafruit_2_8_tft_shield_v2_pcb_adafruit_tft_2_8in_resistive_touchshield_current/oomp_normalized/presentation/functional_blocks.html#B34) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_input_touch_tsc2007/example/example_0001/README.md) · Adafruit TFT 2.8in Resistive Touchshield · B34
+- [example_0002](../../../../../parts/functional_block_input_touch_tsc2007/example/example_0002/README.md) · Adafruit TSC2007 · B15
+- [example_0003](../../../../../parts/functional_block_input_touch_tsc2007/example/example_0003/README.md) · Adafruit 2.4in TFT Feather Wing · B23
+<!-- block-examples:end -->

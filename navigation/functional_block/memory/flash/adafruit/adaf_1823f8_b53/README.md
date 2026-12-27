@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Memory flash
 
+[Parent function](../../../../../../parts/functional_block_memory_flash/README.md) · [All examples](../../../../../../parts/functional_block_memory_flash/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Flash
+[example_0006 · Adafruit Hallowing M4](../../../../../../parts/functional_block_memory_flash/example/example_0006/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_memory_flash_adafruit_adaf_1823f8_b53](../../../../../../parts/functional_block_memory_flash_adafruit_adaf_1823f8_b53/README.md)
-
-[![Example from 1823f8](../../../../../../parts/oomp_project_github_adafruit_adafruit_hallowing_m4_pcb_adafruit_hallowing_m4_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_hallowing_m4_pcb_adafruit_hallowing_m4_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Hallowing M4 · 1823f8](../../../../../../parts/oomp_project_github_adafruit_adafruit_hallowing_m4_pcb_adafruit_hallowing_m4_current/README.md) | [B53](../../../../../../parts/oomp_project_github_adafruit_adafruit_hallowing_m4_pcb_adafruit_hallowing_m4_current/oomp_normalized/presentation/functional_blocks.html#B53) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_memory_flash_adafruit_adaf_1823f8_b53`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor current ina169
 
+[Parent function](../../../../../../../parts/functional_block_sensor_current_ina169/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_current_ina169/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# INA169
+[example_0003 · INA169 Breakout](../../../../../../../parts/functional_block_sensor_current_ina169/example/example_0003/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_current_ina169_sparkfun_spar_13a568](../../../../../../../parts/functional_block_sensor_current_ina169_sparkfun_spar_13a568/README.md)
-
-[![Example from 13a568](../../../../../../../parts/oomp_project_github_sparkfun_ina169_breakout_ina169_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_ina169_breakout_ina169_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [INA169 Breakout · 13a568](../../../../../../../parts/oomp_project_github_sparkfun_ina169_breakout_ina169_breakout_current/README.md) | [B3](../../../../../../../parts/oomp_project_github_sparkfun_ina169_breakout_ina169_breakout_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_current_ina169_sparkfun_spar_13a568`
+<!-- block-examples:end -->

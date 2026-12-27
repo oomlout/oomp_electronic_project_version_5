@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Protection esd
 
+[Parent function](../../../../../../parts/functional_block_protection_esd/README.md) · [All examples](../../../../../../parts/functional_block_protection_esd/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Esd
+[example_0017 · Spark Fun Lil Soundie Audio Player](../../../../../../parts/functional_block_protection_esd/example/example_0017/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_protection_esd_sparkfun_spar_4bbca2](../../../../../../parts/functional_block_protection_esd_sparkfun_spar_4bbca2/README.md)
-
-[![Example from 4bbca2](../../../../../../parts/oomp_project_github_sparkfun_lil_soundie_audio_player_spark_fun_lil_soundie_audio_player_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_lil_soundie_audio_player_spark_fun_lil_soundie_audio_player_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Lil Soundie Audio Player · 4bbca2](../../../../../../parts/oomp_project_github_sparkfun_lil_soundie_audio_player_spark_fun_lil_soundie_audio_player_current/README.md) | [B37](../../../../../../parts/oomp_project_github_sparkfun_lil_soundie_audio_player_spark_fun_lil_soundie_audio_player_current/oomp_normalized/presentation/functional_blocks.html#B37) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_protection_esd_sparkfun_spar_4bbca2`
+<!-- block-examples:end -->

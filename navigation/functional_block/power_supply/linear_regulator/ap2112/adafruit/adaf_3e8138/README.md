@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply linear regulator ap2112
 
+[Parent function](../../../../../../../parts/functional_block_power_supply_linear_regulator_ap2112/README.md) · [All examples](../../../../../../../parts/functional_block_power_supply_linear_regulator_ap2112/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# AP2112-3.3
+[example_0012 · Adafruit ESP32 S3 TFT Feather](../../../../../../../parts/functional_block_power_supply_linear_regulator_ap2112/example/example_0012/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_linear_regulator_ap2112_adafruit_adaf_3e8138](../../../../../../../parts/functional_block_power_supply_linear_regulator_ap2112_adafruit_adaf_3e8138/README.md)
-
-[![Example from 3e8138](../../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s3_tft_feather_pcb_adafruit_esp32_s3_tft_feather_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s3_tft_feather_pcb_adafruit_esp32_s3_tft_feather_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit ESP32 S3 TFT Feather · 3e8138](../../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s3_tft_feather_pcb_adafruit_esp32_s3_tft_feather_current/README.md) | [B9](../../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s3_tft_feather_pcb_adafruit_esp32_s3_tft_feather_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_linear_regulator_ap2112_adafruit_adaf_3e8138`
+<!-- block-examples:end -->

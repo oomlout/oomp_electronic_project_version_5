@@ -1,18 +1,21 @@
+<!-- block-examples:start -->
 # Reset
 
-<!-- square:start -->
-[Browse by function](../../../../docs/functional_blocks/programming/README.md) · [functional_block](../../README.md) / [programming](../README.md) / [reset](README.md)
+[functional_block](../../README.md) / [programming](../README.md) / [reset](README.md)
 
-[<img width="360" src="../../../../parts/oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/oomp_normalized/presentation/module_square.svg" alt="5fe10d modules">](../../../../parts/oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board)
+[Part record](../../../../parts/functional_block_programming_reset/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[Adafruit CH552 QT Py · 5fe10d](../../../../parts/oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board) · [Open B2 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5fe10d&block=B2)
-<!-- square:end -->
+## [Examples · 227](../../../../parts/functional_block_programming_reset/example/README.md)
 
+- [example_0001](../../../../parts/functional_block_programming_reset/example/example_0001/README.md) · Adafruit Mini TFT Wing · B17
+- [example_0002](../../../../parts/functional_block_programming_reset/example/example_0002/README.md) · Motor Shield v1.2 · B29
+- [example_0003](../../../../parts/functional_block_programming_reset/example/example_0003/README.md) · Adafruit DS3231 RTC Feather Wing · B10
+- [example_0004](../../../../parts/functional_block_programming_reset/example/example_0004/README.md) · Adafruit Pi TFT 2.4in HAT · B2
+- [example_0005](../../../../parts/functional_block_programming_reset/example/example_0005/README.md) · USB Boarduino 2.0 · B1
+- [example_0006](../../../../parts/functional_block_programming_reset/example/example_0006/README.md) · Adafruit 1.14 inch 240x135 Color TFT · B1
 
+## More specific functions
 
-[Up one level](../README.md) · [Module record](../../../../parts/functional_block_programming_reset/README.md)
-
-**Digital** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[programming](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/programming)\_[reset](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/programming/reset)
-
-Awaiting an assigned design.
-
+- [Dtr](dtr/README.md)
+- [Supervisor](supervisor/README.md)
+<!-- block-examples:end -->

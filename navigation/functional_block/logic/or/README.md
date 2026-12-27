@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Or
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../README.md) / [logic](../README.md) / [or](README.md)
 
-[functional_block_logic_or](../../../../parts/functional_block_logic_or/README.md)
+[Part record](../../../../parts/functional_block_logic_or/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from e7b816](../../../../parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_or_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_or_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/functional_block_logic_or/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [logic Blocks OR · e7b816](../../../../parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_or_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_or_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_logic_or/example/example_0001/README.md) · logic Blocks OR · B1
+<!-- block-examples:end -->

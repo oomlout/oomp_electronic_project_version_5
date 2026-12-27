@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator status
 
+[Parent function](../../../../../../parts/functional_block_indicator_status/README.md) · [All examples](../../../../../../parts/functional_block_indicator_status/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# LED polarity
+[example_0384 · Simon Tilts](../../../../../../parts/functional_block_indicator_status/example/example_0384/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_status_sparkfun_spar_39bdac_b3](../../../../../../parts/functional_block_indicator_status_sparkfun_spar_39bdac_b3/README.md)
-
-[![Example from 39bdac](../../../../../../parts/oomp_project_github_sparkfun_simon_tilts_simon_tilts_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_simon_tilts_simon_tilts_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Simon Tilts · 39bdac](../../../../../../parts/oomp_project_github_sparkfun_simon_tilts_simon_tilts_current/README.md) | [B3](../../../../../../parts/oomp_project_github_sparkfun_simon_tilts_simon_tilts_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_status_sparkfun_spar_39bdac_b3`
+<!-- block-examples:end -->

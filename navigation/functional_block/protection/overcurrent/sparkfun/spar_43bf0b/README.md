@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Protection overcurrent
 
+[Parent function](../../../../../../parts/functional_block_protection_overcurrent/README.md) · [All examples](../../../../../../parts/functional_block_protection_overcurrent/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Overcurrent
+[example_0034 · Sparkfun Mi P Pro Mini Pack](../../../../../../parts/functional_block_protection_overcurrent/example/example_0034/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_protection_overcurrent_sparkfun_spar_43bf0b](../../../../../../parts/functional_block_protection_overcurrent_sparkfun_spar_43bf0b/README.md)
-
-[![Example from 43bf0b](../../../../../../parts/oomp_project_github_sparkfun_mi_p_pro_mini_pack_sparkfun_mi_p_pro_mini_pack_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_mi_p_pro_mini_pack_sparkfun_mi_p_pro_mini_pack_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Sparkfun Mi P Pro Mini Pack · 43bf0b](../../../../../../parts/oomp_project_github_sparkfun_mi_p_pro_mini_pack_sparkfun_mi_p_pro_mini_pack_current/README.md) | [B28](../../../../../../parts/oomp_project_github_sparkfun_mi_p_pro_mini_pack_sparkfun_mi_p_pro_mini_pack_current/oomp_normalized/presentation/functional_blocks.html#B28) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_protection_overcurrent_sparkfun_spar_43bf0b`
+<!-- block-examples:end -->

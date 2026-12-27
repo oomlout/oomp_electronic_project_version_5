@@ -1,24 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Atsha204
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [security](../../README.md) / [authentication](../README.md) / [atsha204](README.md)
 
-[functional_block_security_authentication_atsha204](../../../../../parts/functional_block_security_authentication_atsha204/README.md)
+[Part record](../../../../../parts/functional_block_security_authentication_atsha204/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 7a87b0](../../../../../parts/oomp_project_github_sparkfun_crypto_shield_cryptoshield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_crypto_shield_cryptoshield_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_security_authentication_atsha204/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [cryptoshield · 7a87b0](../../../../../parts/oomp_project_github_sparkfun_crypto_shield_cryptoshield_current/README.md) | [B36](../../../../../parts/oomp_project_github_sparkfun_crypto_shield_cryptoshield_current/oomp_normalized/presentation/functional_blocks.html#B36) | layout_001 | proposed |
-| [electric imp shield · ba2ca5](../../../../../parts/oomp_project_github_sparkfun_electric_imp_shield_electric_imp_shield_current/README.md) | [B22](../../../../../parts/oomp_project_github_sparkfun_electric_imp_shield_electric_imp_shield_current/oomp_normalized/presentation/functional_blocks.html#B22) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_security_authentication_atsha204/example/example_0001/README.md) · cryptoshield · B36
+- [example_0002](../../../../../parts/functional_block_security_authentication_atsha204/example/example_0002/README.md) · electric imp shield · B22
+<!-- block-examples:end -->

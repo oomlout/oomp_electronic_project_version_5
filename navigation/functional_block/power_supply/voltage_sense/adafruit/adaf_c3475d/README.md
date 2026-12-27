@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply voltage sense
 
+[Parent function](../../../../../../parts/functional_block_power_supply_voltage_sense/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_voltage_sense/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# VCC monitor
+[example_0006 · adafruit flora mainboard](../../../../../../parts/functional_block_power_supply_voltage_sense/example/example_0006/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_voltage_sense_adafruit_adaf_c3475d](../../../../../../parts/functional_block_power_supply_voltage_sense_adafruit_adaf_c3475d/README.md)
-
-[![Example from c3475d](../../../../../../parts/oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [adafruit flora mainboard · c3475d](../../../../../../parts/oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_voltage_sense_adafruit_adaf_c3475d`
+<!-- block-examples:end -->

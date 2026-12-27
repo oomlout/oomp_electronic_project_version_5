@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply linear regulator
 
+[Parent function](../../../../../../parts/functional_block_power_supply_linear_regulator/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_linear_regulator/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# RT9080/AP2112-3.3
+[example_0016 · Adafruit Feather ESP32 S2rse TFT](../../../../../../parts/functional_block_power_supply_linear_regulator/example/example_0016/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_linear_regulator_adafruit_adaf_a2d62c_b10](../../../../../../parts/functional_block_power_supply_linear_regulator_adafruit_adaf_a2d62c_b10/README.md)
-
-[![Example from a2d62c](../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s2_reverse_tft_feather_pcb_adafruit_feather_esp32_s2rse_tft_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s2_reverse_tft_feather_pcb_adafruit_feather_esp32_s2rse_tft_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Feather ESP32 S2rse TFT · a2d62c](../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s2_reverse_tft_feather_pcb_adafruit_feather_esp32_s2rse_tft_current/README.md) | [B10](../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s2_reverse_tft_feather_pcb_adafruit_feather_esp32_s2rse_tft_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_linear_regulator_adafruit_adaf_a2d62c_b10`
+<!-- block-examples:end -->

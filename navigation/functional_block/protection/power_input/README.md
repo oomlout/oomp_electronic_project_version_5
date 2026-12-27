@@ -1,24 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Power input
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../README.md) / [protection](../README.md) / [power_input](README.md)
 
-[functional_block_protection_power_input](../../../../parts/functional_block_protection_power_input/README.md)
+[Part record](../../../../parts/functional_block_protection_power_input/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from cdefc3](../../../../parts/oomp_project_github_adafruit_adafruit_rgb_matrix_bonnet_pcb_adafruit_rgb_matrix_bonnet_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_rgb_matrix_bonnet_pcb_adafruit_rgb_matrix_bonnet_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../parts/functional_block_protection_power_input/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit RGB Matrix Bonnet · cdefc3](../../../../parts/oomp_project_github_adafruit_adafruit_rgb_matrix_bonnet_pcb_adafruit_rgb_matrix_bonnet_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_rgb_matrix_bonnet_pcb_adafruit_rgb_matrix_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit RGB Matrix HAT · b7d1fe](../../../../parts/oomp_project_github_adafruit_adafruit_rgb_matrix_hat_pcb_adafruit_rgb_matrix_hat_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_rgb_matrix_hat_pcb_adafruit_rgb_matrix_hat_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_protection_power_input/example/example_0001/README.md) · Adafruit RGB Matrix HAT · B1
+- [example_0002](../../../../parts/functional_block_protection_power_input/example/example_0002/README.md) · Adafruit RGB Matrix Bonnet · B1
+<!-- block-examples:end -->

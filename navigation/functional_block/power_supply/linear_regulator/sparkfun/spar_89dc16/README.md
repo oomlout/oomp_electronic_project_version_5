@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply linear regulator
 
+[Parent function](../../../../../../parts/functional_block_power_supply_linear_regulator/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_linear_regulator/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Logic supply
+[example_0089 · Spark Fun Pro Driver TC78 H670 FTG](../../../../../../parts/functional_block_power_supply_linear_regulator/example/example_0089/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_linear_regulator_sparkfun_spar_89dc16](../../../../../../parts/functional_block_power_supply_linear_regulator_sparkfun_spar_89dc16/README.md)
-
-[![Example from 89dc16](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_pro_driver_tc78_h670_ftg_spark_fun_pro_driver_tc78_h670_ftg_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_pro_driver_tc78_h670_ftg_spark_fun_pro_driver_tc78_h670_ftg_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Pro Driver TC78 H670 FTG · 89dc16](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_pro_driver_tc78_h670_ftg_spark_fun_pro_driver_tc78_h670_ftg_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_pro_driver_tc78_h670_ftg_spark_fun_pro_driver_tc78_h670_ftg_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_linear_regulator_sparkfun_spar_89dc16`
+<!-- block-examples:end -->

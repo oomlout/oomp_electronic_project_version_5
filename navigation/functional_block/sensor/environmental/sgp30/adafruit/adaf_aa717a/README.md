@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor environmental sgp30
 
+[Parent function](../../../../../../../parts/functional_block_sensor_environmental_sgp30/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_environmental_sgp30/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# SGP30
+[example_0001 · SGP30](../../../../../../../parts/functional_block_sensor_environmental_sgp30/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_environmental_sgp30_adafruit_adaf_aa717a](../../../../../../../parts/functional_block_sensor_environmental_sgp30_adafruit_adaf_aa717a/README.md)
-
-[![Example from aa717a](../../../../../../../parts/oomp_project_github_adafruit_adafruit_sgp30_pcb_sgp30_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_sgp30_pcb_sgp30_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SGP30 · aa717a](../../../../../../../parts/oomp_project_github_adafruit_adafruit_sgp30_pcb_sgp30_current/README.md) | [B6](../../../../../../../parts/oomp_project_github_adafruit_adafruit_sgp30_pcb_sgp30_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_environmental_sgp30_adafruit_adaf_aa717a`
+<!-- block-examples:end -->

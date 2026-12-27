@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply diode or lm66200
 
+[Parent function](../../../../../../../parts/functional_block_power_supply_diode_or_lm66200/README.md) · [All examples](../../../../../../../parts/functional_block_power_supply_diode_or_lm66200/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# LM66200
+[example_0001 · Adafruit LM66200 Ideal Diode Breakout](../../../../../../../parts/functional_block_power_supply_diode_or_lm66200/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_diode_or_lm66200_adafruit_adaf_89b582](../../../../../../../parts/functional_block_power_supply_diode_or_lm66200_adafruit_adaf_89b582/README.md)
-
-[![Example from 89b582](../../../../../../../parts/oomp_project_github_adafruit_adafruit_lm66200_pcb_adafruit_lm66200_ideal_diode_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_lm66200_pcb_adafruit_lm66200_ideal_diode_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit LM66200 Ideal Diode Breakout · 89b582](../../../../../../../parts/oomp_project_github_adafruit_adafruit_lm66200_pcb_adafruit_lm66200_ideal_diode_breakout_current/README.md) | [B1](../../../../../../../parts/oomp_project_github_adafruit_adafruit_lm66200_pcb_adafruit_lm66200_ideal_diode_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_diode_or_lm66200_adafruit_adaf_89b582`
+<!-- block-examples:end -->

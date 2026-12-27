@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # And gate
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../README.md) / [logic](../README.md) / [and_gate](README.md)
 
-[functional_block_logic_and_gate](../../../../parts/functional_block_logic_and_gate/README.md)
+[Part record](../../../../parts/functional_block_logic_and_gate/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 3cfcf5](../../../../parts/oomp_project_github_adafruit_ch55xduino_ch55x_reboot_tool_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_ch55xduino_ch55x_reboot_tool_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/functional_block_logic_and_gate/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ch55x Reboot Tool · 3cfcf5](../../../../parts/oomp_project_github_adafruit_ch55xduino_ch55x_reboot_tool_current/README.md) | [B19](../../../../parts/oomp_project_github_adafruit_ch55xduino_ch55x_reboot_tool_current/oomp_normalized/presentation/functional_blocks.html#B19) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_logic_and_gate/example/example_0001/README.md) · ch55x Reboot Tool · B19
+<!-- block-examples:end -->

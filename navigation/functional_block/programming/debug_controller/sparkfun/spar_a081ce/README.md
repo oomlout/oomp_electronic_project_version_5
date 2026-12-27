@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Programming debug controller
 
+[Parent function](../../../../../../parts/functional_block_programming_debug_controller/README.md) · [All examples](../../../../../../parts/functional_block_programming_debug_controller/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Debug controller
+[example_0002 · Artemis Dev Kit](../../../../../../parts/functional_block_programming_debug_controller/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_programming_debug_controller_sparkfun_spar_a081ce](../../../../../../parts/functional_block_programming_debug_controller_sparkfun_spar_a081ce/README.md)
-
-[![Example from a081ce](../../../../../../parts/oomp_project_github_sparkfun_artemis_dev_kit_artemis_dev_kit_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_artemis_dev_kit_artemis_dev_kit_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Artemis Dev Kit · a081ce](../../../../../../parts/oomp_project_github_sparkfun_artemis_dev_kit_artemis_dev_kit_current/README.md) | [B50](../../../../../../parts/oomp_project_github_sparkfun_artemis_dev_kit_artemis_dev_kit_current/oomp_normalized/presentation/functional_blocks.html#B50) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_programming_debug_controller_sparkfun_spar_a081ce`
+<!-- block-examples:end -->

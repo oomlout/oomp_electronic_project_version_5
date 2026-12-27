@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Protection overcurrent
 
+[Parent function](../../../../../../parts/functional_block_protection_overcurrent/README.md) · [All examples](../../../../../../parts/functional_block_protection_overcurrent/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Overcurrent
+[example_0074 · Spark Fun Serial USB Adapter i Pod Nike](../../../../../../parts/functional_block_protection_overcurrent/example/example_0074/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_protection_overcurrent_sparkfun_spar_d7f939](../../../../../../parts/functional_block_protection_overcurrent_sparkfun_spar_d7f939/README.md)
-
-[![Example from d7f939](../../../../../../parts/oomp_project_github_sparkfun_serial_usb_adapter_nike_i_pod_spark_fun_serial_usb_adapter_i_pod_nike_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_serial_usb_adapter_nike_i_pod_spark_fun_serial_usb_adapter_i_pod_nike_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Serial USB Adapter i Pod Nike · d7f939](../../../../../../parts/oomp_project_github_sparkfun_serial_usb_adapter_nike_i_pod_spark_fun_serial_usb_adapter_i_pod_nike_current/README.md) | [B12](../../../../../../parts/oomp_project_github_sparkfun_serial_usb_adapter_nike_i_pod_spark_fun_serial_usb_adapter_i_pod_nike_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_protection_overcurrent_sparkfun_spar_d7f939`
+<!-- block-examples:end -->

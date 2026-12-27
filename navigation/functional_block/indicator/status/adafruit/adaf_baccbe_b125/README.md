@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Indicator status
 
+[Parent function](../../../../../../parts/functional_block_indicator_status/README.md) · [All examples](../../../../../../parts/functional_block_indicator_status/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Status
+[example_0218 · Adafruit IS31 FL3741 Matrix](../../../../../../parts/functional_block_indicator_status/example/example_0218/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_indicator_status_adafruit_adaf_baccbe_b125](../../../../../../parts/functional_block_indicator_status_adafruit_adaf_baccbe_b125/README.md)
-
-[![Example from baccbe](../../../../../../parts/oomp_project_github_adafruit_adafruit_is31_fl3741_pcb_adafruit_is31_fl3741_matrix_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_is31_fl3741_pcb_adafruit_is31_fl3741_matrix_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit IS31 FL3741 Matrix · baccbe](../../../../../../parts/oomp_project_github_adafruit_adafruit_is31_fl3741_pcb_adafruit_is31_fl3741_matrix_current/README.md) | [B125](../../../../../../parts/oomp_project_github_adafruit_adafruit_is31_fl3741_pcb_adafruit_is31_fl3741_matrix_current/oomp_normalized/presentation/functional_blocks.html#B125) | layout_001 | proposed |
-| [Adafruit Eye Lights LED Glasses · 0577e4](../../../../../../parts/oomp_project_github_adafruit_adafruit_eye_lights_led_glasses_and_driver_pcb_adafruit_eye_lights_led_glasses_current/README.md) | [B52](../../../../../../parts/oomp_project_github_adafruit_adafruit_eye_lights_led_glasses_and_driver_pcb_adafruit_eye_lights_led_glasses_current/oomp_normalized/presentation/functional_blocks.html#B52) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_status_adafruit_adaf_baccbe_b125`
+<!-- block-examples:end -->

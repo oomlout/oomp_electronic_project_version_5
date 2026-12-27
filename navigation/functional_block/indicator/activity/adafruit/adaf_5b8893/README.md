@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator activity
 
+[Parent function](../../../../../../parts/functional_block_indicator_activity/README.md) · [All examples](../../../../../../parts/functional_block_indicator_activity/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Indicator
+[example_0135 · Adafruit USB Isolator](../../../../../../parts/functional_block_indicator_activity/example/example_0135/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_activity_adafruit_adaf_5b8893](../../../../../../parts/functional_block_indicator_activity_adafruit_adaf_5b8893/README.md)
-
-[![Example from 5b8893](../../../../../../parts/oomp_project_github_adafruit_adafruit_usb_isolator_pcb_adafruit_usb_isolator_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_usb_isolator_pcb_adafruit_usb_isolator_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit USB Isolator · 5b8893](../../../../../../parts/oomp_project_github_adafruit_adafruit_usb_isolator_pcb_adafruit_usb_isolator_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_usb_isolator_pcb_adafruit_usb_isolator_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_activity_adafruit_adaf_5b8893`
+<!-- block-examples:end -->

@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Sh1107
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [display](../../README.md) / [panel](../README.md) / [sh1107](README.md)
 
-[functional_block_display_panel_sh1107](../../../../../parts/functional_block_display_panel_sh1107/README.md)
+[Part record](../../../../../parts/functional_block_display_panel_sh1107/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from b35e43](../../../../../parts/oomp_project_github_adafruit_adafruit_oled_feather_wing_pcb_adafruit_128x64_oled_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_oled_feather_wing_pcb_adafruit_128x64_oled_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_display_panel_sh1107/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit 128x64 OLED Feather Wing · b35e43](../../../../../parts/oomp_project_github_adafruit_adafruit_oled_feather_wing_pcb_adafruit_128x64_oled_feather_wing_current/README.md) | [B2](../../../../../parts/oomp_project_github_adafruit_adafruit_oled_feather_wing_pcb_adafruit_128x64_oled_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_display_panel_sh1107/example/example_0001/README.md) · Adafruit 128x64 OLED Feather Wing · B2
+<!-- block-examples:end -->

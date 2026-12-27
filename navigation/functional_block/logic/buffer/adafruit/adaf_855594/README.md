@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Logic buffer
 
+[Parent function](../../../../../../parts/functional_block_logic_buffer/README.md) · [All examples](../../../../../../parts/functional_block_logic_buffer/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Buffer
+[example_0012 · Adafruit CC3000 shield](../../../../../../parts/functional_block_logic_buffer/example/example_0012/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_logic_buffer_adafruit_adaf_855594](../../../../../../parts/functional_block_logic_buffer_adafruit_adaf_855594/README.md)
-
-[![Example from 855594](../../../../../../parts/oomp_project_github_adafruit_adafruit_cc3000_shield_pcb_adafruit_cc3000_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_cc3000_shield_pcb_adafruit_cc3000_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit CC3000 shield · 855594](../../../../../../parts/oomp_project_github_adafruit_adafruit_cc3000_shield_pcb_adafruit_cc3000_shield_current/README.md) | [B23](../../../../../../parts/oomp_project_github_adafruit_adafruit_cc3000_shield_pcb_adafruit_cc3000_shield_current/oomp_normalized/presentation/functional_blocks.html#B23) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_logic_buffer_adafruit_adaf_855594`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Protection fuse
 
+[Parent function](../../../../../../parts/functional_block_protection_fuse/README.md) · [All examples](../../../../../../parts/functional_block_protection_fuse/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Fuse
+[example_0007 · Adafruit Py Portal Pynt](../../../../../../parts/functional_block_protection_fuse/example/example_0007/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_protection_fuse_adafruit_adaf_9c8c5a](../../../../../../parts/functional_block_protection_fuse_adafruit_adaf_9c8c5a/README.md)
-
-[![Example from 9c8c5a](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_pynt_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_pynt_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Py Portal Pynt · 9c8c5a](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_pynt_current/README.md) | [B57](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_pynt_current/oomp_normalized/presentation/functional_blocks.html#B57) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_protection_fuse_adafruit_adaf_9c8c5a`
+<!-- block-examples:end -->

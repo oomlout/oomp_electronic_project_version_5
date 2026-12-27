@@ -1,24 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Triac
 
-**2 boards** · 16 examples · No ideal selected
+[functional_block](../../README.md) / [drive](../README.md) / [triac](README.md)
 
-[functional_block_drive_triac](../../../../parts/functional_block_drive_triac/README.md)
+[Part record](../../../../parts/functional_block_drive_triac/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from d70410](../../../../parts/oomp_project_github_sparkfun_el_escudo_dos_spark_fun_el_escudo_dos_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_el_escudo_dos_spark_fun_el_escudo_dos_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 16](../../../../parts/functional_block_drive_triac/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun EL Escudo Dos · d70410](../../../../parts/oomp_project_github_sparkfun_el_escudo_dos_spark_fun_el_escudo_dos_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_el_escudo_dos_spark_fun_el_escudo_dos_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [EL Sequencer · 5cf2a6](../../../../parts/oomp_project_github_sparkfun_el_sequencer_el_sequencer_current/README.md) | [B2](../../../../parts/oomp_project_github_sparkfun_el_sequencer_el_sequencer_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_drive_triac/example/example_0001/README.md) · EL Sequencer · B2
+- [example_0002](../../../../parts/functional_block_drive_triac/example/example_0002/README.md) · EL Sequencer · B3
+- [example_0003](../../../../parts/functional_block_drive_triac/example/example_0003/README.md) · EL Sequencer · B4
+- [example_0004](../../../../parts/functional_block_drive_triac/example/example_0004/README.md) · EL Sequencer · B5
+- [example_0005](../../../../parts/functional_block_drive_triac/example/example_0005/README.md) · EL Sequencer · B6
+- [example_0006](../../../../parts/functional_block_drive_triac/example/example_0006/README.md) · EL Sequencer · B7
+<!-- block-examples:end -->

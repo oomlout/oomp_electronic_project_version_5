@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Memory eeprom
 
+[Parent function](../../../../../../parts/functional_block_memory_eeprom/README.md) · [All examples](../../../../../../parts/functional_block_memory_eeprom/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Eeprom
+[example_0017 · Micro ATX](../../../../../../parts/functional_block_memory_eeprom/example/example_0017/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_memory_eeprom_sparkfun_spar_db9253_b31](../../../../../../parts/functional_block_memory_eeprom_sparkfun_spar_db9253_b31/README.md)
-
-[![Example from db9253](../../../../../../parts/oomp_project_github_sparkfun_stupid_arduinos_micro_atx_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_stupid_arduinos_micro_atx_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Micro ATX · db9253](../../../../../../parts/oomp_project_github_sparkfun_stupid_arduinos_micro_atx_current/README.md) | [B31](../../../../../../parts/oomp_project_github_sparkfun_stupid_arduinos_micro_atx_current/oomp_normalized/presentation/functional_blocks.html#B31) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_memory_eeprom_sparkfun_spar_db9253_b31`
+<!-- block-examples:end -->

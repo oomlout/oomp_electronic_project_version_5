@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Current monitor
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../README.md) / [power_supply](../README.md) / [current_monitor](README.md)
 
-[functional_block_power_supply_current_monitor](../../../../parts/functional_block_power_supply_current_monitor/README.md)
+[Part record](../../../../parts/functional_block_power_supply_current_monitor/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from ee6433](../../../../parts/oomp_project_github_adafruit_adafruit_lm73100_ideal_diode_breakout_pcb_adafruit_lm73100_ideal_diode_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_lm73100_ideal_diode_breakout_pcb_adafruit_lm73100_ideal_diode_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/functional_block_power_supply_current_monitor/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit LM73100 Ideal Diode Breakout · ee6433](../../../../parts/oomp_project_github_adafruit_adafruit_lm73100_ideal_diode_breakout_pcb_adafruit_lm73100_ideal_diode_breakout_current/README.md) | [B8](../../../../parts/oomp_project_github_adafruit_adafruit_lm73100_ideal_diode_breakout_pcb_adafruit_lm73100_ideal_diode_breakout_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_power_supply_current_monitor/example/example_0001/README.md) · Adafruit LM73100 Ideal Diode Breakout · B8
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Programming reset bias
 
+[Parent function](../../../../../../parts/functional_block_programming_reset_bias/README.md) · [All examples](../../../../../../parts/functional_block_programming_reset_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Reset bias
+[example_0098 · u-blox NEO-F10N](../../../../../../parts/functional_block_programming_reset_bias/example/example_0098/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_programming_reset_bias_sparkfun_spar_3053ef](../../../../../../parts/functional_block_programming_reset_bias_sparkfun_spar_3053ef/README.md)
-
-[![Example from 3053ef](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_f10_n_ublox_neo_f10n_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_f10_n_ublox_neo_f10n_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [u-blox NEO-F10N · 3053ef](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_f10_n_ublox_neo_f10n_current/README.md) | [B26](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_f10_n_ublox_neo_f10n_current/oomp_normalized/presentation/functional_blocks.html#B26) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_programming_reset_bias_sparkfun_spar_3053ef`
+<!-- block-examples:end -->

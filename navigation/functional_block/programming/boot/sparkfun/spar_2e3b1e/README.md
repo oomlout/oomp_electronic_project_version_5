@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Programming boot
 
+[Parent function](../../../../../../parts/functional_block_programming_boot/README.md) · [All examples](../../../../../../parts/functional_block_programming_boot/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Boot input
+[example_0020 · esp8266 ir blaster](../../../../../../parts/functional_block_programming_boot/example/example_0020/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_programming_boot_sparkfun_spar_2e3b1e](../../../../../../parts/functional_block_programming_boot_sparkfun_spar_2e3b1e/README.md)
-
-[![Example from 2e3b1e](../../../../../../parts/oomp_project_github_sparkfun_esp8266_wi_fi_ir_blaster_esp8266_ir_blaster_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_esp8266_wi_fi_ir_blaster_esp8266_ir_blaster_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [esp8266 ir blaster · 2e3b1e](../../../../../../parts/oomp_project_github_sparkfun_esp8266_wi_fi_ir_blaster_esp8266_ir_blaster_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_esp8266_wi_fi_ir_blaster_esp8266_ir_blaster_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_programming_boot_sparkfun_spar_2e3b1e`
+<!-- block-examples:end -->

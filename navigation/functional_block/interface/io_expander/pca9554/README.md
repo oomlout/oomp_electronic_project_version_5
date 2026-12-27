@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Pca9554
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [interface](../../README.md) / [io_expander](../README.md) / [pca9554](README.md)
 
-[functional_block_interface_io_expander_pca9554](../../../../../parts/functional_block_interface_io_expander_pca9554/README.md)
+[Part record](../../../../../parts/functional_block_interface_io_expander_pca9554/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 9d26c0](../../../../../parts/oomp_project_github_adafruit_adafruit_qualia_s3_rgb666_pcb_adafruit_qualia_s3_rgb666_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_qualia_s3_rgb666_pcb_adafruit_qualia_s3_rgb666_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_interface_io_expander_pca9554/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Qualia S3 RGB666 · 9d26c0](../../../../../parts/oomp_project_github_adafruit_adafruit_qualia_s3_rgb666_pcb_adafruit_qualia_s3_rgb666_current/README.md) | [B39](../../../../../parts/oomp_project_github_adafruit_adafruit_qualia_s3_rgb666_pcb_adafruit_qualia_s3_rgb666_current/oomp_normalized/presentation/functional_blocks.html#B39) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_interface_io_expander_pca9554/example/example_0001/README.md) · Adafruit Qualia S3 RGB666 · B39
+<!-- block-examples:end -->

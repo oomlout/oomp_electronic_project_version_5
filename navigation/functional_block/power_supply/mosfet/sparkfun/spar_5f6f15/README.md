@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply mosfet
 
+[Parent function](../../../../../../parts/functional_block_power_supply_mosfet/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_mosfet/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Input FET
+[example_0007 · Gator Log](../../../../../../parts/functional_block_power_supply_mosfet/example/example_0007/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_mosfet_sparkfun_spar_5f6f15](../../../../../../parts/functional_block_power_supply_mosfet_sparkfun_spar_5f6f15/README.md)
-
-[![Example from 5f6f15](../../../../../../parts/oomp_project_github_sparkfun_gator_log_gator_log_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_gator_log_gator_log_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Gator Log · 5f6f15](../../../../../../parts/oomp_project_github_sparkfun_gator_log_gator_log_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_gator_log_gator_log_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_mosfet_sparkfun_spar_5f6f15`
+<!-- block-examples:end -->

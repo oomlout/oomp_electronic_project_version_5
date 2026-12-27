@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Mpl115a2
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [environmental](../README.md) / [mpl115a2](README.md)
 
-[functional_block_sensor_environmental_mpl115a2](../../../../../parts/functional_block_sensor_environmental_mpl115a2/README.md)
+[Part record](../../../../../parts/functional_block_sensor_environmental_mpl115a2/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 60a096](../../../../../parts/oomp_project_github_adafruit_adafruit_mpl115_a2_breakout_pcb_adafruit_mpl115_a2_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_mpl115_a2_breakout_pcb_adafruit_mpl115_a2_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_sensor_environmental_mpl115a2/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MPL115 A2 Breakout · 60a096](../../../../../parts/oomp_project_github_adafruit_adafruit_mpl115_a2_breakout_pcb_adafruit_mpl115_a2_breakout_current/README.md) | [B2](../../../../../parts/oomp_project_github_adafruit_adafruit_mpl115_a2_breakout_pcb_adafruit_mpl115_a2_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_environmental_mpl115a2/example/example_0001/README.md) · Adafruit MPL115 A2 Breakout · B2
+<!-- block-examples:end -->

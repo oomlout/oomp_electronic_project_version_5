@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Programming reset bias
 
+[Parent function](../../../../../../parts/functional_block_programming_reset_bias/README.md) · [All examples](../../../../../../parts/functional_block_programming_reset_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Reset bias
+[example_0013 · Adafruit MPR pressure sensor](../../../../../../parts/functional_block_programming_reset_bias/example/example_0013/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_programming_reset_bias_adafruit_adaf_267362_b8](../../../../../../parts/functional_block_programming_reset_bias_adafruit_adaf_267362_b8/README.md)
-
-[![Example from 267362](../../../../../../parts/oomp_project_github_adafruit_adafruit_mprls_pressure_sensor_breakout_pcb_adafruit_mpr_pressure_sensor_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_mprls_pressure_sensor_breakout_pcb_adafruit_mpr_pressure_sensor_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MPR pressure sensor · 267362](../../../../../../parts/oomp_project_github_adafruit_adafruit_mprls_pressure_sensor_breakout_pcb_adafruit_mpr_pressure_sensor_current/README.md) | [B8](../../../../../../parts/oomp_project_github_adafruit_adafruit_mprls_pressure_sensor_breakout_pcb_adafruit_mpr_pressure_sensor_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_programming_reset_bias_adafruit_adaf_267362_b8`
+<!-- block-examples:end -->

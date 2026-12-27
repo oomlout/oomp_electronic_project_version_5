@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Scd30
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [environmental](../README.md) / [scd30](README.md)
 
-[functional_block_sensor_environmental_scd30](../../../../../parts/functional_block_sensor_environmental_scd30/README.md)
+[Part record](../../../../../parts/functional_block_sensor_environmental_scd30/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 6972ad](../../../../../parts/oomp_project_github_adafruit_adafruit_scd_30_pcb_adafruit_scd30_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_scd_30_pcb_adafruit_scd30_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_sensor_environmental_scd30/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit SCD30 · 6972ad](../../../../../parts/oomp_project_github_adafruit_adafruit_scd_30_pcb_adafruit_scd30_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_scd_30_pcb_adafruit_scd30_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_environmental_scd30/example/example_0001/README.md) · Adafruit SCD30 · B1
+<!-- block-examples:end -->

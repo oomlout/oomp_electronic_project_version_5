@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Input switch
 
+[Parent function](../../../../../../parts/functional_block_input_switch/README.md) · [All examples](../../../../../../parts/functional_block_input_switch/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Switch
+[example_0080 · Gamepad Seesaw QT](../../../../../../parts/functional_block_input_switch/example/example_0080/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_input_switch_adafruit_adaf_26d0b0_b11](../../../../../../parts/functional_block_input_switch_adafruit_adaf_26d0b0_b11/README.md)
-
-[![Example from 26d0b0](../../../../../../parts/oomp_project_github_adafruit_adafruit_mini_i2_c_gamepad_pcb_gamepad_seesaw_qt_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_mini_i2_c_gamepad_pcb_gamepad_seesaw_qt_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Gamepad Seesaw QT · 26d0b0](../../../../../../parts/oomp_project_github_adafruit_adafruit_mini_i2_c_gamepad_pcb_gamepad_seesaw_qt_current/README.md) | [B11](../../../../../../parts/oomp_project_github_adafruit_adafruit_mini_i2_c_gamepad_pcb_gamepad_seesaw_qt_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_input_switch_adafruit_adaf_26d0b0_b11`
+<!-- block-examples:end -->

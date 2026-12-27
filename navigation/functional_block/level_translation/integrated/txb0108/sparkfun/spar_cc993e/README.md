@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Level translation integrated txb0108
 
+[Parent function](../../../../../../../parts/functional_block_level_translation_integrated_txb0108/README.md) · [All examples](../../../../../../../parts/functional_block_level_translation_integrated_txb0108/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Card translation
+[example_0011 · Micro SD Block](../../../../../../../parts/functional_block_level_translation_integrated_txb0108/example/example_0011/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_level_translation_integrated_txb0108_sparkfun_spar_cc993e](../../../../../../../parts/functional_block_level_translation_integrated_txb0108_sparkfun_spar_cc993e/README.md)
-
-[![Example from cc993e](../../../../../../../parts/oomp_project_github_sparkfun_edison_micro_sd_block_micro_sd_block_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_edison_micro_sd_block_micro_sd_block_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Micro SD Block · cc993e](../../../../../../../parts/oomp_project_github_sparkfun_edison_micro_sd_block_micro_sd_block_current/README.md) | [B1](../../../../../../../parts/oomp_project_github_sparkfun_edison_micro_sd_block_micro_sd_block_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_level_translation_integrated_txb0108_sparkfun_spar_cc993e`
+<!-- block-examples:end -->

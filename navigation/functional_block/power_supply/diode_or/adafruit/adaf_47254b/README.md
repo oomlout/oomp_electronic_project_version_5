@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply diode or
 
+[Parent function](../../../../../../parts/functional_block_power_supply_diode_or/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_diode_or/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Diode or
+[example_0007 · Adafruit Bluefruit LE Micro](../../../../../../parts/functional_block_power_supply_diode_or/example/example_0007/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_diode_or_adafruit_adaf_47254b](../../../../../../parts/functional_block_power_supply_diode_or_adafruit_adaf_47254b/README.md)
-
-[![Example from 47254b](../../../../../../parts/oomp_project_github_adafruit_adafruit_bluefruit_le_micro_pcb_adafruit_bluefruit_le_micro_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_bluefruit_le_micro_pcb_adafruit_bluefruit_le_micro_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Bluefruit LE Micro · 47254b](../../../../../../parts/oomp_project_github_adafruit_adafruit_bluefruit_le_micro_pcb_adafruit_bluefruit_le_micro_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_adafruit_bluefruit_le_micro_pcb_adafruit_bluefruit_le_micro_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_diode_or_adafruit_adaf_47254b`
+<!-- block-examples:end -->

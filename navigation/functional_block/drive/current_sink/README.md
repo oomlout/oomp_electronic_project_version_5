@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Current sink
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../README.md) / [drive](../README.md) / [current_sink](README.md)
 
-[functional_block_drive_current_sink](../../../../parts/functional_block_drive_current_sink/README.md)
+[Part record](../../../../parts/functional_block_drive_current_sink/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from c92542](../../../../parts/oomp_project_github_sparkfun_variable_load_variable_load_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_variable_load_variable_load_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/functional_block_drive_current_sink/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Variable Load · c92542](../../../../parts/oomp_project_github_sparkfun_variable_load_variable_load_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_variable_load_variable_load_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_drive_current_sink/example/example_0001/README.md) · Variable Load · B1
+<!-- block-examples:end -->

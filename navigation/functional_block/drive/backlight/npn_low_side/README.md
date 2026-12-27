@@ -1,24 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Npn low side
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [drive](../../README.md) / [backlight](../README.md) / [npn_low_side](README.md)
 
-[functional_block_drive_backlight_npn_low_side](../../../../../parts/functional_block_drive_backlight_npn_low_side/README.md)
+[Part record](../../../../../parts/functional_block_drive_backlight_npn_low_side/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 4cad27](../../../../../parts/oomp_project_github_adafruit_adafruit_0_96_160x80_tft_display_breakout_pcb_adafruit_0_96in_160x80_tft_display_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_0_96_160x80_tft_display_breakout_pcb_adafruit_0_96in_160x80_tft_display_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_drive_backlight_npn_low_side/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit 160x80 TFT · 4cad27](../../../../../parts/oomp_project_github_adafruit_adafruit_0_96_160x80_tft_display_breakout_pcb_adafruit_0_96in_160x80_tft_display_current/README.md) | [B6](../../../../../parts/oomp_project_github_adafruit_adafruit_0_96_160x80_tft_display_breakout_pcb_adafruit_0_96in_160x80_tft_display_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [I2C SPI LCD Backpack · fa8031](../../../../../parts/oomp_project_github_adafruit_adafruit_i2_c_spi_lcd_backpack_pcb_i2c_spi_lcd_backpack_current/README.md) | [B4](../../../../../parts/oomp_project_github_adafruit_adafruit_i2_c_spi_lcd_backpack_pcb_i2c_spi_lcd_backpack_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_drive_backlight_npn_low_side/example/example_0001/README.md) · Adafruit 160x80 TFT · B6
+- [example_0002](../../../../../parts/functional_block_drive_backlight_npn_low_side/example/example_0002/README.md) · I2C SPI LCD Backpack · B4
+<!-- block-examples:end -->

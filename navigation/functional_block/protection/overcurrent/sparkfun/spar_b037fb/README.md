@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Protection overcurrent
 
+[Parent function](../../../../../../parts/functional_block_protection_overcurrent/README.md) · [All examples](../../../../../../parts/functional_block_protection_overcurrent/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Overcurrent
+[example_0066 · USB C Host Shield](../../../../../../parts/functional_block_protection_overcurrent/example/example_0066/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_protection_overcurrent_sparkfun_spar_b037fb](../../../../../../parts/functional_block_protection_overcurrent_sparkfun_spar_b037fb/README.md)
-
-[![Example from b037fb](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_usb_c_host_shield_usb_c_host_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_usb_c_host_shield_usb_c_host_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [USB C Host Shield · b037fb](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_usb_c_host_shield_usb_c_host_shield_current/README.md) | [B32](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_usb_c_host_shield_usb_c_host_shield_current/oomp_normalized/presentation/functional_blocks.html#B32) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_protection_overcurrent_sparkfun_spar_b037fb`
+<!-- block-examples:end -->

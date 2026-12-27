@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Memory removable
 
+[Parent function](../../../../../../parts/functional_block_memory_removable/README.md) · [All examples](../../../../../../parts/functional_block_memory_removable/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# microSD
+[example_0023 · Adafruit Feather RP2040 Adalogger](../../../../../../parts/functional_block_memory_removable/example/example_0023/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_memory_removable_adafruit_adaf_52d1e8](../../../../../../parts/functional_block_memory_removable_adafruit_adaf_52d1e8/README.md)
-
-[![Example from 52d1e8](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_adalogger_pcb_adafruit_feather_rp2040_adalogger_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_adalogger_pcb_adafruit_feather_rp2040_adalogger_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Feather RP2040 Adalogger · 52d1e8](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_adalogger_pcb_adafruit_feather_rp2040_adalogger_current/README.md) | [B6](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_adalogger_pcb_adafruit_feather_rp2040_adalogger_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_memory_removable_adafruit_adaf_52d1e8`
+<!-- block-examples:end -->

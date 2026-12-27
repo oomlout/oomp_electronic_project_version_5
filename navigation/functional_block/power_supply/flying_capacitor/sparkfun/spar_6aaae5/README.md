@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply flying capacitor
 
+[Parent function](../../../../../../parts/functional_block_power_supply_flying_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_flying_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Flying capacitor
+[example_0006 · Big Easy Driver](../../../../../../parts/functional_block_power_supply_flying_capacitor/example/example_0006/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_flying_capacitor_sparkfun_spar_6aaae5](../../../../../../parts/functional_block_power_supply_flying_capacitor_sparkfun_spar_6aaae5/README.md)
-
-[![Example from 6aaae5](../../../../../../parts/oomp_project_github_sparkfun_big_easy_driver_big_easy_driver_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_big_easy_driver_big_easy_driver_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Big Easy Driver · 6aaae5](../../../../../../parts/oomp_project_github_sparkfun_big_easy_driver_big_easy_driver_current/README.md) | [B38](../../../../../../parts/oomp_project_github_sparkfun_big_easy_driver_big_easy_driver_current/oomp_normalized/presentation/functional_blocks.html#B38) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_flying_capacitor_sparkfun_spar_6aaae5`
+<!-- block-examples:end -->

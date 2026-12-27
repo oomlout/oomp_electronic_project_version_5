@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply bypass
 
+[Parent function](../../../../../../parts/functional_block_power_supply_bypass/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_bypass/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bypass
+[example_0166 · feather ice40](../../../../../../parts/functional_block_power_supply_bypass/example/example_0166/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_bypass_adafruit_adaf_26a310_b3](../../../../../../parts/functional_block_power_supply_bypass_adafruit_adaf_26a310_b3/README.md)
-
-[![Example from 26a310](../../../../../../parts/oomp_project_github_adafruit_feather_ice40_pcb_feather_ice40_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_feather_ice40_pcb_feather_ice40_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [feather ice40 · 26a310](../../../../../../parts/oomp_project_github_adafruit_feather_ice40_pcb_feather_ice40_current/README.md) | [B3](../../../../../../parts/oomp_project_github_adafruit_feather_ice40_pcb_feather_ice40_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_bypass_adafruit_adaf_26a310_b3`
+<!-- block-examples:end -->

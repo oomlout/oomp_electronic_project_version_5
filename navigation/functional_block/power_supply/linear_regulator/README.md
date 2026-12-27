@@ -1,28 +1,66 @@
+<!-- block-examples:start -->
 # Linear regulator
 
-<!-- square:start -->
-[Browse by function](../../../../docs/functional_blocks/power_supply/README.md) · [functional_block](../../README.md) / [power_supply](../README.md) / [linear_regulator](README.md)
+[functional_block](../../README.md) / [power_supply](../README.md) / [linear_regulator](README.md)
 
-[<img width="360" src="../../../../parts/oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/oomp_normalized/presentation/module_square.svg" alt="5fe10d modules">](../../../../parts/oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board)
+[Part record](../../../../parts/functional_block_power_supply_linear_regulator/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[Adafruit CH552 QT Py · 5fe10d](../../../../parts/oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board) · [Open B6 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5fe10d&block=B6)
+## [Examples · 131](../../../../parts/functional_block_power_supply_linear_regulator/example/README.md)
 
-[Adafruit QT Py CH32 V203 · 6cb89c](../../../../parts/oomp_project_github_adafruit_adafruit_qt_py_ch32_v203_pcb_adafruit_qt_py_ch32_v203_current/README.md#inside-the-board)
-<!-- square:end -->
+- [example_0001](../../../../parts/functional_block_power_supply_linear_regulator/example/example_0001/README.md) · Adafruit Matrix Portal S3 · B8
+- [example_0002](../../../../parts/functional_block_power_supply_linear_regulator/example/example_0002/README.md) · Adafruit ESP32 S3rse TFT Feather · B9
+- [example_0003](../../../../parts/functional_block_power_supply_linear_regulator/example/example_0003/README.md) · Adafruit ESP32 S3rse TFT Feather · B10
+- [example_0004](../../../../parts/functional_block_power_supply_linear_regulator/example/example_0004/README.md) · Adafruit Feather RP2040 · B6
+- [example_0005](../../../../parts/functional_block_power_supply_linear_regulator/example/example_0005/README.md) · Adafruit Fruit Jam · B12
+- [example_0006](../../../../parts/functional_block_power_supply_linear_regulator/example/example_0006/README.md) · Metro THM+LDO · B6
 
+## More specific functions
 
-
-[Up one level](../README.md) · [Module record](../../../../parts/functional_block_power_supply_linear_regulator/README.md)
-
-**Power** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[power_supply](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply)\_[linear_regulator](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/linear_regulator)
-
-**Example** · [Serial Basic CH340G · AP2112K · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_sparkfun_serial_basic_spar_14050/index.html#dac161/B4)
-
-[<img src="../../../../parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" width="520" alt="Serial Basic CH340G · AP2112K · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_sparkfun_serial_basic_spar_14050/index.html#dac161/B4)
-
-## Explore
-
-| [3.3 v](3_3_volt/README.md) · Power · 6 |
-| :---: |
-| [<img width="245" src="../../../../parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" alt="Serial Basic CH340G">](3_3_volt/README.md) |
-
+- [3.3 V](3_3_volt/README.md)
+- [7805](7805/README.md)
+- [Adjustable](adjustable/README.md)
+- [Adp160](adp160/README.md)
+- [Ams1117](ams1117/README.md)
+- [Ap2112](ap2112/README.md)
+- [AP2112K](ap2112k/README.md)
+- [Ap2127](ap2127/README.md)
+- [Ap2202](ap2202/README.md)
+- [Ap7311](ap7311/README.md)
+- [Ap7312](ap7312/README.md)
+- [Ap7361c](ap7361c/README.md)
+- [Lm1117](lm1117/README.md)
+- [Lm2931](lm2931/README.md)
+- [Lm2940](lm2940/README.md)
+- [Lm317](lm317/README.md)
+- [Lm7805](lm7805/README.md)
+- [Lm78l05](lm78l05/README.md)
+- [Lp298](lp298/README.md)
+- [Lp298533](lp298533/README.md)
+- [Lp5907](lp5907/README.md)
+- [Lt1117](lt1117/README.md)
+- [Mcp1700](mcp1700/README.md)
+- [Mcp1703](mcp1703/README.md)
+- [Mic5202](mic5202/README.md)
+- [Mic5205](mic5205/README.md)
+- [Mic520533](mic520533/README.md)
+- [Mic5216](mic5216/README.md)
+- [Mic5219](mic5219/README.md)
+- [Mic521930](mic521930/README.md)
+- [Mic521933](mic521933/README.md)
+- [Mic5225](mic5225/README.md)
+- [Mic522518](mic522518/README.md)
+- [Mic522528](mic522528/README.md)
+- [Mic522533](mic522533/README.md)
+- [Mic52255](mic52255/README.md)
+- [Mic522550](mic522550/README.md)
+- [Ncp115](ncp115/README.md)
+- [Rt9080](rt9080/README.md)
+- [Rt9193](rt9193/README.md)
+- [Se5218](se5218/README.md)
+- [Sp6214](sp6214/README.md)
+- [Spx3819](spx3819/README.md)
+- [Tlv743](tlv743/README.md)
+- [Vregsot23](vregsot23/README.md)
+- [Xc6206](xc6206/README.md)
+- [Xc6222](xc6222/README.md)
+<!-- block-examples:end -->

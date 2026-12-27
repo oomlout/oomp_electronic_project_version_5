@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Memory removable
 
+[Parent function](../../../../../../parts/functional_block_memory_removable/README.md) · [All examples](../../../../../../parts/functional_block_memory_removable/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Removable
+[example_0030 · mcumev4minkeys7789](../../../../../../parts/functional_block_memory_removable/example/example_0030/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_memory_removable_adafruit_adaf_88761c](../../../../../../parts/functional_block_memory_removable_adafruit_adaf_88761c/README.md)
-
-[![Example from 88761c](../../../../../../parts/oomp_project_github_adafruit_mcume_mcumev4minkeys7789_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_mcume_mcumev4minkeys7789_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [mcumev4minkeys7789 · 88761c](../../../../../../parts/oomp_project_github_adafruit_mcume_mcumev4minkeys7789_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_mcume_mcumev4minkeys7789_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_memory_removable_adafruit_adaf_88761c`
+<!-- block-examples:end -->

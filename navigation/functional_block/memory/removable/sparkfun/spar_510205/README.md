@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Memory removable
 
+[Parent function](../../../../../../parts/functional_block_memory_removable/README.md) · [All examples](../../../../../../parts/functional_block_memory_removable/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Removable
+[example_0073 · Logomatic](../../../../../../parts/functional_block_memory_removable/example/example_0073/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_memory_removable_sparkfun_spar_510205](../../../../../../parts/functional_block_memory_removable_sparkfun_spar_510205/README.md)
-
-[![Example from 510205](../../../../../../parts/oomp_project_github_sparkfun_logomatic_logomatic_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_logomatic_logomatic_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Logomatic · 510205](../../../../../../parts/oomp_project_github_sparkfun_logomatic_logomatic_current/README.md) | [B40](../../../../../../parts/oomp_project_github_sparkfun_logomatic_logomatic_current/oomp_normalized/presentation/functional_blocks.html#B40) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_memory_removable_sparkfun_spar_510205`
+<!-- block-examples:end -->

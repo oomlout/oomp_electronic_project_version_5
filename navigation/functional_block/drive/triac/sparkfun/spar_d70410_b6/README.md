@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Drive triac
 
+[Parent function](../../../../../../parts/functional_block_drive_triac/README.md) · [All examples](../../../../../../parts/functional_block_drive_triac/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# EL F
+[example_0014 · Spark Fun EL Escudo Dos](../../../../../../parts/functional_block_drive_triac/example/example_0014/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_drive_triac_sparkfun_spar_d70410_b6](../../../../../../parts/functional_block_drive_triac_sparkfun_spar_d70410_b6/README.md)
-
-[![Example from d70410](../../../../../../parts/oomp_project_github_sparkfun_el_escudo_dos_spark_fun_el_escudo_dos_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_el_escudo_dos_spark_fun_el_escudo_dos_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun EL Escudo Dos · d70410](../../../../../../parts/oomp_project_github_sparkfun_el_escudo_dos_spark_fun_el_escudo_dos_current/README.md) | [B6](../../../../../../parts/oomp_project_github_sparkfun_el_escudo_dos_spark_fun_el_escudo_dos_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_drive_triac_sparkfun_spar_d70410_b6`
+<!-- block-examples:end -->

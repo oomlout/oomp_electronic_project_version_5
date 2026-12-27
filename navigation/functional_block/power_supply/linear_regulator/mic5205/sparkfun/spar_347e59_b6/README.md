@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply linear regulator mic5205
 
+[Parent function](../../../../../../../parts/functional_block_power_supply_linear_regulator_mic5205/README.md) · [All examples](../../../../../../../parts/functional_block_power_supply_linear_regulator_mic5205/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# MIC5205 3V3
+[example_0003 · Bus Piratea](../../../../../../../parts/functional_block_power_supply_linear_regulator_mic5205/example/example_0003/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_linear_regulator_mic5205_sparkfun_spar_347e59_b6](../../../../../../../parts/functional_block_power_supply_linear_regulator_mic5205_sparkfun_spar_347e59_b6/README.md)
-
-[![Example from 347e59](../../../../../../../parts/oomp_project_github_sparkfun_bus_pirate_bus_piratea_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_bus_pirate_bus_piratea_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Bus Piratea · 347e59](../../../../../../../parts/oomp_project_github_sparkfun_bus_pirate_bus_piratea_current/README.md) | [B6](../../../../../../../parts/oomp_project_github_sparkfun_bus_pirate_bus_piratea_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_linear_regulator_mic5205_sparkfun_spar_347e59_b6`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Lighting addressable led ws2812
 
+[Parent function](../../../../../../../parts/functional_block_lighting_addressable_led_ws2812/README.md) · [All examples](../../../../../../../parts/functional_block_lighting_addressable_led_ws2812/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Ws2812
+[example_0069 · Adafruit Py Portal Pynt](../../../../../../../parts/functional_block_lighting_addressable_led_ws2812/example/example_0069/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_lighting_addressable_led_ws2812_adafruit_adaf_9c8c5a](../../../../../../../parts/functional_block_lighting_addressable_led_ws2812_adafruit_adaf_9c8c5a/README.md)
-
-[![Example from 9c8c5a](../../../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_pynt_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_pynt_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Py Portal Pynt · 9c8c5a](../../../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_pynt_current/README.md) | [B38](../../../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_pynt_current/oomp_normalized/presentation/functional_blocks.html#B38) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_lighting_addressable_led_ws2812_adafruit_adaf_9c8c5a`
+<!-- block-examples:end -->

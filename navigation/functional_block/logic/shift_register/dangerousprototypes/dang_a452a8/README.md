@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Logic shift register
 
+[Parent function](../../../../../../parts/functional_block_logic_shift_register/README.md) · [All examples](../../../../../../parts/functional_block_logic_shift_register/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Shift register
+[example_0004 · buspirate5_hardware](../../../../../../parts/functional_block_logic_shift_register/example/example_0004/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_logic_shift_register_dangerousprototypes_dang_a452a8](../../../../../../parts/functional_block_logic_shift_register_dangerousprototypes_dang_a452a8/README.md)
-
-[![Example from a452a8](../../../../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [buspirate5_hardware · a452a8](../../../../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/README.md) | [B151](../../../../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/oomp_normalized/presentation/functional_blocks.html#B151) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_logic_shift_register_dangerousprototypes_dang_a452a8`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Drive relay
 
+[Parent function](../../../../../../parts/functional_block_drive_relay/README.md) · [All examples](../../../../../../parts/functional_block_drive_relay/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Relay driver
+[example_0007 · Spark Fun Beefcake Relay Control Kit](../../../../../../parts/functional_block_drive_relay/example/example_0007/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_drive_relay_sparkfun_spar_d41792](../../../../../../parts/functional_block_drive_relay_sparkfun_spar_d41792/README.md)
-
-[![Example from d41792](../../../../../../parts/oomp_project_github_sparkfun_beefcake_relay_control_kit_spark_fun_beefcake_relay_control_kit_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_beefcake_relay_control_kit_spark_fun_beefcake_relay_control_kit_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Beefcake Relay Control Kit · d41792](../../../../../../parts/oomp_project_github_sparkfun_beefcake_relay_control_kit_spark_fun_beefcake_relay_control_kit_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_beefcake_relay_control_kit_spark_fun_beefcake_relay_control_kit_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_drive_relay_sparkfun_spar_d41792`
+<!-- block-examples:end -->

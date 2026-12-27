@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply bypass
 
+[Parent function](../../../../../../parts/functional_block_power_supply_bypass/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_bypass/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bypass
+[example_0529 · Adafruit Py Badge](../../../../../../parts/functional_block_power_supply_bypass/example/example_0529/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_bypass_adafruit_adaf_8dc4e5_b69](../../../../../../parts/functional_block_power_supply_bypass_adafruit_adaf_8dc4e5_b69/README.md)
-
-[![Example from 8dc4e5](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_badge_pcb_adafruit_py_badge_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_badge_pcb_adafruit_py_badge_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Py Badge · 8dc4e5](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_badge_pcb_adafruit_py_badge_current/README.md) | [B69](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_badge_pcb_adafruit_py_badge_current/oomp_normalized/presentation/functional_blocks.html#B69) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_bypass_adafruit_adaf_8dc4e5_b69`
+<!-- block-examples:end -->

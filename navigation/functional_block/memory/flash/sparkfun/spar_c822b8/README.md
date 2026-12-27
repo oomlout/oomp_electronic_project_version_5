@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Memory flash
 
+[Parent function](../../../../../../parts/functional_block_memory_flash/README.md) · [All examples](../../../../../../parts/functional_block_memory_flash/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Flash
+[example_0060 · Spark Fun Qwiic Micro SAMD21 E](../../../../../../parts/functional_block_memory_flash/example/example_0060/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_memory_flash_sparkfun_spar_c822b8](../../../../../../parts/functional_block_memory_flash_sparkfun_spar_c822b8/README.md)
-
-[![Example from c822b8](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_micro_samd21_e_spark_fun_qwiic_micro_samd21_e_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_micro_samd21_e_spark_fun_qwiic_micro_samd21_e_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Qwiic Micro SAMD21 E · c822b8](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_micro_samd21_e_spark_fun_qwiic_micro_samd21_e_current/README.md) | [B14](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_micro_samd21_e_spark_fun_qwiic_micro_samd21_e_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | proposed |
-| [Red Board Turbo · 639bac](../../../../../../parts/oomp_project_github_sparkfun_red_board_turbo_red_board_turbo_current/README.md) | [B32](../../../../../../parts/oomp_project_github_sparkfun_red_board_turbo_red_board_turbo_current/oomp_normalized/presentation/functional_blocks.html#B32) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_memory_flash_sparkfun_spar_c822b8`
+<!-- block-examples:end -->

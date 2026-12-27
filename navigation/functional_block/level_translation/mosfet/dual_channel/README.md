@@ -1,23 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Dual channel
 
-**1 boards** · 4 examples · No ideal selected
+[functional_block](../../../README.md) / [level_translation](../../README.md) / [mosfet](../README.md) / [dual_channel](README.md)
 
-[functional_block_level_translation_mosfet_dual_channel](../../../../../parts/functional_block_level_translation_mosfet_dual_channel/README.md)
+[Part record](../../../../../parts/functional_block_level_translation_mosfet_dual_channel/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 97405e](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_9_do_f_imu_breakout_spark_fun_imu_breakout_icm_20948_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_9_do_f_imu_breakout_spark_fun_imu_breakout_icm_20948_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 4](../../../../../parts/functional_block_level_translation_mosfet_dual_channel/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun IMU Breakout ICM 20948 · 97405e](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_9_do_f_imu_breakout_spark_fun_imu_breakout_icm_20948_current/README.md) | [B3](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_9_do_f_imu_breakout_spark_fun_imu_breakout_icm_20948_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_level_translation_mosfet_dual_channel/example/example_0001/README.md) · Spark Fun IMU Breakout ICM 20948 · B3
+- [example_0002](../../../../../parts/functional_block_level_translation_mosfet_dual_channel/example/example_0002/README.md) · Spark Fun IMU Breakout ICM 20948 · B4
+- [example_0003](../../../../../parts/functional_block_level_translation_mosfet_dual_channel/example/example_0003/README.md) · Spark Fun IMU Breakout ICM 20948 · B5
+- [example_0004](../../../../../parts/functional_block_level_translation_mosfet_dual_channel/example/example_0004/README.md) · Spark Fun IMU Breakout ICM 20948 · B6
+<!-- block-examples:end -->

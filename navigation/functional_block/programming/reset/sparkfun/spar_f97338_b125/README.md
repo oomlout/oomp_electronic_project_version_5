@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Programming reset
 
+[Parent function](../../../../../../parts/functional_block_programming_reset/README.md) · [All examples](../../../../../../parts/functional_block_programming_reset/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Reset
+[example_0223 · Spark Fun XRP Controller](../../../../../../parts/functional_block_programming_reset/example/example_0223/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_programming_reset_sparkfun_spar_f97338_b125](../../../../../../parts/functional_block_programming_reset_sparkfun_spar_f97338_b125/README.md)
-
-[![Example from f97338](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun XRP Controller · f97338](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/README.md) | [B125](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/oomp_normalized/presentation/functional_blocks.html#B125) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_programming_reset_sparkfun_spar_f97338_b125`
+<!-- block-examples:end -->

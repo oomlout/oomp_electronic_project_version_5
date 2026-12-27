@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Level translation diode
 
+[Parent function](../../../../../../parts/functional_block_level_translation_diode/README.md) · [All examples](../../../../../../parts/functional_block_level_translation_diode/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Diode
+[example_0013 · Adafruit ESP32 Huzzah Breakout](../../../../../../parts/functional_block_level_translation_diode/example/example_0013/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_level_translation_diode_adafruit_adaf_9f97d4](../../../../../../parts/functional_block_level_translation_diode_adafruit_adaf_9f97d4/README.md)
-
-[![Example from 9f97d4](../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_huzzah_breakout_pcb_adafruit_esp32_huzzah_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_huzzah_breakout_pcb_adafruit_esp32_huzzah_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit ESP32 Huzzah Breakout · 9f97d4](../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_huzzah_breakout_pcb_adafruit_esp32_huzzah_breakout_current/README.md) | [B10](../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_huzzah_breakout_pcb_adafruit_esp32_huzzah_breakout_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [Adafruit HUZZAH ESP8266 Basic Breakout · b5d738](../../../../../../parts/oomp_project_github_adafruit_adafruit_huzzah_esp8266_basic_breakout_pcb_adafruit_huzzah_esp8266_basic_breakout_current/README.md) | [B12](../../../../../../parts/oomp_project_github_adafruit_adafruit_huzzah_esp8266_basic_breakout_pcb_adafruit_huzzah_esp8266_basic_breakout_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_level_translation_diode_adafruit_adaf_9f97d4`
+<!-- block-examples:end -->

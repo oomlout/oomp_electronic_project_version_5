@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Parallel
 
-**1 boards** · 3 examples · No ideal selected
+[functional_block](../../README.md) / [indicator](../README.md) / [parallel](README.md)
 
-[functional_block_indicator_parallel](../../../../parts/functional_block_indicator_parallel/README.md)
+[Part record](../../../../parts/functional_block_indicator_parallel/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from afccff](../../../../parts/oomp_project_github_sparkfun_through_hole_christmas_kit_christmas_kit_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_through_hole_christmas_kit_christmas_kit_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../parts/functional_block_indicator_parallel/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Christmas Kit · afccff](../../../../parts/oomp_project_github_sparkfun_through_hole_christmas_kit_christmas_kit_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_through_hole_christmas_kit_christmas_kit_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_indicator_parallel/example/example_0001/README.md) · Christmas Kit · B1
+- [example_0002](../../../../parts/functional_block_indicator_parallel/example/example_0002/README.md) · Christmas Kit · B2
+- [example_0003](../../../../parts/functional_block_indicator_parallel/example/example_0003/README.md) · Christmas Kit · B3
+<!-- block-examples:end -->

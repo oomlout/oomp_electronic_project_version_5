@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Drive low side mosfet
 
+[Parent function](../../../../../../parts/functional_block_drive_low_side_mosfet/README.md) · [All examples](../../../../../../parts/functional_block_drive_low_side_mosfet/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# AO3400
+[example_0009 · Adafruit S 35710 Breakout](../../../../../../parts/functional_block_drive_low_side_mosfet/example/example_0009/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_drive_low_side_mosfet_adafruit_adaf_8f0e80](../../../../../../parts/functional_block_drive_low_side_mosfet_adafruit_adaf_8f0e80/README.md)
-
-[![Example from 8f0e80](../../../../../../parts/oomp_project_github_adafruit_adafruit_s_35710_breakout_pcb_adafruit_s_35710_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_s_35710_breakout_pcb_adafruit_s_35710_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit S 35710 Breakout · 8f0e80](../../../../../../parts/oomp_project_github_adafruit_adafruit_s_35710_breakout_pcb_adafruit_s_35710_breakout_current/README.md) | [B4](../../../../../../parts/oomp_project_github_adafruit_adafruit_s_35710_breakout_pcb_adafruit_s_35710_breakout_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_drive_low_side_mosfet_adafruit_adaf_8f0e80`
+<!-- block-examples:end -->

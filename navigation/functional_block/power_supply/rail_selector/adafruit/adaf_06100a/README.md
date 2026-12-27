@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply rail selector
 
+[Parent function](../../../../../../parts/functional_block_power_supply_rail_selector/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_rail_selector/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Rail selector
+[example_0001 · Adafruit MAX17048 STEMMA](../../../../../../parts/functional_block_power_supply_rail_selector/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_rail_selector_adafruit_adaf_06100a](../../../../../../parts/functional_block_power_supply_rail_selector_adafruit_adaf_06100a/README.md)
-
-[![Example from 06100a](../../../../../../parts/oomp_project_github_adafruit_adafruit_max17048_pcb_adafruit_max17048_stemma_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_max17048_pcb_adafruit_max17048_stemma_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MAX17048 STEMMA · 06100a](../../../../../../parts/oomp_project_github_adafruit_adafruit_max17048_pcb_adafruit_max17048_stemma_current/README.md) | [B11](../../../../../../parts/oomp_project_github_adafruit_adafruit_max17048_pcb_adafruit_max17048_stemma_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_rail_selector_adafruit_adaf_06100a`
+<!-- block-examples:end -->

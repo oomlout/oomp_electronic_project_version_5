@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Undervoltage
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../README.md) / [power_supply](../README.md) / [undervoltage](README.md)
 
-[functional_block_power_supply_undervoltage](../../../../parts/functional_block_power_supply_undervoltage/README.md)
+[Part record](../../../../parts/functional_block_power_supply_undervoltage/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 69fea7](../../../../parts/oomp_project_github_sparkfun_li_power_boost_converter_li_power_boost_converter_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_li_power_boost_converter_li_power_boost_converter_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/functional_block_power_supply_undervoltage/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Li Power Boost Converter · 69fea7](../../../../parts/oomp_project_github_sparkfun_li_power_boost_converter_li_power_boost_converter_current/README.md) | [B3](../../../../parts/oomp_project_github_sparkfun_li_power_boost_converter_li_power_boost_converter_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_power_supply_undervoltage/example/example_0001/README.md) · Li Power Boost Converter · B3
+<!-- block-examples:end -->

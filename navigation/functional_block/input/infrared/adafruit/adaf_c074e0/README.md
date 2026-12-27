@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Input infrared
 
+[Parent function](../../../../../../parts/functional_block_input_infrared/README.md) · [All examples](../../../../../../parts/functional_block_input_infrared/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Infrared
+[example_0003 · Adafruit Circuit Playground Express](../../../../../../parts/functional_block_input_infrared/example/example_0003/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_input_infrared_adafruit_adaf_c074e0](../../../../../../parts/functional_block_input_infrared_adafruit_adaf_c074e0/README.md)
-
-[![Example from c074e0](../../../../../../parts/oomp_project_github_adafruit_adafruit_circuit_playground_express_pcb_adafruit_circuit_playground_express_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_circuit_playground_express_pcb_adafruit_circuit_playground_express_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Circuit Playground Express · c074e0](../../../../../../parts/oomp_project_github_adafruit_adafruit_circuit_playground_express_pcb_adafruit_circuit_playground_express_current/README.md) | [B36](../../../../../../parts/oomp_project_github_adafruit_adafruit_circuit_playground_express_pcb_adafruit_circuit_playground_express_current/oomp_normalized/presentation/functional_blocks.html#B36) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_input_infrared_adafruit_adaf_c074e0`
+<!-- block-examples:end -->

@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ws2811
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [lighting](../../README.md) / [led_driver](../README.md) / [ws2811](README.md)
 
-[functional_block_lighting_led_driver_ws2811](../../../../../parts/functional_block_lighting_led_driver_ws2811/README.md)
+[Part record](../../../../../parts/functional_block_lighting_led_driver_ws2811/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from d56100](../../../../../parts/oomp_project_github_adafruit_adafruit_neo_rgb_stemma_pcb_adafruit_neo_rgb_stemma_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_neo_rgb_stemma_pcb_adafruit_neo_rgb_stemma_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_lighting_led_driver_ws2811/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Neo RGB Stemma · d56100](../../../../../parts/oomp_project_github_adafruit_adafruit_neo_rgb_stemma_pcb_adafruit_neo_rgb_stemma_current/README.md) | [B12](../../../../../parts/oomp_project_github_adafruit_adafruit_neo_rgb_stemma_pcb_adafruit_neo_rgb_stemma_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_lighting_led_driver_ws2811/example/example_0001/README.md) · Adafruit Neo RGB Stemma · B12
+<!-- block-examples:end -->

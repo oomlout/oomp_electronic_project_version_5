@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator status power
 
+[Parent function](../../../../../../../parts/functional_block_indicator_status_power/README.md) · [All examples](../../../../../../../parts/functional_block_indicator_status_power/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Indicator
+[example_0158 · SparkFun CO2 Sensor - STC31 (Qwiic)](../../../../../../../parts/functional_block_indicator_status_power/example/example_0158/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_status_power_sparkfun_spar_059954](../../../../../../../parts/functional_block_indicator_status_power_sparkfun_spar_059954/README.md)
-
-[![Example from 059954](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_co2_sensor_stc31_spark_fun_stc31_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_co2_sensor_stc31_spark_fun_stc31_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun CO2 Sensor - STC31 (Qwiic) · 059954](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_co2_sensor_stc31_spark_fun_stc31_current/README.md) | [B3](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_co2_sensor_stc31_spark_fun_stc31_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_status_power_sparkfun_spar_059954`
+<!-- block-examples:end -->

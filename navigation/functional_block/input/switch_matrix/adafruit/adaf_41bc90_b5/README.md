@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Input switch matrix
 
+[Parent function](../../../../../../parts/functional_block_input_switch_matrix/README.md) · [All examples](../../../../../../parts/functional_block_input_switch_matrix/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Matrix D4
+[example_0012 · Adafruit Neo Trellis 4x4](../../../../../../parts/functional_block_input_switch_matrix/example/example_0012/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_input_switch_matrix_adafruit_adaf_41bc90_b5](../../../../../../parts/functional_block_input_switch_matrix_adafruit_adaf_41bc90_b5/README.md)
-
-[![Example from 41bc90](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_trellis_4x4_pcb_adafruit_neo_trellis_4x4_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_trellis_4x4_pcb_adafruit_neo_trellis_4x4_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Neo Trellis 4x4 · 41bc90](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_trellis_4x4_pcb_adafruit_neo_trellis_4x4_current/README.md) | [B5](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_trellis_4x4_pcb_adafruit_neo_trellis_4x4_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_input_switch_matrix_adafruit_adaf_41bc90_b5`
+<!-- block-examples:end -->

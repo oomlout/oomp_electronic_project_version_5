@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Memory flash
 
+[Parent function](../../../../../../parts/functional_block_memory_flash/README.md) · [All examples](../../../../../../parts/functional_block_memory_flash/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Flash
+[example_0013 · Adafruit KB2040](../../../../../../parts/functional_block_memory_flash/example/example_0013/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_memory_flash_adafruit_adaf_4b4266](../../../../../../parts/functional_block_memory_flash_adafruit_adaf_4b4266/README.md)
-
-[![Example from 4b4266](../../../../../../parts/oomp_project_github_adafruit_adafruit_kb2040_pcb_adafruit_kb2040_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_kb2040_pcb_adafruit_kb2040_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit KB2040 · 4b4266](../../../../../../parts/oomp_project_github_adafruit_adafruit_kb2040_pcb_adafruit_kb2040_current/README.md) | [B14](../../../../../../parts/oomp_project_github_adafruit_adafruit_kb2040_pcb_adafruit_kb2040_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_memory_flash_adafruit_adaf_4b4266`
+<!-- block-examples:end -->

@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Slb9670
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../../README.md) / [security](../../../README.md) / [trusted_platform_module](../../README.md) / [spi](../README.md) / [slb9670](README.md)
 
-[functional_block_security_trusted_platform_module_spi_slb9670](../../../../../../parts/functional_block_security_trusted_platform_module_spi_slb9670/README.md)
+[Part record](../../../../../../parts/functional_block_security_trusted_platform_module_spi_slb9670/README.md) · [Browse by function](../../../../../../docs/functional_blocks/README.md)
 
-[![Example from af098b](../../../../../../parts/oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../../parts/functional_block_security_trusted_platform_module_spi_slb9670/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [electrolama](electrolama/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Electrolama 12-pin SPI TPM A1 · af098b](../../../../../../parts/oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/README.md) | [B2](../../../../../../parts/oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../../parts/functional_block_security_trusted_platform_module_spi_slb9670/example/example_0001/README.md) · Electrolama 12-pin SPI TPM A1 · B2
+<!-- block-examples:end -->

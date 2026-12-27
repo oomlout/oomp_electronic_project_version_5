@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Power supply bypass
 
+[Parent function](../../../../../../parts/functional_block_power_supply_bypass/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_bypass/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bypass
+[example_0525 · Adafruit Circuit Playground Bluefruit](../../../../../../parts/functional_block_power_supply_bypass/example/example_0525/README.md)
 
-**1 boards** · 2 examples · No ideal selected
-
-[functional_block_power_supply_bypass_adafruit_adaf_8d11ce](../../../../../../parts/functional_block_power_supply_bypass_adafruit_adaf_8d11ce/README.md)
-
-[![Example from 8d11ce](../../../../../../parts/oomp_project_github_adafruit_adafruit_circuit_playground_bluefruit_pcb_adafruit_circuit_playground_bluefruit_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_circuit_playground_bluefruit_pcb_adafruit_circuit_playground_bluefruit_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Circuit Playground Bluefruit · 8d11ce](../../../../../../parts/oomp_project_github_adafruit_adafruit_circuit_playground_bluefruit_pcb_adafruit_circuit_playground_bluefruit_current/README.md) | [B56](../../../../../../parts/oomp_project_github_adafruit_adafruit_circuit_playground_bluefruit_pcb_adafruit_circuit_playground_bluefruit_current/oomp_normalized/presentation/functional_blocks.html#B56) | layout_001 | proposed |
-| [Adafruit Circuit Playground Bluefruit · 8d11ce](../../../../../../parts/oomp_project_github_adafruit_adafruit_circuit_playground_bluefruit_pcb_adafruit_circuit_playground_bluefruit_current/README.md) | [B57](../../../../../../parts/oomp_project_github_adafruit_adafruit_circuit_playground_bluefruit_pcb_adafruit_circuit_playground_bluefruit_current/oomp_normalized/presentation/functional_blocks.html#B57) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_bypass_adafruit_adaf_8d11ce`
+<!-- block-examples:end -->

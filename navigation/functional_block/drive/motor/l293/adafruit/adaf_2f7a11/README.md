@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Drive motor l293
 
+[Parent function](../../../../../../../parts/functional_block_drive_motor_l293/README.md) · [All examples](../../../../../../../parts/functional_block_drive_motor_l293/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# L293E
+[example_0003 · Motor Shield v1.1](../../../../../../../parts/functional_block_drive_motor_l293/example/example_0003/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_drive_motor_l293_adafruit_adaf_2f7a11](../../../../../../../parts/functional_block_drive_motor_l293_adafruit_adaf_2f7a11/README.md)
-
-[![Example from 2f7a11](../../../../../../../parts/oomp_project_github_adafruit_adafruit_motor_shield_v1_motor_shield_v11_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_motor_shield_v1_motor_shield_v11_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Motor Shield v1.1 · 2f7a11](../../../../../../../parts/oomp_project_github_adafruit_adafruit_motor_shield_v1_motor_shield_v11_current/README.md) | [B2](../../../../../../../parts/oomp_project_github_adafruit_adafruit_motor_shield_v1_motor_shield_v11_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_drive_motor_l293_adafruit_adaf_2f7a11`
+<!-- block-examples:end -->

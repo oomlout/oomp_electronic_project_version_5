@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Protection overcurrent
 
+[Parent function](../../../../../../parts/functional_block_protection_overcurrent/README.md) · [All examples](../../../../../../parts/functional_block_protection_overcurrent/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Overcurrent
+[example_0077 · Spark Fun Lo Ra Serial 433 MHz 1 W](../../../../../../parts/functional_block_protection_overcurrent/example/example_0077/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_protection_overcurrent_sparkfun_spar_da55cc](../../../../../../parts/functional_block_protection_overcurrent_sparkfun_spar_da55cc/README.md)
-
-[![Example from da55cc](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_lo_ra_serial_spark_fun_lo_ra_serial_433_mhz_1_w_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_lo_ra_serial_spark_fun_lo_ra_serial_433_mhz_1_w_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Lo Ra Serial 433 MHz 1 W · da55cc](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_lo_ra_serial_spark_fun_lo_ra_serial_433_mhz_1_w_current/README.md) | [B52](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_lo_ra_serial_spark_fun_lo_ra_serial_433_mhz_1_w_current/oomp_normalized/presentation/functional_blocks.html#B52) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_protection_overcurrent_sparkfun_spar_da55cc`
+<!-- block-examples:end -->

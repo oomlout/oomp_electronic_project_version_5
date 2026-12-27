@@ -1,24 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Switched
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../../README.md) / [power_supply](../../../README.md) / [feedback](../../README.md) / [divider](../README.md) / [switched](README.md)
 
-[functional_block_power_supply_feedback_divider_switched](../../../../../../parts/functional_block_power_supply_feedback_divider_switched/README.md)
+[Part record](../../../../../../parts/functional_block_power_supply_feedback_divider_switched/README.md) · [Browse by function](../../../../../../docs/functional_blocks/README.md)
 
-[![Example from 2c11ac](../../../../../../parts/oomp_project_github_sparkfun_breadboard_power_supply_5_v_3_3_v_spark_fun_breadboard_power_supply_5_3_3_v_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_breadboard_power_supply_5_v_3_3_v_spark_fun_breadboard_power_supply_5_3_3_v_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../../parts/functional_block_power_supply_feedback_divider_switched/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Breadboard Power Supply 5 3.3 V · 2c11ac](../../../../../../parts/oomp_project_github_sparkfun_breadboard_power_supply_5_v_3_3_v_spark_fun_breadboard_power_supply_5_3_3_v_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_breadboard_power_supply_5_v_3_3_v_spark_fun_breadboard_power_supply_5_3_3_v_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Spark Fun Breadboard Power Supply 5v 3 V SMD · 15c374](../../../../../../parts/oomp_project_github_sparkfun_breadboard_power_supply_stick_5_v_3_3_v_spark_fun_breadboard_power_supply_5v_3_v_smd_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_breadboard_power_supply_stick_5_v_3_3_v_spark_fun_breadboard_power_supply_5v_3_v_smd_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../../parts/functional_block_power_supply_feedback_divider_switched/example/example_0001/README.md) · Spark Fun Breadboard Power Supply 5v 3 V SMD · B2
+- [example_0002](../../../../../../parts/functional_block_power_supply_feedback_divider_switched/example/example_0002/README.md) · Spark Fun Breadboard Power Supply 5 3.3 V · B2
+<!-- block-examples:end -->

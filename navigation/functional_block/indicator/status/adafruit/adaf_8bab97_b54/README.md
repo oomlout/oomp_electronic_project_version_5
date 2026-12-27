@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator status
 
+[Parent function](../../../../../../parts/functional_block_indicator_status/README.md) · [All examples](../../../../../../parts/functional_block_indicator_status/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Status
+[example_0160 · Adafruit Brain Craft HAT](../../../../../../parts/functional_block_indicator_status/example/example_0160/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_status_adafruit_adaf_8bab97_b54](../../../../../../parts/functional_block_indicator_status_adafruit_adaf_8bab97_b54/README.md)
-
-[![Example from 8bab97](../../../../../../parts/oomp_project_github_adafruit_adafruit_brain_craft_hat_pcb_adafruit_brain_craft_hat_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_brain_craft_hat_pcb_adafruit_brain_craft_hat_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Brain Craft HAT · 8bab97](../../../../../../parts/oomp_project_github_adafruit_adafruit_brain_craft_hat_pcb_adafruit_brain_craft_hat_current/README.md) | [B54](../../../../../../parts/oomp_project_github_adafruit_adafruit_brain_craft_hat_pcb_adafruit_brain_craft_hat_current/oomp_normalized/presentation/functional_blocks.html#B54) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_status_adafruit_adaf_8bab97_b54`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply bypass
 
+[Parent function](../../../../../../parts/functional_block_power_supply_bypass/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_bypass/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bypass
+[example_0870 · pt1](../../../../../../parts/functional_block_power_supply_bypass/example/example_0870/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_bypass_electrolama_elec_fad230_b22](../../../../../../parts/functional_block_power_supply_bypass_electrolama_elec_fad230_b22/README.md)
-
-[![Example from fad230](../../../../../../parts/oomp_project_github_electrolama_pt1_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_electrolama_pt1_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [pt1 · fad230](../../../../../../parts/oomp_project_github_electrolama_pt1_current/README.md) | [B22](../../../../../../parts/oomp_project_github_electrolama_pt1_current/oomp_normalized/presentation/functional_blocks.html#B22) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_bypass_electrolama_elec_fad230_b22`
+<!-- block-examples:end -->

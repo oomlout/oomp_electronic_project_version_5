@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Level translation integrated 74hct2g34
 
+[Parent function](../../../../../../../parts/functional_block_level_translation_integrated_74hct2g34/README.md) · [All examples](../../../../../../../parts/functional_block_level_translation_integrated_74hct2g34/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# 74hct2g34
+[example_0002 · Adafruit Neo RGB Stemma](../../../../../../../parts/functional_block_level_translation_integrated_74hct2g34/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_level_translation_integrated_74hct2g34_adafruit_adaf_d56100](../../../../../../../parts/functional_block_level_translation_integrated_74hct2g34_adafruit_adaf_d56100/README.md)
-
-[![Example from d56100](../../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_rgb_stemma_pcb_adafruit_neo_rgb_stemma_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_rgb_stemma_pcb_adafruit_neo_rgb_stemma_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Neo RGB Stemma · d56100](../../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_rgb_stemma_pcb_adafruit_neo_rgb_stemma_current/README.md) | [B11](../../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_rgb_stemma_pcb_adafruit_neo_rgb_stemma_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_level_translation_integrated_74hct2g34_adafruit_adaf_d56100`
+<!-- block-examples:end -->

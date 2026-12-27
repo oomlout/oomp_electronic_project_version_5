@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Level translation integrated 74lvc1
 
+[Parent function](../../../../../../../parts/functional_block_level_translation_integrated_74lvc1/README.md) · [All examples](../../../../../../../parts/functional_block_level_translation_integrated_74lvc1/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# 74lvc1
+[example_0002 · Metro M4 Express Air Lift](../../../../../../../parts/functional_block_level_translation_integrated_74lvc1/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_level_translation_integrated_74lvc1_adafruit_adaf_c2218f](../../../../../../../parts/functional_block_level_translation_integrated_74lvc1_adafruit_adaf_c2218f/README.md)
-
-[![Example from c2218f](../../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_m4_express_air_lift_pcb_metro_m4_express_air_lift_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_m4_express_air_lift_pcb_metro_m4_express_air_lift_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Metro M4 Express Air Lift · c2218f](../../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_m4_express_air_lift_pcb_metro_m4_express_air_lift_current/README.md) | [B39](../../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_m4_express_air_lift_pcb_metro_m4_express_air_lift_current/oomp_normalized/presentation/functional_blocks.html#B39) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_level_translation_integrated_74lvc1_adafruit_adaf_c2218f`
+<!-- block-examples:end -->

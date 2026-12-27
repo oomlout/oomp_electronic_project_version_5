@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Protection overcurrent
 
+[Parent function](../../../../../../parts/functional_block_protection_overcurrent/README.md) · [All examples](../../../../../../parts/functional_block_protection_overcurrent/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Overcurrent
+[example_0087 · Spark Fun Stepoko](../../../../../../parts/functional_block_protection_overcurrent/example/example_0087/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_protection_overcurrent_sparkfun_spar_fcf525](../../../../../../parts/functional_block_protection_overcurrent_sparkfun_spar_fcf525/README.md)
-
-[![Example from fcf525](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Stepoko · fcf525](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/README.md) | [B151](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/oomp_normalized/presentation/functional_blocks.html#B151) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_protection_overcurrent_sparkfun_spar_fcf525`
+<!-- block-examples:end -->

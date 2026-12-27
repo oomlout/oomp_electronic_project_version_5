@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor environmental hdc302
 
+[Parent function](../../../../../../../parts/functional_block_sensor_environmental_hdc302/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_environmental_hdc302/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# HDC302X
+[example_0001 · Adafruit HDC3021 Precision Temperature Humidity Sensor](../../../../../../../parts/functional_block_sensor_environmental_hdc302/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_environmental_hdc302_adafruit_adaf_d42faa](../../../../../../../parts/functional_block_sensor_environmental_hdc302_adafruit_adaf_d42faa/README.md)
-
-[![Example from d42faa](../../../../../../../parts/oomp_project_github_adafruit_adafruit_hdc3021_precision_temperature_humidity_sensor_pcb_adafruit_hdc3021_precision_temperature_humidity_sensor_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_hdc3021_precision_temperature_humidity_sensor_pcb_adafruit_hdc3021_precision_temperature_humidity_sensor_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit HDC3021 Precision Temperature Humidity Sensor · d42faa](../../../../../../../parts/oomp_project_github_adafruit_adafruit_hdc3021_precision_temperature_humidity_sensor_pcb_adafruit_hdc3021_precision_temperature_humidity_sensor_current/README.md) | [B4](../../../../../../../parts/oomp_project_github_adafruit_adafruit_hdc3021_precision_temperature_humidity_sensor_pcb_adafruit_hdc3021_precision_temperature_humidity_sensor_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_environmental_hdc302_adafruit_adaf_d42faa`
+<!-- block-examples:end -->

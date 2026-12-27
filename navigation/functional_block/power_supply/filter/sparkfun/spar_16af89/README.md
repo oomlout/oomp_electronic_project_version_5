@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply filter
 
+[Parent function](../../../../../../parts/functional_block_power_supply_filter/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_filter/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Analog supply
+[example_0008 · Lumi Drive](../../../../../../parts/functional_block_power_supply_filter/example/example_0008/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_filter_sparkfun_spar_16af89](../../../../../../parts/functional_block_power_supply_filter_sparkfun_spar_16af89/README.md)
-
-[![Example from 16af89](../../../../../../parts/oomp_project_github_sparkfun_lumi_drive_lumi_drive_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_lumi_drive_lumi_drive_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Lumi Drive · 16af89](../../../../../../parts/oomp_project_github_sparkfun_lumi_drive_lumi_drive_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_lumi_drive_lumi_drive_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_filter_sparkfun_spar_16af89`
+<!-- block-examples:end -->

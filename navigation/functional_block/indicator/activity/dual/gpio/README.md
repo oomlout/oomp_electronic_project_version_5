@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Gpio
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../../README.md) / [indicator](../../../README.md) / [activity](../../README.md) / [dual](../README.md) / [gpio](README.md)
 
-[functional_block_indicator_activity_dual_gpio](../../../../../../parts/functional_block_indicator_activity_dual_gpio/README.md)
+[Part record](../../../../../../parts/functional_block_indicator_activity_dual_gpio/README.md) · [Browse by function](../../../../../../docs/functional_blocks/README.md)
 
-[![Example from aa39e5](../../../../../../parts/oomp_project_github_adafruit_adafruit_cp2102_n_friend_pcb_adafruit_cp2102_n_friend_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_cp2102_n_friend_pcb_adafruit_cp2102_n_friend_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../../parts/functional_block_indicator_activity_dual_gpio/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit CP2102N Friend · aa39e5](../../../../../../parts/oomp_project_github_adafruit_adafruit_cp2102_n_friend_pcb_adafruit_cp2102_n_friend_current/README.md) | [B5](../../../../../../parts/oomp_project_github_adafruit_adafruit_cp2102_n_friend_pcb_adafruit_cp2102_n_friend_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../../parts/functional_block_indicator_activity_dual_gpio/example/example_0001/README.md) · Adafruit CP2102N Friend · B5
+<!-- block-examples:end -->

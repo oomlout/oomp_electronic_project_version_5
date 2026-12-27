@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Illuminated
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [input](../../README.md) / [switch](../README.md) / [illuminated](README.md)
 
-[functional_block_input_switch_illuminated](../../../../../parts/functional_block_input_switch_illuminated/README.md)
+[Part record](../../../../../parts/functional_block_input_switch_illuminated/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from f6d889](../../../../../parts/oomp_project_github_sparkfun_cherry_mx_switch_breakout_spark_fun_cherry_mx_switch_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_cherry_mx_switch_breakout_spark_fun_cherry_mx_switch_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_input_switch_illuminated/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Cherry MX Switch Breakout · f6d889](../../../../../parts/oomp_project_github_sparkfun_cherry_mx_switch_breakout_spark_fun_cherry_mx_switch_breakout_current/README.md) | [B11](../../../../../parts/oomp_project_github_sparkfun_cherry_mx_switch_breakout_spark_fun_cherry_mx_switch_breakout_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_input_switch_illuminated/example/example_0001/README.md) · Spark Fun Cherry MX Switch Breakout · B11
+<!-- block-examples:end -->

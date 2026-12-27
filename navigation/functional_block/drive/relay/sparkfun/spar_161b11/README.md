@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Drive relay
 
+[Parent function](../../../../../../parts/functional_block_drive_relay/README.md) · [All examples](../../../../../../parts/functional_block_drive_relay/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Relay control 1
+[example_0005 · Qwiic Solid State Relay](../../../../../../parts/functional_block_drive_relay/example/example_0005/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_drive_relay_sparkfun_spar_161b11](../../../../../../parts/functional_block_drive_relay_sparkfun_spar_161b11/README.md)
-
-[![Example from 161b11](../../../../../../parts/oomp_project_github_sparkfun_qwiic_dual_solid_state_relay_qwiic_solid_state_relay_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_qwiic_dual_solid_state_relay_qwiic_solid_state_relay_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic Solid State Relay · 161b11](../../../../../../parts/oomp_project_github_sparkfun_qwiic_dual_solid_state_relay_qwiic_solid_state_relay_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_qwiic_dual_solid_state_relay_qwiic_solid_state_relay_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_drive_relay_sparkfun_spar_161b11`
+<!-- block-examples:end -->

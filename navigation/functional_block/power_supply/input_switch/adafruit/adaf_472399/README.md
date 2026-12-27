@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply input switch
 
+[Parent function](../../../../../../parts/functional_block_power_supply_input_switch/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_input_switch/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Input switch
+[example_0008 · Metro THM+LDO CP2104](../../../../../../parts/functional_block_power_supply_input_switch/example/example_0008/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_input_switch_adafruit_adaf_472399](../../../../../../parts/functional_block_power_supply_input_switch_adafruit_adaf_472399/README.md)
-
-[![Example from 472399](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_thm_ldo_cp2104_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_thm_ldo_cp2104_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Metro THM+LDO CP2104 · 472399](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_thm_ldo_cp2104_current/README.md) | [B46](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_thm_ldo_cp2104_current/oomp_normalized/presentation/functional_blocks.html#B46) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_input_switch_adafruit_adaf_472399`
+<!-- block-examples:end -->

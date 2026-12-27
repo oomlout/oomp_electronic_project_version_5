@@ -1,33 +1,9 @@
+<!-- block-examples:start -->
+# Power supply bypass
 
+[Parent function](../../../../../../parts/functional_block_power_supply_bypass/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_bypass/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bypass
+[example_0760 · Adafruit Feather RP2040 Prop Maker](../../../../../../parts/functional_block_power_supply_bypass/example/example_0760/README.md)
 
-**5 boards** · 15 examples · No ideal selected
-
-[functional_block_power_supply_bypass_adafruit_adaf_ef9673_b53](../../../../../../parts/functional_block_power_supply_bypass_adafruit_adaf_ef9673_b53/README.md)
-
-[![Example from ef9673](../../../../../../parts/oomp_project_github_adafruit_adafruit_rp2040_prop_maker_feather_pcb_adafruit_feather_rp2040_prop_maker_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_rp2040_prop_maker_feather_pcb_adafruit_feather_rp2040_prop_maker_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Feather RP2040 Prop Maker · ef9673](../../../../../../parts/oomp_project_github_adafruit_adafruit_rp2040_prop_maker_feather_pcb_adafruit_feather_rp2040_prop_maker_current/README.md) | [B53](../../../../../../parts/oomp_project_github_adafruit_adafruit_rp2040_prop_maker_feather_pcb_adafruit_feather_rp2040_prop_maker_current/oomp_normalized/presentation/functional_blocks.html#B53) | layout_001 | proposed |
-| [Adafruit Feather RP2040 Prop Maker · ef9673](../../../../../../parts/oomp_project_github_adafruit_adafruit_rp2040_prop_maker_feather_pcb_adafruit_feather_rp2040_prop_maker_current/README.md) | [B54](../../../../../../parts/oomp_project_github_adafruit_adafruit_rp2040_prop_maker_feather_pcb_adafruit_feather_rp2040_prop_maker_current/oomp_normalized/presentation/functional_blocks.html#B54) | layout_002 | proposed |
-| [Adafruit Feather RP2040 Prop Maker · ef9673](../../../../../../parts/oomp_project_github_adafruit_adafruit_rp2040_prop_maker_feather_pcb_adafruit_feather_rp2040_prop_maker_current/README.md) | [B55](../../../../../../parts/oomp_project_github_adafruit_adafruit_rp2040_prop_maker_feather_pcb_adafruit_feather_rp2040_prop_maker_current/oomp_normalized/presentation/functional_blocks.html#B55) | layout_003 | proposed |
-| [Adafruit Feather RP2040 Think Ink · dc3a29](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_think_ink_adafruit_feather_rp2040_think_ink_current/README.md) | [B52](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_think_ink_adafruit_feather_rp2040_think_ink_current/oomp_normalized/presentation/functional_blocks.html#B52) | layout_001 | proposed |
-| [Adafruit Feather RP2040 Think Ink · dc3a29](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_think_ink_adafruit_feather_rp2040_think_ink_current/README.md) | [B53](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_think_ink_adafruit_feather_rp2040_think_ink_current/oomp_normalized/presentation/functional_blocks.html#B53) | layout_002 | proposed |
-| [Adafruit Feather RP2040 Think Ink · dc3a29](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_think_ink_adafruit_feather_rp2040_think_ink_current/README.md) | [B54](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_think_ink_adafruit_feather_rp2040_think_ink_current/oomp_normalized/presentation/functional_blocks.html#B54) | layout_003 | proposed |
-| [Adafruit RP2040 CAN Bus Feather · 02a790](../../../../../../parts/oomp_project_github_adafruit_adafruit_rp2040_can_bus_feather_pcb_adafruit_rp2040_can_bus_feather_current/README.md) | [B54](../../../../../../parts/oomp_project_github_adafruit_adafruit_rp2040_can_bus_feather_pcb_adafruit_rp2040_can_bus_feather_current/oomp_normalized/presentation/functional_blocks.html#B54) | layout_001 | proposed |
-| [Adafruit RP2040 CAN Bus Feather · 02a790](../../../../../../parts/oomp_project_github_adafruit_adafruit_rp2040_can_bus_feather_pcb_adafruit_rp2040_can_bus_feather_current/README.md) | [B55](../../../../../../parts/oomp_project_github_adafruit_adafruit_rp2040_can_bus_feather_pcb_adafruit_rp2040_can_bus_feather_current/oomp_normalized/presentation/functional_blocks.html#B55) | layout_002 | proposed |
-| [Adafruit RP2040 CAN Bus Feather · 02a790](../../../../../../parts/oomp_project_github_adafruit_adafruit_rp2040_can_bus_feather_pcb_adafruit_rp2040_can_bus_feather_current/README.md) | [B56](../../../../../../parts/oomp_project_github_adafruit_adafruit_rp2040_can_bus_feather_pcb_adafruit_rp2040_can_bus_feather_current/oomp_normalized/presentation/functional_blocks.html#B56) | layout_003 | proposed |
-| [Adafruit Feather RP2040 Adalogger · 52d1e8](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_adalogger_pcb_adafruit_feather_rp2040_adalogger_current/README.md) | [B22](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_adalogger_pcb_adafruit_feather_rp2040_adalogger_current/oomp_normalized/presentation/functional_blocks.html#B22) | layout_001 | proposed |
-| [Adafruit Feather RP2040 Adalogger · 52d1e8](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_adalogger_pcb_adafruit_feather_rp2040_adalogger_current/README.md) | [B23](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_adalogger_pcb_adafruit_feather_rp2040_adalogger_current/oomp_normalized/presentation/functional_blocks.html#B23) | layout_002 | proposed |
-| [Adafruit Feather RP2040 Adalogger · 52d1e8](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_adalogger_pcb_adafruit_feather_rp2040_adalogger_current/README.md) | [B24](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_adalogger_pcb_adafruit_feather_rp2040_adalogger_current/oomp_normalized/presentation/functional_blocks.html#B24) | layout_003 | proposed |
-| [Adafruit Feather RP2040 USB Host · 358d68](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_usb_host_pcb_adafruit_feather_rp2040_usb_host_current/README.md) | [B23](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_usb_host_pcb_adafruit_feather_rp2040_usb_host_current/oomp_normalized/presentation/functional_blocks.html#B23) | layout_001 | proposed |
-| [Adafruit Feather RP2040 USB Host · 358d68](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_usb_host_pcb_adafruit_feather_rp2040_usb_host_current/README.md) | [B24](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_usb_host_pcb_adafruit_feather_rp2040_usb_host_current/oomp_normalized/presentation/functional_blocks.html#B24) | layout_002 | proposed |
-| [Adafruit Feather RP2040 USB Host · 358d68](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_usb_host_pcb_adafruit_feather_rp2040_usb_host_current/README.md) | [B25](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_usb_host_pcb_adafruit_feather_rp2040_usb_host_current/oomp_normalized/presentation/functional_blocks.html#B25) | layout_003 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_bypass_adafruit_adaf_ef9673_b53`
+<!-- block-examples:end -->

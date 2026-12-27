@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor environmental htu21
 
+[Parent function](../../../../../../../parts/functional_block_sensor_environmental_htu21/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_environmental_htu21/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# HTU21D-F
+[example_0001 · Adafruit HTU21 D F STEMMA QT](../../../../../../../parts/functional_block_sensor_environmental_htu21/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_environmental_htu21_adafruit_adaf_769e3e](../../../../../../../parts/functional_block_sensor_environmental_htu21_adafruit_adaf_769e3e/README.md)
-
-[![Example from 769e3e](../../../../../../../parts/oomp_project_github_adafruit_adafruit_htu21_d_breakout_pcb_adafruit_htu21_d_f_stemma_qt_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_htu21_d_breakout_pcb_adafruit_htu21_d_f_stemma_qt_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit HTU21 D F STEMMA QT · 769e3e](../../../../../../../parts/oomp_project_github_adafruit_adafruit_htu21_d_breakout_pcb_adafruit_htu21_d_f_stemma_qt_current/README.md) | [B6](../../../../../../../parts/oomp_project_github_adafruit_adafruit_htu21_d_breakout_pcb_adafruit_htu21_d_f_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_environmental_htu21_adafruit_adaf_769e3e`
+<!-- block-examples:end -->

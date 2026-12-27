@@ -1,24 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Mcp1703
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [power_supply](../../README.md) / [linear_regulator](../README.md) / [mcp1703](README.md)
 
-[functional_block_power_supply_linear_regulator_mcp1703](../../../../../parts/functional_block_power_supply_linear_regulator_mcp1703/README.md)
+[Part record](../../../../../parts/functional_block_power_supply_linear_regulator_mcp1703/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from bd018a](../../../../../parts/oomp_project_github_adafruit_ch55xduino_ch549_type_c_power_delivery_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_ch55xduino_ch549_type_c_power_delivery_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_power_supply_linear_regulator_mcp1703/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [CH549 type C Power Delivery · bd018a](../../../../../parts/oomp_project_github_adafruit_ch55xduino_ch549_type_c_power_delivery_current/README.md) | [B5](../../../../../parts/oomp_project_github_adafruit_ch55xduino_ch549_type_c_power_delivery_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [CH552 type C Power Delivery · 52a5d4](../../../../../parts/oomp_project_github_adafruit_ch55xduino_ch552_type_c_power_delivery_current/README.md) | [B8](../../../../../parts/oomp_project_github_adafruit_ch55xduino_ch552_type_c_power_delivery_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_power_supply_linear_regulator_mcp1703/example/example_0001/README.md) · CH552 type C Power Delivery · B8
+- [example_0002](../../../../../parts/functional_block_power_supply_linear_regulator_mcp1703/example/example_0002/README.md) · CH549 type C Power Delivery · B5
+<!-- block-examples:end -->

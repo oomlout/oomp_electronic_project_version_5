@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Input switch
 
+[Parent function](../../../../../../parts/functional_block_input_switch/README.md) · [All examples](../../../../../../parts/functional_block_input_switch/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Switch
+[example_0251 · Adafruit ESP32 S3 8 MB No PSRAM](../../../../../../parts/functional_block_input_switch/example/example_0251/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_input_switch_adafruit_adaf_9b9739_b27](../../../../../../parts/functional_block_input_switch_adafruit_adaf_9b9739_b27/README.md)
-
-[![Example from 9b9739](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_esp32_s3_pcb_adafruit_esp32_s3_8_mb_no_psram_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_esp32_s3_pcb_adafruit_esp32_s3_8_mb_no_psram_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit ESP32 S3 8 MB No PSRAM · 9b9739](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_esp32_s3_pcb_adafruit_esp32_s3_8_mb_no_psram_current/README.md) | [B27](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_esp32_s3_pcb_adafruit_esp32_s3_8_mb_no_psram_current/oomp_normalized/presentation/functional_blocks.html#B27) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_input_switch_adafruit_adaf_9b9739_b27`
+<!-- block-examples:end -->

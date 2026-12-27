@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply feedback
 
+[Parent function](../../../../../../parts/functional_block_power_supply_feedback/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_feedback/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Feedback divider
+[example_0001 · Sunny Buddy](../../../../../../parts/functional_block_power_supply_feedback/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_feedback_sparkfun_spar_505800](../../../../../../parts/functional_block_power_supply_feedback_sparkfun_spar_505800/README.md)
-
-[![Example from 505800](../../../../../../parts/oomp_project_github_sparkfun_sunny_buddy_sunny_buddy_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_sunny_buddy_sunny_buddy_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Sunny Buddy · 505800](../../../../../../parts/oomp_project_github_sparkfun_sunny_buddy_sunny_buddy_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_sunny_buddy_sunny_buddy_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_feedback_sparkfun_spar_505800`
+<!-- block-examples:end -->

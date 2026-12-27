@@ -1,26 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Low battery
 
-**4 boards** · 4 examples · No ideal selected
+[functional_block](../../../README.md) / [indicator](../../README.md) / [status](../README.md) / [low_battery](README.md)
 
-[functional_block_indicator_status_low_battery](../../../../../parts/functional_block_indicator_status_low_battery/README.md)
+[Part record](../../../../../parts/functional_block_indicator_status_low_battery/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from a88429](../../../../../parts/oomp_project_github_adafruit_adafruit_power_boost_500_basic_pcb_adafruit_power_boost_500_basic_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_power_boost_500_basic_pcb_adafruit_power_boost_500_basic_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 4](../../../../../parts/functional_block_indicator_status_low_battery/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Power Boost 500 Basic · a88429](../../../../../parts/oomp_project_github_adafruit_adafruit_power_boost_500_basic_pcb_adafruit_power_boost_500_basic_current/README.md) | [B4](../../../../../parts/oomp_project_github_adafruit_adafruit_power_boost_500_basic_pcb_adafruit_power_boost_500_basic_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | partial |
-| [Adafruit Power Boost 1000 Basic · 9ee84d](../../../../../parts/oomp_project_github_adafruit_adafruit_power_boost_1000_pcb_adafruit_power_boost_1000_basic_current/README.md) | [B4](../../../../../parts/oomp_project_github_adafruit_adafruit_power_boost_1000_pcb_adafruit_power_boost_1000_basic_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | partial |
-| [Adafruit Power Boost 1000 C · c4fbf5](../../../../../parts/oomp_project_github_adafruit_adafruit_power_boost_1000_c_adafruit_power_boost_1000_c_current/README.md) | [B4](../../../../../parts/oomp_project_github_adafruit_adafruit_power_boost_1000_c_adafruit_power_boost_1000_c_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | partial |
-| [Adafruit Power Boost 500 C · ab4e62](../../../../../parts/oomp_project_github_adafruit_adafruit_power_boost_500_charger_pcb_adafruit_power_boost_500_c_current/README.md) | [B4](../../../../../parts/oomp_project_github_adafruit_adafruit_power_boost_500_charger_pcb_adafruit_power_boost_500_c_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_indicator_status_low_battery/example/example_0001/README.md) · Adafruit Power Boost 1000 Basic · B4
+- [example_0002](../../../../../parts/functional_block_indicator_status_low_battery/example/example_0002/README.md) · Adafruit Power Boost 500 Basic · B4
+- [example_0003](../../../../../parts/functional_block_indicator_status_low_battery/example/example_0003/README.md) · Adafruit Power Boost 500 C · B4
+- [example_0004](../../../../../parts/functional_block_indicator_status_low_battery/example/example_0004/README.md) · Adafruit Power Boost 1000 C · B4
+<!-- block-examples:end -->

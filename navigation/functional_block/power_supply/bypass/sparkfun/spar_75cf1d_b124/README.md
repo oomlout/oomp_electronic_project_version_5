@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply bypass
 
+[Parent function](../../../../../../parts/functional_block_power_supply_bypass/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_bypass/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bypass
+[example_1162 · sparkpunk sequencer](../../../../../../parts/functional_block_power_supply_bypass/example/example_1162/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_bypass_sparkfun_spar_75cf1d_b124](../../../../../../parts/functional_block_power_supply_bypass_sparkfun_spar_75cf1d_b124/README.md)
-
-[![Example from 75cf1d](../../../../../../parts/oomp_project_github_sparkfun_sparkpunk_sequencer_sparkpunk_sequencer_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_sparkpunk_sequencer_sparkpunk_sequencer_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [sparkpunk sequencer · 75cf1d](../../../../../../parts/oomp_project_github_sparkfun_sparkpunk_sequencer_sparkpunk_sequencer_current/README.md) | [B124](../../../../../../parts/oomp_project_github_sparkfun_sparkpunk_sequencer_sparkpunk_sequencer_current/oomp_normalized/presentation/functional_blocks.html#B124) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_bypass_sparkfun_spar_75cf1d_b124`
+<!-- block-examples:end -->

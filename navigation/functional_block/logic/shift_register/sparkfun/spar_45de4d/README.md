@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Logic shift register
 
+[Parent function](../../../../../../parts/functional_block_logic_shift_register/README.md) · [All examples](../../../../../../parts/functional_block_logic_shift_register/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Shift register
+[example_0009 · LED Ring Coder](../../../../../../parts/functional_block_logic_shift_register/example/example_0009/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_logic_shift_register_sparkfun_spar_45de4d](../../../../../../parts/functional_block_logic_shift_register_sparkfun_spar_45de4d/README.md)
-
-[![Example from 45de4d](../../../../../../parts/oomp_project_github_sparkfun_led_ring_coder_breakout_led_ring_coder_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_led_ring_coder_breakout_led_ring_coder_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [LED Ring Coder · 45de4d](../../../../../../parts/oomp_project_github_sparkfun_led_ring_coder_breakout_led_ring_coder_current/README.md) | [B23](../../../../../../parts/oomp_project_github_sparkfun_led_ring_coder_breakout_led_ring_coder_current/oomp_normalized/presentation/functional_blocks.html#B23) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_logic_shift_register_sparkfun_spar_45de4d`
+<!-- block-examples:end -->

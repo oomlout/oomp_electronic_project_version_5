@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Input switch
 
+[Parent function](../../../../../../parts/functional_block_input_switch/README.md) · [All examples](../../../../../../parts/functional_block_input_switch/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Switch
+[example_0673 · Proto Pedal](../../../../../../parts/functional_block_input_switch/example/example_0673/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_input_switch_sparkfun_spar_c56e67](../../../../../../parts/functional_block_input_switch_sparkfun_spar_c56e67/README.md)
-
-[![Example from c56e67](../../../../../../parts/oomp_project_github_sparkfun_proto_pedal_proto_pedal_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_proto_pedal_proto_pedal_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Proto Pedal · c56e67](../../../../../../parts/oomp_project_github_sparkfun_proto_pedal_proto_pedal_current/README.md) | [B101](../../../../../../parts/oomp_project_github_sparkfun_proto_pedal_proto_pedal_current/oomp_normalized/presentation/functional_blocks.html#B101) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_input_switch_sparkfun_spar_c56e67`
+<!-- block-examples:end -->

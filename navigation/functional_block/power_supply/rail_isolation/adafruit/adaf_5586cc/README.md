@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply rail isolation
 
+[Parent function](../../../../../../parts/functional_block_power_supply_rail_isolation/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_rail_isolation/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Rail isolation
+[example_0002 · Adafruit Terminal Block BFF](../../../../../../parts/functional_block_power_supply_rail_isolation/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_rail_isolation_adafruit_adaf_5586cc](../../../../../../parts/functional_block_power_supply_rail_isolation_adafruit_adaf_5586cc/README.md)
-
-[![Example from 5586cc](../../../../../../parts/oomp_project_github_adafruit_adafruit_terminal_block_bff_pcb_adafruit_terminal_block_bff_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_terminal_block_bff_pcb_adafruit_terminal_block_bff_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Terminal Block BFF · 5586cc](../../../../../../parts/oomp_project_github_adafruit_adafruit_terminal_block_bff_pcb_adafruit_terminal_block_bff_current/README.md) | [B10](../../../../../../parts/oomp_project_github_adafruit_adafruit_terminal_block_bff_pcb_adafruit_terminal_block_bff_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_rail_isolation_adafruit_adaf_5586cc`
+<!-- block-examples:end -->

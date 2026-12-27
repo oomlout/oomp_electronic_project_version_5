@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Input illuminated encoder
 
+[Parent function](../../../../../../parts/functional_block_input_illuminated_encoder/README.md) · [All examples](../../../../../../parts/functional_block_input_illuminated_encoder/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Encoder and switch
+[example_0002 · Qwiic Twist](../../../../../../parts/functional_block_input_illuminated_encoder/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_input_illuminated_encoder_sparkfun_spar_787475](../../../../../../parts/functional_block_input_illuminated_encoder_sparkfun_spar_787475/README.md)
-
-[![Example from 787475](../../../../../../parts/oomp_project_github_sparkfun_qwiic_twist_qwiic_twist_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_qwiic_twist_qwiic_twist_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic Twist · 787475](../../../../../../parts/oomp_project_github_sparkfun_qwiic_twist_qwiic_twist_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_qwiic_twist_qwiic_twist_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_input_illuminated_encoder_sparkfun_spar_787475`
+<!-- block-examples:end -->

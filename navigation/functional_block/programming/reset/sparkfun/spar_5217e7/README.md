@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Programming reset
 
+[Parent function](../../../../../../parts/functional_block_programming_reset/README.md) · [All examples](../../../../../../parts/functional_block_programming_reset/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Reset and DTR
+[example_0144 · Lily Pad Dev Simple](../../../../../../parts/functional_block_programming_reset/example/example_0144/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_programming_reset_sparkfun_spar_5217e7](../../../../../../parts/functional_block_programming_reset_sparkfun_spar_5217e7/README.md)
-
-[![Example from 5217e7](../../../../../../parts/oomp_project_github_sparkfun_proto_snap_lily_pad_dev_simple_lily_pad_dev_simple_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_proto_snap_lily_pad_dev_simple_lily_pad_dev_simple_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Lily Pad Dev Simple · 5217e7](../../../../../../parts/oomp_project_github_sparkfun_proto_snap_lily_pad_dev_simple_lily_pad_dev_simple_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_proto_snap_lily_pad_dev_simple_lily_pad_dev_simple_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_programming_reset_sparkfun_spar_5217e7`
+<!-- block-examples:end -->

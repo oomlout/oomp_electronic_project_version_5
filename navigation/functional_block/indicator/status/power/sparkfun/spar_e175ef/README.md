@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator status power
 
+[Parent function](../../../../../../../parts/functional_block_indicator_status_power/README.md) · [All examples](../../../../../../../parts/functional_block_indicator_status_power/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Indicator
+[example_0341 · Black Board](../../../../../../../parts/functional_block_indicator_status_power/example/example_0341/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_status_power_sparkfun_spar_e175ef](../../../../../../../parts/functional_block_indicator_status_power_sparkfun_spar_e175ef/README.md)
-
-[![Example from e175ef](../../../../../../../parts/oomp_project_github_sparkfun_black_board_black_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_black_board_black_board_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Black Board · e175ef](../../../../../../../parts/oomp_project_github_sparkfun_black_board_black_board_current/README.md) | [B4](../../../../../../../parts/oomp_project_github_sparkfun_black_board_black_board_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_status_power_sparkfun_spar_e175ef`
+<!-- block-examples:end -->

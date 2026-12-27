@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Drive motor drv8811
 
+[Parent function](../../../../../../../parts/functional_block_drive_motor_drv8811/README.md) · [All examples](../../../../../../../parts/functional_block_drive_motor_drv8811/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# DRV8811
+[example_0001 · Spark Fun Stepoko](../../../../../../../parts/functional_block_drive_motor_drv8811/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_drive_motor_drv8811_sparkfun_spar_fcf525](../../../../../../../parts/functional_block_drive_motor_drv8811_sparkfun_spar_fcf525/README.md)
-
-[![Example from fcf525](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Stepoko · fcf525](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/README.md) | [B18](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/oomp_normalized/presentation/functional_blocks.html#B18) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_drive_motor_drv8811_sparkfun_spar_fcf525`
+<!-- block-examples:end -->

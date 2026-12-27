@@ -1,16 +1,16 @@
+<!-- block-examples:start -->
 # Power
 
-[Up one level](../README.md) · [Module record](../../../../../parts/functional_block_indicator_status_power/README.md)
+[functional_block](../../../README.md) / [indicator](../../README.md) / [status](../README.md) / [power](README.md)
 
-**Display** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[indicator](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/indicator)\_[status](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/indicator/status)\_[power](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/indicator/status/power)
+[Part record](../../../../../parts/functional_block_indicator_status_power/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-**Example** · [ADXL345 STEMMA QT · Power light · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_indicator_status_power_adafruit_stemma_qt_adaf_1231/index.html#6afc22/B5)
+## [Examples · 376](../../../../../parts/functional_block_indicator_status_power/example/README.md)
 
-[<img src="../../../../../parts/functional_block_indicator_status_power_adafruit_stemma_qt_adaf_1231/oomp_normalized/presentation/layout_001_6afc22.webp" width="520" alt="ADXL345 STEMMA QT · Power light · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_indicator_status_power_adafruit_stemma_qt_adaf_1231/index.html#6afc22/B5)
-
-## Explore
-
-| [Adafruit](adafruit/README.md) · Display · 2 | [Sparkfun](sparkfun/README.md) · Display · 4 |
-| :---: | :---: |
-| [<img width="245" src="../../../../../parts/functional_block_indicator_status_power_adafruit_stemma_qt_adaf_1231/oomp_normalized/presentation/layout_001_6afc22.webp" alt="ADXL345 STEMMA QT">](adafruit/README.md) | [<img width="245" src="../../../../../parts/functional_block_indicator_status_power_sparkfun_qwiic_spar_16466/oomp_normalized/presentation/layout_001_a1aca7.webp" alt="SparkFun BME680">](sparkfun/README.md) |
-
+- [example_0001](../../../../../parts/functional_block_indicator_status_power/example/example_0001/README.md) · Adafruit EMC2101 · B4
+- [example_0002](../../../../../parts/functional_block_indicator_status_power/example/example_0002/README.md) · Adafruit MAX17048 STEMMA · B1
+- [example_0003](../../../../../parts/functional_block_indicator_status_power/example/example_0003/README.md) · USB Boarduino 2.0 · B6
+- [example_0004](../../../../../parts/functional_block_indicator_status_power/example/example_0004/README.md) · Adafruit Matrix Portal S3 · B4
+- [example_0005](../../../../../parts/functional_block_indicator_status_power/example/example_0005/README.md) · Adafruit Matrix Portal S3 · B5
+- [example_0006](../../../../../parts/functional_block_indicator_status_power/example/example_0006/README.md) · Adafruit Pi UART USB C · B3
+<!-- block-examples:end -->

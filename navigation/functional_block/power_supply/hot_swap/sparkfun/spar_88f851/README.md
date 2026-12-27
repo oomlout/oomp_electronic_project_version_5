@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply hot swap
 
+[Parent function](../../../../../../parts/functional_block_power_supply_hot_swap/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_hot_swap/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Hot swap
+[example_0001 · Spark Fun Artemis Global Tracker](../../../../../../parts/functional_block_power_supply_hot_swap/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_hot_swap_sparkfun_spar_88f851](../../../../../../parts/functional_block_power_supply_hot_swap_sparkfun_spar_88f851/README.md)
-
-[![Example from 88f851](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_artemis_global_tracker_spark_fun_artemis_global_tracker_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_artemis_global_tracker_spark_fun_artemis_global_tracker_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Artemis Global Tracker · 88f851](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_artemis_global_tracker_spark_fun_artemis_global_tracker_current/README.md) | [B105](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_artemis_global_tracker_spark_fun_artemis_global_tracker_current/oomp_normalized/presentation/functional_blocks.html#B105) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_hot_swap_sparkfun_spar_88f851`
+<!-- block-examples:end -->

@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Indicator status
 
+[Parent function](../../../../../../parts/functional_block_indicator_status/README.md) · [All examples](../../../../../../parts/functional_block_indicator_status/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Status
+[example_0117 · Adafruit LSM6 DS3](../../../../../../parts/functional_block_indicator_status/example/example_0117/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_indicator_status_adafruit_adaf_1a6905](../../../../../../parts/functional_block_indicator_status_adafruit_adaf_1a6905/README.md)
-
-[![Example from 1a6905](../../../../../../parts/oomp_project_github_adafruit_adafruit_lsm6_ds3_tr_c_pcb_adafruit_lsm6_ds3_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_lsm6_ds3_tr_c_pcb_adafruit_lsm6_ds3_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit LSM6 DS3 · 1a6905](../../../../../../parts/oomp_project_github_adafruit_adafruit_lsm6_ds3_tr_c_pcb_adafruit_lsm6_ds3_current/README.md) | [B10](../../../../../../parts/oomp_project_github_adafruit_adafruit_lsm6_ds3_tr_c_pcb_adafruit_lsm6_ds3_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [Adafruit LSM6 DSOX · f3e8f8](../../../../../../parts/oomp_project_github_adafruit_adafruit_lsm6_dsox_pcb_adafruit_lsm6_dsox_current/README.md) | [B10](../../../../../../parts/oomp_project_github_adafruit_adafruit_lsm6_dsox_pcb_adafruit_lsm6_dsox_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_status_adafruit_adaf_1a6905`
+<!-- block-examples:end -->

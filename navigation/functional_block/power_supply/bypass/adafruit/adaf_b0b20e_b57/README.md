@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply bypass
 
+[Parent function](../../../../../../parts/functional_block_power_supply_bypass/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_bypass/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bypass
+[example_0637 · Adafruit Fun House](../../../../../../parts/functional_block_power_supply_bypass/example/example_0637/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_bypass_adafruit_adaf_b0b20e_b57](../../../../../../parts/functional_block_power_supply_bypass_adafruit_adaf_b0b20e_b57/README.md)
-
-[![Example from b0b20e](../../../../../../parts/oomp_project_github_adafruit_adafruit_fun_house_pcb_adafruit_fun_house_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_fun_house_pcb_adafruit_fun_house_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Fun House · b0b20e](../../../../../../parts/oomp_project_github_adafruit_adafruit_fun_house_pcb_adafruit_fun_house_current/README.md) | [B57](../../../../../../parts/oomp_project_github_adafruit_adafruit_fun_house_pcb_adafruit_fun_house_current/oomp_normalized/presentation/functional_blocks.html#B57) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_bypass_adafruit_adaf_b0b20e_b57`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Drive motor drv8835
 
+[Parent function](../../../../../../../parts/functional_block_drive_motor_drv8835/README.md) · [All examples](../../../../../../../parts/functional_block_drive_motor_drv8835/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# DRV8835
+[example_0005 · Spark Fun Qwiic Motor Driver](../../../../../../../parts/functional_block_drive_motor_drv8835/example/example_0005/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_drive_motor_drv8835_sparkfun_spar_c90630](../../../../../../../parts/functional_block_drive_motor_drv8835_sparkfun_spar_c90630/README.md)
-
-[![Example from c90630](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_motor_driver_spark_fun_qwiic_motor_driver_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_motor_driver_spark_fun_qwiic_motor_driver_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Qwiic Motor Driver · c90630](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_motor_driver_spark_fun_qwiic_motor_driver_current/README.md) | [B5](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_motor_driver_spark_fun_qwiic_motor_driver_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_drive_motor_drv8835_sparkfun_spar_c90630`
+<!-- block-examples:end -->

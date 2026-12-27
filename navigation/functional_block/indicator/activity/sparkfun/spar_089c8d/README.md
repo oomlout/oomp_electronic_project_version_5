@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator activity
 
+[Parent function](../../../../../../parts/functional_block_indicator_activity/README.md) · [All examples](../../../../../../parts/functional_block_indicator_activity/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Indicator
+[example_0366 · Raspi Robot Board](../../../../../../parts/functional_block_indicator_activity/example/example_0366/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_activity_sparkfun_spar_089c8d](../../../../../../parts/functional_block_indicator_activity_sparkfun_spar_089c8d/README.md)
-
-[![Example from 089c8d](../../../../../../parts/oomp_project_github_sparkfun_raspi_robot_raspi_robot_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_raspi_robot_raspi_robot_board_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Raspi Robot Board · 089c8d](../../../../../../parts/oomp_project_github_sparkfun_raspi_robot_raspi_robot_board_current/README.md) | [B4](../../../../../../parts/oomp_project_github_sparkfun_raspi_robot_raspi_robot_board_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_activity_sparkfun_spar_089c8d`
+<!-- block-examples:end -->

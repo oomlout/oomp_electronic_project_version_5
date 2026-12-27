@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Drive relay
 
+[Parent function](../../../../../../parts/functional_block_drive_relay/README.md) · [All examples](../../../../../../parts/functional_block_drive_relay/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Relay control 4
+[example_0011 · Qwiic Solid State Relay](../../../../../../parts/functional_block_drive_relay/example/example_0011/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_drive_relay_sparkfun_spar_f5e937_b4](../../../../../../parts/functional_block_drive_relay_sparkfun_spar_f5e937_b4/README.md)
-
-[![Example from f5e937](../../../../../../parts/oomp_project_github_sparkfun_qwiic_quad_solid_state_relay_qwiic_solid_state_relay_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_qwiic_quad_solid_state_relay_qwiic_solid_state_relay_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic Solid State Relay · f5e937](../../../../../../parts/oomp_project_github_sparkfun_qwiic_quad_solid_state_relay_qwiic_solid_state_relay_current/README.md) | [B4](../../../../../../parts/oomp_project_github_sparkfun_qwiic_quad_solid_state_relay_qwiic_solid_state_relay_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_drive_relay_sparkfun_spar_f5e937_b4`
+<!-- block-examples:end -->

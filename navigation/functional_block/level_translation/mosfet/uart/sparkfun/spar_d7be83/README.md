@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Level translation mosfet uart
 
+[Parent function](../../../../../../../parts/functional_block_level_translation_mosfet_uart/README.md) · [All examples](../../../../../../../parts/functional_block_level_translation_mosfet_uart/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# TX translation
+[example_0006 · BC127 Breakout](../../../../../../../parts/functional_block_level_translation_mosfet_uart/example/example_0006/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_level_translation_mosfet_uart_sparkfun_spar_d7be83](../../../../../../../parts/functional_block_level_translation_mosfet_uart_sparkfun_spar_d7be83/README.md)
-
-[![Example from d7be83](../../../../../../../parts/oomp_project_github_sparkfun_bc127_breakout_board_bc127_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_bc127_breakout_board_bc127_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [BC127 Breakout · d7be83](../../../../../../../parts/oomp_project_github_sparkfun_bc127_breakout_board_bc127_breakout_current/README.md) | [B2](../../../../../../../parts/oomp_project_github_sparkfun_bc127_breakout_board_bc127_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_level_translation_mosfet_uart_sparkfun_spar_d7be83`
+<!-- block-examples:end -->

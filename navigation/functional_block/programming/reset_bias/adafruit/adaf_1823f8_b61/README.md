@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Programming reset bias
 
+[Parent function](../../../../../../parts/functional_block_programming_reset_bias/README.md) · [All examples](../../../../../../parts/functional_block_programming_reset_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Reset bias
+[example_0008 · Adafruit Hallowing M4](../../../../../../parts/functional_block_programming_reset_bias/example/example_0008/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_programming_reset_bias_adafruit_adaf_1823f8_b61](../../../../../../parts/functional_block_programming_reset_bias_adafruit_adaf_1823f8_b61/README.md)
-
-[![Example from 1823f8](../../../../../../parts/oomp_project_github_adafruit_adafruit_hallowing_m4_pcb_adafruit_hallowing_m4_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_hallowing_m4_pcb_adafruit_hallowing_m4_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Hallowing M4 · 1823f8](../../../../../../parts/oomp_project_github_adafruit_adafruit_hallowing_m4_pcb_adafruit_hallowing_m4_current/README.md) | [B61](../../../../../../parts/oomp_project_github_adafruit_adafruit_hallowing_m4_pcb_adafruit_hallowing_m4_current/oomp_normalized/presentation/functional_blocks.html#B61) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_programming_reset_bias_adafruit_adaf_1823f8_b61`
+<!-- block-examples:end -->

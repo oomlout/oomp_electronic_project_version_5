@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Memory removable
 
+[Parent function](../../../../../../parts/functional_block_memory_removable/README.md) · [All examples](../../../../../../parts/functional_block_memory_removable/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Removable
+[example_0029 · Adafruit MEMENTO Camera Board](../../../../../../parts/functional_block_memory_removable/example/example_0029/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_memory_removable_adafruit_adaf_85c8a3](../../../../../../parts/functional_block_memory_removable_adafruit_adaf_85c8a3/README.md)
-
-[![Example from 85c8a3](../../../../../../parts/oomp_project_github_adafruit_adafruit_memento_pcb_adafruit_memento_camera_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_memento_pcb_adafruit_memento_camera_board_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MEMENTO Camera Board · 85c8a3](../../../../../../parts/oomp_project_github_adafruit_adafruit_memento_pcb_adafruit_memento_camera_board_current/README.md) | [B84](../../../../../../parts/oomp_project_github_adafruit_adafruit_memento_pcb_adafruit_memento_camera_board_current/oomp_normalized/presentation/functional_blocks.html#B84) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_memory_removable_adafruit_adaf_85c8a3`
+<!-- block-examples:end -->

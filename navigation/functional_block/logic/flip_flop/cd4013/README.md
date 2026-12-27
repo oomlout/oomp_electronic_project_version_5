@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Cd4013
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [logic](../../README.md) / [flip_flop](../README.md) / [cd4013](README.md)
 
-[functional_block_logic_flip_flop_cd4013](../../../../../parts/functional_block_logic_flip_flop_cd4013/README.md)
+[Part record](../../../../../parts/functional_block_logic_flip_flop_cd4013/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 135f0c](../../../../../parts/oomp_project_github_sparkfun_sparkpunk_sparkpunk_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_sparkpunk_sparkpunk_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_logic_flip_flop_cd4013/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [sparkpunk · 135f0c](../../../../../parts/oomp_project_github_sparkfun_sparkpunk_sparkpunk_current/README.md) | [B29](../../../../../parts/oomp_project_github_sparkfun_sparkpunk_sparkpunk_current/oomp_normalized/presentation/functional_blocks.html#B29) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_logic_flip_flop_cd4013/example/example_0001/README.md) · sparkpunk · B29
+<!-- block-examples:end -->

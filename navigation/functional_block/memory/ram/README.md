@@ -1,28 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ram
 
-**5 boards** · 5 examples · No ideal selected
+[functional_block](../../README.md) / [memory](../README.md) / [ram](README.md)
 
-[functional_block_memory_ram](../../../../parts/functional_block_memory_ram/README.md)
+[Part record](../../../../parts/functional_block_memory_ram/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from f46aa4](../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2350_pcb_adafruit_feather_rp2350_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2350_pcb_adafruit_feather_rp2350_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 5](../../../../parts/functional_block_memory_ram/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Feather RP2350 · f46aa4](../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2350_pcb_adafruit_feather_rp2350_current/README.md) | [B37](../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2350_pcb_adafruit_feather_rp2350_current/oomp_normalized/presentation/functional_blocks.html#B37) | layout_001 | partial |
-| [Adafruit Metro RP2350 · 001761](../../../../parts/oomp_project_github_adafruit_adafruit_metro_rp2350_pcb_adafruit_metro_rp2350_current/README.md) | [B48](../../../../parts/oomp_project_github_adafruit_adafruit_metro_rp2350_pcb_adafruit_metro_rp2350_current/oomp_normalized/presentation/functional_blocks.html#B48) | layout_001 | proposed |
-| [Adafruit Fruit Jam · 1eab69](../../../../parts/oomp_project_github_adafruit_adafruit_fruit_jam_pcb_adafruit_fruit_jam_current/README.md) | [B80](../../../../parts/oomp_project_github_adafruit_adafruit_fruit_jam_pcb_adafruit_fruit_jam_current/oomp_normalized/presentation/functional_blocks.html#B80) | layout_001 | partial |
-| [SparkFun IoT RedBoard - RP2350 · 933e6f](../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_rp2350_spark_fun_io_t_red_board_rp2350_current/README.md) | [B69](../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_rp2350_spark_fun_io_t_red_board_rp2350_current/oomp_normalized/presentation/functional_blocks.html#B69) | layout_001 | proposed |
-| [Spark Fun XRP Controller · f97338](../../../../parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/README.md) | [B104](../../../../parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/oomp_normalized/presentation/functional_blocks.html#B104) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_memory_ram/example/example_0001/README.md) · Adafruit Metro RP2350 · B48
+- [example_0002](../../../../parts/functional_block_memory_ram/example/example_0002/README.md) · Adafruit Fruit Jam · B80
+- [example_0003](../../../../parts/functional_block_memory_ram/example/example_0003/README.md) · Adafruit Feather RP2350 · B37
+- [example_0004](../../../../parts/functional_block_memory_ram/example/example_0004/README.md) · SparkFun IoT RedBoard - RP2350 · B69
+- [example_0005](../../../../parts/functional_block_memory_ram/example/example_0005/README.md) · Spark Fun XRP Controller · B104
+<!-- block-examples:end -->

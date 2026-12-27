@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator activity
 
+[Parent function](../../../../../../parts/functional_block_indicator_activity/README.md) · [All examples](../../../../../../parts/functional_block_indicator_activity/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Indicator
+[example_0435 · Spark Fun Li Po Charger Plus](../../../../../../parts/functional_block_indicator_activity/example/example_0435/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_activity_sparkfun_spar_268023](../../../../../../parts/functional_block_indicator_activity_sparkfun_spar_268023/README.md)
-
-[![Example from 268023](../../../../../../parts/oomp_project_github_sparkfun_li_po_charger_plus_spark_fun_li_po_charger_plus_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_li_po_charger_plus_spark_fun_li_po_charger_plus_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Li Po Charger Plus · 268023](../../../../../../parts/oomp_project_github_sparkfun_li_po_charger_plus_spark_fun_li_po_charger_plus_current/README.md) | [B4](../../../../../../parts/oomp_project_github_sparkfun_li_po_charger_plus_spark_fun_li_po_charger_plus_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_activity_sparkfun_spar_268023`
+<!-- block-examples:end -->

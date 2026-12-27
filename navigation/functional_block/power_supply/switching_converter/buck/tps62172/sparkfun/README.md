@@ -1,25 +1,7 @@
+<!-- block-examples:start -->
+# Power supply switching converter buck tps62172
 
+[Parent function](../../../../../../../parts/functional_block_power_supply_switching_converter_buck_tps62172/README.md) · [All examples](../../../../../../../parts/functional_block_power_supply_switching_converter_buck_tps62172/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Sparkfun
-
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_power_supply_switching_converter_buck_tps62172_sparkfun](../../../../../../../parts/functional_block_power_supply_switching_converter_buck_tps62172_sparkfun/README.md)
-
-[![Example from b0afee](../../../../../../../parts/oomp_project_github_sparkfun_electric_imp_imp002_breakout_electric_imp_imp002_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_electric_imp_imp002_breakout_electric_imp_imp002_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Subcategories
-
-- [spar_424502](spar_424502/README.md)
-- [spar_b0afee](spar_b0afee/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Electric Imp imp002 Breakout · b0afee](../../../../../../../parts/oomp_project_github_sparkfun_electric_imp_imp002_breakout_electric_imp_imp002_breakout_current/README.md) | [B1](../../../../../../../parts/oomp_project_github_sparkfun_electric_imp_imp002_breakout_electric_imp_imp002_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [electric imp breakout · 424502](../../../../../../../parts/oomp_project_github_sparkfun_electric_imp_breakout_electric_imp_breakout_current/README.md) | [B1](../../../../../../../parts/oomp_project_github_sparkfun_electric_imp_breakout_electric_imp_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_switching_converter_buck_tps62172_sparkfun`
+<!-- block-examples:end -->

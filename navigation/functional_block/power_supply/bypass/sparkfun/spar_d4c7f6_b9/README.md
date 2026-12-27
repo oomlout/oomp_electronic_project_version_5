@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply bypass
 
+[Parent function](../../../../../../parts/functional_block_power_supply_bypass/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_bypass/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bypass
+[example_1356 · n RF2401 A Chip](../../../../../../parts/functional_block_power_supply_bypass/example/example_1356/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_bypass_sparkfun_spar_d4c7f6_b9](../../../../../../parts/functional_block_power_supply_bypass_sparkfun_spar_d4c7f6_b9/README.md)
-
-[![Example from d4c7f6](../../../../../../parts/oomp_project_github_sparkfun_n_rf2401_a_transceiver_chip_antenna_n_rf2401_a_chip_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_n_rf2401_a_transceiver_chip_antenna_n_rf2401_a_chip_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [n RF2401 A Chip · d4c7f6](../../../../../../parts/oomp_project_github_sparkfun_n_rf2401_a_transceiver_chip_antenna_n_rf2401_a_chip_current/README.md) | [B9](../../../../../../parts/oomp_project_github_sparkfun_n_rf2401_a_transceiver_chip_antenna_n_rf2401_a_chip_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_bypass_sparkfun_spar_d4c7f6_b9`
+<!-- block-examples:end -->

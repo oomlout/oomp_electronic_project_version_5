@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Programming reset bias
 
+[Parent function](../../../../../../parts/functional_block_programming_reset_bias/README.md) · [All examples](../../../../../../parts/functional_block_programming_reset_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Reset bias
+[example_0061 · Adafruit USB Host BFF](../../../../../../parts/functional_block_programming_reset_bias/example/example_0061/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_programming_reset_bias_adafruit_adaf_bb6eef](../../../../../../parts/functional_block_programming_reset_bias_adafruit_adaf_bb6eef/README.md)
-
-[![Example from bb6eef](../../../../../../parts/oomp_project_github_adafruit_adafruit_usb_host_bff_pcb_adafruit_usb_host_bff_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_usb_host_bff_pcb_adafruit_usb_host_bff_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit USB Host BFF · bb6eef](../../../../../../parts/oomp_project_github_adafruit_adafruit_usb_host_bff_pcb_adafruit_usb_host_bff_current/README.md) | [B21](../../../../../../parts/oomp_project_github_adafruit_adafruit_usb_host_bff_pcb_adafruit_usb_host_bff_current/oomp_normalized/presentation/functional_blocks.html#B21) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_programming_reset_bias_adafruit_adaf_bb6eef`
+<!-- block-examples:end -->

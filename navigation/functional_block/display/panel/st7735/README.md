@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # St7735
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [display](../../README.md) / [panel](../README.md) / [st7735](README.md)
 
-[functional_block_display_panel_st7735](../../../../../parts/functional_block_display_panel_st7735/README.md)
+[Part record](../../../../../parts/functional_block_display_panel_st7735/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 00b3fe](../../../../../parts/oomp_project_github_adafruit_adafruit_1_44_tft_breakout_pcb_adafruit_eyespi_1_44_inch_tft_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_1_44_tft_breakout_pcb_adafruit_eyespi_1_44_inch_tft_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_display_panel_st7735/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit EYESPI 1.44 inch TFT Breakout · 00b3fe](../../../../../parts/oomp_project_github_adafruit_adafruit_1_44_tft_breakout_pcb_adafruit_eyespi_1_44_inch_tft_breakout_current/README.md) | [B2](../../../../../parts/oomp_project_github_adafruit_adafruit_1_44_tft_breakout_pcb_adafruit_eyespi_1_44_inch_tft_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_display_panel_st7735/example/example_0001/README.md) · Adafruit EYESPI 1.44 inch TFT Breakout · B2
+<!-- block-examples:end -->

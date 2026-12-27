@@ -1,25 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Aht20
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [environmental](../README.md) / [aht20](README.md)
 
-[functional_block_sensor_environmental_aht20](../../../../../parts/functional_block_sensor_environmental_aht20/README.md)
+[Part record](../../../../../parts/functional_block_sensor_environmental_aht20/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from f15f3f](../../../../../parts/oomp_project_github_adafruit_adafruit_aht20_pcb_adafruit_aht20_temperature_humidity_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_aht20_pcb_adafruit_aht20_temperature_humidity_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../../parts/functional_block_sensor_environmental_aht20/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit AHT20 Temperature & Humidity · f15f3f](../../../../../parts/oomp_project_github_adafruit_adafruit_aht20_pcb_adafruit_aht20_temperature_humidity_current/README.md) | [B3](../../../../../parts/oomp_project_github_adafruit_adafruit_aht20_pcb_adafruit_aht20_temperature_humidity_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit Feather ESP32 C6 · f454df](../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_c6_feather_pcb_adafruit_feather_esp32_c6_current/README.md) | [B9](../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_c6_feather_pcb_adafruit_feather_esp32_c6_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | partial |
-| [Adafruit Fun House · b0b20e](../../../../../parts/oomp_project_github_adafruit_adafruit_fun_house_pcb_adafruit_fun_house_current/README.md) | [B11](../../../../../parts/oomp_project_github_adafruit_adafruit_fun_house_pcb_adafruit_fun_house_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_environmental_aht20/example/example_0001/README.md) · Adafruit Fun House · B11
+- [example_0002](../../../../../parts/functional_block_sensor_environmental_aht20/example/example_0002/README.md) · Adafruit AHT20 Temperature &amp; Humidity · B3
+- [example_0003](../../../../../parts/functional_block_sensor_environmental_aht20/example/example_0003/README.md) · Adafruit Feather ESP32 C6 · B9
+<!-- block-examples:end -->

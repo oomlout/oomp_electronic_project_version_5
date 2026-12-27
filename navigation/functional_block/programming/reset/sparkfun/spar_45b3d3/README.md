@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Programming reset
 
+[Parent function](../../../../../../parts/functional_block_programming_reset/README.md) · [All examples](../../../../../../parts/functional_block_programming_reset/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Reset
+[example_0135 · Spark Fun Micro Bit Moto Bit](../../../../../../parts/functional_block_programming_reset/example/example_0135/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_programming_reset_sparkfun_spar_45b3d3](../../../../../../parts/functional_block_programming_reset_sparkfun_spar_45b3d3/README.md)
-
-[![Example from 45b3d3](../../../../../../parts/oomp_project_github_sparkfun_micro_bit_moto_bit_spark_fun_micro_bit_moto_bit_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_micro_bit_moto_bit_spark_fun_micro_bit_moto_bit_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Micro Bit Moto Bit · 45b3d3](../../../../../../parts/oomp_project_github_sparkfun_micro_bit_moto_bit_spark_fun_micro_bit_moto_bit_current/README.md) | [B26](../../../../../../parts/oomp_project_github_sparkfun_micro_bit_moto_bit_spark_fun_micro_bit_moto_bit_current/oomp_normalized/presentation/functional_blocks.html#B26) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_programming_reset_sparkfun_spar_45b3d3`
+<!-- block-examples:end -->

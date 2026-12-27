@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply linear regulator adjustable
 
+[Parent function](../../../../../../../parts/functional_block_power_supply_linear_regulator_adjustable/README.md) · [All examples](../../../../../../../parts/functional_block_power_supply_linear_regulator_adjustable/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Adjustable supply
+[example_0006 · Spark Fun XBee Serial Explorer](../../../../../../../parts/functional_block_power_supply_linear_regulator_adjustable/example/example_0006/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_linear_regulator_adjustable_sparkfun_spar_e73d07](../../../../../../../parts/functional_block_power_supply_linear_regulator_adjustable_sparkfun_spar_e73d07/README.md)
-
-[![Example from e73d07](../../../../../../../parts/oomp_project_github_sparkfun_xbee_explorer_serial_spark_fun_xbee_serial_explorer_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_xbee_explorer_serial_spark_fun_xbee_serial_explorer_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun XBee Serial Explorer · e73d07](../../../../../../../parts/oomp_project_github_sparkfun_xbee_explorer_serial_spark_fun_xbee_serial_explorer_current/README.md) | [B3](../../../../../../../parts/oomp_project_github_sparkfun_xbee_explorer_serial_spark_fun_xbee_serial_explorer_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_linear_regulator_adjustable_sparkfun_spar_e73d07`
+<!-- block-examples:end -->

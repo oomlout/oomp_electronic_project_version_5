@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Protection transient suppression
 
+[Parent function](../../../../../../parts/functional_block_protection_transient_suppression/README.md) · [All examples](../../../../../../parts/functional_block_protection_transient_suppression/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Weather input
+[example_0055 · Spark Fun Photon Weather Shield](../../../../../../parts/functional_block_protection_transient_suppression/example/example_0055/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_protection_transient_suppression_sparkfun_spar_6d244f](../../../../../../parts/functional_block_protection_transient_suppression_sparkfun_spar_6d244f/README.md)
-
-[![Example from 6d244f](../../../../../../parts/oomp_project_github_sparkfun_photon_weather_shield_spark_fun_photon_weather_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_photon_weather_shield_spark_fun_photon_weather_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Photon Weather Shield · 6d244f](../../../../../../parts/oomp_project_github_sparkfun_photon_weather_shield_spark_fun_photon_weather_shield_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_photon_weather_shield_spark_fun_photon_weather_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_protection_transient_suppression_sparkfun_spar_6d244f`
+<!-- block-examples:end -->

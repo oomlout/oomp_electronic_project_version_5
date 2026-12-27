@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Drive haptic da7280
 
+[Parent function](../../../../../../../parts/functional_block_drive_haptic_da7280/README.md) · [All examples](../../../../../../../parts/functional_block_drive_haptic_da7280/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Haptic drive
+[example_0001 · Qwiic Haptic Driver DA7280](../../../../../../../parts/functional_block_drive_haptic_da7280/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_drive_haptic_da7280_sparkfun_spar_1462ab](../../../../../../../parts/functional_block_drive_haptic_da7280_sparkfun_spar_1462ab/README.md)
-
-[![Example from 1462ab](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_haptic_driver_da7280_qwiic_haptic_driver_da7280_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_haptic_driver_da7280_qwiic_haptic_driver_da7280_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic Haptic Driver DA7280 · 1462ab](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_haptic_driver_da7280_qwiic_haptic_driver_da7280_current/README.md) | [B1](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_haptic_driver_da7280_qwiic_haptic_driver_da7280_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_drive_haptic_da7280_sparkfun_spar_1462ab`
+<!-- block-examples:end -->

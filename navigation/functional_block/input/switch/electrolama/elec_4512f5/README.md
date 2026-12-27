@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Input switch
 
+[Parent function](../../../../../../parts/functional_block_input_switch/README.md) · [All examples](../../../../../../parts/functional_block_input_switch/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Switch
+[example_0430 · NAND Cat](../../../../../../parts/functional_block_input_switch/example/example_0430/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_input_switch_electrolama_elec_4512f5](../../../../../../parts/functional_block_input_switch_electrolama_elec_4512f5/README.md)
-
-[![Example from 4512f5](../../../../../../parts/oomp_project_github_electrolama_nandcat_nand_cat_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_electrolama_nandcat_nand_cat_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [NAND Cat · 4512f5](../../../../../../parts/oomp_project_github_electrolama_nandcat_nand_cat_current/README.md) | [B10](../../../../../../parts/oomp_project_github_electrolama_nandcat_nand_cat_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_input_switch_electrolama_elec_4512f5`
+<!-- block-examples:end -->

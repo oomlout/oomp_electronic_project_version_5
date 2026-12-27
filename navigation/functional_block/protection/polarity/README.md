@@ -1,8 +1,12 @@
+<!-- block-examples:start -->
 # Polarity
 
-[Up one level](../README.md) · [Module record](../../../../parts/functional_block_protection_polarity/README.md)
+[functional_block](../../README.md) / [protection](../README.md) / [polarity](README.md)
 
-**Power** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[protection](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/protection)\_[polarity](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/protection/polarity)
+[Part record](../../../../parts/functional_block_protection_polarity/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-Awaiting an assigned design.
+## [Examples · 2](../../../../parts/functional_block_protection_polarity/example/README.md)
 
+- [example_0001](../../../../parts/functional_block_protection_polarity/example/example_0001/README.md) · SparkFun Thing Plus - ESP32-C5 · B42
+- [example_0002](../../../../parts/functional_block_protection_polarity/example/example_0002/README.md) · SparkFun Thing Plus - RP2350 (Ding and Dent) · B52
+<!-- block-examples:end -->

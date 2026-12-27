@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Hdc1008
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [environmental](../README.md) / [hdc1008](README.md)
 
-[functional_block_sensor_environmental_hdc1008](../../../../../parts/functional_block_sensor_environmental_hdc1008/README.md)
+[Part record](../../../../../parts/functional_block_sensor_environmental_hdc1008/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 32a0b8](../../../../../parts/oomp_project_github_adafruit_adafruit_hdc1008_breakout_pcb_adafruit_hdc1008_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_hdc1008_breakout_pcb_adafruit_hdc1008_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_sensor_environmental_hdc1008/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit HDC1008 · 32a0b8](../../../../../parts/oomp_project_github_adafruit_adafruit_hdc1008_breakout_pcb_adafruit_hdc1008_current/README.md) | [B2](../../../../../parts/oomp_project_github_adafruit_adafruit_hdc1008_breakout_pcb_adafruit_hdc1008_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_environmental_hdc1008/example/example_0001/README.md) · Adafruit HDC1008 · B2
+<!-- block-examples:end -->

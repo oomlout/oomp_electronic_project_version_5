@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Lighting addressable ws2812b
 
+[Parent function](../../../../../../../parts/functional_block_lighting_addressable_ws2812b/README.md) · [All examples](../../../../../../../parts/functional_block_lighting_addressable_ws2812b/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Pixels 41 to 48
+[example_0006 · Adafruit Neo Matrix 8x8 SK6812](../../../../../../../parts/functional_block_lighting_addressable_ws2812b/example/example_0006/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_lighting_addressable_ws2812b_adafruit_adaf_276bef_b6](../../../../../../../parts/functional_block_lighting_addressable_ws2812b_adafruit_adaf_276bef_b6/README.md)
-
-[![Example from 276bef](../../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pixel_8x8_matrix_adafruit_neo_matrix_8x8_sk6812_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pixel_8x8_matrix_adafruit_neo_matrix_8x8_sk6812_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Neo Matrix 8x8 SK6812 · 276bef](../../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pixel_8x8_matrix_adafruit_neo_matrix_8x8_sk6812_current/README.md) | [B6](../../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pixel_8x8_matrix_adafruit_neo_matrix_8x8_sk6812_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_lighting_addressable_ws2812b_adafruit_adaf_276bef_b6`
+<!-- block-examples:end -->

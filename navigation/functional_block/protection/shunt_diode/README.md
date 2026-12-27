@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Shunt diode
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../README.md) / [protection](../README.md) / [shunt_diode](README.md)
 
-[functional_block_protection_shunt_diode](../../../../parts/functional_block_protection_shunt_diode/README.md)
+[Part record](../../../../parts/functional_block_protection_shunt_diode/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 4dc58d](../../../../parts/oomp_project_github_sparkfun_li_po_charger_booster_5_v_1_a_li_po_charger_booster5_v1_a_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_li_po_charger_booster_5_v_1_a_li_po_charger_booster5_v1_a_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/functional_block_protection_shunt_diode/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Li Po Charger Booster5 V1 A · 4dc58d](../../../../parts/oomp_project_github_sparkfun_li_po_charger_booster_5_v_1_a_li_po_charger_booster5_v1_a_current/README.md) | [B5](../../../../parts/oomp_project_github_sparkfun_li_po_charger_booster_5_v_1_a_li_po_charger_booster5_v1_a_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_protection_shunt_diode/example/example_0001/README.md) · Li Po Charger Booster5 V1 A · B5
+<!-- block-examples:end -->

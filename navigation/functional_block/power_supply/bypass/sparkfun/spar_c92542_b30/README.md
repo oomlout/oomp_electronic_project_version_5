@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply bypass
 
+[Parent function](../../../../../../parts/functional_block_power_supply_bypass/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_bypass/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bypass
+[example_1337 · Variable Load](../../../../../../parts/functional_block_power_supply_bypass/example/example_1337/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_bypass_sparkfun_spar_c92542_b30](../../../../../../parts/functional_block_power_supply_bypass_sparkfun_spar_c92542_b30/README.md)
-
-[![Example from c92542](../../../../../../parts/oomp_project_github_sparkfun_variable_load_variable_load_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_variable_load_variable_load_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Variable Load · c92542](../../../../../../parts/oomp_project_github_sparkfun_variable_load_variable_load_current/README.md) | [B30](../../../../../../parts/oomp_project_github_sparkfun_variable_load_variable_load_current/oomp_normalized/presentation/functional_blocks.html#B30) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_bypass_sparkfun_spar_c92542_b30`
+<!-- block-examples:end -->

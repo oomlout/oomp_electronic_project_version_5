@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Programming reset
 
+[Parent function](../../../../../../parts/functional_block_programming_reset/README.md) · [All examples](../../../../../../parts/functional_block_programming_reset/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# DTR reset
+[example_0139 · Serial 7 Segment Shield](../../../../../../parts/functional_block_programming_reset/example/example_0139/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_programming_reset_sparkfun_spar_4bd26a](../../../../../../parts/functional_block_programming_reset_sparkfun_spar_4bd26a/README.md)
-
-[![Example from 4bd26a](../../../../../../parts/oomp_project_github_sparkfun_serial_7_segment_shield_serial_7_segment_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_serial_7_segment_shield_serial_7_segment_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Serial 7 Segment Shield · 4bd26a](../../../../../../parts/oomp_project_github_sparkfun_serial_7_segment_shield_serial_7_segment_shield_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_serial_7_segment_shield_serial_7_segment_shield_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_programming_reset_sparkfun_spar_4bd26a`
+<!-- block-examples:end -->

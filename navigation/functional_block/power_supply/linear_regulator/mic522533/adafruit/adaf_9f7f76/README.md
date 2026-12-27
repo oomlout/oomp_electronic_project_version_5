@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply linear regulator mic522533
 
+[Parent function](../../../../../../../parts/functional_block_power_supply_linear_regulator_mic522533/README.md) · [All examples](../../../../../../../parts/functional_block_power_supply_linear_regulator_mic522533/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# MIC5225-3.3
+[example_0017 · SPW2430 Silicon Mic](../../../../../../../parts/functional_block_power_supply_linear_regulator_mic522533/example/example_0017/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_linear_regulator_mic522533_adafruit_adaf_9f7f76](../../../../../../../parts/functional_block_power_supply_linear_regulator_mic522533_adafruit_adaf_9f7f76/README.md)
-
-[![Example from 9f7f76](../../../../../../../parts/oomp_project_github_adafruit_adafruit_spw2430_pcb_spw2430_silicon_mic_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_spw2430_pcb_spw2430_silicon_mic_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SPW2430 Silicon Mic · 9f7f76](../../../../../../../parts/oomp_project_github_adafruit_adafruit_spw2430_pcb_spw2430_silicon_mic_current/README.md) | [B2](../../../../../../../parts/oomp_project_github_adafruit_adafruit_spw2430_pcb_spw2430_silicon_mic_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_linear_regulator_mic522533_adafruit_adaf_9f7f76`
+<!-- block-examples:end -->

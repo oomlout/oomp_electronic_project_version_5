@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Programming auto reset
 
+[Parent function](../../../../../../parts/functional_block_programming_auto_reset/README.md) · [All examples](../../../../../../parts/functional_block_programming_auto_reset/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Boot and reset
+[example_0016 · Red Board Artemis ATP](../../../../../../parts/functional_block_programming_auto_reset/example/example_0016/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_programming_auto_reset_sparkfun_spar_f8ee81](../../../../../../parts/functional_block_programming_auto_reset_sparkfun_spar_f8ee81/README.md)
-
-[![Example from f8ee81](../../../../../../parts/oomp_project_github_sparkfun_red_board_artemis_atp_red_board_artemis_atp_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_red_board_artemis_atp_red_board_artemis_atp_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Red Board Artemis ATP · f8ee81](../../../../../../parts/oomp_project_github_sparkfun_red_board_artemis_atp_red_board_artemis_atp_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_red_board_artemis_atp_red_board_artemis_atp_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_programming_auto_reset_sparkfun_spar_f8ee81`
+<!-- block-examples:end -->

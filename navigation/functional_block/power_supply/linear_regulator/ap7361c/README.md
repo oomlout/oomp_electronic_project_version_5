@@ -1,26 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ap7361c
 
-**4 boards** · 4 examples · No ideal selected
+[functional_block](../../../README.md) / [power_supply](../../README.md) / [linear_regulator](../README.md) / [ap7361c](README.md)
 
-[functional_block_power_supply_linear_regulator_ap7361c](../../../../../parts/functional_block_power_supply_linear_regulator_ap7361c/README.md)
+[Part record](../../../../../parts/functional_block_power_supply_linear_regulator_ap7361c/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 336e10](../../../../../parts/oomp_project_github_sparkfun_micro_mod_qwiic_carrier_mm_qwiic_carrier_double_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_micro_mod_qwiic_carrier_mm_qwiic_carrier_double_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../../parts/functional_block_power_supply_linear_regulator_ap7361c/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [MM Qwiic Carrier Double · 336e10](../../../../../parts/oomp_project_github_sparkfun_micro_mod_qwiic_carrier_mm_qwiic_carrier_double_current/README.md) | [B4](../../../../../parts/oomp_project_github_sparkfun_micro_mod_qwiic_carrier_mm_qwiic_carrier_double_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [MM Qwiic Carrier Single · 1ca519](../../../../../parts/oomp_project_github_sparkfun_micro_mod_qwiic_carrier_mm_qwiic_carrier_single_current/README.md) | [B4](../../../../../parts/oomp_project_github_sparkfun_micro_mod_qwiic_carrier_mm_qwiic_carrier_single_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [MM Mikro BUS Carrier · 1452b7](../../../../../parts/oomp_project_github_sparkfun_micro_mod_mikro_bus_carrier_board_mm_mikro_bus_carrier_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_micro_mod_mikro_bus_carrier_board_mm_mikro_bus_carrier_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Micro Mod Input and Display Carrier · eaa3a9](../../../../../parts/oomp_project_github_sparkfun_micro_mod_input_and_display_carrier_spark_fun_micro_mod_input_and_display_carrier_current/README.md) | [B4](../../../../../parts/oomp_project_github_sparkfun_micro_mod_input_and_display_carrier_spark_fun_micro_mod_input_and_display_carrier_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_power_supply_linear_regulator_ap7361c/example/example_0001/README.md) · MM Mikro BUS Carrier · B1
+- [example_0002](../../../../../parts/functional_block_power_supply_linear_regulator_ap7361c/example/example_0002/README.md) · MM Qwiic Carrier Double · B4
+- [example_0003](../../../../../parts/functional_block_power_supply_linear_regulator_ap7361c/example/example_0003/README.md) · Spark Fun Micro Mod Input and Display Carrier · B4
+<!-- block-examples:end -->

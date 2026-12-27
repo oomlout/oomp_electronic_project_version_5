@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Isolation optocoupler
 
+[Parent function](../../../../../../parts/functional_block_isolation_optocoupler/README.md) · [All examples](../../../../../../parts/functional_block_isolation_optocoupler/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# MIDI receiver
+[example_0001 · Adafruit MIDI Feather Wing](../../../../../../parts/functional_block_isolation_optocoupler/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_isolation_optocoupler_adafruit_adaf_85c7ea](../../../../../../parts/functional_block_isolation_optocoupler_adafruit_adaf_85c7ea/README.md)
-
-[![Example from 85c7ea](../../../../../../parts/oomp_project_github_adafruit_adafruit_midi_feather_wing_pcb_adafruit_midi_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_midi_feather_wing_pcb_adafruit_midi_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MIDI Feather Wing · 85c7ea](../../../../../../parts/oomp_project_github_adafruit_adafruit_midi_feather_wing_pcb_adafruit_midi_feather_wing_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_midi_feather_wing_pcb_adafruit_midi_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_isolation_optocoupler_adafruit_adaf_85c7ea`
+<!-- block-examples:end -->

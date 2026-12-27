@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Input switch
 
+[Parent function](../../../../../../parts/functional_block_input_switch/README.md) · [All examples](../../../../../../parts/functional_block_input_switch/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Switch
+[example_0548 · Red Bot](../../../../../../parts/functional_block_input_switch/example/example_0548/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_input_switch_sparkfun_spar_6b5ee6_b42](../../../../../../parts/functional_block_input_switch_sparkfun_spar_6b5ee6_b42/README.md)
-
-[![Example from 6b5ee6](../../../../../../parts/oomp_project_github_sparkfun_red_bot_with_optical_encoder_red_bot_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_red_bot_with_optical_encoder_red_bot_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Red Bot · 6b5ee6](../../../../../../parts/oomp_project_github_sparkfun_red_bot_with_optical_encoder_red_bot_current/README.md) | [B42](../../../../../../parts/oomp_project_github_sparkfun_red_bot_with_optical_encoder_red_bot_current/oomp_normalized/presentation/functional_blocks.html#B42) | layout_001 | proposed |
-| [Red Bot · bef3a8](../../../../../../parts/oomp_project_github_sparkfun_red_bot_red_bot_current/README.md) | [B42](../../../../../../parts/oomp_project_github_sparkfun_red_bot_red_bot_current/oomp_normalized/presentation/functional_blocks.html#B42) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_input_switch_sparkfun_spar_6b5ee6_b42`
+<!-- block-examples:end -->

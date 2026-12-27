@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Security secure element atecc608
 
+[Parent function](../../../../../../../parts/functional_block_security_secure_element_atecc608/README.md) · [All examples](../../../../../../../parts/functional_block_security_secure_element_atecc608/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Secure element
+[example_0001 · Adafruit ATECC608](../../../../../../../parts/functional_block_security_secure_element_atecc608/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_security_secure_element_atecc608_adafruit_adaf_446bc1](../../../../../../../parts/functional_block_security_secure_element_atecc608_adafruit_adaf_446bc1/README.md)
-
-[![Example from 446bc1](../../../../../../../parts/oomp_project_github_adafruit_adafruit_atecc608_pcb_adafruit_atecc608_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_atecc608_pcb_adafruit_atecc608_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit ATECC608 · 446bc1](../../../../../../../parts/oomp_project_github_adafruit_adafruit_atecc608_pcb_adafruit_atecc608_current/README.md) | [B1](../../../../../../../parts/oomp_project_github_adafruit_adafruit_atecc608_pcb_adafruit_atecc608_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_security_secure_element_atecc608_adafruit_adaf_446bc1`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Logic shift register 74hc165
 
+[Parent function](../../../../../../../parts/functional_block_logic_shift_register_74hc165/README.md) · [All examples](../../../../../../../parts/functional_block_logic_shift_register_74hc165/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# 74hc165
+[example_0001 · SN74 HC165 Shift In Breakout](../../../../../../../parts/functional_block_logic_shift_register_74hc165/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_logic_shift_register_74hc165_sparkfun_spar_a42882](../../../../../../../parts/functional_block_logic_shift_register_74hc165_sparkfun_spar_a42882/README.md)
-
-[![Example from a42882](../../../../../../../parts/oomp_project_github_sparkfun_sn74_hc165_shift_in_breakout_sn74_hc165_shift_in_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_sn74_hc165_shift_in_breakout_sn74_hc165_shift_in_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SN74 HC165 Shift In Breakout · a42882](../../../../../../../parts/oomp_project_github_sparkfun_sn74_hc165_shift_in_breakout_sn74_hc165_shift_in_breakout_current/README.md) | [B5](../../../../../../../parts/oomp_project_github_sparkfun_sn74_hc165_shift_in_breakout_sn74_hc165_shift_in_breakout_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_logic_shift_register_74hc165_sparkfun_spar_a42882`
+<!-- block-examples:end -->

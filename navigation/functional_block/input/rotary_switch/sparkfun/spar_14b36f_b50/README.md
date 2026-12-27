@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Input rotary switch
 
+[Parent function](../../../../../../parts/functional_block_input_rotary_switch/README.md) · [All examples](../../../../../../parts/functional_block_input_rotary_switch/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Rotary switch
+[example_0003 · Spark Fun decade resistance box](../../../../../../parts/functional_block_input_rotary_switch/example/example_0003/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_input_rotary_switch_sparkfun_spar_14b36f_b50](../../../../../../parts/functional_block_input_rotary_switch_sparkfun_spar_14b36f_b50/README.md)
-
-[![Example from 14b36f](../../../../../../parts/oomp_project_github_sparkfun_decade_resistance_box_spark_fun_decade_resistance_box_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_decade_resistance_box_spark_fun_decade_resistance_box_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun decade resistance box · 14b36f](../../../../../../parts/oomp_project_github_sparkfun_decade_resistance_box_spark_fun_decade_resistance_box_current/README.md) | [B50](../../../../../../parts/oomp_project_github_sparkfun_decade_resistance_box_spark_fun_decade_resistance_box_current/oomp_normalized/presentation/functional_blocks.html#B50) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_input_rotary_switch_sparkfun_spar_14b36f_b50`
+<!-- block-examples:end -->

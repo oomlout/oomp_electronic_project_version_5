@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Programming reset bias
 
+[Parent function](../../../../../../parts/functional_block_programming_reset_bias/README.md) · [All examples](../../../../../../parts/functional_block_programming_reset_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Reset bias
+[example_0085 · Qwiic Solid State Relay](../../../../../../parts/functional_block_programming_reset_bias/example/example_0085/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_programming_reset_bias_sparkfun_spar_161b11](../../../../../../parts/functional_block_programming_reset_bias_sparkfun_spar_161b11/README.md)
-
-[![Example from 161b11](../../../../../../parts/oomp_project_github_sparkfun_qwiic_dual_solid_state_relay_qwiic_solid_state_relay_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_qwiic_dual_solid_state_relay_qwiic_solid_state_relay_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic Solid State Relay · 161b11](../../../../../../parts/oomp_project_github_sparkfun_qwiic_dual_solid_state_relay_qwiic_solid_state_relay_current/README.md) | [B17](../../../../../../parts/oomp_project_github_sparkfun_qwiic_dual_solid_state_relay_qwiic_solid_state_relay_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | proposed |
-| [Qwiic Solid State Relay · f5e937](../../../../../../parts/oomp_project_github_sparkfun_qwiic_quad_solid_state_relay_qwiic_solid_state_relay_current/README.md) | [B17](../../../../../../parts/oomp_project_github_sparkfun_qwiic_quad_solid_state_relay_qwiic_solid_state_relay_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_programming_reset_bias_sparkfun_spar_161b11`
+<!-- block-examples:end -->

@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Lm78l05
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [power_supply](../../README.md) / [linear_regulator](../README.md) / [lm78l05](README.md)
 
-[functional_block_power_supply_linear_regulator_lm78l05](../../../../../parts/functional_block_power_supply_linear_regulator_lm78l05/README.md)
+[Part record](../../../../../parts/functional_block_power_supply_linear_regulator_lm78l05/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 31474c](../../../../../parts/oomp_project_github_adafruit_monochron_monochron_ratt_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_monochron_monochron_ratt_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_power_supply_linear_regulator_lm78l05/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Monochron Ratt · 31474c](../../../../../parts/oomp_project_github_adafruit_monochron_monochron_ratt_current/README.md) | [B8](../../../../../parts/oomp_project_github_adafruit_monochron_monochron_ratt_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_power_supply_linear_regulator_lm78l05/example/example_0001/README.md) · Monochron Ratt · B8
+<!-- block-examples:end -->

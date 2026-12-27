@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor environmental bme280
 
+[Parent function](../../../../../../../parts/functional_block_sensor_environmental_bme280/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_environmental_bme280/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# BME280
+[example_0015 · SparkFun Qwiic CCS811 and BME280](../../../../../../../parts/functional_block_sensor_environmental_bme280/example/example_0015/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_environmental_bme280_sparkfun_spar_a733a2](../../../../../../../parts/functional_block_sensor_environmental_bme280_sparkfun_spar_a733a2/README.md)
-
-[![Example from a733a2](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_bme280_ccs811_combo_css811_bme280_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_bme280_ccs811_combo_css811_bme280_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Qwiic CCS811 and BME280 · a733a2](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_bme280_ccs811_combo_css811_bme280_breakout_current/README.md) | [B2](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_bme280_ccs811_combo_css811_bme280_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_environmental_bme280_sparkfun_spar_a733a2`
+<!-- block-examples:end -->

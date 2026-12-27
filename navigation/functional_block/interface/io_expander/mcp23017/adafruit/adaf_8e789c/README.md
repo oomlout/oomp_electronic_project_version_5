@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Interface io expander mcp23017
 
+[Parent function](../../../../../../../parts/functional_block_interface_io_expander_mcp23017/README.md) · [All examples](../../../../../../../parts/functional_block_interface_io_expander_mcp23017/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Mcp23017
+[example_0001 · Adafruit I2 C to 8 Channel Solenoid Driver](../../../../../../../parts/functional_block_interface_io_expander_mcp23017/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_interface_io_expander_mcp23017_adafruit_adaf_8e789c](../../../../../../../parts/functional_block_interface_io_expander_mcp23017_adafruit_adaf_8e789c/README.md)
-
-[![Example from 8e789c](../../../../../../../parts/oomp_project_github_adafruit_adafruit_i2_c_to_8_channel_solenoid_driver_pcb_adafruit_i2_c_to_8_channel_solenoid_driver_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_i2_c_to_8_channel_solenoid_driver_pcb_adafruit_i2_c_to_8_channel_solenoid_driver_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit I2 C to 8 Channel Solenoid Driver · 8e789c](../../../../../../../parts/oomp_project_github_adafruit_adafruit_i2_c_to_8_channel_solenoid_driver_pcb_adafruit_i2_c_to_8_channel_solenoid_driver_current/README.md) | [B40](../../../../../../../parts/oomp_project_github_adafruit_adafruit_i2_c_to_8_channel_solenoid_driver_pcb_adafruit_i2_c_to_8_channel_solenoid_driver_current/oomp_normalized/presentation/functional_blocks.html#B40) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_interface_io_expander_mcp23017_adafruit_adaf_8e789c`
+<!-- block-examples:end -->

@@ -1,26 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Mcp9600
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [environmental](../README.md) / [mcp9600](README.md)
 
-[functional_block_sensor_environmental_mcp9600](../../../../../parts/functional_block_sensor_environmental_mcp9600/README.md)
+[Part record](../../../../../parts/functional_block_sensor_environmental_mcp9600/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from b300ea](../../../../../parts/oomp_project_github_adafruit_adafruit_mcp9600_pcb_adafruit_mcp9600_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_mcp9600_pcb_adafruit_mcp9600_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../../parts/functional_block_sensor_environmental_mcp9600/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MCP9600 · b300ea](../../../../../parts/oomp_project_github_adafruit_adafruit_mcp9600_pcb_adafruit_mcp9600_current/README.md) | [B2](../../../../../parts/oomp_project_github_adafruit_adafruit_mcp9600_pcb_adafruit_mcp9600_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Spark Fun Qwiic Thermocouple Amplifier PCC · 8b1f35](../../../../../parts/oomp_project_github_sparkfun_qwiic_thermocouple_amplifer_spark_fun_qwiic_thermocouple_amplifier_pcc_current/README.md) | [B5](../../../../../parts/oomp_project_github_sparkfun_qwiic_thermocouple_amplifer_spark_fun_qwiic_thermocouple_amplifier_pcc_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Spark Fun Qwiic Thermocouple Amplifier Screw Terminals · 12c458](../../../../../parts/oomp_project_github_sparkfun_qwiic_thermocouple_amplifer_spark_fun_qwiic_thermocouple_amplifier_screw_terminals_current/README.md) | [B5](../../../../../parts/oomp_project_github_sparkfun_qwiic_thermocouple_amplifer_spark_fun_qwiic_thermocouple_amplifier_screw_terminals_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_environmental_mcp9600/example/example_0001/README.md) · Adafruit MCP9600 · B2
+- [example_0002](../../../../../parts/functional_block_sensor_environmental_mcp9600/example/example_0002/README.md) · Spark Fun Qwiic Thermocouple Amplifier Screw Terminals · B5
+- [example_0003](../../../../../parts/functional_block_sensor_environmental_mcp9600/example/example_0003/README.md) · Spark Fun Qwiic Thermocouple Amplifier PCC · B5
+<!-- block-examples:end -->

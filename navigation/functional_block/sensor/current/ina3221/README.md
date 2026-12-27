@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ina3221
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [current](../README.md) / [ina3221](README.md)
 
-[functional_block_sensor_current_ina3221](../../../../../parts/functional_block_sensor_current_ina3221/README.md)
+[Part record](../../../../../parts/functional_block_sensor_current_ina3221/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 80cdc7](../../../../../parts/oomp_project_github_adafruit_adafruit_ina3221_breakout_pcb_adafruit_ina3221_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_ina3221_breakout_pcb_adafruit_ina3221_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_sensor_current_ina3221/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit INA3221 Breakout · 80cdc7](../../../../../parts/oomp_project_github_adafruit_adafruit_ina3221_breakout_pcb_adafruit_ina3221_breakout_current/README.md) | [B7](../../../../../parts/oomp_project_github_adafruit_adafruit_ina3221_breakout_pcb_adafruit_ina3221_breakout_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_current_ina3221/example/example_0001/README.md) · Adafruit INA3221 Breakout · B7
+<!-- block-examples:end -->

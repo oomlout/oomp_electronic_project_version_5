@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ltc3588
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [power_supply](../../README.md) / [energy_harvester](../README.md) / [ltc3588](README.md)
 
-[functional_block_power_supply_energy_harvester_ltc3588](../../../../../parts/functional_block_power_supply_energy_harvester_ltc3588/README.md)
+[Part record](../../../../../parts/functional_block_power_supply_energy_harvester_ltc3588/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 66f9ca](../../../../../parts/oomp_project_github_sparkfun_energy_harvester_breakout_ltc3588_spark_fun_energy_harvester_breakout_ltc3588_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_energy_harvester_breakout_ltc3588_spark_fun_energy_harvester_breakout_ltc3588_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_power_supply_energy_harvester_ltc3588/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Energy Harvester Breakout LTC3588 · 66f9ca](../../../../../parts/oomp_project_github_sparkfun_energy_harvester_breakout_ltc3588_spark_fun_energy_harvester_breakout_ltc3588_current/README.md) | [B8](../../../../../parts/oomp_project_github_sparkfun_energy_harvester_breakout_ltc3588_spark_fun_energy_harvester_breakout_ltc3588_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_power_supply_energy_harvester_ltc3588/example/example_0001/README.md) · Spark Fun Energy Harvester Breakout LTC3588 · B8
+<!-- block-examples:end -->

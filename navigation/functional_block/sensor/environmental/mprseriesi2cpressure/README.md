@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Mprseriesi2cpressure
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [environmental](../README.md) / [mprseriesi2cpressure](README.md)
 
-[functional_block_sensor_environmental_mprseriesi2cpressure](../../../../../parts/functional_block_sensor_environmental_mprseriesi2cpressure/README.md)
+[Part record](../../../../../parts/functional_block_sensor_environmental_mprseriesi2cpressure/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 267362](../../../../../parts/oomp_project_github_adafruit_adafruit_mprls_pressure_sensor_breakout_pcb_adafruit_mpr_pressure_sensor_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_mprls_pressure_sensor_breakout_pcb_adafruit_mpr_pressure_sensor_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_sensor_environmental_mprseriesi2cpressure/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MPR pressure sensor · 267362](../../../../../parts/oomp_project_github_adafruit_adafruit_mprls_pressure_sensor_breakout_pcb_adafruit_mpr_pressure_sensor_current/README.md) | [B4](../../../../../parts/oomp_project_github_adafruit_adafruit_mprls_pressure_sensor_breakout_pcb_adafruit_mpr_pressure_sensor_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_environmental_mprseriesi2cpressure/example/example_0001/README.md) · Adafruit MPR pressure sensor · B4
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Level translation integrated 74hct2g34
 
+[Parent function](../../../../../../../parts/functional_block_level_translation_integrated_74hct2g34/README.md) · [All examples](../../../../../../../parts/functional_block_level_translation_integrated_74hct2g34/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# 74hct2g34
+[example_0001 · Adafruit Pixel Trinkey](../../../../../../../parts/functional_block_level_translation_integrated_74hct2g34/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_level_translation_integrated_74hct2g34_adafruit_adaf_400ede_b1](../../../../../../../parts/functional_block_level_translation_integrated_74hct2g34_adafruit_adaf_400ede_b1/README.md)
-
-[![Example from 400ede](../../../../../../../parts/oomp_project_github_adafruit_adafruit_pixel_trinkey_pcb_adafruit_pixel_trinkey_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_pixel_trinkey_pcb_adafruit_pixel_trinkey_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Pixel Trinkey · 400ede](../../../../../../../parts/oomp_project_github_adafruit_adafruit_pixel_trinkey_pcb_adafruit_pixel_trinkey_current/README.md) | [B1](../../../../../../../parts/oomp_project_github_adafruit_adafruit_pixel_trinkey_pcb_adafruit_pixel_trinkey_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_level_translation_integrated_74hct2g34_adafruit_adaf_400ede_b1`
+<!-- block-examples:end -->

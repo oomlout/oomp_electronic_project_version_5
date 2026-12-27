@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply bypass
 
+[Parent function](../../../../../../parts/functional_block_power_supply_bypass/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_bypass/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bypass
+[example_0264 · Monochron Ratt](../../../../../../parts/functional_block_power_supply_bypass/example/example_0264/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_bypass_adafruit_adaf_31474c_b34](../../../../../../parts/functional_block_power_supply_bypass_adafruit_adaf_31474c_b34/README.md)
-
-[![Example from 31474c](../../../../../../parts/oomp_project_github_adafruit_monochron_monochron_ratt_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_monochron_monochron_ratt_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Monochron Ratt · 31474c](../../../../../../parts/oomp_project_github_adafruit_monochron_monochron_ratt_current/README.md) | [B34](../../../../../../parts/oomp_project_github_adafruit_monochron_monochron_ratt_current/oomp_normalized/presentation/functional_blocks.html#B34) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_bypass_adafruit_adaf_31474c_b34`
+<!-- block-examples:end -->

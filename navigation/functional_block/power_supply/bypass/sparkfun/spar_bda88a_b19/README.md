@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply bypass
 
+[Parent function](../../../../../../parts/functional_block_power_supply_bypass/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_bypass/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bypass
+[example_1292 · Mr Roboto](../../../../../../parts/functional_block_power_supply_bypass/example/example_1292/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_bypass_sparkfun_spar_bda88a_b19](../../../../../../parts/functional_block_power_supply_bypass_sparkfun_spar_bda88a_b19/README.md)
-
-[![Example from bda88a](../../../../../../parts/oomp_project_github_sparkfun_mr_roboto_mr_roboto_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_mr_roboto_mr_roboto_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Mr Roboto · bda88a](../../../../../../parts/oomp_project_github_sparkfun_mr_roboto_mr_roboto_current/README.md) | [B19](../../../../../../parts/oomp_project_github_sparkfun_mr_roboto_mr_roboto_current/oomp_normalized/presentation/functional_blocks.html#B19) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_bypass_sparkfun_spar_bda88a_b19`
+<!-- block-examples:end -->

@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tps61030
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../../README.md) / [power_supply](../../../README.md) / [switching_converter](../../README.md) / [boost](../README.md) / [tps61030](README.md)
 
-[functional_block_power_supply_switching_converter_boost_tps61030](../../../../../../parts/functional_block_power_supply_switching_converter_boost_tps61030/README.md)
+[Part record](../../../../../../parts/functional_block_power_supply_switching_converter_boost_tps61030/README.md) · [Browse by function](../../../../../../docs/functional_blocks/README.md)
 
-[![Example from 9ee84d](../../../../../../parts/oomp_project_github_adafruit_adafruit_power_boost_1000_pcb_adafruit_power_boost_1000_basic_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_power_boost_1000_pcb_adafruit_power_boost_1000_basic_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../../parts/functional_block_power_supply_switching_converter_boost_tps61030/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Power Boost 1000 Basic · 9ee84d](../../../../../../parts/oomp_project_github_adafruit_adafruit_power_boost_1000_pcb_adafruit_power_boost_1000_basic_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_power_boost_1000_pcb_adafruit_power_boost_1000_basic_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../../parts/functional_block_power_supply_switching_converter_boost_tps61030/example/example_0001/README.md) · Adafruit Power Boost 1000 Basic · B1
+<!-- block-examples:end -->

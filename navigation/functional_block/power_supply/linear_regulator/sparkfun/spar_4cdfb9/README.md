@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply linear regulator
 
+[Parent function](../../../../../../parts/functional_block_power_supply_linear_regulator/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_linear_regulator/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# 3.3V
+[example_0064 · Blue SMi RF Chip Ant](../../../../../../parts/functional_block_power_supply_linear_regulator/example/example_0064/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_linear_regulator_sparkfun_spar_4cdfb9](../../../../../../parts/functional_block_power_supply_linear_regulator_sparkfun_spar_4cdfb9/README.md)
-
-[![Example from 4cdfb9](../../../../../../parts/oomp_project_github_sparkfun_blue_smi_rf_blue_smi_rf_chip_ant_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_blue_smi_rf_blue_smi_rf_chip_ant_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Blue SMi RF Chip Ant · 4cdfb9](../../../../../../parts/oomp_project_github_sparkfun_blue_smi_rf_blue_smi_rf_chip_ant_current/README.md) | [B5](../../../../../../parts/oomp_project_github_sparkfun_blue_smi_rf_blue_smi_rf_chip_ant_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_linear_regulator_sparkfun_spar_4cdfb9`
+<!-- block-examples:end -->

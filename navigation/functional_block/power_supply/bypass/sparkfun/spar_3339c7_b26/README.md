@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Power supply bypass
 
+[Parent function](../../../../../../parts/functional_block_power_supply_bypass/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_bypass/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bypass
+[example_1010 · Micro Mod Teensy](../../../../../../parts/functional_block_power_supply_bypass/example/example_1010/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_power_supply_bypass_sparkfun_spar_3339c7_b26](../../../../../../parts/functional_block_power_supply_bypass_sparkfun_spar_3339c7_b26/README.md)
-
-[![Example from 3339c7](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_teensy_processor_micro_mod_teensy_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_teensy_processor_micro_mod_teensy_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Micro Mod Teensy · 3339c7](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_teensy_processor_micro_mod_teensy_current/README.md) | [B26](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_teensy_processor_micro_mod_teensy_current/oomp_normalized/presentation/functional_blocks.html#B26) | layout_001 | proposed |
-| [Micro Mod Teensy Lockable · 521f34](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_teensy_processor_micro_mod_teensy_lockable_current/README.md) | [B26](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_teensy_processor_micro_mod_teensy_lockable_current/oomp_normalized/presentation/functional_blocks.html#B26) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_bypass_sparkfun_spar_3339c7_b26`
+<!-- block-examples:end -->

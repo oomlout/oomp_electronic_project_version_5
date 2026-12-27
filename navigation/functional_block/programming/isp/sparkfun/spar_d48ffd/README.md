@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Programming isp
 
+[Parent function](../../../../../../parts/functional_block_programming_isp/README.md) · [All examples](../../../../../../parts/functional_block_programming_isp/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Isp
+[example_0028 · Spark Fun IR Thermometer Eval MLX90614](../../../../../../parts/functional_block_programming_isp/example/example_0028/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_programming_isp_sparkfun_spar_d48ffd](../../../../../../parts/functional_block_programming_isp_sparkfun_spar_d48ffd/README.md)
-
-[![Example from d48ffd](../../../../../../parts/oomp_project_github_sparkfun_ir_thermometer_evaluation_board_mlx90614_spark_fun_ir_thermometer_eval_mlx90614_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_ir_thermometer_evaluation_board_mlx90614_spark_fun_ir_thermometer_eval_mlx90614_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun IR Thermometer Eval MLX90614 · d48ffd](../../../../../../parts/oomp_project_github_sparkfun_ir_thermometer_evaluation_board_mlx90614_spark_fun_ir_thermometer_eval_mlx90614_current/README.md) | [B11](../../../../../../parts/oomp_project_github_sparkfun_ir_thermometer_evaluation_board_mlx90614_spark_fun_ir_thermometer_eval_mlx90614_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_programming_isp_sparkfun_spar_d48ffd`
+<!-- block-examples:end -->

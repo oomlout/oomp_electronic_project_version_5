@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply linear regulator ap2127
 
+[Parent function](../../../../../../../parts/functional_block_power_supply_linear_regulator_ap2127/README.md) · [All examples](../../../../../../../parts/functional_block_power_supply_linear_regulator_ap2127/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Ap2127
+[example_0005 · Adafruit Pixel Trinkey](../../../../../../../parts/functional_block_power_supply_linear_regulator_ap2127/example/example_0005/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_linear_regulator_ap2127_adafruit_adaf_400ede](../../../../../../../parts/functional_block_power_supply_linear_regulator_ap2127_adafruit_adaf_400ede/README.md)
-
-[![Example from 400ede](../../../../../../../parts/oomp_project_github_adafruit_adafruit_pixel_trinkey_pcb_adafruit_pixel_trinkey_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_pixel_trinkey_pcb_adafruit_pixel_trinkey_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Pixel Trinkey · 400ede](../../../../../../../parts/oomp_project_github_adafruit_adafruit_pixel_trinkey_pcb_adafruit_pixel_trinkey_current/README.md) | [B4](../../../../../../../parts/oomp_project_github_adafruit_adafruit_pixel_trinkey_pcb_adafruit_pixel_trinkey_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_linear_regulator_ap2127_adafruit_adaf_400ede`
+<!-- block-examples:end -->

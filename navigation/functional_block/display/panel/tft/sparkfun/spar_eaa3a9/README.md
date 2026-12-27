@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Display panel tft
 
+[Parent function](../../../../../../../parts/functional_block_display_panel_tft/README.md) · [All examples](../../../../../../../parts/functional_block_display_panel_tft/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# 2.4" TFT
+[example_0008 · Spark Fun Micro Mod Input and Display Carrier](../../../../../../../parts/functional_block_display_panel_tft/example/example_0008/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_display_panel_tft_sparkfun_spar_eaa3a9](../../../../../../../parts/functional_block_display_panel_tft_sparkfun_spar_eaa3a9/README.md)
-
-[![Example from eaa3a9](../../../../../../../parts/oomp_project_github_sparkfun_micro_mod_input_and_display_carrier_spark_fun_micro_mod_input_and_display_carrier_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_micro_mod_input_and_display_carrier_spark_fun_micro_mod_input_and_display_carrier_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Micro Mod Input and Display Carrier · eaa3a9](../../../../../../../parts/oomp_project_github_sparkfun_micro_mod_input_and_display_carrier_spark_fun_micro_mod_input_and_display_carrier_current/README.md) | [B9](../../../../../../../parts/oomp_project_github_sparkfun_micro_mod_input_and_display_carrier_spark_fun_micro_mod_input_and_display_carrier_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_display_panel_tft_sparkfun_spar_eaa3a9`
+<!-- block-examples:end -->

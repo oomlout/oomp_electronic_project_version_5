@@ -1,26 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Selectable
 
-**4 boards** · 4 examples · No ideal selected
+[functional_block](../../../../README.md) / [power_supply](../../../README.md) / [feedback](../../README.md) / [divider](../README.md) / [selectable](README.md)
 
-[functional_block_power_supply_feedback_divider_selectable](../../../../../../parts/functional_block_power_supply_feedback_divider_selectable/README.md)
+[Part record](../../../../../../parts/functional_block_power_supply_feedback_divider_selectable/README.md) · [Browse by function](../../../../../../docs/functional_blocks/README.md)
 
-[![Example from a03977](../../../../../../parts/oomp_project_github_sparkfun_li_po_charger_booster_5_v_1_a_boost_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_li_po_charger_booster_5_v_1_a_boost_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 4](../../../../../../parts/functional_block_power_supply_feedback_divider_selectable/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Boost · a03977](../../../../../../parts/oomp_project_github_sparkfun_li_po_charger_booster_5_v_1_a_boost_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_li_po_charger_booster_5_v_1_a_boost_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | partial |
-| [Li Power Boost Converter · 69fea7](../../../../../../parts/oomp_project_github_sparkfun_li_power_boost_converter_li_power_boost_converter_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_li_power_boost_converter_li_power_boost_converter_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Spark Fun Buck Boost · 7b93a2](../../../../../../parts/oomp_project_github_sparkfun_buck_boost_spark_fun_buck_boost_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_buck_boost_spark_fun_buck_boost_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Spark Fun Breadboard Power Supply 3.3 1.8 SMD · 037203](../../../../../../parts/oomp_project_github_sparkfun_breadboard_power_supply_stick_3_3_v_1_8_v_spark_fun_breadboard_power_supply_3_3_1_8_smd_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_breadboard_power_supply_stick_3_3_v_1_8_v_spark_fun_breadboard_power_supply_3_3_1_8_smd_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../../parts/functional_block_power_supply_feedback_divider_selectable/example/example_0001/README.md) · Spark Fun Breadboard Power Supply 3.3 1.8 SMD · B2
+- [example_0002](../../../../../../parts/functional_block_power_supply_feedback_divider_selectable/example/example_0002/README.md) · Li Power Boost Converter · B2
+- [example_0003](../../../../../../parts/functional_block_power_supply_feedback_divider_selectable/example/example_0003/README.md) · Spark Fun Buck Boost · B2
+- [example_0004](../../../../../../parts/functional_block_power_supply_feedback_divider_selectable/example/example_0004/README.md) · Boost · B2
+<!-- block-examples:end -->

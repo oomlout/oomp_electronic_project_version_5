@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply enable
 
+[Parent function](../../../../../../parts/functional_block_power_supply_enable/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_enable/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Enable
+[example_0008 · AP3429 3.3 Buck](../../../../../../parts/functional_block_power_supply_enable/example/example_0008/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_enable_adafruit_adaf_92f702](../../../../../../parts/functional_block_power_supply_enable_adafruit_adaf_92f702/README.md)
-
-[![Example from 92f702](../../../../../../parts/oomp_project_github_adafruit_adafruit_ap3429_a_pcb_ap3429_3_3_buck_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_ap3429_a_pcb_ap3429_3_3_buck_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [AP3429 3.3 Buck · 92f702](../../../../../../parts/oomp_project_github_adafruit_adafruit_ap3429_a_pcb_ap3429_3_3_buck_current/README.md) | [B4](../../../../../../parts/oomp_project_github_adafruit_adafruit_ap3429_a_pcb_ap3429_3_3_buck_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_enable_adafruit_adaf_92f702`
+<!-- block-examples:end -->

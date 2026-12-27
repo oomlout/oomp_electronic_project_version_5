@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Indicator status
 
+[Parent function](../../../../../../parts/functional_block_indicator_status/README.md) · [All examples](../../../../../../parts/functional_block_indicator_status/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Status
+[example_0311 · Adafruit TMF8801 Time of Flight Sensor](../../../../../../parts/functional_block_indicator_status/example/example_0311/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_indicator_status_adafruit_adaf_bd32da](../../../../../../parts/functional_block_indicator_status_adafruit_adaf_bd32da/README.md)
-
-[![Example from bd32da](../../../../../../parts/oomp_project_github_adafruit_adafruit_tmf8801_time_of_flight_distance_sensor_pcb_adafruit_tmf8801_time_of_flight_sensor_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_tmf8801_time_of_flight_distance_sensor_pcb_adafruit_tmf8801_time_of_flight_sensor_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TMF8801 Time of Flight Sensor · bd32da](../../../../../../parts/oomp_project_github_adafruit_adafruit_tmf8801_time_of_flight_distance_sensor_pcb_adafruit_tmf8801_time_of_flight_sensor_current/README.md) | [B11](../../../../../../parts/oomp_project_github_adafruit_adafruit_tmf8801_time_of_flight_distance_sensor_pcb_adafruit_tmf8801_time_of_flight_sensor_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-| [Adafruit TMF8806 Time of Flight Sensor · fd5ccb](../../../../../../parts/oomp_project_github_adafruit_adafruit_tmf8806_time_of_flight_distance_sensor_pcb_adafruit_tmf8806_time_of_flight_sensor_current/README.md) | [B11](../../../../../../parts/oomp_project_github_adafruit_adafruit_tmf8806_time_of_flight_distance_sensor_pcb_adafruit_tmf8806_time_of_flight_sensor_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_status_adafruit_adaf_bd32da`
+<!-- block-examples:end -->

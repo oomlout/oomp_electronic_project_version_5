@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator status power
 
+[Parent function](../../../../../../../parts/functional_block_indicator_status_power/README.md) · [All examples](../../../../../../../parts/functional_block_indicator_status_power/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Indicator
+[example_0289 · Spark Fun Pro Micro](../../../../../../../parts/functional_block_indicator_status_power/example/example_0289/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_status_power_sparkfun_spar_9b1a52](../../../../../../../parts/functional_block_indicator_status_power_sparkfun_spar_9b1a52/README.md)
-
-[![Example from 9b1a52](../../../../../../../parts/oomp_project_github_sparkfun_pro_micro_spark_fun_pro_micro_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_pro_micro_spark_fun_pro_micro_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Pro Micro · 9b1a52](../../../../../../../parts/oomp_project_github_sparkfun_pro_micro_spark_fun_pro_micro_current/README.md) | [B3](../../../../../../../parts/oomp_project_github_sparkfun_pro_micro_spark_fun_pro_micro_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_status_power_sparkfun_spar_9b1a52`
+<!-- block-examples:end -->

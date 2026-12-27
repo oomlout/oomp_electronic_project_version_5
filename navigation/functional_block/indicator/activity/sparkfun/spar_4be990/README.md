@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Indicator activity
 
+[Parent function](../../../../../../parts/functional_block_indicator_activity/README.md) · [All examples](../../../../../../parts/functional_block_indicator_activity/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Indicator
+[example_0527 · Black Board Artemis ATP](../../../../../../parts/functional_block_indicator_activity/example/example_0527/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_indicator_activity_sparkfun_spar_4be990](../../../../../../parts/functional_block_indicator_activity_sparkfun_spar_4be990/README.md)
-
-[![Example from 4be990](../../../../../../parts/oomp_project_github_sparkfun_black_board_artemis_atp_black_board_artemis_atp_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_black_board_artemis_atp_black_board_artemis_atp_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Black Board Artemis ATP · 4be990](../../../../../../parts/oomp_project_github_sparkfun_black_board_artemis_atp_black_board_artemis_atp_current/README.md) | [B4](../../../../../../parts/oomp_project_github_sparkfun_black_board_artemis_atp_black_board_artemis_atp_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Red Board Artemis ATP · f8ee81](../../../../../../parts/oomp_project_github_sparkfun_red_board_artemis_atp_red_board_artemis_atp_current/README.md) | [B4](../../../../../../parts/oomp_project_github_sparkfun_red_board_artemis_atp_red_board_artemis_atp_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_activity_sparkfun_spar_4be990`
+<!-- block-examples:end -->

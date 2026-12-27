@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Input
 
-**1 boards** · 7 examples · No ideal selected
+[functional_block](../../README.md) / [protection](../README.md) / [input](README.md)
 
-[functional_block_protection_input](../../../../parts/functional_block_protection_input/README.md)
+[Part record](../../../../parts/functional_block_protection_input/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 5d778d](../../../../parts/oomp_project_github_sparkfun_gator_bit_gator_bit_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_gator_bit_gator_bit_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 7](../../../../parts/functional_block_protection_input/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [gator bit · 5d778d](../../../../parts/oomp_project_github_sparkfun_gator_bit_gator_bit_current/README.md) | [B5](../../../../parts/oomp_project_github_sparkfun_gator_bit_gator_bit_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_protection_input/example/example_0001/README.md) · gator bit · B5
+- [example_0002](../../../../parts/functional_block_protection_input/example/example_0002/README.md) · gator bit · B10
+- [example_0003](../../../../parts/functional_block_protection_input/example/example_0003/README.md) · gator bit · B11
+- [example_0004](../../../../parts/functional_block_protection_input/example/example_0004/README.md) · gator bit · B6
+- [example_0005](../../../../parts/functional_block_protection_input/example/example_0005/README.md) · gator bit · B7
+- [example_0006](../../../../parts/functional_block_protection_input/example/example_0006/README.md) · gator bit · B8
+<!-- block-examples:end -->

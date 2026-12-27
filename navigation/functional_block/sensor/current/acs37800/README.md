@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Acs37800
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [current](../README.md) / [acs37800](README.md)
 
-[functional_block_sensor_current_acs37800](../../../../../parts/functional_block_sensor_current_acs37800/README.md)
+[Part record](../../../../../parts/functional_block_sensor_current_acs37800/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from a706c6](../../../../../parts/oomp_project_github_sparkfun_x_qwiic_power_meter_acs37800_qwiic_power_meter_acs37800_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_x_qwiic_power_meter_acs37800_qwiic_power_meter_acs37800_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_sensor_current_acs37800/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun_x](sparkfun_x/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Power Meter - ACS37800 (Qwiic) · a706c6](../../../../../parts/oomp_project_github_sparkfun_x_qwiic_power_meter_acs37800_qwiic_power_meter_acs37800_current/README.md) | [B5](../../../../../parts/oomp_project_github_sparkfun_x_qwiic_power_meter_acs37800_qwiic_power_meter_acs37800_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_current_acs37800/example/example_0001/README.md) · SparkFun Power Meter - ACS37800 (Qwiic) · B5
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply linear regulator mic5225
 
+[Parent function](../../../../../../../parts/functional_block_power_supply_linear_regulator_mic5225/README.md) · [All examples](../../../../../../../parts/functional_block_power_supply_linear_regulator_mic5225/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# MIC5225-3.3
+[example_0026 · Adafruit tfttouchshield](../../../../../../../parts/functional_block_power_supply_linear_regulator_mic5225/example/example_0026/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_linear_regulator_mic5225_adafruit_adaf_f142cf](../../../../../../../parts/functional_block_power_supply_linear_regulator_mic5225_adafruit_adaf_f142cf/README.md)
-
-[![Example from f142cf](../../../../../../../parts/oomp_project_github_adafruit_adafruit_2_8_tft_shield_v2_pcb_adafruit_tfttouchshield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_2_8_tft_shield_v2_pcb_adafruit_tfttouchshield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit tfttouchshield · f142cf](../../../../../../../parts/oomp_project_github_adafruit_adafruit_2_8_tft_shield_v2_pcb_adafruit_tfttouchshield_current/README.md) | [B4](../../../../../../../parts/oomp_project_github_adafruit_adafruit_2_8_tft_shield_v2_pcb_adafruit_tfttouchshield_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_linear_regulator_mic5225_adafruit_adaf_f142cf`
+<!-- block-examples:end -->

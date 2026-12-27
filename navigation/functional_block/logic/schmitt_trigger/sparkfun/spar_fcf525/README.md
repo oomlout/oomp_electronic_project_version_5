@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Logic schmitt trigger
 
+[Parent function](../../../../../../parts/functional_block_logic_schmitt_trigger/README.md) · [All examples](../../../../../../parts/functional_block_logic_schmitt_trigger/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Schmitt trigger
+[example_0001 · Spark Fun Stepoko](../../../../../../parts/functional_block_logic_schmitt_trigger/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_logic_schmitt_trigger_sparkfun_spar_fcf525](../../../../../../parts/functional_block_logic_schmitt_trigger_sparkfun_spar_fcf525/README.md)
-
-[![Example from fcf525](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Stepoko · fcf525](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/README.md) | [B130](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/oomp_normalized/presentation/functional_blocks.html#B130) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_logic_schmitt_trigger_sparkfun_spar_fcf525`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply switching converter tlv62569
 
+[Parent function](../../../../../../../parts/functional_block_power_supply_switching_converter_tlv62569/README.md) · [All examples](../../../../../../../parts/functional_block_power_supply_switching_converter_tlv62569/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Tlv62569
+[example_0001 · Adafruit MEMENTO Camera Board](../../../../../../../parts/functional_block_power_supply_switching_converter_tlv62569/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_switching_converter_tlv62569_adafruit_adaf_85c8a3](../../../../../../../parts/functional_block_power_supply_switching_converter_tlv62569_adafruit_adaf_85c8a3/README.md)
-
-[![Example from 85c8a3](../../../../../../../parts/oomp_project_github_adafruit_adafruit_memento_pcb_adafruit_memento_camera_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_memento_pcb_adafruit_memento_camera_board_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MEMENTO Camera Board · 85c8a3](../../../../../../../parts/oomp_project_github_adafruit_adafruit_memento_pcb_adafruit_memento_camera_board_current/README.md) | [B107](../../../../../../../parts/oomp_project_github_adafruit_adafruit_memento_pcb_adafruit_memento_camera_board_current/oomp_normalized/presentation/functional_blocks.html#B107) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_switching_converter_tlv62569_adafruit_adaf_85c8a3`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Programming test points
 
+[Parent function](../../../../../../parts/functional_block_programming_test_points/README.md) · [All examples](../../../../../../parts/functional_block_programming_test_points/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Test points
+[example_0002 · Red VThing Plus](../../../../../../parts/functional_block_programming_test_points/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_programming_test_points_sparkfun_spar_a80b4f](../../../../../../parts/functional_block_programming_test_points_sparkfun_spar_a80b4f/README.md)
-
-[![Example from a80b4f](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_red_v_thing_plus_red_vthing_plus_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_red_v_thing_plus_red_vthing_plus_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Red VThing Plus · a80b4f](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_red_v_thing_plus_red_vthing_plus_current/README.md) | [B46](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_red_v_thing_plus_red_vthing_plus_current/oomp_normalized/presentation/functional_blocks.html#B46) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_programming_test_points_sparkfun_spar_a80b4f`
+<!-- block-examples:end -->

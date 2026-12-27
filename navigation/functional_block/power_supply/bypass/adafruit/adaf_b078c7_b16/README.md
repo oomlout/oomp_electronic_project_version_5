@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Power supply bypass
 
+[Parent function](../../../../../../parts/functional_block_power_supply_bypass/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_bypass/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bypass
+[example_0635 · Adafruit Pi Cowbell DVI Output for Pico](../../../../../../parts/functional_block_power_supply_bypass/example/example_0635/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_power_supply_bypass_adafruit_adaf_b078c7_b16](../../../../../../parts/functional_block_power_supply_bypass_adafruit_adaf_b078c7_b16/README.md)
-
-[![Example from b078c7](../../../../../../parts/oomp_project_github_adafruit_adafruit_pi_cowbell_dvi_output_adafruit_pi_cowbell_dvi_output_for_pico_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_pi_cowbell_dvi_output_adafruit_pi_cowbell_dvi_output_for_pico_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Pi Cowbell DVI Output for Pico · b078c7](../../../../../../parts/oomp_project_github_adafruit_adafruit_pi_cowbell_dvi_output_adafruit_pi_cowbell_dvi_output_for_pico_current/README.md) | [B16](../../../../../../parts/oomp_project_github_adafruit_adafruit_pi_cowbell_dvi_output_adafruit_pi_cowbell_dvi_output_for_pico_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | proposed |
-| [Adafruit Pi Cowbell HSTX DVI · e1d9e5](../../../../../../parts/oomp_project_github_adafruit_adafruit_pi_cow_bell_hstx_dvi_output_pcb_adafruit_pi_cowbell_hstx_dvi_current/README.md) | [B17](../../../../../../parts/oomp_project_github_adafruit_adafruit_pi_cow_bell_hstx_dvi_output_pcb_adafruit_pi_cowbell_hstx_dvi_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_bypass_adafruit_adaf_b078c7_b16`
+<!-- block-examples:end -->

@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Protection overcurrent
 
+[Parent function](../../../../../../parts/functional_block_protection_overcurrent/README.md) · [All examples](../../../../../../parts/functional_block_protection_overcurrent/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Overcurrent
+[example_0082 · Red Board](../../../../../../parts/functional_block_protection_overcurrent/example/example_0082/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_protection_overcurrent_sparkfun_spar_ef4e7d](../../../../../../parts/functional_block_protection_overcurrent_sparkfun_spar_ef4e7d/README.md)
-
-[![Example from ef4e7d](../../../../../../parts/oomp_project_github_sparkfun_red_board_edge_red_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_red_board_edge_red_board_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Red Board · ef4e7d](../../../../../../parts/oomp_project_github_sparkfun_red_board_edge_red_board_current/README.md) | [B31](../../../../../../parts/oomp_project_github_sparkfun_red_board_edge_red_board_current/oomp_normalized/presentation/functional_blocks.html#B31) | layout_001 | proposed |
-| [Red Board · 28b546](../../../../../../parts/oomp_project_github_sparkfun_red_board_red_board_current/README.md) | [B41](../../../../../../parts/oomp_project_github_sparkfun_red_board_red_board_current/oomp_normalized/presentation/functional_blocks.html#B41) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_protection_overcurrent_sparkfun_spar_ef4e7d`
+<!-- block-examples:end -->

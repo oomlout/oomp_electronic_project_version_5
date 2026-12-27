@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Programming boot
 
+[Parent function](../../../../../../parts/functional_block_programming_boot/README.md) · [All examples](../../../../../../parts/functional_block_programming_boot/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Boot
+[example_0010 · Adafruit QT Py RP2040](../../../../../../parts/functional_block_programming_boot/example/example_0010/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_programming_boot_adafruit_adaf_68dfdc](../../../../../../parts/functional_block_programming_boot_adafruit_adaf_68dfdc/README.md)
-
-[![Example from 68dfdc](../../../../../../parts/oomp_project_github_adafruit_adafruit_qt_py_rp2040_pcb_adafruit_qt_py_rp2040_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_qt_py_rp2040_pcb_adafruit_qt_py_rp2040_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit QT Py RP2040 · 68dfdc](../../../../../../parts/oomp_project_github_adafruit_adafruit_qt_py_rp2040_pcb_adafruit_qt_py_rp2040_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_adafruit_qt_py_rp2040_pcb_adafruit_qt_py_rp2040_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_programming_boot_adafruit_adaf_68dfdc`
+<!-- block-examples:end -->

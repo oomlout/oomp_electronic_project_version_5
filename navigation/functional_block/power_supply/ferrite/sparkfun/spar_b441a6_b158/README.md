@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply ferrite
 
+[Parent function](../../../../../../parts/functional_block_power_supply_ferrite/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_ferrite/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Ferrite
+[example_0149 · Reference Station](../../../../../../parts/functional_block_power_supply_ferrite/example/example_0149/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_ferrite_sparkfun_spar_b441a6_b158](../../../../../../parts/functional_block_power_supply_ferrite_sparkfun_spar_b441a6_b158/README.md)
-
-[![Example from b441a6](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_reference_station_reference_station_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_reference_station_reference_station_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Reference Station · b441a6](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_reference_station_reference_station_current/README.md) | [B158](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_reference_station_reference_station_current/oomp_normalized/presentation/functional_blocks.html#B158) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_ferrite_sparkfun_spar_b441a6_b158`
+<!-- block-examples:end -->

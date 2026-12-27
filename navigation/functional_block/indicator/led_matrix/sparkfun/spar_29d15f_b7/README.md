@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator led matrix
 
+[Parent function](../../../../../../parts/functional_block_indicator_led_matrix/README.md) · [All examples](../../../../../../parts/functional_block_indicator_led_matrix/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bar 3
+[example_0004 · Spark Fun Bar Graph Breakout](../../../../../../parts/functional_block_indicator_led_matrix/example/example_0004/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_led_matrix_sparkfun_spar_29d15f_b7](../../../../../../parts/functional_block_indicator_led_matrix_sparkfun_spar_29d15f_b7/README.md)
-
-[![Example from 29d15f](../../../../../../parts/oomp_project_github_sparkfun_bar_graph_breakout_kit_spark_fun_bar_graph_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_bar_graph_breakout_kit_spark_fun_bar_graph_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Bar Graph Breakout · 29d15f](../../../../../../parts/oomp_project_github_sparkfun_bar_graph_breakout_kit_spark_fun_bar_graph_breakout_current/README.md) | [B7](../../../../../../parts/oomp_project_github_sparkfun_bar_graph_breakout_kit_spark_fun_bar_graph_breakout_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_led_matrix_sparkfun_spar_29d15f_b7`
+<!-- block-examples:end -->

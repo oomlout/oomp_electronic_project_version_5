@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Programming reset bias
 
+[Parent function](../../../../../../parts/functional_block_programming_reset_bias/README.md) · [All examples](../../../../../../parts/functional_block_programming_reset_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Reset bias
+[example_0065 · Adafruit Newxie Nine Controller Board - No Displays Included](../../../../../../parts/functional_block_programming_reset_bias/example/example_0065/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_programming_reset_bias_adafruit_adaf_cef1e7](../../../../../../parts/functional_block_programming_reset_bias_adafruit_adaf_cef1e7/README.md)
-
-[![Example from cef1e7](../../../../../../parts/oomp_project_github_adafruit_adafruit_newxie_nine_controller_board_pcb_adafruit_newxie_nine_controller_board_rev_a_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_newxie_nine_controller_board_pcb_adafruit_newxie_nine_controller_board_rev_a_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Newxie Nine Controller Board - No Displays Included · cef1e7](../../../../../../parts/oomp_project_github_adafruit_adafruit_newxie_nine_controller_board_pcb_adafruit_newxie_nine_controller_board_rev_a_current/README.md) | [B50](../../../../../../parts/oomp_project_github_adafruit_adafruit_newxie_nine_controller_board_pcb_adafruit_newxie_nine_controller_board_rev_a_current/oomp_normalized/presentation/functional_blocks.html#B50) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_programming_reset_bias_adafruit_adaf_cef1e7`
+<!-- block-examples:end -->

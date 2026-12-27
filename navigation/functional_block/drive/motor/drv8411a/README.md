@@ -1,23 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Drv8411a
 
-**1 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [drive](../../README.md) / [motor](../README.md) / [drv8411a](README.md)
 
-[functional_block_drive_motor_drv8411a](../../../../../parts/functional_block_drive_motor_drv8411a/README.md)
+[Part record](../../../../../parts/functional_block_drive_motor_drv8411a/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from f97338](../../../../../parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_drive_motor_drv8411a/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun XRP Controller · f97338](../../../../../parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/README.md) | [B12](../../../../../parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_drive_motor_drv8411a/example/example_0001/README.md) · Spark Fun XRP Controller · B12
+- [example_0002](../../../../../parts/functional_block_drive_motor_drv8411a/example/example_0002/README.md) · Spark Fun XRP Controller · B13
+<!-- block-examples:end -->

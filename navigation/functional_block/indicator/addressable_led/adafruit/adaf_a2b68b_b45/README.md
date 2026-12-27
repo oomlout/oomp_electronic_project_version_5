@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator addressable led
 
+[Parent function](../../../../../../parts/functional_block_indicator_addressable_led/README.md) · [All examples](../../../../../../parts/functional_block_indicator_addressable_led/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Addressable led
+[example_0055 · Adafruit Neo Pixel Feather Wing](../../../../../../parts/functional_block_indicator_addressable_led/example/example_0055/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_addressable_led_adafruit_adaf_a2b68b_b45](../../../../../../parts/functional_block_indicator_addressable_led_adafruit_adaf_a2b68b_b45/README.md)
-
-[![Example from a2b68b](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pixel_feather_wing_pcb_adafruit_neo_pixel_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pixel_feather_wing_pcb_adafruit_neo_pixel_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Neo Pixel Feather Wing · a2b68b](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pixel_feather_wing_pcb_adafruit_neo_pixel_feather_wing_current/README.md) | [B45](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pixel_feather_wing_pcb_adafruit_neo_pixel_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B45) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_addressable_led_adafruit_adaf_a2b68b_b45`
+<!-- block-examples:end -->

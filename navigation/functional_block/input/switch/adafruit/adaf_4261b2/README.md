@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Input switch
 
+[Parent function](../../../../../../parts/functional_block_input_switch/README.md) · [All examples](../../../../../../parts/functional_block_input_switch/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Switch
+[example_0133 · Adafruit UPDI Friend](../../../../../../parts/functional_block_input_switch/example/example_0133/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_input_switch_adafruit_adaf_4261b2](../../../../../../parts/functional_block_input_switch_adafruit_adaf_4261b2/README.md)
-
-[![Example from 4261b2](../../../../../../parts/oomp_project_github_adafruit_adafruit_updi_friend_pcb_adafruit_updi_friend_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_updi_friend_pcb_adafruit_updi_friend_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit UPDI Friend · 4261b2](../../../../../../parts/oomp_project_github_adafruit_adafruit_updi_friend_pcb_adafruit_updi_friend_current/README.md) | [B10](../../../../../../parts/oomp_project_github_adafruit_adafruit_updi_friend_pcb_adafruit_updi_friend_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_input_switch_adafruit_adaf_4261b2`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Programming reset
 
+[Parent function](../../../../../../parts/functional_block_programming_reset/README.md) · [All examples](../../../../../../parts/functional_block_programming_reset/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Reset
+[example_0188 · Serial 7 Segment Display](../../../../../../parts/functional_block_programming_reset/example/example_0188/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_programming_reset_sparkfun_spar_b2ff23](../../../../../../parts/functional_block_programming_reset_sparkfun_spar_b2ff23/README.md)
-
-[![Example from b2ff23](../../../../../../parts/oomp_project_github_sparkfun_serial7_segment_display_serial_7_segment_display_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_serial7_segment_display_serial_7_segment_display_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Serial 7 Segment Display · b2ff23](../../../../../../parts/oomp_project_github_sparkfun_serial7_segment_display_serial_7_segment_display_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_serial7_segment_display_serial_7_segment_display_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_programming_reset_sparkfun_spar_b2ff23`
+<!-- block-examples:end -->

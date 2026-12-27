@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply bypass
 
+[Parent function](../../../../../../parts/functional_block_power_supply_bypass/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_bypass/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bypass
+[example_1443 · UDB5](../../../../../../parts/functional_block_power_supply_bypass/example/example_1443/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_bypass_sparkfun_spar_f9d0af_b85](../../../../../../parts/functional_block_power_supply_bypass_sparkfun_spar_f9d0af_b85/README.md)
-
-[![Example from f9d0af](../../../../../../parts/oomp_project_github_sparkfun_udb5_udb5_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_udb5_udb5_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [UDB5 · f9d0af](../../../../../../parts/oomp_project_github_sparkfun_udb5_udb5_current/README.md) | [B85](../../../../../../parts/oomp_project_github_sparkfun_udb5_udb5_current/oomp_normalized/presentation/functional_blocks.html#B85) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_bypass_sparkfun_spar_f9d0af_b85`
+<!-- block-examples:end -->

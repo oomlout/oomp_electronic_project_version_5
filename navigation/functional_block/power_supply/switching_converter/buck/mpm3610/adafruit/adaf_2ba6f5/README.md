@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply switching converter buck mpm3610
 
+[Parent function](../../../../../../../../parts/functional_block_power_supply_switching_converter_buck_mpm3610/README.md) · [All examples](../../../../../../../../parts/functional_block_power_supply_switching_converter_buck_mpm3610/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# MPM3610
+[example_0001 · Adafruit MPM3610](../../../../../../../../parts/functional_block_power_supply_switching_converter_buck_mpm3610/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_switching_converter_buck_mpm3610_adafruit_adaf_2ba6f5](../../../../../../../../parts/functional_block_power_supply_switching_converter_buck_mpm3610_adafruit_adaf_2ba6f5/README.md)
-
-[![Example from 2ba6f5](../../../../../../../../parts/oomp_project_github_adafruit_adafruit_mpm3610_pcb_adafruit_mpm3610_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../../parts/oomp_project_github_adafruit_adafruit_mpm3610_pcb_adafruit_mpm3610_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MPM3610 · 2ba6f5](../../../../../../../../parts/oomp_project_github_adafruit_adafruit_mpm3610_pcb_adafruit_mpm3610_current/README.md) | [B1](../../../../../../../../parts/oomp_project_github_adafruit_adafruit_mpm3610_pcb_adafruit_mpm3610_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_switching_converter_buck_mpm3610_adafruit_adaf_2ba6f5`
+<!-- block-examples:end -->

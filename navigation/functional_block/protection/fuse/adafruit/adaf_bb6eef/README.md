@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Protection fuse
 
+[Parent function](../../../../../../parts/functional_block_protection_fuse/README.md) · [All examples](../../../../../../parts/functional_block_protection_fuse/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Fuse
+[example_0012 · Adafruit USB Host BFF](../../../../../../parts/functional_block_protection_fuse/example/example_0012/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_protection_fuse_adafruit_adaf_bb6eef](../../../../../../parts/functional_block_protection_fuse_adafruit_adaf_bb6eef/README.md)
-
-[![Example from bb6eef](../../../../../../parts/oomp_project_github_adafruit_adafruit_usb_host_bff_pcb_adafruit_usb_host_bff_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_usb_host_bff_pcb_adafruit_usb_host_bff_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit USB Host BFF · bb6eef](../../../../../../parts/oomp_project_github_adafruit_adafruit_usb_host_bff_pcb_adafruit_usb_host_bff_current/README.md) | [B22](../../../../../../parts/oomp_project_github_adafruit_adafruit_usb_host_bff_pcb_adafruit_usb_host_bff_current/oomp_normalized/presentation/functional_blocks.html#B22) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_protection_fuse_adafruit_adaf_bb6eef`
+<!-- block-examples:end -->

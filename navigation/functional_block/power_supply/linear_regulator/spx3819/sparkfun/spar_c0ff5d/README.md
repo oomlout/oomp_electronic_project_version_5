@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply linear regulator spx3819
 
+[Parent function](../../../../../../../parts/functional_block_power_supply_linear_regulator_spx3819/README.md) · [All examples](../../../../../../../parts/functional_block_power_supply_linear_regulator_spx3819/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Logic regulator
+[example_0004 · Serial Controlled Motor Driver](../../../../../../../parts/functional_block_power_supply_linear_regulator_spx3819/example/example_0004/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_linear_regulator_spx3819_sparkfun_spar_c0ff5d](../../../../../../../parts/functional_block_power_supply_linear_regulator_spx3819_sparkfun_spar_c0ff5d/README.md)
-
-[![Example from c0ff5d](../../../../../../../parts/oomp_project_github_sparkfun_serial_controlled_motor_driver_serial_controlled_motor_driver_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_serial_controlled_motor_driver_serial_controlled_motor_driver_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Serial Controlled Motor Driver · c0ff5d](../../../../../../../parts/oomp_project_github_sparkfun_serial_controlled_motor_driver_serial_controlled_motor_driver_current/README.md) | [B1](../../../../../../../parts/oomp_project_github_sparkfun_serial_controlled_motor_driver_serial_controlled_motor_driver_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_linear_regulator_spx3819_sparkfun_spar_c0ff5d`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply enable
 
+[Parent function](../../../../../../parts/functional_block_power_supply_enable/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_enable/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Enable
+[example_0001 · Adafruit LM3671 Buck](../../../../../../parts/functional_block_power_supply_enable/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_enable_adafruit_adaf_006fa0](../../../../../../parts/functional_block_power_supply_enable_adafruit_adaf_006fa0/README.md)
-
-[![Example from 006fa0](../../../../../../parts/oomp_project_github_adafruit_adafruit_lm3671_buck_converter_pcb_adafruit_lm3671_buck_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_lm3671_buck_converter_pcb_adafruit_lm3671_buck_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit LM3671 Buck · 006fa0](../../../../../../parts/oomp_project_github_adafruit_adafruit_lm3671_buck_converter_pcb_adafruit_lm3671_buck_current/README.md) | [B3](../../../../../../parts/oomp_project_github_adafruit_adafruit_lm3671_buck_converter_pcb_adafruit_lm3671_buck_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_enable_adafruit_adaf_006fa0`
+<!-- block-examples:end -->

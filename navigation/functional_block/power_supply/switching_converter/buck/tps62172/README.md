@@ -1,24 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tps62172
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../../README.md) / [power_supply](../../../README.md) / [switching_converter](../../README.md) / [buck](../README.md) / [tps62172](README.md)
 
-[functional_block_power_supply_switching_converter_buck_tps62172](../../../../../../parts/functional_block_power_supply_switching_converter_buck_tps62172/README.md)
+[Part record](../../../../../../parts/functional_block_power_supply_switching_converter_buck_tps62172/README.md) · [Browse by function](../../../../../../docs/functional_blocks/README.md)
 
-[![Example from b0afee](../../../../../../parts/oomp_project_github_sparkfun_electric_imp_imp002_breakout_electric_imp_imp002_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_electric_imp_imp002_breakout_electric_imp_imp002_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../../parts/functional_block_power_supply_switching_converter_buck_tps62172/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Electric Imp imp002 Breakout · b0afee](../../../../../../parts/oomp_project_github_sparkfun_electric_imp_imp002_breakout_electric_imp_imp002_breakout_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_electric_imp_imp002_breakout_electric_imp_imp002_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [electric imp breakout · 424502](../../../../../../parts/oomp_project_github_sparkfun_electric_imp_breakout_electric_imp_breakout_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_electric_imp_breakout_electric_imp_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../../parts/functional_block_power_supply_switching_converter_buck_tps62172/example/example_0001/README.md) · electric imp breakout · B1
+- [example_0002](../../../../../../parts/functional_block_power_supply_switching_converter_buck_tps62172/example/example_0002/README.md) · Electric Imp imp002 Breakout · B1
+<!-- block-examples:end -->

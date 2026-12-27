@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Protection series diode
 
+[Parent function](../../../../../../parts/functional_block_protection_series_diode/README.md) · [All examples](../../../../../../parts/functional_block_protection_series_diode/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Series diode
+[example_0002 · Adafruit Neo Particle24](../../../../../../parts/functional_block_protection_series_diode/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_protection_series_diode_adafruit_adaf_a8e67b](../../../../../../parts/functional_block_protection_series_diode_adafruit_adaf_a8e67b/README.md)
-
-[![Example from a8e67b](../../../../../../parts/oomp_project_github_adafruit_adafruit_particle_spark_neopixel_ring_pcb_adafruit_neo_particle24_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_particle_spark_neopixel_ring_pcb_adafruit_neo_particle24_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Neo Particle24 · a8e67b](../../../../../../parts/oomp_project_github_adafruit_adafruit_particle_spark_neopixel_ring_pcb_adafruit_neo_particle24_current/README.md) | [B24](../../../../../../parts/oomp_project_github_adafruit_adafruit_particle_spark_neopixel_ring_pcb_adafruit_neo_particle24_current/oomp_normalized/presentation/functional_blocks.html#B24) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_protection_series_diode_adafruit_adaf_a8e67b`
+<!-- block-examples:end -->

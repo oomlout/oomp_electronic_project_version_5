@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply enable
 
+[Parent function](../../../../../../parts/functional_block_power_supply_enable/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_enable/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Enable
+[example_0003 · Adafruit MPM3610](../../../../../../parts/functional_block_power_supply_enable/example/example_0003/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_enable_adafruit_adaf_2ba6f5](../../../../../../parts/functional_block_power_supply_enable_adafruit_adaf_2ba6f5/README.md)
-
-[![Example from 2ba6f5](../../../../../../parts/oomp_project_github_adafruit_adafruit_mpm3610_pcb_adafruit_mpm3610_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_mpm3610_pcb_adafruit_mpm3610_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MPM3610 · 2ba6f5](../../../../../../parts/oomp_project_github_adafruit_adafruit_mpm3610_pcb_adafruit_mpm3610_current/README.md) | [B4](../../../../../../parts/oomp_project_github_adafruit_adafruit_mpm3610_pcb_adafruit_mpm3610_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_enable_adafruit_adaf_2ba6f5`
+<!-- block-examples:end -->

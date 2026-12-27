@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor current ina240
 
+[Parent function](../../../../../../../parts/functional_block_sensor_current_ina240/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_current_ina240/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Phase V
+[example_0002 · ESP32 BLDC Motor Driver](../../../../../../../parts/functional_block_sensor_current_ina240/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_current_ina240_sparkfun_spar_2ae693_b2](../../../../../../../parts/functional_block_sensor_current_ina240_sparkfun_spar_2ae693_b2/README.md)
-
-[![Example from 2ae693](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_brushless_motor_driver_esp32_bldc_motor_driver_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_brushless_motor_driver_esp32_bldc_motor_driver_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ESP32 BLDC Motor Driver · 2ae693](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_brushless_motor_driver_esp32_bldc_motor_driver_current/README.md) | [B2](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_brushless_motor_driver_esp32_bldc_motor_driver_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_current_ina240_sparkfun_spar_2ae693_b2`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply bypass
 
+[Parent function](../../../../../../parts/functional_block_power_supply_bypass/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_bypass/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bypass
+[example_1409 · RG Medium Matrix](../../../../../../parts/functional_block_power_supply_bypass/example/example_1409/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_bypass_sparkfun_spar_f1478a](../../../../../../parts/functional_block_power_supply_bypass_sparkfun_spar_f1478a/README.md)
-
-[![Example from f1478a](../../../../../../parts/oomp_project_github_sparkfun_led_matrix_serial_interface_red_green_rg_medium_matrix_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_led_matrix_serial_interface_red_green_rg_medium_matrix_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [RG Medium Matrix · f1478a](../../../../../../parts/oomp_project_github_sparkfun_led_matrix_serial_interface_red_green_rg_medium_matrix_current/README.md) | [B10](../../../../../../parts/oomp_project_github_sparkfun_led_matrix_serial_interface_red_green_rg_medium_matrix_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_bypass_sparkfun_spar_f1478a`
+<!-- block-examples:end -->

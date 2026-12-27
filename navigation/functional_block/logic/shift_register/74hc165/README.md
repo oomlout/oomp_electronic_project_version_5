@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # 74hc165
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [logic](../../README.md) / [shift_register](../README.md) / [74hc165](README.md)
 
-[functional_block_logic_shift_register_74hc165](../../../../../parts/functional_block_logic_shift_register_74hc165/README.md)
+[Part record](../../../../../parts/functional_block_logic_shift_register_74hc165/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from a42882](../../../../../parts/oomp_project_github_sparkfun_sn74_hc165_shift_in_breakout_sn74_hc165_shift_in_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_sn74_hc165_shift_in_breakout_sn74_hc165_shift_in_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_logic_shift_register_74hc165/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SN74 HC165 Shift In Breakout · a42882](../../../../../parts/oomp_project_github_sparkfun_sn74_hc165_shift_in_breakout_sn74_hc165_shift_in_breakout_current/README.md) | [B5](../../../../../parts/oomp_project_github_sparkfun_sn74_hc165_shift_in_breakout_sn74_hc165_shift_in_breakout_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_logic_shift_register_74hc165/example/example_0001/README.md) · SN74 HC165 Shift In Breakout · B5
+<!-- block-examples:end -->

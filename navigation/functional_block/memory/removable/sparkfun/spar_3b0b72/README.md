@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Memory removable
 
+[Parent function](../../../../../../parts/functional_block_memory_removable/README.md) · [All examples](../../../../../../parts/functional_block_memory_removable/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Removable
+[example_0069 · Spark Fun Artemis Open Log](../../../../../../parts/functional_block_memory_removable/example/example_0069/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_memory_removable_sparkfun_spar_3b0b72](../../../../../../parts/functional_block_memory_removable_sparkfun_spar_3b0b72/README.md)
-
-[![Example from 3b0b72](../../../../../../parts/oomp_project_github_sparkfun_open_log_artemis_spark_fun_artemis_open_log_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_open_log_artemis_spark_fun_artemis_open_log_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Artemis Open Log · 3b0b72](../../../../../../parts/oomp_project_github_sparkfun_open_log_artemis_spark_fun_artemis_open_log_current/README.md) | [B59](../../../../../../parts/oomp_project_github_sparkfun_open_log_artemis_spark_fun_artemis_open_log_current/oomp_normalized/presentation/functional_blocks.html#B59) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_memory_removable_sparkfun_spar_3b0b72`
+<!-- block-examples:end -->

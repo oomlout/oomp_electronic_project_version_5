@@ -1,23 +1,7 @@
+<!-- block-examples:start -->
+# Indicator status power
 
+[Parent function](../../../../../../parts/functional_block_indicator_status_power/README.md) · [All examples](../../../../../../parts/functional_block_indicator_status_power/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Sparkfun x
-
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_status_power_sparkfun_x](../../../../../../parts/functional_block_indicator_status_power_sparkfun_x/README.md)
-
-[![Example from 6b40b5](../../../../../../parts/oomp_project_github_sparkfun_x_spark_x_adc_ads1219_spark_x_adc_ads1219_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_x_spark_x_adc_ads1219_spark_x_adc_ads1219_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Subcategories
-
-- [spar_6b40b5](spar_6b40b5/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Qwiic 24 Bit ADC - 4 Channel (ADS1219) · 6b40b5](../../../../../../parts/oomp_project_github_sparkfun_x_spark_x_adc_ads1219_spark_x_adc_ads1219_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_x_spark_x_adc_ads1219_spark_x_adc_ads1219_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_status_power_sparkfun_x`
+<!-- block-examples:end -->

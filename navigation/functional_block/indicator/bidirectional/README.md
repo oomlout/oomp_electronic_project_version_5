@@ -1,23 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Bidirectional
 
-**1 boards** · 2 examples · No ideal selected
+[functional_block](../../README.md) / [indicator](../README.md) / [bidirectional](README.md)
 
-[functional_block_indicator_bidirectional](../../../../parts/functional_block_indicator_bidirectional/README.md)
+[Part record](../../../../parts/functional_block_indicator_bidirectional/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 168772](../../../../parts/oomp_project_github_sparkfun_edison_h_bridge_block_dual_h_bridge_block_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_edison_h_bridge_block_dual_h_bridge_block_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../parts/functional_block_indicator_bidirectional/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Dual H Bridge Block · 168772](../../../../parts/oomp_project_github_sparkfun_edison_h_bridge_block_dual_h_bridge_block_current/README.md) | [B2](../../../../parts/oomp_project_github_sparkfun_edison_h_bridge_block_dual_h_bridge_block_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_indicator_bidirectional/example/example_0001/README.md) · Dual H Bridge Block · B2
+- [example_0002](../../../../parts/functional_block_indicator_bidirectional/example/example_0002/README.md) · Dual H Bridge Block · B3
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator rgb led
 
+[Parent function](../../../../../../parts/functional_block_indicator_rgb_led/README.md) · [All examples](../../../../../../parts/functional_block_indicator_rgb_led/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Rgb led
+[example_0001 · Pixie](../../../../../../parts/functional_block_indicator_rgb_led/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_rgb_led_adafruit_adaf_7d7007](../../../../../../parts/functional_block_indicator_rgb_led_adafruit_adaf_7d7007/README.md)
-
-[![Example from 7d7007](../../../../../../parts/oomp_project_github_adafruit_pixie_3_w_smart_led_pcb_pixie_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_pixie_3_w_smart_led_pcb_pixie_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Pixie · 7d7007](../../../../../../parts/oomp_project_github_adafruit_pixie_3_w_smart_led_pcb_pixie_current/README.md) | [B8](../../../../../../parts/oomp_project_github_adafruit_pixie_3_w_smart_led_pcb_pixie_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_rgb_led_adafruit_adaf_7d7007`
+<!-- block-examples:end -->

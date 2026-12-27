@@ -1,24 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ateccx08
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [security](../../README.md) / [authentication](../README.md) / [ateccx08](README.md)
 
-[functional_block_security_authentication_ateccx08](../../../../../parts/functional_block_security_authentication_ateccx08/README.md)
+[Part record](../../../../../parts/functional_block_security_authentication_ateccx08/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from efe82f](../../../../../parts/oomp_project_github_adafruit_adafruit_airlift_bitsy_add_on_pcb_adafruit_airlift_bitsy_add_on_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_airlift_bitsy_add_on_pcb_adafruit_airlift_bitsy_add_on_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_security_authentication_ateccx08/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Airlift Bitsy Add On · efe82f](../../../../../parts/oomp_project_github_adafruit_adafruit_airlift_bitsy_add_on_pcb_adafruit_airlift_bitsy_add_on_current/README.md) | [B17](../../../../../parts/oomp_project_github_adafruit_adafruit_airlift_bitsy_add_on_pcb_adafruit_airlift_bitsy_add_on_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | proposed |
-| [Adafruit Air Lift Feather Wing · 160f09](../../../../../parts/oomp_project_github_adafruit_adafruit_air_lift_feather_wing_pcb_adafruit_air_lift_feather_wing_current/README.md) | [B20](../../../../../parts/oomp_project_github_adafruit_adafruit_air_lift_feather_wing_pcb_adafruit_air_lift_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B20) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_security_authentication_ateccx08/example/example_0001/README.md) · Adafruit Air Lift Feather Wing · B20
+- [example_0002](../../../../../parts/functional_block_security_authentication_ateccx08/example/example_0002/README.md) · Adafruit Airlift Bitsy Add On · B17
+<!-- block-examples:end -->

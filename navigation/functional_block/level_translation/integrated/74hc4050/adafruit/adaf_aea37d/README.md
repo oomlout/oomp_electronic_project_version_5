@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Level translation integrated 74hc4050
 
+[Parent function](../../../../../../../parts/functional_block_level_translation_integrated_74hc4050/README.md) · [All examples](../../../../../../../parts/functional_block_level_translation_integrated_74hc4050/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# 74hc4050
+[example_0027 · Adafruit 1.5 128x128 RGB OLED](../../../../../../../parts/functional_block_level_translation_integrated_74hc4050/example/example_0027/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_level_translation_integrated_74hc4050_adafruit_adaf_aea37d](../../../../../../../parts/functional_block_level_translation_integrated_74hc4050_adafruit_adaf_aea37d/README.md)
-
-[![Example from aea37d](../../../../../../../parts/oomp_project_github_adafruit_adafruit_1_5inch_color_oled_pcb_adafruit_1_5_128x128_rgb_oled_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_1_5inch_color_oled_pcb_adafruit_1_5_128x128_rgb_oled_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit 1.5 128x128 RGB OLED · aea37d](../../../../../../../parts/oomp_project_github_adafruit_adafruit_1_5inch_color_oled_pcb_adafruit_1_5_128x128_rgb_oled_current/README.md) | [B6](../../../../../../../parts/oomp_project_github_adafruit_adafruit_1_5inch_color_oled_pcb_adafruit_1_5_128x128_rgb_oled_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_level_translation_integrated_74hc4050_adafruit_adaf_aea37d`
+<!-- block-examples:end -->

@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Or gate
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../README.md) / [logic](../README.md) / [or_gate](README.md)
 
-[functional_block_logic_or_gate](../../../../parts/functional_block_logic_or_gate/README.md)
+[Part record](../../../../parts/functional_block_logic_or_gate/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from fcf525](../../../../parts/oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/functional_block_logic_or_gate/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Stepoko · fcf525](../../../../parts/oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/README.md) | [B129](../../../../parts/oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/oomp_normalized/presentation/functional_blocks.html#B129) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_logic_or_gate/example/example_0001/README.md) · Spark Fun Stepoko · B129
+<!-- block-examples:end -->

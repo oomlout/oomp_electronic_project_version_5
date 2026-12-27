@@ -1,24 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ap63203
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../../README.md) / [power_supply](../../../README.md) / [switching_converter](../../README.md) / [buck](../README.md) / [ap63203](README.md)
 
-[functional_block_power_supply_switching_converter_buck_ap63203](../../../../../../parts/functional_block_power_supply_switching_converter_buck_ap63203/README.md)
+[Part record](../../../../../../parts/functional_block_power_supply_switching_converter_buck_ap63203/README.md) · [Browse by function](../../../../../../docs/functional_blocks/README.md)
 
-[![Example from 0706d6](../../../../../../parts/oomp_project_github_sparkfun_buck_regulator_ap63203_spark_fun_baby_buck_regulator_ap63203_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_buck_regulator_ap63203_spark_fun_baby_buck_regulator_ap63203_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../../parts/functional_block_power_supply_switching_converter_buck_ap63203/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Baby Buck Regulator AP63203 · 0706d6](../../../../../../parts/oomp_project_github_sparkfun_buck_regulator_ap63203_spark_fun_baby_buck_regulator_ap63203_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_buck_regulator_ap63203_spark_fun_baby_buck_regulator_ap63203_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Buck Regulator AP63203 · a0ebf4](../../../../../../parts/oomp_project_github_sparkfun_buck_regulator_ap63203_spark_fun_buck_regulator_ap63203_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_buck_regulator_ap63203_spark_fun_buck_regulator_ap63203_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../../parts/functional_block_power_supply_switching_converter_buck_ap63203/example/example_0001/README.md) · Spark Fun Baby Buck Regulator AP63203 · B1
+<!-- block-examples:end -->

@@ -1,24 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Discharge
 
-**2 boards** · 3 examples · No ideal selected
+[functional_block](../../README.md) / [power_supply](../README.md) / [discharge](README.md)
 
-[functional_block_power_supply_discharge](../../../../parts/functional_block_power_supply_discharge/README.md)
+[Part record](../../../../parts/functional_block_power_supply_discharge/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from b2418a](../../../../parts/oomp_project_github_sparkfun_power_delivery_board_usb_c_spark_fun_stusb4500_usb_pd_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_power_delivery_board_usb_c_spark_fun_stusb4500_usb_pd_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../parts/functional_block_power_supply_discharge/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun STUSB4500 USB PD · b2418a](../../../../parts/oomp_project_github_sparkfun_power_delivery_board_usb_c_spark_fun_stusb4500_usb_pd_current/README.md) | [B15](../../../../parts/oomp_project_github_sparkfun_power_delivery_board_usb_c_spark_fun_stusb4500_usb_pd_current/oomp_normalized/presentation/functional_blocks.html#B15) | layout_001 | proposed |
-| [Spark Fun Polar Heart Rate · 4ed183](../../../../parts/oomp_project_github_sparkfun_polar_heart_rate_monitor_interface_spark_fun_polar_heart_rate_current/README.md) | [B16](../../../../parts/oomp_project_github_sparkfun_polar_heart_rate_monitor_interface_spark_fun_polar_heart_rate_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_power_supply_discharge/example/example_0001/README.md) · Spark Fun Polar Heart Rate · B16
+- [example_0002](../../../../parts/functional_block_power_supply_discharge/example/example_0002/README.md) · Spark Fun STUSB4500 USB PD · B15
+- [example_0003](../../../../parts/functional_block_power_supply_discharge/example/example_0003/README.md) · Spark Fun STUSB4500 USB PD · B16
+<!-- block-examples:end -->

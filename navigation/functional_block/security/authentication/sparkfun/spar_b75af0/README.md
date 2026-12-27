@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Security authentication
 
+[Parent function](../../../../../../parts/functional_block_security_authentication/README.md) · [All examples](../../../../../../parts/functional_block_security_authentication/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Authentication
+[example_0009 · Spark Fun ESP8266 Thinga](../../../../../../parts/functional_block_security_authentication/example/example_0009/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_security_authentication_sparkfun_spar_b75af0](../../../../../../parts/functional_block_security_authentication_sparkfun_spar_b75af0/README.md)
-
-[![Example from b75af0](../../../../../../parts/oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun ESP8266 Thinga · b75af0](../../../../../../parts/oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/README.md) | [B44](../../../../../../parts/oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/oomp_normalized/presentation/functional_blocks.html#B44) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_security_authentication_sparkfun_spar_b75af0`
+<!-- block-examples:end -->

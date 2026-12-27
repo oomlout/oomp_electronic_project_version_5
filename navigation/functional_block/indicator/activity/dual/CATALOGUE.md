@@ -1,25 +1,17 @@
+<!-- block-examples:start -->
+# Dual
 
+[functional_block](../../../README.md) / [indicator](../../README.md) / [activity](../README.md) / [dual](README.md)
 
-<!-- catalogue-blocks:start -->
-## Catalogue examples
+[Part record](../../../../../parts/functional_block_indicator_activity_dual/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-**2 boards** · 2 examples · No ideal selected
+## [Examples · 1](../../../../../parts/functional_block_indicator_activity_dual/example/README.md)
 
-[functional_block_indicator_activity_dual](../../../../../parts/functional_block_indicator_activity_dual/README.md)
+- [example_0001](../../../../../parts/functional_block_indicator_activity_dual/example/example_0001/README.md) · Electric Imp imp002 Breakout · B3
 
-[![Example from aa39e5](../../../../../parts/oomp_project_github_adafruit_adafruit_cp2102_n_friend_pcb_adafruit_cp2102_n_friend_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_cp2102_n_friend_pcb_adafruit_cp2102_n_friend_current/oomp_normalized/presentation/functional_blocks.png)
+## More specific functions
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [gpio](gpio/README.md)
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit CP2102N Friend · aa39e5](../../../../../parts/oomp_project_github_adafruit_adafruit_cp2102_n_friend_pcb_adafruit_cp2102_n_friend_current/README.md) | [B5](../../../../../parts/oomp_project_github_adafruit_adafruit_cp2102_n_friend_pcb_adafruit_cp2102_n_friend_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Electric Imp imp002 Breakout · b0afee](../../../../../parts/oomp_project_github_sparkfun_electric_imp_imp002_breakout_electric_imp_imp002_breakout_current/README.md) | [B3](../../../../../parts/oomp_project_github_sparkfun_electric_imp_imp002_breakout_electric_imp_imp002_breakout_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [Buffered rx](buffered_rx/README.md)
+- [Direct](direct/README.md)
+- [Gpio](gpio/README.md)
+<!-- block-examples:end -->

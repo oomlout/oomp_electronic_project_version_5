@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Input switch
 
+[Parent function](../../../../../../parts/functional_block_input_switch/README.md) · [All examples](../../../../../../parts/functional_block_input_switch/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Switch
+[example_0520 · Logomatic](../../../../../../parts/functional_block_input_switch/example/example_0520/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_input_switch_sparkfun_spar_510205_b39](../../../../../../parts/functional_block_input_switch_sparkfun_spar_510205_b39/README.md)
-
-[![Example from 510205](../../../../../../parts/oomp_project_github_sparkfun_logomatic_logomatic_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_logomatic_logomatic_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Logomatic · 510205](../../../../../../parts/oomp_project_github_sparkfun_logomatic_logomatic_current/README.md) | [B39](../../../../../../parts/oomp_project_github_sparkfun_logomatic_logomatic_current/oomp_normalized/presentation/functional_blocks.html#B39) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_input_switch_sparkfun_spar_510205_b39`
+<!-- block-examples:end -->

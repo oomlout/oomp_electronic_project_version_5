@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Embedded sd
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../README.md) / [memory](../README.md) / [embedded_sd](README.md)
 
-[functional_block_memory_embedded_sd](../../../../parts/functional_block_memory_embedded_sd/README.md)
+[Part record](../../../../parts/functional_block_memory_embedded_sd/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from b5d94d](../../../../parts/oomp_project_github_adafruit_adafruit_spi_flash_sd_card_pcb_adafruit_spi_flash_sd_card_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_spi_flash_sd_card_pcb_adafruit_spi_flash_sd_card_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/functional_block_memory_embedded_sd/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit SPI Flash SD Card · b5d94d](../../../../parts/oomp_project_github_adafruit_adafruit_spi_flash_sd_card_pcb_adafruit_spi_flash_sd_card_current/README.md) | [B5](../../../../parts/oomp_project_github_adafruit_adafruit_spi_flash_sd_card_pcb_adafruit_spi_flash_sd_card_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_memory_embedded_sd/example/example_0001/README.md) · Adafruit SPI Flash SD Card · B5
+<!-- block-examples:end -->

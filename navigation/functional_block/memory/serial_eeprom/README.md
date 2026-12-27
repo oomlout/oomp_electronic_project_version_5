@@ -1,24 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Serial eeprom
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../README.md) / [memory](../README.md) / [serial_eeprom](README.md)
 
-[functional_block_memory_serial_eeprom](../../../../parts/functional_block_memory_serial_eeprom/README.md)
+[Part record](../../../../parts/functional_block_memory_serial_eeprom/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from b60507](../../../../parts/oomp_project_github_adafruit_adafruit_ft232_h_breakout_pcb_adafruit_ft232_h_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_ft232_h_breakout_pcb_adafruit_ft232_h_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../parts/functional_block_memory_serial_eeprom/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit FT232 H · b60507](../../../../parts/oomp_project_github_adafruit_adafruit_ft232_h_breakout_pcb_adafruit_ft232_h_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_ft232_h_breakout_pcb_adafruit_ft232_h_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit FT232 H Original · 3fe99a](../../../../parts/oomp_project_github_adafruit_adafruit_ft232_h_breakout_pcb_adafruit_ft232_h_original_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_ft232_h_breakout_pcb_adafruit_ft232_h_original_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_memory_serial_eeprom/example/example_0001/README.md) · Adafruit FT232 H Original · B1
+- [example_0002](../../../../parts/functional_block_memory_serial_eeprom/example/example_0002/README.md) · Adafruit FT232 H · B1
+<!-- block-examples:end -->

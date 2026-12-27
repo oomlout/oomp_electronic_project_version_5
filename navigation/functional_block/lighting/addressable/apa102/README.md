@@ -1,24 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Apa102
 
-**2 boards** · 17 examples · No ideal selected
+[functional_block](../../../README.md) / [lighting](../../README.md) / [addressable](../README.md) / [apa102](README.md)
 
-[functional_block_lighting_addressable_apa102](../../../../../parts/functional_block_lighting_addressable_apa102/README.md)
+[Part record](../../../../../parts/functional_block_lighting_addressable_apa102/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 656b0b](../../../../../parts/oomp_project_github_adafruit_dot_star_2020_8x8_matrix_pcb_adafruit_dot_star_2020_8x8_matrix_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_dot_star_2020_8x8_matrix_pcb_adafruit_dot_star_2020_8x8_matrix_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 17](../../../../../parts/functional_block_lighting_addressable_apa102/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Dot Star 2020 8x8 Matrix · 656b0b](../../../../../parts/oomp_project_github_adafruit_dot_star_2020_8x8_matrix_pcb_adafruit_dot_star_2020_8x8_matrix_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_dot_star_2020_8x8_matrix_pcb_adafruit_dot_star_2020_8x8_matrix_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Dot Star Wing · aa1677](../../../../../parts/oomp_project_github_adafruit_adafruit_dot_star_feather_wing_pcb_adafruit_dot_star_wing_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_dot_star_feather_wing_pcb_adafruit_dot_star_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_lighting_addressable_apa102/example/example_0001/README.md) · Adafruit Dot Star 2020 8x8 Matrix · B1
+- [example_0002](../../../../../parts/functional_block_lighting_addressable_apa102/example/example_0002/README.md) · Adafruit Dot Star 2020 8x8 Matrix · B2
+- [example_0003](../../../../../parts/functional_block_lighting_addressable_apa102/example/example_0003/README.md) · Adafruit Dot Star 2020 8x8 Matrix · B3
+- [example_0004](../../../../../parts/functional_block_lighting_addressable_apa102/example/example_0004/README.md) · Adafruit Dot Star 2020 8x8 Matrix · B4
+- [example_0005](../../../../../parts/functional_block_lighting_addressable_apa102/example/example_0005/README.md) · Adafruit Dot Star 2020 8x8 Matrix · B5
+- [example_0006](../../../../../parts/functional_block_lighting_addressable_apa102/example/example_0006/README.md) · Adafruit Dot Star 2020 8x8 Matrix · B6
+<!-- block-examples:end -->

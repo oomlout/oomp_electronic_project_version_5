@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Optiga
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [security](../../README.md) / [secure_element](../README.md) / [optiga](README.md)
 
-[functional_block_security_secure_element_optiga](../../../../../parts/functional_block_security_secure_element_optiga/README.md)
+[Part record](../../../../../parts/functional_block_security_secure_element_optiga/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 7380fd](../../../../../parts/oomp_project_github_adafruit_adafruit_infineon_trust_m_pcb_adafruit_infineon_trust_m_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_infineon_trust_m_pcb_adafruit_infineon_trust_m_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_security_secure_element_optiga/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Infineon Trust M · 7380fd](../../../../../parts/oomp_project_github_adafruit_adafruit_infineon_trust_m_pcb_adafruit_infineon_trust_m_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_infineon_trust_m_pcb_adafruit_infineon_trust_m_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_security_secure_element_optiga/example/example_0001/README.md) · Adafruit Infineon Trust M · B1
+<!-- block-examples:end -->

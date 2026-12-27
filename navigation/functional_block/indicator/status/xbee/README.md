@@ -1,16 +1,12 @@
+<!-- block-examples:start -->
 # Xbee
 
-[Up one level](../README.md) · [Module record](../../../../../parts/functional_block_indicator_status_xbee/README.md)
+[functional_block](../../../README.md) / [indicator](../../README.md) / [status](../README.md) / [xbee](README.md)
 
-**Display** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[indicator](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/indicator)\_[status](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/indicator/status)\_[xbee](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/indicator/status/xbee)
+[Part record](../../../../../parts/functional_block_indicator_status_xbee/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-**Example** · [XBee Explorer USB · Indicators · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_indicator_status_xbee_sparkfun_xbee_explorer_spar_11812/index.html#ab2406/B6)
+## [Examples · 2](../../../../../parts/functional_block_indicator_status_xbee/example/README.md)
 
-[<img src="../../../../../parts/functional_block_indicator_status_xbee_sparkfun_xbee_explorer_spar_11812/oomp_normalized/presentation/layout_001_ab2406.webp" width="520" alt="XBee Explorer USB · Indicators · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_indicator_status_xbee_sparkfun_xbee_explorer_spar_11812/index.html#ab2406/B6)
-
-## Explore
-
-| [Sparkfun](sparkfun/README.md) · Display · 2 |
-| :---: |
-| [<img width="245" src="../../../../../parts/functional_block_indicator_status_xbee_sparkfun_xbee_explorer_spar_11812/oomp_normalized/presentation/layout_001_ab2406.webp" alt="XBee Explorer USB">](sparkfun/README.md) |
-
+- [example_0001](../../../../../parts/functional_block_indicator_status_xbee/example/example_0001/README.md) · XBee Explorer Dongle · B6
+- [example_0002](../../../../../parts/functional_block_indicator_status_xbee/example/example_0002/README.md) · XBee Explorer USB · B6
+<!-- block-examples:end -->

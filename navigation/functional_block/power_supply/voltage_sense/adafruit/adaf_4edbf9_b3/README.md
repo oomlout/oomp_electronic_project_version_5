@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply voltage sense
 
+[Parent function](../../../../../../parts/functional_block_power_supply_voltage_sense/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_voltage_sense/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Voltage sense
+[example_0004 · Adafruit QT Py ESP32 Pico](../../../../../../parts/functional_block_power_supply_voltage_sense/example/example_0004/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_voltage_sense_adafruit_adaf_4edbf9_b3](../../../../../../parts/functional_block_power_supply_voltage_sense_adafruit_adaf_4edbf9_b3/README.md)
-
-[![Example from 4edbf9](../../../../../../parts/oomp_project_github_adafruit_adafruit_qt_py_esp32_pico_pcb_adafruit_qt_py_esp32_pico_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_qt_py_esp32_pico_pcb_adafruit_qt_py_esp32_pico_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit QT Py ESP32 Pico · 4edbf9](../../../../../../parts/oomp_project_github_adafruit_adafruit_qt_py_esp32_pico_pcb_adafruit_qt_py_esp32_pico_current/README.md) | [B3](../../../../../../parts/oomp_project_github_adafruit_adafruit_qt_py_esp32_pico_pcb_adafruit_qt_py_esp32_pico_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_voltage_sense_adafruit_adaf_4edbf9_b3`
+<!-- block-examples:end -->

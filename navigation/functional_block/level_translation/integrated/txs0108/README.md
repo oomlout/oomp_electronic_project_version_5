@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Txs0108
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [level_translation](../../README.md) / [integrated](../README.md) / [txs0108](README.md)
 
-[functional_block_level_translation_integrated_txs0108](../../../../../parts/functional_block_level_translation_integrated_txs0108/README.md)
+[Part record](../../../../../parts/functional_block_level_translation_integrated_txs0108/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from ee0387](../../../../../parts/oomp_project_github_sparkfun_8_channel_level_shifter_txs0108_e_txs0108_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_8_channel_level_shifter_txs0108_e_txs0108_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_level_translation_integrated_txs0108/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [TXS0108 Breakout · ee0387](../../../../../parts/oomp_project_github_sparkfun_8_channel_level_shifter_txs0108_e_txs0108_breakout_current/README.md) | [B4](../../../../../parts/oomp_project_github_sparkfun_8_channel_level_shifter_txs0108_e_txs0108_breakout_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_level_translation_integrated_txs0108/example/example_0001/README.md) · TXS0108 Breakout · B4
+<!-- block-examples:end -->

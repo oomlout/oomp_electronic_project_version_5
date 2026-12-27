@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Lighting addressable led ws2812
 
+[Parent function](../../../../../../../parts/functional_block_lighting_addressable_led_ws2812/README.md) · [All examples](../../../../../../../parts/functional_block_lighting_addressable_led_ws2812/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Ws2812
+[example_0089 · Top p HAT](../../../../../../../parts/functional_block_lighting_addressable_led_ws2812/example/example_0089/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_lighting_addressable_led_ws2812_sparkfun_spar_8a289e_b27](../../../../../../../parts/functional_block_lighting_addressable_led_ws2812_sparkfun_spar_8a289e_b27/README.md)
-
-[![Example from 8a289e](../../../../../../../parts/oomp_project_github_sparkfun_top_p_hat_top_p_hat_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_top_p_hat_top_p_hat_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Top p HAT · 8a289e](../../../../../../../parts/oomp_project_github_sparkfun_top_p_hat_top_p_hat_current/README.md) | [B27](../../../../../../../parts/oomp_project_github_sparkfun_top_p_hat_top_p_hat_current/oomp_normalized/presentation/functional_blocks.html#B27) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_lighting_addressable_led_ws2812_sparkfun_spar_8a289e_b27`
+<!-- block-examples:end -->

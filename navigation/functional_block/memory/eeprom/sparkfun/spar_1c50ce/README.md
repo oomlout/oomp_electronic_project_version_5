@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Memory eeprom
 
+[Parent function](../../../../../../parts/functional_block_memory_eeprom/README.md) · [All examples](../../../../../../parts/functional_block_memory_eeprom/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Eeprom
+[example_0006 · Spark Fun Micro Mod DA16200 Function](../../../../../../parts/functional_block_memory_eeprom/example/example_0006/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_memory_eeprom_sparkfun_spar_1c50ce](../../../../../../parts/functional_block_memory_eeprom_sparkfun_spar_1c50ce/README.md)
-
-[![Example from 1c50ce](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_da16200_function_spark_fun_micro_mod_da16200_function_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_da16200_function_spark_fun_micro_mod_da16200_function_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Micro Mod DA16200 Function · 1c50ce](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_da16200_function_spark_fun_micro_mod_da16200_function_current/README.md) | [B20](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_da16200_function_spark_fun_micro_mod_da16200_function_current/oomp_normalized/presentation/functional_blocks.html#B20) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_memory_eeprom_sparkfun_spar_1c50ce`
+<!-- block-examples:end -->

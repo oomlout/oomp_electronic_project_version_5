@@ -1,24 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Rotary switch
 
-**2 boards** · 6 examples · No ideal selected
+[functional_block](../../README.md) / [input](../README.md) / [rotary_switch](README.md)
 
-[functional_block_input_rotary_switch](../../../../parts/functional_block_input_rotary_switch/README.md)
+[Part record](../../../../parts/functional_block_input_rotary_switch/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from e2dc1f](../../../../parts/oomp_project_github_sparkfun_rotary_switch_potentiometer_rotary_switch_potentiometer_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_rotary_switch_potentiometer_rotary_switch_potentiometer_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 6](../../../../parts/functional_block_input_rotary_switch/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Rotary Switch Potentiometer · e2dc1f](../../../../parts/oomp_project_github_sparkfun_rotary_switch_potentiometer_rotary_switch_potentiometer_current/README.md) | [B11](../../../../parts/oomp_project_github_sparkfun_rotary_switch_potentiometer_rotary_switch_potentiometer_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-| [Spark Fun decade resistance box · 14b36f](../../../../parts/oomp_project_github_sparkfun_decade_resistance_box_spark_fun_decade_resistance_box_current/README.md) | [B48](../../../../parts/oomp_project_github_sparkfun_decade_resistance_box_spark_fun_decade_resistance_box_current/oomp_normalized/presentation/functional_blocks.html#B48) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_input_rotary_switch/example/example_0001/README.md) · Spark Fun decade resistance box · B48
+- [example_0002](../../../../parts/functional_block_input_rotary_switch/example/example_0002/README.md) · Spark Fun decade resistance box · B49
+- [example_0003](../../../../parts/functional_block_input_rotary_switch/example/example_0003/README.md) · Spark Fun decade resistance box · B50
+- [example_0004](../../../../parts/functional_block_input_rotary_switch/example/example_0004/README.md) · Spark Fun decade resistance box · B51
+- [example_0005](../../../../parts/functional_block_input_rotary_switch/example/example_0005/README.md) · Spark Fun decade resistance box · B52
+- [example_0006](../../../../parts/functional_block_input_rotary_switch/example/example_0006/README.md) · Rotary Switch Potentiometer · B11
+<!-- block-examples:end -->

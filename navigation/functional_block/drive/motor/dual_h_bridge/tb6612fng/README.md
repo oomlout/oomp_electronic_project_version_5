@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tb6612fng
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../../README.md) / [drive](../../../README.md) / [motor](../../README.md) / [dual_h_bridge](../README.md) / [tb6612fng](README.md)
 
-[functional_block_drive_motor_dual_h_bridge_tb6612fng](../../../../../../parts/functional_block_drive_motor_dual_h_bridge_tb6612fng/README.md)
+[Part record](../../../../../../parts/functional_block_drive_motor_dual_h_bridge_tb6612fng/README.md) · [Browse by function](../../../../../../docs/functional_blocks/README.md)
 
-[![Example from 69ca77](../../../../../../parts/oomp_project_github_sparkfun_motor_driver_dual_tb6612_fng_spark_fun_motor_driver_tb6612_fng_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_motor_driver_dual_tb6612_fng_spark_fun_motor_driver_tb6612_fng_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../../parts/functional_block_drive_motor_dual_h_bridge_tb6612fng/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun TB6612FNG v11 · 69ca77](../../../../../../parts/oomp_project_github_sparkfun_motor_driver_dual_tb6612_fng_spark_fun_motor_driver_tb6612_fng_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_motor_driver_dual_tb6612_fng_spark_fun_motor_driver_tb6612_fng_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../../parts/functional_block_drive_motor_dual_h_bridge_tb6612fng/example/example_0001/README.md) · SparkFun TB6612FNG v11 · B2
+<!-- block-examples:end -->

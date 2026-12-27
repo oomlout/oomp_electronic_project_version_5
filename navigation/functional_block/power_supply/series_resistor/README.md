@@ -1,24 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Series resistor
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../README.md) / [power_supply](../README.md) / [series_resistor](README.md)
 
-[functional_block_power_supply_series_resistor](../../../../parts/functional_block_power_supply_series_resistor/README.md)
+[Part record](../../../../parts/functional_block_power_supply_series_resistor/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from d99f8e](../../../../parts/oomp_project_github_adafruit_adafruit_pi_rtc_rtc_for_raspberry_pi_pcb_adafruit_pi_rtc_pcf8523_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_pi_rtc_rtc_for_raspberry_pi_pcb_adafruit_pi_rtc_pcf8523_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../parts/functional_block_power_supply_series_resistor/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Pi RTC PCF8523 · d99f8e](../../../../parts/oomp_project_github_adafruit_adafruit_pi_rtc_rtc_for_raspberry_pi_pcb_adafruit_pi_rtc_pcf8523_current/README.md) | [B5](../../../../parts/oomp_project_github_adafruit_adafruit_pi_rtc_rtc_for_raspberry_pi_pcb_adafruit_pi_rtc_pcf8523_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Adafruit HTU31 D · f0f01d](../../../../parts/oomp_project_github_adafruit_adafruit_htu31_pcb_adafruit_htu31_d_current/README.md) | [B6](../../../../parts/oomp_project_github_adafruit_adafruit_htu31_pcb_adafruit_htu31_d_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_power_supply_series_resistor/example/example_0001/README.md) · Adafruit Pi RTC PCF8523 · B5
+- [example_0002](../../../../parts/functional_block_power_supply_series_resistor/example/example_0002/README.md) · Adafruit HTU31 D · B6
+<!-- block-examples:end -->

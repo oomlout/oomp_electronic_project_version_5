@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Protection clamp
 
+[Parent function](../../../../../../parts/functional_block_protection_clamp/README.md) · [All examples](../../../../../../parts/functional_block_protection_clamp/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Clamp
+[example_0007 · Gator rtc](../../../../../../parts/functional_block_protection_clamp/example/example_0007/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_protection_clamp_sparkfun_spar_eb1a4c_b17](../../../../../../parts/functional_block_protection_clamp_sparkfun_spar_eb1a4c_b17/README.md)
-
-[![Example from eb1a4c](../../../../../../parts/oomp_project_github_sparkfun_gator_rtc_gator_rtc_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_gator_rtc_gator_rtc_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Gator rtc · eb1a4c](../../../../../../parts/oomp_project_github_sparkfun_gator_rtc_gator_rtc_current/README.md) | [B17](../../../../../../parts/oomp_project_github_sparkfun_gator_rtc_gator_rtc_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_protection_clamp_sparkfun_spar_eb1a4c_b17`
+<!-- block-examples:end -->

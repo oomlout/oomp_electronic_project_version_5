@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Diode
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../README.md) / [protection](../README.md) / [diode](README.md)
 
-[functional_block_protection_diode](../../../../parts/functional_block_protection_diode/README.md)
+[Part record](../../../../parts/functional_block_protection_diode/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from bae3f6](../../../../parts/oomp_project_github_sparkfun_gator_microphone_gatormicrophone_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_gator_microphone_gatormicrophone_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/functional_block_protection_diode/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [gatormicrophone · bae3f6](../../../../parts/oomp_project_github_sparkfun_gator_microphone_gatormicrophone_current/README.md) | [B7](../../../../parts/oomp_project_github_sparkfun_gator_microphone_gatormicrophone_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_protection_diode/example/example_0001/README.md) · gatormicrophone · B7
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply enable
 
+[Parent function](../../../../../../parts/functional_block_power_supply_enable/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_enable/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# ON/OFF control
+[example_0023 · Spark Fun DC DC Converter Breakout](../../../../../../parts/functional_block_power_supply_enable/example/example_0023/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_enable_sparkfun_spar_58af3b](../../../../../../parts/functional_block_power_supply_enable_sparkfun_spar_58af3b/README.md)
-
-[![Example from 58af3b](../../../../../../parts/oomp_project_github_sparkfun_dc_dc_converter_breakout_spark_fun_dc_dc_converter_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_dc_dc_converter_breakout_spark_fun_dc_dc_converter_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun DC DC Converter Breakout · 58af3b](../../../../../../parts/oomp_project_github_sparkfun_dc_dc_converter_breakout_spark_fun_dc_dc_converter_breakout_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_dc_dc_converter_breakout_spark_fun_dc_dc_converter_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_enable_sparkfun_spar_58af3b`
+<!-- block-examples:end -->

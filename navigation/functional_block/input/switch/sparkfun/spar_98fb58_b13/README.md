@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Input switch
 
+[Parent function](../../../../../../parts/functional_block_input_switch/README.md) · [All examples](../../../../../../parts/functional_block_input_switch/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Switch
+[example_0621 · Papilio Button LED Wing](../../../../../../parts/functional_block_input_switch/example/example_0621/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_input_switch_sparkfun_spar_98fb58_b13](../../../../../../parts/functional_block_input_switch_sparkfun_spar_98fb58_b13/README.md)
-
-[![Example from 98fb58](../../../../../../parts/oomp_project_github_sparkfun_papilio_button_led_wing_papilio_button_led_wing_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_papilio_button_led_wing_papilio_button_led_wing_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Papilio Button LED Wing · 98fb58](../../../../../../parts/oomp_project_github_sparkfun_papilio_button_led_wing_papilio_button_led_wing_current/README.md) | [B13](../../../../../../parts/oomp_project_github_sparkfun_papilio_button_led_wing_papilio_button_led_wing_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_input_switch_sparkfun_spar_98fb58_b13`
+<!-- block-examples:end -->

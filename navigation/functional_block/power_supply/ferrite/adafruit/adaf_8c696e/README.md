@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply ferrite
 
+[Parent function](../../../../../../parts/functional_block_power_supply_ferrite/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_ferrite/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Ferrite
+[example_0073 · Adafruit Feather STM32 F405 Express](../../../../../../parts/functional_block_power_supply_ferrite/example/example_0073/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_ferrite_adafruit_adaf_8c696e](../../../../../../parts/functional_block_power_supply_ferrite_adafruit_adaf_8c696e/README.md)
-
-[![Example from 8c696e](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_stm32_f405_express_pcb_adafruit_feather_stm32_f405_express_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_stm32_f405_express_pcb_adafruit_feather_stm32_f405_express_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Feather STM32 F405 Express · 8c696e](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_stm32_f405_express_pcb_adafruit_feather_stm32_f405_express_current/README.md) | [B42](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_stm32_f405_express_pcb_adafruit_feather_stm32_f405_express_current/oomp_normalized/presentation/functional_blocks.html#B42) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_ferrite_adafruit_adaf_8c696e`
+<!-- block-examples:end -->

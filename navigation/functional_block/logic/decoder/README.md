@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Decoder
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../README.md) / [logic](../README.md) / [decoder](README.md)
 
-[functional_block_logic_decoder](../../../../parts/functional_block_logic_decoder/README.md)
+[Part record](../../../../parts/functional_block_logic_decoder/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 6e8748](../../../../parts/oomp_project_github_sparkfun_spark_fun_magnetic_imaging_tile_magnetic_imaging_tile_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_spark_fun_magnetic_imaging_tile_magnetic_imaging_tile_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/functional_block_logic_decoder/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Magnetic Imaging Tile - 8x8 · 6e8748](../../../../parts/oomp_project_github_sparkfun_spark_fun_magnetic_imaging_tile_magnetic_imaging_tile_current/README.md) | [B8](../../../../parts/oomp_project_github_sparkfun_spark_fun_magnetic_imaging_tile_magnetic_imaging_tile_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_logic_decoder/example/example_0001/README.md) · SparkFun Magnetic Imaging Tile - 8x8 · B8
+<!-- block-examples:end -->

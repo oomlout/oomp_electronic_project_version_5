@@ -1,26 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # 74lvc2g34
 
-**4 boards** · 4 examples · No ideal selected
+[functional_block](../../../README.md) / [level_translation](../../README.md) / [integrated](../README.md) / [74lvc2g34](README.md)
 
-[functional_block_level_translation_integrated_74lvc2g34](../../../../../parts/functional_block_level_translation_integrated_74lvc2g34/README.md)
+[Part record](../../../../../parts/functional_block_level_translation_integrated_74lvc2g34/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from d68dc2](../../../../../parts/oomp_project_github_adafruit_adafruit_bluefruit_classic_pcbs_adafruit_ez_link_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_bluefruit_classic_pcbs_adafruit_ez_link_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../../parts/functional_block_level_translation_integrated_74lvc2g34/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit EZ Link Breakout · d68dc2](../../../../../parts/oomp_project_github_adafruit_adafruit_bluefruit_classic_pcbs_adafruit_ez_link_breakout_current/README.md) | [B15](../../../../../parts/oomp_project_github_adafruit_adafruit_bluefruit_classic_pcbs_adafruit_ez_link_breakout_current/oomp_normalized/presentation/functional_blocks.html#B15) | layout_001 | proposed |
-| [Adafruit Bluefruit LE SPI Friend · c0379f](../../../../../parts/oomp_project_github_adafruit_adafruit_bluefruit_le_spi_friend_pcb_adafruit_bluefruit_le_spi_friend_current/README.md) | [B10](../../../../../parts/oomp_project_github_adafruit_adafruit_bluefruit_le_spi_friend_pcb_adafruit_bluefruit_le_spi_friend_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [Adafruit Bluefruit LE Shield · 7705ad](../../../../../parts/oomp_project_github_adafruit_adafruit_bluefruit_le_shield_pcb_adafruit_bluefruit_le_shield_current/README.md) | [B31](../../../../../parts/oomp_project_github_adafruit_adafruit_bluefruit_le_shield_pcb_adafruit_bluefruit_le_shield_current/oomp_normalized/presentation/functional_blocks.html#B31) | layout_001 | proposed |
-| [Adafruit EZ Link Shield · 595a03](../../../../../parts/oomp_project_github_adafruit_adafruit_bluefruit_ez_link_shield_pcb_adafruit_ez_link_shield_current/README.md) | [B23](../../../../../parts/oomp_project_github_adafruit_adafruit_bluefruit_ez_link_shield_pcb_adafruit_ez_link_shield_current/oomp_normalized/presentation/functional_blocks.html#B23) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_level_translation_integrated_74lvc2g34/example/example_0001/README.md) · Adafruit Bluefruit LE Shield · B31
+- [example_0002](../../../../../parts/functional_block_level_translation_integrated_74lvc2g34/example/example_0002/README.md) · Adafruit Bluefruit LE SPI Friend · B10
+- [example_0003](../../../../../parts/functional_block_level_translation_integrated_74lvc2g34/example/example_0003/README.md) · Adafruit EZ Link Breakout · B15
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Protection fuse
 
+[Parent function](../../../../../../parts/functional_block_protection_fuse/README.md) · [All examples](../../../../../../parts/functional_block_protection_fuse/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Fuse
+[example_0016 · Spark Fun Breadboard Power Supply 5 3.3 V](../../../../../../parts/functional_block_protection_fuse/example/example_0016/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_protection_fuse_sparkfun_spar_2c11ac](../../../../../../parts/functional_block_protection_fuse_sparkfun_spar_2c11ac/README.md)
-
-[![Example from 2c11ac](../../../../../../parts/oomp_project_github_sparkfun_breadboard_power_supply_5_v_3_3_v_spark_fun_breadboard_power_supply_5_3_3_v_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_breadboard_power_supply_5_v_3_3_v_spark_fun_breadboard_power_supply_5_3_3_v_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Breadboard Power Supply 5 3.3 V · 2c11ac](../../../../../../parts/oomp_project_github_sparkfun_breadboard_power_supply_5_v_3_3_v_spark_fun_breadboard_power_supply_5_3_3_v_current/README.md) | [B11](../../../../../../parts/oomp_project_github_sparkfun_breadboard_power_supply_5_v_3_3_v_spark_fun_breadboard_power_supply_5_3_3_v_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_protection_fuse_sparkfun_spar_2c11ac`
+<!-- block-examples:end -->

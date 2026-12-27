@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Indicator status charge
 
+[Parent function](../../../../../../../parts/functional_block_indicator_status_charge/README.md) · [All examples](../../../../../../../parts/functional_block_indicator_status_charge/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Charge status
+[example_0005 · Adafruit bq25185 Breakout](../../../../../../../parts/functional_block_indicator_status_charge/example/example_0005/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_indicator_status_charge_adafruit_adaf_3246a5](../../../../../../../parts/functional_block_indicator_status_charge_adafruit_adaf_3246a5/README.md)
-
-[![Example from 3246a5](../../../../../../../parts/oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit bq25185 Breakout · 3246a5](../../../../../../../parts/oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout_current/README.md) | [B6](../../../../../../../parts/oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Adafruit bq25185 Breakout1 · 917c75](../../../../../../../parts/oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout1_current/README.md) | [B6](../../../../../../../parts/oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout1_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_status_charge_adafruit_adaf_3246a5`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Programming reset bias
 
+[Parent function](../../../../../../parts/functional_block_programming_reset_bias/README.md) · [All examples](../../../../../../parts/functional_block_programming_reset_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Reset bias
+[example_0083 · Lily Tiny](../../../../../../parts/functional_block_programming_reset_bias/example/example_0083/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_programming_reset_bias_sparkfun_spar_1330e4](../../../../../../parts/functional_block_programming_reset_bias_sparkfun_spar_1330e4/README.md)
-
-[![Example from 1330e4](../../../../../../parts/oomp_project_github_sparkfun_lily_tiny_lily_twinkle_lily_tiny_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_lily_tiny_lily_twinkle_lily_tiny_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Lily Tiny · 1330e4](../../../../../../parts/oomp_project_github_sparkfun_lily_tiny_lily_twinkle_lily_tiny_current/README.md) | [B5](../../../../../../parts/oomp_project_github_sparkfun_lily_tiny_lily_twinkle_lily_tiny_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_programming_reset_bias_sparkfun_spar_1330e4`
+<!-- block-examples:end -->

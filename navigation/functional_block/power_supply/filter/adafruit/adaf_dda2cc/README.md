@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply filter
 
+[Parent function](../../../../../../parts/functional_block_power_supply_filter/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_filter/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Analog supply
+[example_0006 · Adafruit MAX31865](../../../../../../parts/functional_block_power_supply_filter/example/example_0006/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_filter_adafruit_adaf_dda2cc](../../../../../../parts/functional_block_power_supply_filter_adafruit_adaf_dda2cc/README.md)
-
-[![Example from dda2cc](../../../../../../parts/oomp_project_github_adafruit_adafruit_max31865_pcb_adafruit_max31865_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_max31865_pcb_adafruit_max31865_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MAX31865 · dda2cc](../../../../../../parts/oomp_project_github_adafruit_adafruit_max31865_pcb_adafruit_max31865_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_adafruit_max31865_pcb_adafruit_max31865_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_filter_adafruit_adaf_dda2cc`
+<!-- block-examples:end -->

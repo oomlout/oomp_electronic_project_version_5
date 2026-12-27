@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply linear regulator ap2127
 
+[Parent function](../../../../../../../parts/functional_block_power_supply_linear_regulator_ap2127/README.md) · [All examples](../../../../../../../parts/functional_block_power_supply_linear_regulator_ap2127/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# AP2127K-3.3
+[example_0008 · Adafruit 1.54in e Ink Breakout with EYESPI](../../../../../../../parts/functional_block_power_supply_linear_regulator_ap2127/example/example_0008/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_linear_regulator_ap2127_adafruit_adaf_4b0ba4](../../../../../../../parts/functional_block_power_supply_linear_regulator_ap2127_adafruit_adaf_4b0ba4/README.md)
-
-[![Example from 4b0ba4](../../../../../../../parts/oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_1_54in_e_ink_breakout_with_eyespi_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_1_54in_e_ink_breakout_with_eyespi_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit 1.54in e Ink Breakout with EYESPI · 4b0ba4](../../../../../../../parts/oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_1_54in_e_ink_breakout_with_eyespi_current/README.md) | [B3](../../../../../../../parts/oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_1_54in_e_ink_breakout_with_eyespi_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_linear_regulator_ap2127_adafruit_adaf_4b0ba4`
+<!-- block-examples:end -->

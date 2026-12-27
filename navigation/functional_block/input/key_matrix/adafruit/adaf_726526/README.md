@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Input key matrix
 
+[Parent function](../../../../../../parts/functional_block_input_key_matrix/README.md) · [All examples](../../../../../../parts/functional_block_input_key_matrix/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Matrix key
+[example_0001 · Adafruit Neo Trellis M4](../../../../../../parts/functional_block_input_key_matrix/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_input_key_matrix_adafruit_adaf_726526](../../../../../../parts/functional_block_input_key_matrix_adafruit_adaf_726526/README.md)
-
-[![Example from 726526](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_trellis_m4_pcb_and_enclosure_adafruit_neo_trellis_m4_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_trellis_m4_pcb_and_enclosure_adafruit_neo_trellis_m4_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Neo Trellis M4 · 726526](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_trellis_m4_pcb_and_enclosure_adafruit_neo_trellis_m4_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_trellis_m4_pcb_and_enclosure_adafruit_neo_trellis_m4_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_input_key_matrix_adafruit_adaf_726526`
+<!-- block-examples:end -->

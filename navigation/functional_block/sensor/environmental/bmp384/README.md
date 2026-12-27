@@ -1,16 +1,12 @@
+<!-- block-examples:start -->
 # Bmp384
 
-[Up one level](../README.md) · [Module record](../../../../../parts/functional_block_sensor_environmental_bmp384/README.md)
+[functional_block](../../../README.md) / [sensor](../../README.md) / [environmental](../README.md) / [bmp384](README.md)
 
-**Analog** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[sensor](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/sensor)\_[environmental](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/sensor/environmental)\_[bmp384](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/sensor/environmental/bmp384)
+[Part record](../../../../../parts/functional_block_sensor_environmental_bmp384/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-**Example** · [SparkFun BMP384 · BMP384 · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_sensor_environmental_bmp384_sparkfun_qwiic_spar_19662/index.html#0c4fe4/B2)
+## [Examples · 2](../../../../../parts/functional_block_sensor_environmental_bmp384/example/README.md)
 
-[<img src="../../../../../parts/functional_block_sensor_environmental_bmp384_sparkfun_qwiic_spar_19662/oomp_normalized/presentation/layout_001_0c4fe4.webp" width="520" alt="SparkFun BMP384 · BMP384 · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_sensor_environmental_bmp384_sparkfun_qwiic_spar_19662/index.html#0c4fe4/B2)
-
-## Explore
-
-| [Sparkfun](sparkfun/README.md) · Analog · 2 |
-| :---: |
-| [<img width="245" src="../../../../../parts/functional_block_sensor_environmental_bmp384_sparkfun_qwiic_spar_19662/oomp_normalized/presentation/layout_001_0c4fe4.webp" alt="SparkFun BMP384">](sparkfun/README.md) |
-
+- [example_0001](../../../../../parts/functional_block_sensor_environmental_bmp384/example/example_0001/README.md) · SparkFun BMP384 · B2
+- [example_0002](../../../../../parts/functional_block_sensor_environmental_bmp384/example/example_0002/README.md) · SparkFun Micro BMP384 · B2
+<!-- block-examples:end -->

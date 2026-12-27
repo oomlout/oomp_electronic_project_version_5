@@ -1,22 +1,28 @@
+<!-- block-examples:start -->
 # Display
 
-<!-- square:start -->
-[Browse by function](../../../docs/functional_blocks/display/README.md) · [functional_block](../README.md) / [display](README.md)
+[functional_block](../README.md) / [display](README.md)
 
-[<img width="360" src="../../../parts/oomp_project_github_adafruit_adafruit_0_96_160x80_tft_display_breakout_pcb_adafruit_0_96in_160x80_tft_display_current/oomp_normalized/presentation/module_square.svg" alt="4cad27 modules">](../../../parts/oomp_project_github_adafruit_adafruit_0_96_160x80_tft_display_breakout_pcb_adafruit_0_96in_160x80_tft_display_current/README.md#inside-the-board)
+[Part record](../../../parts/functional_block_display/README.md) · [Browse by function](../../../docs/functional_blocks/README.md)
 
-[Adafruit 160x80 TFT · 4cad27](../../../parts/oomp_project_github_adafruit_adafruit_0_96_160x80_tft_display_breakout_pcb_adafruit_0_96in_160x80_tft_display_current/README.md#inside-the-board) · [Open B3 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4cad27&block=B3)
-<!-- square:end -->
+## More specific functions
 
-
-
-[Up one level](../README.md) · [Module record](../../../parts/functional_block_display/README.md)
-
-**Display** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[display](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/display)
-
-### Awaiting examples
-
-[Panel](panel/README.md)
-
-Awaiting an assigned design.
-
+- [Backlight](backlight/README.md)
+- [Backlight bias](backlight_bias/README.md)
+- [Contrast](contrast/README.md)
+- [Controller](controller/README.md)
+- [Driver](driver/README.md)
+- [E paper](e_paper/README.md)
+- [Eink](eink/README.md)
+- [Lcd](lcd/README.md)
+- [Led bar](led_bar/README.md)
+- [Led driver](led_driver/README.md)
+- [Led matrix](led_matrix/README.md)
+- [Oled](oled/README.md)
+- [Panel](panel/README.md)
+- [Receiver](receiver/README.md)
+- [Segment](segment/README.md)
+- [Seven segment](seven_segment/README.md)
+- [Vfd](vfd/README.md)
+- [Video overlay](video_overlay/README.md)
+<!-- block-examples:end -->

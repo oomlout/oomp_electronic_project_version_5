@@ -1,24 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Port status
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../README.md) / [indicator](../README.md) / [port_status](README.md)
 
-[functional_block_indicator_port_status](../../../../parts/functional_block_indicator_port_status/README.md)
+[Part record](../../../../parts/functional_block_indicator_port_status/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 7b2916](../../../../parts/oomp_project_github_adafruit_adafruit_ch334_f_breakout_pcb_adafruit_ch334_f_mini_2_port_usb_hub_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_ch334_f_breakout_pcb_adafruit_ch334_f_mini_2_port_usb_hub_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../parts/functional_block_indicator_port_status/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit CH334 F Mini 2 Port USB Hub Breakout · 7b2916](../../../../parts/oomp_project_github_adafruit_adafruit_ch334_f_breakout_pcb_adafruit_ch334_f_mini_2_port_usb_hub_breakout_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_ch334_f_breakout_pcb_adafruit_ch334_f_mini_2_port_usb_hub_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit CH334 F Mini 4 Port USB Hub Breakout · 635d73](../../../../parts/oomp_project_github_adafruit_adafruit_ch334_f_breakout_pcb_adafruit_ch334_f_mini_4_port_usb_hub_breakout_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_ch334_f_breakout_pcb_adafruit_ch334_f_mini_4_port_usb_hub_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_indicator_port_status/example/example_0001/README.md) · Adafruit CH334 F Mini 4 Port USB Hub Breakout · B1
+- [example_0002](../../../../parts/functional_block_indicator_port_status/example/example_0002/README.md) · Adafruit CH334 F Mini 2 Port USB Hub Breakout · B1
+<!-- block-examples:end -->

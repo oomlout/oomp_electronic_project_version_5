@@ -1,24 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Acs723
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [current](../README.md) / [acs723](README.md)
 
-[functional_block_sensor_current_acs723](../../../../../parts/functional_block_sensor_current_acs723/README.md)
+[Part record](../../../../../parts/functional_block_sensor_current_acs723/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from e9043f](../../../../../parts/oomp_project_github_sparkfun_current_sensor_breakout_acs723_low_current_acs723_low_current_sensor_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_current_sensor_breakout_acs723_low_current_acs723_low_current_sensor_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_sensor_current_acs723/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ACS723 Low Current Sensor · e9043f](../../../../../parts/oomp_project_github_sparkfun_current_sensor_breakout_acs723_low_current_acs723_low_current_sensor_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_current_sensor_breakout_acs723_low_current_acs723_low_current_sensor_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun ACS723 Current Sensor Breakout · 9228d8](../../../../../parts/oomp_project_github_sparkfun_current_sensor_breakout_acs723_spark_fun_acs723_current_sensor_breakout_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_current_sensor_breakout_acs723_spark_fun_acs723_current_sensor_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_current_acs723/example/example_0001/README.md) · Spark Fun ACS723 Current Sensor Breakout · B1
+- [example_0002](../../../../../parts/functional_block_sensor_current_acs723/example/example_0002/README.md) · ACS723 Low Current Sensor · B1
+<!-- block-examples:end -->

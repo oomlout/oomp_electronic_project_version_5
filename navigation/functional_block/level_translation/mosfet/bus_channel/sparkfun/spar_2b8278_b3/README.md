@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Level translation mosfet bus channel
 
+[Parent function](../../../../../../../parts/functional_block_level_translation_mosfet_bus_channel/README.md) · [All examples](../../../../../../../parts/functional_block_level_translation_mosfet_bus_channel/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Channel 3
+[example_0077 · Logic Level Bidirectional](../../../../../../../parts/functional_block_level_translation_mosfet_bus_channel/example/example_0077/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_level_translation_mosfet_bus_channel_sparkfun_spar_2b8278_b3](../../../../../../../parts/functional_block_level_translation_mosfet_bus_channel_sparkfun_spar_2b8278_b3/README.md)
-
-[![Example from 2b8278](../../../../../../../parts/oomp_project_github_sparkfun_logic_level_bidirectional_logic_level_bidirectional_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_logic_level_bidirectional_logic_level_bidirectional_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Logic Level Bidirectional · 2b8278](../../../../../../../parts/oomp_project_github_sparkfun_logic_level_bidirectional_logic_level_bidirectional_current/README.md) | [B3](../../../../../../../parts/oomp_project_github_sparkfun_logic_level_bidirectional_logic_level_bidirectional_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_level_translation_mosfet_bus_channel_sparkfun_spar_2b8278_b3`
+<!-- block-examples:end -->

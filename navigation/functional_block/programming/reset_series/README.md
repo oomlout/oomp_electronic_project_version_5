@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Reset series
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../README.md) / [programming](../README.md) / [reset_series](README.md)
 
-[functional_block_programming_reset_series](../../../../parts/functional_block_programming_reset_series/README.md)
+[Part record](../../../../parts/functional_block_programming_reset_series/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 87ed09](../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_max_m10_s_spark_fun_u_blox_gnss_max_m10_s_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_max_m10_s_spark_fun_u_blox_gnss_max_m10_s_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/functional_block_programming_reset_series/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun u blox GNSS MAX M10 S · 87ed09](../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_max_m10_s_spark_fun_u_blox_gnss_max_m10_s_current/README.md) | [B19](../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_max_m10_s_spark_fun_u_blox_gnss_max_m10_s_current/oomp_normalized/presentation/functional_blocks.html#B19) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_programming_reset_series/example/example_0001/README.md) · Spark Fun u blox GNSS MAX M10 S · B19
+<!-- block-examples:end -->

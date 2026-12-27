@@ -1,26 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Mic521933
 
-**4 boards** · 4 examples · No ideal selected
+[functional_block](../../../README.md) / [power_supply](../../README.md) / [linear_regulator](../README.md) / [mic521933](README.md)
 
-[functional_block_power_supply_linear_regulator_mic521933](../../../../../parts/functional_block_power_supply_linear_regulator_mic521933/README.md)
+[Part record](../../../../../parts/functional_block_power_supply_linear_regulator_mic521933/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 501c71](../../../../../parts/oomp_project_github_sparkfun_run_spot_run_sat_uplink_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_run_spot_run_sat_uplink_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 4](../../../../../parts/functional_block_power_supply_linear_regulator_mic521933/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Sat Uplink · 501c71](../../../../../parts/oomp_project_github_sparkfun_run_spot_run_sat_uplink_current/README.md) | [B7](../../../../../parts/oomp_project_github_sparkfun_run_spot_run_sat_uplink_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [Audio Sound Breakout · f4a3ff](../../../../../parts/oomp_project_github_sparkfun_audio_sound_breakout_wtv020_sd_audio_sound_breakout_current/README.md) | [B3](../../../../../parts/oomp_project_github_sparkfun_audio_sound_breakout_wtv020_sd_audio_sound_breakout_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Arduino Fio · 82f4ff](../../../../../parts/oomp_project_github_sparkfun_fio_v3_arduino_fio_current/README.md) | [B12](../../../../../parts/oomp_project_github_sparkfun_fio_v3_arduino_fio_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-| [EL Sequencer · 5cf2a6](../../../../../parts/oomp_project_github_sparkfun_el_sequencer_el_sequencer_current/README.md) | [B13](../../../../../parts/oomp_project_github_sparkfun_el_sequencer_el_sequencer_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_power_supply_linear_regulator_mic521933/example/example_0001/README.md) · Sat Uplink · B7
+- [example_0002](../../../../../parts/functional_block_power_supply_linear_regulator_mic521933/example/example_0002/README.md) · EL Sequencer · B13
+- [example_0003](../../../../../parts/functional_block_power_supply_linear_regulator_mic521933/example/example_0003/README.md) · Arduino Fio · B12
+- [example_0004](../../../../../parts/functional_block_power_supply_linear_regulator_mic521933/example/example_0004/README.md) · Audio Sound Breakout · B3
+<!-- block-examples:end -->

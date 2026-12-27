@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator addressable led
 
+[Parent function](../../../../../../parts/functional_block_indicator_addressable_led/README.md) · [All examples](../../../../../../parts/functional_block_indicator_addressable_led/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Addressable led
+[example_0164 · Lu Mini 3 Inch](../../../../../../parts/functional_block_indicator_addressable_led/example/example_0164/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_addressable_led_sparkfun_spar_b0c79b_b68](../../../../../../parts/functional_block_indicator_addressable_led_sparkfun_spar_b0c79b_b68/README.md)
-
-[![Example from b0c79b](../../../../../../parts/oomp_project_github_sparkfun_lu_mini_3_inch_lu_mini_3_inch_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_lu_mini_3_inch_lu_mini_3_inch_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Lu Mini 3 Inch · b0c79b](../../../../../../parts/oomp_project_github_sparkfun_lu_mini_3_inch_lu_mini_3_inch_current/README.md) | [B68](../../../../../../parts/oomp_project_github_sparkfun_lu_mini_3_inch_lu_mini_3_inch_current/oomp_normalized/presentation/functional_blocks.html#B68) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_addressable_led_sparkfun_spar_b0c79b_b68`
+<!-- block-examples:end -->

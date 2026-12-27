@@ -1,24 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tps61040
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../../README.md) / [power_supply](../../../README.md) / [switching_converter](../../README.md) / [boost](../README.md) / [tps61040](README.md)
 
-[functional_block_power_supply_switching_converter_boost_tps61040](../../../../../../parts/functional_block_power_supply_switching_converter_boost_tps61040/README.md)
+[Part record](../../../../../../parts/functional_block_power_supply_switching_converter_boost_tps61040/README.md) · [Browse by function](../../../../../../docs/functional_blocks/README.md)
 
-[![Example from d053c9](../../../../../../parts/oomp_project_github_adafruit_adafruit_tps61040_pcb_adafruit_tps61040_boost_converter_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_tps61040_pcb_adafruit_tps61040_boost_converter_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../../parts/functional_block_power_supply_switching_converter_boost_tps61040/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TPS61040 Boost Converter · d053c9](../../../../../../parts/oomp_project_github_adafruit_adafruit_tps61040_pcb_adafruit_tps61040_boost_converter_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_tps61040_pcb_adafruit_tps61040_boost_converter_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit GP8403 Breakout Board · 7f8f78](../../../../../../parts/oomp_project_github_adafruit_adafruit_gp8403_breakout_board_pcb_adafruit_gp8403_breakout_board_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_adafruit_gp8403_breakout_board_pcb_adafruit_gp8403_breakout_board_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../../parts/functional_block_power_supply_switching_converter_boost_tps61040/example/example_0001/README.md) · Adafruit GP8403 Breakout Board · B2
+- [example_0002](../../../../../../parts/functional_block_power_supply_switching_converter_boost_tps61040/example/example_0002/README.md) · Adafruit TPS61040 Boost Converter · B1
+<!-- block-examples:end -->

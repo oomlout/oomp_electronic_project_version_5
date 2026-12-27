@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply bypass
 
+[Parent function](../../../../../../parts/functional_block_power_supply_bypass/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_bypass/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bypass
+[example_0373 · Adafruit Neo Pot Breakout](../../../../../../parts/functional_block_power_supply_bypass/example/example_0373/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_bypass_adafruit_adaf_49c7e7](../../../../../../parts/functional_block_power_supply_bypass_adafruit_adaf_49c7e7/README.md)
-
-[![Example from 49c7e7](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pot_pcb_adafruit_neo_pot_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pot_pcb_adafruit_neo_pot_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Neo Pot Breakout · 49c7e7](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pot_pcb_adafruit_neo_pot_breakout_current/README.md) | [B7](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pot_pcb_adafruit_neo_pot_breakout_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_bypass_adafruit_adaf_49c7e7`
+<!-- block-examples:end -->

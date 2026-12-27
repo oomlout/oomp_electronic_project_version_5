@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Piezo
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../README.md) / [drive](../README.md) / [piezo](README.md)
 
-[functional_block_drive_piezo](../../../../parts/functional_block_drive_piezo/README.md)
+[Part record](../../../../parts/functional_block_drive_piezo/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 1ec6c2](../../../../parts/oomp_project_github_adafruit_adafruit_stemma_piezo_driver_amp_pcb_adafruit_stemma_piezo_driver_amp_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_stemma_piezo_driver_amp_pcb_adafruit_stemma_piezo_driver_amp_current/oomp_normalized/presentation/functional_blocks.png)
+## More specific functions
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [pam8904](pam8904/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit STEMMA Piezo Driver Amp · 1ec6c2](../../../../parts/oomp_project_github_adafruit_adafruit_stemma_piezo_driver_amp_pcb_adafruit_stemma_piezo_driver_amp_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_stemma_piezo_driver_amp_pcb_adafruit_stemma_piezo_driver_amp_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [Pam8904](pam8904/README.md)
+<!-- block-examples:end -->

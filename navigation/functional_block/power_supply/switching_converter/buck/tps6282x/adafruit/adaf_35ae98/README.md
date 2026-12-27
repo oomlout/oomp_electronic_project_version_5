@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply switching converter buck tps6282x
 
+[Parent function](../../../../../../../../parts/functional_block_power_supply_switching_converter_buck_tps6282x/README.md) · [All examples](../../../../../../../../parts/functional_block_power_supply_switching_converter_buck_tps6282x/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# TPS6282X
+[example_0001 · Adafruit TPS62827 3.3 V Buck Converter](../../../../../../../../parts/functional_block_power_supply_switching_converter_buck_tps6282x/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_switching_converter_buck_tps6282x_adafruit_adaf_35ae98](../../../../../../../../parts/functional_block_power_supply_switching_converter_buck_tps6282x_adafruit_adaf_35ae98/README.md)
-
-[![Example from 35ae98](../../../../../../../../parts/oomp_project_github_adafruit_adafruit_tps62827_pcb_tps62827_3_3_v_buck_converter_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../../parts/oomp_project_github_adafruit_adafruit_tps62827_pcb_tps62827_3_3_v_buck_converter_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TPS62827 3.3 V Buck Converter · 35ae98](../../../../../../../../parts/oomp_project_github_adafruit_adafruit_tps62827_pcb_tps62827_3_3_v_buck_converter_current/README.md) | [B2](../../../../../../../../parts/oomp_project_github_adafruit_adafruit_tps62827_pcb_tps62827_3_3_v_buck_converter_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_switching_converter_buck_tps6282x_adafruit_adaf_35ae98`
+<!-- block-examples:end -->

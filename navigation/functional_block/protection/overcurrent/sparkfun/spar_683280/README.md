@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Protection overcurrent
 
+[Parent function](../../../../../../parts/functional_block_protection_overcurrent/README.md) · [All examples](../../../../../../parts/functional_block_protection_overcurrent/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Overcurrent
+[example_0045 · Arduino Fio](../../../../../../parts/functional_block_protection_overcurrent/example/example_0045/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_protection_overcurrent_sparkfun_spar_683280](../../../../../../parts/functional_block_protection_overcurrent_sparkfun_spar_683280/README.md)
-
-[![Example from 683280](../../../../../../parts/oomp_project_github_sparkfun_arduino_fio_arduino_fio_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_arduino_fio_arduino_fio_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Arduino Fio · 683280](../../../../../../parts/oomp_project_github_sparkfun_arduino_fio_arduino_fio_current/README.md) | [B27](../../../../../../parts/oomp_project_github_sparkfun_arduino_fio_arduino_fio_current/oomp_normalized/presentation/functional_blocks.html#B27) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_protection_overcurrent_sparkfun_spar_683280`
+<!-- block-examples:end -->

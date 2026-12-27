@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Cap1188
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [input](../../README.md) / [touch](../README.md) / [cap1188](README.md)
 
-[functional_block_input_touch_cap1188](../../../../../parts/functional_block_input_touch_cap1188/README.md)
+[Part record](../../../../../parts/functional_block_input_touch_cap1188/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from ac2a45](../../../../../parts/oomp_project_github_adafruit_adafruit_cap1188_pcb_adafruit_cap1188_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_cap1188_pcb_adafruit_cap1188_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_input_touch_cap1188/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit CAP1188 · ac2a45](../../../../../parts/oomp_project_github_adafruit_adafruit_cap1188_pcb_adafruit_cap1188_current/README.md) | [B18](../../../../../parts/oomp_project_github_adafruit_adafruit_cap1188_pcb_adafruit_cap1188_current/oomp_normalized/presentation/functional_blocks.html#B18) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_input_touch_cap1188/example/example_0001/README.md) · Adafruit CAP1188 · B18
+<!-- block-examples:end -->

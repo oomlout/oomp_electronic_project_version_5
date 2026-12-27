@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Level translation integrated 74lvc1
 
+[Parent function](../../../../../../../parts/functional_block_level_translation_integrated_74lvc1/README.md) · [All examples](../../../../../../../parts/functional_block_level_translation_integrated_74lvc1/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# 74lvc1
+[example_0011 · buspirate5_hardware](../../../../../../../parts/functional_block_level_translation_integrated_74lvc1/example/example_0011/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_level_translation_integrated_74lvc1_dangerousprototypes_dang_a452a8_b149](../../../../../../../parts/functional_block_level_translation_integrated_74lvc1_dangerousprototypes_dang_a452a8_b149/README.md)
-
-[![Example from a452a8](../../../../../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [buspirate5_hardware · a452a8](../../../../../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/README.md) | [B149](../../../../../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/oomp_normalized/presentation/functional_blocks.html#B149) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_level_translation_integrated_74lvc1_dangerousprototypes_dang_a452a8_b149`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply linear regulator mic5225
 
+[Parent function](../../../../../../../parts/functional_block_power_supply_linear_regulator_mic5225/README.md) · [All examples](../../../../../../../parts/functional_block_power_supply_linear_regulator_mic5225/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# MIC5225-3.3
+[example_0025 · Adafruit EZ Link Breakout](../../../../../../../parts/functional_block_power_supply_linear_regulator_mic5225/example/example_0025/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_linear_regulator_mic5225_adafruit_adaf_d68dc2](../../../../../../../parts/functional_block_power_supply_linear_regulator_mic5225_adafruit_adaf_d68dc2/README.md)
-
-[![Example from d68dc2](../../../../../../../parts/oomp_project_github_adafruit_adafruit_bluefruit_classic_pcbs_adafruit_ez_link_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_bluefruit_classic_pcbs_adafruit_ez_link_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit EZ Link Breakout · d68dc2](../../../../../../../parts/oomp_project_github_adafruit_adafruit_bluefruit_classic_pcbs_adafruit_ez_link_breakout_current/README.md) | [B4](../../../../../../../parts/oomp_project_github_adafruit_adafruit_bluefruit_classic_pcbs_adafruit_ez_link_breakout_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_linear_regulator_mic5225_adafruit_adaf_d68dc2`
+<!-- block-examples:end -->

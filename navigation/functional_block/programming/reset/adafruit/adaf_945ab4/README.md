@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Programming reset
 
+[Parent function](../../../../../../parts/functional_block_programming_reset/README.md) · [All examples](../../../../../../parts/functional_block_programming_reset/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Reset
+[example_0053 · 2.8 Inch TFT Shield](../../../../../../parts/functional_block_programming_reset/example/example_0053/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_programming_reset_adafruit_adaf_945ab4](../../../../../../parts/functional_block_programming_reset_adafruit_adaf_945ab4/README.md)
-
-[![Example from 945ab4](../../../../../../parts/oomp_project_github_adafruit_adafruit_2_8_inch_tft_shield_pcb_2_8_inch_tft_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_2_8_inch_tft_shield_pcb_2_8_inch_tft_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [2.8 Inch TFT Shield · 945ab4](../../../../../../parts/oomp_project_github_adafruit_adafruit_2_8_inch_tft_shield_pcb_2_8_inch_tft_shield_current/README.md) | [B14](../../../../../../parts/oomp_project_github_adafruit_adafruit_2_8_inch_tft_shield_pcb_2_8_inch_tft_shield_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_programming_reset_adafruit_adaf_945ab4`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply linear regulator
 
+[Parent function](../../../../../../parts/functional_block_power_supply_linear_regulator/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_linear_regulator/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# 3.3V
+[example_0095 · LSM303 breakout board](../../../../../../parts/functional_block_power_supply_linear_regulator/example/example_0095/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_linear_regulator_sparkfun_spar_94bd53_b5](../../../../../../parts/functional_block_power_supply_linear_regulator_sparkfun_spar_94bd53_b5/README.md)
-
-[![Example from 94bd53](../../../../../../parts/oomp_project_github_sparkfun_lsm303_breakout_lsm303_breakout_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_lsm303_breakout_lsm303_breakout_board_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [LSM303 breakout board · 94bd53](../../../../../../parts/oomp_project_github_sparkfun_lsm303_breakout_lsm303_breakout_board_current/README.md) | [B5](../../../../../../parts/oomp_project_github_sparkfun_lsm303_breakout_lsm303_breakout_board_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_linear_regulator_sparkfun_spar_94bd53_b5`
+<!-- block-examples:end -->

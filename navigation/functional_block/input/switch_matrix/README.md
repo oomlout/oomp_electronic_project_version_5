@@ -1,24 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Switch matrix
 
-**2 boards** · 17 examples · No ideal selected
+[functional_block](../../README.md) / [input](../README.md) / [switch_matrix](README.md)
 
-[functional_block_input_switch_matrix](../../../../parts/functional_block_input_switch_matrix/README.md)
+[Part record](../../../../parts/functional_block_input_switch_matrix/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 8e0c24](../../../../parts/oomp_project_github_adafruit_adafruit_trellis_adafruit_trellis_4x4_3mm_ht16_k33_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_trellis_adafruit_trellis_4x4_3mm_ht16_k33_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 17](../../../../parts/functional_block_input_switch_matrix/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Trellis 4x4 3mm HT16 K33 · 8e0c24](../../../../parts/oomp_project_github_adafruit_adafruit_trellis_adafruit_trellis_4x4_3mm_ht16_k33_current/README.md) | [B26](../../../../parts/oomp_project_github_adafruit_adafruit_trellis_adafruit_trellis_4x4_3mm_ht16_k33_current/oomp_normalized/presentation/functional_blocks.html#B26) | layout_001 | proposed |
-| [Adafruit Neo Trellis 4x4 · 41bc90](../../../../parts/oomp_project_github_adafruit_adafruit_neo_trellis_4x4_pcb_adafruit_neo_trellis_4x4_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_neo_trellis_4x4_pcb_adafruit_neo_trellis_4x4_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_input_switch_matrix/example/example_0001/README.md) · Adafruit Neo Trellis 4x4 · B1
+- [example_0002](../../../../parts/functional_block_input_switch_matrix/example/example_0002/README.md) · Adafruit Neo Trellis 4x4 · B10
+- [example_0003](../../../../parts/functional_block_input_switch_matrix/example/example_0003/README.md) · Adafruit Neo Trellis 4x4 · B11
+- [example_0004](../../../../parts/functional_block_input_switch_matrix/example/example_0004/README.md) · Adafruit Neo Trellis 4x4 · B12
+- [example_0005](../../../../parts/functional_block_input_switch_matrix/example/example_0005/README.md) · Adafruit Neo Trellis 4x4 · B13
+- [example_0006](../../../../parts/functional_block_input_switch_matrix/example/example_0006/README.md) · Adafruit Neo Trellis 4x4 · B14
+<!-- block-examples:end -->

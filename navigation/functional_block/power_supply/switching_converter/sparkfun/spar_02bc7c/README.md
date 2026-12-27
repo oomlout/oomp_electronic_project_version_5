@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply switching converter
 
+[Parent function](../../../../../../parts/functional_block_power_supply_switching_converter/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_switching_converter/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Switching converter
+[example_0003 · Spark Fun Watershed Monitor](../../../../../../parts/functional_block_power_supply_switching_converter/example/example_0003/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_switching_converter_sparkfun_spar_02bc7c](../../../../../../parts/functional_block_power_supply_switching_converter_sparkfun_spar_02bc7c/README.md)
-
-[![Example from 02bc7c](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_watershed_monitor_spark_fun_watershed_monitor_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_watershed_monitor_spark_fun_watershed_monitor_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Watershed Monitor · 02bc7c](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_watershed_monitor_spark_fun_watershed_monitor_current/README.md) | [B89](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_watershed_monitor_spark_fun_watershed_monitor_current/oomp_normalized/presentation/functional_blocks.html#B89) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_switching_converter_sparkfun_spar_02bc7c`
+<!-- block-examples:end -->

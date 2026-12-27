@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # 74hc1g04
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [logic](../../README.md) / [inverter](../README.md) / [74hc1g04](README.md)
 
-[functional_block_logic_inverter_74hc1g04](../../../../../parts/functional_block_logic_inverter_74hc1g04/README.md)
+[Part record](../../../../../parts/functional_block_logic_inverter_74hc1g04/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from a99137](../../../../../parts/oomp_project_github_adafruit_adafruit_555_pwm_output_stemma_pcb_adafruit_555_pwm_output_stemma_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_555_pwm_output_stemma_pcb_adafruit_555_pwm_output_stemma_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_logic_inverter_74hc1g04/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit 555 PWM Output STEMMA · a99137](../../../../../parts/oomp_project_github_adafruit_adafruit_555_pwm_output_stemma_pcb_adafruit_555_pwm_output_stemma_current/README.md) | [B8](../../../../../parts/oomp_project_github_adafruit_adafruit_555_pwm_output_stemma_pcb_adafruit_555_pwm_output_stemma_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_logic_inverter_74hc1g04/example/example_0001/README.md) · Adafruit 555 PWM Output STEMMA · B8
+<!-- block-examples:end -->

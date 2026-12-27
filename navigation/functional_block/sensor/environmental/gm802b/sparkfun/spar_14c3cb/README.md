@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor environmental gm802b
 
+[Parent function](../../../../../../../parts/functional_block_sensor_environmental_gm802b/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_environmental_gm802b/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# GM-802B
+[example_0001 · SparkFun Ammonia Gas Sensor - GM-802B (Qwiic)](../../../../../../../parts/functional_block_sensor_environmental_gm802b/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_environmental_gm802b_sparkfun_spar_14c3cb](../../../../../../../parts/functional_block_sensor_environmental_gm802b_sparkfun_spar_14c3cb/README.md)
-
-[![Example from 14c3cb](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_802_b_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_802_b_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Ammonia Gas Sensor - GM-802B (Qwiic) · 14c3cb](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_802_b_current/README.md) | [B5](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_802_b_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_environmental_gm802b_sparkfun_spar_14c3cb`
+<!-- block-examples:end -->

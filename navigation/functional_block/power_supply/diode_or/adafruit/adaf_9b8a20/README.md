@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply diode or
 
+[Parent function](../../../../../../parts/functional_block_power_supply_diode_or/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_diode_or/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Input paths
+[example_0012 · Adafruit bq25185 with 3.3 V Output](../../../../../../parts/functional_block_power_supply_diode_or/example/example_0012/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_diode_or_adafruit_adaf_9b8a20](../../../../../../parts/functional_block_power_supply_diode_or_adafruit_adaf_9b8a20/README.md)
-
-[![Example from 9b8a20](../../../../../../parts/oomp_project_github_adafruit_adafruit_bq25185_with_3_3_v_buck_pcb_adafruit_bq25185_with_3_3_v_output_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_bq25185_with_3_3_v_buck_pcb_adafruit_bq25185_with_3_3_v_output_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit bq25185 with 3.3 V Output · 9b8a20](../../../../../../parts/oomp_project_github_adafruit_adafruit_bq25185_with_3_3_v_buck_pcb_adafruit_bq25185_with_3_3_v_output_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_adafruit_bq25185_with_3_3_v_buck_pcb_adafruit_bq25185_with_3_3_v_output_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_diode_or_adafruit_adaf_9b8a20`
+<!-- block-examples:end -->

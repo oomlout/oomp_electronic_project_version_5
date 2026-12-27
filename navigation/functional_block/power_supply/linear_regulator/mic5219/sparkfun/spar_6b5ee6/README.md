@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Power supply linear regulator mic5219
 
+[Parent function](../../../../../../../parts/functional_block_power_supply_linear_regulator_mic5219/README.md) · [All examples](../../../../../../../parts/functional_block_power_supply_linear_regulator_mic5219/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# MIC5219 3.3V
+[example_0006 · Red Bot](../../../../../../../parts/functional_block_power_supply_linear_regulator_mic5219/example/example_0006/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_power_supply_linear_regulator_mic5219_sparkfun_spar_6b5ee6](../../../../../../../parts/functional_block_power_supply_linear_regulator_mic5219_sparkfun_spar_6b5ee6/README.md)
-
-[![Example from 6b5ee6](../../../../../../../parts/oomp_project_github_sparkfun_red_bot_with_optical_encoder_red_bot_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_red_bot_with_optical_encoder_red_bot_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Red Bot · 6b5ee6](../../../../../../../parts/oomp_project_github_sparkfun_red_bot_with_optical_encoder_red_bot_current/README.md) | [B7](../../../../../../../parts/oomp_project_github_sparkfun_red_bot_with_optical_encoder_red_bot_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [Red Bot · bef3a8](../../../../../../../parts/oomp_project_github_sparkfun_red_bot_red_bot_current/README.md) | [B7](../../../../../../../parts/oomp_project_github_sparkfun_red_bot_red_bot_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_linear_regulator_mic5219_sparkfun_spar_6b5ee6`
+<!-- block-examples:end -->

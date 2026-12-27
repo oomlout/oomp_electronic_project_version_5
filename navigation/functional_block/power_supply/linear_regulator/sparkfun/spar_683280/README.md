@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply linear regulator
 
+[Parent function](../../../../../../parts/functional_block_power_supply_linear_regulator/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_linear_regulator/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# 3.3V
+[example_0076 · Arduino Fio](../../../../../../parts/functional_block_power_supply_linear_regulator/example/example_0076/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_linear_regulator_sparkfun_spar_683280](../../../../../../parts/functional_block_power_supply_linear_regulator_sparkfun_spar_683280/README.md)
-
-[![Example from 683280](../../../../../../parts/oomp_project_github_sparkfun_arduino_fio_arduino_fio_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_arduino_fio_arduino_fio_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Arduino Fio · 683280](../../../../../../parts/oomp_project_github_sparkfun_arduino_fio_arduino_fio_current/README.md) | [B8](../../../../../../parts/oomp_project_github_sparkfun_arduino_fio_arduino_fio_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_linear_regulator_sparkfun_spar_683280`
+<!-- block-examples:end -->

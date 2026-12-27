@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Programming boot
 
+[Parent function](../../../../../../parts/functional_block_programming_boot/README.md) · [All examples](../../../../../../parts/functional_block_programming_boot/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Boot
+[example_0014 · Adafruit ESP32 Huzzah Breakout](../../../../../../parts/functional_block_programming_boot/example/example_0014/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_programming_boot_adafruit_adaf_9f97d4](../../../../../../parts/functional_block_programming_boot_adafruit_adaf_9f97d4/README.md)
-
-[![Example from 9f97d4](../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_huzzah_breakout_pcb_adafruit_esp32_huzzah_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_huzzah_breakout_pcb_adafruit_esp32_huzzah_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit ESP32 Huzzah Breakout · 9f97d4](../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_huzzah_breakout_pcb_adafruit_esp32_huzzah_breakout_current/README.md) | [B11](../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_huzzah_breakout_pcb_adafruit_esp32_huzzah_breakout_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-| [Adafruit HUZZAH ESP8266 Basic Breakout · b5d738](../../../../../../parts/oomp_project_github_adafruit_adafruit_huzzah_esp8266_basic_breakout_pcb_adafruit_huzzah_esp8266_basic_breakout_current/README.md) | [B14](../../../../../../parts/oomp_project_github_adafruit_adafruit_huzzah_esp8266_basic_breakout_pcb_adafruit_huzzah_esp8266_basic_breakout_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_programming_boot_adafruit_adaf_9f97d4`
+<!-- block-examples:end -->

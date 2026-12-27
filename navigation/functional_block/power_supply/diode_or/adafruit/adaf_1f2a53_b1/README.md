@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply diode or
 
+[Parent function](../../../../../../parts/functional_block_power_supply_diode_or/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_diode_or/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Diode or
+[example_0002 · Adafruit Itsy Bitsy RP2040](../../../../../../parts/functional_block_power_supply_diode_or/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_diode_or_adafruit_adaf_1f2a53_b1](../../../../../../parts/functional_block_power_supply_diode_or_adafruit_adaf_1f2a53_b1/README.md)
-
-[![Example from 1f2a53](../../../../../../parts/oomp_project_github_adafruit_adafruit_itsy_bitsy_rp2040_pcb_adafruit_itsy_bitsy_rp2040_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_itsy_bitsy_rp2040_pcb_adafruit_itsy_bitsy_rp2040_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Itsy Bitsy RP2040 · 1f2a53](../../../../../../parts/oomp_project_github_adafruit_adafruit_itsy_bitsy_rp2040_pcb_adafruit_itsy_bitsy_rp2040_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_itsy_bitsy_rp2040_pcb_adafruit_itsy_bitsy_rp2040_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_diode_or_adafruit_adaf_1f2a53_b1`
+<!-- block-examples:end -->

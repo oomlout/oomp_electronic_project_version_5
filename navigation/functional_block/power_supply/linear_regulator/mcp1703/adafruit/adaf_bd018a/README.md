@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply linear regulator mcp1703
 
+[Parent function](../../../../../../../parts/functional_block_power_supply_linear_regulator_mcp1703/README.md) · [All examples](../../../../../../../parts/functional_block_power_supply_linear_regulator_mcp1703/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# MCP1703CB
+[example_0002 · CH549 type C Power Delivery](../../../../../../../parts/functional_block_power_supply_linear_regulator_mcp1703/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_linear_regulator_mcp1703_adafruit_adaf_bd018a](../../../../../../../parts/functional_block_power_supply_linear_regulator_mcp1703_adafruit_adaf_bd018a/README.md)
-
-[![Example from bd018a](../../../../../../../parts/oomp_project_github_adafruit_ch55xduino_ch549_type_c_power_delivery_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_ch55xduino_ch549_type_c_power_delivery_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [CH549 type C Power Delivery · bd018a](../../../../../../../parts/oomp_project_github_adafruit_ch55xduino_ch549_type_c_power_delivery_current/README.md) | [B5](../../../../../../../parts/oomp_project_github_adafruit_ch55xduino_ch549_type_c_power_delivery_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_linear_regulator_mcp1703_adafruit_adaf_bd018a`
+<!-- block-examples:end -->

@@ -1,23 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Spdt
 
-**1 boards** · 4 examples · No ideal selected
+[functional_block](../../README.md) / [relay](../README.md) / [spdt](README.md)
 
-[functional_block_relay_spdt](../../../../parts/functional_block_relay_spdt/README.md)
+[Part record](../../../../parts/functional_block_relay_spdt/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 449dd6](../../../../parts/oomp_project_github_sparkfun_qwiic_quad_relay_qwiic_quad_relay_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_qwiic_quad_relay_qwiic_quad_relay_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 4](../../../../parts/functional_block_relay_spdt/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic Quad Relay · 449dd6](../../../../parts/oomp_project_github_sparkfun_qwiic_quad_relay_qwiic_quad_relay_current/README.md) | [B3](../../../../parts/oomp_project_github_sparkfun_qwiic_quad_relay_qwiic_quad_relay_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_relay_spdt/example/example_0001/README.md) · Qwiic Quad Relay · B3
+- [example_0002](../../../../parts/functional_block_relay_spdt/example/example_0002/README.md) · Qwiic Quad Relay · B4
+- [example_0003](../../../../parts/functional_block_relay_spdt/example/example_0003/README.md) · Qwiic Quad Relay · B5
+- [example_0004](../../../../parts/functional_block_relay_spdt/example/example_0004/README.md) · Qwiic Quad Relay · B6
+<!-- block-examples:end -->

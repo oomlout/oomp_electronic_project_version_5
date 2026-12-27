@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # 74lvc4066
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [level_translation](../../README.md) / [integrated](../README.md) / [74lvc4066](README.md)
 
-[functional_block_level_translation_integrated_74lvc4066](../../../../../parts/functional_block_level_translation_integrated_74lvc4066/README.md)
+[Part record](../../../../../parts/functional_block_level_translation_integrated_74lvc4066/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 9abf7d](../../../../../parts/oomp_project_github_sparkfun_spark_fun_pi_avr_programmer_hat_spark_fun_pi_avr_programmer_hat_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_spark_fun_pi_avr_programmer_hat_spark_fun_pi_avr_programmer_hat_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_level_translation_integrated_74lvc4066/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Pi AVR Programmer HAT · 9abf7d](../../../../../parts/oomp_project_github_sparkfun_spark_fun_pi_avr_programmer_hat_spark_fun_pi_avr_programmer_hat_current/README.md) | [B26](../../../../../parts/oomp_project_github_sparkfun_spark_fun_pi_avr_programmer_hat_spark_fun_pi_avr_programmer_hat_current/oomp_normalized/presentation/functional_blocks.html#B26) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_level_translation_integrated_74lvc4066/example/example_0001/README.md) · Spark Fun Pi AVR Programmer HAT · B26
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Level translation integrated 74vhct125
 
+[Parent function](../../../../../../../parts/functional_block_level_translation_integrated_74vhct125/README.md) · [All examples](../../../../../../../parts/functional_block_level_translation_integrated_74vhct125/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# 74vhct125
+[example_0002 · Adafruit FONA 800 GSM Breakout](../../../../../../../parts/functional_block_level_translation_integrated_74vhct125/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_level_translation_integrated_74vhct125_adafruit_adaf_ae0c58](../../../../../../../parts/functional_block_level_translation_integrated_74vhct125_adafruit_adaf_ae0c58/README.md)
-
-[![Example from ae0c58](../../../../../../../parts/oomp_project_github_adafruit_adafruit_fona_800_gsm_breakout_pcb_adafruit_fona_800_gsm_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_fona_800_gsm_breakout_pcb_adafruit_fona_800_gsm_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit FONA 800 GSM Breakout · ae0c58](../../../../../../../parts/oomp_project_github_adafruit_adafruit_fona_800_gsm_breakout_pcb_adafruit_fona_800_gsm_breakout_current/README.md) | [B34](../../../../../../../parts/oomp_project_github_adafruit_adafruit_fona_800_gsm_breakout_pcb_adafruit_fona_800_gsm_breakout_current/oomp_normalized/presentation/functional_blocks.html#B34) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_level_translation_integrated_74vhct125_adafruit_adaf_ae0c58`
+<!-- block-examples:end -->

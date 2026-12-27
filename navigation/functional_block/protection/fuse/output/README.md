@@ -1,23 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Output
 
-**1 boards** · 4 examples · No ideal selected
+[functional_block](../../../README.md) / [protection](../../README.md) / [fuse](../README.md) / [output](README.md)
 
-[functional_block_protection_fuse_output](../../../../../parts/functional_block_protection_fuse_output/README.md)
+[Part record](../../../../../parts/functional_block_protection_fuse_output/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 8a645f](../../../../../parts/oomp_project_github_sparkfun_benchtop_power_board_kit_benchtop_power_supply_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_benchtop_power_board_kit_benchtop_power_supply_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 4](../../../../../parts/functional_block_protection_fuse_output/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Benchtop Power Supply · 8a645f](../../../../../parts/oomp_project_github_sparkfun_benchtop_power_board_kit_benchtop_power_supply_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_benchtop_power_board_kit_benchtop_power_supply_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_protection_fuse_output/example/example_0001/README.md) · Benchtop Power Supply · B1
+- [example_0002](../../../../../parts/functional_block_protection_fuse_output/example/example_0002/README.md) · Benchtop Power Supply · B2
+- [example_0003](../../../../../parts/functional_block_protection_fuse_output/example/example_0003/README.md) · Benchtop Power Supply · B3
+- [example_0004](../../../../../parts/functional_block_protection_fuse_output/example/example_0004/README.md) · Benchtop Power Supply · B4
+<!-- block-examples:end -->

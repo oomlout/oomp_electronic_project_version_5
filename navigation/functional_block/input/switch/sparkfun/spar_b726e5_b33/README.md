@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Input switch
 
+[Parent function](../../../../../../parts/functional_block_input_switch/README.md) · [All examples](../../../../../../parts/functional_block_input_switch/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Switch
+[example_0658 · Spark Fun VKey Voltage Keypad](../../../../../../parts/functional_block_input_switch/example/example_0658/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_input_switch_sparkfun_spar_b726e5_b33](../../../../../../parts/functional_block_input_switch_sparkfun_spar_b726e5_b33/README.md)
-
-[![Example from b726e5](../../../../../../parts/oomp_project_github_sparkfun_vkey_voltage_keypad_spark_fun_vkey_voltage_keypad_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_vkey_voltage_keypad_spark_fun_vkey_voltage_keypad_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun VKey Voltage Keypad · b726e5](../../../../../../parts/oomp_project_github_sparkfun_vkey_voltage_keypad_spark_fun_vkey_voltage_keypad_current/README.md) | [B33](../../../../../../parts/oomp_project_github_sparkfun_vkey_voltage_keypad_spark_fun_vkey_voltage_keypad_current/oomp_normalized/presentation/functional_blocks.html#B33) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_input_switch_sparkfun_spar_b726e5_b33`
+<!-- block-examples:end -->

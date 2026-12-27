@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Bmp580
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [environmental](../README.md) / [bmp580](README.md)
 
-[functional_block_sensor_environmental_bmp580](../../../../../parts/functional_block_sensor_environmental_bmp580/README.md)
+[Part record](../../../../../parts/functional_block_sensor_environmental_bmp580/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 712b5c](../../../../../parts/oomp_project_github_adafruit_adafruit_bmp5xx_temperature_and_pressure_sensor_pcb_adafruit_bmp580_temperature_and_pressure_sensor_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_bmp5xx_temperature_and_pressure_sensor_pcb_adafruit_bmp580_temperature_and_pressure_sensor_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_sensor_environmental_bmp580/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit BMP580 Temperature and Pressure Sensor · 712b5c](../../../../../parts/oomp_project_github_adafruit_adafruit_bmp5xx_temperature_and_pressure_sensor_pcb_adafruit_bmp580_temperature_and_pressure_sensor_current/README.md) | [B6](../../../../../parts/oomp_project_github_adafruit_adafruit_bmp5xx_temperature_and_pressure_sensor_pcb_adafruit_bmp580_temperature_and_pressure_sensor_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_environmental_bmp580/example/example_0001/README.md) · Adafruit BMP580 Temperature and Pressure Sensor · B6
+<!-- block-examples:end -->

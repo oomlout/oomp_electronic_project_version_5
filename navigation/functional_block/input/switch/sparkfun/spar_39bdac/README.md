@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Input switch
 
+[Parent function](../../../../../../parts/functional_block_input_switch/README.md) · [All examples](../../../../../../parts/functional_block_input_switch/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Switch
+[example_0505 · Simon Tilts](../../../../../../parts/functional_block_input_switch/example/example_0505/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_input_switch_sparkfun_spar_39bdac](../../../../../../parts/functional_block_input_switch_sparkfun_spar_39bdac/README.md)
-
-[![Example from 39bdac](../../../../../../parts/oomp_project_github_sparkfun_simon_tilts_simon_tilts_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_simon_tilts_simon_tilts_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Simon Tilts · 39bdac](../../../../../../parts/oomp_project_github_sparkfun_simon_tilts_simon_tilts_current/README.md) | [B22](../../../../../../parts/oomp_project_github_sparkfun_simon_tilts_simon_tilts_current/oomp_normalized/presentation/functional_blocks.html#B22) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_input_switch_sparkfun_spar_39bdac`
+<!-- block-examples:end -->

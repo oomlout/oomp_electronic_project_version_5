@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Memory eeprom
 
+[Parent function](../../../../../../parts/functional_block_memory_eeprom/README.md) · [All examples](../../../../../../parts/functional_block_memory_eeprom/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Eeprom
+[example_0007 · Spark Fun Micro Mod Function SARA R5](../../../../../../parts/functional_block_memory_eeprom/example/example_0007/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_memory_eeprom_sparkfun_spar_336550](../../../../../../parts/functional_block_memory_eeprom_sparkfun_spar_336550/README.md)
-
-[![Example from 336550](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_micro_mod_lte_gnss_function_board_u_blox_sara_r5_spark_fun_micro_mod_function_sara_r5_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_micro_mod_lte_gnss_function_board_u_blox_sara_r5_spark_fun_micro_mod_function_sara_r5_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Micro Mod Function SARA R5 · 336550](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_micro_mod_lte_gnss_function_board_u_blox_sara_r5_spark_fun_micro_mod_function_sara_r5_current/README.md) | [B57](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_micro_mod_lte_gnss_function_board_u_blox_sara_r5_spark_fun_micro_mod_function_sara_r5_current/oomp_normalized/presentation/functional_blocks.html#B57) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_memory_eeprom_sparkfun_spar_336550`
+<!-- block-examples:end -->

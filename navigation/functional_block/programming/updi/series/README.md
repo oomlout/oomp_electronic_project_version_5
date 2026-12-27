@@ -1,24 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Series
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [programming](../../README.md) / [updi](../README.md) / [series](README.md)
 
-[functional_block_programming_updi_series](../../../../../parts/functional_block_programming_updi_series/README.md)
+[Part record](../../../../../parts/functional_block_programming_updi_series/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 4261b2](../../../../../parts/oomp_project_github_adafruit_adafruit_updi_friend_pcb_adafruit_updi_friend_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_updi_friend_pcb_adafruit_updi_friend_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_programming_updi_series/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit UPDI Friend · 4261b2](../../../../../parts/oomp_project_github_adafruit_adafruit_updi_friend_pcb_adafruit_updi_friend_current/README.md) | [B12](../../../../../parts/oomp_project_github_adafruit_adafruit_updi_friend_pcb_adafruit_updi_friend_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-| [Adafruit High Voltage UPDI Friend · b4da2b](../../../../../parts/oomp_project_github_adafruit_adafruit_high_voltage_updi_friend_pcb_adafruit_high_voltage_updi_friend_current/README.md) | [B15](../../../../../parts/oomp_project_github_adafruit_adafruit_high_voltage_updi_friend_pcb_adafruit_high_voltage_updi_friend_current/oomp_normalized/presentation/functional_blocks.html#B15) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_programming_updi_series/example/example_0001/README.md) · Adafruit UPDI Friend · B12
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator addressable led
 
+[Parent function](../../../../../../parts/functional_block_indicator_addressable_led/README.md) · [All examples](../../../../../../parts/functional_block_indicator_addressable_led/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Pixel chain
+[example_0001 · Adafruit Neo Pixel 8 Stick](../../../../../../parts/functional_block_indicator_addressable_led/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_addressable_led_adafruit_adaf_01bcb6](../../../../../../parts/functional_block_indicator_addressable_led_adafruit_adaf_01bcb6/README.md)
-
-[![Example from 01bcb6](../../../../../../parts/oomp_project_github_adafruit_neo_pixel_sticks_adafruit_neo_pixel_8_stick_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_neo_pixel_sticks_adafruit_neo_pixel_8_stick_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Neo Pixel 8 Stick · 01bcb6](../../../../../../parts/oomp_project_github_adafruit_neo_pixel_sticks_adafruit_neo_pixel_8_stick_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_neo_pixel_sticks_adafruit_neo_pixel_8_stick_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_addressable_led_adafruit_adaf_01bcb6`
+<!-- block-examples:end -->

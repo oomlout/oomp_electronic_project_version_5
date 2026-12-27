@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Logic buffer
 
+[Parent function](../../../../../../parts/functional_block_logic_buffer/README.md) · [All examples](../../../../../../parts/functional_block_logic_buffer/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Buffer
+[example_0004 · Adafruit Crickit Feather Wing](../../../../../../parts/functional_block_logic_buffer/example/example_0004/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_logic_buffer_adafruit_adaf_398290](../../../../../../parts/functional_block_logic_buffer_adafruit_adaf_398290/README.md)
-
-[![Example from 398290](../../../../../../parts/oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Crickit Feather Wing · 398290](../../../../../../parts/oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_feather_wing_current/README.md) | [B54](../../../../../../parts/oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B54) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_logic_buffer_adafruit_adaf_398290`
+<!-- block-examples:end -->

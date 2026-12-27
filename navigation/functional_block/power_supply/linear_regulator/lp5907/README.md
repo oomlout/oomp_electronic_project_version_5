@@ -1,27 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Lp5907
 
-**5 boards** · 5 examples · No ideal selected
+[functional_block](../../../README.md) / [power_supply](../../README.md) / [linear_regulator](../README.md) / [lp5907](README.md)
 
-[functional_block_power_supply_linear_regulator_lp5907](../../../../../parts/functional_block_power_supply_linear_regulator_lp5907/README.md)
+[Part record](../../../../../parts/functional_block_power_supply_linear_regulator_lp5907/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from dbf220](../../../../../parts/oomp_project_github_adafruit_adafruit_vl53_l1_x_pcb_adafruit_vl53_l1_x_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_vl53_l1_x_pcb_adafruit_vl53_l1_x_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 5](../../../../../parts/functional_block_power_supply_linear_regulator_lp5907/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit VL53 L1 X · dbf220](../../../../../parts/oomp_project_github_adafruit_adafruit_vl53_l1_x_pcb_adafruit_vl53_l1_x_current/README.md) | [B5](../../../../../parts/oomp_project_github_adafruit_adafruit_vl53_l1_x_pcb_adafruit_vl53_l1_x_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | partial |
-| [Adafruit VL53 L4 CD · 23ceca](../../../../../parts/oomp_project_github_adafruit_adafruit_vl53_l4_cd_pcb_adafruit_vl53_l4_cd_current/README.md) | [B5](../../../../../parts/oomp_project_github_adafruit_adafruit_vl53_l4_cd_pcb_adafruit_vl53_l4_cd_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | partial |
-| [Adafruit VL53 L4 CX · 98841a](../../../../../parts/oomp_project_github_adafruit_adafruit_vl53_l4_cx_pcb_adafruit_vl53_l4_cx_current/README.md) | [B5](../../../../../parts/oomp_project_github_adafruit_adafruit_vl53_l4_cx_pcb_adafruit_vl53_l4_cx_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | partial |
-| [Adafruit VL530 X STEMMA QT · 188ece](../../../../../parts/oomp_project_github_adafruit_adafruit_vl53_l0_x_to_f_distance_sensor_pcb_adafruit_vl530_x_stemma_qt_current/README.md) | [B5](../../../../../parts/oomp_project_github_adafruit_adafruit_vl53_l0_x_to_f_distance_sensor_pcb_adafruit_vl530_x_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | partial |
-| [Adafruit VL6180 Time of Flight Sensor · f81140](../../../../../parts/oomp_project_github_adafruit_adafruit_vl6180_x_to_f_distance_sensor_pcb_adafruit_vl6180_time_of_flight_sensor_current/README.md) | [B5](../../../../../parts/oomp_project_github_adafruit_adafruit_vl6180_x_to_f_distance_sensor_pcb_adafruit_vl6180_time_of_flight_sensor_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_power_supply_linear_regulator_lp5907/example/example_0001/README.md) · Adafruit VL530 X STEMMA QT · B5
+- [example_0002](../../../../../parts/functional_block_power_supply_linear_regulator_lp5907/example/example_0002/README.md) · Adafruit VL53 L4 CD · B5
+- [example_0003](../../../../../parts/functional_block_power_supply_linear_regulator_lp5907/example/example_0003/README.md) · Adafruit VL53 L4 CX · B5
+- [example_0004](../../../../../parts/functional_block_power_supply_linear_regulator_lp5907/example/example_0004/README.md) · Adafruit VL53 L1 X · B5
+- [example_0005](../../../../../parts/functional_block_power_supply_linear_regulator_lp5907/example/example_0005/README.md) · Adafruit VL6180 Time of Flight Sensor · B5
+<!-- block-examples:end -->

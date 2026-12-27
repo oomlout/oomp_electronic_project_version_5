@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor environmental bme280
 
+[Parent function](../../../../../../../parts/functional_block_sensor_environmental_bme280/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_environmental_bme280/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# BME280
+[example_0013 · Micro Mod Weather Carrier](../../../../../../../parts/functional_block_sensor_environmental_bme280/example/example_0013/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_environmental_bme280_sparkfun_spar_58bfda](../../../../../../../parts/functional_block_sensor_environmental_bme280_sparkfun_spar_58bfda/README.md)
-
-[![Example from 58bfda](../../../../../../../parts/oomp_project_github_sparkfun_micro_mod_weather_carrier_board_micro_mod_weather_carrier_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_micro_mod_weather_carrier_board_micro_mod_weather_carrier_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Micro Mod Weather Carrier · 58bfda](../../../../../../../parts/oomp_project_github_sparkfun_micro_mod_weather_carrier_board_micro_mod_weather_carrier_current/README.md) | [B8](../../../../../../../parts/oomp_project_github_sparkfun_micro_mod_weather_carrier_board_micro_mod_weather_carrier_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_environmental_bme280_sparkfun_spar_58bfda`
+<!-- block-examples:end -->

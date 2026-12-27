@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Programming reset bias
 
+[Parent function](../../../../../../parts/functional_block_programming_reset_bias/README.md) · [All examples](../../../../../../parts/functional_block_programming_reset_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Reset bias
+[example_0135 · Spectacle Button Board](../../../../../../parts/functional_block_programming_reset_bias/example/example_0135/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_programming_reset_bias_sparkfun_spar_8e354e](../../../../../../parts/functional_block_programming_reset_bias_sparkfun_spar_8e354e/README.md)
-
-[![Example from 8e354e](../../../../../../parts/oomp_project_github_sparkfun_spectacle_button_input_board_spectacle_button_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spectacle_button_input_board_spectacle_button_board_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spectacle Button Board · 8e354e](../../../../../../parts/oomp_project_github_sparkfun_spectacle_button_input_board_spectacle_button_board_current/README.md) | [B32](../../../../../../parts/oomp_project_github_sparkfun_spectacle_button_input_board_spectacle_button_board_current/oomp_normalized/presentation/functional_blocks.html#B32) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_programming_reset_bias_sparkfun_spar_8e354e`
+<!-- block-examples:end -->

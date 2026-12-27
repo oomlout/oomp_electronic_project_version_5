@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Level translation mosfet bus channel
 
+[Parent function](../../../../../../../parts/functional_block_level_translation_mosfet_bus_channel/README.md) · [All examples](../../../../../../../parts/functional_block_level_translation_mosfet_bus_channel/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bus translation
+[example_0059 · Adafuit 9 DOF](../../../../../../../parts/functional_block_level_translation_mosfet_bus_channel/example/example_0059/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_level_translation_mosfet_bus_channel_adafruit_adaf_dc82e3](../../../../../../../parts/functional_block_level_translation_mosfet_bus_channel_adafruit_adaf_dc82e3/README.md)
-
-[![Example from dc82e3](../../../../../../../parts/oomp_project_github_adafruit_adafruit_9_dof_and_10_dof_pcbs_adafuit_9_dof_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_9_dof_and_10_dof_pcbs_adafuit_9_dof_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafuit 9 DOF · dc82e3](../../../../../../../parts/oomp_project_github_adafruit_adafruit_9_dof_and_10_dof_pcbs_adafuit_9_dof_current/README.md) | [B1](../../../../../../../parts/oomp_project_github_adafruit_adafruit_9_dof_and_10_dof_pcbs_adafuit_9_dof_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_level_translation_mosfet_bus_channel_adafruit_adaf_dc82e3`
+<!-- block-examples:end -->

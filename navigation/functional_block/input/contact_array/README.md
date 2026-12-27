@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Contact array
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../README.md) / [input](../README.md) / [contact_array](README.md)
 
-[functional_block_input_contact_array](../../../../parts/functional_block_input_contact_array/README.md)
+[Part record](../../../../parts/functional_block_input_contact_array/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 6b1106](../../../../parts/oomp_project_github_sparkfun_interactive_badges_interactive_spark_fun_badge_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_interactive_badges_interactive_spark_fun_badge_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/functional_block_input_contact_array/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Interactive Spark Fun Badge · 6b1106](../../../../parts/oomp_project_github_sparkfun_interactive_badges_interactive_spark_fun_badge_current/README.md) | [B14](../../../../parts/oomp_project_github_sparkfun_interactive_badges_interactive_spark_fun_badge_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_input_contact_array/example/example_0001/README.md) · Interactive Spark Fun Badge · B14
+<!-- block-examples:end -->

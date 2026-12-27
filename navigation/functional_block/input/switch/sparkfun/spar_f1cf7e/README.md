@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Input switch
 
+[Parent function](../../../../../../parts/functional_block_input_switch/README.md) · [All examples](../../../../../../parts/functional_block_input_switch/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Switch
+[example_0714 · Tapestry](../../../../../../parts/functional_block_input_switch/example/example_0714/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_input_switch_sparkfun_spar_f1cf7e](../../../../../../parts/functional_block_input_switch_sparkfun_spar_f1cf7e/README.md)
-
-[![Example from f1cf7e](../../../../../../parts/oomp_project_github_sparkfun_tsunami_tapestry_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_tsunami_tapestry_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Tapestry · f1cf7e](../../../../../../parts/oomp_project_github_sparkfun_tsunami_tapestry_current/README.md) | [B52](../../../../../../parts/oomp_project_github_sparkfun_tsunami_tapestry_current/oomp_normalized/presentation/functional_blocks.html#B52) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_input_switch_sparkfun_spar_f1cf7e`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Programming reset bias
 
+[Parent function](../../../../../../parts/functional_block_programming_reset_bias/README.md) · [All examples](../../../../../../parts/functional_block_programming_reset_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Reset bias
+[example_0053 · Adafruit CAP1188](../../../../../../parts/functional_block_programming_reset_bias/example/example_0053/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_programming_reset_bias_adafruit_adaf_ac2a45](../../../../../../parts/functional_block_programming_reset_bias_adafruit_adaf_ac2a45/README.md)
-
-[![Example from ac2a45](../../../../../../parts/oomp_project_github_adafruit_adafruit_cap1188_pcb_adafruit_cap1188_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_cap1188_pcb_adafruit_cap1188_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit CAP1188 · ac2a45](../../../../../../parts/oomp_project_github_adafruit_adafruit_cap1188_pcb_adafruit_cap1188_current/README.md) | [B19](../../../../../../parts/oomp_project_github_adafruit_adafruit_cap1188_pcb_adafruit_cap1188_current/oomp_normalized/presentation/functional_blocks.html#B19) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_programming_reset_bias_adafruit_adaf_ac2a45`
+<!-- block-examples:end -->

@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Solenoid
 
-**1 boards** · 8 examples · No ideal selected
+[functional_block](../../README.md) / [drive](../README.md) / [solenoid](README.md)
 
-[functional_block_drive_solenoid](../../../../parts/functional_block_drive_solenoid/README.md)
+[Part record](../../../../parts/functional_block_drive_solenoid/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 8e789c](../../../../parts/oomp_project_github_adafruit_adafruit_i2_c_to_8_channel_solenoid_driver_pcb_adafruit_i2_c_to_8_channel_solenoid_driver_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_i2_c_to_8_channel_solenoid_driver_pcb_adafruit_i2_c_to_8_channel_solenoid_driver_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 8](../../../../parts/functional_block_drive_solenoid/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit I2 C to 8 Channel Solenoid Driver · 8e789c](../../../../parts/oomp_project_github_adafruit_adafruit_i2_c_to_8_channel_solenoid_driver_pcb_adafruit_i2_c_to_8_channel_solenoid_driver_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_i2_c_to_8_channel_solenoid_driver_pcb_adafruit_i2_c_to_8_channel_solenoid_driver_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_drive_solenoid/example/example_0001/README.md) · Adafruit I2 C to 8 Channel Solenoid Driver · B1
+- [example_0002](../../../../parts/functional_block_drive_solenoid/example/example_0002/README.md) · Adafruit I2 C to 8 Channel Solenoid Driver · B2
+- [example_0003](../../../../parts/functional_block_drive_solenoid/example/example_0003/README.md) · Adafruit I2 C to 8 Channel Solenoid Driver · B3
+- [example_0004](../../../../parts/functional_block_drive_solenoid/example/example_0004/README.md) · Adafruit I2 C to 8 Channel Solenoid Driver · B4
+- [example_0005](../../../../parts/functional_block_drive_solenoid/example/example_0005/README.md) · Adafruit I2 C to 8 Channel Solenoid Driver · B5
+- [example_0006](../../../../parts/functional_block_drive_solenoid/example/example_0006/README.md) · Adafruit I2 C to 8 Channel Solenoid Driver · B6
+<!-- block-examples:end -->

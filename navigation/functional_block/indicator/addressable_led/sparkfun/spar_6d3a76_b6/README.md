@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator addressable led
 
+[Parent function](../../../../../../parts/functional_block_indicator_addressable_led/README.md) · [All examples](../../../../../../parts/functional_block_indicator_addressable_led/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# APA102 U6
+[example_0116 · Lumenati 8 pack](../../../../../../parts/functional_block_indicator_addressable_led/example/example_0116/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_addressable_led_sparkfun_spar_6d3a76_b6](../../../../../../parts/functional_block_indicator_addressable_led_sparkfun_spar_6d3a76_b6/README.md)
-
-[![Example from 6d3a76](../../../../../../parts/oomp_project_github_sparkfun_lumenati_8_pack_lumenati_8_pack_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_lumenati_8_pack_lumenati_8_pack_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Lumenati 8 pack · 6d3a76](../../../../../../parts/oomp_project_github_sparkfun_lumenati_8_pack_lumenati_8_pack_current/README.md) | [B6](../../../../../../parts/oomp_project_github_sparkfun_lumenati_8_pack_lumenati_8_pack_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_addressable_led_sparkfun_spar_6d3a76_b6`
+<!-- block-examples:end -->

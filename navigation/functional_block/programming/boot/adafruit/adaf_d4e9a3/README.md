@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Programming boot
 
+[Parent function](../../../../../../parts/functional_block_programming_boot/README.md) · [All examples](../../../../../../parts/functional_block_programming_boot/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# DFU switch
+[example_0017 · Adafruit Flora BLE Friend](../../../../../../parts/functional_block_programming_boot/example/example_0017/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_programming_boot_adafruit_adaf_d4e9a3](../../../../../../parts/functional_block_programming_boot_adafruit_adaf_d4e9a3/README.md)
-
-[![Example from d4e9a3](../../../../../../parts/oomp_project_github_adafruit_adafruit_flora_bluefruit_le_pcb_adafruit_flora_ble_friend_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_flora_bluefruit_le_pcb_adafruit_flora_ble_friend_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Flora BLE Friend · d4e9a3](../../../../../../parts/oomp_project_github_adafruit_adafruit_flora_bluefruit_le_pcb_adafruit_flora_ble_friend_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_adafruit_flora_bluefruit_le_pcb_adafruit_flora_ble_friend_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_programming_boot_adafruit_adaf_d4e9a3`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator status power
 
+[Parent function](../../../../../../../parts/functional_block_indicator_status_power/README.md) · [All examples](../../../../../../../parts/functional_block_indicator_status_power/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Indicator
+[example_0099 · TMP235](../../../../../../../parts/functional_block_indicator_status_power/example/example_0099/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_status_power_adafruit_adaf_b0906a](../../../../../../../parts/functional_block_indicator_status_power_adafruit_adaf_b0906a/README.md)
-
-[![Example from b0906a](../../../../../../../parts/oomp_project_github_adafruit_adafruit_tmp235_pcb_tmp235_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_tmp235_pcb_tmp235_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [TMP235 · b0906a](../../../../../../../parts/oomp_project_github_adafruit_adafruit_tmp235_pcb_tmp235_current/README.md) | [B2](../../../../../../../parts/oomp_project_github_adafruit_adafruit_tmp235_pcb_tmp235_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_status_power_adafruit_adaf_b0906a`
+<!-- block-examples:end -->

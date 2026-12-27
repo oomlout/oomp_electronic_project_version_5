@@ -1,25 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Mosfet
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../../../README.md) / [drive](../../README.md) / [illumination](../README.md) / [mosfet](README.md)
 
-[functional_block_drive_illumination_mosfet](../../../../../parts/functional_block_drive_illumination_mosfet/README.md)
+[Part record](../../../../../parts/functional_block_drive_illumination_mosfet/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 90f004](../../../../../parts/oomp_project_github_adafruit_adafruit_flora_tcs34725_color_sensor_pcb_adafruit_flora_tcs34725_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_flora_tcs34725_color_sensor_pcb_adafruit_flora_tcs34725_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_drive_illumination_mosfet/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Flora TCS34725 · 90f004](../../../../../parts/oomp_project_github_adafruit_adafruit_flora_tcs34725_color_sensor_pcb_adafruit_flora_tcs34725_current/README.md) | [B4](../../../../../parts/oomp_project_github_adafruit_adafruit_flora_tcs34725_color_sensor_pcb_adafruit_flora_tcs34725_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Adafruit Flora TCS34725 · a43686](../../../../../parts/oomp_project_github_adafruit_adafruit_tcs34725_color_sensor_breakout_pcb_adafruit_flora_tcs34725_current/README.md) | [B4](../../../../../parts/oomp_project_github_adafruit_adafruit_tcs34725_color_sensor_breakout_pcb_adafruit_flora_tcs34725_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Adafruit TCS34725 · 7970c5](../../../../../parts/oomp_project_github_adafruit_adafruit_tcs34725_color_sensor_breakout_pcb_adafruit_tcs34725_current/README.md) | [B7](../../../../../parts/oomp_project_github_adafruit_adafruit_tcs34725_color_sensor_breakout_pcb_adafruit_tcs34725_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_drive_illumination_mosfet/example/example_0001/README.md) · Adafruit TCS34725 · B7
+- [example_0002](../../../../../parts/functional_block_drive_illumination_mosfet/example/example_0002/README.md) · Adafruit Flora TCS34725 · B4
+<!-- block-examples:end -->

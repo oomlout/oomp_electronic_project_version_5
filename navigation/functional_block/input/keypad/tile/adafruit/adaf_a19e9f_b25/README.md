@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Input keypad tile
 
+[Parent function](../../../../../../../parts/functional_block_input_keypad_tile/README.md) · [All examples](../../../../../../../parts/functional_block_input_keypad_tile/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Tile
+[example_0018 · Neo Key 5x6 Ortho Snap Apart](../../../../../../../parts/functional_block_input_keypad_tile/example/example_0018/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_input_keypad_tile_adafruit_adaf_a19e9f_b25](../../../../../../../parts/functional_block_input_keypad_tile_adafruit_adaf_a19e9f_b25/README.md)
-
-[![Example from a19e9f](../../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_key_snap_apart_pcb_neo_key_5x6_ortho_snap_apart_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_key_snap_apart_pcb_neo_key_5x6_ortho_snap_apart_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Neo Key 5x6 Ortho Snap Apart · a19e9f](../../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_key_snap_apart_pcb_neo_key_5x6_ortho_snap_apart_current/README.md) | [B25](../../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_key_snap_apart_pcb_neo_key_5x6_ortho_snap_apart_current/oomp_normalized/presentation/functional_blocks.html#B25) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_input_keypad_tile_adafruit_adaf_a19e9f_b25`
+<!-- block-examples:end -->

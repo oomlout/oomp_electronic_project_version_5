@@ -1,25 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Trusted platform module
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../README.md) / [security](../README.md) / [trusted_platform_module](README.md)
 
-[functional_block_security_trusted_platform_module](../../../../parts/functional_block_security_trusted_platform_module/README.md)
+[Part record](../../../../parts/functional_block_security_trusted_platform_module/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from af098b](../../../../parts/oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/oomp_normalized/presentation/functional_blocks.png)
+## More specific functions
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [lpc](lpc/README.md)
-- [spi](spi/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Electrolama 12-pin SPI TPM A1 · af098b](../../../../parts/oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/README.md) | [B2](../../../../parts/oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [TPM Module 14 Pin LPC · 79e3a5](../../../../parts/oomp_project_github_electrolama_tpm_modules_tpm_module_14pin_lpc_current/README.md) | [B1](../../../../parts/oomp_project_github_electrolama_tpm_modules_tpm_module_14pin_lpc_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [Lpc](lpc/README.md)
+- [Spi](spi/README.md)
+<!-- block-examples:end -->

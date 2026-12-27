@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply bypass
 
+[Parent function](../../../../../../parts/functional_block_power_supply_bypass/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_bypass/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bypass
+[example_1240 · DS1077 breakout](../../../../../../parts/functional_block_power_supply_bypass/example/example_1240/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_bypass_sparkfun_spar_9f963b](../../../../../../parts/functional_block_power_supply_bypass_sparkfun_spar_9f963b/README.md)
-
-[![Example from 9f963b](../../../../../../parts/oomp_project_github_sparkfun_ds1077_breakout_ds1077_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_ds1077_breakout_ds1077_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [DS1077 breakout · 9f963b](../../../../../../parts/oomp_project_github_sparkfun_ds1077_breakout_ds1077_breakout_current/README.md) | [B3](../../../../../../parts/oomp_project_github_sparkfun_ds1077_breakout_ds1077_breakout_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_bypass_sparkfun_spar_9f963b`
+<!-- block-examples:end -->

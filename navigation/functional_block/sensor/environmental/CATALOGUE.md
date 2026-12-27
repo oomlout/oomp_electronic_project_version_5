@@ -1,262 +1,102 @@
+<!-- block-examples:start -->
+# Environmental
 
+[functional_block](../../README.md) / [sensor](../README.md) / [environmental](README.md)
 
-<!-- catalogue-blocks:start -->
-## Catalogue examples
+[Part record](../../../../parts/functional_block_sensor_environmental/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-**153 boards** · 170 examples · No ideal selected
+## [Examples · 2](../../../../parts/functional_block_sensor_environmental/example/README.md)
 
-[functional_block_sensor_environmental](../../../../parts/functional_block_sensor_environmental/README.md)
+- [example_0001](../../../../parts/functional_block_sensor_environmental/example/example_0001/README.md) · Adafruit Fun House · B10
+- [example_0002](../../../../parts/functional_block_sensor_environmental/example/example_0002/README.md) · Spark Fun Artemis Global Tracker · B13
 
-[![Example from abac98](../../../../parts/oomp_project_github_adafruit_adafruit_bmp280_breakout_pcb_adafruit_bmp280_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_bmp280_breakout_pcb_adafruit_bmp280_current/oomp_normalized/presentation/functional_blocks.png)
+## More specific functions
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-- [adt7410](adt7410/README.md)
-- [aht20](aht20/README.md)
-- [as3935](as3935/README.md)
-- [as6212](as6212/README.md)
-- [bme280](bme280/README.md)
-- [bme680](bme680/README.md)
-- [bme688](bme688/README.md)
-- [bmp085](bmp085/README.md)
-- [bmp180](bmp180/README.md)
-- [bmp183](bmp183/README.md)
-- [bmp280](bmp280/README.md)
-- [bmp388](bmp388/README.md)
-- [bmp580](bmp580/README.md)
-- [bmp581](bmp581/README.md)
-- [bmp585](bmp585/README.md)
-- [bmv080](bmv080/README.md)
-- [ccs811](ccs811/README.md)
-- [ens160](ens160/README.md)
-- [ens161](ens161/README.md)
-- [fs3000](fs3000/README.md)
-- [gm102b](gm102b/README.md)
-- [gm202b](gm202b/README.md)
-- [gm302b](gm302b/README.md)
-- [gm402b](gm402b/README.md)
-- [gm502b](gm502b/README.md)
-- [gm512b](gm512b/README.md)
-- [gm602](gm602/README.md)
-- [gm702b](gm702b/README.md)
-- [gm802b](gm802b/README.md)
-- [hdc1008](hdc1008/README.md)
-- [hdc302](hdc302/README.md)
-- [hih4030](hih4030/README.md)
-- [hih613x](hih613x/README.md)
-- [hts221](hts221/README.md)
-- [htu21](htu21/README.md)
-- [htu21d](htu21d/README.md)
-- [htu31](htu31/README.md)
-- [lps22](lps22/README.md)
-- [lps25](lps25/README.md)
-- [lps28](lps28/README.md)
-- [lps28dfw](lps28dfw/README.md)
-- [lps33w](lps33w/README.md)
-- [lps35hw](lps35hw/README.md)
-- [mcp9600](mcp9600/README.md)
-- [mcp9601](mcp9601/README.md)
-- [mcp9700](mcp9700/README.md)
-- [mcp9808](mcp9808/README.md)
-- [mpl115a1](mpl115a1/README.md)
-- [mpl115a2](mpl115a2/README.md)
-- [mpl3115a2](mpl3115a2/README.md)
-- [mprseriesi2cpressure](mprseriesi2cpressure/README.md)
-- [mprseriespressurei2c](mprseriespressurei2c/README.md)
-- [ms580314](ms580314/README.md)
-- [ms8607](ms8607/README.md)
-- [pasco2](pasco2/README.md)
-- [pct2075](pct2075/README.md)
-- [scd30](scd30/README.md)
-- [scd41](scd41/README.md)
-- [scd43](scd43/README.md)
-- [scd4x](scd4x/README.md)
-- [sfa40](sfa40/README.md)
-- [sgp30](sgp30/README.md)
-- [sgp40](sgp40/README.md)
-- [sgp41](sgp41/README.md)
-- [sht1](sht1/README.md)
-- [sht3](sht3/README.md)
-- [sht30](sht30/README.md)
-- [sht31](sht31/README.md)
-- [sht4](sht4/README.md)
-- [sht40](sht40/README.md)
-- [sht41](sht41/README.md)
-- [shtc3](shtc3/README.md)
-- [si7021](si7021/README.md)
-- [soil_moisture](soil_moisture/README.md)
-- [spa06003](spa06003/README.md)
-- [sparkfun](sparkfun/README.md)
-- [stc31](stc31/README.md)
-- [stcc4](stcc4/README.md)
-- [stts22h](stts22h/README.md)
-- [tmp006](tmp006/README.md)
-- [tmp102](tmp102/README.md)
-- [tmp1021](tmp1021/README.md)
-- [tmp117](tmp117/README.md)
-- [tmp119](tmp119/README.md)
-- [tmp235](tmp235/README.md)
-- [tmp36](tmp36/README.md)
-- [zmod4450](zmod4450/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit BMP280 · abac98](../../../../parts/oomp_project_github_adafruit_adafruit_bmp280_breakout_pcb_adafruit_bmp280_current/README.md) | [B3](../../../../parts/oomp_project_github_adafruit_adafruit_bmp280_breakout_pcb_adafruit_bmp280_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit BMP280 STEMMA QT · 18cbbd](../../../../parts/oomp_project_github_adafruit_adafruit_bmp280_breakout_pcb_adafruit_bmp280_stemma_qt_current/README.md) | [B3](../../../../parts/oomp_project_github_adafruit_adafruit_bmp280_breakout_pcb_adafruit_bmp280_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [SparkFun Qwiic CCS811 and BME280 · a733a2](../../../../parts/oomp_project_github_sparkfun_qwiic_bme280_ccs811_combo_css811_bme280_breakout_current/README.md) | [B2](../../../../parts/oomp_project_github_sparkfun_qwiic_bme280_ccs811_combo_css811_bme280_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [SparkFun Si7021 Breakout · e59407](../../../../parts/oomp_project_github_sparkfun_si7021_breakout_spark_fun_si7021_breakout_current/README.md) | [B2](../../../../parts/oomp_project_github_sparkfun_si7021_breakout_spark_fun_si7021_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Adafruit Si7021 Original · 8d7372](../../../../parts/oomp_project_github_adafruit_adafruit_si7021_pcb_adafruit_si7021_original_current/README.md) | [B4](../../../../parts/oomp_project_github_adafruit_adafruit_si7021_pcb_adafruit_si7021_original_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Adafruit ADT7410 I2 C Temperature Sensor · 2bc9cd](../../../../parts/oomp_project_github_adafruit_adafruit_adt7410_pcb_adafruit_adt7410_i2_c_temperature_sensor_current/README.md) | [B2](../../../../parts/oomp_project_github_adafruit_adafruit_adt7410_pcb_adafruit_adt7410_i2_c_temperature_sensor_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Adafruit BME280 · 9a9482](../../../../parts/oomp_project_github_adafruit_adafruit_bme280_breakout_pcb_adafruit_bme280_current/README.md) | [B3](../../../../parts/oomp_project_github_adafruit_adafruit_bme280_breakout_pcb_adafruit_bme280_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit BME680 Original · 11c933](../../../../parts/oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_original_current/README.md) | [B4](../../../../parts/oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_original_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | partial |
-| [Adafruit BMP085 · 4db339](../../../../parts/oomp_project_github_adafruit_adafruit_bmp085_pcb_adafruit_bmp085_current/README.md) | [B4](../../../../parts/oomp_project_github_adafruit_adafruit_bmp085_pcb_adafruit_bmp085_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Adafruit BMP180 · c88f3e](../../../../parts/oomp_project_github_adafruit_adafruit_bmp180_pcb_adafruit_bmp180_current/README.md) | [B4](../../../../parts/oomp_project_github_adafruit_adafruit_bmp180_pcb_adafruit_bmp180_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Adafruit MCP9600 · b300ea](../../../../parts/oomp_project_github_adafruit_adafruit_mcp9600_pcb_adafruit_mcp9600_current/README.md) | [B2](../../../../parts/oomp_project_github_adafruit_adafruit_mcp9600_pcb_adafruit_mcp9600_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Adafruit MPR pressure sensor · 267362](../../../../parts/oomp_project_github_adafruit_adafruit_mprls_pressure_sensor_breakout_pcb_adafruit_mpr_pressure_sensor_current/README.md) | [B4](../../../../parts/oomp_project_github_adafruit_adafruit_mprls_pressure_sensor_breakout_pcb_adafruit_mpr_pressure_sensor_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Adafruit SHT31 Breakout · 5ccc33](../../../../parts/oomp_project_github_adafruit_adafruit_sht31_sensor_breakout_pcb_adafruit_sht31_breakout_current/README.md) | [B2](../../../../parts/oomp_project_github_adafruit_adafruit_sht31_sensor_breakout_pcb_adafruit_sht31_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Adafruit SHT31 D STEMMA QT Breakout · bcd36b](../../../../parts/oomp_project_github_adafruit_adafruit_sht31_sensor_breakout_pcb_adafruit_sht31_d_stemma_qt_breakout_current/README.md) | [B4](../../../../parts/oomp_project_github_adafruit_adafruit_sht31_sensor_breakout_pcb_adafruit_sht31_d_stemma_qt_breakout_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Adafruit SHT40 · 939e98](../../../../parts/oomp_project_github_adafruit_adafruit_sht40_pcb_adafruit_sht40_current/README.md) | [B6](../../../../parts/oomp_project_github_adafruit_adafruit_sht40_pcb_adafruit_sht40_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Adafruit SHT41 · 1fc662](../../../../parts/oomp_project_github_adafruit_adafruit_sht40_pcb_adafruit_sht41_current/README.md) | [B6](../../../../parts/oomp_project_github_adafruit_adafruit_sht40_pcb_adafruit_sht41_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Adafruit SHTC3 · dc1e87](../../../../parts/oomp_project_github_adafruit_adafruit_shtc3_pcb_adafruit_shtc3_current/README.md) | [B6](../../../../parts/oomp_project_github_adafruit_adafruit_shtc3_pcb_adafruit_shtc3_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Adafruit TMP117 · b4a2c7](../../../../parts/oomp_project_github_adafruit_adafruit_tmp117_pcb_adafruit_tmp117_current/README.md) | [B4](../../../../parts/oomp_project_github_adafruit_adafruit_tmp117_pcb_adafruit_tmp117_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Adafruit TMP119 Temperature Sensor · fde482](../../../../parts/oomp_project_github_adafruit_adafruit_tmp119_temperature_sensor_pcb_adafruit_tmp119_temperature_sensor_current/README.md) | [B4](../../../../parts/oomp_project_github_adafruit_adafruit_tmp119_temperature_sensor_pcb_adafruit_tmp119_temperature_sensor_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [TMP006 · 0d90bf](../../../../parts/oomp_project_github_adafruit_adafruit_tmp006_and_tmp007_pcb_tmp006_current/README.md) | [B2](../../../../parts/oomp_project_github_adafruit_adafruit_tmp006_and_tmp007_pcb_tmp006_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [BMP085 Breakout · 7e9199](../../../../parts/oomp_project_github_sparkfun_bmp085_breakout_bmp085_breakout_current/README.md) | [B2](../../../../parts/oomp_project_github_sparkfun_bmp085_breakout_bmp085_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [CSS811 CO2 TVOC Breakout · 14f250](../../../../parts/oomp_project_github_sparkfun_ccs811_air_quality_breakout_css811_co2_tvoc_breakout_current/README.md) | [B2](../../../../parts/oomp_project_github_sparkfun_ccs811_air_quality_breakout_css811_co2_tvoc_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Digital Temperature Sensor Breakout TMP102 · 69f007](../../../../parts/oomp_project_github_sparkfun_digital_temperature_sensor_breakout_tmp102_digital_temperature_sensor_breakout_tmp102_current/README.md) | [B2](../../../../parts/oomp_project_github_sparkfun_digital_temperature_sensor_breakout_tmp102_digital_temperature_sensor_breakout_tmp102_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [SGP40 Breakout · f87bba](../../../../parts/oomp_project_github_sparkfun_qwiic_air_quality_sensor_sgp40_sgp40_breakout_current/README.md) | [B4](../../../../parts/oomp_project_github_sparkfun_qwiic_air_quality_sensor_sgp40_sgp40_breakout_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Spark Fun BME280 Breakout · c26c82](../../../../parts/oomp_project_github_sparkfun_spark_fun_bme280_breakout_board_spark_fun_bme280_breakout_current/README.md) | [B2](../../../../parts/oomp_project_github_sparkfun_spark_fun_bme280_breakout_board_spark_fun_bme280_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Spark Fun BMP180 Breakout · 522cc1](../../../../parts/oomp_project_github_sparkfun_bmp180_breakout_spark_fun_bmp180_breakout_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_bmp180_breakout_spark_fun_bmp180_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Micro Pressure Sensor · 900173](../../../../parts/oomp_project_github_sparkfun_micro_pressure_sensor_spark_fun_micro_pressure_sensor_current/README.md) | [B4](../../../../parts/oomp_project_github_sparkfun_micro_pressure_sensor_spark_fun_micro_pressure_sensor_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Spark Fun Micro Temperature Sensor STTS22 H · ff180b](../../../../parts/oomp_project_github_sparkfun_spark_fun_temperature_sensor_stts22_h_spark_fun_micro_temperature_sensor_stts22_h_current/README.md) | [B4](../../../../parts/oomp_project_github_sparkfun_spark_fun_temperature_sensor_stts22_h_spark_fun_micro_temperature_sensor_stts22_h_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Spark Fun Pressure Sensor BMP581 Qwiic · f5b026](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp581_spark_fun_pressure_sensor_bmp581_qwiic_current/README.md) | [B4](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp581_spark_fun_pressure_sensor_bmp581_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Spark Fun Pressure Sensor BMP581 Qwiic Micro · 6baba4](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp581_spark_fun_pressure_sensor_bmp581_qwiic_micro_current/README.md) | [B4](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp581_spark_fun_pressure_sensor_bmp581_qwiic_micro_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Spark Fun Qwiic Barometer LPS28 DFW · 84e4f3](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_barometer_lps28_dfw_spark_fun_qwiic_barometer_lps28_dfw_current/README.md) | [B4](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_barometer_lps28_dfw_spark_fun_qwiic_barometer_lps28_dfw_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Spark Fun Qwiic CO2 Sensor SCD40 · 31610c](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_scd4_x_spark_fun_qwiic_co2_sensor_scd40_current/README.md) | [B4](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_scd4_x_spark_fun_qwiic_co2_sensor_scd40_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | partial |
-| [Spark Fun Qwiic CO2 Sensor SCD41 · a4c0ba](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_scd4_x_spark_fun_qwiic_co2_sensor_scd41_current/README.md) | [B4](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_scd4_x_spark_fun_qwiic_co2_sensor_scd41_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | partial |
-| [Spark Fun Qwiic Micro Barometer LPS28 DFW · 266e44](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_barometer_lps28_dfw_spark_fun_qwiic_micro_barometer_lps28_dfw_current/README.md) | [B4](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_barometer_lps28_dfw_spark_fun_qwiic_micro_barometer_lps28_dfw_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Spark Fun Refrigerator Gas Sensor ZMOD4450 · b68908](../../../../parts/oomp_project_github_sparkfun_spark_fun_refrigeration_gas_sensor_zmod4450_qwiic_spark_fun_refrigerator_gas_sensor_zmod4450_current/README.md) | [B4](../../../../parts/oomp_project_github_sparkfun_spark_fun_refrigeration_gas_sensor_zmod4450_qwiic_spark_fun_refrigerator_gas_sensor_zmod4450_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Spark Fun TMP102 Qwiic · ae3aed](../../../../parts/oomp_project_github_sparkfun_temperature_sensor_tmp102_qwiic_spark_fun_tmp102_qwiic_current/README.md) | [B4](../../../../parts/oomp_project_github_sparkfun_temperature_sensor_tmp102_qwiic_spark_fun_tmp102_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Sparkfun TMP117 Qwiic · 473c61](../../../../parts/oomp_project_github_sparkfun_spark_fun_high_precision_temperature_sensor_tmp117_qwiic_sparkfun_tmp117_qwiic_current/README.md) | [B4](../../../../parts/oomp_project_github_sparkfun_spark_fun_high_precision_temperature_sensor_tmp117_qwiic_sparkfun_tmp117_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [TMP006 Breakout · 2f1276](../../../../parts/oomp_project_github_sparkfun_tmp006_temp_sensor_breakout_tmp006_breakout_current/README.md) | [B2](../../../../parts/oomp_project_github_sparkfun_tmp006_temp_sensor_breakout_tmp006_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [SparkFun CO2 Sensor - STCC4/SHT40 (Qwiic) · 7a27aa](../../../../parts/oomp_project_github_sparkfun_spark_fun_co2_sensor_stcc4_sht40_qwiic_spark_fun_qwiic_co2_sensor_stcc4_current/README.md) | [B4](../../../../parts/oomp_project_github_sparkfun_spark_fun_co2_sensor_stcc4_sht40_qwiic_spark_fun_qwiic_co2_sensor_stcc4_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [SparkFun Formaldehyde Sensor - SFA40 (Qwiic) · 90e492](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_formaldehyde_sensor_sfa40_spark_fun_qwiic_formaldehyde_sensor_sfa40_current/README.md) | [B4](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_formaldehyde_sensor_sfa40_spark_fun_qwiic_formaldehyde_sensor_sfa40_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Adafruit DPS310 · 95a7a2](../../../../parts/oomp_project_github_adafruit_adafruit_dps310_pcb_adafruit_dps310_current/README.md) | [B6](../../../../parts/oomp_project_github_adafruit_adafruit_dps310_pcb_adafruit_dps310_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | partial |
-| [Adafruit BMP580 Temperature and Pressure Sensor · 712b5c](../../../../parts/oomp_project_github_adafruit_adafruit_bmp5xx_temperature_and_pressure_sensor_pcb_adafruit_bmp580_temperature_and_pressure_sensor_current/README.md) | [B6](../../../../parts/oomp_project_github_adafruit_adafruit_bmp5xx_temperature_and_pressure_sensor_pcb_adafruit_bmp580_temperature_and_pressure_sensor_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Adafruit BMP581 Temperature and Pressure Sensor · ef5e47](../../../../parts/oomp_project_github_adafruit_adafruit_bmp5xx_temperature_and_pressure_sensor_pcb_adafruit_bmp581_temperature_and_pressure_sensor_current/README.md) | [B6](../../../../parts/oomp_project_github_adafruit_adafruit_bmp5xx_temperature_and_pressure_sensor_pcb_adafruit_bmp581_temperature_and_pressure_sensor_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Adafruit BMP585 Temperature and Pressure Sensor · 527216](../../../../parts/oomp_project_github_adafruit_adafruit_bmp5xx_temperature_and_pressure_sensor_pcb_adafruit_bmp585_temperature_and_pressure_sensor_current/README.md) | [B6](../../../../parts/oomp_project_github_adafruit_adafruit_bmp5xx_temperature_and_pressure_sensor_pcb_adafruit_bmp585_temperature_and_pressure_sensor_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Adafruit BNO055 and BMP280 BFF · f03a49](../../../../parts/oomp_project_github_adafruit_adafruit_bno055_bmp280_bff_pcb_adafruit_bno055_and_bmp280_bff_current/README.md) | [B2](../../../../parts/oomp_project_github_adafruit_adafruit_bno055_bmp280_bff_pcb_adafruit_bno055_and_bmp280_bff_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Adafruit ENS161 MOX Gas Sensor · b56a90](../../../../parts/oomp_project_github_adafruit_adafruit_ens161_mox_gas_sensor_pcb_adafruit_ens161_mox_gas_sensor_current/README.md) | [B6](../../../../parts/oomp_project_github_adafruit_adafruit_ens161_mox_gas_sensor_pcb_adafruit_ens161_mox_gas_sensor_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | partial |
-| [Adafruit LPS28 Pressure Sensor · fe1d7b](../../../../parts/oomp_project_github_adafruit_adafruit_lps28_pressure_sensor_pcb_adafruit_lps28_pressure_sensor_current/README.md) | [B6](../../../../parts/oomp_project_github_adafruit_adafruit_lps28_pressure_sensor_pcb_adafruit_lps28_pressure_sensor_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Adafruit MCP9601 · 5e5245](../../../../parts/oomp_project_github_adafruit_adafruit_mcp9601_pcb_adafruit_mcp9601_current/README.md) | [B3](../../../../parts/oomp_project_github_adafruit_adafruit_mcp9601_pcb_adafruit_mcp9601_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit SCD 41 · b9d961](../../../../parts/oomp_project_github_adafruit_adafruit_scd_4x_pcb_adafruit_scd_41_current/README.md) | [B5](../../../../parts/oomp_project_github_adafruit_adafruit_scd_4x_pcb_adafruit_scd_41_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Adafruit SCD43 · 30c6a1](../../../../parts/oomp_project_github_adafruit_adafruit_scd_4x_pcb_adafruit_scd43_current/README.md) | [B5](../../../../parts/oomp_project_github_adafruit_adafruit_scd_4x_pcb_adafruit_scd43_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Adafruit SGP40 · 87b53c](../../../../parts/oomp_project_github_adafruit_adafruit_sgp40_pcb_adafruit_sgp40_current/README.md) | [B6](../../../../parts/oomp_project_github_adafruit_adafruit_sgp40_pcb_adafruit_sgp40_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | partial |
-| [Adafruit SGP41 Gas Sensor Breakout · 72b0b1](../../../../parts/oomp_project_github_adafruit_adafruit_sgp41_gas_sensor_breakout_pcb_adafruit_sgp41_gas_sensor_breakout_current/README.md) | [B6](../../../../parts/oomp_project_github_adafruit_adafruit_sgp41_gas_sensor_breakout_pcb_adafruit_sgp41_gas_sensor_breakout_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | partial |
-| [Adafruit SPA06 003 Temperature + Pressure Sensor · fa909c](../../../../parts/oomp_project_github_adafruit_adafruit_spa06_003_temperature_and_pressure_sensor_pcb_adafruit_spa06_003_temperature_pressure_sensor_current/README.md) | [B6](../../../../parts/oomp_project_github_adafruit_adafruit_spa06_003_temperature_and_pressure_sensor_pcb_adafruit_spa06_003_temperature_pressure_sensor_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | partial |
-| [Adafuit 10 DOF · cc8a6e](../../../../parts/oomp_project_github_adafruit_adafruit_9_dof_and_10_dof_pcbs_adafuit_10_dof_current/README.md) | [B4](../../../../parts/oomp_project_github_adafruit_adafruit_9_dof_and_10_dof_pcbs_adafuit_10_dof_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | partial |
-| [SGP30 · aa717a](../../../../parts/oomp_project_github_adafruit_adafruit_sgp30_pcb_sgp30_current/README.md) | [B6](../../../../parts/oomp_project_github_adafruit_adafruit_sgp30_pcb_sgp30_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Gator Environment · b0e3c4](../../../../parts/oomp_project_github_sparkfun_gator_environment_gator_environment_current/README.md) | [B3](../../../../parts/oomp_project_github_sparkfun_gator_environment_gator_environment_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Micro Mod Environmental · 92a57e](../../../../parts/oomp_project_github_sparkfun_micro_mod_environmental_sensor_function_board_micro_mod_environmental_current/README.md) | [B4](../../../../parts/oomp_project_github_sparkfun_micro_mod_environmental_sensor_function_board_micro_mod_environmental_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [SGP30 Breakout · 8be24d](../../../../parts/oomp_project_github_sparkfun_spark_fun_air_quality_sensor_sgp30_sgp30_breakout_current/README.md) | [B7](../../../../parts/oomp_project_github_sparkfun_spark_fun_air_quality_sensor_sgp30_sgp30_breakout_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [Spark Fun AS3935 Lightning Detector · b4b9cb](../../../../parts/oomp_project_github_sparkfun_spark_fun_as3935_lightning_detector_spark_fun_as3935_lightning_detector_current/README.md) | [B3](../../../../parts/oomp_project_github_sparkfun_spark_fun_as3935_lightning_detector_spark_fun_as3935_lightning_detector_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Spark Fun Air Quality ENS160 · d8e676](../../../../parts/oomp_project_github_sparkfun_spark_fun_indoor_air_quality_sensor_ens160_spark_fun_air_quality_ens160_current/README.md) | [B5](../../../../parts/oomp_project_github_sparkfun_spark_fun_indoor_air_quality_sensor_ens160_spark_fun_air_quality_ens160_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Spark Fun ENS160 BME280 Breakout · 91f4a3](../../../../parts/oomp_project_github_sparkfun_spark_fun_environmental_combo_breakout_ens160_bme280_qwiic_spark_fun_ens160_bme280_breakout_current/README.md) | [B5](../../../../parts/oomp_project_github_sparkfun_spark_fun_environmental_combo_breakout_ens160_bme280_qwiic_spark_fun_ens160_bme280_breakout_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Spark Fun Qwiic CO2 Sensor XENSIV PAS · c686ca](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_xensiv_pas_spark_fun_qwiic_co2_sensor_xensiv_pas_current/README.md) | [B4](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_xensiv_pas_spark_fun_qwiic_co2_sensor_xensiv_pas_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | partial |
-| [Spark Fun Qwiic FS3000 · 1bcbd2](../../../../parts/oomp_project_github_sparkfun_spark_fun_air_velocity_sensor_fs3000_qwiic_spark_fun_qwiic_fs3000_current/README.md) | [B4](../../../../parts/oomp_project_github_sparkfun_spark_fun_air_velocity_sensor_fs3000_qwiic_spark_fun_qwiic_fs3000_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Spark Fun Temperature Sensor STTS22 H · dacd7d](../../../../parts/oomp_project_github_sparkfun_spark_fun_temperature_sensor_stts22_h_spark_fun_temperature_sensor_stts22_h_current/README.md) | [B4](../../../../parts/oomp_project_github_sparkfun_spark_fun_temperature_sensor_stts22_h_spark_fun_temperature_sensor_stts22_h_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Sparkfun AS6212 Qwiic · 513ab9](../../../../parts/oomp_project_github_sparkfun_spark_fun_digital_temperature_sensor_breakout_as6212_qwiic_sparkfun_as6212_qwiic_current/README.md) | [B4](../../../../parts/oomp_project_github_sparkfun_spark_fun_digital_temperature_sensor_breakout_as6212_qwiic_sparkfun_as6212_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [weather bit · 489b92](../../../../parts/oomp_project_github_sparkfun_micro_bit_weather_bit_weather_bit_current/README.md) | [B2](../../../../parts/oomp_project_github_sparkfun_micro_bit_weather_bit_weather_bit_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [CCS811 Breakout · 27af3f](../../../../parts/oomp_project_github_soldered_electronics_air_quality_sensor_ccs811_breakout_hardware_design_sensor_air_quality_ccs811_current/README.md) | [B6](../../../../parts/oomp_project_github_soldered_electronics_air_quality_sensor_ccs811_breakout_hardware_design_sensor_air_quality_ccs811_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Particulate Matter Sensor BMV080 · eb536c](../../../../parts/oomp_project_github_sparkfun_spark_fun_particulate_matter_sensor_breakout_bmv080_particulate_matter_bmv080_current/README.md) | [B3](../../../../parts/oomp_project_github_sparkfun_spark_fun_particulate_matter_sensor_breakout_bmv080_particulate_matter_bmv080_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [SparkFun Alcohol/Ethanol Gas Sensor - GM-302B (Qwiic) · 62133e](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_302_b_current/README.md) | [B5](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_302_b_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | partial |
-| [SparkFun Ammonia Gas Sensor - GM-802B (Qwiic) · 14c3cb](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_802_b_current/README.md) | [B5](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_802_b_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [SparkFun Bad Breath Gas Sensor - GM-512B (Qwiic) · d94306](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_512_b_current/README.md) | [B5](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_512_b_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [SparkFun CO2 Sensor - STC31 (Qwiic) · 059954](../../../../parts/oomp_project_github_sparkfun_spark_fun_co2_sensor_stc31_spark_fun_stc31_current/README.md) | [B4](../../../../parts/oomp_project_github_sparkfun_spark_fun_co2_sensor_stc31_spark_fun_stc31_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [SparkFun Carbon Monoxide Gas Sensor - GM-702B (Qwiic) · bad6d2](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_702_b_current/README.md) | [B5](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_702_b_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [SparkFun Combustible Gas Sensor - GM-402B (Qwiic) · 949362](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_402_b_current/README.md) | [B5](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_402_b_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [SparkFun Ethanol & Smoke Gas Sensor - GM-202B (Qwiic) · 5c6b54](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_202_b_current/README.md) | [B5](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_202_b_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | partial |
-| [SparkFun Hydrogen Sulfide Gas Sensor - GM-602B (Qwiic) · deffe6](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_602_b_current/README.md) | [B5](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_602_b_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | partial |
-| [SparkFun Nitrogen Dioxide Gas Sensor - GM-102B (Qwiic) · 37de09](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_102_b_current/README.md) | [B5](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_102_b_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [SparkFun VOC Gas Sensor - GM-502B (Qwiic) · 697fc3](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_502_b_current/README.md) | [B5](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_502_b_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Adafruit ADT7410 STEMMA QT · da5691](../../../../parts/oomp_project_github_adafruit_adafruit_adt7410_pcb_adafruit_adt7410_stemma_qt_current/README.md) | [B4](../../../../parts/oomp_project_github_adafruit_adafruit_adt7410_pcb_adafruit_adt7410_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Adafruit HDC1008 · 32a0b8](../../../../parts/oomp_project_github_adafruit_adafruit_hdc1008_breakout_pcb_adafruit_hdc1008_current/README.md) | [B2](../../../../parts/oomp_project_github_adafruit_adafruit_hdc1008_breakout_pcb_adafruit_hdc1008_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Adafruit HTU21 D F STEMMA QT · 769e3e](../../../../parts/oomp_project_github_adafruit_adafruit_htu21_d_breakout_pcb_adafruit_htu21_d_f_stemma_qt_current/README.md) | [B6](../../../../parts/oomp_project_github_adafruit_adafruit_htu21_d_breakout_pcb_adafruit_htu21_d_f_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Adafruit HTU21 DF Breakout · e4254e](../../../../parts/oomp_project_github_adafruit_adafruit_htu21_d_breakout_pcb_adafruit_htu21_df_breakout_current/README.md) | [B4](../../../../parts/oomp_project_github_adafruit_adafruit_htu21_d_breakout_pcb_adafruit_htu21_df_breakout_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Adafruit MCP9808 Breakout · 47fa5f](../../../../parts/oomp_project_github_adafruit_adafruit_mcp9808_breakout_pcb_adafruit_mcp9808_breakout_current/README.md) | [B2](../../../../parts/oomp_project_github_adafruit_adafruit_mcp9808_breakout_pcb_adafruit_mcp9808_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Adafruit MCP9808 STEMMA QT · 41275e](../../../../parts/oomp_project_github_adafruit_adafruit_mcp9808_breakout_pcb_adafruit_mcp9808_stemma_qt_current/README.md) | [B4](../../../../parts/oomp_project_github_adafruit_adafruit_mcp9808_breakout_pcb_adafruit_mcp9808_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Adafruit MPL115 A2 Breakout · 60a096](../../../../parts/oomp_project_github_adafruit_adafruit_mpl115_a2_breakout_pcb_adafruit_mpl115_a2_breakout_current/README.md) | [B2](../../../../parts/oomp_project_github_adafruit_adafruit_mpl115_a2_breakout_pcb_adafruit_mpl115_a2_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [CCS811 · 2b98c6](../../../../parts/oomp_project_github_adafruit_adafruit_ccs811_breakout_pcb_ccs811_current/README.md) | [B5](../../../../parts/oomp_project_github_adafruit_adafruit_ccs811_breakout_pcb_ccs811_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [HIH6130 Breakout · 2db3b8](../../../../parts/oomp_project_github_sparkfun_hih6130_breakout_hih6130_breakout_current/README.md) | [B2](../../../../parts/oomp_project_github_sparkfun_hih6130_breakout_hih6130_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | partial |
-| [MPL3115 A2 breakout · 27abe3](../../../../parts/oomp_project_github_sparkfun_mpl3115_a2_breakout_mpl3115_a2_breakout_current/README.md) | [B2](../../../../parts/oomp_project_github_sparkfun_mpl3115_a2_breakout_mpl3115_a2_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Spark Fun HTU21 D Breakout · 973ab4](../../../../parts/oomp_project_github_sparkfun_htu21_d_breakout_spark_fun_htu21_d_breakout_current/README.md) | [B2](../../../../parts/oomp_project_github_sparkfun_htu21_d_breakout_spark_fun_htu21_d_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Spark Fun MS5803 14 BA Breakout · b9c573](../../../../parts/oomp_project_github_sparkfun_ms5803_14_ba_breakout_spark_fun_ms5803_14_ba_breakout_current/README.md) | [B2](../../../../parts/oomp_project_github_sparkfun_ms5803_14_ba_breakout_spark_fun_ms5803_14_ba_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Adafruit SHT4x Trinkey · 31c2ca](../../../../parts/oomp_project_github_adafruit_adafruit_sht4x_trinkey_pcb_adafruit_sht4x_trinkey_current/README.md) | [B4](../../../../parts/oomp_project_github_adafruit_adafruit_sht4x_trinkey_pcb_adafruit_sht4x_trinkey_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Mr Roboto · bda88a](../../../../parts/oomp_project_github_sparkfun_mr_roboto_mr_roboto_current/README.md) | [B8](../../../../parts/oomp_project_github_sparkfun_mr_roboto_mr_roboto_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | partial |
-| [Adafruit BMP183 Breakout · d6cbe3](../../../../parts/oomp_project_github_adafruit_adafruit_bmp183_breakout_pcb_adafruit_bmp183_breakout_current/README.md) | [B4](../../../../parts/oomp_project_github_adafruit_adafruit_bmp183_breakout_pcb_adafruit_bmp183_breakout_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Adafruit Simple Soil Moisture Sensor · d27863](../../../../parts/oomp_project_github_adafruit_adafruit_simple_soil_moisture_sensor_pcb_adafruit_simple_soil_moisture_sensor_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_simple_soil_moisture_sensor_pcb_adafruit_simple_soil_moisture_sensor_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [TMP235 · b0906a](../../../../parts/oomp_project_github_adafruit_adafruit_tmp235_pcb_tmp235_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_tmp235_pcb_tmp235_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Lily Pad Temperature Sensor · 10c6e0](../../../../parts/oomp_project_github_sparkfun_lily_pad_temperature_sensor_lily_pad_temperature_sensor_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_lily_pad_temperature_sensor_lily_pad_temperature_sensor_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [SHT1x Breakout · 4e669e](../../../../parts/oomp_project_github_sparkfun_sht15_breakout_sht1x_breakout_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_sht15_breakout_sht1x_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Sensor Board · 161694](../../../../parts/oomp_project_github_sparkfun_qtechknow_ardu_sensor_learning_kit_sensor_board_current/README.md) | [B5](../../../../parts/oomp_project_github_sparkfun_qtechknow_ardu_sensor_learning_kit_sensor_board_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Spark Fun Pressure Breakout MPL115 A1 · dd98c7](../../../../parts/oomp_project_github_sparkfun_barometric_pressure_sensor_breakout_mpl115_a1_spark_fun_pressure_breakout_mpl115_a1_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_barometric_pressure_sensor_breakout_mpl115_a1_spark_fun_pressure_breakout_mpl115_a1_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Soil Moisture Sensor · 5ed95c](../../../../parts/oomp_project_github_sparkfun_soil_moisture_sensor_spark_fun_soil_moisture_sensor_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_soil_moisture_sensor_spark_fun_soil_moisture_sensor_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Soil Moisture Sensor · b855dc](../../../../parts/oomp_project_github_sparkfun_gator_soil_spark_fun_soil_moisture_sensor_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_gator_soil_spark_fun_soil_moisture_sensor_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [gator Bytes Sensor board · a26beb](../../../../parts/oomp_project_github_sparkfun_gator_starter_gator_bytes_sensor_board_current/README.md) | [B3](../../../../parts/oomp_project_github_sparkfun_gator_starter_gator_bytes_sensor_board_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit AHT20 Temperature & Humidity · f15f3f](../../../../parts/oomp_project_github_adafruit_adafruit_aht20_pcb_adafruit_aht20_temperature_humidity_current/README.md) | [B3](../../../../parts/oomp_project_github_adafruit_adafruit_aht20_pcb_adafruit_aht20_temperature_humidity_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit BMP388 · 382387](../../../../parts/oomp_project_github_adafruit_adafruit_bmp3xx_pcb_adafruit_bmp388_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_bmp3xx_pcb_adafruit_bmp388_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit HDC3021 Precision Temperature Humidity Sensor · d42faa](../../../../parts/oomp_project_github_adafruit_adafruit_hdc3021_precision_temperature_humidity_sensor_pcb_adafruit_hdc3021_precision_temperature_humidity_sensor_current/README.md) | [B4](../../../../parts/oomp_project_github_adafruit_adafruit_hdc3021_precision_temperature_humidity_sensor_pcb_adafruit_hdc3021_precision_temperature_humidity_sensor_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Adafruit SHT45 · fe589a](../../../../parts/oomp_project_github_adafruit_adafruit_sht40_pcb_adafruit_sht45_current/README.md) | [B6](../../../../parts/oomp_project_github_adafruit_adafruit_sht40_pcb_adafruit_sht45_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Adafruit Si7021 Temperature and Humidity · 226edc](../../../../parts/oomp_project_github_adafruit_adafruit_si7021_pcb_adafruit_si7021_temperature_and_humidity_current/README.md) | [B6](../../../../parts/oomp_project_github_adafruit_adafruit_si7021_pcb_adafruit_si7021_temperature_and_humidity_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Qwiic BME688 · acbc76](../../../../parts/oomp_project_github_sparkfun_qwiic_environmental_sensor_bme688_qwiic_bme688_current/README.md) | [B5](../../../../parts/oomp_project_github_sparkfun_qwiic_environmental_sensor_bme688_qwiic_bme688_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [SHTC3 Breakout · 8ffae4](../../../../parts/oomp_project_github_sparkfun_spark_fun_humidity_sensor_shtc3_shtc3_breakout_current/README.md) | [B4](../../../../parts/oomp_project_github_sparkfun_spark_fun_humidity_sensor_shtc3_shtc3_breakout_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Spark Fun Humidity Sensor Breakout HIH 4030 · 94b584](../../../../parts/oomp_project_github_sparkfun_humidity_sensor_breakout_hih_4030_spark_fun_humidity_sensor_breakout_hih_4030_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_humidity_sensor_breakout_hih_4030_spark_fun_humidity_sensor_breakout_hih_4030_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit BMP388 QT · ebe5b9](../../../../parts/oomp_project_github_adafruit_adafruit_bmp3xx_pcb_adafruit_bmp388_qt_current/README.md) | [B8](../../../../parts/oomp_project_github_adafruit_adafruit_bmp3xx_pcb_adafruit_bmp388_qt_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-| [Adafruit BMP390 · 78ac17](../../../../parts/oomp_project_github_adafruit_adafruit_bmp3xx_pcb_adafruit_bmp390_current/README.md) | [B8](../../../../parts/oomp_project_github_adafruit_adafruit_bmp3xx_pcb_adafruit_bmp390_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-| [Adafruit STCC4 and SHT41 CO2 Temperature and Humidity Sensor · 758303](../../../../parts/oomp_project_github_adafruit_adafruit_stcc4_and_sht41_co2_temperature_and_humidity_sensor_pcb_adafruit_stcc4_and_sht41_co2_temperature_and_humidity_sensor_current/README.md) | [B6](../../../../parts/oomp_project_github_adafruit_adafruit_stcc4_and_sht41_co2_temperature_and_humidity_sensor_pcb_adafruit_stcc4_and_sht41_co2_temperature_and_humidity_sensor_current/oomp_normalized/presentation/blocks.html#B6) | layout_001 | proposed |
-| [Spark Fun Qwiic Thermocouple Amplifier PCC · 8b1f35](../../../../parts/oomp_project_github_sparkfun_qwiic_thermocouple_amplifer_spark_fun_qwiic_thermocouple_amplifier_pcc_current/README.md) | [B5](../../../../parts/oomp_project_github_sparkfun_qwiic_thermocouple_amplifer_spark_fun_qwiic_thermocouple_amplifier_pcc_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Spark Fun Qwiic Thermocouple Amplifier Screw Terminals · 12c458](../../../../parts/oomp_project_github_sparkfun_qwiic_thermocouple_amplifer_spark_fun_qwiic_thermocouple_amplifier_screw_terminals_current/README.md) | [B5](../../../../parts/oomp_project_github_sparkfun_qwiic_thermocouple_amplifer_spark_fun_qwiic_thermocouple_amplifier_screw_terminals_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [BMP388 Breakout · 4b1a72](../../../../parts/oomp_project_github_soldered_electronics_pressure_temperature_sensor_bmp388_breakout_hardware_design_sensor_pressure_temp_bmp388_current/README.md) | [B6](../../../../parts/oomp_project_github_soldered_electronics_pressure_temperature_sensor_bmp388_breakout_hardware_design_sensor_pressure_temp_bmp388_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Adafruit HTU31 D · f0f01d](../../../../parts/oomp_project_github_adafruit_adafruit_htu31_pcb_adafruit_htu31_d_current/README.md) | [B3](../../../../parts/oomp_project_github_adafruit_adafruit_htu31_pcb_adafruit_htu31_d_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit LPS35 HW · 32819d](../../../../parts/oomp_project_github_adafruit_adafruit_lps3_x_pcb_adafruit_lps35_hw_current/README.md) | [B5](../../../../parts/oomp_project_github_adafruit_adafruit_lps3_x_pcb_adafruit_lps35_hw_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Adafruit MS8607 · 603e7e](../../../../parts/oomp_project_github_adafruit_adafruit_ms8607_pcb_adafruit_ms8607_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_ms8607_pcb_adafruit_ms8607_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit PCT2075 · bf92c7](../../../../parts/oomp_project_github_adafruit_adafruit_pct2075_pcb_adafruit_pct2075_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_pct2075_pcb_adafruit_pct2075_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit SCD30 · 6972ad](../../../../parts/oomp_project_github_adafruit_adafruit_scd_30_pcb_adafruit_scd30_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_scd_30_pcb_adafruit_scd30_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [MPL3115 A2 · 6d2494](../../../../parts/oomp_project_github_adafruit_adafruit_mpl3115_a2_pcb_mpl3115_a2_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_mpl3115_a2_pcb_mpl3115_a2_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit ADXL343 ADT7410 Featherwing · abc215](../../../../parts/oomp_project_github_adafruit_adafruit_adxl343_adt7410_featherwing_pcb_adafruit_adxl343_adt7410_featherwing_current/README.md) | [B5](../../../../parts/oomp_project_github_adafruit_adafruit_adxl343_adt7410_featherwing_pcb_adafruit_adxl343_adt7410_featherwing_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Danger Shield · 9831a2](../../../../parts/oomp_project_github_sparkfun_danger_shield_danger_shield_current/README.md) | [B6](../../../../parts/oomp_project_github_sparkfun_danger_shield_danger_shield_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Adafruit CCS811 STEMMA QT · 815252](../../../../parts/oomp_project_github_adafruit_adafruit_ccs811_breakout_pcb_adafruit_ccs811_stemma_qt_current/README.md) | [B6](../../../../parts/oomp_project_github_adafruit_adafruit_ccs811_breakout_pcb_adafruit_ccs811_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Adafruit ENS160 · 2e68ee](../../../../parts/oomp_project_github_adafruit_adafruit_ens160_pcb_adafruit_ens160_current/README.md) | [B8](../../../../parts/oomp_project_github_adafruit_adafruit_ens160_pcb_adafruit_ens160_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-| [Adafruit HTS221 · b94c7d](../../../../parts/oomp_project_github_adafruit_adafruit_hts221_pcb_adafruit_hts221_current/README.md) | [B7](../../../../parts/oomp_project_github_adafruit_adafruit_hts221_pcb_adafruit_hts221_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [Adafruit LPS22 · 00896c](../../../../parts/oomp_project_github_adafruit_adafruit_lps2_x_pcb_adafruit_lps22_current/README.md) | [B8](../../../../parts/oomp_project_github_adafruit_adafruit_lps2_x_pcb_adafruit_lps22_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-| [Adafruit LPS25 · d97155](../../../../parts/oomp_project_github_adafruit_adafruit_lps2_x_pcb_adafruit_lps25_current/README.md) | [B8](../../../../parts/oomp_project_github_adafruit_adafruit_lps2_x_pcb_adafruit_lps25_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-| [Adafruit LPS3 X · 8e6160](../../../../parts/oomp_project_github_adafruit_adafruit_lps3_x_pcb_adafruit_lps3_x_current/README.md) | [B8](../../../../parts/oomp_project_github_adafruit_adafruit_lps3_x_pcb_adafruit_lps3_x_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-| [Adafruit ADXL343 ADT7410 Feather Wing · 36cce0](../../../../parts/oomp_project_github_adafruit_adafruit_adxl343_adt7410_sensor_feather_wing_pcb_adafruit_adxl343_adt7410_feather_wing_current/README.md) | [B5](../../../../parts/oomp_project_github_adafruit_adafruit_adxl343_adt7410_sensor_feather_wing_pcb_adafruit_adxl343_adt7410_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [sparkfun esp32 environment sensor shield · 0322ac](../../../../parts/oomp_project_github_sparkfun_esp32_environment_sensor_shield_sparkfun_esp32_environment_sensor_shield_current/README.md) | [B2](../../../../parts/oomp_project_github_sparkfun_esp32_environment_sensor_shield_sparkfun_esp32_environment_sensor_shield_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Spark Fun Photon Weather Shield · 6d244f](../../../../parts/oomp_project_github_sparkfun_photon_weather_shield_spark_fun_photon_weather_shield_current/README.md) | [B6](../../../../parts/oomp_project_github_sparkfun_photon_weather_shield_spark_fun_photon_weather_shield_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Weather Shield · 59aae8](../../../../parts/oomp_project_github_sparkfun_weather_shield_weather_shield_current/README.md) | [B10](../../../../parts/oomp_project_github_sparkfun_weather_shield_weather_shield_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [Adafruit ESP32 S2 TFT Feather · 3b32ea](../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s2_tft_feather_pcb_adafruit_esp32_s2_tft_feather_current/README.md) | [B11](../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s2_tft_feather_pcb_adafruit_esp32_s2_tft_feather_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | partial |
-| [Adafruit ESP32 S3 8 MB No PSRAM · 9b9739](../../../../parts/oomp_project_github_adafruit_adafruit_feather_esp32_s3_pcb_adafruit_esp32_s3_8_mb_no_psram_current/README.md) | [B9](../../../../parts/oomp_project_github_adafruit_adafruit_feather_esp32_s3_pcb_adafruit_esp32_s3_8_mb_no_psram_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | partial |
-| [Adafruit ESP32 S3 TFT Feather · 3e8138](../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s3_tft_feather_pcb_adafruit_esp32_s3_tft_feather_current/README.md) | [B11](../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s3_tft_feather_pcb_adafruit_esp32_s3_tft_feather_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | partial |
-| [Adafruit ESP32 S3rse TFT Feather · 11d49f](../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s3_reverse_tft_feather_pcb_adafruit_esp32_s3rse_tft_feather_current/README.md) | [B11](../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s3_reverse_tft_feather_pcb_adafruit_esp32_s3rse_tft_feather_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | partial |
-| [Adafruit Feather ESP32 C6 · f454df](../../../../parts/oomp_project_github_adafruit_adafruit_esp32_c6_feather_pcb_adafruit_feather_esp32_c6_current/README.md) | [B9](../../../../parts/oomp_project_github_adafruit_adafruit_esp32_c6_feather_pcb_adafruit_feather_esp32_c6_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | partial |
-| [Adafruit Feather ESP32 S2 · afcd33](../../../../parts/oomp_project_github_adafruit_adafruit_feather_esp32_s2_pcb_adafruit_feather_esp32_s2_current/README.md) | [B8](../../../../parts/oomp_project_github_adafruit_adafruit_feather_esp32_s2_pcb_adafruit_feather_esp32_s2_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | partial |
-| [Adafruit Feather ESP32 S2rse TFT · a2d62c](../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s2_reverse_tft_feather_pcb_adafruit_feather_esp32_s2rse_tft_current/README.md) | [B11](../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s2_reverse_tft_feather_pcb_adafruit_feather_esp32_s2rse_tft_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | partial |
-| [Adafruit Feather n RF52840 Sense · 09ee16](../../../../parts/oomp_project_github_adafruit_adafruit_feather_n_rf52840_sense_pcb_adafruit_feather_n_rf52840_sense_current/README.md) | [B8](../../../../parts/oomp_project_github_adafruit_adafruit_feather_n_rf52840_sense_pcb_adafruit_feather_n_rf52840_sense_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-| [Spark Fun Blynk Board ESP8266 · 73e883](../../../../parts/oomp_project_github_sparkfun_blynk_board_esp8266_spark_fun_blynk_board_esp8266_current/README.md) | [B9](../../../../parts/oomp_project_github_sparkfun_blynk_board_esp8266_spark_fun_blynk_board_esp8266_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-| [Spark Fun ESP8266 Thinga · b75af0](../../../../parts/oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/README.md) | [B9](../../../../parts/oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-| [Spark Fun Thing Plus NINA B306 · 39c3ab](../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_nina_b306_spark_fun_thing_plus_nina_b306_current/README.md) | [B10](../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_nina_b306_spark_fun_thing_plus_nina_b306_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [Adafruit CLUE n RF52840 Express · 60de65](../../../../parts/oomp_project_github_adafruit_adafruit_clue_pcb_adafruit_clue_n_rf52840_express_current/README.md) | [B7](../../../../parts/oomp_project_github_adafruit_adafruit_clue_pcb_adafruit_clue_n_rf52840_express_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [Adafruit Fun House · b0b20e](../../../../parts/oomp_project_github_adafruit_adafruit_fun_house_pcb_adafruit_fun_house_current/README.md) | [B10](../../../../parts/oomp_project_github_adafruit_adafruit_fun_house_pcb_adafruit_fun_house_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | partial |
-| [Micro Mod Weather Carrier · 58bfda](../../../../parts/oomp_project_github_sparkfun_micro_mod_weather_carrier_board_micro_mod_weather_carrier_current/README.md) | [B7](../../../../parts/oomp_project_github_sparkfun_micro_mod_weather_carrier_board_micro_mod_weather_carrier_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [Spark Fun Watershed Monitor · 02bc7c](../../../../parts/oomp_project_github_sparkfun_spark_fun_watershed_monitor_spark_fun_watershed_monitor_current/README.md) | [B12](../../../../parts/oomp_project_github_sparkfun_spark_fun_watershed_monitor_spark_fun_watershed_monitor_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-| [Spark Fun open Scale · 3bf145](../../../../parts/oomp_project_github_sparkfun_open_scale_spark_fun_open_scale_current/README.md) | [B8](../../../../parts/oomp_project_github_sparkfun_open_scale_spark_fun_open_scale_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-| [SparkFun OpenScale - IoT · b49130](../../../../parts/oomp_project_github_sparkfun_spark_fun_open_scale_io_t_spark_fun_open_scale_bt_current/README.md) | [B12](../../../../parts/oomp_project_github_sparkfun_spark_fun_open_scale_io_t_spark_fun_open_scale_bt_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-| [Spark Fun Artemis Global Tracker · 88f851](../../../../parts/oomp_project_github_sparkfun_spark_fun_artemis_global_tracker_spark_fun_artemis_global_tracker_current/README.md) | [B13](../../../../parts/oomp_project_github_sparkfun_spark_fun_artemis_global_tracker_spark_fun_artemis_global_tracker_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | proposed |
-| [Adafruit Py Portal · b20408](../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_current/README.md) | [B8](../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [Adt7410](adt7410/README.md)
+- [Aht20](aht20/README.md)
+- [As3935](as3935/README.md)
+- [As6212](as6212/README.md)
+- [Bme280](bme280/README.md)
+- [Bme680](bme680/README.md)
+- [Bme688](bme688/README.md)
+- [Bmp085](bmp085/README.md)
+- [Bmp180](bmp180/README.md)
+- [Bmp183](bmp183/README.md)
+- [Bmp280](bmp280/README.md)
+- [Bmp384](bmp384/README.md)
+- [Bmp388](bmp388/README.md)
+- [Bmp580](bmp580/README.md)
+- [Bmp581](bmp581/README.md)
+- [Bmp585](bmp585/README.md)
+- [Bmv080](bmv080/README.md)
+- [Ccs811](ccs811/README.md)
+- [Ens160](ens160/README.md)
+- [Ens161](ens161/README.md)
+- [Fs3000](fs3000/README.md)
+- [Gm102b](gm102b/README.md)
+- [Gm202b](gm202b/README.md)
+- [Gm302b](gm302b/README.md)
+- [Gm402b](gm402b/README.md)
+- [Gm502b](gm502b/README.md)
+- [Gm512b](gm512b/README.md)
+- [Gm602](gm602/README.md)
+- [Gm702b](gm702b/README.md)
+- [Gm802b](gm802b/README.md)
+- [Hdc1008](hdc1008/README.md)
+- [Hdc302](hdc302/README.md)
+- [Hih4030](hih4030/README.md)
+- [Hih613x](hih613x/README.md)
+- [Hts221](hts221/README.md)
+- [Htu21](htu21/README.md)
+- [Htu21d](htu21d/README.md)
+- [Htu31](htu31/README.md)
+- [Lps22](lps22/README.md)
+- [Lps25](lps25/README.md)
+- [Lps28](lps28/README.md)
+- [Lps28dfw](lps28dfw/README.md)
+- [Lps33w](lps33w/README.md)
+- [Lps35hw](lps35hw/README.md)
+- [Mcp9600](mcp9600/README.md)
+- [Mcp9601](mcp9601/README.md)
+- [Mcp9700](mcp9700/README.md)
+- [Mcp9808](mcp9808/README.md)
+- [Mpl115a1](mpl115a1/README.md)
+- [Mpl115a2](mpl115a2/README.md)
+- [Mpl3115a2](mpl3115a2/README.md)
+- [Mprseriesi2cpressure](mprseriesi2cpressure/README.md)
+- [Mprseriespressurei2c](mprseriespressurei2c/README.md)
+- [Ms580314](ms580314/README.md)
+- [Ms8607](ms8607/README.md)
+- [Pasco2](pasco2/README.md)
+- [Pct2075](pct2075/README.md)
+- [Scd30](scd30/README.md)
+- [Scd41](scd41/README.md)
+- [Scd43](scd43/README.md)
+- [Scd4x](scd4x/README.md)
+- [Sfa40](sfa40/README.md)
+- [Sgp30](sgp30/README.md)
+- [Sgp40](sgp40/README.md)
+- [Sgp41](sgp41/README.md)
+- [Sht1](sht1/README.md)
+- [Sht3](sht3/README.md)
+- [Sht30](sht30/README.md)
+- [Sht31](sht31/README.md)
+- [Sht4](sht4/README.md)
+- [Sht40](sht40/README.md)
+- [Sht41](sht41/README.md)
+- [Shtc3](shtc3/README.md)
+- [Si7021](si7021/README.md)
+- [Soil moisture](soil_moisture/README.md)
+- [Spa06003](spa06003/README.md)
+- [Stc31](stc31/README.md)
+- [Stcc4](stcc4/README.md)
+- [Stts22h](stts22h/README.md)
+- [Tmp006](tmp006/README.md)
+- [Tmp102](tmp102/README.md)
+- [Tmp1021](tmp1021/README.md)
+- [Tmp117](tmp117/README.md)
+- [Tmp119](tmp119/README.md)
+- [Tmp235](tmp235/README.md)
+- [Tmp36](tmp36/README.md)
+- [Zmod4450](zmod4450/README.md)
+<!-- block-examples:end -->

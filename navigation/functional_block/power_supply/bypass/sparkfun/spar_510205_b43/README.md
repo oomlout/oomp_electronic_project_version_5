@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply bypass
 
+[Parent function](../../../../../../parts/functional_block_power_supply_bypass/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_bypass/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bypass
+[example_1084 · Logomatic](../../../../../../parts/functional_block_power_supply_bypass/example/example_1084/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_bypass_sparkfun_spar_510205_b43](../../../../../../parts/functional_block_power_supply_bypass_sparkfun_spar_510205_b43/README.md)
-
-[![Example from 510205](../../../../../../parts/oomp_project_github_sparkfun_logomatic_logomatic_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_logomatic_logomatic_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Logomatic · 510205](../../../../../../parts/oomp_project_github_sparkfun_logomatic_logomatic_current/README.md) | [B43](../../../../../../parts/oomp_project_github_sparkfun_logomatic_logomatic_current/oomp_normalized/presentation/functional_blocks.html#B43) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_bypass_sparkfun_spar_510205_b43`
+<!-- block-examples:end -->

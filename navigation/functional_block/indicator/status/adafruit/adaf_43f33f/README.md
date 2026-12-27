@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator status
 
+[Parent function](../../../../../../parts/functional_block_indicator_status/README.md) · [All examples](../../../../../../parts/functional_block_indicator_status/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Status
+[example_0134 · Adafruit ADXL375](../../../../../../parts/functional_block_indicator_status/example/example_0134/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_status_adafruit_adaf_43f33f](../../../../../../parts/functional_block_indicator_status_adafruit_adaf_43f33f/README.md)
-
-[![Example from 43f33f](../../../../../../parts/oomp_project_github_adafruit_adafruit_adxl375_pcb_adafruit_adxl375_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_adxl375_pcb_adafruit_adxl375_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit ADXL375 · 43f33f](../../../../../../parts/oomp_project_github_adafruit_adafruit_adxl375_pcb_adafruit_adxl375_current/README.md) | [B10](../../../../../../parts/oomp_project_github_adafruit_adafruit_adxl375_pcb_adafruit_adxl375_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_status_adafruit_adaf_43f33f`
+<!-- block-examples:end -->

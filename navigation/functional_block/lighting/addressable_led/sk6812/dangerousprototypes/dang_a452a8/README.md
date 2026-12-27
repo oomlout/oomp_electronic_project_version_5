@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Lighting addressable led sk6812
 
+[Parent function](../../../../../../../parts/functional_block_lighting_addressable_led_sk6812/README.md) · [All examples](../../../../../../../parts/functional_block_lighting_addressable_led_sk6812/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Pixel chain
+[example_0001 · buspirate5_hardware](../../../../../../../parts/functional_block_lighting_addressable_led_sk6812/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_lighting_addressable_led_sk6812_dangerousprototypes_dang_a452a8](../../../../../../../parts/functional_block_lighting_addressable_led_sk6812_dangerousprototypes_dang_a452a8/README.md)
-
-[![Example from a452a8](../../../../../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [buspirate5_hardware · a452a8](../../../../../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/README.md) | [B2](../../../../../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_lighting_addressable_led_sk6812_dangerousprototypes_dang_a452a8`
+<!-- block-examples:end -->

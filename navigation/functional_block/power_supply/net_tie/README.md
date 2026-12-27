@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Net tie
 
-**1 boards** · 3 examples · No ideal selected
+[functional_block](../../README.md) / [power_supply](../README.md) / [net_tie](README.md)
 
-[functional_block_power_supply_net_tie](../../../../parts/functional_block_power_supply_net_tie/README.md)
+[Part record](../../../../parts/functional_block_power_supply_net_tie/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from c6430b](../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_ra6_m5_spark_fun_thing_plus_ra6_m5_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_ra6_m5_spark_fun_thing_plus_ra6_m5_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../parts/functional_block_power_supply_net_tie/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Thing Plus - RA6M5 · c6430b](../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_ra6_m5_spark_fun_thing_plus_ra6_m5_current/README.md) | [B62](../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_ra6_m5_spark_fun_thing_plus_ra6_m5_current/oomp_normalized/presentation/functional_blocks.html#B62) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_power_supply_net_tie/example/example_0001/README.md) · SparkFun Thing Plus - RA6M5 · B62
+- [example_0002](../../../../parts/functional_block_power_supply_net_tie/example/example_0002/README.md) · SparkFun Thing Plus - RA6M5 · B63
+- [example_0003](../../../../parts/functional_block_power_supply_net_tie/example/example_0003/README.md) · SparkFun Thing Plus - RA6M5 · B64
+<!-- block-examples:end -->

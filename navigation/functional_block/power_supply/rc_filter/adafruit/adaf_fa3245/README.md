@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply rc filter
 
+[Parent function](../../../../../../parts/functional_block_power_supply_rc_filter/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_rc_filter/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Controller supply
+[example_0005 · Adafruit HUSB238 USB C PD Breakout](../../../../../../parts/functional_block_power_supply_rc_filter/example/example_0005/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_rc_filter_adafruit_adaf_fa3245](../../../../../../parts/functional_block_power_supply_rc_filter_adafruit_adaf_fa3245/README.md)
-
-[![Example from fa3245](../../../../../../parts/oomp_project_github_adafruit_adafruit_usb_type_c_power_delivery_dummy_breakout_pcb_adafruit_husb238_usb_c_pd_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_usb_type_c_power_delivery_dummy_breakout_pcb_adafruit_husb238_usb_c_pd_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit HUSB238 USB C PD Breakout · fa3245](../../../../../../parts/oomp_project_github_adafruit_adafruit_usb_type_c_power_delivery_dummy_breakout_pcb_adafruit_husb238_usb_c_pd_breakout_current/README.md) | [B4](../../../../../../parts/oomp_project_github_adafruit_adafruit_usb_type_c_power_delivery_dummy_breakout_pcb_adafruit_husb238_usb_c_pd_breakout_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_rc_filter_adafruit_adaf_fa3245`
+<!-- block-examples:end -->

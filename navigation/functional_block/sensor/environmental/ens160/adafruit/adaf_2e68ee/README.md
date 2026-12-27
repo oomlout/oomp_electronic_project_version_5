@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor environmental ens160
 
+[Parent function](../../../../../../../parts/functional_block_sensor_environmental_ens160/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_environmental_ens160/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# ENS160
+[example_0001 · Adafruit ENS160](../../../../../../../parts/functional_block_sensor_environmental_ens160/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_environmental_ens160_adafruit_adaf_2e68ee](../../../../../../../parts/functional_block_sensor_environmental_ens160_adafruit_adaf_2e68ee/README.md)
-
-[![Example from 2e68ee](../../../../../../../parts/oomp_project_github_adafruit_adafruit_ens160_pcb_adafruit_ens160_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_ens160_pcb_adafruit_ens160_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit ENS160 · 2e68ee](../../../../../../../parts/oomp_project_github_adafruit_adafruit_ens160_pcb_adafruit_ens160_current/README.md) | [B8](../../../../../../../parts/oomp_project_github_adafruit_adafruit_ens160_pcb_adafruit_ens160_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_environmental_ens160_adafruit_adaf_2e68ee`
+<!-- block-examples:end -->

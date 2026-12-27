@@ -1,25 +1,13 @@
+<!-- block-examples:start -->
+# AP2112K
 
+[functional_block](../../../../README.md) / [power_supply](../../../README.md) / [linear_regulator](../../README.md) / [3_3_volt](../README.md) / [ap2112k](README.md)
 
-<!-- catalogue-blocks:start -->
-## Catalogue examples
+[Part record](../../../../../../parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k/README.md) · [Browse by function](../../../../../../docs/functional_blocks/README.md)
 
-**3 boards** · 3 examples · No ideal selected
+## [Examples · 3](../../../../../../parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k/example/README.md)
 
-[functional_block_power_supply_linear_regulator_3_3_volt_ap2112k](../../../../../../parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k/README.md)
-
-[![Example from 18cbbd](../../../../../../parts/oomp_project_github_adafruit_adafruit_bmp280_breakout_pcb_adafruit_bmp280_stemma_qt_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_bmp280_breakout_pcb_adafruit_bmp280_stemma_qt_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit BMP280 STEMMA QT · 18cbbd](../../../../../../parts/oomp_project_github_adafruit_adafruit_bmp280_breakout_pcb_adafruit_bmp280_stemma_qt_current/README.md) | [B4](../../../../../../parts/oomp_project_github_adafruit_adafruit_bmp280_breakout_pcb_adafruit_bmp280_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_003 | proposed |
-| [Adafruit MLX90640 · 1c73f5](../../../../../../parts/oomp_project_github_adafruit_adafruit_mlx90640_pcb_adafruit_mlx90640_ir_thermal_camera_current/README.md) | [B4](../../../../../../parts/oomp_project_github_adafruit_adafruit_mlx90640_pcb_adafruit_mlx90640_ir_thermal_camera_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_004 | proposed |
-| [Adafruit LIS3MDL + LSM6DS33 · 12d373](../../../../../../parts/oomp_project_github_adafruit_adafruit_lsm6_ds33_lis3_mdl_pcb_adafruit_lis3_mdl_lsm6_ds33_current/README.md) | [B6](../../../../../../parts/oomp_project_github_adafruit_adafruit_lsm6_ds33_lis3_mdl_pcb_adafruit_lis3_mdl_lsm6_ds33_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../../parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k/example/example_0001/README.md) · Adafruit LIS3MDL + LSM6DS33 · B6
+- [example_0002](../../../../../../parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k/example/example_0002/README.md) · ADXL345 STEMMA QT · B4
+- [example_0003](../../../../../../parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k/example/example_0003/README.md) · Serial Basic CH340G · B4
+<!-- block-examples:end -->

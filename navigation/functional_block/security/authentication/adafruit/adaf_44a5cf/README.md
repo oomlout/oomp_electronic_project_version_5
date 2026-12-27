@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Security authentication
 
+[Parent function](../../../../../../parts/functional_block_security_authentication/README.md) · [All examples](../../../../../../parts/functional_block_security_authentication/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Authentication
+[example_0001 · Adafruit Metro M7 i MX RT1011 with Air Lift](../../../../../../parts/functional_block_security_authentication/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_security_authentication_adafruit_adaf_44a5cf](../../../../../../parts/functional_block_security_authentication_adafruit_adaf_44a5cf/README.md)
-
-[![Example from 44a5cf](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_m7_with_air_lift_pcb_adafruit_metro_m7_i_mx_rt1011_with_air_lift_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_m7_with_air_lift_pcb_adafruit_metro_m7_i_mx_rt1011_with_air_lift_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Metro M7 i MX RT1011 with Air Lift · 44a5cf](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_m7_with_air_lift_pcb_adafruit_metro_m7_i_mx_rt1011_with_air_lift_current/README.md) | [B84](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_m7_with_air_lift_pcb_adafruit_metro_m7_i_mx_rt1011_with_air_lift_current/oomp_normalized/presentation/functional_blocks.html#B84) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_security_authentication_adafruit_adaf_44a5cf`
+<!-- block-examples:end -->

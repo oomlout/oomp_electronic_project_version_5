@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Indicator status
 
+[Parent function](../../../../../../parts/functional_block_indicator_status/README.md) · [All examples](../../../../../../parts/functional_block_indicator_status/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Status
+[example_0409 · Lily Pad USB Plus Standalone](../../../../../../parts/functional_block_indicator_status/example/example_0409/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_indicator_status_sparkfun_spar_a8c1f3](../../../../../../parts/functional_block_indicator_status_sparkfun_spar_a8c1f3/README.md)
-
-[![Example from a8c1f3](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_usb_plus_standalone_lily_pad_usb_plus_standalone_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_usb_plus_standalone_lily_pad_usb_plus_standalone_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Lily Pad USB Plus Standalone · a8c1f3](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_usb_plus_standalone_lily_pad_usb_plus_standalone_current/README.md) | [B23](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_usb_plus_standalone_lily_pad_usb_plus_standalone_current/oomp_normalized/presentation/functional_blocks.html#B23) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_indicator_status_sparkfun_spar_a8c1f3`
+<!-- block-examples:end -->

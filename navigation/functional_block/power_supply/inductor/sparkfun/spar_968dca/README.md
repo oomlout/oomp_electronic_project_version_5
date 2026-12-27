@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply inductor
 
+[Parent function](../../../../../../parts/functional_block_power_supply_inductor/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_inductor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Inductor
+[example_0070 · esp32 thing](../../../../../../parts/functional_block_power_supply_inductor/example/example_0070/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_inductor_sparkfun_spar_968dca](../../../../../../parts/functional_block_power_supply_inductor_sparkfun_spar_968dca/README.md)
-
-[![Example from 968dca](../../../../../../parts/oomp_project_github_sparkfun_esp32_thing_esp32_thing_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_esp32_thing_esp32_thing_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [esp32 thing · 968dca](../../../../../../parts/oomp_project_github_sparkfun_esp32_thing_esp32_thing_current/README.md) | [B44](../../../../../../parts/oomp_project_github_sparkfun_esp32_thing_esp32_thing_current/oomp_normalized/presentation/functional_blocks.html#B44) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_inductor_sparkfun_spar_968dca`
+<!-- block-examples:end -->

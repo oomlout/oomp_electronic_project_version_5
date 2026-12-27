@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Level translation divider
 
+[Parent function](../../../../../../parts/functional_block_level_translation_divider/README.md) · [All examples](../../../../../../parts/functional_block_level_translation_divider/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# RX divider
+[example_0007 · Logic Level Converter](../../../../../../parts/functional_block_level_translation_divider/example/example_0007/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_level_translation_divider_sparkfun_spar_8acd85](../../../../../../parts/functional_block_level_translation_divider_sparkfun_spar_8acd85/README.md)
-
-[![Example from 8acd85](../../../../../../parts/oomp_project_github_sparkfun_logic_level_converter_logic_level_converter_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_logic_level_converter_logic_level_converter_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Logic Level Converter · 8acd85](../../../../../../parts/oomp_project_github_sparkfun_logic_level_converter_logic_level_converter_current/README.md) | [B3](../../../../../../parts/oomp_project_github_sparkfun_logic_level_converter_logic_level_converter_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_level_translation_divider_sparkfun_spar_8acd85`
+<!-- block-examples:end -->

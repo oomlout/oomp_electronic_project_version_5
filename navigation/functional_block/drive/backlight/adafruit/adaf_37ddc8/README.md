@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Drive backlight
 
+[Parent function](../../../../../../parts/functional_block_drive_backlight/README.md) · [All examples](../../../../../../parts/functional_block_drive_backlight/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Backlight switch
+[example_0009 · Adafruit Mini Pi TFT 135x240 Color TFT](../../../../../../parts/functional_block_drive_backlight/example/example_0009/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_drive_backlight_adafruit_adaf_37ddc8](../../../../../../parts/functional_block_drive_backlight_adafruit_adaf_37ddc8/README.md)
-
-[![Example from 37ddc8](../../../../../../parts/oomp_project_github_adafruit_adafruit_mini_pi_tft_240x135_tft_pcb_adafruit_mini_pi_tft_135x240_color_tft_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_mini_pi_tft_240x135_tft_pcb_adafruit_mini_pi_tft_135x240_color_tft_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Mini Pi TFT 135x240 Color TFT · 37ddc8](../../../../../../parts/oomp_project_github_adafruit_adafruit_mini_pi_tft_240x135_tft_pcb_adafruit_mini_pi_tft_135x240_color_tft_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_mini_pi_tft_240x135_tft_pcb_adafruit_mini_pi_tft_135x240_color_tft_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_drive_backlight_adafruit_adaf_37ddc8`
+<!-- block-examples:end -->

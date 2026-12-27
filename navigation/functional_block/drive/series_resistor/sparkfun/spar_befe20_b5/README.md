@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Drive series resistor
 
+[Parent function](../../../../../../parts/functional_block_drive_series_resistor/README.md) · [All examples](../../../../../../parts/functional_block_drive_series_resistor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# 15
+[example_0051 · Spark Fun Large Digit Driver](../../../../../../parts/functional_block_drive_series_resistor/example/example_0051/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_drive_series_resistor_sparkfun_spar_befe20_b5](../../../../../../parts/functional_block_drive_series_resistor_sparkfun_spar_befe20_b5/README.md)
-
-[![Example from befe20](../../../../../../parts/oomp_project_github_sparkfun_large_digit_driver_spark_fun_large_digit_driver_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_large_digit_driver_spark_fun_large_digit_driver_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Large Digit Driver · befe20](../../../../../../parts/oomp_project_github_sparkfun_large_digit_driver_spark_fun_large_digit_driver_current/README.md) | [B5](../../../../../../parts/oomp_project_github_sparkfun_large_digit_driver_spark_fun_large_digit_driver_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_drive_series_resistor_sparkfun_spar_befe20_b5`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Power supply switching converter buck lmr33630
 
+[Parent function](../../../../../../../../parts/functional_block_power_supply_switching_converter_buck_lmr33630/README.md) · [All examples](../../../../../../../../parts/functional_block_power_supply_switching_converter_buck_lmr33630/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# 3.3V buck
+[example_0001 · Spark Fun Qwiic Bus Midpoint](../../../../../../../../parts/functional_block_power_supply_switching_converter_buck_lmr33630/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_power_supply_switching_converter_buck_lmr33630_sparkfun_spar_893dfb](../../../../../../../../parts/functional_block_power_supply_switching_converter_buck_lmr33630_sparkfun_spar_893dfb/README.md)
-
-[![Example from 893dfb](../../../../../../../../parts/oomp_project_github_sparkfun_qwiic_bus_mid_point_spark_fun_qwiic_bus_midpoint_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../../parts/oomp_project_github_sparkfun_qwiic_bus_mid_point_spark_fun_qwiic_bus_midpoint_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Qwiic Bus Midpoint · 893dfb](../../../../../../../../parts/oomp_project_github_sparkfun_qwiic_bus_mid_point_spark_fun_qwiic_bus_midpoint_current/README.md) | [B2](../../../../../../../../parts/oomp_project_github_sparkfun_qwiic_bus_mid_point_spark_fun_qwiic_bus_midpoint_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_power_supply_switching_converter_buck_lmr33630_sparkfun_spar_893dfb`
+<!-- block-examples:end -->
