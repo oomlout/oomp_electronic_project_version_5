@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Strap
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_configuration_strap_adafruit_adaf_307847_b32](../../../../../../parts/functional_block_configuration_strap_adafruit_adaf_307847_b32/README.md)
+
+[![Example from 307847](../../../../../../parts/oomp_project_github_adafruit_adafruit_music_maker_mp3_shield_pcb_adafruit_music_maker_mp3_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_music_maker_mp3_shield_pcb_adafruit_music_maker_mp3_shield_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit Music Maker MP3 Shield · 307847](../../../../../../parts/oomp_project_github_adafruit_adafruit_music_maker_mp3_shield_pcb_adafruit_music_maker_mp3_shield_current/README.md) | [B32](../../../../../../parts/oomp_project_github_adafruit_adafruit_music_maker_mp3_shield_pcb_adafruit_music_maker_mp3_shield_current/oomp_normalized/presentation/functional_blocks.html#B32) | layout_001 | partial |
+<!-- catalogue-blocks:end -->

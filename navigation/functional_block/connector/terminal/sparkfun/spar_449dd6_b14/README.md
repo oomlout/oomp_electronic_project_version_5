@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Terminal
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_connector_terminal_sparkfun_spar_449dd6_b14](../../../../../../parts/functional_block_connector_terminal_sparkfun_spar_449dd6_b14/README.md)
+
+[![Example from 449dd6](../../../../../../parts/oomp_project_github_sparkfun_qwiic_quad_relay_qwiic_quad_relay_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_qwiic_quad_relay_qwiic_quad_relay_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Qwiic Quad Relay · 449dd6](../../../../../../parts/oomp_project_github_sparkfun_qwiic_quad_relay_qwiic_quad_relay_current/README.md) | [B14](../../../../../../parts/oomp_project_github_sparkfun_qwiic_quad_relay_qwiic_quad_relay_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

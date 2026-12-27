@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Header
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_connector_header_sparkfun_spar_39e6ce](../../../../../../parts/functional_block_connector_header_sparkfun_spar_39e6ce/README.md)
+
+[![Example from 39e6ce](../../../../../../parts/oomp_project_github_sparkfun_rotary_switch_breakout_rotary_switch_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_rotary_switch_breakout_rotary_switch_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Rotary Switch Breakout · 39e6ce](../../../../../../parts/oomp_project_github_sparkfun_rotary_switch_breakout_rotary_switch_breakout_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_rotary_switch_breakout_rotary_switch_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

@@ -1,0 +1,44 @@
+
+
+<!-- catalogue-blocks:start -->
+# Sparkfun
+
+**13 boards** · 13 examples · No ideal selected
+
+[functional_block_connector_barrel_sparkfun](../../../../../parts/functional_block_connector_barrel_sparkfun/README.md)
+
+[![Example from c56e67](../../../../../parts/oomp_project_github_sparkfun_proto_pedal_proto_pedal_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_proto_pedal_proto_pedal_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../README.md)
+
+### Subcategories
+
+- [spar_087d07](spar_087d07/README.md)
+- [spar_5d778d](spar_5d778d/README.md)
+- [spar_92e5f0](spar_92e5f0/README.md)
+- [spar_933e6f](spar_933e6f/README.md)
+- [spar_9ea8de](spar_9ea8de/README.md)
+- [spar_c56e67](spar_c56e67/README.md)
+- [spar_c8cbe4](spar_c8cbe4/README.md)
+- [spar_f86e88](spar_f86e88/README.md)
+- [spar_f97338](spar_f97338/README.md)
+- [spar_fcf525](spar_fcf525/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Proto Pedal · c56e67](../../../../../parts/oomp_project_github_sparkfun_proto_pedal_proto_pedal_current/README.md) | [B8](../../../../../parts/oomp_project_github_sparkfun_proto_pedal_proto_pedal_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
+| [mp3 trigger · 92e5f0](../../../../../parts/oomp_project_github_sparkfun_mp3_trigger_mp3_trigger_current/README.md) | [B36](../../../../../parts/oomp_project_github_sparkfun_mp3_trigger_mp3_trigger_current/oomp_normalized/presentation/functional_blocks.html#B36) | layout_001 | proposed |
+| [Black Board Artemis · 9ea8de](../../../../../parts/oomp_project_github_sparkfun_black_board_artemis_black_board_artemis_current/README.md) | [B30](../../../../../parts/oomp_project_github_sparkfun_black_board_artemis_black_board_artemis_current/oomp_normalized/presentation/functional_blocks.html#B30) | layout_001 | proposed |
+| [Black Board Artemis ATP · 4be990](../../../../../parts/oomp_project_github_sparkfun_black_board_artemis_atp_black_board_artemis_atp_current/README.md) | [B32](../../../../../parts/oomp_project_github_sparkfun_black_board_artemis_atp_black_board_artemis_atp_current/oomp_normalized/presentation/functional_blocks.html#B32) | layout_001 | proposed |
+| [Red Board Artemis ATP · f8ee81](../../../../../parts/oomp_project_github_sparkfun_red_board_artemis_atp_red_board_artemis_atp_current/README.md) | [B31](../../../../../parts/oomp_project_github_sparkfun_red_board_artemis_atp_red_board_artemis_atp_current/oomp_normalized/presentation/functional_blocks.html#B31) | layout_001 | proposed |
+| [Red Five · f86e88](../../../../../parts/oomp_project_github_sparkfun_red_v_red_five_current/README.md) | [B28](../../../../../parts/oomp_project_github_sparkfun_red_v_red_five_current/oomp_normalized/presentation/functional_blocks.html#B28) | layout_001 | proposed |
+| [gator bit · 5d778d](../../../../../parts/oomp_project_github_sparkfun_gator_bit_gator_bit_current/README.md) | [B19](../../../../../parts/oomp_project_github_sparkfun_gator_bit_gator_bit_current/oomp_normalized/presentation/functional_blocks.html#B19) | layout_001 | proposed |
+| [Spark Fun Stepoko · fcf525](../../../../../parts/oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/README.md) | [B106](../../../../../parts/oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/oomp_normalized/presentation/functional_blocks.html#B106) | layout_001 | proposed |
+| [Spark Fun Free So C2 · c8cbe4](../../../../../parts/oomp_project_github_sparkfun_free_soc2_spark_fun_free_so_c2_current/README.md) | [B56](../../../../../parts/oomp_project_github_sparkfun_free_soc2_spark_fun_free_so_c2_current/oomp_normalized/presentation/functional_blocks.html#B56) | layout_001 | proposed |
+| [SparkFun IoT RedBoard - ESP32-P4 & ESP32-C5 (WiFi/BLE) · 087d07](../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_p4_spark_fun_io_t_red_board_esp32_p4_wi_fi_ble_current/README.md) | [B64](../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_p4_spark_fun_io_t_red_board_esp32_p4_wi_fi_ble_current/oomp_normalized/presentation/functional_blocks.html#B64) | layout_001 | proposed |
+| [SparkFun IoT RedBoard - ESP32-P4 (PoE) · 61f093](../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_p4_spark_fun_io_t_red_board_esp32_p4_po_e_current/README.md) | [B71](../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_p4_spark_fun_io_t_red_board_esp32_p4_po_e_current/oomp_normalized/presentation/functional_blocks.html#B71) | layout_001 | proposed |
+| [SparkFun IoT RedBoard - RP2350 · 933e6f](../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_rp2350_spark_fun_io_t_red_board_rp2350_current/README.md) | [B54](../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_rp2350_spark_fun_io_t_red_board_rp2350_current/oomp_normalized/presentation/functional_blocks.html#B54) | layout_001 | proposed |
+| [Spark Fun XRP Controller · f97338](../../../../../parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/README.md) | [B85](../../../../../parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/oomp_normalized/presentation/functional_blocks.html#B85) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

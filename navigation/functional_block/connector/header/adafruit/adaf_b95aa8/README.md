@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# E-paper and SRAM SPI
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_connector_header_adafruit_adaf_b95aa8](../../../../../../parts/functional_block_connector_header_adafruit_adaf_b95aa8/README.md)
+
+[![Example from b95aa8](../../../../../../parts/oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_e_ink_breakout_friend_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_e_ink_breakout_friend_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit e Ink Breakout Friend · b95aa8](../../../../../../parts/oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_e_ink_breakout_friend_current/README.md) | [B8](../../../../../../parts/oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_e_ink_breakout_friend_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->
