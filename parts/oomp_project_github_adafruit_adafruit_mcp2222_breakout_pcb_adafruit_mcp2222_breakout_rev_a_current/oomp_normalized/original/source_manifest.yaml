@@ -1,7 +1,12 @@
-format: missing
+format: eagle
 upstream_repository: https://github.com/adafruit/Adafruit-MCP2222-Breakout-PCB.git
 upstream_ref: main
 upstream_design: Adafruit MCP2222 Breakout Rev A
-files: []
-warnings:
-- No saved board design found; source acquisition required.
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/adafruit/Adafruit-MCP2222-Breakout-PCB/main/Adafruit%20MCP2222%20Breakout%20Rev%20A.brd
+  sha256: d44e099c4b85a02f8f87891c3384369b0d81f5e6a241efd897ea27fb7af1c962
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/adafruit/Adafruit-MCP2222-Breakout-PCB/main/Adafruit%20MCP2222%20Breakout%20Rev%20A.sch
+  sha256: 3b4866bdb6f5dfc2759bff4baf26a05aca4d6e2c57a35ae4a65afb2c6f5a7412
+warnings: []

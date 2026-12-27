@@ -1,0 +1,81 @@
+# Adafruit MAX31850
+
+[OOBB holder catalogue](https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5)
+
+<!-- oomp:reference:start -->
+## Board reference
+
+[Printable A4](oomp_normalized/presentation/board_reference.pdf) · [All sheets](oomp_normalized/presentation/contact_sheet.pdf) · [Dimensions](oomp_normalized/presentation/images/dimensions_a4.pdf) · [Connector guide](oomp_normalized/presentation/images/pinout.pdf) · [Pin table](oomp_normalized/presentation/pinout.csv) · [Parts list](oomp_normalized/presentation/bom.csv) · [Survey](oomp_normalized/presentation/survey.png) · [AI notes](README_AI.md)
+
+AI-assisted CAD reference. Check connector functions and orientation against the hardware.
+
+| Board | Drawing | Connectors |
+| :---: | :---: | :---: |
+| [![Overview](oomp_normalized/presentation/previews/contact_sheet.webp)](oomp_normalized/presentation/contact_sheet.png) | [![Dimensions](oomp_normalized/presentation/previews/dimensions_a4.webp)](oomp_normalized/presentation/images/dimensions_a4.png) | [![Pinout](oomp_normalized/presentation/previews/pinout.webp)](oomp_normalized/presentation/images/pinout.png) |
+<!-- oomp:reference:end -->
+
+
+## Component matching
+
+OOMP matched **6 of 11 eligible references (54.5%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 23 other references. The PCB contains 19 footprints. Assembly placement coverage is unavailable. The match total includes 2 mounting holes. The component BOM excludes them.
+
+### Matched parts
+
+| Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
+| --- | ---: | --- | --- | --- |
+| C1, C2 | 2 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| C3 | 1 | [`electronic_capacitor_0805_100_nano_farad`](https://oom.lt/electronic_capacitor_0805_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_8_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U$8, U$9 | 2 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+
+### Unmatched parts
+
+| Reference | Source value | Footprint | Why the match failed |
+| --- | --- | --- | --- |
+| FB1 | Ferrite | 0805 | The component value could not be normalized into an OOMP ID. |
+| FB2 | Ferrite | 0805 | The component value could not be normalized into an OOMP ID. |
+| U1 | MAX31850 | TDFN10_3X4MM | No supported OOMP component family could be inferred. |
+| U2 | MIC5225-3.3 | SOT23-5 | No supported OOMP component family could be inferred. |
+| X1 | 3.5mm | TERMBLOCK_1X2-3.5MM | No supported OOMP component family could be inferred. |
+
+[Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
+
+## Conversion and fabrication
+
+Fabrication outputs have not been generated.
+
+[Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit-MAX31850-thermocouple-breakout-board)
+
+
+<!-- catalogue-blocks:start -->
+## Functional blocks
+
+MAX31850 DQ reaches DATA. X1 feeds separate ferrites and C3 spans T+ and T−. Each AD0–3 jumper centre lies between GND and DATA. Original layer 16 and cached B.Cu strokes overlap centres and GND lands on SJ1–4, on A0 then N$3–5. Logical assignments remain separate. Physical continuity and cuts are unverified.
+
+[![Functional overview](oomp_normalized/presentation/functional_blocks.png)](oomp_normalized/presentation/functional_blocks.pdf)
+
+5 blocks · 48 terminals · proposed
+
+[Open locally](oomp_normalized/presentation/functional_blocks.html) · [PDF](oomp_normalized/presentation/functional_blocks.pdf) · [Analysis](oomp_normalized/analysis/functional_blocks.yaml)
+
+Confirm functional roles, device identity and assembly options from the source.
+
+### Header functions
+
+| Header | Function | Signal access |
+|---|---|---|
+| [JP1](oomp_normalized/presentation/functional_blocks.html#B4) | 1-Wire and address links | Pin 1 carries DATA to U1 DQ. Pins 2–5 expose A3–A0 at SJ4–SJ1 centres. Pins 6–8 carry 3.3V, VIN and GND. |
+
+### Signal connections
+
+Each row follows one net. Length covers all track segments on that net, excluding arcs, zones and via barrels.
+
+| Contact | Signal | Direct contacts | Resistor and capacitor branches | Track mm |
+|---|---|---|---|---:|
+| JP1.6 | 3.3V | U1.4 (VDD), U2.5 (OUT) | C2 10uF to GND | 17.59 |
+| JP1.5 | A0 | SJ1.2, U1.6 (AD0) | — | 23.88 |
+| JP1.4 | A1 | SJ2.2, U1.7 (AD1) | — | 18.16 |
+| JP1.3 | A2 | SJ3.2, U1.8 (AD2) | — | 15.18 |
+| JP1.2 | A3 | SJ4.2, U1.9 (AD3) | — | 11.81 |
+| JP1.1 | DATA | SJ1.3, SJ2.3, SJ3.3, SJ4.3, U1.5 (DQ) | — | 36.29 |
+<!-- catalogue-blocks:end -->

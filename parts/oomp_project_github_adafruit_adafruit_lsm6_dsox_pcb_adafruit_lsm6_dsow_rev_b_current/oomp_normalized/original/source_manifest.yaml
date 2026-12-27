@@ -1,7 +1,12 @@
-format: missing
+format: eagle
 upstream_repository: https://github.com/adafruit/Adafruit-LSM6DSOX-PCB.git
 upstream_ref: master
 upstream_design: Adafruit LSM6DSOW Rev B
-files: []
-warnings:
-- No saved board design found; source acquisition required.
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/adafruit/Adafruit-LSM6DSOX-PCB/master/Adafruit%20LSM6DSOW%20Rev%20B.brd
+  sha256: d16223ef75dc49571c2a944d615288d6b01729bc9ca44c1755056b229aa95d52
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/adafruit/Adafruit-LSM6DSOX-PCB/master/Adafruit%20LSM6DSOW%20Rev%20B.sch
+  sha256: 358b77972a7556b381cf56a2690b27cd64616d427021a598e481969154407bab
+warnings: []

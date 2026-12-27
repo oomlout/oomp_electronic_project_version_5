@@ -1,0 +1,97 @@
+id: oomp_project_github_adafruit_adafruit_mcp2222_breakout_pcb_adafruit_mcp2222_breakout_rev_a_current
+title: Adafruit MCP2222 Breakout - General Purpose USB to GPIO/SPI/I2C - Stemma QT / Qwiic
+manufacturer: adafruit
+revision: current
+function:
+- interface
+- breakout
+function_source: inferred
+complexity: moderate
+interface:
+- I2C
+- SPI
+- UART
+- USB
+form_factor:
+- breakout
+- Qwiic
+- STEMMA QT
+- Landscape
+block_part_id: []
+functional_blocks: pending
+width: 33.0208
+height: 17.7815
+components: 19
+pins: 40
+layers: 2
+tracks: 305
+vias: 32
+sheet_count: 1
+net_count: 25
+plots:
+- F.Cu
+- B.Cu
+- F.Silkscreen
+- B.Silkscreen
+- Edge.Cuts
+schematic_scope: project
+source_hashes_match: true
+source_files: 2
+pcb_hashes_agree: true
+interface_nets:
+  I2C:
+  - SCL
+  - SDA
+  SPI:
+  - MISO
+  - MOSI
+  - SCK
+  UART:
+  - RX
+  - TX
+  USB:
+  - D+
+  - D-
+status:
+  identification:
+    state: verified
+    evidence:
+    - config/part_details/oomp_project_github_adafruit_adafruit_mcp2222_breakout_pcb_adafruit_mcp2222_breakout_rev_a_current/working.yaml
+    - config/part_details/oomp_project_github_adafruit_adafruit_mcp2222_breakout_pcb_adafruit_mcp2222_breakout_rev_a_current/original/source_manifest.yaml
+    - parts/oomp_project_github_adafruit_adafruit_mcp2222_breakout_pcb_adafruit_mcp2222_breakout_rev_a_current/oomp_normalized/presentation/bom.csv
+    next_action: Confirm the board marking against the source revision.
+  mechanical:
+    state: verified
+    evidence:
+    - config/part_details/oomp_project_github_adafruit_adafruit_mcp2222_breakout_pcb_adafruit_mcp2222_breakout_rev_a_current/working.yaml
+    - parts/oomp_project_github_adafruit_adafruit_mcp2222_breakout_pcb_adafruit_mcp2222_breakout_rev_a_current/oomp_normalized/presentation/images/dimensions_a4.pdf
+    - parts/oomp_project_github_adafruit_adafruit_mcp2222_breakout_pcb_adafruit_mcp2222_breakout_rev_a_current/oomp_normalized/generated_reference.json
+    - parts/oomp_project_github_adafruit_adafruit_mcp2222_breakout_pcb_adafruit_mcp2222_breakout_rev_a_current/oomp_normalized/mcp_assets/layers.json
+    next_action: Check printed dimensions and hole centres against the physical board.
+  electrical:
+    state: partial
+    evidence:
+    - parts/oomp_project_github_adafruit_adafruit_mcp2222_breakout_pcb_adafruit_mcp2222_breakout_rev_a_current/oomp_normalized/presentation/bom.csv
+    - parts/oomp_project_github_adafruit_adafruit_mcp2222_breakout_pcb_adafruit_mcp2222_breakout_rev_a_current/oomp_normalized/presentation/pinout.csv
+    - parts/oomp_project_github_adafruit_adafruit_mcp2222_breakout_pcb_adafruit_mcp2222_breakout_rev_a_current/oomp_normalized/mcp_assets/schematic/sheets.pdf
+    - parts/oomp_project_github_adafruit_adafruit_mcp2222_breakout_pcb_adafruit_mcp2222_breakout_rev_a_current/oomp_normalized/mcp_assets/schematic/netlist.json
+    - parts/oomp_project_github_adafruit_adafruit_mcp2222_breakout_pcb_adafruit_mcp2222_breakout_rev_a_current/oomp_normalized/mcp_assets/layers.json
+    - parts/oomp_project_github_adafruit_adafruit_mcp2222_breakout_pcb_adafruit_mcp2222_breakout_rev_a_current/oomp_normalized/mcp_assets/routing.json
+    next_action: Resolve blank pin nets against the schematic.
+  explanation:
+    state: missing
+    evidence: []
+    next_action: Await the functional block analysis and diagram, then check their references.
+  illustrations:
+    state: partial
+    evidence:
+    - parts/oomp_project_github_adafruit_adafruit_mcp2222_breakout_pcb_adafruit_mcp2222_breakout_rev_a_current/oomp_normalized/presentation/previews/survey.webp
+    - parts/oomp_project_github_adafruit_adafruit_mcp2222_breakout_pcb_adafruit_mcp2222_breakout_rev_a_current/oomp_normalized/presentation/board_reference.pdf
+    next_action: Assess pad and net evidence for an identification guide after the pilot.
+  review:
+    state: missing
+    evidence: []
+    next_action: Obtain a named, dated documentation review with scope and findings.
+applicability:
+  sheet_annotations: pending
+  outline_overlay: pending

@@ -1,8 +1,14 @@
-format: missing
+format: eagle
 upstream_repository: https://github.com/adafruit/Adafruit-Motor-Shield-v1.git
 upstream_ref: master
 upstream_design: AF_mshield-v12
-files: []
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/adafruit/Adafruit_Motor-Shield-v1/master/AF_mshield-v12.brd
+  sha256: b547e37893564c645c214e3f887209eda8f55e53007135c0a5f601435e92fd32
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/adafruit/Adafruit_Motor-Shield-v1/master/AF_mshield-v12.sch
+  sha256: d5429045179837e7497dfa33d7573a44c5c485b95b8785f29a19fac0e4096dc5
 warnings:
-- No saved board design found; source acquisition required.
-- Legacy source acquisition recorded an error; see archived data/error.txt.
+- Legacy binary Eagle .brd file. KiCad may require an XML re-export.
+- Legacy binary Eagle .sch file. KiCad may require an XML re-export.
