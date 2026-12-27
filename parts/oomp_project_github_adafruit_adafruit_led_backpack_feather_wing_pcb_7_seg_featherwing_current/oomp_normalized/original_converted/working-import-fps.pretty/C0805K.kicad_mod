@@ -1,0 +1,159 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "C0805K"
+		(layer "F.Cu")
+		(descr "Ceramic Chip Capacitor KEMET 0805 Reflow solder\n\nMetric Code Size 2012")
+		(property "Reference" "REF**"
+			(at -1 -0.875 0)
+			(layer "F.SilkS")
+			(uuid "d074178d-a6ca-4b26-a86f-20cd32412968")
+			(effects
+				(font
+					(size 0.93472 0.93472)
+					(thickness 0.08128)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "C0805K"
+			(at -1 1.9 0)
+			(layer "F.Fab")
+			(uuid "446716d5-a8d0-4dcc-8697-ac6cb65dbcb4")
+			(effects
+				(font
+					(size 0.93472 0.93472)
+					(thickness 0.08128)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4c66627e-90dd-402d-8779-1f3953b71e74")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "df4d865e-8fc3-449f-949f-a9c324f93883")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -2 -1)
+			(end 2 -1)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "37c739b2-5d62-4ef5-ae1d-f0f44271414b")
+		)
+		(fp_line
+			(start -2 1)
+			(end -2 -1)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "756237c0-edd1-4648-971f-6059c2ffec94")
+		)
+		(fp_line
+			(start 2 -1)
+			(end 2 1)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "b231f256-3d32-4e61-9d72-21930db2c76e")
+		)
+		(fp_line
+			(start 2 1)
+			(end -2 1)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "b23630b5-4a63-4b24-a107-ccebd3601af5")
+		)
+		(fp_line
+			(start -0.925 -0.6)
+			(end 0.925 -0.6)
+			(stroke
+				(width 0.1016)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "7b6afd9d-965f-4438-9896-b2213e23d794")
+		)
+		(fp_line
+			(start 0.925 0.6)
+			(end -0.925 0.6)
+			(stroke
+				(width 0.1016)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "8d8c41f3-b775-47b3-bb52-57d438be9dbe")
+		)
+		(fp_poly
+			(pts
+				(xy -1 0.65) (xy -0.5 0.65) (xy -0.5 -0.65) (xy -1 -0.65)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "b87492a3-888c-448d-aa0b-9ca7c6f50a3c")
+		)
+		(fp_poly
+			(pts
+				(xy 0.5 0.65) (xy 1 0.65) (xy 1 -0.65) (xy 0.5 -0.65)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "236b3529-8a72-4c9d-ad28-bc923fdadf21")
+		)
+		(pad "1" smd rect
+			(at -1 0)
+			(size 1.1 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.0508)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "0acdb509-f30d-4582-9898-1bc66ece3d61")
+		)
+		(pad "2" smd rect
+			(at 1 0)
+			(size 1.1 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.0508)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "4969c8aa-aee4-4082-a204-b33c23471304")
+		)
+		(embedded_fonts no)
+	)
+)

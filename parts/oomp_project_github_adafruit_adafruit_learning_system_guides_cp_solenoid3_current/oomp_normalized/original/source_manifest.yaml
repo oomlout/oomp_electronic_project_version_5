@@ -1,8 +1,12 @@
-format: missing
+format: eagle
 upstream_repository: https://github.com/adafruit/Adafruit_Learning_System_Guides.git
 upstream_ref: main
 upstream_design: BLE_Client_Server/Eagle/CP_Solenoid3
-files: []
-warnings:
-- No saved board design found; source acquisition required.
-- Legacy source acquisition recorded an error; see archived data/error.txt.
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/adafruit/Adafruit_Learning_System_Guides/main/BLE_Client_Server/Eagle/CP_Solenoid3.brd
+  sha256: 0c29cd8d27bc26022d0f7f868bfbaf93d12466f08775f37f110cd9df70be2cc2
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/adafruit/Adafruit_Learning_System_Guides/main/BLE_Client_Server/Eagle/CP_Solenoid3.sch
+  sha256: 005017e3465337dd1e191cbb1954767b7e05493c0b8540bb9c4d21636f576a24
+warnings: []

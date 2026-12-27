@@ -1,0 +1,306 @@
+distributors: []
+generation_command: python action_generate.py --filter oomp_project_github_adafruit_adafruit_gpio_expander_bonnet_pcbs_adafruit_gpio_expander_bonnet_current
+id: oomp_project_github_adafruit_adafruit_gpio_expander_bonnet_pcbs_adafruit_gpio_expander_bonnet_current
+link_github: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_adafruit_adafruit_gpio_expander_bonnet_pcbs_adafruit_gpio_expander_bonnet_current
+link_main: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_adafruit_adafruit_gpio_expander_bonnet_pcbs_adafruit_gpio_expander_bonnet_current
+link_redirect: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_adafruit_adafruit_gpio_expander_bonnet_pcbs_adafruit_gpio_expander_bonnet_current
+manufacturers: []
+name: oomp_project_github_adafruit_adafruit_gpio_expander_bonnet_pcbs_adafruit_gpio_expander_bonnet_current
+name_proper: Project adafruit/Adafruit-GPIO-Expander-Bonnet-PCBs Adafruit GPIO Expander
+  Bonnet current
+name_readable: Project adafruit/Adafruit-GPIO-Expander-Bonnet-PCBs Adafruit GPIO Expander
+  Bonnet current
+name_short: Project adafruit/Adafruit-GPIO-Expander-Bonnet-PCBs Adafruit GPIO Expander
+  Bonnet current
+name_space: oomp project github adafruit adafruit gpio expander bonnet pcbs adafruit
+  gpio expander bonnet current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: adafruit_gpio_expander_bonnet
+project_board_name: Adafruit GPIO Expander Bonnet
+project_board_url: https://github.com/adafruit/Adafruit-GPIO-Expander-Bonnet-PCBs/blob/master/Adafruit%20GPIO%20Expander%20Bonnet%20Rev%20C.brd
+project_file_basename: Adafruit GPIO Expander Bonnet Rev C
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: ''
+project_file_path: Adafruit GPIO Expander Bonnet Rev C
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/adafruit/Adafruit-GPIO-Expander-Bonnet-PCBs.git
+project_github_repository: Adafruit-GPIO-Expander-Bonnet-PCBs
+project_github_url: https://github.com/adafruit/Adafruit-GPIO-Expander-Bonnet-PCBs
+project_github_user: adafruit
+project_match_blocked: {}
+project_match_overrides: {}
+project_review_notes:
+- RPI1 uses the PI_BONNET_THMSMT footprint. The Eagle board and schematic agree on 80 mapped lands. Each host position
+  has two lands. Both positions are shown. Pads 41 and 42 are isolated round copper marks without schematic pins.
+project_source_format: eagle
+project_sparse_checkout: false
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_gpio_expander_bonnet_pcbs
+taxonomy_6: adafruit_gpio_expander_bonnet
+taxonomy_7: current
+connector_overrides:
+  RPI1:
+    include: true
+    pins:
+      S1:
+        name: 3.3V
+        description: Local header pads only
+      S2:
+        name: 5.0V
+        description: 5 V supply
+      S3:
+        name: SDA_3V
+        description: Host SDA, net SDA_3V to CONN1.3
+      S4:
+        name: 5.0V
+        description: 5 V supply
+      S6:
+        name: GND
+        description: Ground return
+      S5:
+        name: SCL_3V
+        description: Host SCL, net SCL_3V to CONN1.4
+      S8:
+        name: TXD
+        description: TXD to PIN1.1
+      S7:
+        name: GPIO4
+        description: GPIO4 to PIN1.3
+      S10:
+        name: RXD
+        description: RXD to PIN1.2
+      S9:
+        name: GND
+        description: Ground return
+      S12:
+        name: GPIO18
+        description: GPIO18 to PIN1.5
+      S11:
+        name: GPIO17
+        description: GPIO17 to PIN1.4
+      S14:
+        name: GND
+        description: Ground return
+      S13:
+        name: GPIO27
+        description: GPIO27 to PIN1.6
+      S16:
+        name: GPIO23
+        description: GPIO23 to PIN1.8
+      S15:
+        name: GPIO22
+        description: GPIO22 to PIN1.7
+      S18:
+        name: GPIO24
+        description: GPIO24 to PIN1.9
+      S17:
+        name: 3.3V
+        description: Local header pads only
+      S20:
+        name: GND
+        description: Ground return
+      S19:
+        name: SPI_MOSI
+        description: Host MOSI, net SPI_MOSI
+      S22:
+        name: GPIO25
+        description: GPIO25 to PIN1.10
+      S21:
+        name: SPI_MISO
+        description: Host MISO, net SPI_MISO
+      S24:
+        name: SPI_CE0
+        description: Host CE0, net SPI_CE0 to PIN1.14
+      S23:
+        name: SPI_SCLK
+        description: Host SCLK, net SPI_SCLK
+      S26:
+        name: SPI_CE1
+        description: Host CE1, net SPI_CE1 to PIN1.15
+      S25:
+        name: GND
+        description: Ground return
+      S28:
+        name: EECLK
+        description: Local header pads only
+      S27:
+        name: EEDATA
+        description: Local header pads only
+      S30:
+        name: GND
+        description: Ground return
+      S29:
+        name: GPIO5
+        description: GPIO5 to PIN1.16
+      S32:
+        name: GPIO12
+        description: GPIO12 to PIN1.18
+      S31:
+        name: GPIO6
+        description: GPIO6 to PIN1.17
+      S34:
+        name: GND
+        description: Ground return
+      S33:
+        name: GPIO13
+        description: GPIO13 to PIN1.19
+      S36:
+        name: GPIO16
+        description: GPIO16 to PIN1.20
+      S35:
+        name: GPIO19
+        description: GPIO19 to PIN1.21
+      S38:
+        name: GPIO20
+        description: GPIO20 to JP5.1
+      S37:
+        name: GPIO26
+        description: Local header pads only
+      S40:
+        name: GPIO21
+        description: GPIO21 to JP5.2
+      S39:
+        name: GND
+        description: Ground return
+      '1':
+        name: 3.3V
+        description: Local header pads only
+      '2':
+        name: 5.0V
+        description: 5 V supply
+      '3':
+        name: SDA_3V
+        description: Host SDA, net SDA_3V to CONN1.3
+      '4':
+        name: 5.0V
+        description: 5 V supply
+      '5':
+        name: SCL_3V
+        description: Host SCL, net SCL_3V to CONN1.4
+      '6':
+        name: GND
+        description: Ground return
+      '7':
+        name: GPIO4
+        description: GPIO4 to PIN1.3
+      '8':
+        name: TXD
+        description: TXD to PIN1.1
+      '9':
+        name: GND
+        description: Ground return
+      '10':
+        name: RXD
+        description: RXD to PIN1.2
+      '11':
+        name: GPIO17
+        description: GPIO17 to PIN1.4
+      '12':
+        name: GPIO18
+        description: GPIO18 to PIN1.5
+      '13':
+        name: GPIO27
+        description: GPIO27 to PIN1.6
+      '14':
+        name: GND
+        description: Ground return
+      '15':
+        name: GPIO22
+        description: GPIO22 to PIN1.7
+      '16':
+        name: GPIO23
+        description: GPIO23 to PIN1.8
+      '17':
+        name: 3.3V
+        description: Local header pads only
+      '18':
+        name: GPIO24
+        description: GPIO24 to PIN1.9
+      '19':
+        name: SPI_MOSI
+        description: Host MOSI, net SPI_MOSI
+      '20':
+        name: GND
+        description: Ground return
+      '21':
+        name: SPI_MISO
+        description: Host MISO, net SPI_MISO
+      '22':
+        name: GPIO25
+        description: GPIO25 to PIN1.10
+      '23':
+        name: SPI_SCLK
+        description: Host SCLK, net SPI_SCLK
+      '24':
+        name: SPI_CE0
+        description: Host CE0, net SPI_CE0 to PIN1.14
+      '25':
+        name: GND
+        description: Ground return
+      '26':
+        name: SPI_CE1
+        description: Host CE1, net SPI_CE1 to PIN1.15
+      '27':
+        name: EEDATA
+        description: Local header pads only
+      '28':
+        name: EECLK
+        description: Local header pads only
+      '29':
+        name: GPIO5
+        description: GPIO5 to PIN1.16
+      '30':
+        name: GND
+        description: Ground return
+      '31':
+        name: GPIO6
+        description: GPIO6 to PIN1.17
+      '32':
+        name: GPIO12
+        description: GPIO12 to PIN1.18
+      '33':
+        name: GPIO13
+        description: GPIO13 to PIN1.19
+      '34':
+        name: GND
+        description: Ground return
+      '35':
+        name: GPIO19
+        description: GPIO19 to PIN1.21
+      '36':
+        name: GPIO16
+        description: GPIO16 to PIN1.20
+      '37':
+        name: GPIO26
+        description: Local header pads only
+      '38':
+        name: GPIO20
+        description: GPIO20 to JP5.1
+      '39':
+        name: GND
+        description: Ground return
+      '40':
+        name: GPIO21
+        description: GPIO21 to JP5.2
+

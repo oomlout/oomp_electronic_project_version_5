@@ -1,0 +1,418 @@
+distributors: []
+generation_command: python action_generate.py --filter oomp_project_github_adafruit_adafruit_feather_wing_proto_doubler_tripler_and_quad_quad_wing_current
+id: oomp_project_github_adafruit_adafruit_feather_wing_proto_doubler_tripler_and_quad_quad_wing_current
+link_github: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_adafruit_adafruit_feather_wing_proto_doubler_tripler_and_quad_quad_wing_current
+link_main: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_adafruit_adafruit_feather_wing_proto_doubler_tripler_and_quad_quad_wing_current
+link_redirect: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_adafruit_adafruit_feather_wing_proto_doubler_tripler_and_quad_quad_wing_current
+manufacturers: []
+name: oomp_project_github_adafruit_adafruit_feather_wing_proto_doubler_tripler_and_quad_quad_wing_current
+name_proper: Project adafruit/Adafruit-FeatherWing-Proto-Doubler-Tripler-and-Quad
+  Quad Wing current
+name_readable: Project adafruit/Adafruit-FeatherWing-Proto-Doubler-Tripler-and-Quad
+  Quad Wing current
+name_short: Project adafruit/Adafruit-FeatherWing-Proto-Doubler-Tripler-and-Quad Quad
+  Wing current
+name_space: oomp project github adafruit adafruit feather wing proto doubler tripler
+  and quad quad wing current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: quad_wing
+project_board_name: Quad Wing
+project_board_url: https://github.com/adafruit/Adafruit-FeatherWing-Proto-Doubler-Tripler-and-Quad/blob/master/QuadWing.brd
+project_file_basename: QuadWing
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: ''
+project_file_path: QuadWing
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/adafruit/Adafruit-FeatherWing-Proto-Doubler-Tripler-and-Quad.git
+project_github_repository: Adafruit-FeatherWing-Proto-Doubler-Tripler-and-Quad
+project_github_url: https://github.com/adafruit/Adafruit-FeatherWing-Proto-Doubler-Tripler-and-Quad
+project_github_user: adafruit
+project_match_blocked: {}
+project_match_overrides: {}
+project_review_notes:
+- Reviewed adafruit product 4254. Vendor ordering list and product page agree with QuadWing. Schematic has 4 FeatherWing
+  position(s), arranged 1 by 4 on the PCB. IDs 2830 and 2886 are separate header products.
+- The Eagle schematic and PCB agree on 28 host signals per header at MS1, MS2, MS3, MS4. P$1 and P$2 are mounting
+  holes. The pin table follows the numbered contacts.
+project_source_format: eagle
+project_sparse_checkout: false
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_feather_wing_proto_doubler_tripler_and_quad
+taxonomy_6: quad_wing
+taxonomy_7: current
+project_products:
+- provider: adafruit
+  product_id: '4254'
+  title: Adafruit Quad Side-By-Side FeatherWing Kit with Headers
+  product_url: https://www.adafruit.com/product/4254
+connector_overrides:
+  MS1:
+    include: true
+    pins:
+      '1':
+        name: '!RESET'
+        description: Feather reset
+      '2':
+        name: 3V3
+        description: 3 V rail
+      '3':
+        name: AREF
+        description: Analog reference
+      '4':
+        name: GND
+        description: Ground return
+      '5':
+        name: A0
+        description: Also routed to JP2.12, JP3.12
+      '6':
+        name: A1
+        description: Also routed to JP2.11, JP3.11
+      '7':
+        name: A2
+        description: Also routed to JP2.10, JP3.10
+      '8':
+        name: A3
+        description: Also routed to JP2.9, JP3.9
+      '9':
+        name: A4
+        description: Also routed to JP2.8, JP3.8
+      '10':
+        name: A5
+        description: Also routed to JP2.7, JP3.7
+      '11':
+        name: SCK
+        description: SPI clock
+      '12':
+        name: MOSI
+        description: SPI data from host
+      '13':
+        name: MISO
+        description: SPI data to host
+      '14':
+        name: RX
+        description: Board net RX
+      '15':
+        name: TX
+        description: Board net TX
+      '16':
+        name: RESERVED
+        description: Also routed to JP2.1, JP3.1
+      '17':
+        name: SDA
+        description: I2C data
+      '18':
+        name: SCL
+        description: I2C clock
+      '19':
+        name: D5
+        description: Also routed to JP1.10, JP4.10
+      '20':
+        name: D6
+        description: Also routed to JP1.9, JP4.9
+      '21':
+        name: D9
+        description: Also routed to JP1.8, JP4.8
+      '22':
+        name: D10
+        description: Also routed to JP1.7, JP4.7
+      '23':
+        name: D11
+        description: Also routed to JP1.6, JP4.6
+      '24':
+        name: D12
+        description: Also routed to JP1.5, JP4.5
+      '25':
+        name: D13
+        description: Also routed to JP1.4, JP4.4
+      '26':
+        name: USB
+        description: USB supply
+      '27':
+        name: EN
+        description: Regulator enable
+      '28':
+        name: VBAT
+        description: Feather battery rail
+  MS2:
+    include: true
+    pins:
+      '1':
+        name: '!RESET'
+        description: Feather reset
+      '2':
+        name: 3V3
+        description: 3 V rail
+      '3':
+        name: AREF
+        description: Analog reference
+      '4':
+        name: GND
+        description: Ground return
+      '5':
+        name: A0
+        description: Also routed to JP2.12, JP3.12
+      '6':
+        name: A1
+        description: Also routed to JP2.11, JP3.11
+      '7':
+        name: A2
+        description: Also routed to JP2.10, JP3.10
+      '8':
+        name: A3
+        description: Also routed to JP2.9, JP3.9
+      '9':
+        name: A4
+        description: Also routed to JP2.8, JP3.8
+      '10':
+        name: A5
+        description: Also routed to JP2.7, JP3.7
+      '11':
+        name: SCK
+        description: SPI clock
+      '12':
+        name: MOSI
+        description: SPI data from host
+      '13':
+        name: MISO
+        description: SPI data to host
+      '14':
+        name: RX
+        description: Board net RX
+      '15':
+        name: TX
+        description: Board net TX
+      '16':
+        name: RESERVED
+        description: Also routed to JP2.1, JP3.1
+      '17':
+        name: SDA
+        description: I2C data
+      '18':
+        name: SCL
+        description: I2C clock
+      '19':
+        name: D5
+        description: Also routed to JP1.10, JP4.10
+      '20':
+        name: D6
+        description: Also routed to JP1.9, JP4.9
+      '21':
+        name: D9
+        description: Also routed to JP1.8, JP4.8
+      '22':
+        name: D10
+        description: Also routed to JP1.7, JP4.7
+      '23':
+        name: D11
+        description: Also routed to JP1.6, JP4.6
+      '24':
+        name: D12
+        description: Also routed to JP1.5, JP4.5
+      '25':
+        name: D13
+        description: Also routed to JP1.4, JP4.4
+      '26':
+        name: USB
+        description: USB supply
+      '27':
+        name: EN
+        description: Regulator enable
+      '28':
+        name: VBAT
+        description: Feather battery rail
+  MS3:
+    include: true
+    pins:
+      '1':
+        name: '!RESET'
+        description: Feather reset
+      '2':
+        name: 3V3
+        description: 3 V rail
+      '3':
+        name: AREF
+        description: Analog reference
+      '4':
+        name: GND
+        description: Ground return
+      '5':
+        name: A0
+        description: Also routed to JP2.12, JP3.12
+      '6':
+        name: A1
+        description: Also routed to JP2.11, JP3.11
+      '7':
+        name: A2
+        description: Also routed to JP2.10, JP3.10
+      '8':
+        name: A3
+        description: Also routed to JP2.9, JP3.9
+      '9':
+        name: A4
+        description: Also routed to JP2.8, JP3.8
+      '10':
+        name: A5
+        description: Also routed to JP2.7, JP3.7
+      '11':
+        name: SCK
+        description: SPI clock
+      '12':
+        name: MOSI
+        description: SPI data from host
+      '13':
+        name: MISO
+        description: SPI data to host
+      '14':
+        name: RX
+        description: Board net RX
+      '15':
+        name: TX
+        description: Board net TX
+      '16':
+        name: RESERVED
+        description: Also routed to JP2.1, JP3.1
+      '17':
+        name: SDA
+        description: I2C data
+      '18':
+        name: SCL
+        description: I2C clock
+      '19':
+        name: D5
+        description: Also routed to JP1.10, JP4.10
+      '20':
+        name: D6
+        description: Also routed to JP1.9, JP4.9
+      '21':
+        name: D9
+        description: Also routed to JP1.8, JP4.8
+      '22':
+        name: D10
+        description: Also routed to JP1.7, JP4.7
+      '23':
+        name: D11
+        description: Also routed to JP1.6, JP4.6
+      '24':
+        name: D12
+        description: Also routed to JP1.5, JP4.5
+      '25':
+        name: D13
+        description: Also routed to JP1.4, JP4.4
+      '26':
+        name: USB
+        description: USB supply
+      '27':
+        name: EN
+        description: Regulator enable
+      '28':
+        name: VBAT
+        description: Feather battery rail
+  MS4:
+    include: true
+    pins:
+      '1':
+        name: '!RESET'
+        description: Feather reset
+      '2':
+        name: 3V3
+        description: 3 V rail
+      '3':
+        name: AREF
+        description: Analog reference
+      '4':
+        name: GND
+        description: Ground return
+      '5':
+        name: A0
+        description: Also routed to JP2.12, JP3.12
+      '6':
+        name: A1
+        description: Also routed to JP2.11, JP3.11
+      '7':
+        name: A2
+        description: Also routed to JP2.10, JP3.10
+      '8':
+        name: A3
+        description: Also routed to JP2.9, JP3.9
+      '9':
+        name: A4
+        description: Also routed to JP2.8, JP3.8
+      '10':
+        name: A5
+        description: Also routed to JP2.7, JP3.7
+      '11':
+        name: SCK
+        description: SPI clock
+      '12':
+        name: MOSI
+        description: SPI data from host
+      '13':
+        name: MISO
+        description: SPI data to host
+      '14':
+        name: RX
+        description: Board net RX
+      '15':
+        name: TX
+        description: Board net TX
+      '16':
+        name: RESERVED
+        description: Also routed to JP2.1, JP3.1
+      '17':
+        name: SDA
+        description: I2C data
+      '18':
+        name: SCL
+        description: I2C clock
+      '19':
+        name: D5
+        description: Also routed to JP1.10, JP4.10
+      '20':
+        name: D6
+        description: Also routed to JP1.9, JP4.9
+      '21':
+        name: D9
+        description: Also routed to JP1.8, JP4.8
+      '22':
+        name: D10
+        description: Also routed to JP1.7, JP4.7
+      '23':
+        name: D11
+        description: Also routed to JP1.6, JP4.6
+      '24':
+        name: D12
+        description: Also routed to JP1.5, JP4.5
+      '25':
+        name: D13
+        description: Also routed to JP1.4, JP4.4
+      '26':
+        name: USB
+        description: USB supply
+      '27':
+        name: EN
+        description: Regulator enable
+      '28':
+        name: VBAT
+        description: Feather battery rail
+

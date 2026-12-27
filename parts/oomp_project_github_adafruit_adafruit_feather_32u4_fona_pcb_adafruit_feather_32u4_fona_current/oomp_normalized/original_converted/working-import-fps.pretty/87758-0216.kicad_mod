@@ -1,0 +1,199 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "87758-0216"
+		(layer "F.Cu")
+		(descr "2 Pin - 2mm Dual Row Single Wafer, Vertical T/H HDR\n\nSource: http://www.molex.com/pdm_docs/sd/877580616_sd.pdf")
+		(property "Reference" "REF**"
+			(at -0.62 3.81 180)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "3ab3d3ac-20b0-432d-8bbb-f141827047ac")
+			(effects
+				(font
+					(size 1.176528 1.176528)
+					(thickness 0.093472)
+				)
+				(justify right top)
+			)
+		)
+		(property "Value" "1x2"
+			(at 0.254 1.001 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "ae9bb077-ab48-404c-85df-1c70def83620")
+			(effects
+				(font
+					(size 0.719328 0.719328)
+					(thickness 0.093472)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0300d187-914f-494a-9b1a-dff800e852e3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "daefac4d-78f2-4627-bccb-1f69ae66d424")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.85 -1.9)
+			(end -0.85 -0.4)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "14d07e0f-9f60-47ca-b1fc-cf28a5b99a57")
+		)
+		(fp_line
+			(start -0.85 0.4)
+			(end -0.85 1.9)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a4913d8e-5cb7-46d7-89b5-c31d8652cd9d")
+		)
+		(fp_line
+			(start -0.85 1.9)
+			(end 0.85 1.9)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "15b36e69-c758-4646-a0a5-d785ab2f5382")
+		)
+		(fp_line
+			(start 0.85 -1.9)
+			(end -0.85 -1.9)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f8c09896-1290-4a5e-b5a0-7a3ffc0539aa")
+		)
+		(fp_line
+			(start 0.85 -0.4)
+			(end 0.85 -1.9)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "78a7e354-0ee3-4b6d-a770-33953d859354")
+		)
+		(fp_line
+			(start 0.85 1.9)
+			(end 0.85 0.4)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a5eed70e-3b3e-4ad7-aa1e-580edf261409")
+		)
+		(fp_arc
+			(start -0.85 -0.4)
+			(mid -0.597168 -0.000001)
+			(end -0.849998 0.399999)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "23c32d16-eb10-4875-a36a-7891609cb7c1")
+		)
+		(fp_arc
+			(start 0.85 0.4)
+			(mid 0.597168 0.000001)
+			(end 0.849998 -0.399999)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "9abd05a1-0108-4886-8321-3bed939488d3")
+		)
+		(fp_poly
+			(pts
+				(xy -0.25 -0.75) (xy 0.25 -0.75) (xy 0.25 -1.25) (xy -0.25 -1.25)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "28199b7d-2738-46e5-81d4-d88e2c418566")
+		)
+		(fp_poly
+			(pts
+				(xy -0.25 1.25) (xy 0.25 1.25) (xy 0.25 0.75) (xy -0.25 0.75)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "71eed04a-5247-45dd-bc6d-508e08760218")
+		)
+		(fp_text user "1"
+			(at -0.65 1.75 0)
+			(layer "F.SilkS")
+			(uuid "e73d08b8-54b4-4d9a-a95d-e671b4e59572")
+			(effects
+				(font
+					(size 0.280416 0.280416)
+					(thickness 0.024384)
+				)
+				(justify left bottom)
+			)
+		)
+		(pad "1" thru_hole circle
+			(at 0 1)
+			(size 1.408 1.408)
+			(drill 0.9)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.0508)
+			(thermal_bridge_angle 0)
+			(uuid "4121150a-f704-4dc2-b2ac-5ff6efacf06a")
+		)
+		(pad "2" thru_hole circle
+			(at 0 -1)
+			(size 1.408 1.408)
+			(drill 0.9)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.0508)
+			(thermal_bridge_angle 0)
+			(uuid "1ce55bdb-eff3-41b2-8ce5-f67264353c57")
+		)
+		(embedded_fonts no)
+	)
+)

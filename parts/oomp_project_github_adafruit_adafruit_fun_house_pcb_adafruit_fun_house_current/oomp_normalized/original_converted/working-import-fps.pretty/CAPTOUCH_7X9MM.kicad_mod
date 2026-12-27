@@ -1,0 +1,187 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "CAPTOUCH_7X9MM"
+		(layer "F.Cu")
+		(property "Reference" "REF**"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(uuid "b0e29596-30b2-42db-bba6-3fe5e60699e4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "f35fd5d1-df87-4228-bc15-7dc71e86189f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "253b46c5-f322-457a-8cdf-7d1dc0bfbd28")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "451a49f0-dfe8-49c4-ba07-0d7eaf1555a6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -4.75 2)
+			(end -4.75 -2)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a9e6e78f-5325-45b5-aff3-86d3afd2fb84")
+		)
+		(fp_line
+			(start -3 -3.75)
+			(end 3 -3.75)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "4302cc62-c5d3-4d9c-b770-bb975274888b")
+		)
+		(fp_line
+			(start 3 3.75)
+			(end -3 3.75)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "f72a8951-bccb-4343-bc86-7af63e182264")
+		)
+		(fp_line
+			(start 4.75 -2)
+			(end 4.75 2)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "6ef36ba9-b888-47f7-aa9c-d2c3d08fe5f0")
+		)
+		(fp_arc
+			(start -4.75 -2)
+			(mid -4.237436 -3.237437)
+			(end -2.999999 -3.749999)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "03d1e0e2-1997-471c-ae61-43b63f87fe4e")
+		)
+		(fp_arc
+			(start -3 3.75)
+			(mid -4.237438 3.237437)
+			(end -4.750001 1.999999)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "353d24bc-a960-4947-8143-76fd4dee8a21")
+		)
+		(fp_arc
+			(start 3 -3.75)
+			(mid 4.237438 -3.237437)
+			(end 4.750001 -1.999999)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a7f4a27b-9280-4449-b5de-b42638356226")
+		)
+		(fp_arc
+			(start 4.75 2)
+			(mid 4.237436 3.237437)
+			(end 2.999999 3.749999)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "8d107aec-a158-464e-b416-697d9a985e59")
+		)
+		(pad "P$1" smd roundrect
+			(at 0 0)
+			(size 9 7)
+			(layers "F.Cu")
+			(roundrect_rratio 0.25)
+			(solder_mask_margin 0.0508)
+			(solder_paste_margin 0)
+			(zone_connect 2)
+			(thermal_bridge_angle 0)
+			(uuid "53ab6a12-8926-4548-bb75-ba6620d9b1c0")
+		)
+		(zone
+			(layer "B.Cu")
+			(uuid "9e1b982b-fa21-49e1-a7e3-f5d7ddaf81d2")
+			(hatch edge 0.5)
+			(connect_pads
+				(clearance 0)
+			)
+			(min_thickness 0.25)
+			(keepout
+				(tracks not_allowed)
+				(vias not_allowed)
+				(pads not_allowed)
+				(copperpour not_allowed)
+				(footprints allowed)
+			)
+			(placement
+				(enabled no)
+				(sheetname "")
+			)
+			(fill
+				(thermal_gap 0.5)
+				(thermal_bridge_width 0.5)
+				(island_removal_mode 0)
+			)
+			(polygon
+				(pts
+					(xy 3.75 4.75) (xy -3.75 4.75) (xy -3.75 4.75) (xy -4.03463 4.729643) (xy -4.313465 4.668986) (xy -4.58083 4.569264)
+					(xy -4.831282 4.432507) (xy -5.059721 4.261499) (xy -5.261499 4.059721) (xy -5.432507 3.831282)
+					(xy -5.569264 3.58083) (xy -5.668986 3.313465) (xy -5.729643 3.03463) (xy -5.75 2.75) (xy -5.75 -2.75)
+					(xy -5.75 -2.75) (xy -5.729643 -3.03463) (xy -5.668986 -3.313465) (xy -5.569264 -3.58083) (xy -5.432507 -3.831282)
+					(xy -5.261499 -4.059721) (xy -5.059721 -4.261499) (xy -4.831282 -4.432507) (xy -4.58083 -4.569264)
+					(xy -4.313465 -4.668986) (xy -4.03463 -4.729643) (xy -3.75 -4.75) (xy 3.75 -4.75) (xy 3.75 -4.75)
+					(xy 4.03463 -4.729643) (xy 4.313465 -4.668986) (xy 4.58083 -4.569264) (xy 4.831282 -4.432507) (xy 5.059721 -4.261499)
+					(xy 5.261499 -4.059721) (xy 5.432507 -3.831282) (xy 5.569264 -3.58083) (xy 5.668986 -3.313465)
+					(xy 5.729643 -3.03463) (xy 5.75 -2.75) (xy 5.75 2.75) (xy 5.75 2.75) (xy 5.729643 3.03463) (xy 5.668986 3.313465)
+					(xy 5.569264 3.58083) (xy 5.432507 3.831282) (xy 5.261499 4.059721) (xy 5.059721 4.261499) (xy 4.831282 4.432507)
+					(xy 4.58083 4.569264) (xy 4.313465 4.668986) (xy 4.03463 4.729643)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+)

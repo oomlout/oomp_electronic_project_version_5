@@ -1,0 +1,106 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "PAD-1.5X2.0"
+		(layer "F.Cu")
+		(descr "1.5 x 2.0mm SMT pad (no solder paste)")
+		(property "Reference" "REF**"
+			(at 1.1 0 0)
+			(layer "F.SilkS")
+			(uuid "0a8d69dc-a4dc-4864-a435-b67818c77198")
+			(effects
+				(font
+					(size 0.666496 0.666496)
+					(thickness 0.146304)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "PAD-1.5X2.0"
+			(at 1.1 0.7 0)
+			(layer "F.Fab")
+			(uuid "799b876d-5c4d-444b-8969-ecbe1f003c5f")
+			(effects
+				(font
+					(size 0.36576 0.36576)
+					(thickness 0.04064)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d3259f00-9e59-4d7b-b50b-093d8ac8e5ae")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0e95fde6-1e19-4b19-89bf-c62bc70ea97e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.95 -1.2)
+			(end 0.95 -1.2)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "350cc47b-af5b-4d93-a027-6ef9f339f23e")
+		)
+		(fp_line
+			(start -0.95 1.2)
+			(end -0.95 -1.2)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "320cb607-0325-492f-8ce8-1c2771998808")
+		)
+		(fp_line
+			(start 0.95 -1.2)
+			(end 0.95 1.2)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b351559b-b30d-4bad-b61c-e5a2bf0baf16")
+		)
+		(fp_line
+			(start 0.95 1.2)
+			(end -0.95 1.2)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a616a3dc-b4e2-454c-8706-a60cd7489c3f")
+		)
+		(pad "P$1" smd rect
+			(at 0 0)
+			(size 1.5 2)
+			(layers "F.Cu" "F.Mask")
+			(solder_mask_margin 0.0508)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "600679b8-6e82-430d-b02f-86e5e2ccaa01")
+		)
+		(embedded_fonts no)
+	)
+)

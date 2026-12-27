@@ -1,0 +1,99 @@
+connector_overrides:
+  GND0:
+    pins:
+      TAP:
+        description: Sensor ground return
+        name: GND
+  SCL1:
+    pins:
+      TAP:
+        description: I2C clock shared with SCL2
+        name: SCL
+  SCL2:
+    pins:
+      TAP:
+        description: I2C clock shared with SCL1
+        name: SCL
+  SDA1:
+    pins:
+      TAP:
+        description: I2C data shared with SDA2
+        name: SDA
+  SDA2:
+    pins:
+      TAP:
+        description: I2C data shared with SDA1
+        name: SDA
+  VCC0:
+    pins:
+      TAP:
+        description: Supply to U2 and pull-ups
+        name: 3.3V
+distributors: []
+generation_command: python action_generate.py --filter oomp_project_github_adafruit_adafruit_flora_tsl2561_lux_sensor_pcb_adafruit_flora_tsl2561_lux_current
+id: oomp_project_github_adafruit_adafruit_flora_tsl2561_lux_sensor_pcb_adafruit_flora_tsl2561_lux_current
+link_github: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_adafruit_adafruit_flora_tsl2561_lux_sensor_pcb_adafruit_flora_tsl2561_lux_current
+link_main: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_adafruit_adafruit_flora_tsl2561_lux_sensor_pcb_adafruit_flora_tsl2561_lux_current
+link_redirect: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_adafruit_adafruit_flora_tsl2561_lux_sensor_pcb_adafruit_flora_tsl2561_lux_current
+manufacturers: []
+name: oomp_project_github_adafruit_adafruit_flora_tsl2561_lux_sensor_pcb_adafruit_flora_tsl2561_lux_current
+name_proper: Project adafruit/Adafruit-Flora-TSL2561-Lux-Sensor-PCB Adafruit Flora
+  TSL2561 Lux current
+name_readable: Project adafruit/Adafruit-Flora-TSL2561-Lux-Sensor-PCB Adafruit Flora
+  TSL2561 Lux current
+name_short: Project adafruit/Adafruit-Flora-TSL2561-Lux-Sensor-PCB Adafruit Flora
+  TSL2561 Lux current
+name_space: oomp project github adafruit adafruit flora tsl2561 lux sensor pcb adafruit
+  flora tsl2561 lux current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: adafruit_flora_tsl2561_lux
+project_board_name: Adafruit Flora TSL2561 Lux
+project_board_url: https://github.com/adafruit/Adafruit-Flora-TSL2561-Lux-Sensor-PCB/blob/master/Adafruit%20Flora%20TSL2561%20Lux.brd
+project_file_basename: Adafruit Flora TSL2561 Lux
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: ''
+project_file_path: Adafruit Flora TSL2561 Lux
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/adafruit/Adafruit-Flora-TSL2561-Lux-Sensor-PCB.git
+project_github_repository: Adafruit-Flora-TSL2561-Lux-Sensor-PCB
+project_github_url: https://github.com/adafruit/Adafruit-Flora-TSL2561-Lux-Sensor-PCB
+project_github_user: adafruit
+project_match_blocked: {}
+project_match_overrides: {}
+project_products:
+- product_id: '1246'
+  product_url: https://www.adafruit.com/product/1246
+  provider: adafruit
+  title: Adafruit Flora TSL2561 Lux Sensor
+project_review_notes:
+- The six plated sewing pads include two contacts each on SDA and SCL. Eagle GND and
+  VCC appear as GND0 and VCC0 in the converted PCB. The pads and SJ1 are board features.
+- SJ1 selects the address. Its centre land reaches U2 ADR, with ground on land 1 and
+  3.3 V on land 3.
+project_source_format: eagle
+project_sparse_checkout: false
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_flora_tsl2561_lux_sensor_pcb
+taxonomy_6: adafruit_flora_tsl2561_lux
+taxonomy_7: current

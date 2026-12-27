@@ -1,8 +1,12 @@
-format: missing
+format: eagle
 upstream_repository: https://github.com/adafruit/Adafruit_Learning_System_Guides.git
 upstream_ref: main
 upstream_design: ItsyBitsy/ItsyBitsy_Keybow/ItsyBitsy_Keybow_04
-files: []
-warnings:
-- No saved board design found; source acquisition required.
-- Legacy source acquisition recorded an error; see archived data/error.txt.
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/adafruit/Adafruit_Learning_System_Guides/main/ItsyBitsy/ItsyBitsy_Keybow/ItsyBitsy_Keybow_04.brd
+  sha256: 664482b6067a504d3faa465279fed7dea22f336199c03ca701fd1285a5bc4c54
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/adafruit/Adafruit_Learning_System_Guides/main/ItsyBitsy/ItsyBitsy_Keybow/ItsyBitsy_Keybow_04.sch
+  sha256: 01a4b9830f59b3f2c3a7d7bdcb422644a34fcad9fe7b33fb809e59c120decf29
+warnings: []

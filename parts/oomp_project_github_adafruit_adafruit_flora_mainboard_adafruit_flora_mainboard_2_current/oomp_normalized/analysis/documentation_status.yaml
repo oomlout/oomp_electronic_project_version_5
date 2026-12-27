@@ -1,0 +1,82 @@
+id: oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_2_current
+title: adafruit flora mainboard 2
+manufacturer: adafruit
+revision: current
+function:
+- radio
+- microcontroller
+function_source: inferred
+complexity: moderate
+interface:
+- SPI
+form_factor:
+- Near square bounds
+block_part_id: []
+functional_blocks: pending
+width: 44.4503
+height: 44.196
+components: 33
+pins: 21
+layers: 2
+tracks: 419
+vias: 47
+sheet_count: 1
+net_count: 39
+plots:
+- F.Cu
+- B.Cu
+- F.Silkscreen
+- B.Silkscreen
+- Edge.Cuts
+schematic_scope: project
+source_hashes_match: true
+source_files: 2
+pcb_hashes_agree: true
+interface_nets:
+  SPI:
+  - MISO
+  - MOSI
+  - SCK
+status:
+  identification:
+    state: verified
+    evidence:
+    - config/part_details/oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_2_current/working.yaml
+    - config/part_details/oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_2_current/original/source_manifest.yaml
+    - parts/oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_2_current/oomp_normalized/presentation/bom.csv
+    next_action: Confirm the board marking against the source revision.
+  mechanical:
+    state: verified
+    evidence:
+    - config/part_details/oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_2_current/working.yaml
+    - parts/oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_2_current/oomp_normalized/presentation/images/dimensions_a4.pdf
+    - parts/oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_2_current/oomp_normalized/generated_reference.json
+    - parts/oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_2_current/oomp_normalized/mcp_assets/layers.json
+    next_action: Check printed dimensions and hole centres against the physical board.
+  electrical:
+    state: partial
+    evidence:
+    - parts/oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_2_current/oomp_normalized/presentation/bom.csv
+    - parts/oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_2_current/oomp_normalized/presentation/pinout.csv
+    - parts/oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_2_current/oomp_normalized/mcp_assets/schematic/sheets.pdf
+    - parts/oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_2_current/oomp_normalized/mcp_assets/schematic/netlist.json
+    - parts/oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_2_current/oomp_normalized/mcp_assets/layers.json
+    - parts/oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_2_current/oomp_normalized/mcp_assets/routing.json
+    next_action: Resolve blank pin nets against the schematic.
+  explanation:
+    state: missing
+    evidence: []
+    next_action: Await the functional block analysis and diagram, then check their references.
+  illustrations:
+    state: partial
+    evidence:
+    - parts/oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_2_current/oomp_normalized/presentation/previews/board.webp
+    - parts/oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_2_current/oomp_normalized/presentation/board_reference.pdf
+    next_action: Assess pad and net evidence for an identification guide after the pilot.
+  review:
+    state: missing
+    evidence: []
+    next_action: Obtain a named, dated documentation review with scope and findings.
+applicability:
+  sheet_annotations: pending
+  outline_overlay: pending
