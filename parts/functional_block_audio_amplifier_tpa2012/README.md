@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tpa2012
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [audio](../functional_block_audio/README.md) / [amplifier](../functional_block_audio_amplifier/README.md) / [tpa2012](../functional_block_audio_amplifier_tpa2012/README.md)
 
-[functional_block_audio_amplifier_tpa2012](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from a88a2d](../oomp_project_github_adafruit_adafruit_music_maker_feather_wing_pcb_adafruit_vs1053_amp_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_music_maker_feather_wing_pcb_adafruit_vs1053_amp_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/audio/amplifier/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit VS1053 Amp Feather Wing · B2
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/audio/amplifier/tpa2012/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit VS1053 Amp Feather Wing · a88a2d](../oomp_project_github_adafruit_adafruit_music_maker_feather_wing_pcb_adafruit_vs1053_amp_feather_wing_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_music_maker_feather_wing_pcb_adafruit_vs1053_amp_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

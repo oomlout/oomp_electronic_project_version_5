@@ -1,26 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Vs1000
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [audio](../functional_block_audio/README.md) / [decoder](../functional_block_audio_decoder/README.md) / [vs1000](../functional_block_audio_decoder_vs1000/README.md)
 
-[functional_block_audio_decoder_vs1000](README.md)
+**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 95f0d6](../oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_with_amp_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_with_amp_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/audio/decoder/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit EZ SFX with Amp · B1
+- [example_0002](example/example_0002/README.md) · Spark Fun Lil Soundie Audio Player · B1
+- [example_0003](example/example_0003/README.md) · Spectacle Audio Output Board · B41
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/audio/decoder/vs1000/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/audio/decoder/vs1000/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit EZ SFX with Amp · 95f0d6](../oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_with_amp_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_with_amp_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Spark Fun Lil Soundie Audio Player · 4bbca2](../oomp_project_github_sparkfun_lil_soundie_audio_player_spark_fun_lil_soundie_audio_player_current/README.md) | [B1](../oomp_project_github_sparkfun_lil_soundie_audio_player_spark_fun_lil_soundie_audio_player_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Spectacle Audio Output Board · e46747](../oomp_project_github_sparkfun_spectacle_audio_output_board_spectacle_audio_output_board_current/README.md) | [B41](../oomp_project_github_sparkfun_spectacle_audio_output_board_spectacle_audio_output_board_current/oomp_normalized/presentation/functional_blocks.html#B41) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

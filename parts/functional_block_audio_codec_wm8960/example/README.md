@@ -1,0 +1,11 @@
+<!-- block-examples:start -->
+# Wm8960 examples
+
+[Parent function](../README.md) · 3 distinct designs · 3 occurrences
+
+| Example | Source board | Maker | Placements | Uses |
+|---|---|---|---:|---:|
+| [example_0001](example_0001/README.md) | Adafruit Brain Craft HAT · 8bab97 | adafruit | 1 | 1 |
+| [example_0002](example_0002/README.md) | Adafruit Voice Bonnet · e32465 | adafruit | 1 | 1 |
+| [example_0003](example_0003/README.md) | Stereo Audio Codec Breakout WM8960 · 1e04fb | sparkfun | 1 | 1 |
+<!-- block-examples:end -->

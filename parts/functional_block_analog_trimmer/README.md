@@ -1,30 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Trimmer
 
-**7 boards** · 7 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [analog](../functional_block_analog/README.md) / [trimmer](../functional_block_analog_trimmer/README.md)
 
-[functional_block_analog_trimmer](README.md)
+**7 designs** · 7 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from adfaa1](../oomp_project_github_adafruit_adafruit_tpl5110_power_timer_breakout_pcb_adafruit_tpl5110_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_tpl5110_power_timer_breakout_pcb_adafruit_tpl5110_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/analog/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit STSPIN220 Stepper Motor Driver · B1
+- [example_0002](example/example_0002/README.md) · Adafruit TMC2209 Stepper Motor Driver · B1
+- [example_0003](example/example_0003/README.md) · I2C SPI LCD STEMMA Backpack · B8
+- [example_0004](example/example_0004/README.md) · Adafruit TPL5110 · B4
+- [example_0005](example/example_0005/README.md) · Serial LCD Backpack · B3
 
-### Subcategories
+[All 7 examples](example/README.md)
 
-- [adafruit](../../navigation/functional_block/analog/trimmer/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/analog/trimmer/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TPL5110 · adfaa1](../oomp_project_github_adafruit_adafruit_tpl5110_power_timer_breakout_pcb_adafruit_tpl5110_current/README.md) | [B4](../oomp_project_github_adafruit_adafruit_tpl5110_power_timer_breakout_pcb_adafruit_tpl5110_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Serial LCD Backpack · 16803c](../oomp_project_github_sparkfun_serial_enabled_lcd_backpack_serial_lcd_backpack_current/README.md) | [B3](../oomp_project_github_sparkfun_serial_enabled_lcd_backpack_serial_lcd_backpack_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [I2C SPI LCD STEMMA Backpack · 9ffbca](../oomp_project_github_adafruit_adafruit_i2_c_spi_lcd_backpack_pcb_i2c_spi_lcd_stemma_backpack_current/README.md) | [B8](../oomp_project_github_adafruit_adafruit_i2_c_spi_lcd_backpack_pcb_i2c_spi_lcd_stemma_backpack_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-| [Adafruit STSPIN220 Stepper Motor Driver · 6a1dc0](../oomp_project_github_adafruit_adafruit_stspin220_stepper_motor_driver_breakout_board_pcb_adafruit_stspin220_stepper_motor_driver_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_stspin220_stepper_motor_driver_breakout_board_pcb_adafruit_stspin220_stepper_motor_driver_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit TMC2209 Stepper Motor Driver · 8fbb61](../oomp_project_github_adafruit_adafruit_tmc2209_breakout_pcb_adafruit_tmc2209_stepper_motor_driver_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_tmc2209_breakout_pcb_adafruit_tmc2209_stepper_motor_driver_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Big Easy Driver · 6aaae5](../oomp_project_github_sparkfun_big_easy_driver_big_easy_driver_current/README.md) | [B21](../oomp_project_github_sparkfun_big_easy_driver_big_easy_driver_current/oomp_normalized/presentation/functional_blocks.html#B21) | layout_001 | proposed |
-| [Easy Driver · 2b196a](../oomp_project_github_sparkfun_easy_driver_easy_driver_current/README.md) | [B22](../oomp_project_github_sparkfun_easy_driver_easy_driver_current/oomp_normalized/presentation/functional_blocks.html#B22) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

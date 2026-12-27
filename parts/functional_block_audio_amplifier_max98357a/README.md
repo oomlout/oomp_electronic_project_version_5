@@ -1,24 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Max98357a
 
-**2 boards** · 4 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [audio](../functional_block_audio/README.md) / [amplifier](../functional_block_audio_amplifier/README.md) / [max98357a](../functional_block_audio_amplifier_max98357a/README.md)
 
-[functional_block_audio_amplifier_max98357a](README.md)
+**3 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 9e0caa](../oomp_project_github_adafruit_adafruit_stereo_speaker_bonnet_pcb_adafruit_speaker_bonnet_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_stereo_speaker_bonnet_pcb_adafruit_speaker_bonnet_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/audio/amplifier/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Speaker Bonnet Original · B1
+- [example_0002](example/example_0002/README.md) · Adafruit Speaker Bonnet · B1
+- [example_0003](example/example_0003/README.md) · Adafruit Speaker Bonnet · B2
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/audio/amplifier/max98357a/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Speaker Bonnet · 9e0caa](../oomp_project_github_adafruit_adafruit_stereo_speaker_bonnet_pcb_adafruit_speaker_bonnet_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_stereo_speaker_bonnet_pcb_adafruit_speaker_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Speaker Bonnet Original · 6f5c5e](../oomp_project_github_adafruit_adafruit_stereo_speaker_bonnet_pcb_adafruit_speaker_bonnet_original_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_stereo_speaker_bonnet_pcb_adafruit_speaker_bonnet_original_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

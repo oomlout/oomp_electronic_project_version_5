@@ -1,28 +1,28 @@
-<!-- functional-block:start -->
+<!-- block-examples:start -->
 # Audio
 
-<!-- square:start -->
-[Browse by function](../../docs/functional_blocks/audio/README.md) · [functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md)
+[functional_block](../functional_block/README.md) / [audio](../functional_block_audio/README.md)
 
-[<img width="360" src="../oomp_project_github_sparkfun_red_bot_buzzer_red_bot_buzzer_current/oomp_normalized/presentation/module_square.svg" alt="0c8ef1 modules">](../oomp_project_github_sparkfun_red_bot_buzzer_red_bot_buzzer_current/README.md#inside-the-board)
+## More specific functions
 
-[Red Bot Buzzer · 0c8ef1](../oomp_project_github_sparkfun_red_bot_buzzer_red_bot_buzzer_current/README.md#inside-the-board) · [Open B1 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0c8ef1&block=B1)
-<!-- square:end -->
+- [Adc](../functional_block_audio_adc/README.md)
+- [Amplifier](../functional_block_audio_amplifier/README.md)
+- [Buzzer](../functional_block_audio_buzzer/README.md)
+- [Codec](../functional_block_audio_codec/README.md)
+- [Coupling](../functional_block_audio_coupling/README.md)
+- [Dac](../functional_block_audio_dac/README.md)
+- [Decoder](../functional_block_audio_decoder/README.md)
+- [Filter](../functional_block_audio_filter/README.md)
+- [Input](../functional_block_audio_input/README.md)
+- [Input filter](../functional_block_audio_input_filter/README.md)
+- [Microphone](../functional_block_audio_microphone/README.md)
+- [Output](../functional_block_audio_output/README.md)
+- [Output filter](../functional_block_audio_output_filter/README.md)
+- [Playback](../functional_block_audio_playback/README.md)
+- [Player](../functional_block_audio_player/README.md)
+- [Speaker](../functional_block_audio_speaker/README.md)
+- [Spectrum analyzer](../functional_block_audio_spectrum_analyzer/README.md)
+- [Speech synthesizer](../functional_block_audio_speech_synthesizer/README.md)
 
-
-
-Function · 0 boards · 0 occurrences
-
-**Analog** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[audio](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/audio)
-
-[Parent module](../functional_block/README.md) · [All functional blocks](../functional_block/README.md)
-
-### Awaiting examples
-
-[Amplifier](../functional_block_audio_amplifier/README.md) · [Microphone](../functional_block_audio_microphone/README.md)
-
-No examples assigned yet.
-
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

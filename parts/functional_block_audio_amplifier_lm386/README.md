@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Lm386
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [audio](../functional_block_audio/README.md) / [amplifier](../functional_block_audio_amplifier/README.md) / [lm386](../functional_block_audio_amplifier_lm386/README.md)
 
-[functional_block_audio_amplifier_lm386](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from b5deec](../oomp_project_github_sparkfun_fab_fm_kit_fabfm_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_fab_fm_kit_fabfm_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/audio/amplifier/README.md)
+- [example_0001](example/example_0001/README.md) · fabfm · B2
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/audio/amplifier/lm386/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [fabfm · b5deec](../oomp_project_github_sparkfun_fab_fm_kit_fabfm_current/README.md) | [B2](../oomp_project_github_sparkfun_fab_fm_kit_fabfm_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

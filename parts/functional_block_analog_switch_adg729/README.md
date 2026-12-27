@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Adg729
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [analog](../functional_block_analog/README.md) / [switch](../functional_block_analog_switch/README.md) / [adg729](../functional_block_analog_switch_adg729/README.md)
 
-[functional_block_analog_switch_adg729](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 4fa532](../oomp_project_github_adafruit_adafruit_adg729_dual_1_to_4_analog_matrix_switch_pcb_adafruit_adg729_dual_1_to_4_analog_switch_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_adg729_dual_1_to_4_analog_matrix_switch_pcb_adafruit_adg729_dual_1_to_4_analog_switch_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/analog/switch/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit ADG729 Dual 1 to 4 Analog Switch · B1
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/analog/switch/adg729/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit ADG729 Dual 1 to 4 Analog Switch · 4fa532](../oomp_project_github_adafruit_adafruit_adg729_dual_1_to_4_analog_matrix_switch_pcb_adafruit_adg729_dual_1_to_4_analog_switch_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_adg729_dual_1_to_4_analog_matrix_switch_pcb_adafruit_adg729_dual_1_to_4_analog_switch_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

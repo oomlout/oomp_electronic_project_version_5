@@ -1,29 +1,17 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Voltage divider
 
-**5 boards** · 5 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [analog](../functional_block_analog/README.md) / [voltage_divider](../functional_block_analog_voltage_divider/README.md)
 
-[functional_block_analog_voltage_divider](README.md)
+**5 designs** · 5 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from a706c6](../oomp_project_github_sparkfun_x_qwiic_power_meter_acs37800_qwiic_power_meter_acs37800_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_x_qwiic_power_meter_acs37800_qwiic_power_meter_acs37800_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/analog/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit 2.4in TFT Feather Wing · B1
+- [example_0002](example/example_0002/README.md) · TSH82 Configurable Op Amp Board · B1
+- [example_0003](example/example_0003/README.md) · Weather Shield · B1
+- [example_0004](example/example_0004/README.md) · Spark Fun Pro Driver TC78 H670 FTG · B1
+- [example_0005](example/example_0005/README.md) · SparkFun Power Meter - ACS37800 (Qwiic) · B1
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/analog/voltage_divider/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/analog/voltage_divider/sparkfun/README.md)
-- [sparkfun_x](../../navigation/functional_block/analog/voltage_divider/sparkfun_x/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Power Meter - ACS37800 (Qwiic) · a706c6](../oomp_project_github_sparkfun_x_qwiic_power_meter_acs37800_qwiic_power_meter_acs37800_current/README.md) | [B1](../oomp_project_github_sparkfun_x_qwiic_power_meter_acs37800_qwiic_power_meter_acs37800_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit 2.4in TFT Feather Wing · e177d4](../oomp_project_github_adafruit_adafruit_2_4_tft_feather_wing_pcb_adafruit_2_4in_tft_feather_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_2_4_tft_feather_wing_pcb_adafruit_2_4in_tft_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Pro Driver TC78 H670 FTG · 89dc16](../oomp_project_github_sparkfun_spark_fun_pro_driver_tc78_h670_ftg_spark_fun_pro_driver_tc78_h670_ftg_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_pro_driver_tc78_h670_ftg_spark_fun_pro_driver_tc78_h670_ftg_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [TSH82 Configurable Op Amp Board · 0da52a](../oomp_project_github_sparkfun_tsh82_configurable_op_amp_board_tsh82_configurable_op_amp_board_current/README.md) | [B1](../oomp_project_github_sparkfun_tsh82_configurable_op_amp_board_tsh82_configurable_op_amp_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Weather Shield · 59aae8](../oomp_project_github_sparkfun_weather_shield_weather_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_weather_shield_weather_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

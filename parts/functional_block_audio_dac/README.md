@@ -1,31 +1,22 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Dac
 
-**7 boards** · 7 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [audio](../functional_block_audio/README.md) / [dac](../functional_block_audio_dac/README.md)
 
-[functional_block_audio_dac](README.md)
+**5 designs** · 5 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 16b84b](../oomp_project_github_adafruit_adafruit_pcm510x_i2_s_dac_pcb_adafruit_pcm510x_i2_s_dac_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_pcm510x_i2_s_dac_pcb_adafruit_pcm510x_i2_s_dac_current/oomp_normalized/presentation/functional_blocks.png)
+## More specific functions
 
-[Parent category](../../navigation/functional_block/audio/README.md)
+- [Pcm5100](../functional_block_audio_dac_pcm5100/README.md)
+- [Uda1334](../functional_block_audio_dac_uda1334/README.md)
 
-### Subcategories
+## Examples
 
-- [adafruit](../../navigation/functional_block/audio/dac/adafruit/README.md)
-- [pcm5100](../../navigation/functional_block/audio/dac/pcm5100/README.md)
-- [uda1334](../../navigation/functional_block/audio/dac/uda1334/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit PCM510x I2 S DAC · B1
+- [example_0002](example/example_0002/README.md) · Adafruit Fruit Jam · B47
+- [example_0003](example/example_0003/README.md) · Adafruit PCM5122 I2 S DAC · B1
+- [example_0004](example/example_0004/README.md) · Adafruit UDA1334 I2 S DAC · B1
+- [example_0005](example/example_0005/README.md) · Adafruit TLV320 DAC3100 I2 S DAC · B1
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit PCM510x I2 S DAC · 16b84b](../oomp_project_github_adafruit_adafruit_pcm510x_i2_s_dac_pcb_adafruit_pcm510x_i2_s_dac_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_pcm510x_i2_s_dac_pcb_adafruit_pcm510x_i2_s_dac_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit PCM5122 I2 S DAC · 416d50](../oomp_project_github_adafruit_adafruit_pcm5122_i2_s_dac_pcb_adafruit_pcm5122_i2_s_dac_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_pcm5122_i2_s_dac_pcb_adafruit_pcm5122_i2_s_dac_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit TLV320 DAC3100 I2 S DAC · d9dc20](../oomp_project_github_adafruit_adafruit_tlv320_dac3100_i2_s_dac_pcb_adafruit_tlv320_dac3100_i2_s_dac_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_tlv320_dac3100_i2_s_dac_pcb_adafruit_tlv320_dac3100_i2_s_dac_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit UDA1334 I2 S DAC · 702cc9](../oomp_project_github_adafruit_adafruit_uda1334_a_i2_s_stereo_dac_pcb_adafruit_uda1334_i2_s_dac_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_uda1334_a_i2_s_stereo_dac_pcb_adafruit_uda1334_i2_s_dac_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit I2 S Audio UDA1334 Bonnet · 3ac638](../oomp_project_github_adafruit_adafruit_i2_s_audio_bonnet_for_raspberry_pi_pcb_adafruit_i2_s_audio_uda1334_bonnet_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_i2_s_audio_bonnet_for_raspberry_pi_pcb_adafruit_i2_s_audio_uda1334_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [wavtrigger · 68b822](../oomp_project_github_sparkfun_wav_trigger_wavtrigger_current/README.md) | [B78](../oomp_project_github_sparkfun_wav_trigger_wavtrigger_current/oomp_normalized/presentation/functional_blocks.html#B78) | layout_001 | partial |
-| [Adafruit Fruit Jam · 1eab69](../oomp_project_github_adafruit_adafruit_fruit_jam_pcb_adafruit_fruit_jam_current/README.md) | [B47](../oomp_project_github_adafruit_adafruit_fruit_jam_pcb_adafruit_fruit_jam_current/oomp_normalized/presentation/functional_blocks.html#B47) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Pcm5100
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [audio](../functional_block_audio/README.md) / [dac](../functional_block_audio_dac/README.md) / [pcm5100](../functional_block_audio_dac_pcm5100/README.md)
 
-[functional_block_audio_dac_pcm5100](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 68b822](../oomp_project_github_sparkfun_wav_trigger_wavtrigger_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_wav_trigger_wavtrigger_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/audio/dac/README.md)
+- [example_0001](example/example_0001/README.md) · wavtrigger · B78
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/audio/dac/pcm5100/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [wavtrigger · 68b822](../oomp_project_github_sparkfun_wav_trigger_wavtrigger_current/README.md) | [B78](../oomp_project_github_sparkfun_wav_trigger_wavtrigger_current/oomp_normalized/presentation/functional_blocks.html#B78) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

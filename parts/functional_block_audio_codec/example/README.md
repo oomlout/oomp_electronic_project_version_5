@@ -1,0 +1,11 @@
+<!-- block-examples:start -->
+# Codec examples
+
+[Parent function](../README.md) · 3 distinct designs · 3 occurrences
+
+| Example | Source board | Maker | Placements | Uses |
+|---|---|---|---:|---:|
+| [example_0001](example_0001/README.md) | Spark Fun MP3 Breakout VS1063 · 22d015 | sparkfun | 1 | 1 |
+| [example_0002](example_0002/README.md) | Top p HAT · 8a289e | sparkfun | 1 | 1 |
+| [example_0003](example_0003/README.md) | Spark Fun MP3 Breakout VS1033 D · ffd8c6 | sparkfun | 1 | 1 |
+<!-- block-examples:end -->

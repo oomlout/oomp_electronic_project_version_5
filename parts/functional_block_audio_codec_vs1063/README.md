@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Vs1063
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [audio](../functional_block_audio/README.md) / [codec](../functional_block_audio_codec/README.md) / [vs1063](../functional_block_audio_codec_vs1063/README.md)
 
-[functional_block_audio_codec_vs1063](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 92e5f0](../oomp_project_github_sparkfun_mp3_trigger_mp3_trigger_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_mp3_trigger_mp3_trigger_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/audio/codec/README.md)
+- [example_0001](example/example_0001/README.md) · mp3 trigger · B32
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/audio/codec/vs1063/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [mp3 trigger · 92e5f0](../oomp_project_github_sparkfun_mp3_trigger_mp3_trigger_current/README.md) | [B32](../oomp_project_github_sparkfun_mp3_trigger_mp3_trigger_current/oomp_normalized/presentation/functional_blocks.html#B32) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->
