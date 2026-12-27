@@ -1,0 +1,51 @@
+
+
+<!-- catalogue-blocks:start -->
+# Flex
+
+**28 boards** · 37 examples · No ideal selected
+
+[functional_block_connector_flex](README.md)
+
+[![Example from e22c11](../oomp_project_github_sparkfun_spark_fun_hstx_pth_breakout_spark_fun_hstx_pth_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_hstx_pth_breakout_spark_fun_hstx_pth_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/connector/README.md)
+
+### Subcategories
+
+- [adafruit](../../navigation/functional_block/connector/flex/adafruit/README.md)
+- [sparkfun](../../navigation/functional_block/connector/flex/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [SparkFun HSTX PTH Breakout · e22c11](../oomp_project_github_sparkfun_spark_fun_hstx_pth_breakout_spark_fun_hstx_pth_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_hstx_pth_breakout_spark_fun_hstx_pth_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
+| [Spark Fun RTK Facet External Connector · 8bb00f](../oomp_project_github_sparkfun_spark_fun_rtk_facet_connector_spark_fun_rtk_facet_external_connector_current/README.md) | [B5](../oomp_project_github_sparkfun_spark_fun_rtk_facet_connector_spark_fun_rtk_facet_external_connector_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
+| [SparkFun HSTX to DVI Breakout · dcd7eb](../oomp_project_github_sparkfun_spark_fun_hstx_to_dvi_breakout_spark_fun_hstx_to_dvi_breakout_current/README.md) | [B8](../oomp_project_github_sparkfun_spark_fun_hstx_to_dvi_breakout_spark_fun_hstx_to_dvi_breakout_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
+| [Spark Fun RTK Facet External Connector · 173bc5](../oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_external_connector_current/README.md) | [B5](../oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_external_connector_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
+| [Adafruit FPC Breakout Pi 5 DSI RP2350 HSTX · d66e53](../oomp_project_github_adafruit_adafruit_fpc_breakout_pcb_adafruit_fpc_breakout_pi_5_dsi_rp2350_hstx_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_fpc_breakout_pcb_adafruit_fpc_breakout_pi_5_dsi_rp2350_hstx_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
+| [Adafruit RP2350 HSTX to DVI Adapter · 9df1fd](../oomp_project_github_adafruit_adafruit_rp2350_hstx_to_dvi_adapter_pcb_adafruit_rp2350_hstx_to_dvi_adapter_current/README.md) | [B8](../oomp_project_github_adafruit_adafruit_rp2350_hstx_to_dvi_adapter_pcb_adafruit_rp2350_hstx_to_dvi_adapter_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
+| [Spark Fun RTK Facet Display SD · 3b031c](../oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_display_sd_current/README.md) | [B6](../oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_display_sd_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | partial |
+| [Adafruit 40pin TFT friend · 5a22eb](../oomp_project_github_adafruit_adafruit_40_pin_tft_friend_adafruit_40pin_tft_friend_current/README.md) | [B4](../oomp_project_github_adafruit_adafruit_40_pin_tft_friend_adafruit_40pin_tft_friend_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
+| [Qwiic HUD · 73dbe2](../oomp_project_github_sparkfun_qwiic_transparent_oled_hud_qwiic_hud_current/README.md) | [B9](../oomp_project_github_sparkfun_qwiic_transparent_oled_hud_qwiic_hud_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
+| [Spark Fun RTK Facet Display SD · 53c1be](../oomp_project_github_sparkfun_spark_fun_rtk_facet_display_spark_fun_rtk_facet_display_sd_current/README.md) | [B8](../oomp_project_github_sparkfun_spark_fun_rtk_facet_display_spark_fun_rtk_facet_display_sd_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
+| [SparkFun Qwiic OLED Display (1.5 in., 128x128) · e95960](../oomp_project_github_sparkfun_spark_fun_qwiic_oled_1_5in_spark_fun_qwiic_oled_1_5in_current/README.md) | [B11](../oomp_project_github_sparkfun_spark_fun_qwiic_oled_1_5in_spark_fun_qwiic_oled_1_5in_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
+| [Adafruit STMPE610 · 2a641e](../oomp_project_github_adafruit_adafruit_stmpe610_breakout_pcb_adafruit_stmpe610_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_stmpe610_breakout_pcb_adafruit_stmpe610_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
+| [2 DBarcode Scanner · 5e9350](../oomp_project_github_sparkfun_2_d_barcode_scanner_breakout_2_dbarcode_scanner_current/README.md) | [B8](../oomp_project_github_sparkfun_2_d_barcode_scanner_breakout_2_dbarcode_scanner_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
+| [Adafruit AR1100 · 7f0f0e](../oomp_project_github_adafruit_adafruit_ar1100_resistive_touch_controller_pcb_adafruit_ar1100_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_ar1100_resistive_touch_controller_pcb_adafruit_ar1100_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
+| [Adafruit TSC2007 · daa10f](../oomp_project_github_adafruit_adafruit_tsc2007_pcb_adafruit_tsc2007_current/README.md) | [B10](../oomp_project_github_adafruit_adafruit_tsc2007_pcb_adafruit_tsc2007_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
+| [Adafruit 3.5 inch 480x320 Capacitive Touch Display · 295755](../oomp_project_github_adafruit_3_5inch_tft_breakout_pcb_adafruit_3_5_inch_480x320_capacitive_touch_display_current/README.md) | [B15](../oomp_project_github_adafruit_3_5inch_tft_breakout_pcb_adafruit_3_5_inch_480x320_capacitive_touch_display_current/oomp_normalized/presentation/functional_blocks.html#B15) | layout_001 | partial |
+| [Adafruit RA8875 TFT Breakout · a7745b](../oomp_project_github_adafruit_adafruit_ra8875_breakout_board_pcb_adafruit_ra8875_tft_breakout_current/README.md) | [B12](../oomp_project_github_adafruit_adafruit_ra8875_breakout_board_pcb_adafruit_ra8875_tft_breakout_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
+| [Adafruit TFP401 to 40pin TFT · 4f78bc](../oomp_project_github_adafruit_adafruit_tfp401_hdmi_to_40_pin_tft_pcb_adafruit_tfp401_to_40pin_tft_current/README.md) | [B39](../oomp_project_github_adafruit_adafruit_tfp401_hdmi_to_40_pin_tft_pcb_adafruit_tfp401_to_40pin_tft_current/oomp_normalized/presentation/functional_blocks.html#B39) | layout_001 | partial |
+| [Adafruit Feather RP2040 Think Ink · dc3a29](../oomp_project_github_adafruit_adafruit_feather_rp2040_think_ink_adafruit_feather_rp2040_think_ink_current/README.md) | [B38](../oomp_project_github_adafruit_adafruit_feather_rp2040_think_ink_adafruit_feather_rp2040_think_ink_current/oomp_normalized/presentation/functional_blocks.html#B38) | layout_001 | proposed |
+| [Adafruit Feather RP2350 · f46aa4](../oomp_project_github_adafruit_adafruit_feather_rp2350_pcb_adafruit_feather_rp2350_current/README.md) | [B29](../oomp_project_github_adafruit_adafruit_feather_rp2350_pcb_adafruit_feather_rp2350_current/oomp_normalized/presentation/functional_blocks.html#B29) | layout_001 | partial |
+| [Adafruit Metro RP2350 · 001761](../oomp_project_github_adafruit_adafruit_metro_rp2350_pcb_adafruit_metro_rp2350_current/README.md) | [B34](../oomp_project_github_adafruit_adafruit_metro_rp2350_pcb_adafruit_metro_rp2350_current/oomp_normalized/presentation/functional_blocks.html#B34) | layout_001 | proposed |
+| [Adafruit Qualia Driver · f8eb08](../oomp_project_github_adafruit_adafruit_qualia_driver_pcb_adafruit_qualia_driver_current/README.md) | [B31](../oomp_project_github_adafruit_adafruit_qualia_driver_pcb_adafruit_qualia_driver_current/oomp_normalized/presentation/functional_blocks.html#B31) | layout_001 | proposed |
+| [Adafruit Qualia S3 RGB666 · 9d26c0](../oomp_project_github_adafruit_adafruit_qualia_s3_rgb666_pcb_adafruit_qualia_s3_rgb666_current/README.md) | [B30](../oomp_project_github_adafruit_adafruit_qualia_s3_rgb666_pcb_adafruit_qualia_s3_rgb666_current/oomp_normalized/presentation/functional_blocks.html#B30) | layout_001 | proposed |
+| [Spark Fun RTK Facet L Band Main · d0f9d9](../oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_l_band_main_current/README.md) | [B90](../oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_l_band_main_current/oomp_normalized/presentation/functional_blocks.html#B90) | layout_001 | partial |
+| [Spark Fun RTK Facet Main · 5a96a5](../oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_main_current/README.md) | [B77](../oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_main_current/oomp_normalized/presentation/functional_blocks.html#B77) | layout_001 | proposed |
+| [Spark Fun RTK Express · e8310f](../oomp_project_github_sparkfun_spark_fun_rtk_express_spark_fun_rtk_express_current/README.md) | [B56](../oomp_project_github_sparkfun_spark_fun_rtk_express_spark_fun_rtk_express_current/oomp_normalized/presentation/functional_blocks.html#B56) | layout_001 | proposed |
+| [Spark Fun RTK Express Plus · fd6c1b](../oomp_project_github_sparkfun_spark_fun_rtk_express_plus_spark_fun_rtk_express_plus_current/README.md) | [B59](../oomp_project_github_sparkfun_spark_fun_rtk_express_plus_spark_fun_rtk_express_plus_current/oomp_normalized/presentation/functional_blocks.html#B59) | layout_002 | proposed |
+| [SparkFun IoT RedBoard - RP2350 · 933e6f](../oomp_project_github_sparkfun_spark_fun_io_t_red_board_rp2350_spark_fun_io_t_red_board_rp2350_current/README.md) | [B56](../oomp_project_github_sparkfun_spark_fun_io_t_red_board_rp2350_spark_fun_io_t_red_board_rp2350_current/oomp_normalized/presentation/functional_blocks.html#B56) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

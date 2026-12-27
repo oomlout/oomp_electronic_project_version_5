@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Battery
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_connector_battery_sparkfun_spar_319c6a](README.md)
+
+[![Example from 319c6a](../oomp_project_github_sparkfun_li_power_shield_spark_fun_li_power_shield_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_li_power_shield_spark_fun_li_power_shield_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/connector/battery/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Spark Fun Li Power Shield · 319c6a](../oomp_project_github_sparkfun_li_power_shield_spark_fun_li_power_shield_current/README.md) | [B25](../oomp_project_github_sparkfun_li_power_shield_spark_fun_li_power_shield_current/oomp_normalized/presentation/functional_blocks.html#B25) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

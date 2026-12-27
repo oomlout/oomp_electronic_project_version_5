@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Contact
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_connector_contact_sparkfun_spar_2315f0](README.md)
+
+[![Example from 2315f0](../oomp_project_github_sparkfun_wireless_motor_driver_shield_wireless_motor_driver_shield_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_wireless_motor_driver_shield_wireless_motor_driver_shield_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/connector/contact/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Wireless Motor Driver Shield · 2315f0](../oomp_project_github_sparkfun_wireless_motor_driver_shield_wireless_motor_driver_shield_current/README.md) | [B32](../oomp_project_github_sparkfun_wireless_motor_driver_shield_wireless_motor_driver_shield_current/oomp_normalized/presentation/functional_blocks.html#B32) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

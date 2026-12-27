@@ -1,0 +1,21 @@
+
+
+<!-- catalogue-blocks:start -->
+# Contact
+
+**3 boards** · 3 examples · No ideal selected
+
+[functional_block_connector_contact_adafruit_adaf_5f9cc6_b18](README.md)
+
+[![Example from 5f9cc6](../oomp_project_github_adafruit_adafruit_capacitive_touch_hat_pcb_adafruit_capacitive_touch_hat_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_capacitive_touch_hat_pcb_adafruit_capacitive_touch_hat_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/connector/contact/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit Capacitive Touch HAT · 5f9cc6](../oomp_project_github_adafruit_adafruit_capacitive_touch_hat_pcb_adafruit_capacitive_touch_hat_current/README.md) | [B18](../oomp_project_github_adafruit_adafruit_capacitive_touch_hat_pcb_adafruit_capacitive_touch_hat_current/oomp_normalized/presentation/functional_blocks.html#B18) | layout_001 | proposed |
+| [Adafruit MPR121 Capacitive Touch Shield · e347ff](../oomp_project_github_adafruit_adafruit_mpr121_capacitive_touch_shield_pcb_adafruit_mpr121_capacitive_touch_shield_current/README.md) | [B23](../oomp_project_github_adafruit_adafruit_mpr121_capacitive_touch_shield_pcb_adafruit_mpr121_capacitive_touch_shield_current/oomp_normalized/presentation/functional_blocks.html#B23) | layout_002 | proposed |
+| [Adafruit MPR121 Capacitive Touch Shield Original · 598fea](../oomp_project_github_adafruit_adafruit_mpr121_capacitive_touch_shield_pcb_adafruit_mpr121_capacitive_touch_shield_original_current/README.md) | [B20](../oomp_project_github_adafruit_adafruit_mpr121_capacitive_touch_shield_pcb_adafruit_mpr121_capacitive_touch_shield_original_current/oomp_normalized/presentation/functional_blocks.html#B20) | layout_003 | proposed |
+<!-- catalogue-blocks:end -->

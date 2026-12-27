@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Audio
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_connector_audio_sparkfun_spar_7e0f2f](README.md)
+
+[![Example from 7e0f2f](../oomp_project_github_sparkfun_si4703_fm_tuner_evaluation_board_spark_fun_si4703_eval_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_si4703_fm_tuner_evaluation_board_spark_fun_si4703_eval_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/connector/audio/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Spark Fun Si4703 Eval · 7e0f2f](../oomp_project_github_sparkfun_si4703_fm_tuner_evaluation_board_spark_fun_si4703_eval_current/README.md) | [B13](../oomp_project_github_sparkfun_si4703_fm_tuner_evaluation_board_spark_fun_si4703_eval_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

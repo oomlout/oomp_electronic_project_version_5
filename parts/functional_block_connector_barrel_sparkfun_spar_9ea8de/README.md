@@ -1,0 +1,21 @@
+
+
+<!-- catalogue-blocks:start -->
+# Barrel
+
+**3 boards** · 3 examples · No ideal selected
+
+[functional_block_connector_barrel_sparkfun_spar_9ea8de](README.md)
+
+[![Example from 9ea8de](../oomp_project_github_sparkfun_black_board_artemis_black_board_artemis_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_black_board_artemis_black_board_artemis_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/connector/barrel/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Black Board Artemis · 9ea8de](../oomp_project_github_sparkfun_black_board_artemis_black_board_artemis_current/README.md) | [B30](../oomp_project_github_sparkfun_black_board_artemis_black_board_artemis_current/oomp_normalized/presentation/functional_blocks.html#B30) | layout_001 | proposed |
+| [Black Board Artemis ATP · 4be990](../oomp_project_github_sparkfun_black_board_artemis_atp_black_board_artemis_atp_current/README.md) | [B32](../oomp_project_github_sparkfun_black_board_artemis_atp_black_board_artemis_atp_current/oomp_normalized/presentation/functional_blocks.html#B32) | layout_001 | proposed |
+| [Red Board Artemis ATP · f8ee81](../oomp_project_github_sparkfun_red_board_artemis_atp_red_board_artemis_atp_current/README.md) | [B31](../oomp_project_github_sparkfun_red_board_artemis_atp_red_board_artemis_atp_current/oomp_normalized/presentation/functional_blocks.html#B31) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

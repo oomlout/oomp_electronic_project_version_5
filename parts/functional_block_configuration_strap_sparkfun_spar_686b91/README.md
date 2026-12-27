@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Strap
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_configuration_strap_sparkfun_spar_686b91](README.md)
+
+[![Example from 686b91](../oomp_project_github_sparkfun_spark_fun_vr_imu_breakout_bno086_qwiic_spark_fun_vr_imu_breakout_bno086_qwiic_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_vr_imu_breakout_bno086_qwiic_spark_fun_vr_imu_breakout_bno086_qwiic_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/configuration/strap/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Spark Fun VR IMU Breakout BNO086 QWIIC · 686b91](../oomp_project_github_sparkfun_spark_fun_vr_imu_breakout_bno086_qwiic_spark_fun_vr_imu_breakout_bno086_qwiic_current/README.md) | [B16](../oomp_project_github_sparkfun_spark_fun_vr_imu_breakout_bno086_qwiic_spark_fun_vr_imu_breakout_bno086_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

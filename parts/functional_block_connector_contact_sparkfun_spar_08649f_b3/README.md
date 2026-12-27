@@ -1,0 +1,20 @@
+
+
+<!-- catalogue-blocks:start -->
+# Contact
+
+**1 boards** · 2 examples · No ideal selected
+
+[functional_block_connector_contact_sparkfun_spar_08649f_b3](README.md)
+
+[![Example from 08649f](../oomp_project_github_sparkfun_lumini_8x8_lu_mini_8_x8_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_lumini_8x8_lu_mini_8_x8_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/connector/contact/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Lu Mini 8 X8 · 08649f](../oomp_project_github_sparkfun_lumini_8x8_lu_mini_8_x8_current/README.md) | [B3](../oomp_project_github_sparkfun_lumini_8x8_lu_mini_8_x8_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
+| [Lu Mini 8 X8 · 08649f](../oomp_project_github_sparkfun_lumini_8x8_lu_mini_8_x8_current/README.md) | [B4](../oomp_project_github_sparkfun_lumini_8x8_lu_mini_8_x8_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_002 | proposed |
+<!-- catalogue-blocks:end -->

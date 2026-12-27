@@ -1,0 +1,20 @@
+
+
+<!-- catalogue-blocks:start -->
+# Host AREF
+
+**2 boards** · 2 examples · No ideal selected
+
+[functional_block_connector_header_adafruit_adaf_9c7a1f_b16](README.md)
+
+[![Example from 9c7a1f](../oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_m0_wing_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_m0_wing_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/connector/header/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit Neo PXL8 M0 Wing · 9c7a1f](../oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_m0_wing_current/README.md) | [B16](../oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_m0_wing_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | proposed |
+| [Adafruit Neo PXL8 M4 Wing · c3a957](../oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_m4_wing_current/README.md) | [B15](../oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_m4_wing_current/oomp_normalized/presentation/functional_blocks.html#B15) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

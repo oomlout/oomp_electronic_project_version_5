@@ -1,0 +1,20 @@
+
+
+<!-- catalogue-blocks:start -->
+# Audio in and speaker out
+
+**2 boards** · 2 examples · No ideal selected
+
+[functional_block_connector_header_adafruit_adaf_2e5374](README.md)
+
+[![Example from 2e5374](../oomp_project_github_adafruit_adafruit_stemma_audio_amp_pcb_adafruit_stemma_audio_amp_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_stemma_audio_amp_pcb_adafruit_stemma_audio_amp_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/connector/header/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit STEMMA Audio Amp · 2e5374](../oomp_project_github_adafruit_adafruit_stemma_audio_amp_pcb_adafruit_stemma_audio_amp_current/README.md) | [B5](../oomp_project_github_adafruit_adafruit_stemma_audio_amp_pcb_adafruit_stemma_audio_amp_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
+| [Adafruit STEMMA Piezo Driver Amp · 1ec6c2](../oomp_project_github_adafruit_adafruit_stemma_piezo_driver_amp_pcb_adafruit_stemma_piezo_driver_amp_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_stemma_piezo_driver_amp_pcb_adafruit_stemma_piezo_driver_amp_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

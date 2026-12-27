@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Strap
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_configuration_strap_sparkfun_spar_5a96a5_b75](README.md)
+
+[![Example from 5a96a5](../oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_main_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_main_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/configuration/strap/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Spark Fun RTK Facet Main · 5a96a5](../oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_main_current/README.md) | [B75](../oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_main_current/oomp_normalized/presentation/functional_blocks.html#B75) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Eyespi
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_connector_fpc_eyespi_adafruit_adaf_4e059b](README.md)
+
+[![Example from 4e059b](../oomp_project_github_adafruit_adafruit_eyespi_pi_beret_pcb_adafruit_eyespi_pi_beret_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_eyespi_pi_beret_pcb_adafruit_eyespi_pi_beret_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/connector/fpc/eyespi/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit EYESPI Pi Beret · 4e059b](../oomp_project_github_adafruit_adafruit_eyespi_pi_beret_pcb_adafruit_eyespi_pi_beret_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_eyespi_pi_beret_pcb_adafruit_eyespi_pi_beret_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

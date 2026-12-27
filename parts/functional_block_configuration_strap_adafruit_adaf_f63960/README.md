@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Strap
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_configuration_strap_adafruit_adaf_f63960](README.md)
+
+[![Example from f63960](../oomp_project_github_adafruit_adafruit_grand_central_pcb_adafruit_grand_central_m4_express_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_grand_central_pcb_adafruit_grand_central_m4_express_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/configuration/strap/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit Grand Central M4 Express · f63960](../oomp_project_github_adafruit_adafruit_grand_central_pcb_adafruit_grand_central_m4_express_current/README.md) | [B16](../oomp_project_github_adafruit_adafruit_grand_central_pcb_adafruit_grand_central_m4_express_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

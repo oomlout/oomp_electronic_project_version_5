@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Contact
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_connector_contact_adafruit_adaf_f1f7d9_b9](README.md)
+
+[![Example from f1f7d9](../oomp_project_github_adafruit_adafruit_cupcade_adapter_pcb_adafruit_cupcade_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_cupcade_adapter_pcb_adafruit_cupcade_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/connector/contact/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit Cupcade · f1f7d9](../oomp_project_github_adafruit_adafruit_cupcade_adapter_pcb_adafruit_cupcade_current/README.md) | [B9](../oomp_project_github_adafruit_adafruit_cupcade_adapter_pcb_adafruit_cupcade_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

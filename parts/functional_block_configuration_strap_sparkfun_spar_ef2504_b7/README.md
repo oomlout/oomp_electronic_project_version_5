@@ -1,0 +1,27 @@
+
+
+<!-- catalogue-blocks:start -->
+# Strap
+
+**1 boards** · 9 examples · No ideal selected
+
+[functional_block_configuration_strap_sparkfun_spar_ef2504_b7](README.md)
+
+[![Example from ef2504](../oomp_project_github_sparkfun_arduino_proto_shield_bare_pcb_spark_fun_proto_shield_kit_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_arduino_proto_shield_bare_pcb_spark_fun_proto_shield_kit_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/configuration/strap/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Spark Fun Proto Shield Kit · ef2504](../oomp_project_github_sparkfun_arduino_proto_shield_bare_pcb_spark_fun_proto_shield_kit_current/README.md) | [B7](../oomp_project_github_sparkfun_arduino_proto_shield_bare_pcb_spark_fun_proto_shield_kit_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
+| [Spark Fun Proto Shield Kit · ef2504](../oomp_project_github_sparkfun_arduino_proto_shield_bare_pcb_spark_fun_proto_shield_kit_current/README.md) | [B8](../oomp_project_github_sparkfun_arduino_proto_shield_bare_pcb_spark_fun_proto_shield_kit_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
+| [Spark Fun Proto Shield Kit · ef2504](../oomp_project_github_sparkfun_arduino_proto_shield_bare_pcb_spark_fun_proto_shield_kit_current/README.md) | [B9](../oomp_project_github_sparkfun_arduino_proto_shield_bare_pcb_spark_fun_proto_shield_kit_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
+| [Spark Fun Proto Shield Kit · ef2504](../oomp_project_github_sparkfun_arduino_proto_shield_bare_pcb_spark_fun_proto_shield_kit_current/README.md) | [B10](../oomp_project_github_sparkfun_arduino_proto_shield_bare_pcb_spark_fun_proto_shield_kit_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
+| [Spark Fun Proto Shield Kit · ef2504](../oomp_project_github_sparkfun_arduino_proto_shield_bare_pcb_spark_fun_proto_shield_kit_current/README.md) | [B11](../oomp_project_github_sparkfun_arduino_proto_shield_bare_pcb_spark_fun_proto_shield_kit_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
+| [Spark Fun Proto Shield Kit · ef2504](../oomp_project_github_sparkfun_arduino_proto_shield_bare_pcb_spark_fun_proto_shield_kit_current/README.md) | [B12](../oomp_project_github_sparkfun_arduino_proto_shield_bare_pcb_spark_fun_proto_shield_kit_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
+| [Spark Fun Proto Shield Kit · ef2504](../oomp_project_github_sparkfun_arduino_proto_shield_bare_pcb_spark_fun_proto_shield_kit_current/README.md) | [B13](../oomp_project_github_sparkfun_arduino_proto_shield_bare_pcb_spark_fun_proto_shield_kit_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | proposed |
+| [Spark Fun Proto Shield Kit · ef2504](../oomp_project_github_sparkfun_arduino_proto_shield_bare_pcb_spark_fun_proto_shield_kit_current/README.md) | [B14](../oomp_project_github_sparkfun_arduino_proto_shield_bare_pcb_spark_fun_proto_shield_kit_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | proposed |
+| [Spark Fun Proto Shield Kit · ef2504](../oomp_project_github_sparkfun_arduino_proto_shield_bare_pcb_spark_fun_proto_shield_kit_current/README.md) | [B15](../oomp_project_github_sparkfun_arduino_proto_shield_bare_pcb_spark_fun_proto_shield_kit_current/oomp_normalized/presentation/functional_blocks.html#B15) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->
