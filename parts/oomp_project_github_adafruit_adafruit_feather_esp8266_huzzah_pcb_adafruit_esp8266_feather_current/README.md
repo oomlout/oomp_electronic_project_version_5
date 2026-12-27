@@ -82,6 +82,84 @@ The last fabrication report lists **402 DRC violations** (70 errors and 332 warn
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-Feather-ESP8266-HUZZAH-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a3a917) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_feather_esp8266_huzzah_pcb_adafruit_esp8266_feather_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [esp8266](../../navigation/board_pattern/mcu_breakout/esp8266/README.md) / [adafruit](../../navigation/board_pattern/mcu_breakout/esp8266/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit ESP8266 Feather modules">](oomp_normalized/presentation/module_square.svg)
+
+[Programming](#programming-blocks) | [Battery](#battery-blocks) | [Communication](#communication-blocks) | [Indicator](#indicator-blocks) | [Controller](#controller-blocks) | [Power supply](#power-supply-blocks) | [Analog](#analog-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+
+### Programming blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Boot](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a3a917&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [boot](../../navigation/functional_block/programming/boot/README.md) / [adafruit](../../navigation/functional_block/programming/boot/adafruit/README.md) / [adaf_a3a917](../../navigation/functional_block/programming/boot/adafruit/adaf_a3a917/README.md) | Q1 mmbt2222 (unmatched) · [R4 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · Q2 mmbt2222 (unmatched) · [R5 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B20 · Reset](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a3a917&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [adafruit](../../navigation/functional_block/programming/reset/adafruit/README.md) / [adaf_a3a917](../../navigation/functional_block/programming/reset/adafruit/adaf_a3a917/README.md) | SW2 KMR2 (unmatched) |
+| [B21 · Reset bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a3a917&block=B21)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset_bias](../../navigation/functional_block/programming/reset_bias/README.md) / [adafruit](../../navigation/functional_block/programming/reset_bias/adafruit/README.md) / [adaf_a3a917](../../navigation/functional_block/programming/reset_bias/adafruit/adaf_a3a917/README.md) | [R3 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+### Battery blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Charger](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a3a917&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charger](../../navigation/functional_block/battery/charger/README.md) / [adafruit](../../navigation/functional_block/battery/charger/adafruit/README.md) / [adaf_a3a917](../../navigation/functional_block/battery/charger/adafruit/adaf_a3a917/README.md) | U3 MCP73831T-2ACI/OT (unmatched) · [R8 10K\](https://oom.lt/electronic_resistor_0603_10000_ohm) · SJ1 SOLDERJUMPER_CLOSED (unmatched) |
+
+### Communication blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Cp2104](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a3a917&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_uart](../../navigation/functional_block/communication/usb_uart/README.md) / [cp2104](../../navigation/functional_block/communication/usb_uart/cp2104/README.md) / [adafruit](../../navigation/functional_block/communication/usb_uart/cp2104/adafruit/README.md) / [adaf_a3a917](../../navigation/functional_block/communication/usb_uart/cp2104/adafruit/adaf_a3a917/README.md) | IC1 CP2104 (unmatched) · [R11 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a3a917&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [adafruit](../../navigation/functional_block/indicator/activity/adafruit/README.md) / [adaf_a3a917](../../navigation/functional_block/indicator/activity/adafruit/adaf_a3a917/README.md) | [CHG0 ORANGE](https://oom.lt/electronic_led_0805) · [R2 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+| [B5 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a3a917&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [adafruit](../../navigation/functional_block/indicator/activity/adafruit/README.md) / [adaf_a3a917_b5](../../navigation/functional_block/indicator/activity/adafruit/adaf_a3a917_b5/README.md) | [D3 RED](https://oom.lt/electronic_led_0805_red) · [R10 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+
+### Controller blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · ESP-12](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a3a917&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [esp8266](../../navigation/functional_block/controller/microcontroller/esp8266/README.md) / [adafruit](../../navigation/functional_block/controller/microcontroller/esp8266/adafruit/README.md) / [adaf_a3a917](../../navigation/functional_block/controller/microcontroller/esp8266/adafruit/adaf_a3a917/README.md) | X2 ESP-12 (unmatched) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · SPX3819](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a3a917&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [spx3819](../../navigation/functional_block/power_supply/linear_regulator/spx3819/README.md) / [adafruit](../../navigation/functional_block/power_supply/linear_regulator/spx3819/adafruit/README.md) / [adaf_a3a917](../../navigation/functional_block/power_supply/linear_regulator/spx3819/adafruit/adaf_a3a917/README.md) | U2 SPX3819 (unmatched) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C8 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B16 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a3a917&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [adafruit](../../navigation/functional_block/power_supply/bypass/adafruit/README.md) / [adaf_a3a917](../../navigation/functional_block/power_supply/bypass/adafruit/adaf_a3a917/README.md) | [C3 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B17 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a3a917&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [adafruit](../../navigation/functional_block/power_supply/bypass/adafruit/README.md) / [adaf_a3a917_b17](../../navigation/functional_block/power_supply/bypass/adafruit/adaf_a3a917_b17/README.md) | [C6 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B18 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a3a917&block=B18)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [adafruit](../../navigation/functional_block/power_supply/bypass/adafruit/README.md) / [adaf_ea3f5a](../../navigation/functional_block/power_supply/bypass/adafruit/adaf_ea3f5a/README.md) | [C7 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B19 · Enable](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a3a917&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [enable](../../navigation/functional_block/power_supply/enable/README.md) / [adafruit](../../navigation/functional_block/power_supply/enable/adafruit/README.md) / [adaf_a3a917](../../navigation/functional_block/power_supply/enable/adafruit/adaf_a3a917/README.md) | [R7 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Diode](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a3a917&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [adafruit](../../navigation/functional_block/analog/diode/adafruit/README.md) / [adaf_a3a917](../../navigation/functional_block/analog/diode/adafruit/adaf_a3a917/README.md) | [D4 MBR120](https://oom.lt/electronic_diode_schottky_sod_123) (candidate) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · Pulldown](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a3a917&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [pulldown](../../navigation/functional_block/configuration/pulldown/README.md) / [adafruit](../../navigation/functional_block/configuration/pulldown/adafruit/README.md) / [adaf_a3a917](../../navigation/functional_block/configuration/pulldown/adafruit/adaf_a3a917/README.md) | [R6 4.7K](https://oom.lt/electronic_resistor_0603_4700_ohm) |
+| [B10 · Pullup](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a3a917&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [pullup](../../navigation/functional_block/configuration/pullup/README.md) / [adafruit](../../navigation/functional_block/configuration/pullup/adafruit/README.md) / [adaf_a3a917](../../navigation/functional_block/configuration/pullup/adafruit/adaf_a3a917/README.md) | [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B11 · Pullup](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a3a917&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [pullup](../../navigation/functional_block/configuration/pullup/README.md) / [adafruit](../../navigation/functional_block/configuration/pullup/adafruit/README.md) / [adaf_a3a917_b11](../../navigation/functional_block/configuration/pullup/adafruit/adaf_a3a917_b11/README.md) | [R9 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B12 · Battery](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a3a917&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [battery](../../navigation/functional_block/connector/battery/README.md) / [adafruit](../../navigation/functional_block/connector/battery/adafruit/README.md) / [adaf_47254b](../../navigation/functional_block/connector/battery/adafruit/adaf_47254b/README.md) | X1 JSTPH (unmatched) |
+| [B13 · I²C access + SPI access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a3a917&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_a3a917](../../navigation/functional_block/connector/header/adafruit/adaf_a3a917/README.md) | [JP3 HEADER-1X12](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_12_pin) |
+| [B14 · SPI access + UART serial](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a3a917&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_a3a917_b14](../../navigation/functional_block/connector/header/adafruit/adaf_a3a917_b14/README.md) | [JP1 HEADER-1X16ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_16_pin) |
+| [B15 · Usb](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a3a917&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [adafruit](../../navigation/functional_block/connector/usb/adafruit/README.md) / [adaf_a3a917](../../navigation/functional_block/connector/usb/adafruit/adaf_a3a917/README.md) | X4 20329 (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

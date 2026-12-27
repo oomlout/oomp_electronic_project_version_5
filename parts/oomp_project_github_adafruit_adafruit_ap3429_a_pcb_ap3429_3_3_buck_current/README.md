@@ -45,6 +45,32 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit-AP3429A-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=92f702) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_ap3429_a_pcb_ap3429_3_3_buck_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [buck](../../navigation/board_pattern/power_converter/buck/README.md) / [adafruit](../../navigation/board_pattern/power_converter/buck/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="AP3429 3.3 Buck modules">](oomp_normalized/presentation/module_square.svg)
+
+[Power supply](#power-supply-blocks) | [Connector](#connector-blocks)
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · AP3429](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=92f702&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [buck](../../navigation/functional_block/power_supply/switching_converter/buck/README.md) / [ap3429](../../navigation/functional_block/power_supply/switching_converter/buck/ap3429/README.md) / [adafruit](../../navigation/functional_block/power_supply/switching_converter/buck/ap3429/adafruit/README.md) / [adaf_92f702](../../navigation/functional_block/power_supply/switching_converter/buck/ap3429/adafruit/adaf_92f702/README.md) | IC1 VREG_BUCK_5PIN_AP3429/A (unmatched) · L1 SDER041H-2R2MS (unmatched) · [C2 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C1 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C3 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) |
+| [B2 · Feedback](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=92f702&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [feedback](../../navigation/functional_block/power_supply/feedback/README.md) / [divider](../../navigation/functional_block/power_supply/feedback/divider/README.md) / [adafruit](../../navigation/functional_block/power_supply/feedback/divider/adafruit/README.md) / [adaf_92f702](../../navigation/functional_block/power_supply/feedback/divider/adafruit/adaf_92f702/README.md) | [R2 450K](https://oom.lt/electronic_resistor_0603_450000_ohm) (candidate) · [R3 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+| [B4 · Enable](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=92f702&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [enable](../../navigation/functional_block/power_supply/enable/README.md) / [adafruit](../../navigation/functional_block/power_supply/enable/adafruit/README.md) / [adaf_92f702](../../navigation/functional_block/power_supply/enable/adafruit/adaf_92f702/README.md) | [R1 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=92f702&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_92f702](../../navigation/functional_block/connector/header/adafruit/adaf_92f702/README.md) | [JP1 HEADER-1X4ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

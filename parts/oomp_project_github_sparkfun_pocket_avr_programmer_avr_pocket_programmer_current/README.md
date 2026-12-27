@@ -74,6 +74,83 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Pocket_AVR_Programmer)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_pocket_avr_programmer_avr_pocket_programmer_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [programmer](../../navigation/board_pattern/programmer/README.md) / [avr](../../navigation/board_pattern/programmer/avr/README.md) / [sparkfun](../../navigation/board_pattern/programmer/avr/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="AVR Pocket Programmer modules">](oomp_normalized/presentation/module_square.svg)
+
+[Clock](#clock-blocks) | [Communication](#communication-blocks) | [Indicator](#indicator-blocks) | [Controller](#controller-blocks) | [Analog](#analog-blocks) | [Connector](#connector-blocks) | [Power supply](#power-supply-blocks) | [Programming](#programming-blocks) | [Protection](#protection-blocks)
+
+### Clock blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Crystal and loads](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [crystal](../../navigation/functional_block/clock/crystal/README.md) / [sparkfun](../../navigation/functional_block/clock/crystal/sparkfun/README.md) / [spar_65e460](../../navigation/functional_block/clock/crystal/sparkfun/spar_65e460/README.md) | Q1 12 MHz (unmatched) · [C4 22pF](https://oom.lt/electronic_capacitor_0603_22_pico_farad) · [C3 22pF](https://oom.lt/electronic_capacitor_0603_22_pico_farad) |
+
+### Communication blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Target buffer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [buffer](../../navigation/functional_block/communication/buffer/README.md) / [sparkfun](../../navigation/functional_block/communication/buffer/sparkfun/README.md) / [spar_65e460](../../navigation/functional_block/communication/buffer/sparkfun/spar_65e460/README.md) | U2 74ACT125D (unmatched) · [R7 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [R8 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [R10 22K](https://oom.lt/electronic_resistor_0603_22000_ohm) |
+| [B9 · Series resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb](../../navigation/functional_block/communication/usb/README.md) / [series_resistor](../../navigation/functional_block/communication/usb/series_resistor/README.md) / [sparkfun](../../navigation/functional_block/communication/usb/series_resistor/sparkfun/README.md) / [spar_65e460](../../navigation/functional_block/communication/usb/series_resistor/sparkfun/spar_65e460/README.md) | [R1 27](https://oom.lt/electronic_resistor_0603_27_ohm) |
+| [B10 · Series resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb](../../navigation/functional_block/communication/usb/README.md) / [series_resistor](../../navigation/functional_block/communication/usb/series_resistor/README.md) / [sparkfun](../../navigation/functional_block/communication/usb/series_resistor/sparkfun/README.md) / [spar_65e460_b10](../../navigation/functional_block/communication/usb/series_resistor/sparkfun/spar_65e460_b10/README.md) | [R2 27](https://oom.lt/electronic_resistor_0603_27_ohm) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [sparkfun](../../navigation/functional_block/indicator/activity/sparkfun/README.md) / [spar_65e460](../../navigation/functional_block/indicator/activity/sparkfun/spar_65e460/README.md) | [D1 Blue](https://oom.lt/electronic_led_0603_blue) · [R4 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+| [B4 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [sparkfun](../../navigation/functional_block/indicator/status/power/sparkfun/README.md) / [spar_65e460](../../navigation/functional_block/indicator/status/power/sparkfun/spar_65e460/README.md) | [D3 Blue](https://oom.lt/electronic_led_0603_blue) · [R9 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+| [B5 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [sparkfun](../../navigation/functional_block/indicator/activity/sparkfun/README.md) / [spar_65e460_b5](../../navigation/functional_block/indicator/activity/sparkfun/spar_65e460_b5/README.md) | [D2 Red](https://oom.lt/electronic_led_0603_red) · [R5 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+| [B13 · Status](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [sparkfun](../../navigation/functional_block/indicator/status/sparkfun/README.md) / [spar_65e460](../../navigation/functional_block/indicator/status/sparkfun/spar_65e460/README.md) | [LED1 Blue](https://oom.lt/electronic_led_0603_blue) |
+| [B14 · Status](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [sparkfun](../../navigation/functional_block/indicator/status/sparkfun/README.md) / [spar_65e460_b14](../../navigation/functional_block/indicator/status/sparkfun/spar_65e460_b14/README.md) | [LED2 Blue](https://oom.lt/electronic_led_0603_blue) |
+
+### Controller blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · ATTINY2313-20S](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny231320](../../navigation/functional_block/controller/microcontroller/attiny231320/README.md) / [sparkfun](../../navigation/functional_block/controller/microcontroller/attiny231320/sparkfun/README.md) / [spar_65e460](../../navigation/functional_block/controller/microcontroller/attiny231320/sparkfun/spar_65e460/README.md) | U1 ATTINY2313-20S (unmatched) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [sparkfun](../../navigation/functional_block/analog/capacitor/sparkfun/README.md) / [spar_55b432](../../navigation/functional_block/analog/capacitor/sparkfun/spar_55b432/README.md) | [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B8 · Resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [sparkfun](../../navigation/functional_block/analog/resistor/sparkfun/README.md) / [spar_65e460](../../navigation/functional_block/analog/resistor/sparkfun/spar_65e460/README.md) | [R3 1.5K](https://oom.lt/electronic_resistor_0603_1500_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B11 · VCC contacts](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_65e460](../../navigation/functional_block/connector/header/sparkfun/spar_65e460/README.md) | [JP1 Power Select](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+| [B12 · Usb](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [sparkfun](../../navigation/functional_block/connector/usb/sparkfun/README.md) / [spar_65e460](../../navigation/functional_block/connector/usb/sparkfun/spar_65e460/README.md) | X2 USBSMD (unmatched) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B15 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [sparkfun](../../navigation/functional_block/power_supply/bypass/sparkfun/README.md) / [spar_66f9ca](../../navigation/functional_block/power_supply/bypass/sparkfun/spar_66f9ca/README.md) | [C1 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) |
+| [B16 · Input switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [input_switch](../../navigation/functional_block/power_supply/input_switch/README.md) / [sparkfun](../../navigation/functional_block/power_supply/input_switch/sparkfun/README.md) / [spar_65e460](../../navigation/functional_block/power_supply/input_switch/sparkfun/spar_65e460/README.md) | S1 Power Select (unmatched) |
+
+### Programming blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B17 · Isp](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [isp](../../navigation/functional_block/programming/isp/README.md) / [sparkfun](../../navigation/functional_block/programming/isp/sparkfun/README.md) / [spar_65e460](../../navigation/functional_block/programming/isp/sparkfun/spar_65e460/README.md) | JP2 AVR_SPI_PRG_6PTH (unmatched) |
+| [B18 · Isp](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B18)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [isp](../../navigation/functional_block/programming/isp/README.md) / [sparkfun](../../navigation/functional_block/programming/isp/sparkfun/README.md) / [spar_65e460_b18](../../navigation/functional_block/programming/isp/sparkfun/spar_65e460_b18/README.md) | JP3 AVR_SPI_PROG2SHROUDED_SMD (unmatched) |
+| [B19 · Reset bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset_bias](../../navigation/functional_block/programming/reset_bias/README.md) / [sparkfun](../../navigation/functional_block/programming/reset_bias/sparkfun/README.md) / [spar_65e460](../../navigation/functional_block/programming/reset_bias/sparkfun/spar_65e460/README.md) | [R6 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+
+### Protection blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B20 · Overcurrent](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [overcurrent](../../navigation/functional_block/protection/overcurrent/README.md) / [sparkfun](../../navigation/functional_block/protection/overcurrent/sparkfun/README.md) / [spar_65e460](../../navigation/functional_block/protection/overcurrent/sparkfun/spar_65e460/README.md) | F1 500mA (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

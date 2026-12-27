@@ -42,6 +42,37 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/LilyPad_Vibe_Board)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e05a59) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_lily_pad_vibe_board_spark_fun_lily_pad_vibe_board_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [sparkfun](../../navigation/board_pattern/driver/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Lily Pad Vibe Board modules">](oomp_normalized/presentation/module_square.svg)
+
+[Connector](#connector-blocks) | [Drive](#drive-blocks) | [Analog](#analog-blocks)
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Sew tabs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e05a59&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [sparkfun](../../navigation/functional_block/connector/sew_tab/sparkfun/README.md) / [spar_e05a59](../../navigation/functional_block/connector/sew_tab/sparkfun/spar_e05a59/README.md) | VIBE+0 SEWTAP6 (unmatched) · VIBE-0 SEWTAP6 (unmatched) |
+
+### Drive blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · MOTORSMD](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e05a59&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [sparkfun](../../navigation/functional_block/drive/motor/sparkfun/README.md) / [spar_e05a59](../../navigation/functional_block/drive/motor/sparkfun/spar_e05a59/README.md) | M1 MOTORSMD (unmatched) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Diode](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e05a59&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [sparkfun](../../navigation/functional_block/analog/diode/sparkfun/README.md) / [spar_e05a59](../../navigation/functional_block/analog/diode/sparkfun/spar_e05a59/README.md) | [D1 DIODESOD](https://oom.lt/electronic_diode_schottky_sod_323) (candidate) |
+| [B4 · Series resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e05a59&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [series_resistor](../../navigation/functional_block/analog/series_resistor/README.md) / [sparkfun](../../navigation/functional_block/analog/series_resistor/sparkfun/README.md) / [spar_e05a59](../../navigation/functional_block/analog/series_resistor/sparkfun/spar_e05a59/README.md) | [R1 33](https://oom.lt/electronic_resistor_0603_33_ohm) (candidate) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

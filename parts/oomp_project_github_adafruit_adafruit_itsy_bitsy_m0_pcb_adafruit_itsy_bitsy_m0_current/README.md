@@ -55,6 +55,75 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit-ItsyBitsy-M0-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f501be) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_itsy_bitsy_m0_pcb_adafruit_itsy_bitsy_m0_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [samd](../../navigation/board_pattern/mcu_breakout/samd/README.md) / [adafruit](../../navigation/board_pattern/mcu_breakout/samd/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit Itsy Bitsy M0 modules">](oomp_normalized/presentation/module_square.svg)
+
+[Power supply](#power-supply-blocks) | [Memory](#memory-blocks) | [Indicator](#indicator-blocks) | [Controller](#controller-blocks) | [Analog](#analog-blocks) | [Communication](#communication-blocks) | [Connector](#connector-blocks) | [Programming](#programming-blocks)
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Diode or](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f501be&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [diode_or](../../navigation/functional_block/power_supply/diode_or/README.md) / [adafruit](../../navigation/functional_block/power_supply/diode_or/adafruit/README.md) / [adaf_f501be_b1](../../navigation/functional_block/power_supply/diode_or/adafruit/adaf_f501be_b1/README.md) | [D1 MBR120](https://oom.lt/electronic_diode_schottky_sod_123) (candidate) · [D2 MBR120](https://oom.lt/electronic_diode_schottky_sod_123) (candidate) |
+| [B5 · AP2112K-3.3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f501be&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [ap2112k](../../navigation/functional_block/power_supply/linear_regulator/ap2112k/README.md) / [adafruit](../../navigation/functional_block/power_supply/linear_regulator/ap2112k/adafruit/README.md) / [adaf_f501be_b5](../../navigation/functional_block/power_supply/linear_regulator/ap2112k/adafruit/adaf_f501be_b5/README.md) | [U2 AP2112K-3.3](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) · [C6 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B14 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f501be&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [adafruit](../../navigation/functional_block/power_supply/bypass/adafruit/README.md) / [adaf_f501be](../../navigation/functional_block/power_supply/bypass/adafruit/adaf_f501be/README.md) | [C8 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B15 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f501be&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [adafruit](../../navigation/functional_block/power_supply/bypass/adafruit/README.md) / [adaf_f501be_b15](../../navigation/functional_block/power_supply/bypass/adafruit/adaf_f501be_b15/README.md) | [C7 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B16 · Enable](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f501be&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [enable](../../navigation/functional_block/power_supply/enable/README.md) / [adafruit](../../navigation/functional_block/power_supply/enable/adafruit/README.md) / [adaf_f501be_b16](../../navigation/functional_block/power_supply/enable/adafruit/adaf_f501be_b16/README.md) | [R1 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+
+### Memory blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Flash](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f501be&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [flash](../../navigation/functional_block/memory/flash/README.md) / [adafruit](../../navigation/functional_block/memory/flash/adafruit/README.md) / [adaf_f501be_b2](../../navigation/functional_block/memory/flash/adafruit/adaf_f501be_b2/README.md) | U1 flash (unmatched) · [R2 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f501be&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [adafruit](../../navigation/functional_block/indicator/activity/adafruit/README.md) / [adaf_f501be](../../navigation/functional_block/indicator/activity/adafruit/adaf_f501be/README.md) | [L0 RED](https://oom.lt/electronic_led_0805_red) · [R7 2.2K](https://oom.lt/electronic_resistor_0603_2200_ohm) |
+| [B13 · Addressable led](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f501be&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [addressable_led](../../navigation/functional_block/indicator/addressable_led/README.md) / [adafruit](../../navigation/functional_block/indicator/addressable_led/adafruit/README.md) / [adaf_f501be_b13](../../navigation/functional_block/indicator/addressable_led/adafruit/adaf_f501be_b13/README.md) | L2 AP102-2020 (unmatched) |
+
+### Controller blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · ATSAMD21G18](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f501be&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [atsamd21g18](../../navigation/functional_block/controller/microcontroller/atsamd21g18/README.md) / [adafruit](../../navigation/functional_block/controller/microcontroller/atsamd21g18/adafruit/README.md) / [adaf_f501be_b4](../../navigation/functional_block/controller/microcontroller/atsamd21g18/adafruit/adaf_f501be_b4/README.md) | U$4 ATSAMD21G18 (unmatched) · [C1 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C5 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f501be&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [adafruit](../../navigation/functional_block/analog/capacitor/adafruit/README.md) / [adaf_f501be](../../navigation/functional_block/analog/capacitor/adafruit/adaf_f501be/README.md) | [C14 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+
+### Communication blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Buffer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f501be&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [buffer](../../navigation/functional_block/communication/buffer/README.md) / [adafruit](../../navigation/functional_block/communication/buffer/adafruit/README.md) / [adaf_f501be_b7](../../navigation/functional_block/communication/buffer/adafruit/adaf_f501be_b7/README.md) | IC1 74HCT1G125 (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Battery](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f501be&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [battery](../../navigation/functional_block/connector/battery/README.md) / [adafruit](../../navigation/functional_block/connector/battery/adafruit/README.md) / [adaf_f501be_b8](../../navigation/functional_block/connector/battery/adafruit/adaf_f501be_b8/README.md) | X1 CON_JST_PH_2PIN (unmatched) |
+| [B9 · I²C access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f501be&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_f501be_b9](../../navigation/functional_block/connector/header/adafruit/adaf_f501be_b9/README.md) | [JP2 HEADER-1X14](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_14_pin) |
+| [B10 · SPI access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f501be&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_f501be_b10_revision_2](../../navigation/functional_block/connector/header/adafruit/adaf_f501be_b10_revision_2/README.md) | [JP4 HEADER-1X14](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_14_pin) |
+| [B11 · SWD debug](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f501be&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_f501be_b11_revision_2](../../navigation/functional_block/connector/header/adafruit/adaf_f501be_b11_revision_2/README.md) | [JP1 HEADER-1X570MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+| [B12 · Usb](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f501be&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [adafruit](../../navigation/functional_block/connector/usb/adafruit/README.md) / [adaf_f501be](../../navigation/functional_block/connector/usb/adafruit/adaf_f501be/README.md) | X3 microUSB (unmatched) |
+
+### Programming blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B17 · Reset](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f501be&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [adafruit](../../navigation/functional_block/programming/reset/adafruit/README.md) / [adaf_f501be](../../navigation/functional_block/programming/reset/adafruit/adaf_f501be/README.md) | SW1 SPST_TACT-KMR2 (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

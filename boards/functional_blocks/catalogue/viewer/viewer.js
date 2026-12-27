@@ -57,7 +57,7 @@ const component=i=>{
 function describe(d,b,zoom=false){
  return `<h2>${esc(d.title)} · ${b.id}</h2><div class="path">${trail(b.path)}</div><small>${esc(b.layout)} · ${esc(b.signature)}</small>${pcb(d,b,zoom)}<p class="muted">Pad centres and approximate sizes · front view</p>${zoom?sheet(d,b):''}${b.nested.map(x=>`<p><b>${esc(x.label)}</b> · ${esc(x.note)}</p>`).join('')}${b.items.map(component).join('')}<details><summary>${b.nets.length} nets · whole-net segments</summary><table><tr><th>Net</th><th>Shared with</th><th>mm</th><th>Vias</th></tr>${b.nets.map(([n,p,l,v])=>`<tr><td>${esc(n)}</td><td>${esc(p.join(', '))}</td><td>${l??'—'}</td><td>${v??'—'}</td></tr>`).join('')}</table>Excludes zones and via barrels. Connectivity has not been physically tested.</details>`;
 }
-$('main').innerHTML=`<small>OOMP / ${esc(board)} · ${data.blocks.length} functional blocks</small><h1>${esc(data.title)}</h1><div class="path">${trail(data.pattern)}</div><p>${esc(data.note)}</p><p class="warn">${esc(data.question)} ${esc(data.issues.slice(0,3).join(' · '))}</p>
+$('main').innerHTML=`<a href="https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=${esc(board)}">Board square</a> · <small>OOMP / ${esc(board)} · ${data.blocks.length} functional blocks</small><h1>${esc(data.title)}</h1><div class="path">${trail(data.pattern)}</div><p>${esc(data.note)}</p><p class="warn">${esc(data.question)} ${esc(data.issues.slice(0,3).join(' · '))}</p>
 <div class="grid"><div class="list">${data.blocks.map(b=>`<article tabindex="0" id="${b.id}" style="--c:${esc(b.color)}"><strong>${b.id} · ${esc(b.title)}</strong> · ${esc(b.description)}<div class="path">${trail(b.path)}</div><small>${esc(b.items.map(i=>i.ref).join(' · '))}</small><div>${esc(b.nets.filter(n=>n[1].length).map(n=>n[0]).slice(0,6).join(' · '))}</div></article>`).join('')}</div><section class="panel" id="detail"></section></div><section id="compare"></section>`;
 let selected,token=0;
 const scripts={};
@@ -101,7 +101,7 @@ function show(b){
  if(selected===b)return;
  selected=b;token++;
  document.querySelectorAll('article').forEach(a=>a.classList.toggle('active',a.id===b.id));
- $('#detail').innerHTML=`<button id="compareButton">Compare examples and schematics</button> ${describe(data,b)}`;
+ $('#detail').innerHTML=`<a href="https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=${esc(board)}&amp;block=${esc(b.id)}">Inside this block</a> · <button id="compareButton">Compare examples and schematics</button> ${describe(data,b)}`;
  $('#compare').innerHTML='';
  $('#compareButton').onclick=()=>compare(b);
  $('#detail').querySelectorAll('g').forEach(g=>g.onclick=()=>show(data.blocks.find(x=>x.id===g.dataset.block)));

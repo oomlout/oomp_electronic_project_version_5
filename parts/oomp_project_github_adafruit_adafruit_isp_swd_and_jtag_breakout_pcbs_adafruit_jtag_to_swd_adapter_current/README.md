@@ -41,6 +41,25 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit-ISP-SWD-and-JTAG-Breakout-PCBs)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a549fc) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_isp_swd_and_jtag_breakout_pcbs_adafruit_jtag_to_swd_adapter_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [debug](../../navigation/board_pattern/passive_adapter/debug/README.md) / [adafruit](../../navigation/board_pattern/passive_adapter/debug/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit JTAG to SWD Adapter modules">](oomp_normalized/presentation/module_square.svg)
+
+[Programming](#programming-blocks)
+
+### Programming blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Debug port](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a549fc&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [debug_port](../../navigation/functional_block/programming/debug_port/README.md) / [adafruit](../../navigation/functional_block/programming/debug_port/adafruit/README.md) / [adaf_a549fc](../../navigation/functional_block/programming/debug_port/adafruit/adaf_a549fc/README.md) | X2 03587 (unmatched) |
+| [B2 · Debug port](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a549fc&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [debug_port](../../navigation/functional_block/programming/debug_port/README.md) / [adafruit](../../navigation/functional_block/programming/debug_port/adafruit/README.md) / [adaf_a549fc_b2](../../navigation/functional_block/programming/debug_port/adafruit/adaf_a549fc_b2/README.md) | X1 20317 (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

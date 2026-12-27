@@ -45,6 +45,37 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit-Terminal-PiCowbell-for-Pico)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5d81ff) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_terminal_pi_cowbell_for_pico_adafruit_terminal_pi_cowbell_for_pico_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [adapter](../../navigation/board_pattern/adapter/README.md) / [terminal](../../navigation/board_pattern/adapter/terminal/README.md) / [adafruit](../../navigation/board_pattern/adapter/terminal/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit Terminal Pi Cowbell for Pico modules">](oomp_normalized/presentation/module_square.svg)
+
+[Connector](#connector-blocks) | [Input](#input-blocks)
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5d81ff&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_5d81ff](../../navigation/functional_block/connector/header/adafruit/adaf_5d81ff/README.md) | [JP3 1x10_254mm](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) |
+| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5d81ff&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_5d81ff_b2](../../navigation/functional_block/connector/header/adafruit/adaf_5d81ff_b2/README.md) | [JP4 1x10_254mm](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) |
+| [B3 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5d81ff&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_5d81ff_b3](../../navigation/functional_block/connector/header/adafruit/adaf_5d81ff_b3/README.md) | [JP5 1x10_254mm](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) |
+| [B4 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5d81ff&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_5d81ff_b4](../../navigation/functional_block/connector/header/adafruit/adaf_5d81ff_b4/README.md) | [JP6 1x10_254mm](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) |
+| [B5 · Digital I/O](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5d81ff&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_2174e1](../../navigation/functional_block/connector/header/adafruit/adaf_2174e1/README.md) | [JP1 HEADER-1X20_70MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_20_pin) |
+| [B6 · Pico I/O and power](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5d81ff&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_2174e1_b2](../../navigation/functional_block/connector/header/adafruit/adaf_2174e1_b2/README.md) | [JP2 HEADER-1X20_70MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_20_pin) |
+| [B7 · Stemma qt](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5d81ff&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [stemma_qt](../../navigation/functional_block/connector/i2c/stemma_qt/README.md) / [adafruit](../../navigation/functional_block/connector/i2c/stemma_qt/adafruit/README.md) / [adaf_2174e1](../../navigation/functional_block/connector/i2c/stemma_qt/adafruit/adaf_2174e1/README.md) | [CONN1 STEMMA_I2C_QT](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) |
+| [B8 · Picowbell](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5d81ff&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [picowbell](../../navigation/functional_block/connector/picowbell/README.md) / [adafruit](../../navigation/functional_block/connector/picowbell/adafruit/README.md) / [adaf_2174e1](../../navigation/functional_block/connector/picowbell/adafruit/adaf_2174e1/README.md) | CB1 PICOWBELL_THM (unmatched) |
+
+### Input blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5d81ff&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [adafruit](../../navigation/functional_block/input/switch/adafruit/README.md) / [adaf_2174e1](../../navigation/functional_block/input/switch/adafruit/adaf_2174e1/README.md) | SW1 RA Tact (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

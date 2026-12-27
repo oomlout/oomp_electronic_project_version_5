@@ -58,6 +58,18 @@ The last fabrication report lists **0 DRC violations** (0 errors and 0 warnings)
 [Original KICAD files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-Swirly-Grid-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b8d908) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_swirly_grid_pcb_2x10_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [non_electrical](../../navigation/board_pattern/non_electrical/README.md) / [artwork](../../navigation/board_pattern/non_electrical/artwork/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="2x10 modules">](oomp_normalized/presentation/module_square.svg)
+
+Non-electrical board.
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

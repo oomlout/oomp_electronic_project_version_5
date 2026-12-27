@@ -72,6 +72,62 @@ The last fabrication report lists **51 DRC violations** (20 errors and 31 warnin
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-TPL5110-Power-Timer-Breakout-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=adfaa1) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_tpl5110_power_timer_breakout_pcb_adafruit_tpl5110_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [timer](../../navigation/board_pattern/timer/README.md) / [adafruit](../../navigation/board_pattern/timer/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit TPL5110 modules">](oomp_normalized/presentation/module_square.svg)
+
+[Indicator](#indicator-blocks) | [Analog](#analog-blocks) | [Clock](#clock-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks) | [Input](#input-blocks) | [Power supply](#power-supply-blocks)
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=adfaa1&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [adafruit](../../navigation/functional_block/indicator/activity/adafruit/README.md) / [adaf_adfaa1](../../navigation/functional_block/indicator/activity/adafruit/adaf_adfaa1/README.md) | [D1 GREEN](https://oom.lt/electronic_led_0805_green) · [R1 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) · SJ2 SOLDERJUMPERCLOSED (unmatched) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=adfaa1&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [adafruit](../../navigation/functional_block/analog/rail_bias/adafruit/README.md) / [adaf_adfaa1](../../navigation/functional_block/analog/rail_bias/adafruit/adaf_adfaa1/README.md) | [R2 1M](https://oom.lt/electronic_resistor_0805_1000000_ohm) |
+| [B3 · Transistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=adfaa1&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [adafruit](../../navigation/functional_block/analog/transistor/adafruit/README.md) / [adaf_adfaa1](../../navigation/functional_block/analog/transistor/adafruit/adaf_adfaa1/README.md) | Q1 DMG3415 (unmatched) |
+| [B4 · Trimmer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=adfaa1&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [trimmer](../../navigation/functional_block/analog/trimmer/README.md) / [adafruit](../../navigation/functional_block/analog/trimmer/adafruit/README.md) / [adaf_adfaa1](../../navigation/functional_block/analog/trimmer/adafruit/adaf_adfaa1/README.md) | VR1 200k (unmatched) |
+
+### Clock blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Timer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=adfaa1&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [timer](../../navigation/functional_block/clock/timer/README.md) / [adafruit](../../navigation/functional_block/clock/timer/adafruit/README.md) / [adaf_adfaa1](../../navigation/functional_block/clock/timer/adafruit/adaf_adfaa1/README.md) | U2 TPL5110 (unmatched) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=adfaa1&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [adafruit](../../navigation/functional_block/configuration/strap/adafruit/README.md) / [adaf_adfaa1](../../navigation/functional_block/configuration/strap/adafruit/adaf_adfaa1/README.md) | SJ1 SOLDERJUMPERCLOSED (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=adfaa1&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_adfaa1](../../navigation/functional_block/connector/header/adafruit/adaf_adfaa1/README.md) | [JP1 HEADER-1X570MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+
+### Input blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=adfaa1&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [adafruit](../../navigation/functional_block/input/switch/adafruit/README.md) / [adaf_adfaa1](../../navigation/functional_block/input/switch/adafruit/adaf_adfaa1/README.md) | SW1 EVQQ (unmatched) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=adfaa1&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [adafruit](../../navigation/functional_block/power_supply/bypass/adafruit/README.md) / [adaf_adfaa1](../../navigation/functional_block/power_supply/bypass/adafruit/adaf_adfaa1/README.md) | [C1 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

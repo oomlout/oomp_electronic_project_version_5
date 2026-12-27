@@ -1,6 +1,16 @@
 <!-- board-pattern:start -->
 # MCU breakout
 
+<!-- square:start -->
+[Browse by function](../../../docs/functional_blocks/README.md) · [board_pattern](../README.md) / [mcu_breakout](README.md)
+
+[<img width="360" src="../../../parts/oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/oomp_normalized/presentation/module_square.svg" alt="5fe10d modules">](../../../parts/oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board)
+
+[Adafruit CH552 QT Py · 5fe10d](../../../parts/oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board) · [Open square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5fe10d)
+<!-- square:end -->
+
+
+
 [board_pattern](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/board_pattern)\_[mcu_breakout](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/board_pattern/mcu_breakout)
 
 Exposes a microcontroller's I/O for use in another circuit.

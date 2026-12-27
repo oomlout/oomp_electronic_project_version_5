@@ -60,6 +60,31 @@ Fabrication outputs have not been generated.
 [Original KICAD files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/SolderedElectronics/PMS7003-sensor-adapter-hardware-design)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2e25e9) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_soldered_electronics_pms7003_sensor_adapter_hardware_design_sensor_pms7003_adapter_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_adapter](../../navigation/board_pattern/sensor_adapter/README.md) / [uart](../../navigation/board_pattern/sensor_adapter/uart/README.md) / [soldered_electronics](../../navigation/board_pattern/sensor_adapter/uart/soldered_electronics/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="PMS7003 Adapter modules">](oomp_normalized/presentation/module_square.svg)
+
+[Power supply](#power-supply-blocks) | [Connector](#connector-blocks)
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Sensor boost rail](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2e25e9&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [tps613222](../../navigation/functional_block/power_supply/switching_converter/tps613222/README.md) / [soldered_electronics](../../navigation/functional_block/power_supply/switching_converter/tps613222/soldered_electronics/README.md) / [sold_2e25e9](../../navigation/functional_block/power_supply/switching_converter/tps613222/soldered_electronics/sold_2e25e9/README.md) | [U1 TPS613222A](https://oom.lt/electronic_ic_power_management_boost_converter_sot_23_5_texas_instruments_tps613222a) · [L1 DFE201612E-2R2M=P2](https://oom.lt/electronic_inductor_0806_2_2_micro_henry) · [C3 C1608X7S1A475K080AC](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) (candidate) · [C1 CL10A226MPCNUBE](https://oom.lt/electronic_capacitor_0603_22_micro_farad) (candidate) · [C2 CL10A226MPCNUBE](https://oom.lt/electronic_capacitor_0603_22_micro_farad) (candidate) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · PMS7003 sensor interface](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2e25e9&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [soldered_electronics](../../navigation/functional_block/connector/header/soldered_electronics/README.md) / [sold_2e25e9](../../navigation/functional_block/connector/header/soldered_electronics/sold_2e25e9/README.md) | [K2 HEADER_MALE_5x2_1.27mm](https://oom.lt/electronic_connector_header_1_27_mm_pitch_surface_mount_10_pin_socket_header_female_5x2_1_27_mm_smd) (candidate) |
+| [B3 · PMS7003 host interface](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2e25e9&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [soldered_electronics](../../navigation/functional_block/connector/header/soldered_electronics/README.md) / [sold_2e25e9_b3](../../navigation/functional_block/connector/header/soldered_electronics/sold_2e25e9_b3/README.md) | [K1 HEADER_MALE_6X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

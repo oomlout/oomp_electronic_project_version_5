@@ -47,6 +47,39 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Lipo_Charger_Basic-miniUSB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=381cf8) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_lipo_charger_basic_mini_usb_spark_fun_li_po_charger_basic_mini_usb_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [charger](../../navigation/board_pattern/battery/charger/README.md) / [sparkfun](../../navigation/board_pattern/battery/charger/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Li Po Charger Basic Mini USB modules">](oomp_normalized/presentation/module_square.svg)
+
+[Battery](#battery-blocks) | [Indicator](#indicator-blocks) | [Connector](#connector-blocks)
+
+### Battery blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · MCP73831](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=381cf8&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charger](../../navigation/functional_block/battery/charger/README.md) / [mcp73831](../../navigation/functional_block/battery/charger/mcp73831/README.md) / [sparkfun](../../navigation/functional_block/battery/charger/mcp73831/sparkfun/README.md) / [spar_381cf8](../../navigation/functional_block/battery/charger/mcp73831/sparkfun/spar_381cf8/README.md) | U1 MCP73831 (unmatched) · [C3 4.7uF](https://oom.lt/electronic_capacitor_0402_4_7_micro_farad) · [C4 4.7uF](https://oom.lt/electronic_capacitor_0402_4_7_micro_farad) |
+| [B3 · Charge program](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=381cf8&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charge_program](../../navigation/functional_block/battery/charge_program/README.md) / [sparkfun](../../navigation/functional_block/battery/charge_program/sparkfun/README.md) / [spar_381cf8](../../navigation/functional_block/battery/charge_program/sparkfun/spar_381cf8/README.md) | [R4 2K](https://oom.lt/electronic_resistor_0402_2000_ohm) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=381cf8&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [sparkfun](../../navigation/functional_block/indicator/activity/sparkfun/README.md) / [spar_381cf8](../../navigation/functional_block/indicator/activity/sparkfun/spar_381cf8/README.md) | [D11 RED](https://oom.lt/electronic_led_0603_red) · [R3 330](https://oom.lt/electronic_resistor_0402_330_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Battery](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=381cf8&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [battery](../../navigation/functional_block/connector/battery/README.md) / [sparkfun](../../navigation/functional_block/connector/battery/sparkfun/README.md) / [spar_381cf8](../../navigation/functional_block/connector/battery/sparkfun/spar_381cf8/README.md) | JP7 LiPo Battery (unmatched) |
+| [B5 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=381cf8&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_a6fd92](../../navigation/functional_block/connector/header/sparkfun/spar_a6fd92/README.md) | [JP8 M02PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+| [B6 · Usb](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=381cf8&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [sparkfun](../../navigation/functional_block/connector/usb/sparkfun/README.md) / [spar_381cf8](../../navigation/functional_block/connector/usb/sparkfun/spar_381cf8/README.md) | [X1 Micro USB](https://oom.lt/electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb) (candidate) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

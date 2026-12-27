@@ -52,6 +52,54 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit-DC-Power-BFF-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f5aa88) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_dc_power_bff_pcb_adafruit_dc_power_bff_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [buck](../../navigation/board_pattern/power_converter/buck/README.md) / [adafruit](../../navigation/board_pattern/power_converter/buck/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit DC Power BFF modules">](oomp_normalized/presentation/module_square.svg)
+
+[Power supply](#power-supply-blocks) | [Indicator](#indicator-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks) | [Protection](#protection-blocks)
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Power module](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f5aa88&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [buck](../../navigation/functional_block/power_supply/switching_converter/buck/README.md) / [mpm3610](../../navigation/functional_block/power_supply/switching_converter/buck/mpm3610/README.md) / [adafruit](../../navigation/functional_block/power_supply/switching_converter/buck/mpm3610/adafruit/README.md) / [adaf_f5aa88](../../navigation/functional_block/power_supply/switching_converter/buck/mpm3610/adafruit/adaf_f5aa88/README.md) | IC1 MPM3610 (unmatched) · [C1 10uF/25V](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C2 1uF/25V](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C3 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C4 1uF/25V](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C5 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) |
+| [B2 · Feedback](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f5aa88&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [feedback](../../navigation/functional_block/power_supply/feedback/README.md) / [divider](../../navigation/functional_block/power_supply/feedback/divider/README.md) / [adafruit](../../navigation/functional_block/power_supply/feedback/divider/adafruit/README.md) / [adaf_f5aa88](../../navigation/functional_block/power_supply/feedback/divider/adafruit/adaf_f5aa88/README.md) | [R2 100K](https://oom.lt/electronic_resistor_0402_100000_ohm) · [R3 18.7K](https://oom.lt/electronic_resistor_0402_18700_ohm) (candidate) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f5aa88&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [adafruit](../../navigation/functional_block/indicator/status/power/adafruit/README.md) / [adaf_f5aa88](../../navigation/functional_block/indicator/status/power/adafruit/adaf_f5aa88/README.md) | [D2 GREEN](https://oom.lt/electronic_led_0603_green) · [R4 18.7K](https://oom.lt/electronic_resistor_0402_18700_ohm) (candidate) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Enable pullup](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f5aa88&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [enable_pullup](../../navigation/functional_block/configuration/enable_pullup/README.md) / [adafruit](../../navigation/functional_block/configuration/enable_pullup/adafruit/README.md) / [adaf_f5aa88](../../navigation/functional_block/configuration/enable_pullup/adafruit/adaf_f5aa88/README.md) | [R1 100K](https://oom.lt/electronic_resistor_0402_100000_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Module enable](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f5aa88&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_f5aa88](../../navigation/functional_block/connector/header/adafruit/adaf_f5aa88/README.md) | [JP4 HEADER-1X12MM](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+| [B6 · Return](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f5aa88&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_f5aa88_b6](../../navigation/functional_block/connector/header/adafruit/adaf_f5aa88_b6/README.md) | [JP5 HEADER-1X12MM](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+| [B7 · Host row](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f5aa88&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_f5aa88_b7](../../navigation/functional_block/connector/header/adafruit/adaf_f5aa88_b7/README.md) | [JP1 HEADER-1X7THICKER](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+| [B8 · Host supply](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f5aa88&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_f5aa88_b8](../../navigation/functional_block/connector/header/adafruit/adaf_f5aa88_b8/README.md) | [JP3 HEADER-1X7THICKER](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+| [B9 · Power](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f5aa88&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [adafruit](../../navigation/functional_block/connector/power/adafruit/README.md) / [adaf_f5aa88](../../navigation/functional_block/connector/power/adafruit/adaf_f5aa88/README.md) | X1 2.1mm Jack (unmatched) |
+| [B10 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f5aa88&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [adafruit](../../navigation/functional_block/connector/terminal/adafruit/README.md) / [adaf_f5aa88](../../navigation/functional_block/connector/terminal/adafruit/adaf_f5aa88/README.md) | [J1 1X2-3.5MM](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+
+### Protection blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B11 · Series diode](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f5aa88&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [series_diode](../../navigation/functional_block/protection/series_diode/README.md) / [adafruit](../../navigation/functional_block/protection/series_diode/adafruit/README.md) / [adaf_f5aa88](../../navigation/functional_block/protection/series_diode/adafruit/adaf_f5aa88/README.md) | [D1 MBR120](https://oom.lt/electronic_diode_schottky_sod_123) (candidate) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

@@ -42,6 +42,32 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Rotary_Encoder_Breakout-Illuminated)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e77461) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_rotary_encoder_breakout_illuminated_spark_fun_rotary_encoder_illuminated_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [sparkfun](../../navigation/board_pattern/input/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Rotary Encoder Illuminated modules">](oomp_normalized/presentation/module_square.svg)
+
+[Connector](#connector-blocks) | [Input](#input-blocks)
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e77461&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_e77461](../../navigation/functional_block/connector/header/sparkfun/spar_e77461/README.md) | [JP1 M03PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e77461&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_e77461_b2](../../navigation/functional_block/connector/header/sparkfun/spar_e77461_b2/README.md) | [JP2 M05PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+
+### Input blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Illuminated encoder](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e77461&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [illuminated_encoder](../../navigation/functional_block/input/illuminated_encoder/README.md) / [sparkfun](../../navigation/functional_block/input/illuminated_encoder/sparkfun/README.md) / [spar_e77461](../../navigation/functional_block/input/illuminated_encoder/sparkfun/spar_e77461/README.md) | U1 ENCODER_2LEDKIT (unmatched) |
+| [B4 · Illuminated encoder](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e77461&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [illuminated_encoder](../../navigation/functional_block/input/illuminated_encoder/README.md) / [sparkfun](../../navigation/functional_block/input/illuminated_encoder/sparkfun/README.md) / [spar_e77461_b4](../../navigation/functional_block/input/illuminated_encoder/sparkfun/spar_e77461_b4/README.md) | SW1 ENCODER_RGB_CAKIT (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

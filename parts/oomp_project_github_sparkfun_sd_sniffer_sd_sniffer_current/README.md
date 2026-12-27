@@ -57,6 +57,32 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/SD_Sniffer)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b706f5) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_sd_sniffer_sd_sniffer_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [sparkfun](../../navigation/board_pattern/passive_adapter/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="SD Sniffer modules">](oomp_normalized/presentation/module_square.svg)
+
+[Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b706f5&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [sparkfun](../../navigation/functional_block/configuration/strap/sparkfun/README.md) / [spar_b706f5](../../navigation/functional_block/configuration/strap/sparkfun/spar_b706f5/README.md) | SJ1 SOLDERJUMPERTRACE (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b706f5&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_b706f5](../../navigation/functional_block/connector/header/sparkfun/spar_b706f5/README.md) | [JP4 M11PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_11_pin) |
+| [B3 · Sd card edge](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b706f5&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sd_card_edge](../../navigation/functional_block/connector/sd_card_edge/README.md) / [sparkfun](../../navigation/functional_block/connector/sd_card_edge/sparkfun/README.md) / [spar_b706f5](../../navigation/functional_block/connector/sd_card_edge/sparkfun/spar_b706f5/README.md) | U2 SD_MMC_CARDSD_PCB (unmatched) |
+| [B4 · Sd socket](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b706f5&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sd_socket](../../navigation/functional_block/connector/sd_socket/README.md) / [sparkfun](../../navigation/functional_block/connector/sd_socket/sparkfun/README.md) / [spar_b706f5](../../navigation/functional_block/connector/sd_socket/sparkfun/spar_b706f5/README.md) | U1 SD_CARD_SOCKET (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

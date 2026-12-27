@@ -71,6 +71,46 @@ The last fabrication report lists **283 DRC violations** (244 errors and 39 warn
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-Charger-BFF-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c06ff6) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_charger_bff_pcb_adafruit_lipoly_charger_bff_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [charger](../../navigation/board_pattern/battery/charger/README.md) / [adafruit](../../navigation/board_pattern/battery/charger/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit LIPoly Charger BFF modules">](oomp_normalized/presentation/module_square.svg)
+
+[Battery](#battery-blocks) | [Power supply](#power-supply-blocks) | [Indicator](#indicator-blocks) | [Connector](#connector-blocks)
+
+### Battery blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · MCP73831](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c06ff6&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charger](../../navigation/functional_block/battery/charger/README.md) / [mcp73831](../../navigation/functional_block/battery/charger/mcp73831/README.md) / [adafruit](../../navigation/functional_block/battery/charger/mcp73831/adafruit/README.md) / [adaf_c06ff6](../../navigation/functional_block/battery/charger/mcp73831/adafruit/adaf_c06ff6/README.md) | U3 MCP73831T-2ACI/OT (unmatched) · [C1 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C20 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B5 · Charge program](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c06ff6&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charge_program](../../navigation/functional_block/battery/charge_program/README.md) / [adafruit](../../navigation/functional_block/battery/charge_program/adafruit/README.md) / [adaf_c06ff6](../../navigation/functional_block/battery/charge_program/adafruit/adaf_c06ff6/README.md) | [R8 5.1K](https://oom.lt/electronic_resistor_0603_5100_ohm) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Battery switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c06ff6&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [load_switch](../../navigation/functional_block/power_supply/load_switch/README.md) / [adafruit](../../navigation/functional_block/power_supply/load_switch/adafruit/README.md) / [adaf_c06ff6](../../navigation/functional_block/power_supply/load_switch/adafruit/adaf_c06ff6/README.md) | SW2 SWITCH_DPDTEG1390 (unmatched) · [D2 MBR120](https://oom.lt/electronic_diode_schottky_sod_123) (candidate) |
+| [B3 · A2 monitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c06ff6&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [voltage_divider](../../navigation/functional_block/power_supply/voltage_divider/README.md) / [adafruit](../../navigation/functional_block/power_supply/voltage_divider/adafruit/README.md) / [adaf_c06ff6](../../navigation/functional_block/power_supply/voltage_divider/adafruit/adaf_c06ff6/README.md) | [R1 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) · [R3 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) · SJ1 SOLDERJUMPERCLOSED (unmatched) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c06ff6&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [adafruit](../../navigation/functional_block/indicator/activity/adafruit/README.md) / [adaf_c06ff6](../../navigation/functional_block/indicator/activity/adafruit/adaf_c06ff6/README.md) | [CHG0 ORANGE](https://oom.lt/electronic_led_0603) · [R2 5.1K](https://oom.lt/electronic_resistor_0603_5100_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Battery](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c06ff6&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [battery](../../navigation/functional_block/connector/battery/README.md) / [adafruit](../../navigation/functional_block/connector/battery/adafruit/README.md) / [adaf_5586cc](../../navigation/functional_block/connector/battery/adafruit/adaf_5586cc/README.md) | X1 JSTPH (unmatched) |
+| [B7 · Castellated](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c06ff6&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [castellated](../../navigation/functional_block/connector/castellated/README.md) / [adafruit](../../navigation/functional_block/connector/castellated/adafruit/README.md) / [adaf_c06ff6](../../navigation/functional_block/connector/castellated/adafruit/adaf_c06ff6/README.md) | [JP1 HEADER-1X7_CASTEL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) (candidate) |
+| [B8 · Castellated](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c06ff6&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [castellated](../../navigation/functional_block/connector/castellated/README.md) / [adafruit](../../navigation/functional_block/connector/castellated/adafruit/README.md) / [adaf_c06ff6_b8](../../navigation/functional_block/connector/castellated/adafruit/adaf_c06ff6_b8/README.md) | [JP3 HEADER-1X7_CASTEL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) (candidate) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

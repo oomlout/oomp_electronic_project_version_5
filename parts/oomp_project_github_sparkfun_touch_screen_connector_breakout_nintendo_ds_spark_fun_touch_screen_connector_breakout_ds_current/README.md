@@ -56,6 +56,25 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Touch_Screen_Connector_Breakout-Nintendo_DS)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68a0ff) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_touch_screen_connector_breakout_nintendo_ds_spark_fun_touch_screen_connector_breakout_ds_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [sparkfun](../../navigation/board_pattern/passive_adapter/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Touch Screen Connector Breakout DS modules">](oomp_normalized/presentation/module_square.svg)
+
+[Connector](#connector-blocks)
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68a0ff&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_68a0ff](../../navigation/functional_block/connector/header/sparkfun/spar_68a0ff/README.md) | [JP1 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B2 · Touchscreen](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68a0ff&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [touchscreen](../../navigation/functional_block/connector/touchscreen/README.md) / [sparkfun](../../navigation/functional_block/connector/touchscreen/sparkfun/README.md) / [spar_68a0ff](../../navigation/functional_block/connector/touchscreen/sparkfun/spar_68a0ff/README.md) | U$1 DS_TOUCH_CONNECTOR (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

@@ -65,6 +65,55 @@ Fabrication outputs have not been generated.
 [Original KICAD files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/SolderedElectronics/Ultrasonic-sensor-qwiic-hardware-design)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff2e08) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_soldered_electronics_ultrasonic_sensor_qwiic_hardware_design_sensor_ultrasonic_qwiic_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_interface](../../navigation/board_pattern/sensor_interface/README.md) / [ultrasonic](../../navigation/board_pattern/sensor_interface/ultrasonic/README.md) / [soldered_electronics](../../navigation/board_pattern/sensor_interface/ultrasonic/soldered_electronics/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Ultrasonic Sensor qwiic modules">](oomp_normalized/presentation/module_square.svg)
+
+[Power supply](#power-supply-blocks) | [Connector](#connector-blocks) | [Communication](#communication-blocks) | [Controller](#controller-blocks) | [Configuration](#configuration-blocks) | [Programming](#programming-blocks)
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Sensor boost](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff2e08&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [tps613222a](../../navigation/functional_block/power_supply/switching_converter/boost/tps613222a/README.md) / [soldered_electronics](../../navigation/functional_block/power_supply/switching_converter/boost/tps613222a/soldered_electronics/README.md) / [sold_97558d](../../navigation/functional_block/power_supply/switching_converter/boost/tps613222a/soldered_electronics/sold_97558d/README.md) | [U2 TPS613222A](https://oom.lt/electronic_ic_power_management_boost_converter_sot_23_5_texas_instruments_tps613222a) · [L1 DFE201612E-2R2M=P2](https://oom.lt/electronic_inductor_0806_2_2_micro_henry) · [C4 C1608X7S1A475K080AC](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) (candidate) · [C2 CL10A226MPCNUBE](https://oom.lt/electronic_capacitor_0603_22_micro_farad) (candidate) · [C3 CL10A226MPCNUBE](https://oom.lt/electronic_capacitor_0603_22_micro_farad) (candidate) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · I2C access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff2e08&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [easyc](../../navigation/functional_block/connector/i2c/easyc/README.md) / [soldered_electronics](../../navigation/functional_block/connector/i2c/easyc/soldered_electronics/README.md) / [sold_a43969](../../navigation/functional_block/connector/i2c/easyc/soldered_electronics/sold_a43969/README.md) | [K2 easyC-SMD](https://oom.lt/electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf) (candidate) · [K4 easyC-SMD](https://oom.lt/electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf) (candidate) |
+| [B6 · Ultrasonic sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff2e08&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [soldered_electronics](../../navigation/functional_block/connector/header/soldered_electronics/README.md) / [sold_03080f](../../navigation/functional_block/connector/header/soldered_electronics/sold_03080f/README.md) | [K1 HEADER_MALE_4X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+
+### Communication blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff2e08&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [soldered_electronics](../../navigation/functional_block/communication/i2c/pullups/soldered_electronics/README.md) / [sold_a43969](../../navigation/functional_block/communication/i2c/pullups/soldered_electronics/sold_a43969/README.md) | [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R2 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+### Controller blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · ATTINY404-SSNR](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff2e08&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [avr](../../navigation/functional_block/controller/microcontroller/avr/README.md) / [attiny404](../../navigation/functional_block/controller/microcontroller/avr/attiny404/README.md) / [soldered_electronics](../../navigation/functional_block/controller/microcontroller/avr/attiny404/soldered_electronics/README.md) / [sold_03080f](../../navigation/functional_block/controller/microcontroller/avr/attiny404/soldered_electronics/sold_03080f/README.md) | [U1 ATTINY404-SSNR](https://oom.lt/electronic_ic_microcontroller_8_bit_avr_soic_14_microchip_attiny404_ssnr) · [C1 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff2e08&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [switch](../../navigation/functional_block/configuration/address/switch/README.md) / [soldered_electronics](../../navigation/functional_block/configuration/address/switch/soldered_electronics/README.md) / [sold_13f1cb](../../navigation/functional_block/configuration/address/switch/soldered_electronics/sold_13f1cb/README.md) | [K5 DSHP03TS-S](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_dshp03ts_s) (candidate) |
+
+### Programming blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Updi](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff2e08&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [updi](../../navigation/functional_block/programming/updi/README.md) / [soldered_electronics](../../navigation/functional_block/programming/updi/soldered_electronics/README.md) / [sold_a43969](../../navigation/functional_block/programming/updi/soldered_electronics/sold_a43969/README.md) | [K3 HEADER-UPDI](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

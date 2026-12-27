@@ -48,6 +48,40 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Qwiic_BME280_CCS811_Combo)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a733a2) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_qwiic_bme280_ccs811_combo_css811_bme280_breakout_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [sparkfun](../../navigation/board_pattern/sensor_breakout/i2c/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="SparkFun Qwiic CCS811 and BME280 modules">](oomp_normalized/presentation/module_square.svg)
+
+[Connector](#connector-blocks) | [Sensor](#sensor-blocks) | [Communication](#communication-blocks)
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Bus ports](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a733a2&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [qwiic](../../navigation/functional_block/connector/i2c/qwiic/README.md) / [sparkfun](../../navigation/functional_block/connector/i2c/qwiic/sparkfun/README.md) / [qwiic](../../navigation/functional_block/connector/i2c/qwiic/sparkfun/qwiic/README.md) / [spar_16466](../../navigation/functional_block/connector/i2c/qwiic/sparkfun/qwiic/spar_16466/README.md) | [J1 Qwiic Right Angle](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) · [J3 Qwiic Right Angle](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) · [J4 PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B7 · CCS811 options](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a733a2&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [auxiliary](../../navigation/functional_block/connector/header/auxiliary/README.md) / [sparkfun](../../navigation/functional_block/connector/header/auxiliary/sparkfun/README.md) / [spar_a733a2](../../navigation/functional_block/connector/header/auxiliary/sparkfun/spar_a733a2/README.md) | [J2 CCS811 Options](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+
+### Sensor blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · BME280](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a733a2&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [bme280](../../navigation/functional_block/sensor/environmental/bme280/README.md) / [sparkfun](../../navigation/functional_block/sensor/environmental/bme280/sparkfun/README.md) / [spar_a733a2](../../navigation/functional_block/sensor/environmental/bme280/sparkfun/spar_a733a2/README.md) | U3 BME280 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B5 · CCS811](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a733a2&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [ccs811](../../navigation/functional_block/sensor/environmental/ccs811/README.md) / [sparkfun](../../navigation/functional_block/sensor/environmental/ccs811/sparkfun/README.md) / [spar_a733a2](../../navigation/functional_block/sensor/environmental/ccs811/sparkfun/spar_a733a2/README.md) | U2 CCS811 (unmatched) · [C2 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [R2 4.7k](https://oom.lt/electronic_resistor_0603_4700_ohm) · [R4 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+
+### Communication blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · BME280 address](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a733a2&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [handshake](../../navigation/functional_block/communication/handshake/README.md) / [cs_address](../../navigation/functional_block/communication/handshake/cs_address/README.md) / [sparkfun](../../navigation/functional_block/communication/handshake/cs_address/sparkfun/README.md) / [spar_a733a2](../../navigation/functional_block/communication/handshake/cs_address/sparkfun/spar_a733a2/README.md) | ADR2 JUMPER-SMT_2_NO_SILK (unmatched) · [R3 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+| [B4 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a733a2&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [sparkfun](../../navigation/functional_block/communication/i2c/pullups/sparkfun/README.md) / [qwiic](../../navigation/functional_block/communication/i2c/pullups/sparkfun/qwiic/README.md) / [spar_16466](../../navigation/functional_block/communication/i2c/pullups/sparkfun/qwiic/spar_16466/README.md) | [R13 4.7k](https://oom.lt/electronic_resistor_0603_4700_ohm) · [R14 4.7k](https://oom.lt/electronic_resistor_0603_4700_ohm) · JP1 JUMPER-SMT_3_2-NC_TRACE_SILK (unmatched) |
+| [B6 · CCS811 address](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a733a2&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [handshake](../../navigation/functional_block/communication/handshake/README.md) / [cs_address](../../navigation/functional_block/communication/handshake/cs_address/README.md) / [sparkfun](../../navigation/functional_block/communication/handshake/cs_address/sparkfun/README.md) / [spar_a733a2](../../navigation/functional_block/communication/handshake/cs_address/sparkfun/spar_a733a2/README.md) | ADR1 JUMPER-SMT_2_NO_SILK (unmatched) · [R6 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

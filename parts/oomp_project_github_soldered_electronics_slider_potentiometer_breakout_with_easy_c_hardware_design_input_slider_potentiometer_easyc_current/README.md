@@ -62,6 +62,54 @@ Fabrication outputs have not been generated.
 [Original KICAD files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/SolderedElectronics/Slider-potentiometer-breakout-with-easyC-hardware-design)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a43969) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_soldered_electronics_slider_potentiometer_breakout_with_easy_c_hardware_design_input_slider_potentiometer_easyc_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [potentiometer](../../navigation/board_pattern/input/potentiometer/README.md) / [i2c](../../navigation/board_pattern/input/potentiometer/i2c/README.md) / [soldered_electronics](../../navigation/board_pattern/input/potentiometer/i2c/soldered_electronics/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Slider Potentiometer easyC modules">](oomp_normalized/presentation/module_square.svg)
+
+[Input](#input-blocks) | [Connector](#connector-blocks) | [Communication](#communication-blocks) | [Controller](#controller-blocks) | [Configuration](#configuration-blocks) | [Programming](#programming-blocks)
+
+### Input blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Potentiometer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a43969&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [potentiometer](../../navigation/functional_block/input/potentiometer/README.md) / [soldered_electronics](../../navigation/functional_block/input/potentiometer/soldered_electronics/README.md) / [sold_a43969](../../navigation/functional_block/input/potentiometer/soldered_electronics/sold_a43969/README.md) | R1 SLIDER_POT (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · I2C access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a43969&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [easyc](../../navigation/functional_block/connector/i2c/easyc/README.md) / [soldered_electronics](../../navigation/functional_block/connector/i2c/easyc/soldered_electronics/README.md) / [sold_a43969](../../navigation/functional_block/connector/i2c/easyc/soldered_electronics/sold_a43969/README.md) | [K1 easyC-SMD](https://oom.lt/electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf) (candidate) · [K3 easyC-SMD](https://oom.lt/electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf) (candidate) |
+
+### Communication blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a43969&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [soldered_electronics](../../navigation/functional_block/communication/i2c/pullups/soldered_electronics/README.md) / [sold_a43969](../../navigation/functional_block/communication/i2c/pullups/soldered_electronics/sold_a43969/README.md) | [R2 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R3 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+### Controller blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · ATTINY404-SSNR](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a43969&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny404](../../navigation/functional_block/controller/microcontroller/attiny404/README.md) / [soldered_electronics](../../navigation/functional_block/controller/microcontroller/attiny404/soldered_electronics/README.md) / [sold_a43969](../../navigation/functional_block/controller/microcontroller/attiny404/soldered_electronics/sold_a43969/README.md) | [U1 ATTINY404-SSNR](https://oom.lt/electronic_ic_microcontroller_8_bit_avr_soic_14_microchip_attiny404_ssnr) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Address](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a43969&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [soldered_electronics](../../navigation/functional_block/configuration/address/soldered_electronics/README.md) / [sold_a43969](../../navigation/functional_block/configuration/address/soldered_electronics/sold_a43969/README.md) | [K4 DSHP03TS-S](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_dshp03ts_s) |
+
+### Programming blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Updi](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a43969&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [updi](../../navigation/functional_block/programming/updi/README.md) / [soldered_electronics](../../navigation/functional_block/programming/updi/soldered_electronics/README.md) / [sold_a43969](../../navigation/functional_block/programming/updi/soldered_electronics/sold_a43969/README.md) | [K2 HEADER-UPDI](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

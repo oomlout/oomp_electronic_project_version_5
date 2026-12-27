@@ -64,6 +64,26 @@ The last fabrication report lists **15 DRC violations** (11 errors and 4 warning
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-QSPI-DIP-Breakout-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3c1b91) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_qspi_dip_breakout_pcb_adafruit_qspi_dip_breakout_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [spi](../../navigation/board_pattern/passive_adapter/spi/README.md) / [adafruit](../../navigation/board_pattern/passive_adapter/spi/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit QSPI DIP Breakout modules">](oomp_normalized/presentation/module_square.svg)
+
+[Connector](#connector-blocks)
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3c1b91&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_3c1b91](../../navigation/functional_block/connector/header/adafruit/adaf_3c1b91/README.md) | [JP2 HEADER-1X476MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3c1b91&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_3c1b91_b2](../../navigation/functional_block/connector/header/adafruit/adaf_3c1b91_b2/README.md) | [JP3 HEADER-1X476MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B3 · Package adapter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3c1b91&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [package_adapter](../../navigation/functional_block/connector/package_adapter/README.md) / [adafruit](../../navigation/functional_block/connector/package_adapter/adafruit/README.md) / [adaf_3c1b91](../../navigation/functional_block/connector/package_adapter/adafruit/adaf_3c1b91/README.md) | U1 GENERIC QSPI (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

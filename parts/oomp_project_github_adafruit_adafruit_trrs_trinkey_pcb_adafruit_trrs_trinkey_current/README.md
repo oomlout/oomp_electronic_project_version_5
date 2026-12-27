@@ -47,6 +47,58 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit-TRRS-Trinkey-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7db4f9) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_trrs_trinkey_pcb_adafruit_trrs_trinkey_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [trrs_usb](../../navigation/board_pattern/interface/trrs_usb/README.md) / [adafruit](../../navigation/board_pattern/interface/trrs_usb/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit TRRS Trinkey modules">](oomp_normalized/presentation/module_square.svg)
+
+[Controller](#controller-blocks) | [Power supply](#power-supply-blocks) | [Connector](#connector-blocks) | [Indicator](#indicator-blocks) | [Programming](#programming-blocks) | [Test](#test-blocks)
+
+### Controller blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Atsamd21e](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7db4f9&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [atsamd21e](../../navigation/functional_block/controller/microcontroller/atsamd21e/README.md) / [adafruit](../../navigation/functional_block/controller/microcontroller/atsamd21e/adafruit/README.md) / [adaf_7db4f9](../../navigation/functional_block/controller/microcontroller/atsamd21e/adafruit/adaf_7db4f9/README.md) | IC3 ATSAMD21E (unmatched) · [C4 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C5 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Ap2127](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7db4f9&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [ap2127](../../navigation/functional_block/power_supply/linear_regulator/ap2127/README.md) / [adafruit](../../navigation/functional_block/power_supply/linear_regulator/ap2127/adafruit/README.md) / [adaf_7db4f9](../../navigation/functional_block/power_supply/linear_regulator/ap2127/adafruit/adaf_7db4f9/README.md) | [U1 AP2127K-3.3](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_diodes_ap2127k_3_3trg1) · [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C8 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · I2C access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7db4f9&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [stemma_qt](../../navigation/functional_block/connector/i2c/stemma_qt/README.md) / [adafruit](../../navigation/functional_block/connector/i2c/stemma_qt/adafruit/README.md) / [adaf_7db4f9](../../navigation/functional_block/connector/i2c/stemma_qt/adafruit/adaf_7db4f9/README.md) | CONN1 STEMMA_I2C_QTRA (unmatched) |
+| [B4 · Trrs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7db4f9&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [trrs](../../navigation/functional_block/connector/trrs/README.md) / [adafruit](../../navigation/functional_block/connector/trrs/adafruit/README.md) / [adaf_7db4f9](../../navigation/functional_block/connector/trrs/adafruit/adaf_7db4f9/README.md) | X1 TRRS_2SWITCH_PJ332A (unmatched) |
+| [B5 · Usb](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7db4f9&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [adafruit](../../navigation/functional_block/connector/usb/adafruit/README.md) / [adaf_7db4f9](../../navigation/functional_block/connector/usb/adafruit/adaf_7db4f9/README.md) | CN1 USB_A-UGO4DD (unmatched) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Addressable led](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7db4f9&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [addressable_led](../../navigation/functional_block/indicator/addressable_led/README.md) / [adafruit](../../navigation/functional_block/indicator/addressable_led/adafruit/README.md) / [adaf_7db4f9](../../navigation/functional_block/indicator/addressable_led/adafruit/adaf_7db4f9/README.md) | LED1 WS2812B_SK6805_1515 (unmatched) |
+
+### Programming blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Reset](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7db4f9&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [adafruit](../../navigation/functional_block/programming/reset/adafruit/README.md) / [adaf_7db4f9](../../navigation/functional_block/programming/reset/adafruit/adaf_7db4f9/README.md) | RESET0 RKB (unmatched) |
+
+### Test blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7db4f9&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [adafruit](../../navigation/functional_block/test/contact/adafruit/README.md) / [adaf_94dc81](../../navigation/functional_block/test/contact/adafruit/adaf_94dc81/README.md) | SWC0 TPTP15R (unmatched) |
+| [B9 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7db4f9&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [adafruit](../../navigation/functional_block/test/contact/adafruit/README.md) / [adaf_94dc81_b8](../../navigation/functional_block/test/contact/adafruit/adaf_94dc81_b8/README.md) | RST0 TPTP16R (unmatched) |
+| [B10 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7db4f9&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [adafruit](../../navigation/functional_block/test/contact/adafruit/README.md) / [adaf_94dc81_b9](../../navigation/functional_block/test/contact/adafruit/adaf_94dc81_b9/README.md) | SWD0 TPTP16R (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

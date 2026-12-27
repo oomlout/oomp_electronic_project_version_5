@@ -65,6 +65,46 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/LTC4150_Coulomb_Counter_BOB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdc24b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_ltc4150_coulomb_counter_bob_ltc4150_bob_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [coulomb_counter](../../navigation/board_pattern/battery/coulomb_counter/README.md) / [sparkfun](../../navigation/board_pattern/battery/coulomb_counter/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="LTC4150 BOB modules">](oomp_normalized/presentation/module_square.svg)
+
+[Battery](#battery-blocks) | [Configuration](#configuration-blocks) | [Power supply](#power-supply-blocks) | [Connector](#connector-blocks)
+
+### Battery blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · LTC4150](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdc24b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coulomb_counter](../../navigation/functional_block/battery/coulomb_counter/README.md) / [ltc4150](../../navigation/functional_block/battery/coulomb_counter/ltc4150/README.md) / [sparkfun](../../navigation/functional_block/battery/coulomb_counter/ltc4150/sparkfun/README.md) / [spar_bdc24b](../../navigation/functional_block/battery/coulomb_counter/ltc4150/sparkfun/spar_bdc24b/README.md) | U1 LTC4150 (unmatched) · [R1 0.05](https://oom.lt/electronic_resistor_1206_0_05_ohm) (candidate) · R2 DNP (unmatched) · [C2 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) · [C1 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Clear network](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdc24b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [clear](../../navigation/functional_block/configuration/clear/README.md) / [sparkfun](../../navigation/functional_block/configuration/clear/sparkfun/README.md) / [spar_bdc24b](../../navigation/functional_block/configuration/clear/sparkfun/spar_bdc24b/README.md) | SJ1 SOLDERJUMPERNC (unmatched) · [R4 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) · [R3 75K](https://oom.lt/electronic_resistor_0603_75000_ohm) · SJ2 SOLDERJUMPERNO (unmatched) |
+| [B4 · INT and POL](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdc24b&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [pullup](../../navigation/functional_block/configuration/pullup/README.md) / [sparkfun](../../navigation/functional_block/configuration/pullup/sparkfun/README.md) / [spar_bdc24b](../../navigation/functional_block/configuration/pullup/sparkfun/spar_bdc24b/README.md) | [R5 3.3K](https://oom.lt/electronic_resistor_0603_3300_ohm) · [R7 3.3K](https://oom.lt/electronic_resistor_0603_3300_ohm) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Shutdown](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdc24b&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [shutdown](../../navigation/functional_block/power_supply/shutdown/README.md) / [sparkfun](../../navigation/functional_block/power_supply/shutdown/sparkfun/README.md) / [spar_bdc24b](../../navigation/functional_block/power_supply/shutdown/sparkfun/spar_bdc24b/README.md) | [R8 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) · [R6 75K](https://oom.lt/electronic_resistor_0603_75000_ohm) · [R9 3.3K](https://oom.lt/electronic_resistor_0603_3300_ohm) · SJ3 SOLDERJUMPERNO (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Battery](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdc24b&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [battery](../../navigation/functional_block/connector/battery/README.md) / [sparkfun](../../navigation/functional_block/connector/battery/sparkfun/README.md) / [spar_bdc24b](../../navigation/functional_block/connector/battery/sparkfun/spar_bdc24b/README.md) | JP1 JST (unmatched) |
+| [B6 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdc24b&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_bdc24b](../../navigation/functional_block/connector/header/sparkfun/spar_bdc24b/README.md) | [JP2 IN](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+| [B7 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdc24b&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_bdc24b_b7](../../navigation/functional_block/connector/header/sparkfun/spar_bdc24b_b7/README.md) | [JP4 M06SIP](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B8 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdc24b&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_bdc24b_b8](../../navigation/functional_block/connector/header/sparkfun/spar_bdc24b_b8/README.md) | [JP3 OUT](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

@@ -59,6 +59,44 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Opto_Isolator_Breakout)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ecd2e3) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_opto_isolator_breakout_spark_fun_opto_isolator_breakout_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [sparkfun](../../navigation/board_pattern/interface/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Opto Isolator Breakout modules">](oomp_normalized/presentation/module_square.svg)
+
+[Analog](#analog-blocks) | [Connector](#connector-blocks) | [Isolation](#isolation-blocks)
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ecd2e3&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [sparkfun](../../navigation/functional_block/analog/rail_bias/sparkfun/README.md) / [spar_ecd2e3](../../navigation/functional_block/analog/rail_bias/sparkfun/spar_ecd2e3/README.md) | [R3 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B2 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ecd2e3&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [sparkfun](../../navigation/functional_block/analog/rail_bias/sparkfun/README.md) / [spar_ecd2e3_b2](../../navigation/functional_block/analog/rail_bias/sparkfun/spar_ecd2e3_b2/README.md) | [R4 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B3 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ecd2e3&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [sparkfun](../../navigation/functional_block/analog/rail_bias/sparkfun/README.md) / [spar_ecd2e3_b3](../../navigation/functional_block/analog/rail_bias/sparkfun/spar_ecd2e3_b3/README.md) | [R5 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B4 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ecd2e3&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [sparkfun](../../navigation/functional_block/analog/rail_bias/sparkfun/README.md) / [spar_ecd2e3_b4](../../navigation/functional_block/analog/rail_bias/sparkfun/spar_ecd2e3_b4/README.md) | [R6 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B5 · Resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ecd2e3&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [sparkfun](../../navigation/functional_block/analog/resistor/sparkfun/README.md) / [spar_ecd2e3](../../navigation/functional_block/analog/resistor/sparkfun/spar_ecd2e3/README.md) | [R1 220](https://oom.lt/electronic_resistor_0603_220_ohm) |
+| [B6 · Resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ecd2e3&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [sparkfun](../../navigation/functional_block/analog/resistor/sparkfun/README.md) / [spar_ecd2e3_b6](../../navigation/functional_block/analog/resistor/sparkfun/spar_ecd2e3_b6/README.md) | [R2 220](https://oom.lt/electronic_resistor_0603_220_ohm) |
+| [B7 · Transistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ecd2e3&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [sparkfun](../../navigation/functional_block/analog/transistor/sparkfun/README.md) / [spar_ecd2e3](../../navigation/functional_block/analog/transistor/sparkfun/spar_ecd2e3/README.md) | [Q1 NPN](https://oom.lt/electronic_transistor_sot_23_bipolar_npn) |
+| [B8 · Transistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ecd2e3&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [sparkfun](../../navigation/functional_block/analog/transistor/sparkfun/README.md) / [spar_ecd2e3_b8](../../navigation/functional_block/analog/transistor/sparkfun/spar_ecd2e3_b8/README.md) | [Q2 NPN](https://oom.lt/electronic_transistor_sot_23_bipolar_npn) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ecd2e3&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_ecd2e3](../../navigation/functional_block/connector/header/sparkfun/spar_ecd2e3/README.md) | [JP1 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B10 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ecd2e3&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_ecd2e3_b10](../../navigation/functional_block/connector/header/sparkfun/spar_ecd2e3_b10/README.md) | [JP2 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+
+### Isolation blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B11 · Optocoupler](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ecd2e3&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [isolation](../../navigation/functional_block/isolation/README.md) / [optocoupler](../../navigation/functional_block/isolation/optocoupler/README.md) / [sparkfun](../../navigation/functional_block/isolation/optocoupler/sparkfun/README.md) / [spar_ecd2e3](../../navigation/functional_block/isolation/optocoupler/sparkfun/spar_ecd2e3/README.md) | U1 ILD213T-IDL213T (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

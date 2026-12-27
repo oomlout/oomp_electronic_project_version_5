@@ -49,6 +49,49 @@ Fabrication outputs have not been generated.
 [Original KICAD files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/SparkFun_HSTX_to_DVI_Breakout)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dcd7eb) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_hstx_to_dvi_breakout_spark_fun_hstx_to_dvi_breakout_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [dvi](../../navigation/board_pattern/interface/dvi/README.md) / [sparkfun](../../navigation/board_pattern/interface/dvi/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="SparkFun HSTX to DVI Breakout modules">](oomp_normalized/presentation/module_square.svg)
+
+[Power supply](#power-supply-blocks) | [Level translation](#level-translation-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · 5V supply](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dcd7eb&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [charge_pump](../../navigation/functional_block/power_supply/charge_pump/README.md) / [sparkfun](../../navigation/functional_block/power_supply/charge_pump/sparkfun/README.md) / [spar_dcd7eb](../../navigation/functional_block/power_supply/charge_pump/sparkfun/spar_dcd7eb/README.md) | U1 AP3602 (unmatched) · [C2 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B10 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dcd7eb&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [sparkfun](../../navigation/functional_block/power_supply/bypass/sparkfun/README.md) / [spar_dcd7eb](../../navigation/functional_block/power_supply/bypass/sparkfun/spar_dcd7eb/README.md) | [C1 10uF](https://oom.lt/electronic_capacitor_0603_10_micro_farad) |
+| [B11 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dcd7eb&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [sparkfun](../../navigation/functional_block/power_supply/bypass/sparkfun/README.md) / [spar_dcd7eb_b11](../../navigation/functional_block/power_supply/bypass/sparkfun/spar_dcd7eb_b11/README.md) | [C3 10uF](https://oom.lt/electronic_capacitor_0603_10_micro_farad) |
+
+### Level translation blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Hotplug divider](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dcd7eb&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [divider](../../navigation/functional_block/level_translation/divider/README.md) / [sparkfun](../../navigation/functional_block/level_translation/divider/sparkfun/README.md) / [spar_dcd7eb](../../navigation/functional_block/level_translation/divider/sparkfun/spar_dcd7eb/README.md) | [R5 100k](https://oom.lt/electronic_resistor_0402_100000_ohm) · [R4 100k](https://oom.lt/electronic_resistor_0402_100000_ohm) |
+| [B3 · DDC translation](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dcd7eb&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [mosfet](../../navigation/functional_block/level_translation/mosfet/README.md) / [dual_i2c](../../navigation/functional_block/level_translation/mosfet/dual_i2c/README.md) / [sparkfun](../../navigation/functional_block/level_translation/mosfet/dual_i2c/sparkfun/README.md) / [spar_dcd7eb](../../navigation/functional_block/level_translation/mosfet/dual_i2c/sparkfun/spar_dcd7eb/README.md) | [Q1 BSS138](https://oom.lt/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138) (candidate) · R1 10k (unmatched) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Resistor array](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dcd7eb&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [sparkfun](../../navigation/functional_block/configuration/resistor_network/sparkfun/README.md) / [spar_dcd7eb](../../navigation/functional_block/configuration/resistor_network/sparkfun/spar_dcd7eb/README.md) | R2 220 (unmatched) |
+| [B5 · Resistor array](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dcd7eb&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [sparkfun](../../navigation/functional_block/configuration/resistor_network/sparkfun/README.md) / [spar_dcd7eb_b5](../../navigation/functional_block/configuration/resistor_network/sparkfun/spar_dcd7eb_b5/README.md) | R3 220 (unmatched) |
+| [B6 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dcd7eb&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [sparkfun](../../navigation/functional_block/configuration/strap/sparkfun/README.md) / [spar_dcd7eb](../../navigation/functional_block/configuration/strap/sparkfun/spar_dcd7eb/README.md) | JP1 CEC (unmatched) |
+| [B7 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dcd7eb&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [sparkfun](../../navigation/functional_block/configuration/strap/sparkfun/README.md) / [spar_dcd7eb_b7](../../navigation/functional_block/configuration/strap/sparkfun/spar_dcd7eb_b7/README.md) | JP2 HPE (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Flex](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dcd7eb&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [flex](../../navigation/functional_block/connector/flex/README.md) / [sparkfun](../../navigation/functional_block/connector/flex/sparkfun/README.md) / [spar_dcd7eb](../../navigation/functional_block/connector/flex/sparkfun/spar_dcd7eb/README.md) | J1 Conn_01x22_FPC_0.5mm_RA (unmatched) |
+| [B9 · Hdmi](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dcd7eb&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [hdmi](../../navigation/functional_block/connector/hdmi/README.md) / [sparkfun](../../navigation/functional_block/connector/hdmi/sparkfun/README.md) / [spar_dcd7eb](../../navigation/functional_block/connector/hdmi/sparkfun/spar_dcd7eb/README.md) | J2 HDMI (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

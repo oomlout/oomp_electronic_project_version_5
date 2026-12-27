@@ -79,6 +79,60 @@ The last fabrication report lists **67 DRC violations** (12 errors and 55 warnin
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Pixie-3W-Smart-LED-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7d7007) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_pixie_3_w_smart_led_pcb_pixie_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [rgb](../../navigation/board_pattern/lighting/rgb/README.md) / [adafruit](../../navigation/board_pattern/lighting/rgb/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Pixie modules">](oomp_normalized/presentation/module_square.svg)
+
+[Controller](#controller-blocks) | [Drive](#drive-blocks) | [Connector](#connector-blocks) | [Indicator](#indicator-blocks) | [Power supply](#power-supply-blocks) | [Test](#test-blocks)
+
+### Controller blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Pixel control](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7d7007&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [pic12](../../navigation/functional_block/controller/microcontroller/pic12/README.md) / [adafruit](../../navigation/functional_block/controller/microcontroller/pic12/adafruit/README.md) / [adaf_7d7007](../../navigation/functional_block/controller/microcontroller/pic12/adafruit/adaf_7d7007/README.md) | IC1 PIC12(L)F157X (unmatched) · [R7 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [C1 22uF,6.3V](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [R9 100](https://oom.lt/electronic_resistor_0603_100_ohm) |
+
+### Drive blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Red sink](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7d7007&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [low_side_mosfet](../../navigation/functional_block/drive/low_side_mosfet/README.md) / [adafruit](../../navigation/functional_block/drive/low_side_mosfet/adafruit/README.md) / [adaf_7d7007](../../navigation/functional_block/drive/low_side_mosfet/adafruit/adaf_7d7007/README.md) | Q1 IRLML2060TRPBF (unmatched) · Q2 MMBT2222A (unmatched) · [R1 1.74 0.25W](https://oom.lt/electronic_resistor_1206_1_74_ohm) (candidate) · [R2 47k](https://oom.lt/electronic_resistor_0603_47000_ohm) |
+| [B3 · Green sink](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7d7007&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [low_side_mosfet](../../navigation/functional_block/drive/low_side_mosfet/README.md) / [adafruit](../../navigation/functional_block/drive/low_side_mosfet/adafruit/README.md) / [adaf_7d7007_b3](../../navigation/functional_block/drive/low_side_mosfet/adafruit/adaf_7d7007_b3/README.md) | Q3 IRLML2060TRPBF (unmatched) · Q4 MMBT2222A (unmatched) · [R3 1.74 0.25W](https://oom.lt/electronic_resistor_1206_1_74_ohm) (candidate) · [R4 47k](https://oom.lt/electronic_resistor_0603_47000_ohm) |
+| [B4 · Blue sink](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7d7007&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [low_side_mosfet](../../navigation/functional_block/drive/low_side_mosfet/README.md) / [adafruit](../../navigation/functional_block/drive/low_side_mosfet/adafruit/README.md) / [adaf_7d7007_b4](../../navigation/functional_block/drive/low_side_mosfet/adafruit/adaf_7d7007_b4/README.md) | Q5 IRLML2060TRPBF (unmatched) · Q6 MMBT2222A (unmatched) · [R5 1.74 0.25W](https://oom.lt/electronic_resistor_1206_1_74_ohm) (candidate) · [R6 47k](https://oom.lt/electronic_resistor_0603_47000_ohm) |
+| [B5 · 33](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7d7007&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [series_resistor](../../navigation/functional_block/drive/series_resistor/README.md) / [adafruit](../../navigation/functional_block/drive/series_resistor/adafruit/README.md) / [adaf_7d7007](../../navigation/functional_block/drive/series_resistor/adafruit/adaf_7d7007/README.md) | [R8 33](https://oom.lt/electronic_resistor_0603_33_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Pixel](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7d7007&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [pixel](../../navigation/functional_block/connector/header/pixel/README.md) / [adafruit](../../navigation/functional_block/connector/header/pixel/adafruit/README.md) / [adaf_7d7007](../../navigation/functional_block/connector/header/pixel/adafruit/adaf_7d7007/README.md) | IN0 M030.1PWR+SIG (unmatched) |
+| [B7 · Pixel](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7d7007&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [pixel](../../navigation/functional_block/connector/header/pixel/README.md) / [adafruit](../../navigation/functional_block/connector/header/pixel/adafruit/README.md) / [adaf_7d7007_b7](../../navigation/functional_block/connector/header/pixel/adafruit/adaf_7d7007_b7/README.md) | OUT0 M030.1PWR+SIG (unmatched) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Rgb led](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7d7007&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [rgb_led](../../navigation/functional_block/indicator/rgb_led/README.md) / [adafruit](../../navigation/functional_block/indicator/rgb_led/adafruit/README.md) / [adaf_7d7007](../../navigation/functional_block/indicator/rgb_led/adafruit/adaf_7d7007/README.md) | LED1 RGBLED_CA (unmatched) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7d7007&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [adafruit](../../navigation/functional_block/power_supply/bypass/adafruit/README.md) / [adaf_7d7007](../../navigation/functional_block/power_supply/bypass/adafruit/adaf_7d7007/README.md) | [C2 22uF,6.3V](https://oom.lt/electronic_capacitor_0805_22_micro_farad) |
+
+### Test blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7d7007&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [adafruit](../../navigation/functional_block/test/contact/adafruit/README.md) / [adaf_7d7007](../../navigation/functional_block/test/contact/adafruit/adaf_7d7007/README.md) | !MCLR0 TEST-POINT3X4 (unmatched) |
+| [B11 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7d7007&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [adafruit](../../navigation/functional_block/test/contact/adafruit/README.md) / [adaf_7d7007_b11](../../navigation/functional_block/test/contact/adafruit/adaf_7d7007_b11/README.md) | PGC0 TEST-POINT3X4 (unmatched) |
+| [B12 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7d7007&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [adafruit](../../navigation/functional_block/test/contact/adafruit/README.md) / [adaf_7d7007_b12](../../navigation/functional_block/test/contact/adafruit/adaf_7d7007_b12/README.md) | PGD0 TEST-POINT3X4 (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

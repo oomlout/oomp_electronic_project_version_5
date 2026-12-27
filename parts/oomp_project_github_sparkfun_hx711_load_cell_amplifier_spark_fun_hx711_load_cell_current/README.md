@@ -67,6 +67,45 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/HX711-Load-Cell-Amplifier)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5959c7) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_hx711_load_cell_amplifier_spark_fun_hx711_load_cell_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [sparkfun](../../navigation/board_pattern/sensor_breakout/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun HX711 Load Cell modules">](oomp_normalized/presentation/module_square.svg)
+
+[Analog](#analog-blocks) | [Power supply](#power-supply-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Load cell ADC](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5959c7&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [converter](../../navigation/functional_block/analog/converter/README.md) / [hx711](../../navigation/functional_block/analog/converter/hx711/README.md) / [sparkfun](../../navigation/functional_block/analog/converter/hx711/sparkfun/README.md) / [spar_5959c7](../../navigation/functional_block/analog/converter/hx711/sparkfun/spar_5959c7/README.md) | [U1 HX711](https://oom.lt/electronic_ic_converter_load_cell_amplifier_sop_16_avia_semiconductor_hx711) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C6 10uF](https://oom.lt/electronic_capacitor_1210_10_micro_farad) (candidate) |
+| [B2 · Channel A filter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5959c7&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rc_filter](../../navigation/functional_block/analog/rc_filter/README.md) / [differential](../../navigation/functional_block/analog/rc_filter/differential/README.md) / [sparkfun](../../navigation/functional_block/analog/rc_filter/differential/sparkfun/README.md) / [spar_5959c7](../../navigation/functional_block/analog/rc_filter/differential/sparkfun/spar_5959c7/README.md) | [R4 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [R3 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Bridge excitation](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5959c7&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [sparkfun](../../navigation/functional_block/power_supply/linear_regulator/sparkfun/README.md) / [spar_5959c7](../../navigation/functional_block/power_supply/linear_regulator/sparkfun/spar_5959c7/README.md) | [Q1 MMBT4403](https://oom.lt/electronic_transistor_sot_23_bipolar_pnp_40_volt_600_milliamp_onsemi_mmbt4403) · [R1 20k](https://oom.lt/electronic_resistor_0603_20000_ohm) · [R2 8.2K](https://oom.lt/electronic_resistor_0603_8200_ohm) · [L1 3.3uH](https://oom.lt/electronic_inductor_0805_3_3_micro_henry) (candidate) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C7 10uF](https://oom.lt/electronic_capacitor_1210_10_micro_farad) (candidate) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Sample rate](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5959c7&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode](../../navigation/functional_block/configuration/mode/README.md) / [sparkfun](../../navigation/functional_block/configuration/mode/sparkfun/README.md) / [spar_5959c7](../../navigation/functional_block/configuration/mode/sparkfun/spar_5959c7/README.md) | SJ2 JUMPER-PAD-2-NC_BY_TRACE (unmatched) · [R5 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Bridge channel B](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5959c7&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_5959c7](../../navigation/functional_block/connector/header/sparkfun/spar_5959c7/README.md) | [JP2 M02PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+| [B6 · HX711 data and clock](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5959c7&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_5959c7_b6](../../navigation/functional_block/connector/header/sparkfun/spar_5959c7_b6/README.md) | [J1 M05PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+| [B7 · Bridge A and excitation](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5959c7&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_5959c7_b7](../../navigation/functional_block/connector/header/sparkfun/spar_5959c7_b7/README.md) | [JP4 M05PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

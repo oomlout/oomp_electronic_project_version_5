@@ -1,0 +1,412 @@
+<!doctype html><html lang="en"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><title>OOMP · Inside the board</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.45 Arial,sans-serif;color:#101125;background:#f7f7f5;margin:0}main{margin:0 auto;padding:20px 16px;max-width:1160px}nav{display:flex;align-items:center;gap:5px;flex-wrap:wrap;margin-bottom:12px}nav strong{margin-right:auto;letter-spacing:-.04em;font-size:22px}button{font:inherit;font-size:15px;padding:7px 12px;border:0;background:#e6e7ef;color:inherit;cursor:pointer;border-radius:3px}button[aria-pressed=true],button:hover{background:#101125;color:white}article{display:grid;grid-template-columns:1.78fr 1fr;gap:26px}section{min-width:0}svg{width:100%;height:auto;display:block}aside{min-width:0;overflow-wrap:anywhere}h2{font-size:23px;letter-spacing:-.03em;line-height:1.15;margin:8px 0}h3{font-size:16px;margin:16px 0 3px}a{color:#153bbe;text-underline-offset:3px}p{margin:6px 0 12px}code{font:14px/1.4 Consolas,monospace}small{color:#545569;font-size:14px}hr{border:0;border-top:1px solid #b8cbc7;margin:17px 0}summary{cursor:pointer}details{margin:9px 0}#buttons{margin:12px 0}#buttons button{flex:1}#where{padding-top:3px}#detail{border-top:4px solid #101125;margin-top:16px;padding-top:8px}#detail p{font-size:15px}#detail button{padding:4px 9px;margin:0 4px 4px 0}#detail a{font-weight:600}.part{padding:6px 0;border-bottom:1px solid #d0dada}.part summary{font-size:15px}#back{margin-bottom:6px}#hint{margin-top:4px}#paths{margin:18px 0 26px}#paths div{display:flex;gap:10px;align-items:center;border-left:8px solid var(--role);padding:5px 10px;margin:3px 0;background:white}#paths code,#live{overflow-wrap:anywhere}#paths b{min-width:110px;font-size:14px}.full a{text-decoration:none;color:inherit}.full a:hover,.full a:focus{text-decoration:underline;color:#153bbe}#live{display:block;min-height:39px;padding:6px 0 0}#detail .check{display:flex;justify-content:space-between;gap:4px;align-items:center;margin:4px 0;font-size:15px}.check button{font-weight:700}#detail .check button{background:#a5efda;color:#101125}#detail .check button:hover{background:#16dfb3}.check small{color:#973555}#paths div.active{background:#e0e4ff}
+@media(max-width:760px){article{display:block}nav strong{width:100%}nav button{font-size:13px;padding:6px 8px}main{padding:10px 8px}aside{margin:16px 6px}#buttons button{padding:6px 3px}}
+</style>
+<main><nav id="examples"><strong>OOMP / Board patterns</strong></nav><article><section>
+<button id="back" hidden>← Whole board</button><div id="picture"></div><code id="live"></code><nav id="buttons"></nav><small id="hint">Select a tile heading to expand or fold it. Select any part of an ID to browse that level. Use Enlarge for the full component IDs.</small>
+</section><aside><div id="where"></div><div id="detail"></div></aside></article><section id="paths"></section><section id="components" style="overflow-wrap:anywhere"></section></main>
+<script>
+const boards = {"9cb623": {"matches": [{"name": "Addressable LED", "path": ["board_pattern", "lighting", "addressable_led"], "checks": {"addressable_pixel": ["B3"], "external_pixel_command": ["B1"], "pixel_supply_and_return": ["B1"]}, "qualifies": true}, {"name": "MCU breakout \u00b7 USB-C", "path": ["board_pattern", "mcu_breakout", "usb_c"], "checks": {"microcontroller": [], "programming_access": [], "exposed_io": [], "usb_c_data": []}, "qualifies": false}], "title": "WS2812B breakout", "vendor": "sparkfun", "claim": "JP1.2 supplies data to U1.4. U1.2 sends it on to JP2.2. Both headers carry VCC and ground. C1 bypasses the supply. There is no regulator.", "pattern": [{"name": "board_pattern", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/board_pattern"}, {"name": "lighting", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/board_pattern/lighting"}, {"name": "addressable_led", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/board_pattern/lighting/addressable_led"}], "previous": [{"name": "board_pattern", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/board_pattern"}, {"name": "lighting", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/board_pattern/lighting"}, {"name": "sparkfun", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/board_pattern/lighting/sparkfun"}], "id": "oomp_project_github_sparkfun_ws2812_breakout_spark_funws2812b_breakout_current", "host": "https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_ws2812_breakout_spark_funws2812b_breakout_current/functional_blocks.html", "target": "B3", "modules": [{"name": "Light output", "role": "indicator", "detail": "1 addressable pixel", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "indicator", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/indicator"}], "ids": ["B3"]}, {"name": "Connections", "role": "connector", "detail": "Data in & out", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "connector", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector"}], "ids": ["B1", "B2"]}, {"name": "Power", "role": "power_supply", "detail": "Bypass only", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "power_supply", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply"}], "ids": ["B4"]}], "blocks": {"B3": {"name": "WS2812B", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "indicator", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/indicator"}, {"name": "addressable_led", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/indicator/addressable_led"}, {"name": "sparkfun", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/indicator/addressable_led/sparkfun"}, {"name": "spar_9cb623", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/indicator/addressable_led/sparkfun/spar_9cb623"}], "parts": [{"ref": "U1", "value": "WS2812B", "part": null, "taxonomy": [], "pins": "4 DI \u00b7 2 DO \u00b7 3 GND \u00b7 1 VCC"}]}, "B1": {"name": "Input", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "connector", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector"}, {"name": "header", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/header"}, {"name": "sparkfun", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/header/sparkfun"}, {"name": "spar_9cb623", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/header/sparkfun/spar_9cb623"}], "parts": [{"ref": "JP1", "value": "INPUT", "part": "electronic_connector_header_2_54_mm_pitch_through_hole_3_pin", "taxonomy": ["electronic", "connector", "header", "2_54_mm_pitch", "through_hole", "3_pin"], "pins": "2 DI \u00b7 1 GND \u00b7 3 VCC"}]}, "B2": {"name": "Output", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "connector", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector"}, {"name": "header", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/header"}, {"name": "sparkfun", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/header/sparkfun"}, {"name": "spar_9cb623_b2", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/header/sparkfun/spar_9cb623_b2"}], "parts": [{"ref": "JP2", "value": "OUTPUT", "part": "electronic_connector_header_2_54_mm_pitch_through_hole_3_pin", "taxonomy": ["electronic", "connector", "header", "2_54_mm_pitch", "through_hole", "3_pin"], "pins": "2 DO \u00b7 1 GND \u00b7 3 VCC"}]}, "B4": {"name": "Bypass", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "power_supply", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply"}, {"name": "bypass", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/bypass"}, {"name": "sparkfun", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/bypass/sparkfun"}, {"name": "spar_9cb623", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/bypass/sparkfun/spar_9cb623"}], "parts": [{"ref": "C1", "value": "0.1uF", "part": "electronic_capacitor_0603_100_nano_farad", "taxonomy": ["electronic", "capacitor", "0603", "100_nano_farad"], "pins": "1 GND \u00b7 2 VCC"}]}}, "total": 4}, "178a0c": {"matches": [{"name": "Addressable LED", "path": ["board_pattern", "lighting", "addressable_led"], "checks": {"addressable_pixel": ["B1"], "external_pixel_command": ["B2"], "pixel_supply_and_return": ["B4", "B5"]}, "qualifies": true}, {"name": "MCU breakout \u00b7 USB-C", "path": ["board_pattern", "mcu_breakout", "usb_c"], "checks": {"microcontroller": [], "programming_access": [], "exposed_io": [], "usb_c_data": []}, "qualifies": false}], "title": "NeoPixel Ring 12", "vendor": "adafruit", "claim": "JP1 feeds LED1. Eleven links carry data to LED12 and JP2. JP3 and JP4 supply VDD and ground. Eight capacitors share the rails.", "pattern": [{"name": "board_pattern", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/board_pattern"}, {"name": "lighting", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/board_pattern/lighting"}, {"name": "addressable_led", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/board_pattern/lighting/addressable_led"}], "previous": [{"name": "board_pattern", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/board_pattern"}, {"name": "lighting", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/board_pattern/lighting"}, {"name": "addressable_led", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/board_pattern/lighting/addressable_led"}, {"name": "adafruit", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/board_pattern/lighting/addressable_led/adafruit"}], "id": "oomp_project_github_adafruit_adafruit_neo_pixel_ring_adafruit_neo_pixel_ring_12_current", "host": "https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_neo_pixel_ring_adafruit_neo_pixel_ring_12_current/functional_blocks.html", "target": "B1", "modules": [{"name": "Light output", "role": "indicator", "detail": "12 addressable pixels", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "indicator", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/indicator"}], "ids": ["B1"]}, {"name": "Connections", "role": "connector", "detail": "Data & supply", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "connector", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector"}], "ids": ["B2", "B3", "B4", "B5"]}, {"name": "Power", "role": "power_supply", "detail": "8 bypass capacitors", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "power_supply", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply"}], "ids": ["B6", "B7", "B8", "B9", "B10", "B11", "B12", "B13"]}], "blocks": {"B1": {"name": "Pixel chain", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "indicator", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/indicator"}, {"name": "addressable_led", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/indicator/addressable_led"}, {"name": "adafruit", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/indicator/addressable_led/adafruit"}, {"name": "adaf_178a0c", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/indicator/addressable_led/adafruit/adaf_178a0c"}], "parts": [{"ref": "LED1", "value": "WS28115050", "part": null, "taxonomy": [], "pins": "VSS GND \u00b7 DI Net-(JP1-Pad1) \u00b7 DO Net-(LED1-PadDO) \u00b7 LEDVDD VDD \u00b7 VDD VDD"}, {"ref": "LED2", "value": "WS28115050", "part": null, "taxonomy": [], "pins": "VSS GND \u00b7 DI Net-(LED1-PadDO) \u00b7 DO Net-(LED2-PadDO) \u00b7 LEDVDD VDD \u00b7 VDD VDD"}, {"ref": "LED3", "value": "WS28115050", "part": null, "taxonomy": [], "pins": "VSS GND \u00b7 DI Net-(LED2-PadDO) \u00b7 DO Net-(LED3-PadDO) \u00b7 LEDVDD VDD \u00b7 VDD VDD"}, {"ref": "LED4", "value": "WS28115050", "part": null, "taxonomy": [], "pins": "VSS GND \u00b7 DI Net-(LED3-PadDO) \u00b7 DO Net-(LED4-PadDO) \u00b7 LEDVDD VDD \u00b7 VDD VDD"}, {"ref": "LED5", "value": "WS28115050", "part": null, "taxonomy": [], "pins": "VSS GND \u00b7 DI Net-(LED4-PadDO) \u00b7 DO Net-(LED5-PadDO) \u00b7 LEDVDD VDD \u00b7 VDD VDD"}, {"ref": "LED6", "value": "WS28115050", "part": null, "taxonomy": [], "pins": "VSS GND \u00b7 DI Net-(LED5-PadDO) \u00b7 DO Net-(LED6-PadDO) \u00b7 LEDVDD VDD \u00b7 VDD VDD"}, {"ref": "LED7", "value": "WS28115050", "part": null, "taxonomy": [], "pins": "VSS GND \u00b7 DI Net-(LED6-PadDO) \u00b7 DO Net-(LED7-PadDO) \u00b7 LEDVDD VDD \u00b7 VDD VDD"}, {"ref": "LED8", "value": "WS28115050", "part": null, "taxonomy": [], "pins": "VSS GND \u00b7 DI Net-(LED7-PadDO) \u00b7 DO Net-(LED8-PadDO) \u00b7 LEDVDD VDD \u00b7 VDD VDD"}, {"ref": "LED9", "value": "WS28115050", "part": null, "taxonomy": [], "pins": "VSS GND \u00b7 DI Net-(LED8-PadDO) \u00b7 DO Net-(LED10-PadDI) \u00b7 LEDVDD VDD \u00b7 VDD VDD"}, {"ref": "LED10", "value": "WS28115050", "part": null, "taxonomy": [], "pins": "VSS GND \u00b7 DI Net-(LED10-PadDI) \u00b7 DO Net-(LED10-PadDO) \u00b7 LEDVDD VDD \u00b7 VDD VDD"}, {"ref": "LED11", "value": "WS28115050", "part": null, "taxonomy": [], "pins": "VSS GND \u00b7 DI Net-(LED10-PadDO) \u00b7 DO Net-(LED11-PadDO) \u00b7 LEDVDD VDD \u00b7 VDD VDD"}, {"ref": "LED12", "value": "WS28115050", "part": null, "taxonomy": [], "pins": "VSS GND \u00b7 DO Net-(JP2-Pad1) \u00b7 DI Net-(LED11-PadDO) \u00b7 LEDVDD VDD \u00b7 VDD VDD"}]}, "B2": {"name": "Input", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "connector", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector"}, {"name": "header", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/header"}, {"name": "adafruit", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/header/adafruit"}, {"name": "adaf_178a0c", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/header/adafruit/adaf_178a0c"}], "parts": [{"ref": "JP1", "value": "PINHD-1X1CB", "part": "electronic_connector_header_2_54_mm_pitch_through_hole_1_pin", "taxonomy": ["electronic", "connector", "header", "2_54_mm_pitch", "through_hole", "1_pin"], "pins": "1 Net-(JP1-Pad1)"}]}, "B3": {"name": "Output", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "connector", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector"}, {"name": "header", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/header"}, {"name": "adafruit", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/header/adafruit"}, {"name": "adaf_178a0c_b3", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/header/adafruit/adaf_178a0c_b3"}], "parts": [{"ref": "JP2", "value": "PINHD-1X1CB", "part": "electronic_connector_header_2_54_mm_pitch_through_hole_1_pin", "taxonomy": ["electronic", "connector", "header", "2_54_mm_pitch", "through_hole", "1_pin"], "pins": "1 Net-(JP2-Pad1)"}]}, "B4": {"name": "VDD", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "connector", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector"}, {"name": "header", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/header"}, {"name": "adafruit", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/header/adafruit"}, {"name": "adaf_c4add0_b6", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/header/adafruit/adaf_c4add0_b6"}], "parts": [{"ref": "JP3", "value": "PINHD-1X1CB", "part": "electronic_connector_header_2_54_mm_pitch_through_hole_1_pin", "taxonomy": ["electronic", "connector", "header", "2_54_mm_pitch", "through_hole", "1_pin"], "pins": "1 VDD"}]}, "B5": {"name": "GND", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "connector", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector"}, {"name": "header", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/header"}, {"name": "adafruit", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/header/adafruit"}, {"name": "adaf_c4add0_b4", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/header/adafruit/adaf_c4add0_b4"}], "parts": [{"ref": "JP4", "value": "PINHD-1X1CB", "part": "electronic_connector_header_2_54_mm_pitch_through_hole_1_pin", "taxonomy": ["electronic", "connector", "header", "2_54_mm_pitch", "through_hole", "1_pin"], "pins": "1 GND"}]}, "B6": {"name": "Bypass", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "power_supply", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply"}, {"name": "bypass", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/bypass"}, {"name": "adafruit", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/bypass/adafruit"}, {"name": "adaf_178a0c", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/bypass/adafruit/adaf_178a0c"}], "parts": [{"ref": "C10", "value": "C-EUC0603", "part": null, "taxonomy": [], "pins": "2 GND \u00b7 1 VDD"}]}, "B7": {"name": "Bypass", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "power_supply", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply"}, {"name": "bypass", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/bypass"}, {"name": "adafruit", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/bypass/adafruit"}, {"name": "adaf_178a0c", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/bypass/adafruit/adaf_178a0c"}], "parts": [{"ref": "C12", "value": "C-EUC0603", "part": null, "taxonomy": [], "pins": "2 GND \u00b7 1 VDD"}]}, "B8": {"name": "Bypass", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "power_supply", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply"}, {"name": "bypass", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/bypass"}, {"name": "adafruit", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/bypass/adafruit"}, {"name": "adaf_178a0c", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/bypass/adafruit/adaf_178a0c"}], "parts": [{"ref": "C2", "value": "C-EUC0603", "part": null, "taxonomy": [], "pins": "2 GND \u00b7 1 VDD"}]}, "B9": {"name": "Bypass", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "power_supply", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply"}, {"name": "bypass", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/bypass"}, {"name": "adafruit", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/bypass/adafruit"}, {"name": "adaf_178a0c", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/bypass/adafruit/adaf_178a0c"}], "parts": [{"ref": "C3", "value": "C-EUC0603", "part": null, "taxonomy": [], "pins": "2 GND \u00b7 1 VDD"}]}, "B10": {"name": "Bypass", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "power_supply", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply"}, {"name": "bypass", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/bypass"}, {"name": "adafruit", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/bypass/adafruit"}, {"name": "adaf_178a0c", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/bypass/adafruit/adaf_178a0c"}], "parts": [{"ref": "C4", "value": "C-EUC0603", "part": null, "taxonomy": [], "pins": "2 GND \u00b7 1 VDD"}]}, "B11": {"name": "Bypass", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "power_supply", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply"}, {"name": "bypass", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/bypass"}, {"name": "adafruit", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/bypass/adafruit"}, {"name": "adaf_178a0c", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/bypass/adafruit/adaf_178a0c"}], "parts": [{"ref": "C6", "value": "C-EUC0603", "part": null, "taxonomy": [], "pins": "2 GND \u00b7 1 VDD"}]}, "B12": {"name": "Bypass", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "power_supply", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply"}, {"name": "bypass", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/bypass"}, {"name": "adafruit", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/bypass/adafruit"}, {"name": "adaf_178a0c", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/bypass/adafruit/adaf_178a0c"}], "parts": [{"ref": "C8", "value": "C-EUC0603", "part": null, "taxonomy": [], "pins": "2 GND \u00b7 1 VDD"}]}, "B13": {"name": "Bypass", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "power_supply", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply"}, {"name": "bypass", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/bypass"}, {"name": "adafruit", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/bypass/adafruit"}, {"name": "adaf_178a0c", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/bypass/adafruit/adaf_178a0c"}], "parts": [{"ref": "C9", "value": "C-EUC0603", "part": null, "taxonomy": [], "pins": "2 GND \u00b7 1 VDD"}]}}, "total": 24}, "5fe10d": {"matches": [{"name": "Addressable LED", "path": ["board_pattern", "lighting", "addressable_led"], "checks": {"addressable_pixel": ["B10"], "external_pixel_command": [], "pixel_supply_and_return": ["B9"]}, "qualifies": false}, {"name": "MCU breakout \u00b7 USB-C", "path": ["board_pattern", "mcu_breakout", "usb_c"], "checks": {"microcontroller": ["B5"], "programming_access": ["B3"], "exposed_io": ["B8", "B9"], "usb_c_data": ["B1"]}, "qualifies": true}], "title": "CH552 QT Py", "vendor": "adafruit", "claim": "USB and programmable I/O serve IC1. Its pin 8 drives LED1 on NEOPIX. The pixel is an indicator. D1 feeds +5 V from VBUS and U1 produces 3.3 V.", "pattern": [{"name": "board_pattern", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/board_pattern"}, {"name": "mcu_breakout", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/board_pattern/mcu_breakout"}, {"name": "usb_c", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/board_pattern/mcu_breakout/usb_c"}], "previous": [{"name": "board_pattern", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/board_pattern"}, {"name": "mcu_breakout", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/board_pattern/mcu_breakout"}, {"name": "usb_c", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/board_pattern/mcu_breakout/usb_c"}, {"name": "adafruit", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/board_pattern/mcu_breakout/usb_c/adafruit"}], "id": "oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current", "host": "https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/functional_blocks.html", "target": "B5", "modules": [{"name": "Controller", "role": "controller", "detail": "CH552", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "controller", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/controller"}], "ids": ["B5"]}, {"name": "Power", "role": "power_supply", "detail": "5 V to 3.3 V", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "power_supply", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply"}], "ids": ["B7", "B6", "B11"]}, {"name": "Connections", "role": "connector", "detail": "USB, I\u00b2C & I/O", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "connector", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector"}], "ids": ["B1", "B4", "B8", "B9"]}, {"name": "Programming", "role": "programming", "detail": "Reset & boot", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "programming", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/programming"}], "ids": ["B2", "B3"]}, {"name": "Indicator", "role": "indicator", "detail": "1 onboard pixel", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "indicator", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/indicator"}], "ids": ["B10"]}, {"name": "Test", "role": "test", "detail": "4 contacts", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "test", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/test"}], "ids": ["B12", "B13", "B14", "B15"]}], "blocks": {"B5": {"name": "CH552", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "controller", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/controller"}, {"name": "microcontroller", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/controller/microcontroller"}, {"name": "ch552", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/controller/microcontroller/ch552"}, {"name": "adafruit", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/controller/microcontroller/ch552/adafruit"}, {"name": "adaf_5fe10d", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/controller/microcontroller/ch552/adafruit/adaf_5fe10d"}], "parts": [{"ref": "IC1", "value": "CH552PP", "part": null, "taxonomy": [], "pins": "1 3.3V \u00b7 16 3.3V \u00b7 11 A0/P1.1 \u00b7 3 A1/P1.4 \u00b7 14 D+ \u00b7 15 D- \u00b7 THERMAL GND \u00b7 5 MISO/P1.6 \u00b7 2 MOSI/A2/P1.5 \u00b7 8 NEOPIX \u00b7 10 P3.0/RX \u00b7 9 P3.1/TX \u00b7 4 P3.2/A3 \u00b7 12 P3.3/SCL \u00b7 13 P3.4/SDA \u00b7 6 SCK/P1.7 \u00b7 7 ~{RESET}"}, {"ref": "C2", "value": "1uF", "part": "electronic_capacitor_0402_1_micro_farad", "taxonomy": ["electronic", "capacitor", "0402", "1_micro_farad"], "pins": "1 3.3V \u00b7 2 GND"}]}, "B7": {"name": "Diode", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "analog", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/analog"}, {"name": "diode", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/analog/diode"}, {"name": "adafruit", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/analog/diode/adafruit"}, {"name": "adaf_5fe10d", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/analog/diode/adafruit/adaf_5fe10d"}], "parts": [{"ref": "D1", "value": "NSR0320", "part": null, "taxonomy": [], "pins": "C +5V \u00b7 A VBUS"}]}, "B6": {"name": "Regulator", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "power_supply", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply"}, {"name": "linear_regulator", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/linear_regulator"}, {"name": "ap2112k", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/linear_regulator/ap2112k"}, {"name": "adafruit", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/linear_regulator/ap2112k/adafruit"}, {"name": "adaf_5fe10d", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/linear_regulator/ap2112k/adafruit/adaf_5fe10d"}], "parts": [{"ref": "U1", "value": "AP2112K-3.3", "part": "electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3", "taxonomy": ["electronic", "ic", "power_management", "linear_voltage_regulator", "sot_23_5", "diodes", "ap2112k_3_3"], "pins": "1 +5V \u00b7 3 +5V \u00b7 5 3.3V \u00b7 2 GND \u00b7 4 unconnected-(U1-P4-Pad4)"}, {"ref": "C1", "value": "10uF", "part": "electronic_capacitor_0805_10_micro_farad", "taxonomy": ["electronic", "capacitor", "0805", "10_micro_farad"], "pins": "1 +5V \u00b7 2 GND"}, {"ref": "C3", "value": "1uF", "part": "electronic_capacitor_0402_1_micro_farad", "taxonomy": ["electronic", "capacitor", "0402", "1_micro_farad"], "pins": "1 +5V \u00b7 2 GND"}]}, "B11": {"name": "Bypass", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "power_supply", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply"}, {"name": "bypass", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/bypass"}, {"name": "adafruit", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/bypass/adafruit"}, {"name": "adaf_764437_b16", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/bypass/adafruit/adaf_764437_b16"}], "parts": [{"ref": "C8", "value": "10uF", "part": "electronic_capacitor_0805_10_micro_farad", "taxonomy": ["electronic", "capacitor", "0805", "10_micro_farad"], "pins": "1 3.3V \u00b7 2 GND"}]}, "B1": {"name": "USB-C", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "connector", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector"}, {"name": "usb", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/usb"}, {"name": "adafruit", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/usb/adafruit"}, {"name": "adaf_5fe10d", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/usb/adafruit/adaf_5fe10d"}], "parts": [{"ref": "X6", "value": "USB TYPE C", "part": null, "taxonomy": [], "pins": "A5 CC1 \u00b7 B5 CC2 \u00b7 A6 D+ \u00b7 B6 D+ \u00b7 A7 D- \u00b7 B7 D- \u00b7 A1B12 GND \u00b7 B1A12 GND \u00b7 A4B9 VBUS \u00b7 B4A9 VBUS \u00b7 A8 unconnected-(X6A-SBU1-PadA8) \u00b7 B8 unconnected-(X6A-SBU2-PadB8) \u00b7 M1 \u2014 \u00b7 M2 \u2014 \u00b7 M3 \u2014 \u00b7 M4 \u2014"}, {"ref": "R6", "value": "5.1K", "part": "electronic_resistor_0402_5100_ohm", "taxonomy": ["electronic", "resistor", "0402", "5100_ohm"], "pins": "2 CC1 \u00b7 1 GND"}, {"ref": "R5", "value": "5.1K", "part": "electronic_resistor_0402_5100_ohm", "taxonomy": ["electronic", "resistor", "0402", "5100_ohm"], "pins": "2 CC2 \u00b7 1 GND"}]}, "B4": {"name": "STEMMA QT", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "connector", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector"}, {"name": "i2c", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/i2c"}, {"name": "stemma_qt", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/i2c/stemma_qt"}, {"name": "adafruit", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/i2c/stemma_qt/adafruit"}, {"name": "adaf_5fe10d", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/i2c/stemma_qt/adafruit/adaf_5fe10d"}], "parts": [{"ref": "CONN1", "value": "STEMMA_I2C_QTSKINNY", "part": null, "taxonomy": [], "pins": "2 3.3V \u00b7 1 GND \u00b7 MT1 GND \u00b7 MT2 GND \u00b7 4 P3.3/SCL \u00b7 3 P3.4/SDA"}]}, "B8": {"name": "I/O A", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "connector", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector"}, {"name": "castellated", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/castellated"}, {"name": "adafruit", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/castellated/adafruit"}, {"name": "adaf_5fe10d", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/castellated/adafruit/adaf_5fe10d"}], "parts": [{"ref": "JP1", "value": "HEADER-1X7_CASTEL", "part": null, "taxonomy": [], "pins": "1 A0/P1.1 \u00b7 1C A0/P1.1 \u00b7 2 A1/P1.4 \u00b7 2C A1/P1.4 \u00b7 3 MOSI/A2/P1.5 \u00b7 3C MOSI/A2/P1.5 \u00b7 7 P3.1/TX \u00b7 7C P3.1/TX \u00b7 4 P3.2/A3 \u00b7 4C P3.2/A3 \u00b7 6 P3.3/SCL \u00b7 6C P3.3/SCL \u00b7 5 P3.4/SDA \u00b7 5C P3.4/SDA"}]}, "B9": {"name": "I/O B", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "connector", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector"}, {"name": "castellated", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/castellated"}, {"name": "adafruit", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/castellated/adafruit"}, {"name": "adaf_5fe10d_b9", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/castellated/adafruit/adaf_5fe10d_b9"}], "parts": [{"ref": "JP3", "value": "HEADER-1X7_CASTEL", "part": null, "taxonomy": [], "pins": "7 +5V \u00b7 7C +5V \u00b7 5 3.3V \u00b7 5C 3.3V \u00b7 6 GND \u00b7 6C GND \u00b7 3 MISO/P1.6 \u00b7 3C MISO/P1.6 \u00b7 4 MOSI/A2/P1.5 \u00b7 4C MOSI/A2/P1.5 \u00b7 1 P3.0/RX \u00b7 1C P3.0/RX \u00b7 2 SCK/P1.7 \u00b7 2C SCK/P1.7"}]}, "B2": {"name": "Reset", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "programming", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/programming"}, {"name": "reset", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/programming/reset"}, {"name": "adafruit", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/programming/reset/adafruit"}, {"name": "adaf_5fe10d", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/programming/reset/adafruit/adaf_5fe10d"}], "parts": [{"ref": "B1", "value": "BTN_RST", "part": null, "taxonomy": [], "pins": "B 3.3V \u00b7 B' 3.3V \u00b7 A ~{RESET} \u00b7 A' ~{RESET}"}, {"ref": "C4", "value": "1uF", "part": "electronic_capacitor_0402_1_micro_farad", "taxonomy": ["electronic", "capacitor", "0402", "1_micro_farad"], "pins": "1 3.3V \u00b7 2 ~{RESET}"}, {"ref": "R1", "value": "10K", "part": "electronic_resistor_0402_10000_ohm", "taxonomy": ["electronic", "resistor", "0402", "10000_ohm"], "pins": "1 GND \u00b7 2 ~{RESET}"}]}, "B3": {"name": "Boot", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "programming", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/programming"}, {"name": "boot", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/programming/boot"}, {"name": "adafruit", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/programming/boot/adafruit"}, {"name": "adaf_5fe10d", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/programming/boot/adafruit/adaf_5fe10d"}], "parts": [{"ref": "B2", "value": "BTN_BOOT", "part": null, "taxonomy": [], "pins": "A 3.3V \u00b7 A' 3.3V \u00b7 B Net-(B2-S) \u00b7 B' Net-(B2-S)"}, {"ref": "R2", "value": "10K", "part": "electronic_resistor_0402_10000_ohm", "taxonomy": ["electronic", "resistor", "0402", "10000_ohm"], "pins": "2 D+ \u00b7 1 Net-(B2-S)"}]}, "B10": {"name": "Pixel", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "indicator", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/indicator"}, {"name": "addressable_led", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/indicator/addressable_led"}, {"name": "adafruit", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/indicator/addressable_led/adafruit"}, {"name": "adaf_5fe10d", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/indicator/addressable_led/adafruit/adaf_5fe10d"}], "parts": [{"ref": "LED1", "value": "WS2812B_SK6805_1515", "part": null, "taxonomy": [], "pins": "2 3.3V \u00b7 4 GND \u00b7 1 NEOPIX \u00b7 3 unconnected-(LED1-DO-Pad3)"}]}, "B12": {"name": "GND", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "test", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/test"}, {"name": "contact", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/test/contact"}, {"name": "adafruit", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/test/contact/adafruit"}, {"name": "adaf_5fe10d", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/test/contact/adafruit/adaf_5fe10d"}], "parts": [{"ref": "TP2", "value": "TESTPOINT_MINUS", "part": null, "taxonomy": [], "pins": "P$1 GND"}]}, "B13": {"name": "+5 V", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "test", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/test"}, {"name": "contact", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/test/contact"}, {"name": "adafruit", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/test/contact/adafruit"}, {"name": "adaf_5fe10d_b13", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/test/contact/adafruit/adaf_5fe10d_b13"}], "parts": [{"ref": "TP1", "value": "TESTPOINT_PLUS13", "part": null, "taxonomy": [], "pins": "P$1 +5V"}]}, "B14": {"name": "Reset", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "test", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/test"}, {"name": "contact", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/test/contact"}, {"name": "adafruit", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/test/contact/adafruit"}, {"name": "adaf_5fe10d_b14", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/test/contact/adafruit/adaf_5fe10d_b14"}], "parts": [{"ref": "SWC1", "value": "TPB1,27", "part": null, "taxonomy": [], "pins": "TP ~{RESET}"}]}, "B15": {"name": "D+", "nav": [{"name": "functional_block", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block"}, {"name": "test", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/test"}, {"name": "contact", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/test/contact"}, {"name": "adafruit", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/test/contact/adafruit"}, {"name": "adaf_5fe10d_b15", "url": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/test/contact/adafruit/adaf_5fe10d_b15"}], "parts": [{"ref": "SWC2", "value": "TPTP15R", "part": null, "taxonomy": [], "pins": "TP D+"}]}}, "total": 23}},
+    keys = ['9cb623', '178a0c', '5fe10d'],
+    el = id => document.getElementById(id);
+let key = keys[0],
+    board, depth = 1,
+    selected = '',
+    expanded = new Set(),
+    modOpen = new Set();
+const ink = '#101125',
+    paper = '#ffffff';
+const colors = {
+    indicator: ['#180c21', '#ff508d', '#b40b51'],
+    power_supply: ['#171328', '#ffda24', '#774700'],
+    connector: ['#ffffff', '#244bea', '#163bc9'],
+    programming: ['#15112c', '#b197ff', '#5630ab'],
+    controller: ['#091f28', '#16dfb3', '#006956'],
+    test: ['#1d1021', '#ff874b', '#913407']
+};
+const paths = {
+    controller: 'M8 8H32V32H8Z M15 15H25V25H15Z M13 2V8 M21 2V8 M29 2V8 M13 32V38 M21 32V38 M29 32V38 M2 13H8 M2 21H8 M2 29H8 M32 13H38 M32 21H38 M32 29H38',
+    indicator: 'M12 20A8 8 0 1 0 28 20A8 8 0 1 0 12 20 M20 1V6 M20 34V39 M1 20H6 M34 20H39 M7 7L10 10 M30 30L33 33 M7 33L10 30 M30 10L33 7',
+    connector: 'M4 11H36V29H4Z M12 19V21 M20 19V21 M28 19V21 M12 29V36 M20 29V36 M28 29V36',
+    power_supply: 'M24 2L6 23H18L15 38L34 15H21Z',
+    programming: 'M12 10L3 20L12 30 M28 10L37 20L28 30 M24 4L16 36',
+    test: 'M6 20A14 14 0 1 0 34 20A14 14 0 1 0 6 20 M20 1V12 M20 28V39 M1 20H12 M28 20H39 M19 20H21'
+};
+const esc = v => String(v).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
+const link = (href, text) => '<a href="' + esc(href) + '" target="_blank" rel="noopener">' + esc(text) + '</a>';
+const pathId = p => p.map(a => a.name).join('_'),
+    last = p => p[p.length - 1];
+const trail = p => p.map(v => link(v.url, v.name.replaceAll('_', ' '))).join(' / ');
+const text = (x, y, s, size, c = ink, w = 700, a = 'start', mono = false) => '<text x="' + x + '" y="' + y + '" fill="' + c + '" font-size="' + size + '" font-weight="' + w + '" text-anchor="' + a + '" font-family="' + (mono ? 'Consolas,monospace' : 'Arial,sans-serif') + '">' + esc(s) + '</text>';
+const box = (x, y, w, h, c, r = 0) => '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" fill="' + c + '" rx="' + r + '"/>';
+const glyph = (x, y, size, role, c) => '<path transform="translate(' + x + ' ' + y + ') scale(' + size / 40 + ')" fill="none" stroke="' + c + '" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" d="' + paths[role] + '"/>';
+
+function hit(id, label, href, body) {
+    return '<a data-id="' + id + '" target="_blank" href="' + esc(href) + '" aria-label="' + esc(label) + '"><title>' + esc(label) + '</title>' + body + '</a>';
+}
+
+function slots(x, y, w, h, n, cols, gap = 5) {
+    const rows = Math.ceil(n / cols),
+        rh = (h - gap * (rows - 1)) / rows;
+    return Array.from({
+        length: n
+    }, (_, i) => {
+        const row = Math.floor(i / cols),
+            cw = (w + gap) / Math.min(cols, n - row * cols) - gap;
+        return [x + (i % cols) * (cw + gap), y + row * (rh + gap), cw, rh];
+    });
+}
+
+function moduleSlots() {
+    const n = board.modules.length;
+    if (zoom >= 0) return board.modules.map(() => [12, 100, 816, 728]);
+    if (n === 3) return [
+        [12, 100, 816, 320],
+        [12, 428, 404, 400],
+        [424, 428, 404, 400]
+    ];
+    return slots(12, 100, 816, 728, n, 2, 8)
+}
+
+function linesFor(s, width, height, limit) {
+    let z = limit,
+        lines;
+    do {
+        let cap = Math.max(1, Math.floor(width / (z * .565))),
+            rest = s;
+        lines = [];
+        while (rest.length > cap) {
+            let cut = rest.lastIndexOf('_', cap - 1) + 1;
+            if (cut < cap * .48) cut = cap;
+            lines.push(rest.slice(0, cut));
+            rest = rest.slice(cut);
+        }
+        lines.push(rest);
+        if (lines.length * z * 1.1 <= height || z <= 2) break;
+        z -= .25;
+    } while (true);
+    return {
+        lines,
+        z,
+        ht: lines.length * z * 1.1
+    };
+}
+
+function paragraph(x, y, layout, c) {
+    return layout.lines.map((line, i) => text(x, y + layout.z * (.91 + 1.1 * i), line, layout.z, c, 500, 'start', true)).join('');
+}
+let zoom = -1;
+
+function leaf(id, role, coords) {
+    const [x, y, w, h] = coords, b = board.blocks[id], open = expanded.has(id), c = colors[role][2], n = b.parts.length;
+    const label = b.name,
+        compact = h < 115,
+        z = Math.min(compact ? 15 : 22, (w - 47) / (.64 * label.length));
+    const layout = linesFor(pathId(b.nav), w - 14, open ? h * .39 : h - z - 12, zoom < 0 ? 16 : 17);
+    const top = open ? 5 : Math.max(4, (h - layout.ht - z - 4) / 2);
+    const head = top + z + layout.ht + 9;
+    let o = box(x, y, w, h, paper, 4) + text(x + 7, y + top + z, label, z, c) + text(x + w - 8, y + top + z, id, Math.min(15, z), c, 700, 'end', true);
+    o += paragraph(x + 7, y + top + z + 4, layout, ink);
+    o = hit(id, pathId(b.nav), last(b.nav).url, o);
+    if (!open) return o;
+    const cols = n > 6 ? (zoom < 0 ? 6 : 4) : n;
+    const slots2 = slots(x + 4, y + head, w - 8, h - head - 4, n, cols, 3);
+    b.parts.forEach((p, i) => {
+        const [a, d, u, v] = slots2[i], sz = Math.min(24, v * .47, (u - 6) / (.64 * p.ref.length)), fg = colors[role][0];
+        const part = p.part || p.value + ' · unmatched';
+        const spec = linesFor(part, u - 8, Math.max(1, v - sz - 10), zoom < 0 ? 15 : 19);
+        const show = spec.z >= (zoom < 0 ? 12 : 6);
+        const top = d + (v - sz - (show ? spec.ht + 3 : 0)) / 2;
+        let tile = box(a, d, u, v, colors[role][1], 2) + text(a + u / 2, top + .85 * sz, p.ref, sz, fg, 700, 'middle', true);
+        if (show) tile += paragraph(a + Math.max(4, (u - Math.max(...spec.lines.map(l => l.length)) * spec.z * .55) / 2), top + sz + 3, spec, fg);
+        o += hit(id + '.' + p.ref, p.ref + ' · ' + part, p.part ? 'https://oom.lt/' + p.part : board.host + '#' + id, tile);
+    });
+    return o;
+}
+
+function tile(m, i) {
+    const [x, y, w, h] = moduleSlots()[i], on = modOpen.has(i), [c, bg] = colors[m.role], n = m.ids.length;
+    const count = n + (n === 1 ? ' block' : ' blocks');
+    let o = box(x, y, w, h, bg, 5);
+    if (on) {
+        o += glyph(x + 14, y + 10, 31, m.role, c) + text(x + 56, y + 27, m.name, 24, c) + text(x + w - 16, y + 36, '−', 28, c, 500, 'end') + text(x + 56, y + 47, pathId(m.nav), 15, c, 500, 'start', true);
+    } else {
+        o += glyph(x + 25, y + 22, 51, m.role, c) + text(x + w - 22, y + 47, '+', 36, c, 500, 'end');
+        o += text(x + 24, y + h - 91, m.name, w > 420 ? 49 : 38, c) + text(x + 24, y + h - 54, m.detail, 24, c, 500) + text(x + 24, y + h - 22, pathId(m.nav), 17, c, 500, 'start', true);
+    }
+    o = hit('m' + i, pathId(m.nav) + ' · ' + count, last(m.nav).url, o);
+    if (on) {
+        let cols = zoom >= 0 ? (n <= 3 ? 1 : 2) : n === 8 ? 2 : n === 4 ? 2 : n === 1 ? 1 : n === 3 ? 3 : 2;
+        const boxes = slots(x + 8, y + 55, w - 16, h - 63, n, cols, 6);
+        m.ids.forEach((id, j) => o += leaf(id, m.role, boxes[j]));
+    }
+    return o;
+}
+
+function picture() {
+    let title = key === '5fe10d' ? 'MCU breakout' : 'Addressable LED';
+    let body = box(0, 0, 840, 840, ink, 6);
+    if (depth === 0) {
+        body += glyph(333, 200, 174, board.modules[0].role, paper) + text(420, 486, title, 72, paper, 700, 'middle') + text(420, 538, pathId(board.pattern), 26, '#31edc4', 500, 'middle', true) + text(420, 778, board.title, 30, paper, 500, 'middle');
+    } else {
+        body += text(22, 44, board.title, 35, paper) + text(22, 78, pathId(board.pattern), 22, '#31edc4', 500, 'start', true) + text(814, 42, Object.keys(board.blocks).length + ' blocks', 22, paper, 700, 'end') + text(814, 74, board.total + ' parts', 21, paper, 400, 'end');
+    }
+    body = hit('root', pathId(board.pattern), last(board.pattern).url, body);
+    if (depth !== 0) body += zoom >= 0 ? tile(board.modules[zoom], zoom) : board.modules.map(tile).join('');
+    el('picture').innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 840" width="840" height="840" aria-label="' + esc(board.title) + '"><style>a{cursor:pointer}a:hover>rect:first-of-type,a:focus-visible>rect:first-of-type{stroke:#101125;stroke-width:3;stroke-dasharray:6 3;filter:brightness(1.08)}text{pointer-events:none}a[data-for] text{pointer-events:all}a[data-for]:hover text,a[data-for]:focus text{text-decoration:underline;cursor:pointer;fill:#fff;stroke:#101125;stroke-width:2px;paint-order:stroke}</style>' + body + '</svg>';
+    wireLevels();
+}
+
+function componentPath(p) {
+    return (p.taxonomy || []).map((name, i) => ({
+        name,
+        url: i === p.taxonomy.length - 1 ? 'https://oom.lt/' + p.part : 'explorer.html#parts-' + p.taxonomy.slice(0, i + 1).join('_')
+    }));
+}
+
+function wireLevels() {
+    const ns = 'http://www.w3.org/2000/svg';
+    for (const tile of el('picture').querySelectorAll('a[data-id]')) {
+        const id = tile.dataset.id,
+            [bid, ref] = id.split('.');
+        const path = id === 'root' ? board.pattern : id.startsWith('m') ? board.modules[+id.slice(1)].nav :
+            ref ? componentPath(board.blocks[bid].parts.find(p => p.ref === ref)) : board.blocks[id].nav;
+        if (!path.length) continue;
+        const labels = Array.from(tile.querySelectorAll('text'));
+        const lines = bid.startsWith('B') ? labels.slice(ref ? 1 : 2) : labels.filter(t => t.textContent === pathId(path));
+        if (!lines.length) continue;
+        const group = document.createElementNS(ns, 'g');
+        group.setAttribute('data-tax', id);
+        tile.after(group);
+        let i = 0,
+            offset = 0;
+        for (const line of lines) {
+            let remaining = line.textContent;
+            let x = Number(line.getAttribute('x')),
+                step = line.getComputedTextLength() / remaining.length;
+            if (line.getAttribute('text-anchor') === 'middle') x -= line.getComputedTextLength() / 2;
+            line.remove();
+            while (remaining.length) {
+                const item = path[i],
+                    len = item.name.length + (i < path.length - 1 ? 1 : 0);
+                const chunk = remaining.slice(0, len - offset);
+                const a = document.createElementNS(ns, 'a');
+                a.setAttribute('href', item.url);
+                a.setAttribute('aria-label', pathId(path.slice(0, i + 1)));
+                a.setAttribute('target', '_blank');
+                a.setAttribute('rel', 'noopener');
+                a.setAttribute('data-for', id);
+                const t = line.cloneNode(false);
+                t.setAttribute('x', x);
+                t.setAttribute('text-anchor', 'start');
+                t.textContent = chunk;
+                a.append(t);
+                group.append(a);
+                x += chunk.length * step;
+                remaining = remaining.slice(chunk.length);
+                offset += chunk.length;
+                if (offset === len) {
+                    i++;
+                    offset = 0
+                }
+            }
+        }
+    }
+}
+const componentIndex = new Map();
+for (const data of Object.values(boards))
+    for (const b of Object.values(data.blocks))
+        for (const p of b.parts)
+            if (p.part) componentIndex.set(p.part, p);
+
+function componentGroup(prefix) {
+    const results = [...componentIndex.values()].filter(p => componentPath(p).some(a => a.url === 'explorer.html#parts-' + prefix));
+    el('components').innerHTML = '<h2>' + esc(prefix.replaceAll('_', ' ')) + '</h2><small>Confirmed parts in the three examples</small>' + results.map(p => '<p><code>' + full(componentPath(p)) + '</code></p>').join('');
+    el('components').scrollIntoView({
+        block: 'nearest'
+    });
+}
+document.addEventListener('click', e => {
+    const url = e.target.closest('a')?.getAttribute('href') || '';
+    if (url.startsWith('explorer.html#parts-')) {
+        e.preventDefault();
+        componentGroup(url.split('#parts-')[1])
+    }
+});
+if (location.hash.startsWith('#parts-')) componentGroup(location.hash.slice(7));
+
+function full(p) {
+    return '<span class="full">' + p.map(v => link(v.url, v.name)).join('_') + '</span>';
+}
+
+function indexPaths() {
+    let rows = '<h2>Full block taxonomy</h2><small>Each segment opens that level in GitHub navigation. Block numbers refer to this board.</small>';
+    for (const m of board.modules) {
+        for (const id of m.ids) {
+            const b = board.blocks[id];
+            rows += '<div data-row="' + id + '" style="--role:' + colors[m.role][1] + '"><b>' + id + ' · ' + esc(b.name) + '</b><code>' + full(b.nav) + '</code></div>';
+        }
+    }
+    el('paths').innerHTML = rows;
+}
+
+function showPath(id) {
+    const v = id.split('.')[0];
+    const p = v === 'root' ? board.pattern : v.startsWith('m') ? board.modules[+v.slice(1)].nav : board.blocks[v].nav;
+    const r = id.split('.')[1],
+        part = r ? board.blocks[v].parts.find(c => c.ref === r) : null;
+    el('live').innerHTML = (v.startsWith('B') ? v + ' · ' : '') + full(p) + (part?.part ? '<br>' + full(componentPath(part)) : '');
+    document.querySelectorAll('[data-row]').forEach(e => e.classList.toggle('active', e.dataset.row === v));
+}
+
+function checks(rule) {
+    return Object.entries(rule.checks).map(([name, ids]) => '<div class="check"><span>' + (({
+        exposed_io: 'Exposed I/O',
+        usb_c_data: 'USB-C data'
+    })[name] || name.replaceAll('_', ' ')) + '</span><span>' + (ids.length ? ids.map(id => '<button data-show="' + id + '">' + id + '</button>').join('') : '<small>Not established</small>') + '</span></div>').join('');
+}
+el('picture').addEventListener('pointerover', e => {
+    const a = e.target.closest('a');
+    if (a) showPath(a.dataset.id || a.dataset.for)
+});
+el('picture').addEventListener('focusin', e => {
+    const a = e.target.closest('a');
+    if (a) showPath(a.dataset.id || a.dataset.for)
+});
+
+function openLink(id) {
+    return link(board.host + '#' + id, 'Open hosted explorer ↗  ' + id);
+}
+
+function inspect(id) {
+    selected = id;
+    showPath(id);
+    let s = '',
+        idx = board.modules.findIndex(m => m.ids.includes(id.split('.')[0]));
+    if (id === 'root') {
+        const yes = board.matches.find(v => v.qualifies),
+            other = board.matches.find(v => !v.qualifies);
+        s = '<h2>Required modules</h2>' + checks(yes) + '<p><small>All required roles are covered. One block can serve several roles.</small></p>' + openLink(board.target) + '<details' + (key === '5fe10d' ? ' open' : '') + '><summary>Why it falls short of ' + esc(other.name) + '</summary>' + checks(other) + '</details>';
+    } else if (id.startsWith('m')) {
+        const m = board.modules[+id.slice(1)];
+        s = '<h2>' + m.name + '</h2>' + trail(m.nav) + '<p><code>' + pathId(m.nav) + '</code></p>';
+        if (m.role === 'power_supply') s += '<p>' + (key === '5fe10d' ? 'D1 belongs here by its electrical role. Its catalogue path stays under analog / diode.' : 'The headers provide power. The power tile contains the bypass circuit alone.') + '</p>';
+        s += m.ids.map(b => '<button data-show="' + b + '">' + b + ' · ' + esc(board.blocks[b].name) + '</button>').join('') + '<p>' + openLink(m.ids[0]) + '</p>';
+    } else {
+        const [bid, r] = id.split('.'), b = board.blocks[bid];
+        s = '<h2>' + esc(board.modules[idx].name) + ' / ' + esc(b.name) + ' · ' + bid + '</h2>' + trail(b.nav) + '<p><code>' + link(last(b.nav).url, pathId(b.nav)) + '</code></p>' + openLink(bid) + '<h3>Components</h3>';
+        for (const p of b.parts) {
+            s += '<details class="part"' + (p.ref === r ? ' open' : '') + '><summary><b>' + esc(p.ref) + '</b> &nbsp;' + esc(p.value) + '</summary><code>' + (p.part ? full(componentPath(p)) : 'No confirmed component ID') + '</code><p>' + esc(p.pins) + '</p></details>';
+        }
+    }
+    if (id !== 'root' && zoom < 0) {
+        const i = id.startsWith('m') ? +id.slice(1) : idx;
+        s = '<button data-zoom="' + i + '">Enlarge ' + esc(board.modules[i].name) + ' ↗</button>' + s;
+    }
+    el('detail').innerHTML = s;
+}
+
+function render(id = 'root') {
+    el('back').hidden = zoom < 0;
+    picture();
+    inspect(id);
+    document.querySelectorAll('#buttons button').forEach((b, i) => b.setAttribute('aria-pressed', i === depth));
+}
+
+function level(n) {
+    zoom = -1;
+    depth = n;
+    modOpen = new Set(n >= 2 ? board.modules.map((_, i) => i) : []);
+    expanded = new Set(n >= 3 ? Object.keys(board.blocks) : []);
+    render();
+}
+
+function change(k) {
+    key = k;
+    board = boards[k];
+    indexPaths();
+    document.querySelectorAll('#examples button').forEach(b => b.setAttribute('aria-pressed', b.dataset.key === k));
+    el('where').innerHTML = '<small>Proposed pattern · ' + esc(board.vendor === 'sparkfun' ? 'SparkFun' : 'Adafruit') + ' · ' + key + '</small><h2>' + (k === '5fe10d' ? 'MCU breakout · USB-C' : 'Addressable LED') + '</h2>' + trail(board.pattern) + '<p>' + esc(board.claim) + '</p><details><summary>Original classification and project ID</summary>' + trail(board.previous) + '<br><code>' + esc(board.id) + '</code></details>';
+    level(depth < 0 ? 2 : depth);
+}
+
+function pick(id) {
+    if (id === 'root') {
+        if (depth === 0) level(1);
+        else inspect(id);
+        return;
+    }
+    if (id.includes('.')) {
+        inspect(id);
+        return;
+    }
+    if (id.startsWith('m')) {
+        const i = +id.slice(1);
+        if (zoom >= 0) {
+            zoom = -1;
+            render(id);
+            return
+        }
+        if (modOpen.has(i)) {
+            modOpen.delete(i);
+            for (const v of board.modules[i].ids) expanded.delete(v)
+        } else modOpen.add(i);
+    } else if (expanded.has(id)) expanded.delete(id);
+    else expanded.add(id);
+    depth = !modOpen.size ? 1 : modOpen.size !== board.modules.length ? -1 : !expanded.size ? 2 : expanded.size === Object.keys(board.blocks).length ? 3 : -1;
+    render(id);
+}
+el('picture').onclick = e => {
+    const a = e.target.closest('a');
+    if (!a?.dataset.id || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    const id = a.dataset.id;
+    pick(id);
+    if (e.detail === 0) el('picture').querySelector('[data-id="' + id + '"]')?.focus();
+};
+el('picture').onkeydown = e => {
+    if (e.key === ' ' && e.target.closest('a[data-id]')) {
+        e.preventDefault();
+        const id = e.target.closest('a').dataset.id;
+        pick(id);
+        el('picture').querySelector('[data-id="' + id + '"]')?.focus()
+    }
+};
+el('back').onclick = () => {
+    zoom = -1;
+    render()
+};
+el('detail').onclick = e => {
+    if (e.target.dataset.zoom !== undefined) {
+        zoom = +e.target.dataset.zoom;
+        modOpen.add(zoom);
+        for (const id of board.modules[zoom].ids) expanded.add(id);
+        depth = -1;
+        render(selected);
+        return;
+    }
+    if (e.target.dataset.show) {
+        const id = e.target.dataset.show;
+        zoom = -1;
+        modOpen.add(board.modules.findIndex(m => m.ids.includes(id)));
+        expanded.add(id);
+        depth = -1;
+        render(id);
+    }
+};
+keys.forEach(k => {
+    let b = document.createElement('button');
+    b.textContent = boards[k].title;
+    b.dataset.key = k;
+    b.onclick = () => change(k);
+    el('examples').append(b)
+});
+['Pattern', 'Modules', 'Blocks', 'Components'].forEach((s, i) => {
+    let b = document.createElement('button');
+    b.textContent = s;
+    b.onclick = () => level(i);
+    el('buttons').append(b)
+});
+change(keys.includes(location.hash.slice(1)) ? location.hash.slice(1) : keys[2]);
+</script></html>

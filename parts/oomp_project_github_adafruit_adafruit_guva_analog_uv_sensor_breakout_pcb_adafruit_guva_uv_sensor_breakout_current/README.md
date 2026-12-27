@@ -70,6 +70,36 @@ The last fabrication report lists **22 DRC violations** (2 errors and 20 warning
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-GUVA-Analog-UV-Sensor-Breakout-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa77f9) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_guva_analog_uv_sensor_breakout_pcb_adafruit_guva_uv_sensor_breakout_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [adafruit](../../navigation/board_pattern/sensor_breakout/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit GUVA UV modules">](oomp_normalized/presentation/module_square.svg)
+
+[Connector](#connector-blocks) | [Analog](#analog-blocks) | [Sensor](#sensor-blocks)
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Analog header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa77f9&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_8309b6](../../navigation/functional_block/connector/header/sparkfun/spar_8309b6/README.md) | [JP2 PINHD-1X3CB](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · MCP6001](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa77f9&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [transimpedance](../../navigation/functional_block/analog/amplifier/transimpedance/README.md) / [mcp6001](../../navigation/functional_block/analog/amplifier/transimpedance/mcp6001/README.md) / [adafruit](../../navigation/functional_block/analog/amplifier/transimpedance/mcp6001/adafruit/README.md) / [adaf_aa77f9](../../navigation/functional_block/analog/amplifier/transimpedance/mcp6001/adafruit/adaf_aa77f9/README.md) | U1 MCP6001 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [R1 1M](https://oom.lt/electronic_resistor_0805_1000000_ohm) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [R2 3.3K](https://oom.lt/electronic_resistor_0805_3300_ohm) · [R3 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) |
+
+### Sensor blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · GUVA-S12SD](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa77f9&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [ultraviolet](../../navigation/functional_block/sensor/optical/ultraviolet/README.md) / [guva_s12sd](../../navigation/functional_block/sensor/optical/ultraviolet/guva_s12sd/README.md) / [adafruit](../../navigation/functional_block/sensor/optical/ultraviolet/guva_s12sd/adafruit/README.md) / [adaf_aa77f9](../../navigation/functional_block/sensor/optical/ultraviolet/guva_s12sd/adafruit/adaf_aa77f9/README.md) | U2 GUVA-S12SD (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

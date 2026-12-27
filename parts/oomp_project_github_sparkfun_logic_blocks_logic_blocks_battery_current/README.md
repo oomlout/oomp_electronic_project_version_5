@@ -41,6 +41,30 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/LogicBlocks)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fc64a) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_battery_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [coin_cell](../../navigation/board_pattern/battery/coin_cell/README.md) / [sparkfun](../../navigation/board_pattern/battery/coin_cell/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="logic Blocks Battery modules">](oomp_normalized/presentation/module_square.svg)
+
+[Battery](#battery-blocks) | [Connector](#connector-blocks)
+
+### Battery blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Coin cell](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fc64a&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [sparkfun](../../navigation/functional_block/battery/coin_cell/sparkfun/README.md) / [spar_0fc64a](../../navigation/functional_block/battery/coin_cell/sparkfun/spar_0fc64a/README.md) | GND0 BATTERY20MM_4LEGS (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Socket](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fc64a&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [socket](../../navigation/functional_block/connector/socket/README.md) / [sparkfun](../../navigation/functional_block/connector/socket/sparkfun/README.md) / [spar_0fc64a](../../navigation/functional_block/connector/socket/sparkfun/spar_0fc64a/README.md) | JP1 INPUT (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

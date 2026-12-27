@@ -72,6 +72,32 @@ The last fabrication report lists **100 DRC violations** (14 errors and 86 warni
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-TPS61040-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d053c9) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_tps61040_pcb_adafruit_tps61040_boost_converter_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [boost](../../navigation/board_pattern/power_converter/boost/README.md) / [adafruit](../../navigation/board_pattern/power_converter/boost/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit TPS61040 Boost Converter modules">](oomp_normalized/presentation/module_square.svg)
+
+[Power supply](#power-supply-blocks) | [Connector](#connector-blocks)
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · TPS61040](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d053c9&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [tps61040](../../navigation/functional_block/power_supply/switching_converter/boost/tps61040/README.md) / [adafruit](../../navigation/functional_block/power_supply/switching_converter/boost/tps61040/adafruit/README.md) / [adaf_d053c9](../../navigation/functional_block/power_supply/switching_converter/boost/tps61040/adafruit/adaf_d053c9/README.md) | U1 TPS61040 (unmatched) · L1 MPL2520S100MWT (unmatched) · [D1 MBR120](https://oom.lt/electronic_diode_schottky_sod_123) (candidate) · [C2 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C1 10uF/16V](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B2 · Feedback](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d053c9&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [feedback](../../navigation/functional_block/power_supply/feedback/README.md) / [divider](../../navigation/functional_block/power_supply/feedback/divider/README.md) / [feedforward](../../navigation/functional_block/power_supply/feedback/divider/feedforward/README.md) / [adafruit](../../navigation/functional_block/power_supply/feedback/divider/feedforward/adafruit/README.md) / [adaf_d053c9](../../navigation/functional_block/power_supply/feedback/divider/feedforward/adafruit/adaf_d053c9/README.md) | [R2 875K](https://oom.lt/electronic_resistor_0603_875000_ohm) (candidate) · [R3 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) · [C3 22pF](https://oom.lt/electronic_capacitor_0603_22_pico_farad) |
+| [B4 · Enable](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d053c9&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [enable](../../navigation/functional_block/power_supply/enable/README.md) / [adafruit](../../navigation/functional_block/power_supply/enable/adafruit/README.md) / [adaf_ce0a69](../../navigation/functional_block/power_supply/enable/adafruit/adaf_ce0a69/README.md) | [R1 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d053c9&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_d053c9](../../navigation/functional_block/connector/header/adafruit/adaf_d053c9/README.md) | [JP1 HEADER-1X4ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

@@ -42,6 +42,30 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit-ALS-PT19-Sensor-Breakout-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=761310) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_als_pt19_sensor_breakout_pcb_adafruit_als_pt19_315_c_breakout_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [adafruit](../../navigation/board_pattern/sensor_breakout/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit ALS PT19 315 C Breakout modules">](oomp_normalized/presentation/module_square.svg)
+
+[Sensor](#sensor-blocks) | [Connector](#connector-blocks)
+
+### Sensor blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Ambient light](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=761310&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [alspt19](../../navigation/functional_block/sensor/optical/alspt19/README.md) / [adafruit](../../navigation/functional_block/sensor/optical/alspt19/adafruit/README.md) / [adaf_761310](../../navigation/functional_block/sensor/optical/alspt19/adafruit/adaf_761310/README.md) | U1 ALS-PT19-315C (unmatched) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Ambient light output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=761310&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_761310](../../navigation/functional_block/connector/header/adafruit/adaf_761310/README.md) | [JP2 HEADER-1X3ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

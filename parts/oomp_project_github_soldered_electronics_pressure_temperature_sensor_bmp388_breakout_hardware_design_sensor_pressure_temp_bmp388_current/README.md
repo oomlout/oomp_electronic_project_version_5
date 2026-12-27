@@ -64,6 +64,68 @@ Fabrication outputs have not been generated.
 [Original KICAD files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/SolderedElectronics/Pressure---temperature-sensor-BMP388-breakout-hardware-design)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4b1a72) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_soldered_electronics_pressure_temperature_sensor_bmp388_breakout_hardware_design_sensor_pressure_temp_bmp388_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [soldered_electronics](../../navigation/board_pattern/sensor_breakout/i2c/soldered_electronics/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="BMP388 Breakout modules">](oomp_normalized/presentation/module_square.svg)
+
+[Connector](#connector-blocks) | [Communication](#communication-blocks) | [Level translation](#level-translation-blocks) | [Power supply](#power-supply-blocks) | [Sensor](#sensor-blocks) | [Analog](#analog-blocks) | [Configuration](#configuration-blocks)
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · I2C access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4b1a72&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [easyc](../../navigation/functional_block/connector/i2c/easyc/README.md) / [soldered_electronics](../../navigation/functional_block/connector/i2c/easyc/soldered_electronics/README.md) / [sold_4b1a72](../../navigation/functional_block/connector/i2c/easyc/soldered_electronics/sold_4b1a72/README.md) | [K1 easyC-SMD](https://oom.lt/electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf) (candidate) · [K4 easyC-SMD](https://oom.lt/electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf) (candidate) |
+| [B12 · Pressure interrupt](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4b1a72&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [soldered_electronics](../../navigation/functional_block/connector/header/soldered_electronics/README.md) / [sold_4b1a72](../../navigation/functional_block/connector/header/soldered_electronics/sold_4b1a72/README.md) | [K3 HEADER_MALE_1X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+| [B13 · Translated pressure bus](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4b1a72&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [soldered_electronics](../../navigation/functional_block/connector/header/soldered_electronics/README.md) / [sold_4b1a72_b13](../../navigation/functional_block/connector/header/soldered_electronics/sold_4b1a72_b13/README.md) | [K2 HEADER_MALE_4X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+
+### Communication blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4b1a72&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [soldered_electronics](../../navigation/functional_block/communication/i2c/pullups/soldered_electronics/README.md) / [sold_4b1a72](../../navigation/functional_block/communication/i2c/pullups/soldered_electronics/sold_4b1a72/README.md) | [R2 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R4 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · JP1 SMD_JUMPER_3_PAD_TRACE (unmatched) |
+| [B3 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4b1a72&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [soldered_electronics](../../navigation/functional_block/communication/i2c/pullups/soldered_electronics/README.md) / [sold_4b1a72_b3](../../navigation/functional_block/communication/i2c/pullups/soldered_electronics/sold_4b1a72_b3/README.md) | [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R5 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · JP3 SMD_JUMPER_3_PAD_TRACE (unmatched) |
+
+### Level translation blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Bus translation](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4b1a72&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [mosfet](../../navigation/functional_block/level_translation/mosfet/README.md) / [dual_i2c](../../navigation/functional_block/level_translation/mosfet/dual_i2c/README.md) / [soldered_electronics](../../navigation/functional_block/level_translation/mosfet/dual_i2c/soldered_electronics/README.md) / [sold_4b1a72](../../navigation/functional_block/level_translation/mosfet/dual_i2c/soldered_electronics/sold_4b1a72/README.md) | [U2 NMOS-DUAL](https://oom.lt/electronic_transistor_sot_363_6_mosfet_n_channel_dual) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · SE5218ALG](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4b1a72&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [soldered_electronics](../../navigation/functional_block/power_supply/linear_regulator/soldered_electronics/README.md) / [sold_4b1a72](../../navigation/functional_block/power_supply/linear_regulator/soldered_electronics/sold_4b1a72/README.md) | [U3 SE5218ALG](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_se5218alg) · [C3 2u2](https://oom.lt/electronic_capacitor_0603_2_2_micro_farad) · [C4 2u2](https://oom.lt/electronic_capacitor_0603_2_2_micro_farad) |
+| [B14 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4b1a72&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [soldered_electronics](../../navigation/functional_block/power_supply/bypass/soldered_electronics/README.md) / [sold_f7d9d3](../../navigation/functional_block/power_supply/bypass/soldered_electronics/sold_f7d9d3/README.md) | [C1 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B15 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4b1a72&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [soldered_electronics](../../navigation/functional_block/power_supply/bypass/soldered_electronics/README.md) / [sold_f7d9d3](../../navigation/functional_block/power_supply/bypass/soldered_electronics/sold_f7d9d3/README.md) | [C2 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+### Sensor blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · BMP388](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4b1a72&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [bmp388](../../navigation/functional_block/sensor/environmental/bmp388/README.md) / [soldered_electronics](../../navigation/functional_block/sensor/environmental/bmp388/soldered_electronics/README.md) / [sold_4b1a72](../../navigation/functional_block/sensor/environmental/bmp388/soldered_electronics/sold_4b1a72/README.md) | [U1 BMP388](https://oom.lt/electronic_sensor_pressure_temperature_lga_10_bosch_bmp388) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4b1a72&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [soldered_electronics](../../navigation/functional_block/analog/rail_bias/soldered_electronics/README.md) / [sold_4b1a72](../../navigation/functional_block/analog/rail_bias/soldered_electronics/sold_4b1a72/README.md) | [R3 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+| [B8 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4b1a72&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [soldered_electronics](../../navigation/functional_block/analog/rail_bias/soldered_electronics/README.md) / [sold_8babd4](../../navigation/functional_block/analog/rail_bias/soldered_electronics/sold_8babd4/README.md) | [R6 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · Address](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4b1a72&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [soldered_electronics](../../navigation/functional_block/configuration/address/soldered_electronics/README.md) / [sold_4b1a72](../../navigation/functional_block/configuration/address/soldered_electronics/sold_4b1a72/README.md) | JP2 SMD_JUMPER (unmatched) |
+| [B10 · Supply select](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4b1a72&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [supply_select](../../navigation/functional_block/configuration/supply_select/README.md) / [soldered_electronics](../../navigation/functional_block/configuration/supply_select/soldered_electronics/README.md) / [sold_4b1a72](../../navigation/functional_block/configuration/supply_select/soldered_electronics/sold_4b1a72/README.md) | JP4 SMD-JUMPER-CONNECTED_TRACE_SOLDERMASK (unmatched) |
+| [B11 · Supply select](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4b1a72&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [supply_select](../../navigation/functional_block/configuration/supply_select/README.md) / [soldered_electronics](../../navigation/functional_block/configuration/supply_select/soldered_electronics/README.md) / [sold_4b1a72_b11](../../navigation/functional_block/configuration/supply_select/soldered_electronics/sold_4b1a72_b11/README.md) | JP5 SMD_JUMPER (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

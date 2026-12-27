@@ -1,5 +1,17 @@
 
 
+<!-- square:start -->
+## Browse this branch
+
+[Browse by function](../../docs/functional_blocks/security/README.md) · [functional_block](../../navigation/functional_block/README.md) / [security](../../navigation/functional_block/security/README.md)
+
+[<img width="360" src="../oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/oomp_normalized/presentation/module_square.svg" alt="af098b modules">](../oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/README.md#inside-the-board)
+
+[Electrolama 12-pin SPI TPM A1 · af098b](../oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/README.md#inside-the-board) · [Open B2 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=af098b&block=B2)
+<!-- square:end -->
+
+
+
 <!-- catalogue-blocks:start -->
 # Security
 

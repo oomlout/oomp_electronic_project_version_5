@@ -46,6 +46,44 @@ Fabrication outputs have not been generated.
 [Original KICAD files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit_CircuitPython_JTAG)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd9b26) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_circuit_python_jtag_tiny_fpga_a_programmer_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [programmer](../../navigation/board_pattern/programmer/README.md) / [usb_jtag](../../navigation/board_pattern/programmer/usb_jtag/README.md) / [adafruit](../../navigation/board_pattern/programmer/usb_jtag/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Tiny FPGA A Programmer modules">](oomp_normalized/presentation/module_square.svg)
+
+[Connector](#connector-blocks) | [Power supply](#power-supply-blocks) | [Controller](#controller-blocks) | [Programming](#programming-blocks)
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · USB and probes](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd9b26&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [adafruit](../../navigation/functional_block/connector/usb/adafruit/README.md) / [adaf_bd9b26_b1](../../navigation/functional_block/connector/usb/adafruit/adaf_bd9b26_b1/README.md) | [J1 USB](https://oom.lt/electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb) (candidate) · D+ TEST (unmatched) · D- TEST (unmatched) · VUSB TEST (unmatched) |
+| [B4 · PIC GPIO](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd9b26&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_bd9b26_b4](../../navigation/functional_block/connector/header/adafruit/adaf_bd9b26_b4/README.md) | J4 CONN_01X06 (unmatched) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · MIC5504](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd9b26&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [adafruit](../../navigation/functional_block/power_supply/linear_regulator/adafruit/README.md) / [adaf_bd9b26_b2](../../navigation/functional_block/power_supply/linear_regulator/adafruit/adaf_bd9b26_b2/README.md) | U2 MIC5504-3.3YM5-TR (unmatched) · [C1 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C2 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+
+### Controller blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · PIC16F1455](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd9b26&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [pic16](../../navigation/functional_block/controller/microcontroller/pic16/README.md) / [adafruit](../../navigation/functional_block/controller/microcontroller/pic16/adafruit/README.md) / [adaf_bd9b26](../../navigation/functional_block/controller/microcontroller/pic16/adafruit/adaf_bd9b26/README.md) | U1 PIC16F1455-QFN16 (unmatched) · [C3 100nF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C4 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+
+### Programming blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Debug port](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd9b26&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [debug_port](../../navigation/functional_block/programming/debug_port/README.md) / [adafruit](../../navigation/functional_block/programming/debug_port/adafruit/README.md) / [adaf_bd9b26_b5](../../navigation/functional_block/programming/debug_port/adafruit/adaf_bd9b26_b5/README.md) | J3 ICSP (unmatched) |
+| [B6 · Debug port](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd9b26&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [debug_port](../../navigation/functional_block/programming/debug_port/README.md) / [adafruit](../../navigation/functional_block/programming/debug_port/adafruit/README.md) / [adaf_bd9b26_b6](../../navigation/functional_block/programming/debug_port/adafruit/adaf_bd9b26_b6/README.md) | J2 JTAG (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

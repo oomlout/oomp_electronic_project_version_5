@@ -80,6 +80,83 @@ The last fabrication report lists **255 DRC violations** (87 errors and 168 warn
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-Trinkey-QT2040-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b7d51) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_trinkey_qt2040_pcb_adafruit_qt2040_trinkey_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [usb_i2c](../../navigation/board_pattern/interface/usb_i2c/README.md) / [adafruit](../../navigation/board_pattern/interface/usb_i2c/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit QT2040 Trinkey modules">](oomp_normalized/presentation/module_square.svg)
+
+[Clock](#clock-blocks) | [Programming](#programming-blocks) | [Communication](#communication-blocks) | [Connector](#connector-blocks) | [Configuration](#configuration-blocks) | [Controller](#controller-blocks) | [Power supply](#power-supply-blocks) | [Indicator](#indicator-blocks) | [Memory](#memory-blocks) | [Test](#test-blocks)
+
+### Clock blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Crystal network](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b7d51&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [crystal_network](../../navigation/functional_block/clock/crystal_network/README.md) / [adafruit](../../navigation/functional_block/clock/crystal_network/adafruit/README.md) / [adaf_2b7d51](../../navigation/functional_block/clock/crystal_network/adafruit/adaf_2b7d51/README.md) | Y1 12MHZ (unmatched) · [C19 22pF](https://oom.lt/electronic_capacitor_0603_22_pico_farad) · [C20 22pF](https://oom.lt/electronic_capacitor_0603_22_pico_farad) · [R6 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+
+### Programming blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Boot](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b7d51&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [boot](../../navigation/functional_block/programming/boot/README.md) / [adafruit](../../navigation/functional_block/programming/boot/adafruit/README.md) / [adaf_2b7d51](../../navigation/functional_block/programming/boot/adafruit/adaf_2b7d51/README.md) | SW3 SWITCH_SPST_TACT_RA (unmatched) · [D2   NSR0320](https://oom.lt/electronic_diode_schottky_sod_323) (candidate) · [R16 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+| [B13 · Reset](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b7d51&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [adafruit](../../navigation/functional_block/programming/reset/adafruit/README.md) / [adaf_2b7d51](../../navigation/functional_block/programming/reset/adafruit/adaf_2b7d51/README.md) | SW2 SWITCH_SPST_TACT_RA (unmatched) |
+
+### Communication blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Usb filter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b7d51&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_filter](../../navigation/functional_block/communication/usb_filter/README.md) / [adafruit](../../navigation/functional_block/communication/usb_filter/adafruit/README.md) / [adaf_2b7d51](../../navigation/functional_block/communication/usb_filter/adafruit/adaf_2b7d51/README.md) | X1 USB_TYPEAPCB (unmatched) · [R14 27](https://oom.lt/electronic_resistor_0603_27_ohm) · [R15 27](https://oom.lt/electronic_resistor_0603_27_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · I2C access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b7d51&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [stemma_qt](../../navigation/functional_block/connector/i2c/stemma_qt/README.md) / [adafruit](../../navigation/functional_block/connector/i2c/stemma_qt/adafruit/README.md) / [adaf_2b7d51](../../navigation/functional_block/connector/i2c/stemma_qt/adafruit/adaf_2b7d51/README.md) | CONN1 STEMMA_I2C_QTSKINNY (unmatched) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Resistor array](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b7d51&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [adafruit](../../navigation/functional_block/configuration/resistor_network/adafruit/README.md) / [adaf_2b7d51](../../navigation/functional_block/configuration/resistor_network/adafruit/adaf_2b7d51/README.md) | [R1 10K](https://oom.lt/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin) |
+
+### Controller blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · RP2040_QFN56](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b7d51&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [rp2040](../../navigation/functional_block/controller/microcontroller/rp2040/README.md) / [adafruit](../../navigation/functional_block/controller/microcontroller/rp2040/adafruit/README.md) / [adaf_2b7d51](../../navigation/functional_block/controller/microcontroller/rp2040/adafruit/adaf_2b7d51/README.md) | [IC2 RP2040_QFN56](https://oom.lt/electronic_ic_microcontroller_dual_core_arm_cortex_m0_plus_qfn_56_7_mm_x_7_mm_raspberry_pi_rp2040) · [C11 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C17 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C7 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · AP2112K-3.3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b7d51&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [ap2112k](../../navigation/functional_block/power_supply/linear_regulator/ap2112k/README.md) / [adafruit](../../navigation/functional_block/power_supply/linear_regulator/ap2112k/adafruit/README.md) / [adaf_2b7d51](../../navigation/functional_block/power_supply/linear_regulator/ap2112k/adafruit/adaf_2b7d51/README.md) | [U1 AP2112K-3.3](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) · [C14 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C9 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C8 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B10 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b7d51&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [adafruit](../../navigation/functional_block/power_supply/bypass/adafruit/README.md) / [adaf_7cf135_b11](../../navigation/functional_block/power_supply/bypass/adafruit/adaf_7cf135_b11/README.md) | [C13 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B11 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b7d51&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [adafruit](../../navigation/functional_block/power_supply/bypass/adafruit/README.md) / [adaf_7cf135_b11](../../navigation/functional_block/power_supply/bypass/adafruit/adaf_7cf135_b11/README.md) | [C16 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B12 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b7d51&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [adafruit](../../navigation/functional_block/power_supply/bypass/adafruit/README.md) / [adaf_2b7d51](../../navigation/functional_block/power_supply/bypass/adafruit/adaf_2b7d51/README.md) | [C12 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Addressable led](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b7d51&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [addressable_led](../../navigation/functional_block/indicator/addressable_led/README.md) / [adafruit](../../navigation/functional_block/indicator/addressable_led/adafruit/README.md) / [adaf_2b7d51](../../navigation/functional_block/indicator/addressable_led/adafruit/adaf_2b7d51/README.md) | LED1 WS2812B_SK6805_1515 (unmatched) |
+
+### Memory blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · Flash](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b7d51&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [flash](../../navigation/functional_block/memory/flash/README.md) / [adafruit](../../navigation/functional_block/memory/flash/adafruit/README.md) / [adaf_2b7d51](../../navigation/functional_block/memory/flash/adafruit/adaf_2b7d51/README.md) | U5 8MB (unmatched) |
+
+### Test blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B14 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b7d51&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [adafruit](../../navigation/functional_block/test/contact/adafruit/README.md) / [adaf_68dfdc](../../navigation/functional_block/test/contact/adafruit/adaf_68dfdc/README.md) | TP3 TESTPOINTROUND1.5MMNO (unmatched) |
+| [B15 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b7d51&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [adafruit](../../navigation/functional_block/test/contact/adafruit/README.md) / [adaf_1f2a53](../../navigation/functional_block/test/contact/adafruit/adaf_1f2a53/README.md) | TP4 TESTPOINTROUND1.5MMNO (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

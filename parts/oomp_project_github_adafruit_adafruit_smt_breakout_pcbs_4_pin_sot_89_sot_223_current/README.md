@@ -62,6 +62,26 @@ The last fabrication report lists **22 DRC violations** (11 errors and 11 warnin
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-SMT-Breakout-PCBs)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d78236) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_4_pin_sot_89_sot_223_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [adafruit](../../navigation/board_pattern/passive_adapter/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="4 pin SOT 89+SOT 223 modules">](oomp_normalized/presentation/module_square.svg)
+
+[Connector](#connector-blocks)
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Package adapter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d78236&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [package_adapter](../../navigation/functional_block/connector/package_adapter/README.md) / [adafruit](../../navigation/functional_block/connector/package_adapter/adafruit/README.md) / [adaf_d78236](../../navigation/functional_block/connector/package_adapter/adafruit/adaf_d78236/README.md) | U$2 SOT223 (unmatched) |
+| [B2 · Package adapter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d78236&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [package_adapter](../../navigation/functional_block/connector/package_adapter/README.md) / [adafruit](../../navigation/functional_block/connector/package_adapter/adafruit/README.md) / [adaf_d78236_b2](../../navigation/functional_block/connector/package_adapter/adafruit/adaf_d78236_b2/README.md) | U$1 SOT89 (unmatched) |
+| [B3 · Pad row](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d78236&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [pad_row](../../navigation/functional_block/connector/pad_row/README.md) / [adafruit](../../navigation/functional_block/connector/pad_row/adafruit/README.md) / [adaf_d78236](../../navigation/functional_block/connector/pad_row/adafruit/adaf_d78236/README.md) | JP1 PADS-4 (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

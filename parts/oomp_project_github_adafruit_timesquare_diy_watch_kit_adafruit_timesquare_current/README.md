@@ -56,6 +56,61 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/TIMESQUARE-DIY-Watch-Kit)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=573d45) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_timesquare_diy_watch_kit_adafruit_timesquare_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [realtime_clock](../../navigation/board_pattern/realtime_clock/README.md) / [matrix](../../navigation/board_pattern/realtime_clock/matrix/README.md) / [adafruit](../../navigation/board_pattern/realtime_clock/matrix/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit TIMESQUARE modules">](oomp_normalized/presentation/module_square.svg)
+
+[Clock](#clock-blocks) | [Display](#display-blocks) | [Programming](#programming-blocks) | [Controller](#controller-blocks) | [Battery](#battery-blocks) | [Connector](#connector-blocks) | [Input](#input-blocks)
+
+### Clock blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Ds1337](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=573d45&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [realtime](../../navigation/functional_block/clock/realtime/README.md) / [ds1337](../../navigation/functional_block/clock/realtime/ds1337/README.md) / [adafruit](../../navigation/functional_block/clock/realtime/ds1337/adafruit/README.md) / [adaf_573d45](../../navigation/functional_block/clock/realtime/ds1337/adafruit/adaf_573d45/README.md) | IC1 DS1337 (unmatched) · Q1 32.768KHz (unmatched) |
+
+### Display blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Led matrix](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=573d45&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [led_matrix](../../navigation/functional_block/display/led_matrix/README.md) / [adafruit](../../navigation/functional_block/display/led_matrix/adafruit/README.md) / [adaf_573d45](../../navigation/functional_block/display/led_matrix/adafruit/adaf_573d45/README.md) | LED1 BL-M15881B (unmatched) · R1 47 (unmatched) · R5 47 (unmatched) · R2 47 (unmatched) · R4 47 (unmatched) · R3 47 (unmatched) · R7 47 (unmatched) · R6 47 (unmatched) · R8 47 (unmatched) |
+
+### Programming blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Reset](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=573d45&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [adafruit](../../navigation/functional_block/programming/reset/adafruit/README.md) / [adaf_573d45](../../navigation/functional_block/programming/reset/adafruit/adaf_573d45/README.md) | R10 10K (unmatched) · C1 0.1uF (unmatched) |
+
+### Controller blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · ATMEGA168PROUND](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=573d45&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [atmega168](../../navigation/functional_block/controller/microcontroller/atmega168/README.md) / [adafruit](../../navigation/functional_block/controller/microcontroller/atmega168/adafruit/README.md) / [adaf_573d45](../../navigation/functional_block/controller/microcontroller/atmega168/adafruit/adaf_573d45/README.md) | IC2 ATMEGA168PROUND (unmatched) |
+
+### Battery blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Coin cell](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=573d45&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [adafruit](../../navigation/functional_block/battery/coin_cell/adafruit/README.md) / [adaf_573d45](../../navigation/functional_block/battery/coin_cell/adafruit/adaf_573d45/README.md) | BATT0 CR2032 (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Uart](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=573d45&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [uart](../../navigation/functional_block/connector/uart/README.md) / [adafruit](../../navigation/functional_block/connector/uart/adafruit/README.md) / [adaf_573d45](../../navigation/functional_block/connector/uart/adafruit/adaf_573d45/README.md) | FTDI0 DNP (unmatched) |
+
+### Input blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=573d45&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [adafruit](../../navigation/functional_block/input/switch/adafruit/README.md) / [adaf_573d45](../../navigation/functional_block/input/switch/adafruit/adaf_573d45/README.md) | PLUS0 31-XXSKINNY (unmatched) |
+| [B8 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=573d45&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [adafruit](../../navigation/functional_block/input/switch/adafruit/README.md) / [adaf_573d45_b8](../../navigation/functional_block/input/switch/adafruit/adaf_573d45_b8/README.md) | SET0 31-XXSKINNY (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

@@ -54,6 +54,72 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Venus_GPS_Logger_SMA)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a5d2cd) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_venus_gps_logger_sma_spark_fun_venus_gps_logger_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [logger](../../navigation/board_pattern/gnss/logger/README.md) / [sparkfun](../../navigation/board_pattern/gnss/logger/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Venus GPS Logger modules">](oomp_normalized/presentation/module_square.svg)
+
+[Programming](#programming-blocks) | [Indicator](#indicator-blocks) | [Power supply](#power-supply-blocks) | [Analog](#analog-blocks) | [Communication](#communication-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks) | [Memory](#memory-blocks)
+
+### Programming blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Reset bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a5d2cd&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset_bias](../../navigation/functional_block/programming/reset_bias/README.md) / [sparkfun](../../navigation/functional_block/programming/reset_bias/sparkfun/README.md) / [spar_a5d2cd](../../navigation/functional_block/programming/reset_bias/sparkfun/spar_a5d2cd/README.md) | [R1 33k](https://oom.lt/electronic_resistor_0603_33000_ohm) · [C3 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a5d2cd&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [sparkfun](../../navigation/functional_block/indicator/activity/sparkfun/README.md) / [spar_a5d2cd](../../navigation/functional_block/indicator/activity/sparkfun/spar_a5d2cd/README.md) | [LED3 Green](https://oom.lt/electronic_led_0603_green) · [R6 330](https://oom.lt/electronic_resistor_0603_330_ohm) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · V_REG_LDOSMD](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a5d2cd&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [sparkfun](../../navigation/functional_block/power_supply/linear_regulator/sparkfun/README.md) / [spar_a5d2cd](../../navigation/functional_block/power_supply/linear_regulator/sparkfun/spar_a5d2cd/README.md) | U3 V_REG_LDOSMD (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a5d2cd&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [sparkfun](../../navigation/functional_block/analog/capacitor/sparkfun/README.md) / [spar_a5d2cd](../../navigation/functional_block/analog/capacitor/sparkfun/spar_a5d2cd/README.md) | [C4 22pF](https://oom.lt/electronic_capacitor_0603_22_pico_farad) |
+| [B5 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a5d2cd&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [sparkfun](../../navigation/functional_block/analog/rail_bias/sparkfun/README.md) / [spar_a5d2cd](../../navigation/functional_block/analog/rail_bias/sparkfun/spar_a5d2cd/README.md) | [R2 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+### Communication blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Venus634](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a5d2cd&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [gnss](../../navigation/functional_block/communication/gnss/README.md) / [venus634](../../navigation/functional_block/communication/gnss/venus634/README.md) / [sparkfun](../../navigation/functional_block/communication/gnss/venus634/sparkfun/README.md) / [spar_a5d2cd](../../navigation/functional_block/communication/gnss/venus634/sparkfun/spar_a5d2cd/README.md) | U1 VENUS634SMD (unmatched) |
+| [B7 · Bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a5d2cd&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [radio](../../navigation/functional_block/communication/radio/README.md) / [bias](../../navigation/functional_block/communication/radio/bias/README.md) / [sparkfun](../../navigation/functional_block/communication/radio/bias/sparkfun/README.md) / [spar_a5d2cd](../../navigation/functional_block/communication/radio/bias/sparkfun/spar_a5d2cd/README.md) | [U2 33nH](https://oom.lt/electronic_inductor_0603_33_nano_henry) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a5d2cd&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [sparkfun](../../navigation/functional_block/configuration/strap/sparkfun/README.md) / [spar_a5d2cd](../../navigation/functional_block/configuration/strap/sparkfun/spar_a5d2cd/README.md) | JP4 Low Power Mode (unmatched) |
+| [B9 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a5d2cd&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [sparkfun](../../navigation/functional_block/configuration/strap/sparkfun/README.md) / [spar_a5d2cd_b9](../../navigation/functional_block/configuration/strap/sparkfun/spar_a5d2cd_b9/README.md) | JP5 VBAT Select (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · Coaxial](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a5d2cd&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [coaxial](../../navigation/functional_block/connector/coaxial/README.md) / [sparkfun](../../navigation/functional_block/connector/coaxial/sparkfun/README.md) / [spar_a5d2cd](../../navigation/functional_block/connector/coaxial/sparkfun/spar_a5d2cd/README.md) | [J$1 SMA_EDGE](https://oom.lt/electronic_connector_sma_edge_mount) |
+| [B11 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a5d2cd&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [sparkfun](../../navigation/functional_block/connector/contact/sparkfun/README.md) / [spar_a5d2cd](../../navigation/functional_block/connector/contact/sparkfun/spar_a5d2cd/README.md) | JP2 Battery (unmatched) |
+| [B12 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a5d2cd&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_a5d2cd](../../navigation/functional_block/connector/header/sparkfun/spar_a5d2cd/README.md) | [JP3 General](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+| [B13 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a5d2cd&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_a5d2cd_b13](../../navigation/functional_block/connector/header/sparkfun/spar_a5d2cd_b13/README.md) | [JP1 UART](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+
+### Memory blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B14 · Spi flash](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a5d2cd&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [spi_flash](../../navigation/functional_block/memory/spi_flash/README.md) / [sparkfun](../../navigation/functional_block/memory/spi_flash/sparkfun/README.md) / [spar_a5d2cd](../../navigation/functional_block/memory/spi_flash/sparkfun/spar_a5d2cd/README.md) | U4 SPI_FLASH-X25XXSMD1 (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

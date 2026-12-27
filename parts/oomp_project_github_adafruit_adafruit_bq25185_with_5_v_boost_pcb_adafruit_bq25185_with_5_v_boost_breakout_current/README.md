@@ -85,6 +85,48 @@ The last fabrication report lists **382 DRC violations** (94 errors and 288 warn
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-bq25185-with-5V-Boost-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6839c7) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_bq25185_with_5_v_boost_pcb_adafruit_bq25185_with_5_v_boost_breakout_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [charger](../../navigation/board_pattern/battery/charger/README.md) / [adafruit](../../navigation/board_pattern/battery/charger/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit bq25185 with 5 V Boost Breakout modules">](oomp_normalized/presentation/module_square.svg)
+
+[Battery](#battery-blocks) | [Power supply](#power-supply-blocks) | [Connector](#connector-blocks) | [Indicator](#indicator-blocks)
+
+### Battery blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · BQ25185 charger](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6839c7&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charger](../../navigation/functional_block/battery/charger/README.md) / [bq25185](../../navigation/functional_block/battery/charger/bq25185/README.md) / [adafruit](../../navigation/functional_block/battery/charger/bq25185/adafruit/README.md) / [adaf_6839c7](../../navigation/functional_block/battery/charger/bq25185/adafruit/adaf_6839c7/README.md) | IC2 BQ25185 (unmatched) · [R19 13K](https://oom.lt/electronic_resistor_0402_13000_ohm) (candidate) · [R20 600](https://oom.lt/electronic_resistor_0402_600_ohm) (candidate) · [R1 600](https://oom.lt/electronic_resistor_0402_600_ohm) (candidate) · SJ1 SOLDERJUMPER_CLOSED (unmatched) · [R16 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · [C6 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C7 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C8 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · TPS61023 boost](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6839c7&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [tps61023](../../navigation/functional_block/power_supply/switching_converter/boost/tps61023/README.md) / [adafruit](../../navigation/functional_block/power_supply/switching_converter/boost/tps61023/adafruit/README.md) / [adaf_6839c7](../../navigation/functional_block/power_supply/switching_converter/boost/tps61023/adafruit/adaf_6839c7/README.md) | IC1 TPS61023 (unmatched) · L1 1uH (unmatched) · [R2 100K](https://oom.lt/electronic_resistor_0402_100000_ohm) · [R3 732K](https://oom.lt/electronic_resistor_0402_732000_ohm) (candidate) · [R4 100K](https://oom.lt/electronic_resistor_0402_100000_ohm) · [C1 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C2 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C3 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) |
+| [B3 · Input selection](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6839c7&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [diode_or](../../navigation/functional_block/power_supply/diode_or/README.md) / [adafruit](../../navigation/functional_block/power_supply/diode_or/adafruit/README.md) / [adaf_6839c7](../../navigation/functional_block/power_supply/diode_or/adafruit/adaf_6839c7/README.md) | [D1 NSR0320](https://oom.lt/electronic_diode_schottky_sod_323) (candidate) · [D2 NSR0320](https://oom.lt/electronic_diode_schottky_sod_323) (candidate) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · USB C input](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6839c7&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [adafruit](../../navigation/functional_block/connector/usb/adafruit/README.md) / [adaf_6839c7](../../navigation/functional_block/connector/usb/adafruit/adaf_6839c7/README.md) | [X2 USB C](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin) (candidate) · [R5 5.1K](https://oom.lt/electronic_resistor_0402_5100_ohm) · [R6 5.1K](https://oom.lt/electronic_resistor_0402_5100_ohm) |
+| [B8 · Battery](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6839c7&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [battery](../../navigation/functional_block/connector/battery/README.md) / [adafruit](../../navigation/functional_block/connector/battery/adafruit/README.md) / [adaf_3246a5](../../navigation/functional_block/connector/battery/adafruit/adaf_3246a5/README.md) | VBAT0 JST2PH (unmatched) |
+| [B9 · Charger access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6839c7&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_6839c7](../../navigation/functional_block/connector/header/adafruit/adaf_6839c7/README.md) | [JP3 HEADER-1X870MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+| [B10 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6839c7&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [adafruit](../../navigation/functional_block/connector/terminal/adafruit/README.md) / [adaf_6839c7](../../navigation/functional_block/connector/terminal/adafruit/adaf_6839c7/README.md) | X1 3.5mm 2p (unmatched) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6839c7&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [adafruit](../../navigation/functional_block/indicator/status/power/adafruit/README.md) / [adaf_6839c7](../../navigation/functional_block/indicator/status/power/adafruit/adaf_6839c7/README.md) | [LED3 GREEN](https://oom.lt/electronic_led_0603_green) · [R10 22K](https://oom.lt/electronic_resistor_0402_22000_ohm) |
+| [B6 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6839c7&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [adafruit](../../navigation/functional_block/indicator/activity/adafruit/README.md) / [adaf_6839c7](../../navigation/functional_block/indicator/activity/adafruit/adaf_6839c7/README.md) | [CHG0 ORANGE](https://oom.lt/electronic_led_0603) · [R12 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) |
+| [B7 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6839c7&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [adafruit](../../navigation/functional_block/indicator/activity/adafruit/README.md) / [adaf_6839c7_b7](../../navigation/functional_block/indicator/activity/adafruit/adaf_6839c7_b7/README.md) | [FAULT0 RED](https://oom.lt/electronic_led_0603_red) · [R13 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

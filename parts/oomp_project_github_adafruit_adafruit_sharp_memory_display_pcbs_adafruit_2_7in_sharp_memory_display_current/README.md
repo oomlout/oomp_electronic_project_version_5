@@ -74,6 +74,45 @@ The last fabrication report lists **59 DRC violations** (4 errors and 55 warning
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-Sharp-Memory-Display-PCBs)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7b6d64) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_sharp_memory_display_pcbs_adafruit_2_7in_sharp_memory_display_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [adafruit](../../navigation/board_pattern/display_breakout/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit 2.7in Sharp Memory Display modules">](oomp_normalized/presentation/module_square.svg)
+
+[Level translation](#level-translation-blocks) | [Power supply](#power-supply-blocks) | [Display](#display-blocks) | [Connector](#connector-blocks)
+
+### Level translation blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Display buffer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7b6d64&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [74hc4050](../../navigation/functional_block/level_translation/integrated/74hc4050/README.md) / [adafruit](../../navigation/functional_block/level_translation/integrated/74hc4050/adafruit/README.md) / [adaf_7b6d64](../../navigation/functional_block/level_translation/integrated/74hc4050/adafruit/adaf_7b6d64/README.md) | U1 74HC4050D (unmatched) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R3 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C1 0.1µF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · AP3602 supply](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7b6d64&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [charge_pump](../../navigation/functional_block/power_supply/charge_pump/README.md) / [adafruit](../../navigation/functional_block/power_supply/charge_pump/adafruit/README.md) / [adaf_7b6d64](../../navigation/functional_block/power_supply/charge_pump/adafruit/adaf_7b6d64/README.md) | IC2 AP3602 (unmatched) · [C8 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C6 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C7 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B4 · AP2112K-3.3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7b6d64&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [ap2112k](../../navigation/functional_block/power_supply/linear_regulator/ap2112k/README.md) / [adafruit](../../navigation/functional_block/power_supply/linear_regulator/ap2112k/adafruit/README.md) / [adaf_7b6d64](../../navigation/functional_block/power_supply/linear_regulator/ap2112k/adafruit/adaf_7b6d64/README.md) | [U2 AP2112K-3.3](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) · [C4 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C5 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B6 · Ferrite](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7b6d64&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [ferrite](../../navigation/functional_block/power_supply/ferrite/README.md) / [adafruit](../../navigation/functional_block/power_supply/ferrite/adafruit/README.md) / [adaf_7b6d64](../../navigation/functional_block/power_supply/ferrite/adafruit/adaf_7b6d64/README.md) | FB1 FERRITE (unmatched) |
+| [B7 · Ferrite](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7b6d64&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [ferrite](../../navigation/functional_block/power_supply/ferrite/README.md) / [adafruit](../../navigation/functional_block/power_supply/ferrite/adafruit/README.md) / [adaf_7b6d64_b7](../../navigation/functional_block/power_supply/ferrite/adafruit/adaf_7b6d64_b7/README.md) | FB2 FERRITE (unmatched) |
+
+### Display blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · LS013B4DN04](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7b6d64&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [panel](../../navigation/functional_block/display/panel/README.md) / [adafruit](../../navigation/functional_block/display/panel/adafruit/README.md) / [adaf_7b6d64](../../navigation/functional_block/display/panel/adafruit/adaf_7b6d64/README.md) | IC1 LS013B4DN04 (unmatched) · [C2 1µF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C3 1µF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Memory LCD serial](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7b6d64&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_7b6d64](../../navigation/functional_block/connector/header/adafruit/adaf_7b6d64/README.md) | [JP1 HEADER-1X970MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_9_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

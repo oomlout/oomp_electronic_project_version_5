@@ -53,6 +53,58 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/SparkFun_Simblee_Breakout_Board)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=261146) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_simblee_breakout_board_spark_fun_simblee_breakout_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [bluetooth](../../navigation/board_pattern/interface/bluetooth/README.md) / [sparkfun](../../navigation/board_pattern/interface/bluetooth/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Simblee Breakout modules">](oomp_normalized/presentation/module_square.svg)
+
+[Power supply](#power-supply-blocks) | [Programming](#programming-blocks) | [Indicator](#indicator-blocks) | [Communication](#communication-blocks) | [Connector](#connector-blocks) | [Input](#input-blocks)
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · ADP160 supply](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=261146&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [adp160](../../navigation/functional_block/power_supply/linear_regulator/adp160/README.md) / [sparkfun](../../navigation/functional_block/power_supply/linear_regulator/adp160/sparkfun/README.md) / [spar_261146](../../navigation/functional_block/power_supply/linear_regulator/adp160/sparkfun/spar_261146/README.md) | U1 ADP160 (unmatched) · [C3 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C2 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B10 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=261146&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [sparkfun](../../navigation/functional_block/power_supply/bypass/sparkfun/README.md) / [spar_7b50df](../../navigation/functional_block/power_supply/bypass/sparkfun/spar_7b50df/README.md) | [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+### Programming blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Serial reset](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=261146&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [dtr](../../navigation/functional_block/programming/reset/dtr/README.md) / [sparkfun](../../navigation/functional_block/programming/reset/dtr/sparkfun/README.md) / [spar_261146](../../navigation/functional_block/programming/reset/dtr/sparkfun/spar_261146/README.md) | [C4 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [D1 RB751](https://oom.lt/electronic_diode_schottky_sod_523) (candidate) · [R3 100](https://oom.lt/electronic_resistor_0603_100_ohm) · S1 SWITCH-MOMENTARY-2SMD (unmatched) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=261146&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [sparkfun](../../navigation/functional_block/indicator/activity/sparkfun/README.md) / [spar_261146](../../navigation/functional_block/indicator/activity/sparkfun/spar_261146/README.md) | [D2 RED](https://oom.lt/electronic_led_0603_red) · [R4 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+
+### Communication blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Rfd77101](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=261146&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [radio](../../navigation/functional_block/communication/radio/README.md) / [rfd77101](../../navigation/functional_block/communication/radio/rfd77101/README.md) / [sparkfun](../../navigation/functional_block/communication/radio/rfd77101/sparkfun/README.md) / [spar_261146](../../navigation/functional_block/communication/radio/rfd77101/sparkfun/spar_261146/README.md) | U2 RFD77101 (unmatched) |
+| [B5 · Series resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=261146&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [uart](../../navigation/functional_block/communication/uart/README.md) / [series_resistor](../../navigation/functional_block/communication/uart/series_resistor/README.md) / [sparkfun](../../navigation/functional_block/communication/uart/series_resistor/sparkfun/README.md) / [spar_261146](../../navigation/functional_block/communication/uart/series_resistor/sparkfun/spar_261146/README.md) | [R2 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Serial program](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=261146&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_261146](../../navigation/functional_block/connector/header/sparkfun/spar_261146/README.md) | [JP2 ARDUINO_SERIAL_PROGRAMPTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B7 · Module I/O](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=261146&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_261146_b7](../../navigation/functional_block/connector/header/sparkfun/spar_261146_b7/README.md) | [JP3 M16PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_16_pin) |
+| [B8 · Radio control](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=261146&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_261146_b8](../../navigation/functional_block/connector/header/sparkfun/spar_261146_b8/README.md) | [JP4 M18_](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_18_pin) |
+
+### Input blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=261146&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [sparkfun](../../navigation/functional_block/input/switch/sparkfun/README.md) / [spar_261146](../../navigation/functional_block/input/switch/sparkfun/spar_261146/README.md) | S2 SWITCH-MOMENTARY-2SMD (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

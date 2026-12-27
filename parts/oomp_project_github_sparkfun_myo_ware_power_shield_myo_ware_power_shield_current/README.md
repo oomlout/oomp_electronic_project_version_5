@@ -42,6 +42,32 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/MyoWare_Power_Shield)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0b5f7d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_myo_ware_power_shield_myo_ware_power_shield_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [holder](../../navigation/board_pattern/battery/holder/README.md) / [sparkfun](../../navigation/board_pattern/battery/holder/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Myo Ware Power Shield modules">](oomp_normalized/presentation/module_square.svg)
+
+[Battery](#battery-blocks) | [Connector](#connector-blocks)
+
+### Battery blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Coin cell](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0b5f7d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [sparkfun](../../navigation/functional_block/battery/coin_cell/sparkfun/README.md) / [spar_0b5f7d](../../navigation/functional_block/battery/coin_cell/sparkfun/spar_0b5f7d/README.md) | BAT1 20mm coincell (unmatched) |
+| [B2 · Coin cell](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0b5f7d&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [sparkfun](../../navigation/functional_block/battery/coin_cell/sparkfun/README.md) / [spar_0b5f7d](../../navigation/functional_block/battery/coin_cell/sparkfun/spar_0b5f7d/README.md) | BAT2 20mm coincell (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Cell supply](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0b5f7d&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_0b5f7d](../../navigation/functional_block/connector/header/sparkfun/spar_0b5f7d/README.md) | [JP2 PROCESSED](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B4 · Raw row](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0b5f7d&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_0b5f7d_b4](../../navigation/functional_block/connector/header/sparkfun/spar_0b5f7d_b4/README.md) | [JP1 RAW](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

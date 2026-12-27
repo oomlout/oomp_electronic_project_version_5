@@ -69,6 +69,31 @@ The last fabrication report lists **299 DRC violations** (62 errors and 237 warn
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-FPC-SMT-Adapter-PCBs)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1c57ab) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_fpc_smt_adapter_pcbs_super_lucky_multi_fpc_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [adafruit](../../navigation/board_pattern/passive_adapter/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Super Lucky Multi FPC modules">](oomp_normalized/presentation/module_square.svg)
+
+[Connector](#connector-blocks)
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Fpc](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1c57ab&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [fpc](../../navigation/functional_block/connector/fpc/README.md) / [adafruit](../../navigation/functional_block/connector/fpc/adafruit/README.md) / [adaf_1c57ab](../../navigation/functional_block/connector/fpc/adafruit/adaf_1c57ab/README.md) | CON1 PINHD-1X40-0.5MM (unmatched) |
+| [B2 · Fpc](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1c57ab&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [fpc](../../navigation/functional_block/connector/fpc/README.md) / [adafruit](../../navigation/functional_block/connector/fpc/adafruit/README.md) / [adaf_1c57ab_b2](../../navigation/functional_block/connector/fpc/adafruit/adaf_1c57ab_b2/README.md) | U$1 PINHD-1X40-0.6MM (unmatched) |
+| [B3 · Fpc](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1c57ab&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [fpc](../../navigation/functional_block/connector/fpc/README.md) / [adafruit](../../navigation/functional_block/connector/fpc/adafruit/README.md) / [adaf_1c57ab_b3](../../navigation/functional_block/connector/fpc/adafruit/adaf_1c57ab_b3/README.md) | U$2 PINHD-1X40-0.7MM (unmatched) |
+| [B4 · Fpc](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1c57ab&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [fpc](../../navigation/functional_block/connector/fpc/README.md) / [adafruit](../../navigation/functional_block/connector/fpc/adafruit/README.md) / [adaf_1c57ab_b4](../../navigation/functional_block/connector/fpc/adafruit/adaf_1c57ab_b4/README.md) | U$3 PINHD-1X40-0.8MM (unmatched) |
+| [B5 · Fpc](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1c57ab&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [fpc](../../navigation/functional_block/connector/fpc/README.md) / [adafruit](../../navigation/functional_block/connector/fpc/adafruit/README.md) / [adaf_1c57ab_b5](../../navigation/functional_block/connector/fpc/adafruit/adaf_1c57ab_b5/README.md) | U$4 PINHD-1X40-1MM (unmatched) |
+| [B6 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1c57ab&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_1c57ab](../../navigation/functional_block/connector/header/adafruit/adaf_1c57ab/README.md) | [JP2 PINHD-1X20-BIG](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_20_pin) |
+| [B7 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1c57ab&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_1c57ab_b7](../../navigation/functional_block/connector/header/adafruit/adaf_1c57ab_b7/README.md) | [JP3 PINHD-1X20-BIG](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_20_pin) |
+| [B8 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1c57ab&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_1c57ab_b8](../../navigation/functional_block/connector/header/adafruit/adaf_1c57ab_b8/README.md) | JP1 PINHD-2X20-BIG (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

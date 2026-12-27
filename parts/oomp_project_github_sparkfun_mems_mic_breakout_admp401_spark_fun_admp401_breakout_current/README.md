@@ -48,6 +48,31 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/MEMS_Mic_Breakout-ADMP401)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c87bc7) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_mems_mic_breakout_admp401_spark_fun_admp401_breakout_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [sparkfun](../../navigation/board_pattern/audio/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun ADMP401 Breakout modules">](oomp_normalized/presentation/module_square.svg)
+
+[Audio](#audio-blocks) | [Connector](#connector-blocks)
+
+### Audio blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · MEMS microphone](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c87bc7&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [microphone](../../navigation/functional_block/audio/microphone/README.md) / [sparkfun](../../navigation/functional_block/audio/microphone/sparkfun/README.md) / [spar_c87bc7](../../navigation/functional_block/audio/microphone/sparkfun/spar_c87bc7/README.md) | U2 ADMP401 (unmatched) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
+| [B2 · Mic preamplifier](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c87bc7&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [sparkfun](../../navigation/functional_block/audio/amplifier/sparkfun/README.md) / [spar_c87bc7](../../navigation/functional_block/audio/amplifier/sparkfun/spar_c87bc7/README.md) | [U1 OPA344](https://oom.lt/electronic_ic_amplifier_operational_amplifier_sot_23_5_texas_instruments_opa344) · [C1 4.7uF](https://oom.lt/electronic_capacitor_0402_4_7_micro_farad) · [R3 1.5K](https://oom.lt/electronic_resistor_0402_1500_ohm) · [R4 100K](https://oom.lt/electronic_resistor_0402_100000_ohm) · [C3 100pF](https://oom.lt/electronic_capacitor_0402_100_pico_farad) · [R1 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · [C2 1.0uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Amplified mic output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c87bc7&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_c87bc7](../../navigation/functional_block/connector/header/sparkfun/spar_c87bc7/README.md) | [JP1 M03PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

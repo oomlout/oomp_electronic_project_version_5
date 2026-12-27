@@ -59,6 +59,40 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Proto_Pedal)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b41db7) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_proto_pedal_teensy_pedal_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [pedal](../../navigation/board_pattern/audio/pedal/README.md) / [sparkfun](../../navigation/board_pattern/audio/pedal/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="teensy pedal modules">](oomp_normalized/presentation/module_square.svg)
+
+[Audio](#audio-blocks) | [Power supply](#power-supply-blocks) | [Analog](#analog-blocks)
+
+### Audio blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Amplifier](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b41db7&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [sparkfun](../../navigation/functional_block/audio/amplifier/sparkfun/README.md) / [spar_b41db7_b1](../../navigation/functional_block/audio/amplifier/sparkfun/spar_b41db7_b1/README.md) | IC1 LM358 (unmatched) · R1 1Meg (unmatched) · R2 1Meg (unmatched) · C2 10uf (unmatched) · [J1 input](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) · R3 22k (unmatched) · R4 10k (unmatched) · R5 100K (unmatched) · R6 100K (unmatched) · R7 10k (unmatched) · R8 22k (unmatched) · C4 10uf (unmatched) · C5 1uf (unmatched) · [J2 output](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Lm7805](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b41db7&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [lm7805](../../navigation/functional_block/power_supply/linear_regulator/lm7805/README.md) / [sparkfun](../../navigation/functional_block/power_supply/linear_regulator/lm7805/sparkfun/README.md) / [spar_b41db7_b2](../../navigation/functional_block/power_supply/linear_regulator/lm7805/sparkfun/spar_b41db7_b2/README.md) | U1 lm7805 (unmatched) · C1 10uf (unmatched) · C3 10uf (unmatched) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Potentiometer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b41db7&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [potentiometer](../../navigation/functional_block/analog/potentiometer/README.md) / [sparkfun](../../navigation/functional_block/analog/potentiometer/sparkfun/README.md) / [spar_b41db7_b3](../../navigation/functional_block/analog/potentiometer/sparkfun/spar_b41db7_b3/README.md) | RV1 10k (unmatched) |
+| [B4 · Potentiometer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b41db7&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [potentiometer](../../navigation/functional_block/analog/potentiometer/README.md) / [sparkfun](../../navigation/functional_block/analog/potentiometer/sparkfun/README.md) / [spar_b41db7_b4_revision_2](../../navigation/functional_block/analog/potentiometer/sparkfun/spar_b41db7_b4_revision_2/README.md) | RV2 10k (unmatched) |
+| [B5 · Potentiometer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b41db7&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [potentiometer](../../navigation/functional_block/analog/potentiometer/README.md) / [sparkfun](../../navigation/functional_block/analog/potentiometer/sparkfun/README.md) / [spar_b41db7_b5_revision_2](../../navigation/functional_block/analog/potentiometer/sparkfun/spar_b41db7_b5_revision_2/README.md) | RV3 10k (unmatched) |
+| [B6 · Potentiometer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b41db7&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [potentiometer](../../navigation/functional_block/analog/potentiometer/README.md) / [sparkfun](../../navigation/functional_block/analog/potentiometer/sparkfun/README.md) / [spar_b41db7_b6_revision_2](../../navigation/functional_block/analog/potentiometer/sparkfun/spar_b41db7_b6_revision_2/README.md) | RV4 10k (unmatched) |
+| [B7 · Potentiometer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b41db7&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [potentiometer](../../navigation/functional_block/analog/potentiometer/README.md) / [sparkfun](../../navigation/functional_block/analog/potentiometer/sparkfun/README.md) / [spar_b41db7_b7_revision_2](../../navigation/functional_block/analog/potentiometer/sparkfun/spar_b41db7_b7_revision_2/README.md) | RV5 10k (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

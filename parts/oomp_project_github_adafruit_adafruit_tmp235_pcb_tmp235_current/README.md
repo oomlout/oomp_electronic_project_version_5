@@ -45,6 +45,37 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit-TMP235-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0906a) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_tmp235_pcb_tmp235_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [adafruit](../../navigation/board_pattern/sensor_breakout/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="TMP235 modules">](oomp_normalized/presentation/module_square.svg)
+
+[Sensor](#sensor-blocks) | [Indicator](#indicator-blocks) | [Connector](#connector-blocks)
+
+### Sensor blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Temperature](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0906a&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [tmp235](../../navigation/functional_block/sensor/environmental/tmp235/README.md) / [adafruit](../../navigation/functional_block/sensor/environmental/tmp235/adafruit/README.md) / [adaf_b0906a](../../navigation/functional_block/sensor/environmental/tmp235/adafruit/adaf_b0906a/README.md) | X1 TMP235_DCKR (unmatched) · [C1 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0906a&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [adafruit](../../navigation/functional_block/indicator/status/power/adafruit/README.md) / [adaf_b0906a](../../navigation/functional_block/indicator/status/power/adafruit/adaf_b0906a/README.md) | [D2 GREEN](https://oom.lt/electronic_led_0805_green) · [R3 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · SJ1 SOLDERJUMPER_CLOSED (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Temperature output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0906a&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_8776b1](../../navigation/functional_block/connector/header/adafruit/adaf_8776b1/README.md) | [JP1 0.1" Header](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B4 · Jst](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0906a&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [adafruit](../../navigation/functional_block/connector/jst/adafruit/README.md) / [adaf_b0906a](../../navigation/functional_block/connector/jst/adafruit/adaf_b0906a/README.md) | X4 JST PH 3 (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

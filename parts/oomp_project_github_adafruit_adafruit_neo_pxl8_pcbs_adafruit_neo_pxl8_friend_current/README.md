@@ -47,6 +47,39 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit-NeoPXL8-PCBs)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=03d93b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_friend_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [level_shifter](../../navigation/board_pattern/lighting/level_shifter/README.md) / [adafruit](../../navigation/board_pattern/lighting/level_shifter/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit Neo PXL8 Friend modules">](oomp_normalized/presentation/module_square.svg)
+
+[Power supply](#power-supply-blocks) | [Communication](#communication-blocks) | [Connector](#connector-blocks)
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · AP3602 pump](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=03d93b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [charge_pump](../../navigation/functional_block/power_supply/charge_pump/README.md) / [ap3602](../../navigation/functional_block/power_supply/charge_pump/ap3602/README.md) / [adafruit](../../navigation/functional_block/power_supply/charge_pump/ap3602/adafruit/README.md) / [adaf_03d93b](../../navigation/functional_block/power_supply/charge_pump/ap3602/adafruit/adaf_03d93b/README.md) | IC3 AP3602 (unmatched) · [C2 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C1 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C3 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+
+### Communication blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Pixel buffer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=03d93b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [buffer](../../navigation/functional_block/communication/buffer/README.md) / [74hct245](../../navigation/functional_block/communication/buffer/74hct245/README.md) / [adafruit](../../navigation/functional_block/communication/buffer/74hct245/adafruit/README.md) / [adaf_03d93b](../../navigation/functional_block/communication/buffer/74hct245/adafruit/adaf_03d93b/README.md) | U1 74HCT245 (unmatched) · [R1 100](https://oom.lt/electronic_resistor_array_4_x_0603_convex_100_ohm_8_pin) · [R2 100](https://oom.lt/electronic_resistor_array_4_x_0603_convex_100_ohm_8_pin) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Pixel inputs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=03d93b&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_03d93b](../../navigation/functional_block/connector/header/adafruit/adaf_03d93b/README.md) | [JP1 HEADER-1X1070MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) |
+| [B4 · Pixel outputs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=03d93b&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_03d93b_b4](../../navigation/functional_block/connector/header/adafruit/adaf_03d93b_b4/README.md) | NEO_OUT2 HEADER-2X8 (unmatched) |
+| [B5 · Modular](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=03d93b&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [modular](../../navigation/functional_block/connector/modular/README.md) / [adafruit](../../navigation/functional_block/connector/modular/adafruit/README.md) / [adaf_03d93b](../../navigation/functional_block/connector/modular/adafruit/adaf_03d93b/README.md) | CN1 RJ45_V_UNSH (unmatched) |
+| [B6 · Modular](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=03d93b&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [modular](../../navigation/functional_block/connector/modular/README.md) / [adafruit](../../navigation/functional_block/connector/modular/adafruit/README.md) / [adaf_03d93b_b6](../../navigation/functional_block/connector/modular/adafruit/adaf_03d93b_b6/README.md) | CN2 RJ45_V_UNSH (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

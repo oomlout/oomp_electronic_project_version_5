@@ -74,6 +74,61 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/MiniGen)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76a106) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_mini_gen_spark_fun_mini_gen_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [signal_generator](../../navigation/board_pattern/signal_generator/README.md) / [dds](../../navigation/board_pattern/signal_generator/dds/README.md) / [sparkfun](../../navigation/board_pattern/signal_generator/dds/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Mini Gen modules">](oomp_normalized/presentation/module_square.svg)
+
+[Analog](#analog-blocks) | [Indicator](#indicator-blocks) | [Power supply](#power-supply-blocks) | [Clock](#clock-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · DDS source](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76a106&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [converter](../../navigation/functional_block/analog/converter/README.md) / [ad9837](../../navigation/functional_block/analog/converter/ad9837/README.md) / [sparkfun](../../navigation/functional_block/analog/converter/ad9837/sparkfun/README.md) / [spar_76a106](../../navigation/functional_block/analog/converter/ad9837/sparkfun/spar_76a106/README.md) | U3 AD9837 (unmatched) · [C14 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [C15 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B2 · Output stage](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76a106&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [sparkfun](../../navigation/functional_block/analog/amplifier/sparkfun/README.md) / [spar_76a106](../../navigation/functional_block/analog/amplifier/sparkfun/spar_76a106/README.md) | U4 ADC8045 (unmatched) · [C4 10uF, 6.3V](https://oom.lt/electronic_capacitor_0603_10_micro_farad) · [C9 18pF](https://oom.lt/electronic_capacitor_0603_18_pico_farad) · [C10 18pF](https://oom.lt/electronic_capacitor_0603_18_pico_farad) · [R4 1.8K](https://oom.lt/electronic_resistor_0603_1800_ohm) · [R5 2.55K](https://oom.lt/electronic_resistor_0603_2550_ohm) (candidate) · [R6 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R7 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R8 787](https://oom.lt/electronic_resistor_0603_787_ohm) (candidate) · [R9 1.8K](https://oom.lt/electronic_resistor_0603_1800_ohm) · [R10 1.8K](https://oom.lt/electronic_resistor_0603_1800_ohm) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76a106&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [sparkfun](../../navigation/functional_block/indicator/status/power/sparkfun/README.md) / [spar_76a106](../../navigation/functional_block/indicator/status/power/sparkfun/spar_76a106/README.md) | [LED1 RED](https://oom.lt/electronic_led_0603_red) · [R1 330](https://oom.lt/electronic_resistor_0603_330_ohm) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · 3.3V](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76a106&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic5205](../../navigation/functional_block/power_supply/linear_regulator/mic5205/README.md) / [sparkfun](../../navigation/functional_block/power_supply/linear_regulator/mic5205/sparkfun/README.md) / [spar_76a106](../../navigation/functional_block/power_supply/linear_regulator/mic5205/sparkfun/spar_76a106/README.md) | U2 3.3V (unmatched) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · C1 10uF (unmatched) · C2 10uF (unmatched) |
+| [B11 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76a106&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [sparkfun](../../navigation/functional_block/power_supply/bypass/sparkfun/README.md) / [spar_76a106](../../navigation/functional_block/power_supply/bypass/sparkfun/spar_76a106/README.md) | [C11 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B12 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76a106&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [sparkfun](../../navigation/functional_block/power_supply/bypass/sparkfun/README.md) / [spar_76a106_b12](../../navigation/functional_block/power_supply/bypass/sparkfun/spar_76a106_b12/README.md) | [C13 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B13 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76a106&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [sparkfun](../../navigation/functional_block/power_supply/bypass/sparkfun/README.md) / [spar_76a106_b12](../../navigation/functional_block/power_supply/bypass/sparkfun/spar_76a106_b12/README.md) | [C8 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+### Clock blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Oscillator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76a106&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [oscillator](../../navigation/functional_block/clock/oscillator/README.md) / [sparkfun](../../navigation/functional_block/clock/oscillator/sparkfun/README.md) / [spar_76a106](../../navigation/functional_block/clock/oscillator/sparkfun/spar_76a106/README.md) | U1 16MHz (unmatched) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76a106&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [sparkfun](../../navigation/functional_block/configuration/strap/sparkfun/README.md) / [spar_76a106](../../navigation/functional_block/configuration/strap/sparkfun/spar_76a106/README.md) | SJ1 SOLDERJUMPER_2WAYT (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76a106&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [sparkfun](../../navigation/functional_block/connector/contact/sparkfun/README.md) / [spar_76a106](../../navigation/functional_block/connector/contact/sparkfun/spar_76a106/README.md) | [J1 U.FL](https://oom.lt/electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1) |
+| [B8 · Waveform output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76a106&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_76a106](../../navigation/functional_block/connector/header/sparkfun/spar_76a106/README.md) | [JP2 M02PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+| [B9 · Power rails](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76a106&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_76a106_b9](../../navigation/functional_block/connector/header/sparkfun/spar_76a106_b9/README.md) | [JP1 M12PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_12_pin) |
+| [B10 · SPI and control](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76a106&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_76a106_b10](../../navigation/functional_block/connector/header/sparkfun/spar_76a106_b10/README.md) | [JP3 M12PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_12_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

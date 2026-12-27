@@ -46,6 +46,40 @@ Fabrication outputs have not been generated.
 [Original KICAD files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Lumenati_90R)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b7060d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_lumenati_90_r_lumenati_90_r_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [addressable_led](../../navigation/board_pattern/lighting/addressable_led/README.md) / [sparkfun](../../navigation/board_pattern/lighting/addressable_led/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Lumenati 90 R modules">](oomp_normalized/presentation/module_square.svg)
+
+[Indicator](#indicator-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · APA102 U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b7060d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [addressable_led](../../navigation/functional_block/indicator/addressable_led/README.md) / [sparkfun](../../navigation/functional_block/indicator/addressable_led/sparkfun/README.md) / [spar_fd6705_b1](../../navigation/functional_block/indicator/addressable_led/sparkfun/spar_fd6705_b1/README.md) | U1 APA102 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B2 · APA102 U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b7060d&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [addressable_led](../../navigation/functional_block/indicator/addressable_led/README.md) / [sparkfun](../../navigation/functional_block/indicator/addressable_led/sparkfun/README.md) / [spar_fd6705_b2](../../navigation/functional_block/indicator/addressable_led/sparkfun/spar_fd6705_b2/README.md) | U2 APA102 (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B3 · APA102 U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b7060d&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [addressable_led](../../navigation/functional_block/indicator/addressable_led/README.md) / [sparkfun](../../navigation/functional_block/indicator/addressable_led/sparkfun/README.md) / [spar_fd6705_b3](../../navigation/functional_block/indicator/addressable_led/sparkfun/spar_fd6705_b3/README.md) | U3 APA102 (unmatched) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b7060d&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [sparkfun](../../navigation/functional_block/configuration/strap/sparkfun/README.md) / [spar_fd6705_b4](../../navigation/functional_block/configuration/strap/sparkfun/spar_fd6705_b4/README.md) | JP1 JUMPER-SMT_2_NC_TRACE_SILK (unmatched) |
+| [B5 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b7060d&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [sparkfun](../../navigation/functional_block/configuration/strap/sparkfun/README.md) / [spar_fd6705_b5](../../navigation/functional_block/configuration/strap/sparkfun/spar_fd6705_b5/README.md) | JP2 JUMPER-SMT_2_NC_TRACE_SILK (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · LED chain input](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b7060d&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_fd6705_b6](../../navigation/functional_block/connector/header/sparkfun/spar_fd6705_b6/README.md) | J1 CONN_041X04_NO_SILK (unmatched) |
+| [B7 · LED chain output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b7060d&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_fd6705_b7](../../navigation/functional_block/connector/header/sparkfun/spar_fd6705_b7/README.md) | J2 CONN_041X04_NO_SILK (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

@@ -48,6 +48,44 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit-I2S-Amplifier-BFF-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0ca2cf) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_i2_s_amplifier_bff_pcb_adafruit_i2_s_amplifier_bff_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [adafruit](../../navigation/board_pattern/audio/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit I2 S Amplifier BFF modules">](oomp_normalized/presentation/module_square.svg)
+
+[Audio](#audio-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+
+### Audio blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Speaker filter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0ca2cf&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [output_filter](../../navigation/functional_block/audio/output_filter/README.md) / [adafruit](../../navigation/functional_block/audio/output_filter/adafruit/README.md) / [adaf_0ca2cf](../../navigation/functional_block/audio/output_filter/adafruit/adaf_0ca2cf/README.md) | [FB1 Ferrite](https://oom.lt/electronic_ferrite_bead_0603_600_ohm_500_milliamp) (candidate) · [FB2 Ferrite](https://oom.lt/electronic_ferrite_bead_0603_600_ohm_500_milliamp) (candidate) · [C6 220pF](https://oom.lt/electronic_capacitor_0603_220_pico_farad) · [C5 220pF](https://oom.lt/electronic_capacitor_0603_220_pico_farad) |
+| [B2 · MAX98357A](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0ca2cf&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [adafruit](../../navigation/functional_block/audio/amplifier/adafruit/README.md) / [adaf_0ca2cf](../../navigation/functional_block/audio/amplifier/adafruit/adaf_0ca2cf/README.md) | U1 MAX98357A (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [R1 1M](https://oom.lt/electronic_resistor_0603_1000000_ohm) · [R2 560K](https://oom.lt/electronic_resistor_0603_560000_ohm) · SJ4 SOLDERJUMPER_2WAY (unmatched) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Signal link](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0ca2cf&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [signal_link](../../navigation/functional_block/configuration/signal_link/README.md) / [adafruit](../../navigation/functional_block/configuration/signal_link/adafruit/README.md) / [adaf_0ca2cf](../../navigation/functional_block/configuration/signal_link/adafruit/adaf_0ca2cf/README.md) | SJ1 SOLDERJUMPERCLOSED (unmatched) |
+| [B4 · Signal link](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0ca2cf&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [signal_link](../../navigation/functional_block/configuration/signal_link/README.md) / [adafruit](../../navigation/functional_block/configuration/signal_link/adafruit/README.md) / [adaf_0ca2cf_b4](../../navigation/functional_block/configuration/signal_link/adafruit/adaf_0ca2cf_b4/README.md) | SJ2 SOLDERJUMPERCLOSED (unmatched) |
+| [B5 · Signal link](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0ca2cf&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [signal_link](../../navigation/functional_block/configuration/signal_link/README.md) / [adafruit](../../navigation/functional_block/configuration/signal_link/adafruit/README.md) / [adaf_0ca2cf_b5](../../navigation/functional_block/configuration/signal_link/adafruit/adaf_0ca2cf_b5/README.md) | SJ3 SOLDERJUMPERCLOSED (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Audio](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0ca2cf&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [audio](../../navigation/functional_block/connector/audio/README.md) / [adafruit](../../navigation/functional_block/connector/audio/adafruit/README.md) / [adaf_96af0a](../../navigation/functional_block/connector/audio/adafruit/adaf_96af0a/README.md) | U$1 CON_MOLEX_2P (unmatched) |
+| [B7 · Castellated](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0ca2cf&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [castellated](../../navigation/functional_block/connector/castellated/README.md) / [adafruit](../../navigation/functional_block/connector/castellated/adafruit/README.md) / [adaf_0ca2cf](../../navigation/functional_block/connector/castellated/adafruit/adaf_0ca2cf/README.md) | [JP1 HEADER-1X7_CASTEL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) (candidate) |
+| [B8 · Castellated](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0ca2cf&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [castellated](../../navigation/functional_block/connector/castellated/README.md) / [adafruit](../../navigation/functional_block/connector/castellated/adafruit/README.md) / [adaf_0ca2cf_b8](../../navigation/functional_block/connector/castellated/adafruit/adaf_0ca2cf_b8/README.md) | [JP3 HEADER-1X7_CASTEL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) (candidate) |
+| [B9 · I²S DIN](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0ca2cf&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_0ca2cf](../../navigation/functional_block/connector/header/adafruit/adaf_0ca2cf/README.md) | [JP2 HEADER-1X12MM](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) (candidate) |
+| [B10 · I²S LRCLK](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0ca2cf&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_0ca2cf_b10](../../navigation/functional_block/connector/header/adafruit/adaf_0ca2cf_b10/README.md) | [JP4 HEADER-1X12MM](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) (candidate) |
+| [B11 · I²S BCLK](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0ca2cf&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_0ca2cf_b11](../../navigation/functional_block/connector/header/adafruit/adaf_0ca2cf_b11/README.md) | [JP5 HEADER-1X12MM](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) (candidate) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

@@ -55,6 +55,70 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/ESP8266_WiFi_IR_Blaster)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2e3b1e) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_esp8266_wi_fi_ir_blaster_esp8266_ir_blaster_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [remote_control](../../navigation/board_pattern/remote_control/README.md) / [infrared](../../navigation/board_pattern/remote_control/infrared/README.md) / [sparkfun](../../navigation/board_pattern/remote_control/infrared/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="esp8266 ir blaster modules">](oomp_normalized/presentation/module_square.svg)
+
+[Programming](#programming-blocks) | [Drive](#drive-blocks) | [Indicator](#indicator-blocks) | [Controller](#controller-blocks) | [Power supply](#power-supply-blocks) | [Communication](#communication-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+
+### Programming blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Boot input](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2e3b1e&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [boot](../../navigation/functional_block/programming/boot/README.md) / [sparkfun](../../navigation/functional_block/programming/boot/sparkfun/README.md) / [spar_2e3b1e](../../navigation/functional_block/programming/boot/sparkfun/spar_2e3b1e/README.md) | S1 GPIO0 (unmatched) · [R5 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) · [D3 250mA/100V](https://oom.lt/electronic_diode_schottky_sod_323) (candidate) |
+| [B2 · Reset](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2e3b1e&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [sparkfun](../../navigation/functional_block/programming/reset/sparkfun/README.md) / [spar_2e3b1e](../../navigation/functional_block/programming/reset/sparkfun/spar_2e3b1e/README.md) | S2 RESET (unmatched) · [R8 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C2 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · JP1 Deep-Sleep (unmatched) |
+
+### Drive blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · IR driver](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2e3b1e&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [illumination](../../navigation/functional_block/drive/illumination/README.md) / [sparkfun](../../navigation/functional_block/drive/illumination/sparkfun/README.md) / [spar_2e3b1e](../../navigation/functional_block/drive/illumination/sparkfun/spar_2e3b1e/README.md) | Q1 600mA/40V (unmatched) · D1 IR-LED (unmatched) · [R6 20](https://oom.lt/electronic_resistor_0603_20_ohm) · [R7 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2e3b1e&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [sparkfun](../../navigation/functional_block/indicator/activity/sparkfun/README.md) / [spar_2e3b1e](../../navigation/functional_block/indicator/activity/sparkfun/spar_2e3b1e/README.md) | [D2 GREEN](https://oom.lt/electronic_led_0603_green) · [R3 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+
+### Controller blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · ESP-12S](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2e3b1e&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [sparkfun](../../navigation/functional_block/controller/microcontroller/sparkfun/README.md) / [spar_2e3b1e](../../navigation/functional_block/controller/microcontroller/sparkfun/spar_2e3b1e/README.md) | [U1 ESP-12S](https://oom.lt/electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s) · [C1 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · 3.3V](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2e3b1e&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [ap2112k](../../navigation/functional_block/power_supply/linear_regulator/ap2112k/README.md) / [sparkfun](../../navigation/functional_block/power_supply/linear_regulator/ap2112k/sparkfun/README.md) / [spar_2e3b1e](../../navigation/functional_block/power_supply/linear_regulator/ap2112k/sparkfun/spar_2e3b1e/README.md) | [U3 3.3V](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) · [C3 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C4 2.2uF](https://oom.lt/electronic_capacitor_0603_2_2_micro_farad) |
+
+### Communication blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Infrared](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2e3b1e&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [infrared](../../navigation/functional_block/communication/infrared/README.md) / [sparkfun](../../navigation/functional_block/communication/infrared/sparkfun/README.md) / [spar_2e3b1e](../../navigation/functional_block/communication/infrared/sparkfun/spar_2e3b1e/README.md) | U2 38kHz (unmatched) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Enable bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2e3b1e&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [enable_bias](../../navigation/functional_block/configuration/enable_bias/README.md) / [sparkfun](../../navigation/functional_block/configuration/enable_bias/sparkfun/README.md) / [spar_2e3b1e](../../navigation/functional_block/configuration/enable_bias/sparkfun/spar_2e3b1e/README.md) | [R2 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B9 · Mode bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2e3b1e&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode_bias](../../navigation/functional_block/configuration/mode_bias/README.md) / [sparkfun](../../navigation/functional_block/configuration/mode_bias/sparkfun/README.md) / [spar_2e3b1e](../../navigation/functional_block/configuration/mode_bias/sparkfun/spar_2e3b1e/README.md) | [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B10 · Mode bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2e3b1e&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode_bias](../../navigation/functional_block/configuration/mode_bias/README.md) / [sparkfun](../../navigation/functional_block/configuration/mode_bias/sparkfun/README.md) / [spar_2e3b1e_b10](../../navigation/functional_block/configuration/mode_bias/sparkfun/spar_2e3b1e_b10/README.md) | [R4 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B11 · UART serial](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2e3b1e&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_2e3b1e](../../navigation/functional_block/connector/header/sparkfun/spar_2e3b1e/README.md) | [J1 6_PIN_SERIAL_TARGETNO_SILK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B12 · Analog signals + Digital I/O](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2e3b1e&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_2e3b1e_b12](../../navigation/functional_block/connector/header/sparkfun/spar_2e3b1e_b12/README.md) | [J2 CONN_08NO_SILK_FEMALE_PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

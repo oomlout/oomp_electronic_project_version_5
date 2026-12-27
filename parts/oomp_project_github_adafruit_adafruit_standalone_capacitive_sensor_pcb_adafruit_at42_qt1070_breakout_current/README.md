@@ -69,6 +69,41 @@ The last fabrication report lists **32 DRC violations** (16 errors and 16 warnin
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-Standalone-Capacitive-Sensor-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=05aa0a) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_standalone_capacitive_sensor_pcb_adafruit_at42_qt1070_breakout_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [adafruit](../../navigation/board_pattern/input/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit AT42 QT1070 Breakout modules">](oomp_normalized/presentation/module_square.svg)
+
+[Input](#input-blocks) | [Indicator](#indicator-blocks) | [Connector](#connector-blocks)
+
+### Input blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Touch channels](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=05aa0a&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [touch](../../navigation/functional_block/input/touch/README.md) / [at42qt1070](../../navigation/functional_block/input/touch/at42qt1070/README.md) / [adafruit](../../navigation/functional_block/input/touch/at42qt1070/adafruit/README.md) / [adaf_05aa0a](../../navigation/functional_block/input/touch/at42qt1070/adafruit/adaf_05aa0a/README.md) | IC1 AT42QT1070-SSU (unmatched) · [R1 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R3 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R4 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R5 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=05aa0a&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [adafruit](../../navigation/functional_block/indicator/activity/adafruit/README.md) / [adaf_05aa0a](../../navigation/functional_block/indicator/activity/adafruit/adaf_05aa0a/README.md) | [LED1 LEDCHIP-LED0805](https://oom.lt/electronic_led_0805) · [R6 470](https://oom.lt/electronic_resistor_0805_470_ohm) |
+| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=05aa0a&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [adafruit](../../navigation/functional_block/indicator/activity/adafruit/README.md) / [adaf_05aa0a_b3](../../navigation/functional_block/indicator/activity/adafruit/adaf_05aa0a_b3/README.md) | [LED2 LEDCHIP-LED0805](https://oom.lt/electronic_led_0805) · [R7 470](https://oom.lt/electronic_resistor_0805_470_ohm) |
+| [B4 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=05aa0a&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [adafruit](../../navigation/functional_block/indicator/activity/adafruit/README.md) / [adaf_05aa0a_b4](../../navigation/functional_block/indicator/activity/adafruit/adaf_05aa0a_b4/README.md) | [LED3 LEDCHIP-LED0805](https://oom.lt/electronic_led_0805) · [R8 470](https://oom.lt/electronic_resistor_0805_470_ohm) |
+| [B5 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=05aa0a&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [adafruit](../../navigation/functional_block/indicator/activity/adafruit/README.md) / [adaf_05aa0a_b5](../../navigation/functional_block/indicator/activity/adafruit/adaf_05aa0a_b5/README.md) | [LED4 LEDCHIP-LED0805](https://oom.lt/electronic_led_0805) · [R9 470](https://oom.lt/electronic_resistor_0805_470_ohm) |
+| [B6 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=05aa0a&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [adafruit](../../navigation/functional_block/indicator/activity/adafruit/README.md) / [adaf_05aa0a_b6](../../navigation/functional_block/indicator/activity/adafruit/adaf_05aa0a_b6/README.md) | [LED5 LEDCHIP-LED0805](https://oom.lt/electronic_led_0805) · [R10 470](https://oom.lt/electronic_resistor_0805_470_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Touch status outputs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=05aa0a&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_05aa0a](../../navigation/functional_block/connector/header/adafruit/adaf_05aa0a/README.md) | [JP1 PINHD-1X6CB](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B8 · Touch electrode inputs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=05aa0a&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_05aa0a_b8](../../navigation/functional_block/connector/header/adafruit/adaf_05aa0a_b8/README.md) | [JP3 PINHD-1X6CB](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

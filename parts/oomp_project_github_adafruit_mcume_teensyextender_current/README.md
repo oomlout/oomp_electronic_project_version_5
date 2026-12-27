@@ -60,6 +60,24 @@ The last fabrication report lists **598 DRC violations** (163 errors and 435 war
 [Original KICAD files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/MCUME)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=164d24) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_mcume_teensyextender_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [unclassified](../../navigation/board_pattern/unclassified/README.md) / [pcb_only](../../navigation/board_pattern/unclassified/pcb_only/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="teensyextender modules">](oomp_normalized/presentation/module_square.svg)
+
+[Memory](#memory-blocks)
+
+### Memory blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Removable](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=164d24&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [removable](../../navigation/functional_block/memory/removable/README.md) / [adafruit](../../navigation/functional_block/memory/removable/adafruit/README.md) / [adaf_164d24](../../navigation/functional_block/memory/removable/adafruit/adaf_164d24/README.md) | REF** microSD_HC_Hirose_DM3D-SF (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

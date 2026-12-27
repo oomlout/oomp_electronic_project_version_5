@@ -1,5 +1,7 @@
 # OOMP Electronic Projects
 
+[Browse circuits on GitHub](docs/functional_blocks/README.md) · [Interactive squares](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/) · [Inside the CH552 power circuit](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5fe10d&block=B6)
+
 Explore open hardware one board at a time. Follow a trace, find a component in the bill of materials, or download the original design alongside its KiCad conversion.
 
 For local model training, see [KiCad fundamentals and starter workflows](dataset_generator/fundamentals/README.md) and [KiCad with OOMP](boards/kicad_with_oomp/README.md).
@@ -114,7 +116,13 @@ Open a folder under [`parts/`](parts/) to find its README and `oomp_normalized/`
 
 [Browse board patterns](navigation/board_pattern/CATALOGUE.md) · [Compare circuit blocks](navigation/functional_block/CATALOGUE.md) · [Check review status](report/functional_blocks/harvest/catalogue/dashboard.md)
 
-Open a board’s local functional diagram to highlight the parts behind each block. The catalogue includes provisional examples. Review status covers CAD evidence only.
+Choose a function to find boards that use it. Each board’s **Inside the board** section links its circuits, component IDs and original design taxonomy. The catalogue includes provisional examples. Review status covers CAD evidence only.
+
+| [Power supplies](docs/functional_blocks/power_supply/README.md) | [Microcontrollers](docs/functional_blocks/controller/README.md) | [Connectors](docs/functional_blocks/connector/README.md) |
+|---|---|---|
+| [Sensors](docs/functional_blocks/sensor/README.md) | [Indicators](docs/functional_blocks/indicator/README.md) | [All functions](docs/functional_blocks/README.md) |
+
+[![CH552 modules, regulator and components](report/functional_blocks/proposals/patterns/inside.png)](parts/oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board)
 
 [Find headers by function](navigation/functional_block/connector/header/BY_FUNCTION.md) to see what each header exposes and which pins it connects.
 

@@ -65,6 +65,33 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Proto_Pedal)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff3de6) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_proto_pedal_gyrator_eq_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [equalizer](../../navigation/board_pattern/audio/equalizer/README.md) / [sparkfun](../../navigation/board_pattern/audio/equalizer/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="gyrator eq modules">](oomp_normalized/presentation/module_square.svg)
+
+[Audio](#audio-blocks) | [Connector](#connector-blocks)
+
+### Audio blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Input buffer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff3de6&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [input](../../navigation/functional_block/audio/input/README.md) / [sparkfun](../../navigation/functional_block/audio/input/sparkfun/README.md) / [spar_ff3de6](../../navigation/functional_block/audio/input/sparkfun/spar_ff3de6/README.md) | Q1 5LN01SP (unmatched) · C2 0.1uf (unmatched) · R11 1M (unmatched) · R3 10k (unmatched) · C1 10uf (unmatched) |
+| [B2 · Gain and bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff3de6&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [sparkfun](../../navigation/functional_block/audio/amplifier/sparkfun/README.md) / [spar_ff3de6](../../navigation/functional_block/audio/amplifier/sparkfun/spar_ff3de6/README.md) | IC1 LM358 (unmatched) · R1 10k (unmatched) · R2 10k (unmatched) · R4 100K (unmatched) · R5 100K (unmatched) · R6 47 (unmatched) · C10 100pf (unmatched) · C3 10uf (unmatched) |
+| [B3 · Gyrator filters](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff3de6&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [filter](../../navigation/functional_block/audio/filter/README.md) / [sparkfun](../../navigation/functional_block/audio/filter/sparkfun/README.md) / [spar_ff3de6](../../navigation/functional_block/audio/filter/sparkfun/spar_ff3de6/README.md) | IC2 LM358 (unmatched) · RV1 10k (unmatched) · C4 0.01uf (unmatched) · R7 2.2k (unmatched) · R8 2.2k (unmatched) · C5 0.1uf (unmatched) · C6 0.1uf (unmatched) · RV2 10k (unmatched) · C8 1uf (unmatched) · C7 1uf (unmatched) · R9 2.2k (unmatched) · R10 2.2k (unmatched) · C9 1uf (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Audio input](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff3de6&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_ff3de6](../../navigation/functional_block/connector/header/sparkfun/spar_ff3de6/README.md) | [J1 input](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+| [B5 · Audio output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff3de6&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_ff3de6_b5](../../navigation/functional_block/connector/header/sparkfun/spar_ff3de6_b5/README.md) | [J2 output](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

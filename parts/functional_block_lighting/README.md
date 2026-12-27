@@ -1,5 +1,17 @@
 
 
+<!-- square:start -->
+## Browse this branch
+
+[Browse by function](../../docs/functional_blocks/lighting/README.md) · [functional_block](../../navigation/functional_block/README.md) / [lighting](../../navigation/functional_block/lighting/README.md)
+
+[<img width="360" src="../oomp_project_github_sparkfun_femto_buck_femtobuck_current/oomp_normalized/presentation/module_square.svg" alt="8a377d modules">](../oomp_project_github_sparkfun_femto_buck_femtobuck_current/README.md#inside-the-board)
+
+[femtobuck · 8a377d](../oomp_project_github_sparkfun_femto_buck_femtobuck_current/README.md#inside-the-board) · [Open B1 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a377d&block=B1)
+<!-- square:end -->
+
+
+
 <!-- catalogue-blocks:start -->
 # Lighting
 

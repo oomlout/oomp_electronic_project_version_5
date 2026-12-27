@@ -63,6 +63,55 @@ Fabrication outputs have not been generated.
 [Original KICAD files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/APDS-9960_RGB_and_Gesture_Sensor)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_apds_9960_rgb_and_gesture_sensor_spark_fun_apds_9960_rgb_and_gesture_sensor_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [unclassified](../../navigation/board_pattern/unclassified/README.md) / [pcb_only](../../navigation/board_pattern/unclassified/pcb_only/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun APDS 9960 RGB and Gesture Sensor modules">](oomp_normalized/presentation/module_square.svg)
+
+[Analog](#analog-blocks) | [Mechanical](#mechanical-blocks) | [Connector](#connector-blocks) | [Configuration](#configuration-blocks) | [Sensor](#sensor-blocks)
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [sparkfun](../../navigation/functional_block/analog/capacitor/sparkfun/README.md) / [spar_365ef9](../../navigation/functional_block/analog/capacitor/sparkfun/spar_365ef9/README.md) | C1 100uF (unmatched) |
+| [B2 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [sparkfun](../../navigation/functional_block/analog/capacitor/sparkfun/README.md) / [spar_365ef9_b2](../../navigation/functional_block/analog/capacitor/sparkfun/spar_365ef9_b2/README.md) | [C2 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B6 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [sparkfun](../../navigation/functional_block/analog/rail_bias/sparkfun/README.md) / [spar_365ef9](../../navigation/functional_block/analog/rail_bias/sparkfun/spar_365ef9/README.md) | [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B7 · Resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [sparkfun](../../navigation/functional_block/analog/resistor/sparkfun/README.md) / [spar_365ef9](../../navigation/functional_block/analog/resistor/sparkfun/spar_365ef9/README.md) | [R2 4.7k](https://oom.lt/electronic_resistor_0603_4700_ohm) |
+| [B8 · Resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [sparkfun](../../navigation/functional_block/analog/resistor/sparkfun/README.md) / [spar_365ef9_b8](../../navigation/functional_block/analog/resistor/sparkfun/spar_365ef9_b8/README.md) | [R3 4.7k](https://oom.lt/electronic_resistor_0603_4700_ohm) |
+| [B9 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [sparkfun](../../navigation/functional_block/analog/rail_bias/sparkfun/README.md) / [spar_365ef9_b9](../../navigation/functional_block/analog/rail_bias/sparkfun/spar_365ef9_b9/README.md) | R4  (unmatched) |
+
+### Mechanical blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Fiducial](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [mechanical](../../navigation/functional_block/mechanical/README.md) / [fiducial](../../navigation/functional_block/mechanical/fiducial/README.md) / [sparkfun](../../navigation/functional_block/mechanical/fiducial/sparkfun/README.md) / [spar_365ef9](../../navigation/functional_block/mechanical/fiducial/sparkfun/spar_365ef9/README.md) | FID1  (unmatched) |
+| [B4 · Fiducial](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [mechanical](../../navigation/functional_block/mechanical/README.md) / [fiducial](../../navigation/functional_block/mechanical/fiducial/README.md) / [sparkfun](../../navigation/functional_block/mechanical/fiducial/sparkfun/README.md) / [spar_365ef9_b4](../../navigation/functional_block/mechanical/fiducial/sparkfun/spar_365ef9_b4/README.md) | FID2  (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_365ef9](../../navigation/functional_block/connector/header/sparkfun/spar_365ef9/README.md) | JP1 M06SIP (unmatched) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [sparkfun](../../navigation/functional_block/configuration/strap/sparkfun/README.md) / [spar_365ef9](../../navigation/functional_block/configuration/strap/sparkfun/spar_365ef9/README.md) | SJ1 SOLDERJUMPER_2WAYPASTE1&amp;2&amp;3 (unmatched) |
+| [B11 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [sparkfun](../../navigation/functional_block/configuration/strap/sparkfun/README.md) / [spar_365ef9_b11](../../navigation/functional_block/configuration/strap/sparkfun/spar_365ef9_b11/README.md) | SJ2 SOLDERJUMPERNC (unmatched) |
+
+### Sensor blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B12 · Optical](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [sparkfun](../../navigation/functional_block/sensor/optical/sparkfun/README.md) / [spar_365ef9_b12](../../navigation/functional_block/sensor/optical/sparkfun/spar_365ef9_b12/README.md) | [U1 APDS-9960](https://oom.lt/electronic_sensor_apds_9960_broadcom_apds_9960) · [C3 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

@@ -49,6 +49,55 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/LilyPad_Power_Supply)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f4f58b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_lily_pad_power_supply_lilypad_power_supply_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [boost](../../navigation/board_pattern/power_converter/boost/README.md) / [sparkfun](../../navigation/board_pattern/power_converter/boost/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Lilypad Power Supply modules">](oomp_normalized/presentation/module_square.svg)
+
+[Power supply](#power-supply-blocks) | [Connector](#connector-blocks) | [Indicator](#indicator-blocks) | [Battery](#battery-blocks) | [Protection](#protection-blocks) | [Test](#test-blocks)
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · NCP1402](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f4f58b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [ncp1402](../../navigation/functional_block/power_supply/switching_converter/boost/ncp1402/README.md) / [sparkfun](../../navigation/functional_block/power_supply/switching_converter/boost/ncp1402/sparkfun/README.md) / [spar_f4f58b](../../navigation/functional_block/power_supply/switching_converter/boost/ncp1402/sparkfun/spar_f4f58b/README.md) | U1 NCP1402-5V (unmatched) · L1 47uH (unmatched) · D2 MBRA140 (unmatched) · [C11 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) · C10 68uF (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B5 · Load switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f4f58b&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [load_switch](../../navigation/functional_block/power_supply/load_switch/README.md) / [sparkfun](../../navigation/functional_block/power_supply/load_switch/sparkfun/README.md) / [spar_f4f58b](../../navigation/functional_block/power_supply/load_switch/sparkfun/spar_f4f58b/README.md) | S1 AYZ0202 (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Sew tabs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f4f58b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [sparkfun](../../navigation/functional_block/connector/sew_tab/sparkfun/README.md) / [spar_f4f58b](../../navigation/functional_block/connector/sew_tab/sparkfun/spar_f4f58b/README.md) | U$1 SEWTAP10 (unmatched) · U$2 SEWTAP10 (unmatched) · U$4 SEWTAP10 (unmatched) · U$5 SEWTAP10 (unmatched) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f4f58b&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [sparkfun](../../navigation/functional_block/indicator/status/power/sparkfun/README.md) / [spar_f4f58b](../../navigation/functional_block/indicator/status/power/sparkfun/spar_f4f58b/README.md) | [LED1 Red](https://oom.lt/electronic_led_1206_red) · [R1 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+
+### Battery blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Holder](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f4f58b&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [holder](../../navigation/functional_block/battery/holder/README.md) / [sparkfun](../../navigation/functional_block/battery/holder/sparkfun/README.md) / [spar_f4f58b](../../navigation/functional_block/battery/holder/sparkfun/spar_f4f58b/README.md) | BAT1 AAA (unmatched) |
+
+### Protection blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Overcurrent](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f4f58b&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [overcurrent](../../navigation/functional_block/protection/overcurrent/README.md) / [sparkfun](../../navigation/functional_block/protection/overcurrent/sparkfun/README.md) / [spar_f4f58b](../../navigation/functional_block/protection/overcurrent/sparkfun/spar_f4f58b/README.md) | F1 PTC 5V/500mA (unmatched) |
+
+### Test blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f4f58b&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [sparkfun](../../navigation/functional_block/test/contact/sparkfun/README.md) / [spar_f4f58b](../../navigation/functional_block/test/contact/sparkfun/spar_f4f58b/README.md) | TP1 TEST-POINT3X5 (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

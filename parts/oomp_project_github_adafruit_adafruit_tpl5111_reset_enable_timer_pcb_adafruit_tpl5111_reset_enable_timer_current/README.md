@@ -48,6 +48,43 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit-TPL5111-Reset-Enable-Timer-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=594594) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_tpl5111_reset_enable_timer_pcb_adafruit_tpl5111_reset_enable_timer_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [clock](../../navigation/board_pattern/clock/README.md) / [timer](../../navigation/board_pattern/clock/timer/README.md) / [adafruit](../../navigation/board_pattern/clock/timer/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit TPL5111 Reset Enable Timer modules">](oomp_normalized/presentation/module_square.svg)
+
+[Clock](#clock-blocks) | [Configuration](#configuration-blocks) | [Indicator](#indicator-blocks) | [Connector](#connector-blocks)
+
+### Clock blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Enable timer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=594594&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [timer](../../navigation/functional_block/clock/timer/README.md) / [tpl5111](../../navigation/functional_block/clock/timer/tpl5111/README.md) / [adafruit](../../navigation/functional_block/clock/timer/tpl5111/adafruit/README.md) / [adaf_594594](../../navigation/functional_block/clock/timer/tpl5111/adafruit/adaf_594594/README.md) | U1 TPL5111DDC (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [R1 1M](https://oom.lt/electronic_resistor_0805_1000000_ohm) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Delay setting](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=594594&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [timing](../../navigation/functional_block/configuration/timing/README.md) / [adafruit](../../navigation/functional_block/configuration/timing/adafruit/README.md) / [adaf_594594](../../navigation/functional_block/configuration/timing/adafruit/adaf_594594/README.md) | VR1 200k (unmatched) · SJ2 SOLDERJUMPERCLOSED (unmatched) · SW1 MANUAL (unmatched) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=594594&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [adafruit](../../navigation/functional_block/indicator/activity/adafruit/README.md) / [adaf_594594](../../navigation/functional_block/indicator/activity/adafruit/adaf_594594/README.md) | [D1 GREEN](https://oom.lt/electronic_led_0805_green) · [R2 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) · SJ1 SOLDERJUMPERCLOSED (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Battery](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=594594&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [battery](../../navigation/functional_block/connector/battery/README.md) / [adafruit](../../navigation/functional_block/connector/battery/adafruit/README.md) / [adaf_594594](../../navigation/functional_block/connector/battery/adafruit/adaf_594594/README.md) | B1 JSTPH2 (unmatched) |
+| [B5 · Timer control](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=594594&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_594594](../../navigation/functional_block/connector/header/adafruit/adaf_594594/README.md) | [JP1 HEADER-1X576MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

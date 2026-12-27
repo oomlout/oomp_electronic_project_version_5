@@ -52,6 +52,32 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Tri-Color_Breakout)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e683d8) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_tri_color_breakout_tri_color_led_breakout_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [rgb](../../navigation/board_pattern/lighting/rgb/README.md) / [sparkfun](../../navigation/board_pattern/lighting/rgb/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Tri color LED Breakout modules">](oomp_normalized/presentation/module_square.svg)
+
+[Drive](#drive-blocks) | [Connector](#connector-blocks)
+
+### Drive blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · RED driver](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e683d8&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [low_side_transistor](../../navigation/functional_block/drive/low_side_transistor/README.md) / [sparkfun](../../navigation/functional_block/drive/low_side_transistor/sparkfun/README.md) / [spar_e683d8](../../navigation/functional_block/drive/low_side_transistor/sparkfun/spar_e683d8/README.md) | Q1 2N3904 (unmatched) · R4 330 (unmatched) · LED1 Red (unmatched) · R1 36 (unmatched) |
+| [B2 · GRN driver](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e683d8&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [low_side_transistor](../../navigation/functional_block/drive/low_side_transistor/README.md) / [sparkfun](../../navigation/functional_block/drive/low_side_transistor/sparkfun/README.md) / [spar_e683d8_b2](../../navigation/functional_block/drive/low_side_transistor/sparkfun/spar_e683d8_b2/README.md) | Q2 2N3904 (unmatched) · R5 330 (unmatched) · LED2 Green (unmatched) · R2 22 (unmatched) |
+| [B3 · BLU driver](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e683d8&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [low_side_transistor](../../navigation/functional_block/drive/low_side_transistor/README.md) / [sparkfun](../../navigation/functional_block/drive/low_side_transistor/sparkfun/README.md) / [spar_e683d8_b3](../../navigation/functional_block/drive/low_side_transistor/sparkfun/spar_e683d8_b3/README.md) | Q3 2N3904 (unmatched) · R6 330 (unmatched) · LED3 Blue (unmatched) · R3 22 (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · RGB control](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e683d8&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_e683d8](../../navigation/functional_block/connector/header/sparkfun/spar_e683d8/README.md) | [JP6 M05PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

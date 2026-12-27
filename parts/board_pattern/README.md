@@ -1,6 +1,18 @@
 <!-- board-pattern:start -->
 # Board patterns
 
+<!-- square:start -->
+[Browse by function](../../docs/functional_blocks/README.md) · [board_pattern](../../navigation/board_pattern/README.md)
+
+[<img width="360" src="../oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/oomp_normalized/presentation/module_square.svg" alt="5fe10d modules">](../oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board)
+
+[Adafruit CH552 QT Py · 5fe10d](../oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board) · [Open square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5fe10d)
+
+[Spark Funws2812b Breakout · 9cb623](../oomp_project_github_sparkfun_ws2812_breakout_spark_funws2812b_breakout_current/README.md#inside-the-board) · [Adafruit Neo Pixel Ring 12 · 178a0c](../oomp_project_github_adafruit_adafruit_neo_pixel_ring_adafruit_neo_pixel_ring_12_current/README.md#inside-the-board)
+<!-- square:end -->
+
+
+
 [board_pattern](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/board_pattern)
 
 Reusable arrangements of functional blocks for a complete board.

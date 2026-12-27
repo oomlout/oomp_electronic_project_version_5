@@ -1,5 +1,19 @@
 
 
+<!-- square:start -->
+## Browse this branch
+
+[Browse by function](../../docs/functional_blocks/indicator/README.md) · [functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [addressable_led](../../navigation/functional_block/indicator/addressable_led/README.md) / [adafruit](../../navigation/functional_block/indicator/addressable_led/adafruit/README.md) / [adaf_5fe10d](../../navigation/functional_block/indicator/addressable_led/adafruit/adaf_5fe10d/README.md)
+
+[<img width="360" src="../oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/oomp_normalized/presentation/module_square.svg" alt="5fe10d modules">](../oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board)
+
+[Adafruit CH552 QT Py · 5fe10d](../oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board) · [Open B10 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5fe10d&block=B10)
+
+[Adafruit KB2040 · 4b4266](../oomp_project_github_adafruit_adafruit_kb2040_pcb_adafruit_kb2040_current/README.md#inside-the-board) · [Adafruit QT Py CH32 V203 · 6cb89c](../oomp_project_github_adafruit_adafruit_qt_py_ch32_v203_pcb_adafruit_qt_py_ch32_v203_current/README.md#inside-the-board)
+<!-- square:end -->
+
+
+
 <!-- catalogue-blocks:start -->
 # Addressable led
 

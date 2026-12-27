@@ -68,6 +68,36 @@ The last fabrication report lists **40 DRC violations** (4 errors and 36 warning
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-Analog-Accelerometers-PCBs)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6864) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl335_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [adafruit](../../navigation/board_pattern/sensor_breakout/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit ADXL335 modules">](oomp_normalized/presentation/module_square.svg)
+
+[Connector](#connector-blocks) | [Sensor](#sensor-blocks) | [Power supply](#power-supply-blocks)
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Analog header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6864&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_43ba0d](../../navigation/functional_block/connector/header/adafruit/adaf_43ba0d/README.md) | [JP2 HEADER-1X7THICKER](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+
+### Sensor blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · ADXL33X?](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6864&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [accelerometer](../../navigation/functional_block/sensor/motion/accelerometer/README.md) / [adxl33x](../../navigation/functional_block/sensor/motion/accelerometer/adxl33x/README.md) / [adafruit](../../navigation/functional_block/sensor/motion/accelerometer/adxl33x/adafruit/README.md) / [adaf_43ba0d](../../navigation/functional_block/sensor/motion/accelerometer/adxl33x/adafruit/adaf_43ba0d/README.md) | IC1 ADXL33X (unmatched) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · LP298XS?](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6864&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [3_3_volt](../../navigation/functional_block/power_supply/linear_regulator/3_3_volt/README.md) / [lp298x](../../navigation/functional_block/power_supply/linear_regulator/3_3_volt/lp298x/README.md) / [adafruit](../../navigation/functional_block/power_supply/linear_regulator/3_3_volt/lp298x/adafruit/README.md) / [adaf_43ba0d](../../navigation/functional_block/power_supply/linear_regulator/3_3_volt/lp298x/adafruit/adaf_43ba0d/README.md) | IC2 LP298XS (unmatched) · [C5 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

@@ -70,6 +70,44 @@ The last fabrication report lists **100 DRC violations** (10 errors and 90 warni
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-LED-Backpacks)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0362f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_0_54_alphanumeric_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [adafruit](../../navigation/board_pattern/display_breakout/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit 0.54 Alphanumeric modules">](oomp_normalized/presentation/module_square.svg)
+
+[Display](#display-blocks) | [Configuration](#configuration-blocks) | [Communication](#communication-blocks) | [Connector](#connector-blocks)
+
+### Display blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · HT16K33 scan](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0362f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [led_driver](../../navigation/functional_block/display/led_driver/README.md) / [ht16k33](../../navigation/functional_block/display/led_driver/ht16k33/README.md) / [adafruit](../../navigation/functional_block/display/led_driver/ht16k33/adafruit/README.md) / [adaf_b0362f](../../navigation/functional_block/display/led_driver/ht16k33/adafruit/adaf_b0362f/README.md) | U2 HT16K33_SOP28 (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B4 · Dual starburst display](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0362f&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [segment](../../navigation/functional_block/display/segment/README.md) / [adafruit](../../navigation/functional_block/display/segment/adafruit/README.md) / [adaf_b0362f](../../navigation/functional_block/display/segment/adafruit/adaf_b0362f/README.md) | LED1 DISP_SEGMENT_STARBURST_DUAL_COMMONCATHODE (unmatched) |
+| [B5 · Dual starburst display](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0362f&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [segment](../../navigation/functional_block/display/segment/README.md) / [adafruit](../../navigation/functional_block/display/segment/adafruit/README.md) / [adaf_b0362f_b5](../../navigation/functional_block/display/segment/adafruit/adaf_b0362f_b5/README.md) | LED2 DISP_SEGMENT_STARBURST_DUAL_COMMONCATHODE (unmatched) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Scan address](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0362f&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [adafruit](../../navigation/functional_block/configuration/address/adafruit/README.md) / [adaf_b0362f](../../navigation/functional_block/configuration/address/adafruit/adaf_b0362f/README.md) | [D1 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) · [R4 47K](https://oom.lt/electronic_resistor_0805_47000_ohm) · A0 SOLDERJUMPERREFLOW_NOPASTE (unmatched) · [R3 47K](https://oom.lt/electronic_resistor_0805_47000_ohm) · A1 SOLDERJUMPERREFLOW_NOPASTE (unmatched) · [R5 47K](https://oom.lt/electronic_resistor_0805_47000_ohm) · A2 SOLDERJUMPERREFLOW_NOPASTE (unmatched) |
+
+### Communication blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Bus reference](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0362f&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [adafruit](../../navigation/functional_block/communication/i2c/pullups/adafruit/README.md) / [adaf_b0362f](../../navigation/functional_block/communication/i2c/pullups/adafruit/adaf_b0362f/README.md) | [R1 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Display and pull-up supply](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0362f&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_b0362f](../../navigation/functional_block/connector/header/adafruit/adaf_b0362f/README.md) | [JP1 HEADER-1X570MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

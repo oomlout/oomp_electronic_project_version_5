@@ -52,6 +52,38 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit-MAX4466-Electret-Mic-Amplifier-PCBs)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6cb421) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_max4466_electret_mic_amplifier_pcbs_adafruit_max4466_mic_amp_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [adafruit](../../navigation/board_pattern/audio/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit MAX4466 Mic Amp modules">](oomp_normalized/presentation/module_square.svg)
+
+[Audio](#audio-blocks) | [Connector](#connector-blocks) | [Power supply](#power-supply-blocks)
+
+### Audio blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Electret and bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6cb421&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [microphone](../../navigation/functional_block/audio/microphone/README.md) / [adafruit](../../navigation/functional_block/audio/microphone/adafruit/README.md) / [adaf_6cb421](../../navigation/functional_block/audio/microphone/adafruit/adaf_6cb421/README.md) | Q1 CMA-4544PF-W (unmatched) · [R1 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) · [R2 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) · [C1 0.1µF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C2 0.01uF](https://oom.lt/electronic_capacitor_0805_10_nano_farad) |
+| [B2 · MAX4466 gain](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6cb421&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [adafruit](../../navigation/functional_block/audio/amplifier/adafruit/README.md) / [adaf_6cb421](../../navigation/functional_block/audio/amplifier/adafruit/adaf_6cb421/README.md) | U1 MAX4466EXK+T (unmatched) · [R3 1M](https://oom.lt/electronic_resistor_0805_1000000_ohm) · [R4 1M](https://oom.lt/electronic_resistor_0805_1000000_ohm) · VR1 TC33X-2-104E (100K) (unmatched) · [R7 22K](https://oom.lt/electronic_resistor_0805_22000_ohm) · [C3 100pF](https://oom.lt/electronic_capacitor_0805_100_pico_farad) · [R5 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) · [C4 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Microphone output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6cb421&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_6cb421](../../navigation/functional_block/connector/header/adafruit/adaf_6cb421/README.md) | [JP1 HEADER-1X376MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Ferrite](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6cb421&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [ferrite](../../navigation/functional_block/power_supply/ferrite/README.md) / [adafruit](../../navigation/functional_block/power_supply/ferrite/adafruit/README.md) / [adaf_6cb421](../../navigation/functional_block/power_supply/ferrite/adafruit/adaf_6cb421/README.md) | FB1 FERRITE (unmatched) |
+| [B5 · Ferrite](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6cb421&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [ferrite](../../navigation/functional_block/power_supply/ferrite/README.md) / [adafruit](../../navigation/functional_block/power_supply/ferrite/adafruit/README.md) / [adaf_6cb421_b5](../../navigation/functional_block/power_supply/ferrite/adafruit/adaf_6cb421_b5/README.md) | FB2 FERRITE (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

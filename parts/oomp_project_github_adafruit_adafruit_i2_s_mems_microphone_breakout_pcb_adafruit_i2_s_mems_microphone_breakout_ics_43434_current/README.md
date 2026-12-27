@@ -61,6 +61,30 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit-I2S-MEMS-Microphone-Breakout-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2a57cf) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_i2_s_mems_microphone_breakout_pcb_adafruit_i2_s_mems_microphone_breakout_ics_43434_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [adafruit](../../navigation/board_pattern/audio/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit I2 S MEMS Microphone Breakout ICS 43434 modules">](oomp_normalized/presentation/module_square.svg)
+
+[Audio](#audio-blocks) | [Connector](#connector-blocks)
+
+### Audio blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · I2S microphone](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2a57cf&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [microphone](../../navigation/functional_block/audio/microphone/README.md) / [adafruit](../../navigation/functional_block/audio/microphone/adafruit/README.md) / [adaf_2a57cf](../../navigation/functional_block/audio/microphone/adafruit/adaf_2a57cf/README.md) | IC1 ICS-43434 (unmatched) · [R1 68](https://oom.lt/electronic_resistor_0603_68_ohm) · [R2 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) · [R3 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C4 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · I²S microphone](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2a57cf&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_2a57cf](../../navigation/functional_block/connector/header/adafruit/adaf_2a57cf/README.md) | [JP2 HEADER-1X6ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

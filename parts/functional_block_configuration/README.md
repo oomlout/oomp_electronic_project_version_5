@@ -1,5 +1,17 @@
 
 
+<!-- square:start -->
+## Browse this branch
+
+[Browse by function](../../docs/functional_blocks/configuration/README.md) · [functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md)
+
+[<img width="360" src="../oomp_project_github_soldered_electronics_air_quality_sensor_mq135_breakout_qwiic_hardware_design_sensor_gas_mq135_qwiic_current/oomp_normalized/presentation/module_square.svg" alt="4bd1af modules">](../oomp_project_github_soldered_electronics_air_quality_sensor_mq135_breakout_qwiic_hardware_design_sensor_gas_mq135_qwiic_current/README.md#inside-the-board)
+
+[MQ135 Breakout qwiic · 4bd1af](../oomp_project_github_soldered_electronics_air_quality_sensor_mq135_breakout_qwiic_hardware_design_sensor_gas_mq135_qwiic_current/README.md#inside-the-board) · [Open B6 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4bd1af&block=B6)
+<!-- square:end -->
+
+
+
 <!-- catalogue-blocks:start -->
 # Configuration
 

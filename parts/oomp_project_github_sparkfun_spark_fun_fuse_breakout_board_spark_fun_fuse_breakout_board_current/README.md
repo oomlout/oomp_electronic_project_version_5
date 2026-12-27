@@ -44,6 +44,33 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/SparkFun-Fuse-Breakout-Board)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=41e253) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_fuse_breakout_board_spark_fun_fuse_breakout_board_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [protection](../../navigation/board_pattern/protection/README.md) / [sparkfun](../../navigation/board_pattern/protection/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Fuse Breakout Board modules">](oomp_normalized/presentation/module_square.svg)
+
+[Connector](#connector-blocks) | [Protection](#protection-blocks)
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Power](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=41e253&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [sparkfun](../../navigation/functional_block/connector/power/sparkfun/README.md) / [spar_41e253](../../navigation/functional_block/connector/power/sparkfun/spar_41e253/README.md) | J2 POWER_JACKPTH_LOCK (unmatched) |
+| [B2 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=41e253&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [sparkfun](../../navigation/functional_block/connector/terminal/sparkfun/README.md) / [spar_41e253](../../navigation/functional_block/connector/terminal/sparkfun/spar_41e253/README.md) | J1 CONN_025MM (unmatched) |
+| [B3 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=41e253&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [sparkfun](../../navigation/functional_block/connector/terminal/sparkfun/README.md) / [spar_41e253_b3](../../navigation/functional_block/connector/terminal/sparkfun/spar_41e253_b3/README.md) | J3 CONN_025MM (unmatched) |
+
+### Protection blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Fuse](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=41e253&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [fuse](../../navigation/functional_block/protection/fuse/README.md) / [sparkfun](../../navigation/functional_block/protection/fuse/sparkfun/README.md) / [spar_41e253](../../navigation/functional_block/protection/fuse/sparkfun/spar_41e253/README.md) | F1 FUSEX20MM (unmatched) |
+| [B5 · Overcurrent](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=41e253&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [overcurrent](../../navigation/functional_block/protection/overcurrent/README.md) / [sparkfun](../../navigation/functional_block/protection/overcurrent/sparkfun/README.md) / [spar_41e253](../../navigation/functional_block/protection/overcurrent/sparkfun/spar_41e253/README.md) | F2 72V/0.25A (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

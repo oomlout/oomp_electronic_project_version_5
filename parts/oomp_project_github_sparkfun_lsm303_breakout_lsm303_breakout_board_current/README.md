@@ -51,6 +51,58 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/LSM303_Breakout)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=94bd53) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_lsm303_breakout_lsm303_breakout_board_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [sparkfun](../../navigation/board_pattern/sensor_breakout/i2c/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="LSM303 breakout board modules">](oomp_normalized/presentation/module_square.svg)
+
+[Sensor](#sensor-blocks) | [Level translation](#level-translation-blocks) | [Power supply](#power-supply-blocks) | [Analog](#analog-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+
+### Sensor blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Motion sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=94bd53&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [lsm303dlh](../../navigation/functional_block/sensor/motion/lsm303dlh/README.md) / [sparkfun](../../navigation/functional_block/sensor/motion/lsm303dlh/sparkfun/README.md) / [spar_94bd53](../../navigation/functional_block/sensor/motion/lsm303dlh/sparkfun/spar_94bd53/README.md) | U1 LSM303DLHSMD (unmatched) · [C3 0.22uF](https://oom.lt/electronic_capacitor_0402_220_nano_farad) · [C4 4.7uF](https://oom.lt/electronic_capacitor_0402_4_7_micro_farad) · [C1 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) |
+
+### Level translation blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · SCL shift](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=94bd53&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [mosfet](../../navigation/functional_block/level_translation/mosfet/README.md) / [bus_channel](../../navigation/functional_block/level_translation/mosfet/bus_channel/README.md) / [sparkfun](../../navigation/functional_block/level_translation/mosfet/bus_channel/sparkfun/README.md) / [spar_94bd53](../../navigation/functional_block/level_translation/mosfet/bus_channel/sparkfun/spar_94bd53/README.md) | Q1 MOSFET-N-CH (unmatched) · [R1 4.7k](https://oom.lt/electronic_resistor_0402_4700_ohm) · [R3 4.7k](https://oom.lt/electronic_resistor_0402_4700_ohm) |
+| [B3 · SDA shift](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=94bd53&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [mosfet](../../navigation/functional_block/level_translation/mosfet/README.md) / [bus_channel](../../navigation/functional_block/level_translation/mosfet/bus_channel/README.md) / [sparkfun](../../navigation/functional_block/level_translation/mosfet/bus_channel/sparkfun/README.md) / [spar_94bd53_b3](../../navigation/functional_block/level_translation/mosfet/bus_channel/sparkfun/spar_94bd53_b3/README.md) | Q2 MOSFET-N-CH (unmatched) · [R2 4.7k](https://oom.lt/electronic_resistor_0402_4700_ohm) · [R4 4.7k](https://oom.lt/electronic_resistor_0402_4700_ohm) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · 1.8V](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=94bd53&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [sparkfun](../../navigation/functional_block/power_supply/linear_regulator/sparkfun/README.md) / [spar_94bd53](../../navigation/functional_block/power_supply/linear_regulator/sparkfun/spar_94bd53/README.md) | U2 1.8V (unmatched) · [C5 2.2uF](https://oom.lt/electronic_capacitor_0402_2_2_micro_farad) |
+| [B5 · 3.3V](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=94bd53&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [sparkfun](../../navigation/functional_block/power_supply/linear_regulator/sparkfun/README.md) / [spar_94bd53_b5](../../navigation/functional_block/power_supply/linear_regulator/sparkfun/spar_94bd53_b5/README.md) | U3 3.3V (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C6 2.2uF](https://oom.lt/electronic_capacitor_0402_2_2_micro_farad) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=94bd53&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [sparkfun](../../navigation/functional_block/analog/capacitor/sparkfun/README.md) / [spar_94bd53](../../navigation/functional_block/analog/capacitor/sparkfun/spar_94bd53/README.md) | [C7 470pF](https://oom.lt/electronic_capacitor_0402_470_pico_farad) |
+| [B7 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=94bd53&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [sparkfun](../../navigation/functional_block/analog/capacitor/sparkfun/README.md) / [spar_94bd53_b7](../../navigation/functional_block/analog/capacitor/sparkfun/spar_94bd53_b7/README.md) | [C8 470pF](https://oom.lt/electronic_capacitor_0402_470_pico_farad) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Address](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=94bd53&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [sparkfun](../../navigation/functional_block/configuration/address/sparkfun/README.md) / [spar_94bd53](../../navigation/functional_block/configuration/address/sparkfun/spar_94bd53/README.md) | SJ1 SOLDERJUMPER_2WAYPASTE2&amp;3 (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · Motion bus](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=94bd53&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_94bd53](../../navigation/functional_block/connector/header/sparkfun/spar_94bd53/README.md) | [JP2 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B10 · Power and alerts](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=94bd53&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_94bd53_b10](../../navigation/functional_block/connector/header/sparkfun/spar_94bd53_b10/README.md) | [JP5 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

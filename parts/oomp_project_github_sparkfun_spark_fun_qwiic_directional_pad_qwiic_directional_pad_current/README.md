@@ -64,6 +64,68 @@ Fabrication outputs have not been generated.
 [Original KICAD files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/SparkFun_Qwiic_Directional_Pad)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d95f66) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_qwiic_directional_pad_qwiic_directional_pad_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [i2c](../../navigation/board_pattern/input/i2c/README.md) / [sparkfun](../../navigation/board_pattern/input/i2c/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Qwiic Directional Pad modules">](oomp_normalized/presentation/module_square.svg)
+
+[Input](#input-blocks) | [Indicator](#indicator-blocks) | [Connector](#connector-blocks) | [Communication](#communication-blocks) | [Configuration](#configuration-blocks) | [Analog](#analog-blocks) | [Power supply](#power-supply-blocks)
+
+### Input blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Five-way input](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d95f66&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [joystick](../../navigation/functional_block/input/joystick/README.md) / [sparkfun](../../navigation/functional_block/input/joystick/sparkfun/README.md) / [spar_d95f66](../../navigation/functional_block/input/joystick/sparkfun/spar_d95f66/README.md) | [SW2 Nav Switch](https://oom.lt/electronic_switch_navigation_surface_mount_9_9_mm) · [R8 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R9 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R10 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R11 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R12 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · RGB output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d95f66&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [rgb](../../navigation/functional_block/indicator/rgb/README.md) / [sparkfun](../../navigation/functional_block/indicator/rgb/sparkfun/README.md) / [spar_d95f66](../../navigation/functional_block/indicator/rgb/sparkfun/spar_d95f66/README.md) | [D2 LED_RGB](https://oom.lt/electronic_led_1205_rgb) · [R6 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R14 2.2k](https://oom.lt/electronic_resistor_0603_2200_ohm) · [R15 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) · JP5 5 (unmatched) · JP7 6 (unmatched) · JP8 7 (unmatched) |
+| [B5 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d95f66&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [sparkfun](../../navigation/functional_block/indicator/status/power/sparkfun/README.md) / [spar_d95f66](../../navigation/functional_block/indicator/status/power/sparkfun/spar_d95f66/README.md) | [D1 Red](https://oom.lt/electronic_led_0603_red) · [R5 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) · JP4 PWR (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · I2C access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d95f66&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [qwiic](../../navigation/functional_block/connector/i2c/qwiic/README.md) / [sparkfun](../../navigation/functional_block/connector/i2c/qwiic/sparkfun/README.md) / [spar_9631b4](../../navigation/functional_block/connector/i2c/qwiic/sparkfun/spar_9631b4/README.md) | [J1 Qwiic_RA](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_black_jst_sm04b_srss_tb) · [J3 Qwiic_RA](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_black_jst_sm04b_srss_tb) · [J5 I2C](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B14 · RGB and interrupt](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d95f66&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_d95f66](../../navigation/functional_block/connector/header/sparkfun/spar_d95f66/README.md) | [J2 Conn_01x04](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+
+### Communication blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d95f66&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [sparkfun](../../navigation/functional_block/communication/i2c/pullups/sparkfun/README.md) / [spar_d95f66](../../navigation/functional_block/communication/i2c/pullups/sparkfun/spar_d95f66/README.md) | [R13 2.2k](https://oom.lt/electronic_resistor_0603_2200_ohm) · [R7 2.2k](https://oom.lt/electronic_resistor_0603_2200_ohm) · JP6 I²C (unmatched) |
+| [B10 · Pca9554](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d95f66&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [io_expander](../../navigation/functional_block/communication/io_expander/README.md) / [pca9554](../../navigation/functional_block/communication/io_expander/pca9554/README.md) / [sparkfun](../../navigation/functional_block/communication/io_expander/pca9554/sparkfun/README.md) / [spar_d95f66](../../navigation/functional_block/communication/io_expander/pca9554/sparkfun/spar_d95f66/README.md) | [U4 PCA9554PW](https://oom.lt/electronic_ic_logic_io_expander_tssop_16_texas_instruments_pca9554pw) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Address bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d95f66&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address_bias](../../navigation/functional_block/configuration/address_bias/README.md) / [sparkfun](../../navigation/functional_block/configuration/address_bias/sparkfun/README.md) / [spar_d95f66](../../navigation/functional_block/configuration/address_bias/sparkfun/spar_d95f66/README.md) | [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B7 · Address bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d95f66&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address_bias](../../navigation/functional_block/configuration/address_bias/README.md) / [sparkfun](../../navigation/functional_block/configuration/address_bias/sparkfun/README.md) / [spar_d95f66_b7](../../navigation/functional_block/configuration/address_bias/sparkfun/spar_d95f66_b7/README.md) | [R2 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B8 · Address bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d95f66&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address_bias](../../navigation/functional_block/configuration/address_bias/README.md) / [sparkfun](../../navigation/functional_block/configuration/address_bias/sparkfun/README.md) / [spar_d95f66_b8](../../navigation/functional_block/configuration/address_bias/sparkfun/spar_d95f66_b8/README.md) | [R3 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B11 · Address](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d95f66&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [sparkfun](../../navigation/functional_block/configuration/address/sparkfun/README.md) / [spar_d95f66](../../navigation/functional_block/configuration/address/sparkfun/spar_d95f66/README.md) | JP1 A0 (unmatched) |
+| [B12 · Address](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d95f66&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [sparkfun](../../navigation/functional_block/configuration/address/sparkfun/README.md) / [spar_d95f66_b12](../../navigation/functional_block/configuration/address/sparkfun/spar_d95f66_b12/README.md) | JP2 A1 (unmatched) |
+| [B13 · Address](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d95f66&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [sparkfun](../../navigation/functional_block/configuration/address/sparkfun/README.md) / [spar_d95f66_b13](../../navigation/functional_block/configuration/address/sparkfun/spar_d95f66_b13/README.md) | JP3 A2 (unmatched) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d95f66&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [sparkfun](../../navigation/functional_block/analog/rail_bias/sparkfun/README.md) / [spar_d95f66](../../navigation/functional_block/analog/rail_bias/sparkfun/spar_d95f66/README.md) | [R4 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B15 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d95f66&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [sparkfun](../../navigation/functional_block/power_supply/bypass/sparkfun/README.md) / [spar_4dc7a7](../../navigation/functional_block/power_supply/bypass/sparkfun/spar_4dc7a7/README.md) | [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

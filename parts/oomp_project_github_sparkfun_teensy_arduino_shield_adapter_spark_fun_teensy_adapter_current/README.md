@@ -48,6 +48,52 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Teensy_Arduino_Shield_Adapter)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c7ef3d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_teensy_arduino_shield_adapter_spark_fun_teensy_adapter_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [teensy](../../navigation/board_pattern/passive_adapter/teensy/README.md) / [sparkfun](../../navigation/board_pattern/passive_adapter/teensy/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Teensy Adapter modules">](oomp_normalized/presentation/module_square.svg)
+
+[Power supply](#power-supply-blocks) | [Battery](#battery-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · 5V regulator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c7ef3d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [sparkfun](../../navigation/functional_block/power_supply/linear_regulator/sparkfun/README.md) / [spar_c7ef3d](../../navigation/functional_block/power_supply/linear_regulator/sparkfun/spar_c7ef3d/README.md) | U1 5V (unmatched) · C1 10uF (unmatched) |
+
+### Battery blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Coin cell](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c7ef3d&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [sparkfun](../../navigation/functional_block/battery/coin_cell/sparkfun/README.md) / [spar_c7ef3d](../../navigation/functional_block/battery/coin_cell/sparkfun/spar_c7ef3d/README.md) | BAT1 CoinCell (unmatched) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Signal link](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c7ef3d&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [signal_link](../../navigation/functional_block/configuration/signal_link/README.md) / [sparkfun](../../navigation/functional_block/configuration/signal_link/sparkfun/README.md) / [spar_c7ef3d](../../navigation/functional_block/configuration/signal_link/sparkfun/spar_c7ef3d/README.md) | SJ1 JUMPER-PAD-3-2OF3_NC_BY_TRACE_SMALL (unmatched) |
+| [B4 · Signal link](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c7ef3d&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [signal_link](../../navigation/functional_block/configuration/signal_link/README.md) / [sparkfun](../../navigation/functional_block/configuration/signal_link/sparkfun/README.md) / [spar_c7ef3d_b4](../../navigation/functional_block/configuration/signal_link/sparkfun/spar_c7ef3d_b4/README.md) | SJ2 JUMPER-PAD-3-2OF3_NC_BY_TRACE_SMALL (unmatched) |
+| [B5 · Supply select](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c7ef3d&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [supply_select](../../navigation/functional_block/configuration/supply_select/README.md) / [sparkfun](../../navigation/functional_block/configuration/supply_select/sparkfun/README.md) / [spar_c7ef3d](../../navigation/functional_block/configuration/supply_select/sparkfun/spar_c7ef3d/README.md) | JP4 JUMPER-SMT_2_NO_SILK (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Teensy I/O](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c7ef3d&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_c7ef3d](../../navigation/functional_block/connector/header/sparkfun/spar_c7ef3d/README.md) | [JP1 M02PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+| [B7 · Teensy I/O](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c7ef3d&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_c7ef3d_b7](../../navigation/functional_block/connector/header/sparkfun/spar_c7ef3d_b7/README.md) | [JP6 M02PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+| [B8 · Teensy I/O](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c7ef3d&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_c7ef3d_b8](../../navigation/functional_block/connector/header/sparkfun/spar_c7ef3d_b8/README.md) | [JP7 M02PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+| [B9 · Teensy I/O](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c7ef3d&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_c7ef3d_b9](../../navigation/functional_block/connector/header/sparkfun/spar_c7ef3d_b9/README.md) | [JP8 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B10 · Arduino](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c7ef3d&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [arduino](../../navigation/functional_block/connector/header/arduino/README.md) / [sparkfun](../../navigation/functional_block/connector/header/arduino/sparkfun/README.md) / [spar_c7ef3d](../../navigation/functional_block/connector/header/arduino/sparkfun/spar_c7ef3d/README.md) | JP10 ARDUINO_R3_SHIELDUNO_R3_SHIELD_HOLES (unmatched) |
+| [B11 · Isp](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c7ef3d&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [isp](../../navigation/functional_block/connector/header/isp/README.md) / [sparkfun](../../navigation/functional_block/connector/header/isp/sparkfun/README.md) / [spar_c7ef3d](../../navigation/functional_block/connector/header/isp/sparkfun/spar_c7ef3d/README.md) | JP9 AVR_SPI_PRG_6PTH (unmatched) |
+| [B12 · Teensy](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c7ef3d&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [teensy](../../navigation/functional_block/connector/header/teensy/README.md) / [sparkfun](../../navigation/functional_block/connector/header/teensy/sparkfun/README.md) / [spar_c7ef3d](../../navigation/functional_block/connector/header/teensy/sparkfun/spar_c7ef3d/README.md) | JP11 TEENSY-3.1SILK (unmatched) |
+| [B13 · Jst](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c7ef3d&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [sparkfun](../../navigation/functional_block/connector/jst/sparkfun/README.md) / [spar_c7ef3d](../../navigation/functional_block/connector/jst/sparkfun/spar_c7ef3d/README.md) | JP3 JST2 (unmatched) |
+| [B14 · Power](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c7ef3d&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [sparkfun](../../navigation/functional_block/connector/power/sparkfun/README.md) / [spar_c7ef3d](../../navigation/functional_block/connector/power/sparkfun/spar_c7ef3d/README.md) | JP2 POWER_JACKPTH_LOCK (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

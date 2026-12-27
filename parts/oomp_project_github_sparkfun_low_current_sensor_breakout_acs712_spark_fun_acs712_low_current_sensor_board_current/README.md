@@ -49,6 +49,40 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Low_Current_Sensor_Breakout-ACS712)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=995e57) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_low_current_sensor_breakout_acs712_spark_fun_acs712_low_current_sensor_board_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [sparkfun](../../navigation/board_pattern/sensor_breakout/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun ACS712 Low Current Sensor Board modules">](oomp_normalized/presentation/module_square.svg)
+
+[Sensor](#sensor-blocks) | [Analog](#analog-blocks) | [Connector](#connector-blocks)
+
+### Sensor blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Current sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=995e57&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [current](../../navigation/functional_block/sensor/current/README.md) / [acs712](../../navigation/functional_block/sensor/current/acs712/README.md) / [sparkfun](../../navigation/functional_block/sensor/current/acs712/sparkfun/README.md) / [spar_995e57](../../navigation/functional_block/sensor/current/acs712/sparkfun/spar_995e57/README.md) | [U1 ACS712](https://oom.lt/electronic_ic_sensor_hall_effect_current_sensor_soic_8_allegro_acs712) · [C5 1nF](https://oom.lt/electronic_capacitor_0402_1_nano_farad) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Gain and offset](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=995e57&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [opa344](../../navigation/functional_block/analog/amplifier/opa344/README.md) / [sparkfun](../../navigation/functional_block/analog/amplifier/opa344/sparkfun/README.md) / [spar_995e57](../../navigation/functional_block/analog/amplifier/opa344/sparkfun/spar_995e57/README.md) | [U2 OPA344](https://oom.lt/electronic_ic_amplifier_operational_amplifier_sot_23_5_texas_instruments_opa344) · [R2 1K](https://oom.lt/electronic_resistor_0402_1000_ohm) · R3 TRIMPOTSMD (unmatched) · [R1 47K](https://oom.lt/electronic_resistor_0402_47000_ohm) · [C1 100pF](https://oom.lt/electronic_capacitor_0402_100_pico_farad) · R4 TRIMPOTSMD (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Current path IP+](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=995e57&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_995e57](../../navigation/functional_block/connector/header/sparkfun/spar_995e57/README.md) | [JP4 M01PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+| [B4 · Current path IP−](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=995e57&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_995e57_b4](../../navigation/functional_block/connector/header/sparkfun/spar_995e57_b4/README.md) | [JP5 M01PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+| [B5 · Current path IP+](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=995e57&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_995e57_b5](../../navigation/functional_block/connector/header/sparkfun/spar_995e57_b5/README.md) | [JP1 M01PTH_2MM](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) (candidate) |
+| [B6 · Current path IP−](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=995e57&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_995e57_b6](../../navigation/functional_block/connector/header/sparkfun/spar_995e57_b6/README.md) | [JP2 M01PTH_2MM](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) (candidate) |
+| [B7 · Amplified current output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=995e57&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_995e57_b7](../../navigation/functional_block/connector/header/sparkfun/spar_995e57_b7/README.md) | [JP3 M03PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

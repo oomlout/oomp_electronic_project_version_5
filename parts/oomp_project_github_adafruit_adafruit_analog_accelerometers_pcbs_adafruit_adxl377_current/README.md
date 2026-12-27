@@ -68,6 +68,36 @@ The last fabrication report lists **39 DRC violations** (5 errors and 34 warning
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-Analog-Accelerometers-PCBs)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=345eb1) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl377_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [adafruit](../../navigation/board_pattern/sensor_breakout/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit ADXL377 modules">](oomp_normalized/presentation/module_square.svg)
+
+[Sensor](#sensor-blocks) | [Power supply](#power-supply-blocks) | [Connector](#connector-blocks)
+
+### Sensor blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Axis filters](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=345eb1&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [adxl377](../../navigation/functional_block/sensor/motion/adxl377/README.md) / [adafruit](../../navigation/functional_block/sensor/motion/adxl377/adafruit/README.md) / [adaf_345eb1](../../navigation/functional_block/sensor/motion/adxl377/adafruit/adaf_345eb1/README.md) | U1 ADXL377 (unmatched) · [C3 0.01uF](https://oom.lt/electronic_capacitor_0805_10_nano_farad) · [C2 0.01uF](https://oom.lt/electronic_capacitor_0805_10_nano_farad) · [C1 0.01uF](https://oom.lt/electronic_capacitor_0805_10_nano_farad) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · RT9193](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=345eb1&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [rt9193](../../navigation/functional_block/power_supply/linear_regulator/rt9193/README.md) / [adafruit](../../navigation/functional_block/power_supply/linear_regulator/rt9193/adafruit/README.md) / [adaf_345eb1](../../navigation/functional_block/power_supply/linear_regulator/rt9193/adafruit/adaf_345eb1/README.md) | U2 RT9193 (unmatched) · [C4 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C5 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Acceleration and self-test](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=345eb1&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_345eb1](../../navigation/functional_block/connector/header/adafruit/adaf_345eb1/README.md) | [JP2 HEADER-1X770MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

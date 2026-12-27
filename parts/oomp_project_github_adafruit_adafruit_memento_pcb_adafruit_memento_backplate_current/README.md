@@ -58,6 +58,18 @@ The last fabrication report lists **4 DRC violations** (4 errors and 0 warnings)
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-MEMENTO-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=986f04) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_memento_pcb_adafruit_memento_backplate_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [non_electrical](../../navigation/board_pattern/non_electrical/README.md) / [mechanical](../../navigation/board_pattern/non_electrical/mechanical/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit MEMENTO Backplate modules">](oomp_normalized/presentation/module_square.svg)
+
+Non-electrical board.
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

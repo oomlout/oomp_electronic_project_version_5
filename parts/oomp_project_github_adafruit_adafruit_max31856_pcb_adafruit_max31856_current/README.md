@@ -49,6 +49,49 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit-MAX31856-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=90b439) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_max31856_pcb_adafruit_max31856_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [spi](../../navigation/board_pattern/sensor_breakout/spi/README.md) / [adafruit](../../navigation/board_pattern/sensor_breakout/spi/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit MAX31856 modules">](oomp_normalized/presentation/module_square.svg)
+
+[Sensor](#sensor-blocks) | [Analog](#analog-blocks) | [Level translation](#level-translation-blocks) | [Power supply](#power-supply-blocks) | [Connector](#connector-blocks)
+
+### Sensor blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Thermocouple converter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=90b439&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [thermocouple](../../navigation/functional_block/sensor/thermocouple/README.md) / [max31856](../../navigation/functional_block/sensor/thermocouple/max31856/README.md) / [adafruit](../../navigation/functional_block/sensor/thermocouple/max31856/adafruit/README.md) / [adaf_90b439](../../navigation/functional_block/sensor/thermocouple/max31856/adafruit/adaf_90b439/README.md) | [U2 MAX31856](https://oom.lt/electronic_ic_converter_thermocouple_to_digital_converter_tssop_14_maxim_max31856) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Thermocouple filter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=90b439&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rc_filter](../../navigation/functional_block/analog/rc_filter/README.md) / [differential](../../navigation/functional_block/analog/rc_filter/differential/README.md) / [adafruit](../../navigation/functional_block/analog/rc_filter/differential/adafruit/README.md) / [adaf_90b439](../../navigation/functional_block/analog/rc_filter/differential/adafruit/adaf_90b439/README.md) | [R1 100](https://oom.lt/electronic_resistor_0805_100_ohm) · [R2 100](https://oom.lt/electronic_resistor_0805_100_ohm) · [C1 0.01uF](https://oom.lt/electronic_capacitor_0805_10_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C3 0.01uF](https://oom.lt/electronic_capacitor_0805_10_nano_farad) |
+
+### Level translation blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · SPI input networks](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=90b439&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [diode](../../navigation/functional_block/level_translation/diode/README.md) / [adafruit](../../navigation/functional_block/level_translation/diode/adafruit/README.md) / [adaf_90b439](../../navigation/functional_block/level_translation/diode/adafruit/adaf_90b439/README.md) | [D1 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) · [R5 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [D2 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) · [R4 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [D3 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) · [R3 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · mic5225-3.3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=90b439&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic522533](../../navigation/functional_block/power_supply/linear_regulator/mic522533/README.md) / [adafruit](../../navigation/functional_block/power_supply/linear_regulator/mic522533/adafruit/README.md) / [adaf_90b439](../../navigation/functional_block/power_supply/linear_regulator/mic522533/adafruit/adaf_90b439/README.md) | U1 mic5225-3.3 (unmatched) · [C6 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C7 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Thermocouple SPI and status](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=90b439&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_90b439](../../navigation/functional_block/connector/header/adafruit/adaf_90b439/README.md) | [JP1 HEADER-1X970MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_9_pin) |
+| [B6 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=90b439&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [adafruit](../../navigation/functional_block/connector/terminal/adafruit/README.md) / [adaf_90b439](../../navigation/functional_block/connector/terminal/adafruit/adaf_90b439/README.md) | X1 3.5mm term (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

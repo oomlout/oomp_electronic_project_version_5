@@ -78,6 +78,58 @@ The last fabrication report lists **243 DRC violations** (71 errors and 172 warn
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-Mini-I2C-Gamepad-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=26d0b0) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_mini_i2_c_gamepad_pcb_gamepad_seesaw_qt_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [gamepad](../../navigation/board_pattern/input/gamepad/README.md) / [i2c](../../navigation/board_pattern/input/gamepad/i2c/README.md) / [adafruit](../../navigation/board_pattern/input/gamepad/i2c/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Gamepad Seesaw QT modules">](oomp_normalized/presentation/module_square.svg)
+
+[Connector](#connector-blocks) | [Configuration](#configuration-blocks) | [Controller](#controller-blocks) | [Indicator](#indicator-blocks) | [Input](#input-blocks)
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · I2C access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=26d0b0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [stemma_qt](../../navigation/functional_block/connector/i2c/stemma_qt/README.md) / [adafruit](../../navigation/functional_block/connector/i2c/stemma_qt/adafruit/README.md) / [adaf_26d0b0](../../navigation/functional_block/connector/i2c/stemma_qt/adafruit/adaf_26d0b0/README.md) | [CONN3 STEMMA_I2C_QT](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) · [JP2 HEADER-1X6ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Resistor array](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=26d0b0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [adafruit](../../navigation/functional_block/configuration/resistor_network/adafruit/README.md) / [adaf_26d0b0](../../navigation/functional_block/configuration/resistor_network/adafruit/adaf_26d0b0/README.md) | [R1 10K Pack](https://oom.lt/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin) |
+| [B3 · Resistor array](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=26d0b0&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [adafruit](../../navigation/functional_block/configuration/resistor_network/adafruit/README.md) / [adaf_26d0b0_b3](../../navigation/functional_block/configuration/resistor_network/adafruit/adaf_26d0b0_b3/README.md) | [R6 10K Pack](https://oom.lt/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin) |
+| [B5 · Address](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=26d0b0&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [adafruit](../../navigation/functional_block/configuration/address/adafruit/README.md) / [adaf_26d0b0](../../navigation/functional_block/configuration/address/adafruit/adaf_26d0b0/README.md) | SJ8 SOLDERJUMPERCLOSED (unmatched) |
+| [B6 · Address](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=26d0b0&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [adafruit](../../navigation/functional_block/configuration/address/adafruit/README.md) / [adaf_26d0b0_b6](../../navigation/functional_block/configuration/address/adafruit/adaf_26d0b0_b6/README.md) | SJ9 SOLDERJUMPERCLOSED (unmatched) |
+
+### Controller blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · ATTINY8X6_QFN](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=26d0b0&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny8](../../navigation/functional_block/controller/microcontroller/attiny8/README.md) / [adafruit](../../navigation/functional_block/controller/microcontroller/attiny8/adafruit/README.md) / [adaf_26d0b0](../../navigation/functional_block/controller/microcontroller/attiny8/adafruit/adaf_26d0b0/README.md) | X1 ATTINY8X6_QFN (unmatched) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Status](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=26d0b0&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [adafruit](../../navigation/functional_block/indicator/status/adafruit/README.md) / [adaf_26d0b0](../../navigation/functional_block/indicator/status/adafruit/adaf_26d0b0/README.md) | [D3 GREEN](https://oom.lt/electronic_led_0603_green) |
+| [B8 · Status](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=26d0b0&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [adafruit](../../navigation/functional_block/indicator/status/adafruit/README.md) / [adaf_26d0b0_b8](../../navigation/functional_block/indicator/status/adafruit/adaf_26d0b0_b8/README.md) | [D4 Red](https://oom.lt/electronic_led_0603_red) |
+
+### Input blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · Joystick](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=26d0b0&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [joystick](../../navigation/functional_block/input/joystick/README.md) / [adafruit](../../navigation/functional_block/input/joystick/adafruit/README.md) / [adaf_26d0b0](../../navigation/functional_block/input/joystick/adafruit/adaf_26d0b0/README.md) | JOY2 JOYSTICK_ANALOG_XY (unmatched) |
+| [B10 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=26d0b0&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [adafruit](../../navigation/functional_block/input/switch/adafruit/README.md) / [adaf_26d0b0](../../navigation/functional_block/input/switch/adafruit/adaf_26d0b0/README.md) | SW6 KMR2 (unmatched) |
+| [B11 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=26d0b0&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [adafruit](../../navigation/functional_block/input/switch/adafruit/README.md) / [adaf_26d0b0_b11](../../navigation/functional_block/input/switch/adafruit/adaf_26d0b0_b11/README.md) | SW7 KMR2 (unmatched) |
+| [B12 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=26d0b0&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [adafruit](../../navigation/functional_block/input/switch/adafruit/README.md) / [adaf_26d0b0_b12](../../navigation/functional_block/input/switch/adafruit/adaf_26d0b0_b12/README.md) | SW1 SJ_BUTTON (unmatched) |
+| [B13 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=26d0b0&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [adafruit](../../navigation/functional_block/input/switch/adafruit/README.md) / [adaf_26d0b0_b13](../../navigation/functional_block/input/switch/adafruit/adaf_26d0b0_b13/README.md) | SW2 SJ_BUTTON (unmatched) |
+| [B14 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=26d0b0&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [adafruit](../../navigation/functional_block/input/switch/adafruit/README.md) / [adaf_26d0b0_b14](../../navigation/functional_block/input/switch/adafruit/adaf_26d0b0_b14/README.md) | SW3 SJ_BUTTON (unmatched) |
+| [B15 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=26d0b0&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [adafruit](../../navigation/functional_block/input/switch/adafruit/README.md) / [adaf_26d0b0_b15](../../navigation/functional_block/input/switch/adafruit/adaf_26d0b0_b15/README.md) | SW4 SJ_BUTTON (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

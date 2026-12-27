@@ -45,6 +45,13 @@ def package(destination):
             if source.is_file():
                 files[board.relative_to(ROOT)/route] = source
     catalogue=ROOT/'report/functional_blocks/harvest/catalogue/web'
+    squares=ROOT/'boards/functional_blocks/squares'
+    if (squares/'index.html').is_file():
+        public=Path('functional_blocks/squares')
+        for name in ('index.html','viewer.js','style.css'):
+            files[public/name]=squares/name
+        files[public/'index.js']=ROOT/'report/functional_blocks/squares/index.js'
+        files[public/'examples.html']=ROOT/'report/functional_blocks/proposals/patterns/explorer.html'
     for script in catalogue.rglob('*.js'):
         files[Path('functional_blocks/catalogue')/script.relative_to(catalogue)]=script
     for loader in (catalogue/'loaders').glob('*.html'):

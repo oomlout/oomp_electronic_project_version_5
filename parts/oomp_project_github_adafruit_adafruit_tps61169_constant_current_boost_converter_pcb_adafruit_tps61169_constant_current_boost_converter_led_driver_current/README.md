@@ -54,6 +54,38 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit-TPS61169-Constant-Current-Boost-Converter-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=72edaa) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_tps61169_constant_current_boost_converter_pcb_adafruit_tps61169_constant_current_boost_converter_led_driver_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [adafruit](../../navigation/board_pattern/lighting/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit TPS61169 Constant Current Boost Converter LED Driver modules">](oomp_normalized/presentation/module_square.svg)
+
+[Power supply](#power-supply-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · LED boost](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=72edaa&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [tps61169](../../navigation/functional_block/power_supply/switching_converter/tps61169/README.md) / [adafruit](../../navigation/functional_block/power_supply/switching_converter/tps61169/adafruit/README.md) / [adaf_72edaa](../../navigation/functional_block/power_supply/switching_converter/tps61169/adafruit/adaf_72edaa/README.md) | U3 TPS61169 (unmatched) · L1 6.8~10uH/2A (unmatched) · [D2 PMEG4010ER](https://oom.lt/electronic_diode_schottky_sod_123) (candidate) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C2 1uF/50V](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C8 1uF/50V](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C7 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Sense selection](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=72edaa&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [current_select](../../navigation/functional_block/configuration/current_select/README.md) / [adafruit](../../navigation/functional_block/configuration/current_select/adafruit/README.md) / [adaf_72edaa](../../navigation/functional_block/configuration/current_select/adafruit/adaf_72edaa/README.md) | SW2 4DIP 1.27mm (unmatched) · [R4 1 ohm](https://oom.lt/electronic_resistor_0603_1_ohm) · [R5 2.1 ohm](https://oom.lt/electronic_resistor_0603_2_1_ohm) (candidate) · [R2 4.2 ohm](https://oom.lt/electronic_resistor_0603_4_2_ohm) (candidate) · [R3 8.2 ohm](https://oom.lt/electronic_resistor_0603_8_2_ohm) · [R7 8.2 ohm](https://oom.lt/electronic_resistor_0603_8_2_ohm) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · LED boost and PWM](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=72edaa&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_72edaa](../../navigation/functional_block/connector/header/adafruit/adaf_72edaa/README.md) | [JP1 HEADER-1X576MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+| [B4 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=72edaa&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [adafruit](../../navigation/functional_block/connector/terminal/adafruit/README.md) / [adaf_72edaa](../../navigation/functional_block/connector/terminal/adafruit/adaf_72edaa/README.md) | X1 3.5MM 2P (unmatched) |
+| [B5 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=72edaa&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [adafruit](../../navigation/functional_block/connector/terminal/adafruit/README.md) / [adaf_72edaa_b5](../../navigation/functional_block/connector/terminal/adafruit/adaf_72edaa_b5/README.md) | X2 3.5MM 2P (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

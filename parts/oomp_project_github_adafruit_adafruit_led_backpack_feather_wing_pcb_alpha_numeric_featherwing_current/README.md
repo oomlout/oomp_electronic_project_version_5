@@ -47,6 +47,55 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit-LED-Backpack-FeatherWing-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a1585) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_led_backpack_feather_wing_pcb_alpha_numeric_featherwing_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_shield](../../navigation/board_pattern/display_shield/README.md) / [i2c](../../navigation/board_pattern/display_shield/i2c/README.md) / [adafruit](../../navigation/board_pattern/display_shield/i2c/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Alpha Numeric Featherwing modules">](oomp_normalized/presentation/module_square.svg)
+
+[Configuration](#configuration-blocks) | [Communication](#communication-blocks) | [Display](#display-blocks) | [Connector](#connector-blocks) | [Power supply](#power-supply-blocks)
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Address options](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a1585&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [adafruit](../../navigation/functional_block/configuration/address/adafruit/README.md) / [adaf_b0362f](../../navigation/functional_block/configuration/address/adafruit/adaf_b0362f/README.md) | [D1 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) · [R4 47K](https://oom.lt/electronic_resistor_0805_47000_ohm) · A0 SOLDERJUMPERREFLOW_NOPASTE (unmatched) · [R3 47K](https://oom.lt/electronic_resistor_0805_47000_ohm) · A1 SOLDERJUMPERREFLOW_NOPASTE (unmatched) · [R5 47K](https://oom.lt/electronic_resistor_0805_47000_ohm) · A2 SOLDERJUMPERREFLOW_NOPASTE (unmatched) |
+
+### Communication blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a1585&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [adafruit](../../navigation/functional_block/communication/i2c/pullups/adafruit/README.md) / [adaf_3c691f](../../navigation/functional_block/communication/i2c/pullups/adafruit/adaf_3c691f/README.md) | [R1 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+
+### Display blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · HT16K33_SOP28_SKINNY](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a1585&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [led_driver](../../navigation/functional_block/display/led_driver/README.md) / [ht16k33](../../navigation/functional_block/display/led_driver/ht16k33/README.md) / [adafruit](../../navigation/functional_block/display/led_driver/ht16k33/adafruit/README.md) / [adaf_7a1585](../../navigation/functional_block/display/led_driver/ht16k33/adafruit/adaf_7a1585/README.md) | U2 HT16K33_SOP28_SKINNY (unmatched) |
+| [B4 · Dual starburst display](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a1585&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [segment](../../navigation/functional_block/display/segment/README.md) / [adafruit](../../navigation/functional_block/display/segment/adafruit/README.md) / [adaf_7a1585](../../navigation/functional_block/display/segment/adafruit/adaf_7a1585/README.md) | LED1 DISP_SEGMENT_STARBURST_DUAL_COMMONCATHODE (unmatched) |
+| [B5 · Dual starburst display](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a1585&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [segment](../../navigation/functional_block/display/segment/README.md) / [adafruit](../../navigation/functional_block/display/segment/adafruit/README.md) / [adaf_7a1585_b5](../../navigation/functional_block/display/segment/adafruit/adaf_7a1585_b5/README.md) | LED2 DISP_SEGMENT_STARBURST_DUAL_COMMONCATHODE (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Unassigned lands](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a1585&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_7a1585](../../navigation/functional_block/connector/header/adafruit/adaf_7a1585/README.md) | [JP3 HEADER-1X3ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B7 · Power rails](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a1585&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_7a1585_b7](../../navigation/functional_block/connector/header/adafruit/adaf_7a1585_b7/README.md) | [JP1 HEADER-1X770MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+| [B8 · Display I²C](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a1585&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_7a1585_b8](../../navigation/functional_block/connector/header/adafruit/adaf_7a1585_b8/README.md) | [JP4 HEADER-1X770MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+| [B9 · Unassigned lands](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a1585&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_7a1585_b9](../../navigation/functional_block/connector/header/adafruit/adaf_7a1585_b9/README.md) | [JP5 HEADER-1X770MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a1585&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [adafruit](../../navigation/functional_block/power_supply/bypass/adafruit/README.md) / [adaf_2bc9cd_b8](../../navigation/functional_block/power_supply/bypass/adafruit/adaf_2bc9cd_b8/README.md) | [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B11 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a1585&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [adafruit](../../navigation/functional_block/power_supply/bypass/adafruit/README.md) / [adaf_2bc9cd_b8](../../navigation/functional_block/power_supply/bypass/adafruit/adaf_2bc9cd_b8/README.md) | [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B12 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a1585&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [adafruit](../../navigation/functional_block/power_supply/bypass/adafruit/README.md) / [adaf_2bc9cd_b8](../../navigation/functional_block/power_supply/bypass/adafruit/adaf_2bc9cd_b8/README.md) | [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

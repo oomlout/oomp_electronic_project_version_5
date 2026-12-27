@@ -1,6 +1,18 @@
 <!-- functional-block:start -->
 # Connector usb
 
+<!-- square:start -->
+[Browse by function](../../docs/functional_blocks/connector/README.md) · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md)
+
+[<img width="360" src="../oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/oomp_normalized/presentation/module_square.svg" alt="5fe10d modules">](../oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board)
+
+[Adafruit CH552 QT Py · 5fe10d](../oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board) · [Open B1 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5fe10d&block=B1)
+
+[Adafruit QT Py CH32 V203 · 6cb89c](../oomp_project_github_adafruit_adafruit_qt_py_ch32_v203_pcb_adafruit_qt_py_ch32_v203_current/README.md#inside-the-board)
+<!-- square:end -->
+
+
+
 Topology · 4 boards · 4 occurrences
 
 **Physical** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[connector](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector)\_[usb](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/usb)

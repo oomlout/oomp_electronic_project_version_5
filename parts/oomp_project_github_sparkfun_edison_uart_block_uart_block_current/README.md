@@ -57,6 +57,52 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Edison_UART_Block)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=754d32) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_edison_uart_block_uart_block_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [uart](../../navigation/board_pattern/interface/uart/README.md) / [sparkfun](../../navigation/board_pattern/interface/uart/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="UART Block modules">](oomp_normalized/presentation/module_square.svg)
+
+[Power supply](#power-supply-blocks) | [Input](#input-blocks) | [Level translation](#level-translation-blocks) | [Indicator](#indicator-blocks) | [Connector](#connector-blocks)
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · TPS62065 buck](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=754d32&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [buck](../../navigation/functional_block/power_supply/switching_converter/buck/README.md) / [tps62065](../../navigation/functional_block/power_supply/switching_converter/buck/tps62065/README.md) / [sparkfun](../../navigation/functional_block/power_supply/switching_converter/buck/tps62065/sparkfun/README.md) / [spar_754d32](../../navigation/functional_block/power_supply/switching_converter/buck/tps62065/sparkfun/spar_754d32/README.md) | U4 TPS62065 (unmatched) · L1 INDUCTOR (unmatched) · [R13 680k](https://oom.lt/electronic_resistor_0603_680000_ohm) · [R14 120k](https://oom.lt/electronic_resistor_0603_120000_ohm) · [C9 47pF](https://oom.lt/electronic_capacitor_0603_47_pico_farad) · [C8 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) · [C10 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) |
+| [B2 · DCIN path](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=754d32&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switch](../../navigation/functional_block/power_supply/switch/README.md) / [sparkfun](../../navigation/functional_block/power_supply/switch/sparkfun/README.md) / [spar_754d32](../../navigation/functional_block/power_supply/switch/sparkfun/spar_754d32/README.md) | [Q1 BSS138](https://oom.lt/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138) · [R15 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+
+### Input blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Power button](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=754d32&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [sparkfun](../../navigation/functional_block/input/switch/sparkfun/README.md) / [spar_754d32](../../navigation/functional_block/input/switch/sparkfun/spar_754d32/README.md) | S1 POWER (unmatched) · [R8 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R9 22](https://oom.lt/electronic_resistor_0603_22_ohm) |
+| [B9 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=754d32&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [sparkfun](../../navigation/functional_block/input/switch/sparkfun/README.md) / [spar_754d32_b9](../../navigation/functional_block/input/switch/sparkfun/spar_754d32_b9/README.md) | S2 DPDT (unmatched) |
+
+### Level translation blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · UART translation](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=754d32&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [txb0104](../../navigation/functional_block/level_translation/integrated/txb0104/README.md) / [sparkfun](../../navigation/functional_block/level_translation/integrated/txb0104/sparkfun/README.md) / [spar_754d32](../../navigation/functional_block/level_translation/integrated/txb0104/sparkfun/spar_754d32/README.md) | U1 TXB0104PWRSOIC14 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=754d32&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [sparkfun](../../navigation/functional_block/indicator/activity/sparkfun/README.md) / [spar_754d32](../../navigation/functional_block/indicator/activity/sparkfun/spar_754d32/README.md) | [D3 BLUE](https://oom.lt/electronic_led_0603_blue) · [R5 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · SJ3 JUMPER-PAD-2-NC_BY_TRACE (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Selectable UART](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=754d32&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_754d32](../../navigation/functional_block/connector/header/sparkfun/spar_754d32/README.md) | JP2 M06SMD (unmatched) |
+| [B7 · Edison](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=754d32&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [edison](../../navigation/functional_block/connector/header/edison/README.md) / [sparkfun](../../navigation/functional_block/connector/header/edison/sparkfun/README.md) / [spar_239f55](../../navigation/functional_block/connector/header/edison/sparkfun/spar_239f55/README.md) | U$3 EDISON_CONNECTOR_FULLHEADER (unmatched) |
+| [B8 · Edison](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=754d32&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [host](../../navigation/functional_block/connector/host/README.md) / [edison](../../navigation/functional_block/connector/host/edison/README.md) / [sparkfun](../../navigation/functional_block/connector/host/edison/sparkfun/README.md) / [spar_239f55](../../navigation/functional_block/connector/host/edison/sparkfun/spar_239f55/README.md) | E1 EDISON_CONNECTOR_FULLMOUNTING_HOLES (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

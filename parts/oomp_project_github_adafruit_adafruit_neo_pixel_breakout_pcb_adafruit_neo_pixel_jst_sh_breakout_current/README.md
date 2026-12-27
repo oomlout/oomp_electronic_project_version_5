@@ -42,6 +42,31 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit-NeoPixel-Breakout-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fbeecc) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_neo_pixel_breakout_pcb_adafruit_neo_pixel_jst_sh_breakout_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [adafruit](../../navigation/board_pattern/lighting/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit Neo Pixel JST SH Breakout modules">](oomp_normalized/presentation/module_square.svg)
+
+[Indicator](#indicator-blocks) | [Connector](#connector-blocks)
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Pixel and data](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fbeecc&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [addressable_led](../../navigation/functional_block/indicator/addressable_led/README.md) / [adafruit](../../navigation/functional_block/indicator/addressable_led/adafruit/README.md) / [adaf_fbeecc](../../navigation/functional_block/indicator/addressable_led/adafruit/adaf_fbeecc/README.md) | [LED2 WS2812B_5050N](https://oom.lt/electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w) · [R3 22](https://oom.lt/electronic_resistor_0402_22_ohm) · [R2 22](https://oom.lt/electronic_resistor_0402_22_ohm) · [R1 47](https://oom.lt/electronic_resistor_0402_47_ohm) · [C1 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Jst](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fbeecc&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [adafruit](../../navigation/functional_block/connector/jst/adafruit/README.md) / [adaf_fbeecc](../../navigation/functional_block/connector/jst/adafruit/adaf_fbeecc/README.md) | [X1 JST SH 3P](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_3_pin_jst_sm03b_srss_tb) |
+| [B3 · Jst](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fbeecc&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [adafruit](../../navigation/functional_block/connector/jst/adafruit/README.md) / [adaf_fbeecc_b3](../../navigation/functional_block/connector/jst/adafruit/adaf_fbeecc_b3/README.md) | [X2 JST SH 3P](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_3_pin_jst_sm03b_srss_tb) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

@@ -8,6 +8,10 @@ on:
       - 'parts/**/functional_blocks.html'
       - 'parts/functional_block*/index.html'
       - 'report/functional_blocks/index.html'
+      - 'report/functional_blocks/harvest/catalogue/web/**'
+      - 'report/functional_blocks/squares/**'
+      - 'boards/functional_blocks/squares/**'
+      - 'report/functional_blocks/proposals/patterns/explorer.html'
       - 'usage/**'
       - 'index.html'
       - 'tools/package_pages.py'
@@ -45,6 +49,10 @@ jobs:
             /parts/*/oomp_normalized/presentation/functional_blocks.html
             /parts/functional_block*/index.html
             /report/functional_blocks/index.html
+            /report/functional_blocks/harvest/catalogue/web/
+            /report/functional_blocks/squares/index.js
+            /boards/functional_blocks/squares/
+            /report/functional_blocks/proposals/patterns/explorer.html
       - uses: actions/configure-pages@v5
       - run: python tools/package_pages.py
       - uses: actions/upload-pages-artifact@v4

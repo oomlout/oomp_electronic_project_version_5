@@ -44,6 +44,30 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/ML8511_Breakout)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=34ad5f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_ml8511_breakout_ml8511_breakout_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [sparkfun](../../navigation/board_pattern/sensor_breakout/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="ML8511 Breakout modules">](oomp_normalized/presentation/module_square.svg)
+
+[Sensor](#sensor-blocks) | [Connector](#connector-blocks)
+
+### Sensor blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · UV sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=34ad5f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [ultraviolet](../../navigation/functional_block/sensor/optical/ultraviolet/README.md) / [ml8511](../../navigation/functional_block/sensor/optical/ultraviolet/ml8511/README.md) / [sparkfun](../../navigation/functional_block/sensor/optical/ultraviolet/ml8511/sparkfun/README.md) / [spar_34ad5f](../../navigation/functional_block/sensor/optical/ultraviolet/ml8511/sparkfun/spar_34ad5f/README.md) | U1 ML8511-UV-SENSOR (unmatched) · [C1 1nF](https://oom.lt/electronic_capacitor_0603_1_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · UV output and enable](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=34ad5f&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_34ad5f](../../navigation/functional_block/connector/header/sparkfun/spar_34ad5f/README.md) | [JP2 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

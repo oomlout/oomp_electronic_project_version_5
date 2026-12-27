@@ -62,6 +62,41 @@ The last fabrication report lists **81 DRC violations** (4 errors and 77 warning
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit_iCufflinks)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7fafdc) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_i_cufflinks_icufflinks_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [wearable](../../navigation/board_pattern/wearable/README.md) / [indicator](../../navigation/board_pattern/wearable/indicator/README.md) / [adafruit](../../navigation/board_pattern/wearable/indicator/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="iCufflinks modules">](oomp_normalized/presentation/module_square.svg)
+
+[Indicator](#indicator-blocks) | [Controller](#controller-blocks) | [Test](#test-blocks)
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7fafdc&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [adafruit](../../navigation/functional_block/indicator/activity/adafruit/README.md) / [adaf_7fafdc](../../navigation/functional_block/indicator/activity/adafruit/adaf_7fafdc/README.md) | LED1 LEDSMLK34 (unmatched) · R1 R-US_R0805 (unmatched) |
+
+### Controller blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · ATTINY10-MAHR](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7fafdc&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny10](../../navigation/functional_block/controller/microcontroller/attiny10/README.md) / [adafruit](../../navigation/functional_block/controller/microcontroller/attiny10/adafruit/README.md) / [adaf_7fafdc](../../navigation/functional_block/controller/microcontroller/attiny10/adafruit/adaf_7fafdc/README.md) | IC1 ATTINY10-MAHR (unmatched) |
+
+### Test blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7fafdc&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [adafruit](../../navigation/functional_block/test/contact/adafruit/README.md) / [adaf_7fafdc](../../navigation/functional_block/test/contact/adafruit/adaf_7fafdc/README.md) | GND0 TPTP10R (unmatched) |
+| [B4 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7fafdc&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [adafruit](../../navigation/functional_block/test/contact/adafruit/README.md) / [adaf_7fafdc_b4](../../navigation/functional_block/test/contact/adafruit/adaf_7fafdc_b4/README.md) | PB2 TPTP10R (unmatched) |
+| [B5 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7fafdc&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [adafruit](../../navigation/functional_block/test/contact/adafruit/README.md) / [adaf_7fafdc_b5](../../navigation/functional_block/test/contact/adafruit/adaf_7fafdc_b5/README.md) | RST0 TPTP10R (unmatched) |
+| [B6 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7fafdc&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [adafruit](../../navigation/functional_block/test/contact/adafruit/README.md) / [adaf_7fafdc_b6](../../navigation/functional_block/test/contact/adafruit/adaf_7fafdc_b6/README.md) | TPICLK0 TPTP10R (unmatched) |
+| [B7 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7fafdc&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [adafruit](../../navigation/functional_block/test/contact/adafruit/README.md) / [adaf_7fafdc_b7](../../navigation/functional_block/test/contact/adafruit/adaf_7fafdc_b7/README.md) | TPIDATA0 TPTP10R (unmatched) |
+| [B8 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7fafdc&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [adafruit](../../navigation/functional_block/test/contact/adafruit/README.md) / [adaf_7fafdc_b8](../../navigation/functional_block/test/contact/adafruit/adaf_7fafdc_b8/README.md) | VCC0 TPTP10R (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

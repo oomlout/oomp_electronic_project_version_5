@@ -50,6 +50,18 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/SparkFun_Satellite_Transceiver-Swarm_M138)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=df9be8) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_satellite_transceiver_swarm_m138_ground_plate_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [unclassified](../../navigation/board_pattern/unclassified/README.md) / [sparkfun](../../navigation/board_pattern/unclassified/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Ground Plate modules">](oomp_normalized/presentation/module_square.svg)
+
+Circuit membership remains unverified.
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

@@ -52,6 +52,49 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Mini_FET_Shield)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=939aad) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_mini_fet_shield_spark_fun_mini_fet_shield_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver_shield](../../navigation/board_pattern/driver_shield/README.md) / [mosfet](../../navigation/board_pattern/driver_shield/mosfet/README.md) / [sparkfun](../../navigation/board_pattern/driver_shield/mosfet/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Mini FET Shield modules">](oomp_normalized/presentation/module_square.svg)
+
+[Power supply](#power-supply-blocks) | [Drive](#drive-blocks) | [Analog](#analog-blocks) | [Connector](#connector-blocks)
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Boost supply](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=939aad&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [sparkfun](../../navigation/functional_block/power_supply/switching_converter/boost/sparkfun/README.md) / [spar_939aad](../../navigation/functional_block/power_supply/switching_converter/boost/sparkfun/spar_939aad/README.md) | U1 TPS61200 (unmatched) · UNK2.2UH0 2.2uH (unmatched) · [R1 1M](https://oom.lt/electronic_resistor_0402_1000000_ohm) · [R3 180k](https://oom.lt/electronic_resistor_0402_180000_ohm) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
+| [B11 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=939aad&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [sparkfun](../../navigation/functional_block/power_supply/bypass/sparkfun/README.md) / [spar_66f9ca](../../navigation/functional_block/power_supply/bypass/sparkfun/spar_66f9ca/README.md) | [C2 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) |
+
+### Drive blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Dual switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=939aad&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [low_side_mosfet](../../navigation/functional_block/drive/low_side_mosfet/README.md) / [sparkfun](../../navigation/functional_block/drive/low_side_mosfet/sparkfun/README.md) / [spar_939aad](../../navigation/functional_block/drive/low_side_mosfet/sparkfun/spar_939aad/README.md) | Q1 FDMA1024NZ (unmatched) · [R10 1k](https://oom.lt/electronic_resistor_0402_1000_ohm) · [R11 1k](https://oom.lt/electronic_resistor_0402_1000_ohm) |
+| [B3 · Dual switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=939aad&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [low_side_mosfet](../../navigation/functional_block/drive/low_side_mosfet/README.md) / [sparkfun](../../navigation/functional_block/drive/low_side_mosfet/sparkfun/README.md) / [spar_939aad_b3](../../navigation/functional_block/drive/low_side_mosfet/sparkfun/spar_939aad_b3/README.md) | Q2 FDMA1024NZ (unmatched) · [R12 1k](https://oom.lt/electronic_resistor_0402_1000_ohm) · [R13 1k](https://oom.lt/electronic_resistor_0402_1000_ohm) |
+| [B4 · Dual switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=939aad&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [low_side_mosfet](../../navigation/functional_block/drive/low_side_mosfet/README.md) / [sparkfun](../../navigation/functional_block/drive/low_side_mosfet/sparkfun/README.md) / [spar_939aad_b4](../../navigation/functional_block/drive/low_side_mosfet/sparkfun/spar_939aad_b4/README.md) | Q3 FDMA1024NZ (unmatched) · [R14 1k](https://oom.lt/electronic_resistor_0402_1000_ohm) · [R15 1k](https://oom.lt/electronic_resistor_0402_1000_ohm) |
+| [B5 · Dual switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=939aad&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [low_side_mosfet](../../navigation/functional_block/drive/low_side_mosfet/README.md) / [sparkfun](../../navigation/functional_block/drive/low_side_mosfet/sparkfun/README.md) / [spar_939aad_b5](../../navigation/functional_block/drive/low_side_mosfet/sparkfun/spar_939aad_b5/README.md) | Q4 FDMA1024NZ (unmatched) · [R16 1k](https://oom.lt/electronic_resistor_0402_1000_ohm) · [R2 1k](https://oom.lt/electronic_resistor_0402_1000_ohm) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=939aad&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [sparkfun](../../navigation/functional_block/analog/capacitor/sparkfun/README.md) / [spar_939aad](../../navigation/functional_block/analog/capacitor/sparkfun/spar_939aad/README.md) | [C3 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Arduino](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=939aad&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [arduino](../../navigation/functional_block/connector/arduino/README.md) / [sparkfun](../../navigation/functional_block/connector/arduino/sparkfun/README.md) / [spar_939aad](../../navigation/functional_block/connector/arduino/sparkfun/spar_939aad/README.md) | U2 ARDUINO_MINI (unmatched) |
+| [B8 · Input supply](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=939aad&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_939aad](../../navigation/functional_block/connector/header/sparkfun/spar_939aad/README.md) | [JP4 M02PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+| [B9 · Power rails](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=939aad&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_939aad_b9](../../navigation/functional_block/connector/header/sparkfun/spar_939aad_b9/README.md) | [JP2 M12PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_12_pin) |
+| [B10 · Switched loads](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=939aad&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_939aad_b10](../../navigation/functional_block/connector/header/sparkfun/spar_939aad_b10/README.md) | [JP3 M12PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_12_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

@@ -65,6 +65,40 @@ Fabrication outputs have not been generated.
 [Original KICAD files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/SolderedElectronics/Load-cell-ampfilier-HX711-board-hardware-design)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6af9ea) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_soldered_electronics_load_cell_ampfilier_hx711_board_hardware_design_sensor_load_cell_hx711_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [soldered_electronics](../../navigation/board_pattern/sensor_breakout/soldered_electronics/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="HX711 Load Cell modules">](oomp_normalized/presentation/module_square.svg)
+
+[Analog](#analog-blocks) | [Power supply](#power-supply-blocks) | [Connector](#connector-blocks)
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Load cell converter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6af9ea&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [converter](../../navigation/functional_block/analog/converter/README.md) / [hx711](../../navigation/functional_block/analog/converter/hx711/README.md) / [soldered_electronics](../../navigation/functional_block/analog/converter/hx711/soldered_electronics/README.md) / [sold_6af9ea](../../navigation/functional_block/analog/converter/hx711/soldered_electronics/sold_6af9ea/README.md) | [U1 HX711](https://oom.lt/electronic_ic_converter_load_cell_amplifier_sop_16_avia_semiconductor_hx711) · [C3 100nF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C5 100nF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C6 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) |
+| [B4 · Channel A filter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6af9ea&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rc_filter](../../navigation/functional_block/analog/rc_filter/README.md) / [differential](../../navigation/functional_block/analog/rc_filter/differential/README.md) / [soldered_electronics](../../navigation/functional_block/analog/rc_filter/differential/soldered_electronics/README.md) / [sold_6af9ea](../../navigation/functional_block/analog/rc_filter/differential/soldered_electronics/sold_6af9ea/README.md) | [R1 100R](https://oom.lt/electronic_resistor_0603_100_ohm) · [R2 100R](https://oom.lt/electronic_resistor_0603_100_ohm) · [C4 100nF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · AVDD pass stage](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6af9ea&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [soldered_electronics](../../navigation/functional_block/power_supply/linear_regulator/soldered_electronics/README.md) / [sold_6af9ea](../../navigation/functional_block/power_supply/linear_regulator/soldered_electronics/sold_6af9ea/README.md) | [Q1 MMBT4403](https://oom.lt/electronic_transistor_sot_23_bipolar_pnp_40_volt_600_milliamp_onsemi_mmbt4403) · [R3 20k](https://oom.lt/electronic_resistor_0603_20000_ohm) · [R4 8.2k](https://oom.lt/electronic_resistor_0603_8200_ohm) |
+| [B3 · Bridge excitation](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6af9ea&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [rc_filter](../../navigation/functional_block/power_supply/rc_filter/README.md) / [soldered_electronics](../../navigation/functional_block/power_supply/rc_filter/soldered_electronics/README.md) / [sold_6af9ea](../../navigation/functional_block/power_supply/rc_filter/soldered_electronics/sold_6af9ea/README.md) | [R5 10R](https://oom.lt/electronic_resistor_0603_10_ohm) · [C1 100nF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Load cell channel B](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6af9ea&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [soldered_electronics](../../navigation/functional_block/connector/header/soldered_electronics/README.md) / [sold_0b3ba5](../../navigation/functional_block/connector/header/soldered_electronics/sold_0b3ba5/README.md) | [K2 HEADER_MALE_2X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+| [B6 · HX711 clock and data](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6af9ea&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [soldered_electronics](../../navigation/functional_block/connector/header/soldered_electronics/README.md) / [sold_6af9ea](../../navigation/functional_block/connector/header/soldered_electronics/sold_6af9ea/README.md) | [K3 HEADER_MALE_4X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B7 · Load cell channel A](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6af9ea&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [soldered_electronics](../../navigation/functional_block/connector/header/soldered_electronics/README.md) / [sold_6af9ea_b7](../../navigation/functional_block/connector/header/soldered_electronics/sold_6af9ea_b7/README.md) | [K1 HEADER_MALE_5X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

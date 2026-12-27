@@ -70,6 +70,59 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/GPS_Evaluation_Board_GP-2106)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=55b93e) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_gps_evaluation_board_gp_2106_spark_fun_gps_evaluation_board_gp_2106_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [uart](../../navigation/board_pattern/gnss/uart/README.md) / [sparkfun](../../navigation/board_pattern/gnss/uart/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun GPS Evaluation Board GP 2106 modules">](oomp_normalized/presentation/module_square.svg)
+
+[Level translation](#level-translation-blocks) | [Indicator](#indicator-blocks) | [Power supply](#power-supply-blocks) | [Communication](#communication-blocks) | [Connector](#connector-blocks) | [Input](#input-blocks)
+
+### Level translation blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · RX translation](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=55b93e&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [mosfet](../../navigation/functional_block/level_translation/mosfet/README.md) / [gnss](../../navigation/functional_block/level_translation/mosfet/gnss/README.md) / [sparkfun](../../navigation/functional_block/level_translation/mosfet/gnss/sparkfun/README.md) / [spar_55b93e](../../navigation/functional_block/level_translation/mosfet/gnss/sparkfun/spar_55b93e/README.md) | Q1 MOSFET-NCHANNELSMD (unmatched) · [R1 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R2 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) |
+| [B2 · TX translation](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=55b93e&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [mosfet](../../navigation/functional_block/level_translation/mosfet/README.md) / [gnss](../../navigation/functional_block/level_translation/mosfet/gnss/README.md) / [sparkfun](../../navigation/functional_block/level_translation/mosfet/gnss/sparkfun/README.md) / [spar_55b93e_b2](../../navigation/functional_block/level_translation/mosfet/gnss/sparkfun/spar_55b93e_b2/README.md) | Q2 MOSFET-NCHANNELSMD (unmatched) · [R3 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R4 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) |
+| [B3 · ONOFF translation](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=55b93e&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [mosfet](../../navigation/functional_block/level_translation/mosfet/README.md) / [gnss](../../navigation/functional_block/level_translation/mosfet/gnss/README.md) / [sparkfun](../../navigation/functional_block/level_translation/mosfet/gnss/sparkfun/README.md) / [spar_55b93e_b3](../../navigation/functional_block/level_translation/mosfet/gnss/sparkfun/spar_55b93e_b3/README.md) | Q3 MOSFET-NCHANNELSMD (unmatched) · [R5 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R6 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) |
+| [B4 · 1PPS translation](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=55b93e&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [mosfet](../../navigation/functional_block/level_translation/mosfet/README.md) / [gnss](../../navigation/functional_block/level_translation/mosfet/gnss/README.md) / [sparkfun](../../navigation/functional_block/level_translation/mosfet/gnss/sparkfun/README.md) / [spar_55b93e_b4](../../navigation/functional_block/level_translation/mosfet/gnss/sparkfun/spar_55b93e_b4/README.md) | Q4 MOSFET-NCHANNELSMD (unmatched) · [R7 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R8 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=55b93e&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [sparkfun](../../navigation/functional_block/indicator/activity/sparkfun/README.md) / [spar_55b93e](../../navigation/functional_block/indicator/activity/sparkfun/spar_55b93e/README.md) | [LED1 red](https://oom.lt/electronic_led_0603_red) · [R9 0.27](https://oom.lt/electronic_resistor_0402_0_27_ohm) (candidate) · SJ1 SOLDERJUMPERTRACE (unmatched) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · V_REG_LDOSMD2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=55b93e&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [sparkfun](../../navigation/functional_block/power_supply/linear_regulator/sparkfun/README.md) / [spar_55b93e](../../navigation/functional_block/power_supply/linear_regulator/sparkfun/spar_55b93e/README.md) | U2 V_REG_LDOSMD2 (unmatched) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) · [C4 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) · [C1 1uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) |
+
+### Communication blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Gp2106](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=55b93e&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [gnss](../../navigation/functional_block/communication/gnss/README.md) / [gp2106](../../navigation/functional_block/communication/gnss/gp2106/README.md) / [sparkfun](../../navigation/functional_block/communication/gnss/gp2106/sparkfun/README.md) / [spar_55b93e](../../navigation/functional_block/communication/gnss/gp2106/sparkfun/spar_55b93e/README.md) | U1 GP-2106 (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=55b93e&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_55b93e](../../navigation/functional_block/connector/header/sparkfun/spar_55b93e/README.md) | [JP1 M01PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+| [B9 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=55b93e&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_55b93e_b9](../../navigation/functional_block/connector/header/sparkfun/spar_55b93e_b9/README.md) | [JP7 M01PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+| [B10 · Uart](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=55b93e&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [uart](../../navigation/functional_block/connector/uart/README.md) / [sparkfun](../../navigation/functional_block/connector/uart/sparkfun/README.md) / [spar_55b93e](../../navigation/functional_block/connector/uart/sparkfun/spar_55b93e/README.md) | JP6 FTDI_BASICPTH (unmatched) |
+
+### Input blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B11 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=55b93e&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [sparkfun](../../navigation/functional_block/input/switch/sparkfun/README.md) / [spar_55b93e](../../navigation/functional_block/input/switch/sparkfun/spar_55b93e/README.md) | S1 SWITCH-MOMENTARY-2SMD (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

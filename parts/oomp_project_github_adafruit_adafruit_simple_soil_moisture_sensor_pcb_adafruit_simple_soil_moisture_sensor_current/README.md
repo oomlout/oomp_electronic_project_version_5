@@ -67,6 +67,33 @@ The last fabrication report lists **85 DRC violations** (28 errors and 57 warnin
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-Simple-Soil-Moisture-Sensor-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d27863) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_simple_soil_moisture_sensor_pcb_adafruit_simple_soil_moisture_sensor_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [adafruit](../../navigation/board_pattern/sensor_breakout/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit Simple Soil Moisture Sensor modules">](oomp_normalized/presentation/module_square.svg)
+
+[Sensor](#sensor-blocks) | [Connector](#connector-blocks)
+
+### Sensor blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Soil readout](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d27863&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [soil_moisture](../../navigation/functional_block/sensor/environmental/soil_moisture/README.md) / [adafruit](../../navigation/functional_block/sensor/environmental/soil_moisture/adafruit/README.md) / [adaf_d27863](../../navigation/functional_block/sensor/environmental/soil_moisture/adafruit/adaf_d27863/README.md) | Q1 MMBT3904 (unmatched) · SOIL2 TESTPOINTROUND2MMNO (unmatched) · [R1 100](https://oom.lt/electronic_resistor_0805_100_ohm) · SOIL1 TESTPOINTROUND2MMNO (unmatched) · [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d27863&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [adafruit](../../navigation/functional_block/connector/contact/adafruit/README.md) / [adaf_d27863](../../navigation/functional_block/connector/contact/adafruit/adaf_d27863/README.md) | TP1 SEWTAPPCB_ALLIGATOR (unmatched) |
+| [B3 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d27863&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [adafruit](../../navigation/functional_block/connector/contact/adafruit/README.md) / [adaf_d27863_b3](../../navigation/functional_block/connector/contact/adafruit/adaf_d27863_b3/README.md) | TP2 SEWTAPPCB_ALLIGATOR (unmatched) |
+| [B4 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d27863&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [adafruit](../../navigation/functional_block/connector/contact/adafruit/README.md) / [adaf_d27863_b4](../../navigation/functional_block/connector/contact/adafruit/adaf_d27863_b4/README.md) | TP3 SEWTAPPCB_ALLIGATOR (unmatched) |
+| [B5 · Jst](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d27863&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [adafruit](../../navigation/functional_block/connector/jst/adafruit/README.md) / [adaf_d27863](../../navigation/functional_block/connector/jst/adafruit/adaf_d27863/README.md) | CN1 JST_SH3 (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

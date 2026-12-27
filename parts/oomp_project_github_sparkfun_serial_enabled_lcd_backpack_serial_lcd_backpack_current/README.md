@@ -64,6 +64,69 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Serial_Enabled_LCD_Backpack)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_serial_enabled_lcd_backpack_serial_lcd_backpack_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [sparkfun](../../navigation/board_pattern/display_breakout/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Serial LCD Backpack modules">](oomp_normalized/presentation/module_square.svg)
+
+[Drive](#drive-blocks) | [Controller](#controller-blocks) | [Analog](#analog-blocks) | [Clock](#clock-blocks) | [Connector](#connector-blocks) | [Power supply](#power-supply-blocks) | [Programming](#programming-blocks) | [Test](#test-blocks)
+
+### Drive blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · LCD lighting](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [backlight](../../navigation/functional_block/drive/backlight/README.md) / [sparkfun](../../navigation/functional_block/drive/backlight/sparkfun/README.md) / [spar_16803c](../../navigation/functional_block/drive/backlight/sparkfun/spar_16803c/README.md) | Q1 TRANSISTOR_PNPSMD (unmatched) · R1 RESISTOR0402-RES (unmatched) |
+
+### Controller blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · PIC16F88-SSOP](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [pic16f88](../../navigation/functional_block/controller/microcontroller/pic16f88/README.md) / [sparkfun](../../navigation/functional_block/controller/microcontroller/pic16f88/sparkfun/README.md) / [spar_16803c](../../navigation/functional_block/controller/microcontroller/pic16f88/sparkfun/spar_16803c/README.md) | IC1 PIC16F88-SSOP (unmatched) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Trimmer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [trimmer](../../navigation/functional_block/analog/trimmer/README.md) / [sparkfun](../../navigation/functional_block/analog/trimmer/sparkfun/README.md) / [spar_16803c](../../navigation/functional_block/analog/trimmer/sparkfun/spar_16803c/README.md) | R2 TRIMPOTSMD (unmatched) |
+
+### Clock blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Three pad](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [resonator](../../navigation/functional_block/clock/resonator/README.md) / [three_pad](../../navigation/functional_block/clock/resonator/three_pad/README.md) / [sparkfun](../../navigation/functional_block/clock/resonator/three_pad/sparkfun/README.md) / [spar_16803c](../../navigation/functional_block/clock/resonator/three_pad/sparkfun/spar_16803c/README.md) | Y1 RESONATORSMD (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Serial LCD receive](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_16803c](../../navigation/functional_block/connector/header/sparkfun/spar_16803c/README.md) | [JP3 M03PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B6 · LCD control and contrast](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_16803c_b6](../../navigation/functional_block/connector/header/sparkfun/spar_16803c_b6/README.md) | [JP1 M06LOCK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B7 · LCD data and lighting](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_16803c_b7](../../navigation/functional_block/connector/header/sparkfun/spar_16803c_b7/README.md) | [JP2 M06LOCK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B8 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [sparkfun](../../navigation/functional_block/connector/terminal/sparkfun/README.md) / [spar_16803c](../../navigation/functional_block/connector/terminal/sparkfun/spar_16803c/README.md) | JP4 M03SCREW_LOCK (unmatched) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [sparkfun](../../navigation/functional_block/power_supply/bypass/sparkfun/README.md) / [spar_16803c](../../navigation/functional_block/power_supply/bypass/sparkfun/spar_16803c/README.md) | C1 CAP0402-CAP (unmatched) |
+
+### Programming blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · Debug port](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [debug_port](../../navigation/functional_block/programming/debug_port/README.md) / [sparkfun](../../navigation/functional_block/programming/debug_port/sparkfun/README.md) / [spar_16803c](../../navigation/functional_block/programming/debug_port/sparkfun/spar_16803c/README.md) | U$1 PIC-ICSP-MINI (unmatched) |
+
+### Test blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B11 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [sparkfun](../../navigation/functional_block/test/contact/sparkfun/README.md) / [spar_16803c](../../navigation/functional_block/test/contact/sparkfun/spar_16803c/README.md) | TP1 TEST-POINT3X5 (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

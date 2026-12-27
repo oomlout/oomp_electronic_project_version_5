@@ -73,6 +73,38 @@ The last fabrication report lists **68 DRC violations** (9 errors and 59 warning
 [Original KICAD files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/SolderedElectronics/Current-sensor-30A-ACS712-breakout-hardware-design)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=12c54e) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_soldered_electronics_current_sensor_30_a_acs712_breakout_hardware_design_sensor_current_acs712_30a_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [analog](../../navigation/board_pattern/sensor_breakout/analog/README.md) / [soldered_electronics](../../navigation/board_pattern/sensor_breakout/analog/soldered_electronics/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="ACS712 30A modules">](oomp_normalized/presentation/module_square.svg)
+
+[Sensor](#sensor-blocks) | [Analog](#analog-blocks) | [Connector](#connector-blocks)
+
+### Sensor blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Hall current sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=12c54e&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [current](../../navigation/functional_block/sensor/current/README.md) / [acs712](../../navigation/functional_block/sensor/current/acs712/README.md) / [soldered_electronics](../../navigation/functional_block/sensor/current/acs712/soldered_electronics/README.md) / [sold_12c54e](../../navigation/functional_block/sensor/current/acs712/soldered_electronics/sold_12c54e/README.md) | [U1 ACS712](https://oom.lt/electronic_ic_sensor_hall_effect_current_sensor_soic_8_allegro_acs712) · [C2 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C1 10n](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · JP1 SMD_JUMPER (unmatched) · [C3 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Current output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=12c54e&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [opa344](../../navigation/functional_block/analog/amplifier/opa344/README.md) / [soldered_electronics](../../navigation/functional_block/analog/amplifier/opa344/soldered_electronics/README.md) / [sold_12c54e](../../navigation/functional_block/analog/amplifier/opa344/soldered_electronics/sold_12c54e/README.md) | [U2 OPA344](https://oom.lt/electronic_ic_amplifier_operational_amplifier_sot_23_5_texas_instruments_opa344) · [R2 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [K3 DSHP03TS-S](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_dshp03ts_s) (candidate) · [R4 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R5 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · [R6 200k](https://oom.lt/electronic_resistor_0603_200000_ohm) · [C5 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B3 · Buffered reference](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=12c54e&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [reference_filter](../../navigation/functional_block/analog/reference_filter/README.md) / [soldered_electronics](../../navigation/functional_block/analog/reference_filter/soldered_electronics/README.md) / [sold_12c54e](../../navigation/functional_block/analog/reference_filter/soldered_electronics/sold_12c54e/README.md) | [U3 OPA344](https://oom.lt/electronic_ic_amplifier_operational_amplifier_sot_23_5_texas_instruments_opa344) · [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R3 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C4 2u2](https://oom.lt/electronic_capacitor_0603_2_2_micro_farad) · [C6 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Current signal and reference](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=12c54e&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [soldered_electronics](../../navigation/functional_block/connector/header/soldered_electronics/README.md) / [sold_12c54e](../../navigation/functional_block/connector/header/soldered_electronics/sold_12c54e/README.md) | [K2 HEADER_MALE_4X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B5 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=12c54e&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [soldered_electronics](../../navigation/functional_block/connector/terminal/soldered_electronics/README.md) / [sold_12c54e](../../navigation/functional_block/connector/terminal/soldered_electronics/sold_12c54e/README.md) | [K1 TERMINAL_KF235-5.0-2P](https://oom.lt/electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin_kf235_5_0_2p) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

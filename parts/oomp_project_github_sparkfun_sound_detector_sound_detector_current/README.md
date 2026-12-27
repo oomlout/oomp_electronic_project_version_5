@@ -55,6 +55,53 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Sound_Detector)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39cfa9) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_sound_detector_sound_detector_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [sparkfun](../../navigation/board_pattern/audio/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="sound detector modules">](oomp_normalized/presentation/module_square.svg)
+
+[Audio](#audio-blocks) | [Analog](#analog-blocks) | [Indicator](#indicator-blocks) | [Connector](#connector-blocks) | [Power supply](#power-supply-blocks)
+
+### Audio blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Microphone input](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39cfa9&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [microphone](../../navigation/functional_block/audio/microphone/README.md) / [sparkfun](../../navigation/functional_block/audio/microphone/sparkfun/README.md) / [spar_39cfa9](../../navigation/functional_block/audio/microphone/sparkfun/spar_39cfa9/README.md) | MIC1 MIC9.7MM (unmatched) · [R1 2.2k](https://oom.lt/electronic_resistor_0603_2200_ohm) · [C2 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) · [R2 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+| [B2 · Sound detection](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39cfa9&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [sparkfun](../../navigation/functional_block/audio/amplifier/sparkfun/README.md) / [spar_39cfa9](../../navigation/functional_block/audio/amplifier/sparkfun/spar_39cfa9/README.md) | IC1 LMV324 (unmatched) · [R3 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · R17 GAIN (unmatched) · [R5 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R6 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R19 100](https://oom.lt/electronic_resistor_0603_100_ohm) |
+| [B3 · Envelope detector](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39cfa9&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [filter](../../navigation/functional_block/audio/filter/README.md) / [sparkfun](../../navigation/functional_block/audio/filter/sparkfun/README.md) / [spar_39cfa9](../../navigation/functional_block/audio/filter/sparkfun/spar_39cfa9/README.md) | [D1 RB751](https://oom.lt/electronic_diode_schottky_sod_523) (candidate) · [D2 RB751](https://oom.lt/electronic_diode_schottky_sod_523) (candidate) · [R7 22K](https://oom.lt/electronic_resistor_0603_22000_ohm) · [R4 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C4 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [R8 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [R9 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C1 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Gate reference](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39cfa9&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [sparkfun](../../navigation/functional_block/analog/rail_bias/sparkfun/README.md) / [spar_39cfa9](../../navigation/functional_block/analog/rail_bias/sparkfun/spar_39cfa9/README.md) | [R11 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · [R12 3.3k](https://oom.lt/electronic_resistor_0603_3300_ohm) |
+| [B5 · Gate feedback](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39cfa9&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [sparkfun](../../navigation/functional_block/analog/resistor/sparkfun/README.md) / [spar_39cfa9](../../navigation/functional_block/analog/resistor/sparkfun/spar_39cfa9/README.md) | [R13 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R14 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · [R15 100](https://oom.lt/electronic_resistor_0603_100_ohm) |
+| [B7 · Resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39cfa9&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [sparkfun](../../navigation/functional_block/analog/resistor/sparkfun/README.md) / [spar_39cfa9_b7](../../navigation/functional_block/analog/resistor/sparkfun/spar_39cfa9_b7/README.md) | [R18 100](https://oom.lt/electronic_resistor_0603_100_ohm) |
+| [B8 · Resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39cfa9&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [sparkfun](../../navigation/functional_block/analog/resistor/sparkfun/README.md) / [spar_39cfa9_b8](../../navigation/functional_block/analog/resistor/sparkfun/spar_39cfa9_b8/README.md) | [R10 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39cfa9&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [sparkfun](../../navigation/functional_block/indicator/activity/sparkfun/README.md) / [spar_39cfa9](../../navigation/functional_block/indicator/activity/sparkfun/spar_39cfa9/README.md) | [D3 RED](https://oom.lt/electronic_led_0603_red) · [R16 2.2k](https://oom.lt/electronic_resistor_0603_2200_ohm) · SJ1 Disable LED (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · Audio, envelope and gate](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39cfa9&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_39cfa9](../../navigation/functional_block/connector/header/sparkfun/spar_39cfa9/README.md) | [JP1 IO Connector](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39cfa9&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [sparkfun](../../navigation/functional_block/power_supply/bypass/sparkfun/README.md) / [spar_39cfa9](../../navigation/functional_block/power_supply/bypass/sparkfun/spar_39cfa9/README.md) | [C3 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

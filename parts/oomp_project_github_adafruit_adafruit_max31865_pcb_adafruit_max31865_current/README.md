@@ -66,6 +66,52 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit-MAX31865-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dda2cc) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_max31865_pcb_adafruit_max31865_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [spi](../../navigation/board_pattern/sensor_breakout/spi/README.md) / [adafruit](../../navigation/board_pattern/sensor_breakout/spi/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit MAX31865 modules">](oomp_normalized/presentation/module_square.svg)
+
+[Sensor](#sensor-blocks) | [Power supply](#power-supply-blocks) | [Level translation](#level-translation-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+
+### Sensor blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · RTD converter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dda2cc&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [thermal](../../navigation/functional_block/sensor/thermal/README.md) / [max31865](../../navigation/functional_block/sensor/thermal/max31865/README.md) / [adafruit](../../navigation/functional_block/sensor/thermal/max31865/adafruit/README.md) / [adaf_dda2cc](../../navigation/functional_block/sensor/thermal/max31865/adafruit/adaf_dda2cc/README.md) | U1 MAX31865 (unmatched) · [R1 430Ω / 4300Ω 0.1%](https://oom.lt/electronic_resistor_0805_430_ohm) (candidate) · [C3 100nF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Analog supply](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dda2cc&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [filter](../../navigation/functional_block/power_supply/filter/README.md) / [adafruit](../../navigation/functional_block/power_supply/filter/adafruit/README.md) / [adaf_dda2cc](../../navigation/functional_block/power_supply/filter/adafruit/adaf_dda2cc/README.md) | FB1 FERRITE-0805NO (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
+| [B5 · MIC5225-3.3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dda2cc&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic522533](../../navigation/functional_block/power_supply/linear_regulator/mic522533/README.md) / [adafruit](../../navigation/functional_block/power_supply/linear_regulator/mic522533/adafruit/README.md) / [adaf_dda2cc](../../navigation/functional_block/power_supply/linear_regulator/mic522533/adafruit/adaf_dda2cc/README.md) | U3 MIC5225-3.3 (unmatched) · [C4 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C5 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+### Level translation blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · SPI input networks](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dda2cc&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [diode](../../navigation/functional_block/level_translation/diode/README.md) / [adafruit](../../navigation/functional_block/level_translation/diode/adafruit/README.md) / [adaf_dda2cc](../../navigation/functional_block/level_translation/diode/adafruit/adaf_dda2cc/README.md) | [D3 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) · [R7 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [D2 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) · [R8 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [D1 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) · [R6 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Positive RTD links](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dda2cc&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [adafruit](../../navigation/functional_block/configuration/strap/adafruit/README.md) / [adaf_dda2cc](../../navigation/functional_block/configuration/strap/adafruit/adaf_dda2cc/README.md) | SJ1 SOLDERJUMPER_2WAY (unmatched) · SJ3 SOLDERJUMPER (unmatched) |
+| [B6 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dda2cc&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [adafruit](../../navigation/functional_block/configuration/strap/adafruit/README.md) / [adaf_dda2cc_b6](../../navigation/functional_block/configuration/strap/adafruit/adaf_dda2cc_b6/README.md) | SJ4 SOLDERJUMPER (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · RTD SPI and data ready](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dda2cc&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_dda2cc](../../navigation/functional_block/connector/header/adafruit/adaf_dda2cc/README.md) | [JP1 HEADER-1X870MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+| [B8 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dda2cc&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [adafruit](../../navigation/functional_block/connector/terminal/adafruit/README.md) / [adaf_dda2cc](../../navigation/functional_block/connector/terminal/adafruit/adaf_dda2cc/README.md) | X1 3.5mm (unmatched) |
+| [B9 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dda2cc&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [adafruit](../../navigation/functional_block/connector/terminal/adafruit/README.md) / [adaf_dda2cc_b9](../../navigation/functional_block/connector/terminal/adafruit/adaf_dda2cc_b9/README.md) | X2 3.5mm (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

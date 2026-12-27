@@ -1,5 +1,17 @@
 
 
+<!-- square:start -->
+## Browse this branch
+
+[Browse by function](../../docs/functional_blocks/connector/README.md) · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md)
+
+[<img width="360" src="../oomp_project_github_adafruit_adafruit_neo_pixel_ring_adafruit_neo_pixel_ring_12_current/oomp_normalized/presentation/module_square.svg" alt="178a0c modules">](../oomp_project_github_adafruit_adafruit_neo_pixel_ring_adafruit_neo_pixel_ring_12_current/README.md#inside-the-board)
+
+[Adafruit Neo Pixel Ring 12 · 178a0c](../oomp_project_github_adafruit_adafruit_neo_pixel_ring_adafruit_neo_pixel_ring_12_current/README.md#inside-the-board) · [Open B5 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=178a0c&block=B5)
+<!-- square:end -->
+
+
+
 <!-- catalogue-blocks:start -->
 # Adafruit
 

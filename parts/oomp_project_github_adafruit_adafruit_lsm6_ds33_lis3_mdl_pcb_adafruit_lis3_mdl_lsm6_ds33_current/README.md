@@ -52,6 +52,56 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit-LSM6DS33-LIS3MDL-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=12d373) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_lsm6_ds33_lis3_mdl_pcb_adafruit_lis3_mdl_lsm6_ds33_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [adafruit](../../navigation/board_pattern/sensor_breakout/i2c/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit LIS3MDL + LSM6DS33 modules">](oomp_normalized/presentation/module_square.svg)
+
+[Connector](#connector-blocks) | [Level translation](#level-translation-blocks) | [Sensor](#sensor-blocks) | [Indicator](#indicator-blocks) | [Power supply](#power-supply-blocks) | [Communication](#communication-blocks)
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Bus access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=12d373&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [stemma_qt](../../navigation/functional_block/connector/i2c/stemma_qt/README.md) / [adafruit](../../navigation/functional_block/connector/i2c/stemma_qt/adafruit/README.md) / [stemma_qt](../../navigation/functional_block/connector/i2c/stemma_qt/adafruit/stemma_qt/README.md) / [adaf_1231](../../navigation/functional_block/connector/i2c/stemma_qt/adafruit/stemma_qt/adaf_1231/README.md) | [CONN3 STEMMA_I2C_QT](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) · [CONN4 STEMMA_I2C_QT](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) · [JP4 HEADER-1X670MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B4 · Sensor signals](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=12d373&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [mode](../../navigation/functional_block/connector/header/mode/README.md) / [adafruit](../../navigation/functional_block/connector/header/mode/adafruit/README.md) / [adaf_12d373](../../navigation/functional_block/connector/header/mode/adafruit/adaf_12d373/README.md) | [JP1 HEADER-1X4ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+
+### Level translation blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Level shift](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=12d373&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [mosfet](../../navigation/functional_block/level_translation/mosfet/README.md) / [dual_i2c](../../navigation/functional_block/level_translation/mosfet/dual_i2c/README.md) / [adafruit](../../navigation/functional_block/level_translation/mosfet/dual_i2c/adafruit/README.md) / [stemma_qt](../../navigation/functional_block/level_translation/mosfet/dual_i2c/adafruit/stemma_qt/README.md) / [adaf_1231](../../navigation/functional_block/level_translation/mosfet/dual_i2c/adafruit/stemma_qt/adaf_1231/README.md) | [Q2 BSS138](https://oom.lt/electronic_transistor_sot_363_6_mosfet_n_channel_dual) · [R3 10K](https://oom.lt/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin) |
+
+### Sensor blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · LIS3MDL](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=12d373&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [magnetometer](../../navigation/functional_block/sensor/motion/magnetometer/README.md) / [lis3mdl](../../navigation/functional_block/sensor/motion/magnetometer/lis3mdl/README.md) / [adafruit](../../navigation/functional_block/sensor/motion/magnetometer/lis3mdl/adafruit/README.md) / [adaf_12d373](../../navigation/functional_block/sensor/motion/magnetometer/lis3mdl/adafruit/adaf_12d373/README.md) | IC1 LIS3MDL (unmatched) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C5 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B7 · LSM6DS33](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=12d373&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [imu](../../navigation/functional_block/sensor/motion/imu/README.md) / [lsm6ds33](../../navigation/functional_block/sensor/motion/imu/lsm6ds33/README.md) / [adafruit](../../navigation/functional_block/sensor/motion/imu/lsm6ds33/adafruit/README.md) / [adaf_12d373](../../navigation/functional_block/sensor/motion/imu/lsm6ds33/adafruit/adaf_12d373/README.md) | IC2 LSM6DS33 (unmatched) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Power light](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=12d373&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [adafruit](../../navigation/functional_block/indicator/status/power/adafruit/README.md) / [adaf_12d373](../../navigation/functional_block/indicator/status/power/adafruit/adaf_12d373/README.md) | [D1 GREEN](https://oom.lt/electronic_led_0603_green) · R1 10K (unmatched) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · AP2112K](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=12d373&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [3_3_volt](../../navigation/functional_block/power_supply/linear_regulator/3_3_volt/README.md) / [ap2112k](../../navigation/functional_block/power_supply/linear_regulator/3_3_volt/ap2112k/README.md) / [adafruit](../../navigation/functional_block/power_supply/linear_regulator/3_3_volt/ap2112k/adafruit/README.md) / [adaf_12d373](../../navigation/functional_block/power_supply/linear_regulator/3_3_volt/ap2112k/adafruit/adaf_12d373/README.md) | [U2 AP2112K-3.3](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+### Communication blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Address straps](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=12d373&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [handshake](../../navigation/functional_block/communication/handshake/README.md) / [dual_address](../../navigation/functional_block/communication/handshake/dual_address/README.md) / [adafruit](../../navigation/functional_block/communication/handshake/dual_address/adafruit/README.md) / [adaf_12d373](../../navigation/functional_block/communication/handshake/dual_address/adafruit/adaf_12d373/README.md) | R1 10K (unmatched) · SJ1 SOLDERJUMPER (unmatched) · SJ2 SOLDERJUMPER (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

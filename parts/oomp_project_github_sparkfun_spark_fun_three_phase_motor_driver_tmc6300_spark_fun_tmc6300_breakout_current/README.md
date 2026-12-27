@@ -66,6 +66,51 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/SparkFun_Three_Phase_Motor_Driver-TMC6300)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_three_phase_motor_driver_tmc6300_spark_fun_tmc6300_breakout_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [motor](../../navigation/board_pattern/driver/motor/README.md) / [sparkfun](../../navigation/board_pattern/driver/motor/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun TMC6300 Breakout modules">](oomp_normalized/presentation/module_square.svg)
+
+[Indicator](#indicator-blocks) | [Drive](#drive-blocks) | [Analog](#analog-blocks) | [Connector](#connector-blocks)
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [sparkfun](../../navigation/functional_block/indicator/activity/sparkfun/README.md) / [spar_a13824](../../navigation/functional_block/indicator/activity/sparkfun/spar_a13824/README.md) | [D3 BLUE](https://oom.lt/electronic_led_0603_blue) · [R1 2.2k](https://oom.lt/electronic_resistor_0603_2200_ohm) · S0 JUMPER-SMT_2_NC_TRACE_SILK (unmatched) |
+| [B2 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [sparkfun](../../navigation/functional_block/indicator/activity/sparkfun/README.md) / [spar_a13824_b2](../../navigation/functional_block/indicator/activity/sparkfun/spar_a13824_b2/README.md) | [D4 GREEN](https://oom.lt/electronic_led_0603_green) · [R14 330](https://oom.lt/electronic_resistor_0603_330_ohm) · D0 JUMPER-SMT_2_NC_TRACE_SILK (unmatched) |
+| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [sparkfun](../../navigation/functional_block/indicator/status/power/sparkfun/README.md) / [spar_a13824](../../navigation/functional_block/indicator/status/power/sparkfun/spar_a13824/README.md) | [D1 RED](https://oom.lt/electronic_led_0603_red) · [R3 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) · V0 JUMPER-SMT_2_NC_TRACE_SILK (unmatched) |
+
+### Drive blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · TMC6300](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [tmc6300](../../navigation/functional_block/drive/motor/tmc6300/README.md) / [sparkfun](../../navigation/functional_block/drive/motor/tmc6300/sparkfun/README.md) / [spar_a13824](../../navigation/functional_block/drive/motor/tmc6300/sparkfun/spar_a13824/README.md) | U1 TMC6300 (unmatched) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Current sense](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [current_sense](../../navigation/functional_block/analog/current_sense/README.md) / [sparkfun](../../navigation/functional_block/analog/current_sense/sparkfun/README.md) / [spar_a13824](../../navigation/functional_block/analog/current_sense/sparkfun/spar_a13824/README.md) | [R15 0.12](https://oom.lt/electronic_resistor_1206_0_12_ohm) (candidate) |
+| [B6 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [sparkfun](../../navigation/functional_block/analog/rail_bias/sparkfun/README.md) / [spar_a13824](../../navigation/functional_block/analog/rail_bias/sparkfun/spar_a13824/README.md) | [R10 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+| [B7 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [sparkfun](../../navigation/functional_block/analog/rail_bias/sparkfun/README.md) / [spar_a13824_b7](../../navigation/functional_block/analog/rail_bias/sparkfun/spar_a13824_b7/README.md) | [R5 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+| [B8 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [sparkfun](../../navigation/functional_block/analog/rail_bias/sparkfun/README.md) / [spar_a13824_b8](../../navigation/functional_block/analog/rail_bias/sparkfun/spar_a13824_b8/README.md) | [R6 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+| [B9 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [sparkfun](../../navigation/functional_block/analog/rail_bias/sparkfun/README.md) / [spar_a13824_b9](../../navigation/functional_block/analog/rail_bias/sparkfun/spar_a13824_b9/README.md) | [R7 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+| [B10 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [sparkfun](../../navigation/functional_block/analog/rail_bias/sparkfun/README.md) / [spar_a13824_b10](../../navigation/functional_block/analog/rail_bias/sparkfun/spar_a13824_b10/README.md) | [R8 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+| [B11 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [sparkfun](../../navigation/functional_block/analog/rail_bias/sparkfun/README.md) / [spar_a13824_b11](../../navigation/functional_block/analog/rail_bias/sparkfun/spar_a13824_b11/README.md) | [R9 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B12 · Three-phase controls](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_a13824](../../navigation/functional_block/connector/header/sparkfun/spar_a13824/README.md) | [J1 CONN_08LOCK_NO_SILK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+| [B13 · Phases and feedback](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_a13824_b13](../../navigation/functional_block/connector/header/sparkfun/spar_a13824_b13/README.md) | [J2 CONN_08LOCK_NO_SILK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

@@ -48,6 +48,48 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Qwiic_GPS-RTK)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2f6968) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_qwiic_gps_rtk_qwiic_gps_rtk_ublox_neo_m8_p_bottom_jig_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [test](../../navigation/board_pattern/test/README.md) / [fixture](../../navigation/board_pattern/test/fixture/README.md) / [sparkfun](../../navigation/board_pattern/test/fixture/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Qwiic GPS RTK ublox NEO M8 P Bottom Jig modules">](oomp_normalized/presentation/module_square.svg)
+
+[Analog](#analog-blocks) | [Connector](#connector-blocks) | [Indicator](#indicator-blocks) | [Input](#input-blocks)
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Signal switches](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2f6968&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [switch](../../navigation/functional_block/analog/switch/README.md) / [74lvc4066](../../navigation/functional_block/analog/switch/74lvc4066/README.md) / [sparkfun](../../navigation/functional_block/analog/switch/74lvc4066/sparkfun/README.md) / [spar_2f6968](../../navigation/functional_block/analog/switch/74lvc4066/sparkfun/spar_2f6968/README.md) | U2 74LVC4066 (unmatched) · J_SCL0 JUMPER-SMT_2_NO_NO-SILK (unmatched) · J_SCL1 JUMPER-SMT_2_NO_NO-SILK (unmatched) · J_SCL2 JUMPER-SMT_2_NO_NO-SILK (unmatched) · J_SDA0 JUMPER-SMT_2_NO_NO-SILK (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2f6968&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_2f6968](../../navigation/functional_block/connector/header/sparkfun/spar_2f6968/README.md) | [J1 CONN_07NO_SILK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+| [B3 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2f6968&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_2f6968_b3](../../navigation/functional_block/connector/header/sparkfun/spar_2f6968_b3/README.md) | [JP15 M06NO_SILK_FEMALE_PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B4 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2f6968&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_2f6968_b4](../../navigation/functional_block/connector/header/sparkfun/spar_2f6968_b4/README.md) | [J3 PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B5 · Test fixture](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2f6968&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [test_fixture](../../navigation/functional_block/connector/test_fixture/README.md) / [sparkfun](../../navigation/functional_block/connector/test_fixture/sparkfun/README.md) / [spar_2f6968](../../navigation/functional_block/connector/test_fixture/sparkfun/spar_2f6968/README.md) | U1 FLYING_JALAPENO (unmatched) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Status](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2f6968&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [sparkfun](../../navigation/functional_block/indicator/status/sparkfun/README.md) / [spar_2f6968](../../navigation/functional_block/indicator/status/sparkfun/spar_2f6968/README.md) | [MT_FAIL0 LED1206](https://oom.lt/electronic_led_1206) |
+| [B7 · Status](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2f6968&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [sparkfun](../../navigation/functional_block/indicator/status/sparkfun/README.md) / [spar_2f6968_b7](../../navigation/functional_block/indicator/status/sparkfun/spar_2f6968_b7/README.md) | [MT_PASS0 LED1206](https://oom.lt/electronic_led_1206) |
+| [B8 · Status](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2f6968&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [sparkfun](../../navigation/functional_block/indicator/status/sparkfun/README.md) / [spar_2f6968_b8](../../navigation/functional_block/indicator/status/sparkfun/spar_2f6968_b8/README.md) | [PT_FAIL0 LED1206](https://oom.lt/electronic_led_1206) |
+| [B9 · Status](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2f6968&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [sparkfun](../../navigation/functional_block/indicator/status/sparkfun/README.md) / [spar_2f6968_b9](../../navigation/functional_block/indicator/status/sparkfun/spar_2f6968_b9/README.md) | [PT_PASS0 LED1206](https://oom.lt/electronic_led_1206) |
+
+### Input blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · Touch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2f6968&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [touch](../../navigation/functional_block/input/touch/README.md) / [sparkfun](../../navigation/functional_block/input/touch/sparkfun/README.md) / [spar_2f6968](../../navigation/functional_block/input/touch/sparkfun/spar_2f6968/README.md) | BUTTON2 CAPSENSE_BUTTON_PAD_ONLY (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

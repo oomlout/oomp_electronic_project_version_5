@@ -64,6 +64,42 @@ Fabrication outputs have not been generated.
 [Original KICAD files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/SolderedElectronics/Obstacle-sensor-TCRT5000-breakout-hardware-design)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abd0ec) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_soldered_electronics_obstacle_sensor_tcrt5000_breakout_hardware_design_sensor_obstacle_tcrt5000_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [analog](../../navigation/board_pattern/sensor_breakout/analog/README.md) / [soldered_electronics](../../navigation/board_pattern/sensor_breakout/analog/soldered_electronics/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Obstacle Sensor TCRT5000 modules">](oomp_normalized/presentation/module_square.svg)
+
+[Sensor](#sensor-blocks) | [Analog](#analog-blocks) | [Indicator](#indicator-blocks) | [Connector](#connector-blocks)
+
+### Sensor blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Reflectance sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abd0ec&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [tcrt5000](../../navigation/functional_block/sensor/optical/tcrt5000/README.md) / [soldered_electronics](../../navigation/functional_block/sensor/optical/tcrt5000/soldered_electronics/README.md) / [sold_abd0ec](../../navigation/functional_block/sensor/optical/tcrt5000/soldered_electronics/sold_abd0ec/README.md) | [U1 tcrt5000L](https://oom.lt/electronic_sensor_tcrt5000_4_pin_vishay_tcrt5000l) · [R1 300R](https://oom.lt/electronic_resistor_0603_300_ohm) · [R3 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · LM393 threshold](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abd0ec&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [comparator](../../navigation/functional_block/analog/comparator/README.md) / [adjustable](../../navigation/functional_block/analog/comparator/adjustable/README.md) / [lm393](../../navigation/functional_block/analog/comparator/adjustable/lm393/README.md) / [soldered_electronics](../../navigation/functional_block/analog/comparator/adjustable/lm393/soldered_electronics/README.md) / [sold_abd0ec](../../navigation/functional_block/analog/comparator/adjustable/lm393/soldered_electronics/sold_abd0ec/README.md) | [U2 LM393](https://oom.lt/electronic_ic_logic_comparator_soic_8_lm393) · R2 tc33x-2-103e (unmatched) · [R4 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C1 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abd0ec&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [soldered_electronics](../../navigation/functional_block/indicator/activity/soldered_electronics/README.md) / [sold_ccb118](../../navigation/functional_block/indicator/activity/soldered_electronics/sold_ccb118/README.md) | [D1 purple](https://oom.lt/electronic_led_0402) · [R5 2k2](https://oom.lt/electronic_resistor_0402_2200_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Reflectance and threshold](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abd0ec&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [soldered_electronics](../../navigation/functional_block/connector/header/soldered_electronics/README.md) / [sold_abd0ec](../../navigation/functional_block/connector/header/soldered_electronics/sold_abd0ec/README.md) | [K1 HEADER_MALE_4X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

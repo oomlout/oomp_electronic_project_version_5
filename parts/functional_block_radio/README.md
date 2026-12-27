@@ -1,5 +1,19 @@
 
 
+<!-- square:start -->
+## Browse this branch
+
+[Browse by function](../../docs/functional_blocks/radio/README.md) · [functional_block](../../navigation/functional_block/README.md) / [radio](../../navigation/functional_block/radio/README.md)
+
+[<img width="360" src="../oomp_project_github_sparkfun_copernicus_ii_dip_module_copernicus_dip_breakout_current/oomp_normalized/presentation/module_square.svg" alt="bb6998 modules">](../oomp_project_github_sparkfun_copernicus_ii_dip_module_copernicus_dip_breakout_current/README.md#inside-the-board)
+
+[Copernicus DIP Breakout · bb6998](../oomp_project_github_sparkfun_copernicus_ii_dip_module_copernicus_dip_breakout_current/README.md#inside-the-board) · [Open B8 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bb6998&block=B8)
+
+[Spark Fun Artemis · 67fd51](../oomp_project_github_sparkfun_spark_fun_artemis_spark_fun_artemis_current/README.md#inside-the-board) · [sparkfun nrf52832 breakout · f552a2](../oomp_project_github_sparkfun_n_rf52832_breakout_sparkfun_nrf52832_breakout_current/README.md#inside-the-board)
+<!-- square:end -->
+
+
+
 <!-- catalogue-blocks:start -->
 # Radio
 

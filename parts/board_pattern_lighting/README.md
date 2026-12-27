@@ -1,5 +1,19 @@
 
 
+<!-- square:start -->
+## Browse this branch
+
+[Browse by function](../../docs/functional_blocks/README.md) · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md)
+
+[<img width="360" src="../oomp_project_github_sparkfun_ws2812_breakout_spark_funws2812b_breakout_current/oomp_normalized/presentation/module_square.svg" alt="9cb623 modules">](../oomp_project_github_sparkfun_ws2812_breakout_spark_funws2812b_breakout_current/README.md#inside-the-board)
+
+[Spark Funws2812b Breakout · 9cb623](../oomp_project_github_sparkfun_ws2812_breakout_spark_funws2812b_breakout_current/README.md#inside-the-board) · [Open square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9cb623)
+
+[Adafruit Neo Pixel Ring 12 · 178a0c](../oomp_project_github_adafruit_adafruit_neo_pixel_ring_adafruit_neo_pixel_ring_12_current/README.md#inside-the-board)
+<!-- square:end -->
+
+
+
 <!-- catalogue-blocks:start -->
 # Lighting
 

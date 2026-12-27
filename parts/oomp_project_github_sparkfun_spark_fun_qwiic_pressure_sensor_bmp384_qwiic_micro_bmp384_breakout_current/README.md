@@ -55,3 +55,39 @@ Fabrication outputs have not been generated.
 
 U1 ties CSB to VDD and routes INT to J2, while TP1 to TP4 repeat the four J1 contacts. CSB is tied to VDD despite the SPI table. Confirm J2 and J3 fit the 0.7 mm drills before using the BOM.
 <!-- oomp:blocks:end -->
+
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fc6419) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_qwiic_micro_bmp384_breakout_current/functional_blocks.html)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="SparkFun Micro BMP384 modules">](oomp_normalized/presentation/module_square.svg)
+
+[Connector](#connector-blocks) | [Sensor](#sensor-blocks) | [Communication](#communication-blocks) | [Indicator](#indicator-blocks)
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Qwiic port](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fc6419&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [qwiic](../../navigation/functional_block/connector/i2c/qwiic/README.md) / [sparkfun](../../navigation/functional_block/connector/i2c/qwiic/sparkfun/README.md) / [qwiic](../../navigation/functional_block/connector/i2c/qwiic/sparkfun/qwiic/README.md) / [spar_19833](../../navigation/functional_block/connector/i2c/qwiic/sparkfun/qwiic/spar_19833/README.md) | [J1 QWIIC_RIGHT_ANGLE](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) |
+| [B6 · Extra contacts](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fc6419&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [auxiliary](../../navigation/functional_block/connector/header/auxiliary/README.md) / [sparkfun](../../navigation/functional_block/connector/header/auxiliary/sparkfun/README.md) / [qwiic](../../navigation/functional_block/connector/header/auxiliary/sparkfun/qwiic/README.md) / [spar_19833](../../navigation/functional_block/connector/header/auxiliary/sparkfun/qwiic/spar_19833/README.md) | [J2 ](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) · [J3 ](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) · TP1 TEST-POINT3 (unmatched) · TP2 TEST-POINT3 (unmatched) · TP3 TEST-POINT3 (unmatched) · TP4 TEST-POINT3 (unmatched) |
+
+### Sensor blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · BMP384](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fc6419&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [bmp384](../../navigation/functional_block/sensor/environmental/bmp384/README.md) / [sparkfun](../../navigation/functional_block/sensor/environmental/bmp384/sparkfun/README.md) / [qwiic](../../navigation/functional_block/sensor/environmental/bmp384/sparkfun/qwiic/README.md) / [spar_19833](../../navigation/functional_block/sensor/environmental/bmp384/sparkfun/qwiic/spar_19833/README.md) | U1 BMP384 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
+
+### Communication blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Address select](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fc6419&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [handshake](../../navigation/functional_block/communication/handshake/README.md) / [cs_address](../../navigation/functional_block/communication/handshake/cs_address/README.md) / [sparkfun](../../navigation/functional_block/communication/handshake/cs_address/sparkfun/README.md) / [qwiic](../../navigation/functional_block/communication/handshake/cs_address/sparkfun/qwiic/README.md) / [spar_19662](../../navigation/functional_block/communication/handshake/cs_address/sparkfun/qwiic/spar_19662/README.md) | JP1 ADR (unmatched) · [R3 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R4 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) |
+| [B4 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fc6419&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [sparkfun](../../navigation/functional_block/communication/i2c/pullups/sparkfun/README.md) / [qwiic](../../navigation/functional_block/communication/i2c/pullups/sparkfun/qwiic/README.md) / [spar_19662](../../navigation/functional_block/communication/i2c/pullups/sparkfun/qwiic/spar_19662/README.md) | [R1 2.2k](https://oom.lt/electronic_resistor_0402_2200_ohm) · [R2 2.2k](https://oom.lt/electronic_resistor_0402_2200_ohm) · JP2 I2C (unmatched) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Power light](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fc6419&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [sparkfun](../../navigation/functional_block/indicator/status/power/sparkfun/README.md) / [qwiic](../../navigation/functional_block/indicator/status/power/sparkfun/qwiic/README.md) / [spar_19662](../../navigation/functional_block/indicator/status/power/sparkfun/qwiic/spar_19662/README.md) | [D1 RED](https://oom.lt/electronic_led_0402_red) · [R5 1k](https://oom.lt/electronic_resistor_0402_1000_ohm) · JP3 LED (unmatched) |
+<!-- square:end -->

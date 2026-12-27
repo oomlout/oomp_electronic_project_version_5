@@ -44,6 +44,36 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Papilio_VGA_Wing)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a2c27) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_papilio_vga_wing_papilio_vga_wing_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [video](../../navigation/board_pattern/passive_adapter/video/README.md) / [sparkfun](../../navigation/board_pattern/passive_adapter/video/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Papilio VGA Wing modules">](oomp_normalized/presentation/module_square.svg)
+
+[Analog](#analog-blocks) | [Connector](#connector-blocks)
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · RED sum](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a2c27&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [sparkfun](../../navigation/functional_block/analog/resistor/sparkfun/README.md) / [spar_8a2c27](../../navigation/functional_block/analog/resistor/sparkfun/spar_8a2c27/README.md) | [R3 270](https://oom.lt/electronic_resistor_0402_270_ohm) · [R6 270](https://oom.lt/electronic_resistor_0402_270_ohm) |
+| [B2 · GREEN sum](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a2c27&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [sparkfun](../../navigation/functional_block/analog/resistor/sparkfun/README.md) / [spar_8a2c27_b2](../../navigation/functional_block/analog/resistor/sparkfun/spar_8a2c27_b2/README.md) | [R4 270](https://oom.lt/electronic_resistor_0402_270_ohm) · [R7 270](https://oom.lt/electronic_resistor_0402_270_ohm) |
+| [B3 · BLUE sum](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a2c27&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [sparkfun](../../navigation/functional_block/analog/resistor/sparkfun/README.md) / [spar_8a2c27_b3](../../navigation/functional_block/analog/resistor/sparkfun/spar_8a2c27_b3/README.md) | [R5 270](https://oom.lt/electronic_resistor_0402_270_ohm) · [R8 270](https://oom.lt/electronic_resistor_0402_270_ohm) |
+| [B4 · Series resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a2c27&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [series_resistor](../../navigation/functional_block/analog/series_resistor/README.md) / [sparkfun](../../navigation/functional_block/analog/series_resistor/sparkfun/README.md) / [spar_8a2c27](../../navigation/functional_block/analog/series_resistor/sparkfun/spar_8a2c27/README.md) | [R1 82.5](https://oom.lt/electronic_resistor_0402_82_5_ohm) (candidate) |
+| [B5 · Series resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a2c27&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [series_resistor](../../navigation/functional_block/analog/series_resistor/README.md) / [sparkfun](../../navigation/functional_block/analog/series_resistor/sparkfun/README.md) / [spar_8a2c27_b5](../../navigation/functional_block/analog/series_resistor/sparkfun/spar_8a2c27_b5/README.md) | [R2 82.5](https://oom.lt/electronic_resistor_0402_82_5_ohm) (candidate) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · D sub](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a2c27&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [d_sub](../../navigation/functional_block/connector/d_sub/README.md) / [sparkfun](../../navigation/functional_block/connector/d_sub/sparkfun/README.md) / [spar_8a2c27](../../navigation/functional_block/connector/d_sub/sparkfun/spar_8a2c27/README.md) | JP3 DB15 (unmatched) |
+| [B7 · Wing power](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a2c27&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_f00eb8](../../navigation/functional_block/connector/header/sparkfun/spar_f00eb8/README.md) | [JP1 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B8 · VGA controls](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a2c27&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_8a2c27](../../navigation/functional_block/connector/header/sparkfun/spar_8a2c27/README.md) | [JP2 M081X08](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

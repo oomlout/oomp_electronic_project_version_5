@@ -45,6 +45,44 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit-BMP183-Breakout-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d6cbe3) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_bmp183_breakout_pcb_adafruit_bmp183_breakout_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [adafruit](../../navigation/board_pattern/sensor_breakout/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit BMP183 Breakout modules">](oomp_normalized/presentation/module_square.svg)
+
+[Level translation](#level-translation-blocks) | [Power supply](#power-supply-blocks) | [Sensor](#sensor-blocks) | [Connector](#connector-blocks)
+
+### Level translation blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Clock diode](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d6cbe3&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [diode](../../navigation/functional_block/level_translation/diode/README.md) / [adafruit](../../navigation/functional_block/level_translation/diode/adafruit/README.md) / [adaf_d6cbe3](../../navigation/functional_block/level_translation/diode/adafruit/adaf_d6cbe3/README.md) | [D2 1n4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) (candidate) · [R1 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B2 · Data diode](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d6cbe3&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [diode](../../navigation/functional_block/level_translation/diode/README.md) / [adafruit](../../navigation/functional_block/level_translation/diode/adafruit/README.md) / [adaf_d6cbe3_b2](../../navigation/functional_block/level_translation/diode/adafruit/adaf_d6cbe3_b2/README.md) | [D3 1n4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) (candidate) · [R4 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B6 · Diode](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d6cbe3&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [diode](../../navigation/functional_block/level_translation/diode/README.md) / [adafruit](../../navigation/functional_block/level_translation/diode/adafruit/README.md) / [adaf_d6cbe3_b6](../../navigation/functional_block/level_translation/diode/adafruit/adaf_d6cbe3_b6/README.md) | [D1 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) (candidate) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · MIC5225-3.3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d6cbe3&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic522533](../../navigation/functional_block/power_supply/linear_regulator/mic522533/README.md) / [adafruit](../../navigation/functional_block/power_supply/linear_regulator/mic522533/adafruit/README.md) / [adaf_c88f3e_b3](../../navigation/functional_block/power_supply/linear_regulator/mic522533/adafruit/adaf_c88f3e_b3/README.md) | U2 MIC5225-3.3 (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+### Sensor blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · BMP183](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d6cbe3&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [bmp183](../../navigation/functional_block/sensor/environmental/bmp183/README.md) / [adafruit](../../navigation/functional_block/sensor/environmental/bmp183/adafruit/README.md) / [adaf_d6cbe3](../../navigation/functional_block/sensor/environmental/bmp183/adafruit/adaf_d6cbe3/README.md) | U3 BMP183 (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · BMP183 SPI](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d6cbe3&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_d6cbe3](../../navigation/functional_block/connector/header/adafruit/adaf_d6cbe3/README.md) | [JP2 HEADER-1X770MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

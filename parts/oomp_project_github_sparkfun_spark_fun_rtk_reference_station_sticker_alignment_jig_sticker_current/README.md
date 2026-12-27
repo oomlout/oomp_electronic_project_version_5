@@ -50,6 +50,18 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/SparkFun_RTK_Reference_Station)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c05c24) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_rtk_reference_station_sticker_alignment_jig_sticker_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [non_electrical](../../navigation/board_pattern/non_electrical/README.md) / [mechanical](../../navigation/board_pattern/non_electrical/mechanical/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Sticker Alignment Jig Sticker modules">](oomp_normalized/presentation/module_square.svg)
+
+Non-electrical board.
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

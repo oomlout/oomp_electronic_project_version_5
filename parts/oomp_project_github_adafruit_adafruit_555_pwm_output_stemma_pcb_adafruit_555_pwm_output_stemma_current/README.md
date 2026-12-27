@@ -55,6 +55,52 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit-555-PWM-Output-STEMMA-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a99137) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_555_pwm_output_stemma_pcb_adafruit_555_pwm_output_stemma_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [clock](../../navigation/board_pattern/clock/README.md) / [timer](../../navigation/board_pattern/clock/timer/README.md) / [adafruit](../../navigation/board_pattern/clock/timer/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit 555 PWM Output STEMMA modules">](oomp_normalized/presentation/module_square.svg)
+
+[Clock](#clock-blocks) | [Indicator](#indicator-blocks) | [Power supply](#power-supply-blocks) | [Connector](#connector-blocks) | [Logic](#logic-blocks)
+
+### Clock blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · PWM timer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a99137&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [timer](../../navigation/functional_block/clock/timer/README.md) / [tlc555](../../navigation/functional_block/clock/timer/tlc555/README.md) / [adafruit](../../navigation/functional_block/clock/timer/tlc555/adafruit/README.md) / [adaf_a99137](../../navigation/functional_block/clock/timer/tlc555/adafruit/adaf_a99137/README.md) | IC1 TLC555 (unmatched) · [C3 10 nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · SW1 SLIDE_SWITCH (unmatched) · R2 3314J-1-503E 50K (unmatched) · [R4 1Mohm](https://oom.lt/electronic_resistor_0603_1000000_ohm) · [R5 2.8K](https://oom.lt/electronic_resistor_0603_2800_ohm) (candidate) · [C2 1 uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C4 10 nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a99137&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [adafruit](../../navigation/functional_block/indicator/status/power/adafruit/README.md) / [adaf_a99137](../../navigation/functional_block/indicator/status/power/adafruit/adaf_a99137/README.md) | [D2 GREEN](https://oom.lt/electronic_led_0603_green) · [R3 33K](https://oom.lt/electronic_resistor_0603_33000_ohm) · SJ1 SOLDERJUMPER_CLOSED (unmatched) |
+| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a99137&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [adafruit](../../navigation/functional_block/indicator/activity/adafruit/README.md) / [adaf_8776b1](../../navigation/functional_block/indicator/activity/adafruit/adaf_8776b1/README.md) | [D1 RED](https://oom.lt/electronic_led_0603_red) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · SJ2 SOLDERJUMPER_CLOSED (unmatched) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · MIC5225-5.0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a99137&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic5225](../../navigation/functional_block/power_supply/linear_regulator/mic5225/README.md) / [adafruit](../../navigation/functional_block/power_supply/linear_regulator/mic5225/adafruit/README.md) / [adaf_a99137](../../navigation/functional_block/power_supply/linear_regulator/mic5225/adafruit/adaf_a99137/README.md) | U2 MIC5225-5.0 (unmatched) · [C5 1 uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B9 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a99137&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [adafruit](../../navigation/functional_block/power_supply/bypass/adafruit/README.md) / [adaf_f1f7d9_b18_revision_2](../../navigation/functional_block/power_supply/bypass/adafruit/adaf_f1f7d9_b18_revision_2/README.md) | [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · PWM output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a99137&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_8776b1](../../navigation/functional_block/connector/header/adafruit/adaf_8776b1/README.md) | [JP1 0.1" Header](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B6 · PWM output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a99137&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_b08476](../../navigation/functional_block/connector/header/adafruit/adaf_b08476/README.md) | [JP2 0.1" Header](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B7 · Jst](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a99137&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [adafruit](../../navigation/functional_block/connector/jst/adafruit/README.md) / [adaf_7e0ec4](../../navigation/functional_block/connector/jst/adafruit/adaf_7e0ec4/README.md) | X4 JST PH 3 (unmatched) |
+
+### Logic blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · 74hc1g04](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a99137&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [inverter](../../navigation/functional_block/logic/inverter/README.md) / [74hc1g04](../../navigation/functional_block/logic/inverter/74hc1g04/README.md) / [adafruit](../../navigation/functional_block/logic/inverter/74hc1g04/adafruit/README.md) / [adaf_a99137](../../navigation/functional_block/logic/inverter/74hc1g04/adafruit/adaf_a99137/README.md) | U1 74HC1G04 (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

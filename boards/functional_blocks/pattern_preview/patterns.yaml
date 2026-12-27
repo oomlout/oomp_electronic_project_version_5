@@ -1,0 +1,19 @@
+# Two proposed patterns for the three example projects.
+# Each key requires evidence for a role. The value is a taxonomy prefix
+# within functional_block. Multiple roles can use the same instance.
+patterns:
+  - path: [board_pattern, lighting, addressable_led]
+    name: Addressable LED
+    requires:
+      addressable_pixel: indicator/addressable_led
+      external_pixel_command: connector
+      pixel_supply_and_return: connector
+    optional: [data_output, supply_bypass, regulator]
+  - path: [board_pattern, mcu_breakout, usb_c]
+    name: MCU breakout · USB-C
+    requires:
+      microcontroller: controller/microcontroller
+      programming_access: programming/boot
+      exposed_io: connector
+      usb_c_data: connector/usb
+    optional: [indicator, regulator, test_contacts]

@@ -67,6 +67,33 @@ The last fabrication report lists **72 DRC violations** (0 errors and 72 warning
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit_Learning_System_Guides)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=37e80f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_learning_system_guides_joy_button_pcb_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [adafruit](../../navigation/board_pattern/input/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="joy button pcb modules">](oomp_normalized/presentation/module_square.svg)
+
+[Connector](#connector-blocks) | [Input](#input-blocks)
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=37e80f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_37e80f](../../navigation/functional_block/connector/header/adafruit/adaf_37e80f/README.md) | [HEADER0 PINHD-1X6](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+
+### Input blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=37e80f&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [adafruit](../../navigation/functional_block/input/switch/adafruit/README.md) / [adaf_37e80f](../../navigation/functional_block/input/switch/adafruit/adaf_37e80f/README.md) | S1 SOFT_SWITCH (unmatched) |
+| [B3 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=37e80f&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [adafruit](../../navigation/functional_block/input/switch/adafruit/README.md) / [adaf_37e80f_b3](../../navigation/functional_block/input/switch/adafruit/adaf_37e80f_b3/README.md) | S2 SOFT_SWITCH (unmatched) |
+| [B4 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=37e80f&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [adafruit](../../navigation/functional_block/input/switch/adafruit/README.md) / [adaf_37e80f_b4](../../navigation/functional_block/input/switch/adafruit/adaf_37e80f_b4/README.md) | S3 SOFT_SWITCH (unmatched) |
+| [B5 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=37e80f&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [adafruit](../../navigation/functional_block/input/switch/adafruit/README.md) / [adaf_37e80f_b5](../../navigation/functional_block/input/switch/adafruit/adaf_37e80f_b5/README.md) | S4 SOFT_SWITCH (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

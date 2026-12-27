@@ -41,6 +41,30 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/LMD1820x_Breakout)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca7233) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_lmd1820x_breakout_spark_fun_lmd1820x_breakout_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [motor_driver](../../navigation/board_pattern/motor_driver/README.md) / [sparkfun](../../navigation/board_pattern/motor_driver/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun LMD1820x Breakout modules">](oomp_normalized/presentation/module_square.svg)
+
+[Drive](#drive-blocks) | [Connector](#connector-blocks)
+
+### Drive blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · LMD1820X](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca7233&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [lmd1820x](../../navigation/functional_block/drive/motor/lmd1820x/README.md) / [sparkfun](../../navigation/functional_block/drive/motor/lmd1820x/sparkfun/README.md) / [spar_ca7233](../../navigation/functional_block/drive/motor/lmd1820x/sparkfun/spar_ca7233/README.md) | U$1 LMD1820X (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca7233&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_ca7233](../../navigation/functional_block/connector/header/sparkfun/spar_ca7233/README.md) | [JP1 M11PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_11_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

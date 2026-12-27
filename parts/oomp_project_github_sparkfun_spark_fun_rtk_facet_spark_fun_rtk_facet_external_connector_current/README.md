@@ -65,6 +65,52 @@ Fabrication outputs have not been generated.
 [Original KICAD files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/SparkFun_RTK_Facet)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=173bc5) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_external_connector_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [rtk_adapter](../../navigation/board_pattern/interface/rtk_adapter/README.md) / [sparkfun](../../navigation/board_pattern/interface/rtk_adapter/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun RTK Facet External Connector modules">](oomp_normalized/presentation/module_square.svg)
+
+[Connector](#connector-blocks) | [Analog](#analog-blocks) | [Configuration](#configuration-blocks) | [Protection](#protection-blocks)
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · I2C access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=173bc5&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [qwiic](../../navigation/functional_block/connector/i2c/qwiic/README.md) / [sparkfun](../../navigation/functional_block/connector/i2c/qwiic/sparkfun/README.md) / [spar_173bc5](../../navigation/functional_block/connector/i2c/qwiic/sparkfun/spar_173bc5/README.md) | [J4 Qwiic](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_black_jst_sm04b_srss_tb) |
+| [B5 · Flex](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=173bc5&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [flex](../../navigation/functional_block/connector/flex/README.md) / [sparkfun](../../navigation/functional_block/connector/flex/sparkfun/README.md) / [spar_173bc5](../../navigation/functional_block/connector/flex/sparkfun/spar_173bc5/README.md) | J1 Conn_01x12_FPC_0.5mm (unmatched) |
+| [B6 · Flex](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=173bc5&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [flex](../../navigation/functional_block/connector/flex/README.md) / [sparkfun](../../navigation/functional_block/connector/flex/sparkfun/README.md) / [spar_173bc5_b6](../../navigation/functional_block/connector/flex/sparkfun/spar_173bc5_b6/README.md) | J3 Conn_01x12_FPC_0.5mm (unmatched) |
+| [B7 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=173bc5&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_173bc5](../../navigation/functional_block/connector/header/sparkfun/spar_173bc5/README.md) | [J11 Conn_01x04](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B8 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=173bc5&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_173bc5_b8](../../navigation/functional_block/connector/header/sparkfun/spar_173bc5_b8/README.md) | [J12 Conn_01x04](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B9 · Uart](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=173bc5&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [uart](../../navigation/functional_block/connector/uart/README.md) / [sparkfun](../../navigation/functional_block/connector/uart/sparkfun/README.md) / [spar_173bc5](../../navigation/functional_block/connector/uart/sparkfun/spar_173bc5/README.md) | J2 JST_Locking_4 (unmatched) |
+| [B10 · Uart](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=173bc5&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [uart](../../navigation/functional_block/connector/uart/README.md) / [sparkfun](../../navigation/functional_block/connector/uart/sparkfun/README.md) / [spar_173bc5_b10](../../navigation/functional_block/connector/uart/sparkfun/spar_173bc5_b10/README.md) | J9 JST_Locking_4 (unmatched) |
+| [B11 · Usb](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=173bc5&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [sparkfun](../../navigation/functional_block/connector/usb/sparkfun/README.md) / [spar_173bc5](../../navigation/functional_block/connector/usb/sparkfun/spar_173bc5/README.md) | [J5 USB_C_Receptacle](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=173bc5&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [sparkfun](../../navigation/functional_block/analog/rail_bias/sparkfun/README.md) / [spar_173bc5](../../navigation/functional_block/analog/rail_bias/sparkfun/spar_173bc5/README.md) | [R16 5.1k](https://oom.lt/electronic_resistor_0603_5100_ohm) |
+| [B3 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=173bc5&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [sparkfun](../../navigation/functional_block/analog/rail_bias/sparkfun/README.md) / [spar_173bc5_b3](../../navigation/functional_block/analog/rail_bias/sparkfun/spar_173bc5_b3/README.md) | [R17 5.1k](https://oom.lt/electronic_resistor_0603_5100_ohm) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=173bc5&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [sparkfun](../../navigation/functional_block/configuration/strap/sparkfun/README.md) / [spar_173bc5](../../navigation/functional_block/configuration/strap/sparkfun/spar_173bc5/README.md) | JP0 Measure (unmatched) |
+
+### Protection blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B12 · Overcurrent](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=173bc5&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [overcurrent](../../navigation/functional_block/protection/overcurrent/README.md) / [sparkfun](../../navigation/functional_block/protection/overcurrent/sparkfun/README.md) / [spar_173bc5](../../navigation/functional_block/protection/overcurrent/sparkfun/spar_173bc5/README.md) | [F1 6V/0.5A/1A](https://oom.lt/electronic_fuse_0805_resettable) |
+| [B13 · Overcurrent](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=173bc5&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [overcurrent](../../navigation/functional_block/protection/overcurrent/README.md) / [sparkfun](../../navigation/functional_block/protection/overcurrent/sparkfun/README.md) / [spar_173bc5_b13](../../navigation/functional_block/protection/overcurrent/sparkfun/spar_173bc5_b13/README.md) | [F3 6V/2.0A/4.0A](https://oom.lt/electronic_fuse_1210_resettable) |
+| [B14 · Transient suppression](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=173bc5&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [transient_suppression](../../navigation/functional_block/protection/transient_suppression/README.md) / [sparkfun](../../navigation/functional_block/protection/transient_suppression/sparkfun/README.md) / [spar_173bc5](../../navigation/functional_block/protection/transient_suppression/sparkfun/spar_173bc5/README.md) | [D1 DT1042-04SO](https://oom.lt/electronic_diode_tvs_array_sot_26_diodes_incorporated_dt1042_04so) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

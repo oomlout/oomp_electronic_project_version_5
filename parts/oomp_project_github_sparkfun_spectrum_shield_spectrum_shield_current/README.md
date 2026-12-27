@@ -53,6 +53,60 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Spectrum_Shield)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spectrum_shield_spectrum_shield_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio_shield](../../navigation/board_pattern/audio_shield/README.md) / [analyzer](../../navigation/board_pattern/audio_shield/analyzer/README.md) / [sparkfun](../../navigation/board_pattern/audio_shield/analyzer/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spectrum Shield modules">](oomp_normalized/presentation/module_square.svg)
+
+[Audio](#audio-blocks) | [Indicator](#indicator-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks) | [Input](#input-blocks) | [Power supply](#power-supply-blocks)
+
+### Audio blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Spectrum channel](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [spectrum_analyzer](../../navigation/functional_block/audio/spectrum_analyzer/README.md) / [msgeq7](../../navigation/functional_block/audio/spectrum_analyzer/msgeq7/README.md) / [sparkfun](../../navigation/functional_block/audio/spectrum_analyzer/msgeq7/sparkfun/README.md) / [spar_ce1ace](../../navigation/functional_block/audio/spectrum_analyzer/msgeq7/sparkfun/spar_ce1ace/README.md) | U2 MSGEQ7SOIC (unmatched) · [C1 1nF](https://oom.lt/electronic_capacitor_0603_1_nano_farad) · [C2 33pF](https://oom.lt/electronic_capacitor_0603_33_pico_farad) · [C6 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R2 200k](https://oom.lt/electronic_resistor_0603_200000_ohm) |
+| [B2 · Spectrum channel](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [spectrum_analyzer](../../navigation/functional_block/audio/spectrum_analyzer/README.md) / [msgeq7](../../navigation/functional_block/audio/spectrum_analyzer/msgeq7/README.md) / [sparkfun](../../navigation/functional_block/audio/spectrum_analyzer/msgeq7/sparkfun/README.md) / [spar_ce1ace_b2](../../navigation/functional_block/audio/spectrum_analyzer/msgeq7/sparkfun/spar_ce1ace_b2/README.md) | U3 MSGEQ7SOIC (unmatched) · [C3 1nF](https://oom.lt/electronic_capacitor_0603_1_nano_farad) · [C4 33pF](https://oom.lt/electronic_capacitor_0603_33_pico_farad) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R1 200k](https://oom.lt/electronic_resistor_0603_200000_ohm) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [sparkfun](../../navigation/functional_block/indicator/status/power/sparkfun/README.md) / [spar_ce1ace](../../navigation/functional_block/indicator/status/power/sparkfun/spar_ce1ace/README.md) | [D1 RED](https://oom.lt/electronic_led_0603_red) · [R3 330](https://oom.lt/electronic_resistor_0603_330_ohm) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [sparkfun](../../navigation/functional_block/configuration/strap/sparkfun/README.md) / [spar_ce1ace](../../navigation/functional_block/configuration/strap/sparkfun/spar_ce1ace/README.md) | [AUDIO_IN0 JUMPER-3PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Arduino](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [arduino](../../navigation/functional_block/connector/arduino/README.md) / [sparkfun](../../navigation/functional_block/connector/arduino/sparkfun/README.md) / [spar_ce1ace](../../navigation/functional_block/connector/arduino/sparkfun/spar_ce1ace/README.md) | U1 ARDUINO_R3_SHIELD (unmatched) |
+| [B6 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [sparkfun](../../navigation/functional_block/connector/contact/sparkfun/README.md) / [spar_ce1ace](../../navigation/functional_block/connector/contact/sparkfun/spar_ce1ace/README.md) | JP1 3.5mm Audio Jack (unmatched) |
+| [B7 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [sparkfun](../../navigation/functional_block/connector/contact/sparkfun/README.md) / [spar_ce1ace](../../navigation/functional_block/connector/contact/sparkfun/spar_ce1ace/README.md) | JP6 3.5mm Audio Jack (unmatched) |
+| [B8 · Digital I/O](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_ce1ace](../../navigation/functional_block/connector/header/sparkfun/spar_ce1ace/README.md) | [JP2 M02PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+| [B9 · Digital I/O](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_ce1ace_b9](../../navigation/functional_block/connector/header/sparkfun/spar_ce1ace_b9/README.md) | [JP3 M06SIP](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+
+### Input blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [sparkfun](../../navigation/functional_block/input/switch/sparkfun/README.md) / [spar_ce1ace](../../navigation/functional_block/input/switch/sparkfun/spar_ce1ace/README.md) | S1 TAC_SWITCHSMD (unmatched) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B11 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [sparkfun](../../navigation/functional_block/power_supply/bypass/sparkfun/README.md) / [spar_1b639e](../../navigation/functional_block/power_supply/bypass/sparkfun/spar_1b639e/README.md) | [C7 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B12 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [sparkfun](../../navigation/functional_block/power_supply/bypass/sparkfun/README.md) / [spar_1b639e](../../navigation/functional_block/power_supply/bypass/sparkfun/spar_1b639e/README.md) | [C8 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

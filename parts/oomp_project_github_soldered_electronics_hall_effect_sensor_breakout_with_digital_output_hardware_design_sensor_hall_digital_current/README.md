@@ -57,6 +57,30 @@ Fabrication outputs have not been generated.
 [Original KICAD files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/SolderedElectronics/Hall-effect-sensor-breakout-with-digital-output-hardware-design)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ac9e2d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_digital_output_hardware_design_sensor_hall_digital_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [soldered_electronics](../../navigation/board_pattern/sensor_breakout/soldered_electronics/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Hall Effect Digital Output modules">](oomp_normalized/presentation/module_square.svg)
+
+[Sensor](#sensor-blocks) | [Connector](#connector-blocks)
+
+### Sensor blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Hall sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ac9e2d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [magnetic](../../navigation/functional_block/sensor/magnetic/README.md) / [si7201](../../navigation/functional_block/sensor/magnetic/si7201/README.md) / [soldered_electronics](../../navigation/functional_block/sensor/magnetic/si7201/soldered_electronics/README.md) / [sold_ac9e2d](../../navigation/functional_block/sensor/magnetic/si7201/soldered_electronics/sold_ac9e2d/README.md) | [U1 SI7201-B-06-IV](https://oom.lt/electronic_ic_sensor_hall_effect_sot_23_silicon_labs_si7201_b_06_iv) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Digital Hall output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ac9e2d&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [soldered_electronics](../../navigation/functional_block/connector/header/soldered_electronics/README.md) / [sold_566391](../../navigation/functional_block/connector/header/soldered_electronics/sold_566391/README.md) | [K1 HEADER_MALE_3X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

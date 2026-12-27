@@ -69,6 +69,49 @@ The last fabrication report lists **58 DRC violations** (1 errors and 57 warning
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/DS1307-breakout-board)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fbea0) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_ds1307_breakout_board_ds1307_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [clock](../../navigation/board_pattern/clock/README.md) / [realtime](../../navigation/board_pattern/clock/realtime/README.md) / [i2c](../../navigation/board_pattern/clock/realtime/i2c/README.md) / [adafruit](../../navigation/board_pattern/clock/realtime/i2c/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="DS1307 modules">](oomp_normalized/presentation/module_square.svg)
+
+[Communication](#communication-blocks) | [Clock](#clock-blocks) | [Battery](#battery-blocks) | [Connector](#connector-blocks) | [Power supply](#power-supply-blocks)
+
+### Communication blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fbea0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [adafruit](../../navigation/functional_block/communication/i2c/pullups/adafruit/README.md) / [adaf_0fbea0](../../navigation/functional_block/communication/i2c/pullups/adafruit/adaf_0fbea0/README.md) | R2 2.2K (unmatched) · R1 2.2k (unmatched) |
+
+### Clock blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · DS1307](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fbea0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [realtime](../../navigation/functional_block/clock/realtime/README.md) / [ds1307](../../navigation/functional_block/clock/realtime/ds1307/README.md) / [adafruit](../../navigation/functional_block/clock/realtime/ds1307/adafruit/README.md) / [adaf_0fbea0](../../navigation/functional_block/clock/realtime/ds1307/adafruit/adaf_0fbea0/README.md) | IC3 DS1307 (unmatched) |
+| [B4 · Crystal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fbea0&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [crystal](../../navigation/functional_block/clock/crystal/README.md) / [adafruit](../../navigation/functional_block/clock/crystal/adafruit/README.md) / [adaf_0fbea0](../../navigation/functional_block/clock/crystal/adafruit/adaf_0fbea0/README.md) | Q1 32.768 (unmatched) |
+
+### Battery blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Coin cell](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fbea0&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [adafruit](../../navigation/functional_block/battery/coin_cell/adafruit/README.md) / [adaf_0fbea0](../../navigation/functional_block/battery/coin_cell/adafruit/adaf_0fbea0/README.md) | BAT0 CR1220 (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fbea0&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_0fbea0](../../navigation/functional_block/connector/header/adafruit/adaf_0fbea0/README.md) | [JP2 PINHD-1X5](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fbea0&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [adafruit](../../navigation/functional_block/power_supply/bypass/adafruit/README.md) / [adaf_0fbea0](../../navigation/functional_block/power_supply/bypass/adafruit/adaf_0fbea0/README.md) | C1 0.1uF (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

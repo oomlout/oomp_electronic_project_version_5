@@ -62,6 +62,38 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Serial_Alphanumeric_Display_Driver)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=936b9e) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_serial_alphanumeric_display_driver_serial_alphanumeric_display_driver_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [sparkfun](../../navigation/board_pattern/display_breakout/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Serial Alphanumeric Display Driver modules">](oomp_normalized/presentation/module_square.svg)
+
+[Display](#display-blocks) | [Power supply](#power-supply-blocks) | [Connector](#connector-blocks)
+
+### Display blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Segment driver](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=936b9e&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [led_driver](../../navigation/functional_block/display/led_driver/README.md) / [a6282](../../navigation/functional_block/display/led_driver/a6282/README.md) / [sparkfun](../../navigation/functional_block/display/led_driver/a6282/sparkfun/README.md) / [spar_936b9e](../../navigation/functional_block/display/led_driver/a6282/sparkfun/spar_936b9e/README.md) | U3 A6282-LP (unmatched) · [R1 4.7k](https://oom.lt/electronic_resistor_0402_4700_ohm) · R2 DNP (unmatched) |
+| [B2 · DNP](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=936b9e&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [segment](../../navigation/functional_block/display/segment/README.md) / [sparkfun](../../navigation/functional_block/display/segment/sparkfun/README.md) / [spar_936b9e](../../navigation/functional_block/display/segment/sparkfun/spar_936b9e/README.md) | U1 DNP (unmatched) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · V_REG_LDOSMD](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=936b9e&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [sparkfun](../../navigation/functional_block/power_supply/linear_regulator/sparkfun/README.md) / [spar_936b9e](../../navigation/functional_block/power_supply/linear_regulator/sparkfun/spar_936b9e/README.md) | U2 V_REG_LDOSMD (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C1 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Display chain output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=936b9e&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_936b9e](../../navigation/functional_block/connector/header/sparkfun/spar_936b9e/README.md) | OUTPUT0 M06SMD (unmatched) |
+| [B5 · Display chain input](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=936b9e&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_936b9e_b5](../../navigation/functional_block/connector/header/sparkfun/spar_936b9e_b5/README.md) | INPUT0 M06SMD-FEMALE-V2 (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

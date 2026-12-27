@@ -52,6 +52,45 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Current_Sensor_Breakout-ACS723-Low_Current)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e9043f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_current_sensor_breakout_acs723_low_current_acs723_low_current_sensor_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [sparkfun](../../navigation/board_pattern/sensor_breakout/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="ACS723 Low Current Sensor modules">](oomp_normalized/presentation/module_square.svg)
+
+[Sensor](#sensor-blocks) | [Analog](#analog-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+
+### Sensor blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Current sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e9043f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [current](../../navigation/functional_block/sensor/current/README.md) / [acs723](../../navigation/functional_block/sensor/current/acs723/README.md) / [sparkfun](../../navigation/functional_block/sensor/current/acs723/sparkfun/README.md) / [spar_e9043f](../../navigation/functional_block/sensor/current/acs723/sparkfun/spar_e9043f/README.md) | U1 ACS723 (unmatched) · [C5 1nF](https://oom.lt/electronic_capacitor_0603_1_nano_farad) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Gain and offset](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e9043f&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [opa344](../../navigation/functional_block/analog/amplifier/opa344/README.md) / [sparkfun](../../navigation/functional_block/analog/amplifier/opa344/sparkfun/README.md) / [spar_e9043f](../../navigation/functional_block/analog/amplifier/opa344/sparkfun/spar_e9043f/README.md) | [U2 OPA344](https://oom.lt/electronic_ic_amplifier_operational_amplifier_sot_23_5_texas_instruments_opa344) · [R2 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) · VR1 10k (unmatched) · [R1 22k](https://oom.lt/electronic_resistor_0603_22000_ohm) · [C1 100pF](https://oom.lt/electronic_capacitor_0603_100_pico_farad) · VR2 10k (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Bandwidth](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e9043f&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode](../../navigation/functional_block/configuration/mode/README.md) / [sparkfun](../../navigation/functional_block/configuration/mode/sparkfun/README.md) / [spar_e9043f](../../navigation/functional_block/configuration/mode/sparkfun/spar_e9043f/README.md) | JP1 JUMPER-SMT_2_NO_SILK (unmatched) · [R5 4.7k](https://oom.lt/electronic_resistor_0603_4700_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Electrical standoff](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e9043f&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [electrical_standoff](../../navigation/functional_block/connector/electrical_standoff/README.md) / [sparkfun](../../navigation/functional_block/connector/electrical_standoff/sparkfun/README.md) / [spar_e9043f](../../navigation/functional_block/connector/electrical_standoff/sparkfun/spar_e9043f/README.md) | J1 CONN_01SMTSO-256-ET-0.165DIA (unmatched) |
+| [B5 · Electrical standoff](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e9043f&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [electrical_standoff](../../navigation/functional_block/connector/electrical_standoff/README.md) / [sparkfun](../../navigation/functional_block/connector/electrical_standoff/sparkfun/README.md) / [spar_e9043f_b5](../../navigation/functional_block/connector/electrical_standoff/sparkfun/spar_e9043f_b5/README.md) | J2 CONN_01SMTSO-256-ET-0.165DIA (unmatched) |
+| [B6 · Current path](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e9043f&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_e9043f](../../navigation/functional_block/connector/header/sparkfun/spar_e9043f/README.md) | [J3 CONN_021X02_NO_SILK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+| [B7 · Amplified current output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e9043f&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_e9043f_b7](../../navigation/functional_block/connector/header/sparkfun/spar_e9043f_b7/README.md) | [JP3 M03PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

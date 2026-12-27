@@ -43,6 +43,42 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit-TCS34725-Color-Sensor-Breakout-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a43686) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_tcs34725_color_sensor_breakout_pcb_adafruit_flora_tcs34725_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [adafruit](../../navigation/board_pattern/sensor_breakout/i2c/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit Flora TCS34725 modules">](oomp_normalized/presentation/module_square.svg)
+
+[Connector](#connector-blocks) | [Communication](#communication-blocks) | [Sensor](#sensor-blocks) | [Drive](#drive-blocks)
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Sew tabs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a43686&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [adafruit](../../navigation/functional_block/connector/sew_tab/adafruit/README.md) / [adaf_90f004_b1](../../navigation/functional_block/connector/sew_tab/adafruit/adaf_90f004_b1/README.md) | TP1 SEWTAP0.5IN (unmatched) · TP2 SEWTAP0.5IN (unmatched) · TP3 SEWTAP0.5IN (unmatched) · TP4 SEWTAP0.5IN (unmatched) · TP5 SEWTAP0.5IN (unmatched) · TP6 SEWTAP0.5IN (unmatched) |
+
+### Communication blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a43686&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [adafruit](../../navigation/functional_block/communication/i2c/pullups/adafruit/README.md) / [adaf_90f004](../../navigation/functional_block/communication/i2c/pullups/adafruit/adaf_90f004/README.md) | [R1 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+
+### Sensor blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · TCS34725](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a43686&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [tcs34725](../../navigation/functional_block/sensor/optical/tcs34725/README.md) / [adafruit](../../navigation/functional_block/sensor/optical/tcs34725/adafruit/README.md) / [adaf_90f004_b3](../../navigation/functional_block/sensor/optical/tcs34725/adafruit/adaf_90f004_b3/README.md) | U1 TCS34725 (unmatched) · [C1 0.1µF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
+
+### Drive blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Illumination](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a43686&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [illumination](../../navigation/functional_block/drive/illumination/README.md) / [mosfet](../../navigation/functional_block/drive/illumination/mosfet/README.md) / [adafruit](../../navigation/functional_block/drive/illumination/mosfet/adafruit/README.md) / [adaf_90f004](../../navigation/functional_block/drive/illumination/mosfet/adafruit/adaf_90f004/README.md) | [Q3 BSS138](https://oom.lt/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138) · [R6 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · LED1 45-21/LK2C-B38452C4CB2/2T (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

@@ -72,6 +72,56 @@ The last fabrication report lists **70 DRC violations** (3 errors and 67 warning
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit_1.8_Inch_TFT_Breakout_PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f23141) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_1_8_inch_tft_breakout_pcb_1_8_inch_tft_breakout_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [adafruit](../../navigation/board_pattern/display_breakout/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="1.8 Inch TFT Breakout modules">](oomp_normalized/presentation/module_square.svg)
+
+[Drive](#drive-blocks) | [Display](#display-blocks) | [Power supply](#power-supply-blocks) | [Connector](#connector-blocks) | [Level translation](#level-translation-blocks) | [Memory](#memory-blocks)
+
+### Drive blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Backlight drive](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f23141&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [backlight](../../navigation/functional_block/drive/backlight/README.md) / [adafruit](../../navigation/functional_block/drive/backlight/adafruit/README.md) / [adaf_f23141](../../navigation/functional_block/drive/backlight/adafruit/adaf_f23141/README.md) | Q1 2N2222 (unmatched) · [R2 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) · [R1 22 ohm](https://oom.lt/electronic_resistor_0805_22_ohm) |
+
+### Display blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · JD-T1800](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f23141&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [panel](../../navigation/functional_block/display/panel/README.md) / [adafruit](../../navigation/functional_block/display/panel/adafruit/README.md) / [adaf_f23141](../../navigation/functional_block/display/panel/adafruit/adaf_f23141/README.md) | U$1 JD-T1800 (unmatched) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · LP298XS](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f23141&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [lp298](../../navigation/functional_block/power_supply/linear_regulator/lp298/README.md) / [adafruit](../../navigation/functional_block/power_supply/linear_regulator/lp298/adafruit/README.md) / [adaf_f23141](../../navigation/functional_block/power_supply/linear_regulator/lp298/adafruit/adaf_f23141/README.md) | IC2 LP298XS (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B7 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f23141&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [adafruit](../../navigation/functional_block/power_supply/bypass/adafruit/README.md) / [adaf_75c7ec_b11](../../navigation/functional_block/power_supply/bypass/adafruit/adaf_75c7ec_b11/README.md) | [C3 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
+| [B8 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f23141&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [adafruit](../../navigation/functional_block/power_supply/bypass/adafruit/README.md) / [adaf_75c7ec_b11](../../navigation/functional_block/power_supply/bypass/adafruit/adaf_75c7ec_b11/README.md) | [C4 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · TFT and card SPI](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f23141&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_f23141](../../navigation/functional_block/connector/header/adafruit/adaf_f23141/README.md) | [U$2 PINHD-1X10](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) |
+
+### Level translation blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · 4050](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f23141&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [4050](../../navigation/functional_block/level_translation/integrated/4050/README.md) / [adafruit](../../navigation/functional_block/level_translation/integrated/4050/adafruit/README.md) / [adaf_f23141](../../navigation/functional_block/level_translation/integrated/4050/adafruit/adaf_f23141/README.md) | IC1 4050D (unmatched) |
+
+### Memory blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Removable](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f23141&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [removable](../../navigation/functional_block/memory/removable/README.md) / [adafruit](../../navigation/functional_block/memory/removable/adafruit/README.md) / [adaf_f23141](../../navigation/functional_block/memory/removable/adafruit/adaf_f23141/README.md) | Q2 MICROSD (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

@@ -43,6 +43,42 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/DeadOn_RTC)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=246972) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_dead_on_rtc_dead_on_rtc_ds3234_breakout_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [clock](../../navigation/board_pattern/clock/README.md) / [realtime](../../navigation/board_pattern/clock/realtime/README.md) / [spi](../../navigation/board_pattern/clock/realtime/spi/README.md) / [sparkfun](../../navigation/board_pattern/clock/realtime/spi/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Dead On RTC DS3234 Breakout modules">](oomp_normalized/presentation/module_square.svg)
+
+[Clock](#clock-blocks) | [Analog](#analog-blocks) | [Battery](#battery-blocks) | [Connector](#connector-blocks)
+
+### Clock blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · DS3234](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=246972&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [realtime](../../navigation/functional_block/clock/realtime/README.md) / [ds3234](../../navigation/functional_block/clock/realtime/ds3234/README.md) / [sparkfun](../../navigation/functional_block/clock/realtime/ds3234/sparkfun/README.md) / [spar_246972](../../navigation/functional_block/clock/realtime/ds3234/sparkfun/spar_246972/README.md) | U1 DS3234 (unmatched) · [C1 22pF](https://oom.lt/electronic_capacitor_0402_22_pico_farad) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=246972&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [sparkfun](../../navigation/functional_block/analog/rail_bias/sparkfun/README.md) / [spar_246972](../../navigation/functional_block/analog/rail_bias/sparkfun/spar_246972/README.md) | [R1 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) |
+
+### Battery blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Backup](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=246972&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [backup](../../navigation/functional_block/battery/backup/README.md) / [sparkfun](../../navigation/functional_block/battery/backup/sparkfun/README.md) / [spar_246972](../../navigation/functional_block/battery/backup/sparkfun/spar_246972/README.md) | BAT1 3V (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=246972&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_246972](../../navigation/functional_block/connector/header/sparkfun/spar_246972/README.md) | [JP1 M07](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

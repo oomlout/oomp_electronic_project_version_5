@@ -76,6 +76,40 @@ The last fabrication report lists **88 DRC violations** (25 errors and 63 warnin
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-Infrared-IR-Remote-Transceiver)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b685e6) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_infrared_ir_remote_transceiver_adafruit_infrared_ir_remote_transceiver_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [infrared](../../navigation/board_pattern/interface/infrared/README.md) / [adafruit](../../navigation/board_pattern/interface/infrared/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit Infrared IR Remote Transceiver modules">](oomp_normalized/presentation/module_square.svg)
+
+[Communication](#communication-blocks) | [Indicator](#indicator-blocks) | [Connector](#connector-blocks)
+
+### Communication blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · IR transmitter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b685e6&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [infrared](../../navigation/functional_block/communication/infrared/README.md) / [transmitter](../../navigation/functional_block/communication/infrared/transmitter/README.md) / [adafruit](../../navigation/functional_block/communication/infrared/transmitter/adafruit/README.md) / [adaf_b685e6](../../navigation/functional_block/communication/infrared/transmitter/adafruit/adaf_b685e6/README.md) | Q1 AO3406 (unmatched) · [D4 1206 IR 940nm](https://oom.lt/electronic_led_1206) · [R6 22](https://oom.lt/electronic_resistor_0603_22_ohm) · [D5 1206 IR 940nm Side](https://oom.lt/electronic_led_1206) · [R7 22](https://oom.lt/electronic_resistor_0603_22_ohm) · [R5 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B2 · IR receiver](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b685e6&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [infrared](../../navigation/functional_block/communication/infrared/README.md) / [receiver](../../navigation/functional_block/communication/infrared/receiver/README.md) / [adafruit](../../navigation/functional_block/communication/infrared/receiver/adafruit/README.md) / [adaf_b685e6](../../navigation/functional_block/communication/infrared/receiver/adafruit/adaf_b685e6/README.md) | O1 IRM-H6XXT (unmatched) · [R4 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b685e6&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [adafruit](../../navigation/functional_block/indicator/status/power/adafruit/README.md) / [adaf_b685e6](../../navigation/functional_block/indicator/status/power/adafruit/adaf_b685e6/README.md) | [D2 GREEN](https://oom.lt/electronic_led_0603_green) · [R3 33K](https://oom.lt/electronic_resistor_0603_33000_ohm) · SJ1 SOLDERJUMPER_CLOSED (unmatched) |
+| [B4 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b685e6&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [adafruit](../../navigation/functional_block/indicator/activity/adafruit/README.md) / [adaf_b685e6](../../navigation/functional_block/indicator/activity/adafruit/adaf_b685e6/README.md) | [D1 YELLOW](https://oom.lt/electronic_led_0603_yellow) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · SJ2 SOLDERJUMPER_CLOSED (unmatched) |
+| [B5 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b685e6&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [adafruit](../../navigation/functional_block/indicator/activity/adafruit/README.md) / [adaf_b685e6_b5](../../navigation/functional_block/indicator/activity/adafruit/adaf_b685e6_b5/README.md) | [D3 YELLOW](https://oom.lt/electronic_led_0603_yellow) · [R2 4.7K](https://oom.lt/electronic_resistor_0603_4700_ohm) · SJ3 SOLDERJUMPER_CLOSED (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b685e6&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_b685e6](../../navigation/functional_block/connector/header/adafruit/adaf_b685e6/README.md) | [JP1 HEADER-1X476MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B7 · Infrared](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b685e6&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [infrared](../../navigation/functional_block/connector/infrared/README.md) / [adafruit](../../navigation/functional_block/connector/infrared/adafruit/README.md) / [adaf_b685e6](../../navigation/functional_block/connector/infrared/adafruit/adaf_b685e6/README.md) | CONN1 STEMMA_I2C_RASMT (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

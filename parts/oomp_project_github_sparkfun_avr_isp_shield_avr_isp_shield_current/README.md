@@ -51,6 +51,57 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/AVR_ISP_Shield)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=52b35e) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_avr_isp_shield_avr_isp_shield_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [programming](../../navigation/board_pattern/programming/README.md) / [isp](../../navigation/board_pattern/programming/isp/README.md) / [sparkfun](../../navigation/board_pattern/programming/isp/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="AVR ISP Shield modules">](oomp_normalized/presentation/module_square.svg)
+
+[Indicator](#indicator-blocks) | [Clock](#clock-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks) | [Programming](#programming-blocks)
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=52b35e&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [sparkfun](../../navigation/functional_block/indicator/activity/sparkfun/README.md) / [spar_52b35e](../../navigation/functional_block/indicator/activity/sparkfun/spar_52b35e/README.md) | [LED4 BLUE](https://oom.lt/electronic_led_0603_blue) · [R5 330](https://oom.lt/electronic_resistor_0402_330_ohm) |
+| [B2 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=52b35e&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [sparkfun](../../navigation/functional_block/indicator/status/power/sparkfun/README.md) / [spar_52b35e](../../navigation/functional_block/indicator/status/power/sparkfun/spar_52b35e/README.md) | [LED1 GREEN](https://oom.lt/electronic_led_0603_green) · [R1 330](https://oom.lt/electronic_resistor_0402_330_ohm) |
+| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=52b35e&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [sparkfun](../../navigation/functional_block/indicator/activity/sparkfun/README.md) / [spar_52b35e_b3](../../navigation/functional_block/indicator/activity/sparkfun/spar_52b35e_b3/README.md) | [LED2 GREEN](https://oom.lt/electronic_led_0603_green) · [R2 330](https://oom.lt/electronic_resistor_0402_330_ohm) |
+| [B4 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=52b35e&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [sparkfun](../../navigation/functional_block/indicator/activity/sparkfun/README.md) / [spar_52b35e_b4](../../navigation/functional_block/indicator/activity/sparkfun/spar_52b35e_b4/README.md) | [LED3 RED](https://oom.lt/electronic_led_0603_red) · [R4 330](https://oom.lt/electronic_resistor_0402_330_ohm) |
+
+### Clock blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Three pad](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=52b35e&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [resonator](../../navigation/functional_block/clock/resonator/README.md) / [three_pad](../../navigation/functional_block/clock/resonator/three_pad/README.md) / [sparkfun](../../navigation/functional_block/clock/resonator/three_pad/sparkfun/README.md) / [spar_52b35e](../../navigation/functional_block/clock/resonator/three_pad/sparkfun/spar_52b35e/README.md) | Q1 8/16/20MHz (unmatched) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=52b35e&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [sparkfun](../../navigation/functional_block/configuration/strap/sparkfun/README.md) / [spar_52b35e](../../navigation/functional_block/configuration/strap/sparkfun/spar_52b35e/README.md) | SJ1 SOLDERJUMPERNO (unmatched) |
+| [B7 · Supply select](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=52b35e&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [supply_select](../../navigation/functional_block/configuration/supply_select/README.md) / [sparkfun](../../navigation/functional_block/configuration/supply_select/sparkfun/README.md) / [spar_52b35e](../../navigation/functional_block/configuration/supply_select/sparkfun/spar_52b35e/README.md) | S2 SWITCH-SPSTSMD (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Arduino](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=52b35e&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [arduino](../../navigation/functional_block/connector/header/arduino/README.md) / [sparkfun](../../navigation/functional_block/connector/header/arduino/sparkfun/README.md) / [spar_52b35e](../../navigation/functional_block/connector/header/arduino/sparkfun/spar_52b35e/README.md) | U1 ARDUINO_SHIELDLABEL (unmatched) |
+| [B9 · Isp](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=52b35e&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [isp](../../navigation/functional_block/connector/header/isp/README.md) / [sparkfun](../../navigation/functional_block/connector/header/isp/sparkfun/README.md) / [spar_52b35e](../../navigation/functional_block/connector/header/isp/sparkfun/spar_52b35e/README.md) | J1 AVR_SPI_PRG_6PTH (unmatched) |
+| [B10 · Isp](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=52b35e&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [isp](../../navigation/functional_block/connector/header/isp/README.md) / [sparkfun](../../navigation/functional_block/connector/header/isp/sparkfun/README.md) / [spar_52b35e_b10](../../navigation/functional_block/connector/header/isp/sparkfun/spar_52b35e_b10/README.md) | U$9 AVR_SPI_PROG (unmatched) |
+| [B11 · Socket](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=52b35e&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [socket](../../navigation/functional_block/connector/socket/README.md) / [sparkfun](../../navigation/functional_block/connector/socket/sparkfun/README.md) / [spar_52b35e](../../navigation/functional_block/connector/socket/sparkfun/spar_52b35e/README.md) | IC1 AVR-MEGA-PZIF_SOCKET (unmatched) |
+
+### Programming blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B12 · Reset](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=52b35e&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [sparkfun](../../navigation/functional_block/programming/reset/sparkfun/README.md) / [spar_52b35e](../../navigation/functional_block/programming/reset/sparkfun/spar_52b35e/README.md) | S3 Reset (unmatched) |
+| [B13 · Reset bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=52b35e&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset_bias](../../navigation/functional_block/programming/reset_bias/README.md) / [sparkfun](../../navigation/functional_block/programming/reset_bias/sparkfun/README.md) / [spar_52b35e](../../navigation/functional_block/programming/reset_bias/sparkfun/spar_52b35e/README.md) | [R6 100](https://oom.lt/electronic_resistor_0402_100_ohm) |
+| [B14 · Reset bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=52b35e&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset_bias](../../navigation/functional_block/programming/reset_bias/README.md) / [sparkfun](../../navigation/functional_block/programming/reset_bias/sparkfun/README.md) / [spar_52b35e_b14](../../navigation/functional_block/programming/reset_bias/sparkfun/spar_52b35e_b14/README.md) | [R3 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

@@ -1,5 +1,17 @@
 
 
+<!-- square:start -->
+## Browse this branch
+
+[Browse by function](../../docs/functional_blocks/rf/README.md) · [functional_block](../../navigation/functional_block/README.md) / [rf](../../navigation/functional_block/rf/README.md)
+
+[<img width="360" src="../oomp_project_github_adafruit_adafruit_qt_py_esp32_c3_pcb_adafruit_qt_py_esp32_c3_current/oomp_normalized/presentation/module_square.svg" alt="bb6a49 modules">](../oomp_project_github_adafruit_adafruit_qt_py_esp32_c3_pcb_adafruit_qt_py_esp32_c3_current/README.md#inside-the-board)
+
+[Adafruit QT Py ESP32 C3 · bb6a49](../oomp_project_github_adafruit_adafruit_qt_py_esp32_c3_pcb_adafruit_qt_py_esp32_c3_current/README.md#inside-the-board) · [Open B32 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bb6a49&block=B32)
+<!-- square:end -->
+
+
+
 <!-- catalogue-blocks:start -->
 # Rf
 

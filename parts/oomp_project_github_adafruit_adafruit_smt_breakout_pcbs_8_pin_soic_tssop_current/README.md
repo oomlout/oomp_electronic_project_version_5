@@ -63,6 +63,27 @@ The last fabrication report lists **8 DRC violations** (8 errors and 0 warnings)
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-SMT-Breakout-PCBs)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0d20bd) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_8_pin_soic_tssop_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [adafruit](../../navigation/board_pattern/passive_adapter/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="8 pin SOIC+TSSOP modules">](oomp_normalized/presentation/module_square.svg)
+
+[Connector](#connector-blocks)
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Package adapter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0d20bd&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [package_adapter](../../navigation/functional_block/connector/package_adapter/README.md) / [adafruit](../../navigation/functional_block/connector/package_adapter/adafruit/README.md) / [adaf_0d20bd](../../navigation/functional_block/connector/package_adapter/adafruit/adaf_0d20bd/README.md) | U$1 8-PINSOIC-NW (unmatched) |
+| [B2 · Package adapter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0d20bd&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [package_adapter](../../navigation/functional_block/connector/package_adapter/README.md) / [adafruit](../../navigation/functional_block/connector/package_adapter/adafruit/README.md) / [adaf_0d20bd_b2](../../navigation/functional_block/connector/package_adapter/adafruit/adaf_0d20bd_b2/README.md) | U$2 8-PINTSSOP (unmatched) |
+| [B3 · Pad row](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0d20bd&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [pad_row](../../navigation/functional_block/connector/pad_row/README.md) / [adafruit](../../navigation/functional_block/connector/pad_row/adafruit/README.md) / [adaf_0d20bd](../../navigation/functional_block/connector/pad_row/adafruit/adaf_0d20bd/README.md) | CN1 PADS-4 (unmatched) |
+| [B4 · Pad row](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0d20bd&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [pad_row](../../navigation/functional_block/connector/pad_row/README.md) / [adafruit](../../navigation/functional_block/connector/pad_row/adafruit/README.md) / [adaf_0d20bd_b4](../../navigation/functional_block/connector/pad_row/adafruit/adaf_0d20bd_b4/README.md) | CN2 PADS-4 (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

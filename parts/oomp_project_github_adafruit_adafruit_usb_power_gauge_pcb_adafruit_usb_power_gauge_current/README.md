@@ -50,6 +50,45 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit-USB-Power-Gauge-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c29c2f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_usb_power_gauge_pcb_adafruit_usb_power_gauge_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [current](../../navigation/board_pattern/sensor_breakout/current/README.md) / [adafruit](../../navigation/board_pattern/sensor_breakout/current/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit USB Power Gauge modules">](oomp_normalized/presentation/module_square.svg)
+
+[Sensor](#sensor-blocks) | [Indicator](#indicator-blocks) | [Controller](#controller-blocks) | [Connector](#connector-blocks)
+
+### Sensor blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Ina169](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c29c2f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [current](../../navigation/functional_block/sensor/current/README.md) / [ina169](../../navigation/functional_block/sensor/current/ina169/README.md) / [adafruit](../../navigation/functional_block/sensor/current/ina169/adafruit/README.md) / [adaf_c29c2f](../../navigation/functional_block/sensor/current/ina169/adafruit/adaf_c29c2f/README.md) | U2 INA169 (unmatched) · [RSHUNT0 0.1/1% 0.1W+](https://oom.lt/electronic_resistor_0805_0_1_ohm) (candidate) · [R2 10K 1%](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Charlieplex](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c29c2f&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [charlieplex](../../navigation/functional_block/indicator/charlieplex/README.md) / [adafruit](../../navigation/functional_block/indicator/charlieplex/adafruit/README.md) / [adaf_c29c2f](../../navigation/functional_block/indicator/charlieplex/adafruit/adaf_c29c2f/README.md) | [L1 Blue](https://oom.lt/electronic_led_0805_blue) · [L2 Blue](https://oom.lt/electronic_led_0805_blue) · [L3 Blue](https://oom.lt/electronic_led_0805_blue) · [L4 Green](https://oom.lt/electronic_led_0805_green) · [L5 Blue](https://oom.lt/electronic_led_0805_blue) · [L6 Blue](https://oom.lt/electronic_led_0805_blue) · [R1 470](https://oom.lt/electronic_resistor_0805_470_ohm) · [R3 470](https://oom.lt/electronic_resistor_0805_470_ohm) · [R6 470](https://oom.lt/electronic_resistor_0805_470_ohm) |
+
+### Controller blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · ATTINY85V-10S](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c29c2f&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny85](../../navigation/functional_block/controller/microcontroller/attiny85/README.md) / [adafruit](../../navigation/functional_block/controller/microcontroller/attiny85/adafruit/README.md) / [adaf_c29c2f](../../navigation/functional_block/controller/microcontroller/attiny85/adafruit/adaf_c29c2f/README.md) | IC3 ATTINY85V-10S (unmatched) · [C8 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Gauge signal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c29c2f&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_c29c2f](../../navigation/functional_block/connector/header/adafruit/adaf_c29c2f/README.md) | [JP1 PINHD-1X1CB](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+| [B5 · SPI access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c29c2f&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_c29c2f_b5](../../navigation/functional_block/connector/header/adafruit/adaf_c29c2f_b5/README.md) | [JP2 PINHD-1X6CB](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B6 · Usb](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c29c2f&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [adafruit](../../navigation/functional_block/connector/usb/adafruit/README.md) / [adaf_c29c2f](../../navigation/functional_block/connector/usb/adafruit/adaf_c29c2f/README.md) | X3 USB_TYPEAPTHFML (unmatched) |
+| [B7 · Usb](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c29c2f&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [adafruit](../../navigation/functional_block/connector/usb/adafruit/README.md) / [adaf_c29c2f_b7](../../navigation/functional_block/connector/usb/adafruit/adaf_c29c2f_b7/README.md) | X2 USB_TYPEA_CLIENTTHM (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

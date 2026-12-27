@@ -46,6 +46,34 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit_Floppy_PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c5824e) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_floppy_pcb_floppy_idc_to_smt_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [floppy](../../navigation/board_pattern/interface/floppy/README.md) / [adafruit](../../navigation/board_pattern/interface/floppy/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="floppy IDC to SMT modules">](oomp_normalized/presentation/module_square.svg)
+
+[Communication](#communication-blocks) | [Connector](#connector-blocks)
+
+### Communication blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Disk controls](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c5824e&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [buffer](../../navigation/functional_block/communication/buffer/README.md) / [74lcx245](../../navigation/functional_block/communication/buffer/74lcx245/README.md) / [adafruit](../../navigation/functional_block/communication/buffer/74lcx245/adafruit/README.md) / [adaf_c5824e](../../navigation/functional_block/communication/buffer/74lcx245/adafruit/adaf_c5824e/README.md) | U1 74LCX245 (unmatched) · [R1 2.2K](https://oom.lt/electronic_resistor_array_4_x_0603_convex_2200_ohm_8_pin) · [R2 2.2K](https://oom.lt/electronic_resistor_array_4_x_0603_convex_2200_ohm_8_pin) · C2 CAP_CERAMIC0805-NOOUTLINE (unmatched) |
+| [B2 · Disk returns](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c5824e&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [buffer](../../navigation/functional_block/communication/buffer/README.md) / [74lcx245](../../navigation/functional_block/communication/buffer/74lcx245/README.md) / [adafruit](../../navigation/functional_block/communication/buffer/74lcx245/adafruit/README.md) / [adaf_c5824e_b2](../../navigation/functional_block/communication/buffer/74lcx245/adafruit/adaf_c5824e_b2/README.md) | U2 74LCX245 (unmatched) · [R3 2.2K](https://oom.lt/electronic_resistor_array_4_x_0603_convex_2200_ohm_8_pin) · [R4 2.2K](https://oom.lt/electronic_resistor_0603_2200_ohm) · C1 CAP_CERAMIC0805-NOOUTLINE (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Fpc](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c5824e&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [fpc](../../navigation/functional_block/connector/fpc/README.md) / [adafruit](../../navigation/functional_block/connector/fpc/adafruit/README.md) / [adaf_c5824e](../../navigation/functional_block/connector/fpc/adafruit/adaf_c5824e/README.md) | FDD2 FLOPPY_FPC (unmatched) |
+| [B4 · Floppy supply](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c5824e&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_c5824e](../../navigation/functional_block/connector/header/adafruit/adaf_c5824e/README.md) | [JP2 Power](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B5 · Floppy host](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c5824e&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_c5824e_b5](../../navigation/functional_block/connector/header/adafruit/adaf_c5824e_b5/README.md) | [JP3 breadboard](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_16_pin) |
+| [B6 · Floppy](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c5824e&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [floppy](../../navigation/functional_block/connector/header/floppy/README.md) / [adafruit](../../navigation/functional_block/connector/header/floppy/adafruit/README.md) / [adaf_c5824e](../../navigation/functional_block/connector/header/floppy/adafruit/adaf_c5824e/README.md) | FDD1 FLOPPY_IDC_SHROUDED (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

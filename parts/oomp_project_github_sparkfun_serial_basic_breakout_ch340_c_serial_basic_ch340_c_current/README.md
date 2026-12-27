@@ -63,3 +63,39 @@ OOMP matched **12 of 14 eligible references (85.7%)**. Those matches cover 9 dis
 Fabrication outputs have not been generated.
 
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Serial_Basic_Breakout-CH340C)
+
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d44969) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_serial_basic_breakout_ch340_c_serial_basic_ch340_c_current/functional_blocks.html)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Serial Basic CH340C modules">](oomp_normalized/presentation/module_square.svg)
+
+[Connector](#connector-blocks) | [Communication](#communication-blocks) | [Power supply](#power-supply-blocks) | [Indicator](#indicator-blocks)
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · USB-C](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d44969&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [type_c](../../navigation/functional_block/connector/usb/type_c/README.md) / [dual_rd](../../navigation/functional_block/connector/usb/type_c/dual_rd/README.md) / [sparkfun](../../navigation/functional_block/connector/usb/type_c/dual_rd/sparkfun/README.md) / [serial_basic](../../navigation/functional_block/connector/usb/type_c/dual_rd/sparkfun/serial_basic/README.md) / [spar_d44969](../../navigation/functional_block/connector/usb/type_c/dual_rd/sparkfun/serial_basic/spar_d44969/README.md) | [J2 ](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin) (candidate) · [R4 5.1k](https://oom.lt/electronic_resistor_0603_5100_ohm) · [R1 5.1k](https://oom.lt/electronic_resistor_0603_5100_ohm) |
+| [B3 · Serial header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d44969&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [uart_six](../../navigation/functional_block/connector/header/uart_six/README.md) / [sparkfun](../../navigation/functional_block/connector/header/uart_six/sparkfun/README.md) / [serial_basic](../../navigation/functional_block/connector/header/uart_six/sparkfun/serial_basic/README.md) / [spar_d44969](../../navigation/functional_block/connector/header/uart_six/sparkfun/serial_basic/spar_d44969/README.md) | J1  (unmatched) |
+
+### Communication blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · CH340C](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d44969&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_uart](../../navigation/functional_block/communication/usb_uart/README.md) / [ch340c](../../navigation/functional_block/communication/usb_uart/ch340c/README.md) / [sparkfun](../../navigation/functional_block/communication/usb_uart/ch340c/sparkfun/README.md) / [serial_basic](../../navigation/functional_block/communication/usb_uart/ch340c/sparkfun/serial_basic/README.md) / [spar_d44969](../../navigation/functional_block/communication/usb_uart/ch340c/sparkfun/serial_basic/spar_d44969/README.md) | [U5 CH340C](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340c) · [C9 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · AP2112K](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d44969&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [3_3_volt](../../navigation/functional_block/power_supply/linear_regulator/3_3_volt/README.md) / [ap2112k](../../navigation/functional_block/power_supply/linear_regulator/3_3_volt/ap2112k/README.md) / [sparkfun](../../navigation/functional_block/power_supply/linear_regulator/3_3_volt/ap2112k/sparkfun/README.md) / [serial_basic](../../navigation/functional_block/power_supply/linear_regulator/3_3_volt/ap2112k/sparkfun/serial_basic/README.md) / [spar_14050](../../navigation/functional_block/power_supply/linear_regulator/3_3_volt/ap2112k/sparkfun/serial_basic/spar_14050/README.md) | [U1 3.3V](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) · [C1 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C2 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B5 · VCC select](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d44969&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [rail_selector](../../navigation/functional_block/power_supply/rail_selector/README.md) / [three_pad](../../navigation/functional_block/power_supply/rail_selector/three_pad/README.md) / [trace](../../navigation/functional_block/power_supply/rail_selector/three_pad/trace/README.md) / [sparkfun](../../navigation/functional_block/power_supply/rail_selector/three_pad/trace/sparkfun/README.md) / [serial_basic](../../navigation/functional_block/power_supply/rail_selector/three_pad/trace/sparkfun/serial_basic/README.md) / [spar_d44969](../../navigation/functional_block/power_supply/rail_selector/three_pad/trace/sparkfun/serial_basic/spar_d44969/README.md) | JP1 JUMPER-SMT_3_1-NC_TRACE_SILK (unmatched) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Activity](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d44969&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [dual](../../navigation/functional_block/indicator/activity/dual/README.md) / [direct](../../navigation/functional_block/indicator/activity/dual/direct/README.md) / [sparkfun](../../navigation/functional_block/indicator/activity/dual/direct/sparkfun/README.md) / [serial_basic](../../navigation/functional_block/indicator/activity/dual/direct/sparkfun/serial_basic/README.md) / [spar_d44969](../../navigation/functional_block/indicator/activity/dual/direct/sparkfun/serial_basic/spar_d44969/README.md) | [LED2 Yellow](https://oom.lt/electronic_led_0603_yellow) · [R5 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) · [LED1 GREEN](https://oom.lt/electronic_led_0603_green) · [R6 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+<!-- square:end -->

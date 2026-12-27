@@ -46,6 +46,38 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit-TB6612-Motor-Driver-Breakout-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8069ac) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_tb6612_motor_driver_breakout_pcb_adafruit_tb6612_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [adafruit](../../navigation/board_pattern/driver/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit TB6612 modules">](oomp_normalized/presentation/module_square.svg)
+
+[Drive](#drive-blocks) | [Analog](#analog-blocks) | [Connector](#connector-blocks)
+
+### Drive blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Dual bridge](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8069ac&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [tb6612](../../navigation/functional_block/drive/motor/tb6612/README.md) / [adafruit](../../navigation/functional_block/drive/motor/tb6612/adafruit/README.md) / [adaf_8069ac](../../navigation/functional_block/drive/motor/tb6612/adafruit/adaf_8069ac/README.md) | U1 TB6612 SSOP (unmatched) · [R1 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [C2 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C3 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Transistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8069ac&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [adafruit](../../navigation/functional_block/analog/transistor/adafruit/README.md) / [adaf_8069ac](../../navigation/functional_block/analog/transistor/adafruit/adaf_8069ac/README.md) | Q1 DMG3415 (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Dual bridge controls](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8069ac&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_8069ac](../../navigation/functional_block/connector/header/adafruit/adaf_8069ac/README.md) | [JP1 HEADER-1X10THICKER](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) |
+| [B4 · Dual motor outputs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8069ac&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_8069ac_b4](../../navigation/functional_block/connector/header/adafruit/adaf_8069ac_b4/README.md) | [JP3 PINHD-1X6CB](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B5 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8069ac&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [adafruit](../../navigation/functional_block/connector/terminal/adafruit/README.md) / [adaf_8069ac](../../navigation/functional_block/connector/terminal/adafruit/adaf_8069ac/README.md) | J1 VMOTORIN (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

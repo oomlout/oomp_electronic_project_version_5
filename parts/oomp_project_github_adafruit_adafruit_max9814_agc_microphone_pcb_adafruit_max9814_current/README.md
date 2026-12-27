@@ -74,6 +74,38 @@ The last fabrication report lists **232 DRC violations** (177 errors and 55 warn
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-MAX9814-AGC-Microphone-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8b0441) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_max9814_agc_microphone_pcb_adafruit_max9814_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [adafruit](../../navigation/board_pattern/audio/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit MAX9814 modules">](oomp_normalized/presentation/module_square.svg)
+
+[Audio](#audio-blocks) | [Connector](#connector-blocks) | [Power supply](#power-supply-blocks)
+
+### Audio blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Electret input](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8b0441&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [microphone](../../navigation/functional_block/audio/microphone/README.md) / [adafruit](../../navigation/functional_block/audio/microphone/adafruit/README.md) / [adaf_8b0441](../../navigation/functional_block/audio/microphone/adafruit/adaf_8b0441/README.md) | Q1 CMA-4544PF-W (unmatched) · [R3 2.2K](https://oom.lt/electronic_resistor_0805_2200_ohm) · [C9 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
+| [B2 · MAX9814 control](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8b0441&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [adafruit](../../navigation/functional_block/audio/amplifier/adafruit/README.md) / [adaf_8b0441](../../navigation/functional_block/audio/amplifier/adafruit/adaf_8b0441/README.md) | U$1 MAX9814TDFN14 (unmatched) · [R1 150k](https://oom.lt/electronic_resistor_0805_150000_ohm) · [R2 100k](https://oom.lt/electronic_resistor_0805_100000_ohm) · [C1 2.2uF](https://oom.lt/electronic_capacitor_0805_2_2_micro_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C5 2.2uF](https://oom.lt/electronic_capacitor_0805_2_2_micro_farad) · [C8 0.47uF](https://oom.lt/electronic_capacitor_0805_470_nano_farad) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Mic output and gain](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8b0441&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_8b0441](../../navigation/functional_block/connector/header/adafruit/adaf_8b0441/README.md) | [J2 HEADER-1X576MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Ferrite](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8b0441&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [ferrite](../../navigation/functional_block/power_supply/ferrite/README.md) / [adafruit](../../navigation/functional_block/power_supply/ferrite/adafruit/README.md) / [adaf_8b0441](../../navigation/functional_block/power_supply/ferrite/adafruit/adaf_8b0441/README.md) | FB1 FERRITE (unmatched) |
+| [B5 · Ferrite](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8b0441&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [ferrite](../../navigation/functional_block/power_supply/ferrite/README.md) / [adafruit](../../navigation/functional_block/power_supply/ferrite/adafruit/README.md) / [adaf_8b0441_b5](../../navigation/functional_block/power_supply/ferrite/adafruit/adaf_8b0441_b5/README.md) | FB2 FERRITE (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

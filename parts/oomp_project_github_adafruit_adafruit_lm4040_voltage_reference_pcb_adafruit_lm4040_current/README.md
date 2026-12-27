@@ -67,6 +67,35 @@ The last fabrication report lists **6 DRC violations** (0 errors and 6 warnings)
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-LM4040-Voltage-Reference-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68b190) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_lm4040_voltage_reference_pcb_adafruit_lm4040_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [voltage_reference](../../navigation/board_pattern/voltage_reference/README.md) / [adafruit](../../navigation/board_pattern/voltage_reference/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit LM4040 modules">](oomp_normalized/presentation/module_square.svg)
+
+[Analog](#analog-blocks) | [Connector](#connector-blocks)
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68b190&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [adafruit](../../navigation/functional_block/analog/rail_bias/adafruit/README.md) / [adaf_68b190](../../navigation/functional_block/analog/rail_bias/adafruit/adaf_68b190/README.md) | [R3 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B2 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68b190&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [adafruit](../../navigation/functional_block/analog/rail_bias/adafruit/README.md) / [adaf_68b190_b2](../../navigation/functional_block/analog/rail_bias/adafruit/adaf_68b190_b2/README.md) | [R4 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B3 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68b190&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [adafruit](../../navigation/functional_block/analog/rail_bias/adafruit/README.md) / [adaf_68b190_b3](../../navigation/functional_block/analog/rail_bias/adafruit/adaf_68b190_b3/README.md) | [R1 750](https://oom.lt/electronic_resistor_0805_750_ohm) |
+| [B4 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68b190&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [adafruit](../../navigation/functional_block/analog/rail_bias/adafruit/README.md) / [adaf_68b190_b4](../../navigation/functional_block/analog/rail_bias/adafruit/adaf_68b190_b4/README.md) | [R2 750](https://oom.lt/electronic_resistor_0805_750_ohm) |
+| [B5 · Lm4040](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68b190&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [shunt_reference](../../navigation/functional_block/analog/shunt_reference/README.md) / [lm4040](../../navigation/functional_block/analog/shunt_reference/lm4040/README.md) / [adafruit](../../navigation/functional_block/analog/shunt_reference/lm4040/adafruit/README.md) / [adaf_68b190](../../navigation/functional_block/analog/shunt_reference/lm4040/adafruit/adaf_68b190/README.md) | D1 LM4040AIM3-2.0/NOPB (unmatched) |
+| [B6 · Lm4040](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68b190&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [shunt_reference](../../navigation/functional_block/analog/shunt_reference/README.md) / [lm4040](../../navigation/functional_block/analog/shunt_reference/lm4040/README.md) / [adafruit](../../navigation/functional_block/analog/shunt_reference/lm4040/adafruit/README.md) / [adaf_68b190_b6](../../navigation/functional_block/analog/shunt_reference/lm4040/adafruit/adaf_68b190_b6/README.md) | D2 LM4040AIM3-4.1/NOPB (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68b190&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_68b190](../../navigation/functional_block/connector/header/adafruit/adaf_68b190/README.md) | [JP1 HEADER-1X4ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

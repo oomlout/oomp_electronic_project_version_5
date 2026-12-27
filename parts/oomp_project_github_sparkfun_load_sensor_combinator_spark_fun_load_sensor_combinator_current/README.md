@@ -58,6 +58,30 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Load_Sensor_Combinator)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=06c65d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_load_sensor_combinator_spark_fun_load_sensor_combinator_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [sparkfun](../../navigation/board_pattern/passive_adapter/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Load Sensor Combinator modules">](oomp_normalized/presentation/module_square.svg)
+
+[Connector](#connector-blocks)
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Lower left bridge corner](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=06c65d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_06c65d](../../navigation/functional_block/connector/header/sparkfun/spar_06c65d/README.md) | [JP3 LL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B2 · Lower right bridge corner](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=06c65d&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_06c65d_b2](../../navigation/functional_block/connector/header/sparkfun/spar_06c65d_b2/README.md) | [JP4 LR](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B3 · Temperature connection](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=06c65d&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_06c65d_b3](../../navigation/functional_block/connector/header/sparkfun/spar_06c65d_b3/README.md) | [JP7 M03PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B4 · Bridge excitation and signal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=06c65d&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_06c65d_b4](../../navigation/functional_block/connector/header/sparkfun/spar_06c65d_b4/README.md) | [JP5 M05PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+| [B5 · Upper left bridge corner](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=06c65d&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_06c65d_b5](../../navigation/functional_block/connector/header/sparkfun/spar_06c65d_b5/README.md) | [JP1 UL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B6 · Upper right bridge corner](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=06c65d&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_06c65d_b6](../../navigation/functional_block/connector/header/sparkfun/spar_06c65d_b6/README.md) | [JP2 UR](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B7 · Modular](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=06c65d&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [modular](../../navigation/functional_block/connector/modular/README.md) / [sparkfun](../../navigation/functional_block/connector/modular/sparkfun/README.md) / [spar_06c65d](../../navigation/functional_block/connector/modular/sparkfun/spar_06c65d/README.md) | JP6 RJ45 (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

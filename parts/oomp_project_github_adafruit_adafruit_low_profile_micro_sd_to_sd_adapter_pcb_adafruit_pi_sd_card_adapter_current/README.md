@@ -41,6 +41,25 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit-Low-profile-microSD-to-SD-Adapter-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=60dc98) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_low_profile_micro_sd_to_sd_adapter_pcb_adafruit_pi_sd_card_adapter_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [sd](../../navigation/board_pattern/passive_adapter/sd/README.md) / [adafruit](../../navigation/board_pattern/passive_adapter/sd/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit Pi SD Card Adapter modules">](oomp_normalized/presentation/module_square.svg)
+
+[Connector](#connector-blocks)
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Microsd socket](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=60dc98&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [microsd_socket](../../navigation/functional_block/connector/microsd_socket/README.md) / [adafruit](../../navigation/functional_block/connector/microsd_socket/adafruit/README.md) / [adaf_60dc98](../../navigation/functional_block/connector/microsd_socket/adafruit/adaf_60dc98/README.md) | CN1 MICROSD (unmatched) |
+| [B2 · Sd card edge](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=60dc98&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sd_card_edge](../../navigation/functional_block/connector/sd_card_edge/README.md) / [adafruit](../../navigation/functional_block/connector/sd_card_edge/adafruit/README.md) / [adaf_60dc98](../../navigation/functional_block/connector/sd_card_edge/adafruit/adaf_60dc98/README.md) | U$2 SDCARD_PCBCARRIERTDOCU (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

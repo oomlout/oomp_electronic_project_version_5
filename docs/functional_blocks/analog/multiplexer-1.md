@@ -1,0 +1,16 @@
+# Multiplexer
+
+[Back to Analog](README.md#multiplexer)
+
+| Board | Blocks |
+|---|---|
+| [Analog Digital Mux Breakout · 371e1d](../../../parts/oomp_project_github_sparkfun_analog_digital_mux_breakout_analog_digital_mux_breakout_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=371e1d&block=B1) |
+| [buspirate5_hardware · a452a8](../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/README.md#inside-the-board) | [B71](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a452a8&block=B71) |
+| [buspirate5_hardware · ac0d97](../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_current/README.md#inside-the-board) | [B71](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ac0d97&block=B71) |
+| [Spark Fun 74 HC4051 8 Channel Mux Breakout · 88112e](../../../parts/oomp_project_github_sparkfun_74_hc4051_8_channel_mux_breakout_spark_fun_74_hc4051_8_channel_mux_breakout_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=88112e&block=B1) |
+| [Spark Fun RTK Express · e8310f](../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_express_spark_fun_rtk_express_current/README.md#inside-the-board) | [B28](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e8310f&block=B28) |
+| [Spark Fun RTK Express Plus · fd6c1b](../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_express_plus_spark_fun_rtk_express_plus_current/README.md#inside-the-board) | [B29](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fd6c1b&block=B29) |
+| [Spark Fun RTK Facet L Band Main · d0f9d9](../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_l_band_main_current/README.md#inside-the-board) | [B34](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d0f9d9&block=B34) |
+| [Spark Fun RTK Facet Main · 5a96a5](../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_main_current/README.md#inside-the-board) | [B33](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5a96a5&block=B33) |
+| [Spark Fun Vernier Interface Shield · 46b6bf](../../../parts/oomp_project_github_sparkfun_vernier_interface_shield_spark_fun_vernier_interface_shield_current/README.md#inside-the-board) | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=46b6bf&block=B4) |
+| [SparkFun Magnetic Imaging Tile - 8x8 · 6e8748](../../../parts/oomp_project_github_sparkfun_spark_fun_magnetic_imaging_tile_magnetic_imaging_tile_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6e8748&block=B1) · [B2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6e8748&block=B2) · [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6e8748&block=B3) · [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6e8748&block=B4) |

@@ -1,6 +1,16 @@
 <!-- functional-block:start -->
 # Connector header
 
+<!-- square:start -->
+[Browse by function](../../docs/functional_blocks/connector/README.md) · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md)
+
+[<img width="360" src="../oomp_project_github_sparkfun_ws2812_breakout_spark_funws2812b_breakout_current/oomp_normalized/presentation/module_square.svg" alt="9cb623 modules">](../oomp_project_github_sparkfun_ws2812_breakout_spark_funws2812b_breakout_current/README.md#inside-the-board)
+
+[Spark Funws2812b Breakout · 9cb623](../oomp_project_github_sparkfun_ws2812_breakout_spark_funws2812b_breakout_current/README.md#inside-the-board) · [Open B1 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9cb623&block=B1)
+<!-- square:end -->
+
+
+
 Topology · 9 boards · 9 occurrences
 
 **Physical** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[connector](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector)\_[header](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/header)

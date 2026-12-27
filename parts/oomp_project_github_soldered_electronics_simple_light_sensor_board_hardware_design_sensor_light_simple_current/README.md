@@ -64,6 +64,44 @@ Fabrication outputs have not been generated.
 [Original KICAD files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/SolderedElectronics/Simple-light-sensor-board-hardware-design)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0924a4) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_soldered_electronics_simple_light_sensor_board_hardware_design_sensor_light_simple_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [analog](../../navigation/board_pattern/sensor_breakout/analog/README.md) / [soldered_electronics](../../navigation/board_pattern/sensor_breakout/analog/soldered_electronics/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Simple Light Sensor modules">](oomp_normalized/presentation/module_square.svg)
+
+[Analog](#analog-blocks) | [Indicator](#indicator-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · LM393 threshold](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0924a4&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [comparator](../../navigation/functional_block/analog/comparator/README.md) / [adjustable](../../navigation/functional_block/analog/comparator/adjustable/README.md) / [lm393](../../navigation/functional_block/analog/comparator/adjustable/lm393/README.md) / [soldered_electronics](../../navigation/functional_block/analog/comparator/adjustable/lm393/soldered_electronics/README.md) / [sold_5a084e](../../navigation/functional_block/analog/comparator/adjustable/lm393/soldered_electronics/sold_5a084e/README.md) | [U1 LM393](https://oom.lt/electronic_ic_logic_comparator_soic_8_lm393) · R4 tc33x-2-103e (unmatched) · [R2 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0924a4&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [soldered_electronics](../../navigation/functional_block/indicator/activity/soldered_electronics/README.md) / [sold_ccb118](../../navigation/functional_block/indicator/activity/soldered_electronics/sold_ccb118/README.md) | [D1 purple](https://oom.lt/electronic_led_0402) · [R3 2k2](https://oom.lt/electronic_resistor_0402_2200_ohm) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Pullup](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0924a4&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [pullup](../../navigation/functional_block/configuration/pullup/README.md) / [soldered_electronics](../../navigation/functional_block/configuration/pullup/soldered_electronics/README.md) / [sold_5a084e](../../navigation/functional_block/configuration/pullup/soldered_electronics/sold_5a084e/README.md) | [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · External sensor input](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0924a4&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [soldered_electronics](../../navigation/functional_block/connector/header/soldered_electronics/README.md) / [sold_5a084e](../../navigation/functional_block/connector/header/soldered_electronics/sold_5a084e/README.md) | [K1 HEADER_MALE_2X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+| [B5 · Analog and threshold outputs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0924a4&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [soldered_electronics](../../navigation/functional_block/connector/header/soldered_electronics/README.md) / [sold_abd0ec](../../navigation/functional_block/connector/header/soldered_electronics/sold_abd0ec/README.md) | [K2 HEADER_MALE_4X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B6 · Jst](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0924a4&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [soldered_electronics](../../navigation/functional_block/connector/jst/soldered_electronics/README.md) / [sold_5a084e](../../navigation/functional_block/connector/jst/soldered_electronics/sold_5a084e/README.md) | [K3 JST-SH_2pin_1mm_C145954](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_2_pin_jst_sm02b_srss_tb) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

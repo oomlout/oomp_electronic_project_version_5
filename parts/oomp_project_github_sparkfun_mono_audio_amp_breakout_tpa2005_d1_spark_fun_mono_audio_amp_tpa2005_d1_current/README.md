@@ -67,6 +67,39 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Mono_Audio_Amp_Breakout-TPA2005D1)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b7aa94) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_mono_audio_amp_breakout_tpa2005_d1_spark_fun_mono_audio_amp_tpa2005_d1_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [sparkfun](../../navigation/board_pattern/audio/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Mono Audio Amp TPA2005 D1 modules">](oomp_normalized/presentation/module_square.svg)
+
+[Audio](#audio-blocks) | [Indicator](#indicator-blocks) | [Connector](#connector-blocks)
+
+### Audio blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · TPA2005 input](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b7aa94&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [sparkfun](../../navigation/functional_block/audio/amplifier/sparkfun/README.md) / [spar_b7aa94](../../navigation/functional_block/audio/amplifier/sparkfun/spar_b7aa94/README.md) | U1 TPA2005D1DRB (unmatched) · [C4 1uF](https://oom.lt/electronic_capacitor_1206_1_micro_farad) · [C3 1uF](https://oom.lt/electronic_capacitor_1206_1_micro_farad) · [R1 150K](https://oom.lt/electronic_resistor_0603_150000_ohm) · [R2 150K](https://oom.lt/electronic_resistor_0603_150000_ohm) · R1A0 DNP (unmatched) · R2A0 DNP (unmatched) · SJ1 SOLDERJUMPERNC2 (unmatched) · [C1 1uF](https://oom.lt/electronic_capacitor_1206_1_micro_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Shutdown monitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b7aa94&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [sparkfun](../../navigation/functional_block/indicator/activity/sparkfun/README.md) / [spar_b7aa94](../../navigation/functional_block/indicator/activity/sparkfun/spar_b7aa94/README.md) | [LED1 LED0603](https://oom.lt/electronic_led_0603) · [R4 330](https://oom.lt/electronic_resistor_0603_330_ohm) · Q1 MMBT2222A (unmatched) · [R3 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R5 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Amplifier inputs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b7aa94&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_b7aa94](../../navigation/functional_block/connector/header/sparkfun/spar_b7aa94/README.md) | [JP2 IN](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+| [B4 · Speaker output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b7aa94&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_b7aa94_b4](../../navigation/functional_block/connector/header/sparkfun/spar_b7aa94_b4/README.md) | [JP3 OUT](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+| [B5 · Supply and shutdown](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b7aa94&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_b7aa94_b5](../../navigation/functional_block/connector/header/sparkfun/spar_b7aa94_b5/README.md) | [JP1 POWER](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B6 · Volume control contacts](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b7aa94&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_b7aa94_b6](../../navigation/functional_block/connector/header/sparkfun/spar_b7aa94_b6/README.md) | [JP4 VOLUME](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

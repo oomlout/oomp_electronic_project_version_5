@@ -52,6 +52,46 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Through-Hole_Christmas_Kit)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=afccff) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_through_hole_christmas_kit_christmas_kit_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [avr](../../navigation/board_pattern/lighting/avr/README.md) / [sparkfun](../../navigation/board_pattern/lighting/avr/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Christmas Kit modules">](oomp_normalized/presentation/module_square.svg)
+
+[Indicator](#indicator-blocks) | [Controller](#controller-blocks) | [Connector](#connector-blocks) | [Programming](#programming-blocks)
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Parallel](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=afccff&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [parallel](../../navigation/functional_block/indicator/parallel/README.md) / [sparkfun](../../navigation/functional_block/indicator/parallel/sparkfun/README.md) / [spar_afccff](../../navigation/functional_block/indicator/parallel/sparkfun/spar_afccff/README.md) | LED1 GREEN (unmatched) · LED9 GREEN (unmatched) · LED10 GREEN (unmatched) |
+| [B2 · Parallel](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=afccff&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [parallel](../../navigation/functional_block/indicator/parallel/README.md) / [sparkfun](../../navigation/functional_block/indicator/parallel/sparkfun/README.md) / [spar_afccff_b2](../../navigation/functional_block/indicator/parallel/sparkfun/spar_afccff_b2/README.md) | LED2 GREEN (unmatched) · LED7 GREEN (unmatched) · LED8 GREEN (unmatched) |
+| [B3 · Parallel](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=afccff&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [parallel](../../navigation/functional_block/indicator/parallel/README.md) / [sparkfun](../../navigation/functional_block/indicator/parallel/sparkfun/README.md) / [spar_afccff_b3](../../navigation/functional_block/indicator/parallel/sparkfun/spar_afccff_b3/README.md) | LED3 GREEN (unmatched) · LED4 GREEN (unmatched) · LED5 GREEN (unmatched) |
+| [B6 · Status](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=afccff&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [sparkfun](../../navigation/functional_block/indicator/status/sparkfun/README.md) / [spar_afccff](../../navigation/functional_block/indicator/status/sparkfun/spar_afccff/README.md) | LED6 YELLOW (unmatched) |
+
+### Controller blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · ATTINY13DIP](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=afccff&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny13](../../navigation/functional_block/controller/microcontroller/attiny13/README.md) / [sparkfun](../../navigation/functional_block/controller/microcontroller/attiny13/sparkfun/README.md) / [spar_afccff](../../navigation/functional_block/controller/microcontroller/attiny13/sparkfun/spar_afccff/README.md) | U2 ATTINY13DIP (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Power](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=afccff&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [sparkfun](../../navigation/functional_block/connector/power/sparkfun/README.md) / [spar_afccff](../../navigation/functional_block/connector/power/sparkfun/spar_afccff/README.md) | [JP1 M02PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+
+### Programming blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Debug port](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=afccff&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [debug_port](../../navigation/functional_block/programming/debug_port/README.md) / [sparkfun](../../navigation/functional_block/programming/debug_port/sparkfun/README.md) / [spar_afccff](../../navigation/functional_block/programming/debug_port/sparkfun/spar_afccff/README.md) | U4 AVR_SPI_PRG_6PTH (unmatched) |
+| [B8 · Reset bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=afccff&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset_bias](../../navigation/functional_block/programming/reset_bias/README.md) / [sparkfun](../../navigation/functional_block/programming/reset_bias/sparkfun/README.md) / [spar_afccff](../../navigation/functional_block/programming/reset_bias/sparkfun/spar_afccff/README.md) | R1 10K (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

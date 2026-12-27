@@ -41,6 +41,29 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/MyoWare_Cable_Shield)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a62afa) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_myo_ware_cable_shield_myo_ware_cable_shield_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [sensor](../../navigation/board_pattern/passive_adapter/sensor/README.md) / [sparkfun](../../navigation/board_pattern/passive_adapter/sensor/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Myo Ware Cable Shield modules">](oomp_normalized/presentation/module_square.svg)
+
+[Connector](#connector-blocks)
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Audio](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a62afa&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [audio](../../navigation/functional_block/connector/audio/README.md) / [sparkfun](../../navigation/functional_block/connector/audio/sparkfun/README.md) / [spar_a62afa](../../navigation/functional_block/connector/audio/sparkfun/spar_a62afa/README.md) | JP3 3.5mm Jack (unmatched) |
+| [B2 · Raw row](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a62afa&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_a62afa](../../navigation/functional_block/connector/header/sparkfun/spar_a62afa/README.md) | [JP1 Power](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B3 · Raw row](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a62afa&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_a62afa](../../navigation/functional_block/connector/header/sparkfun/spar_a62afa/README.md) | [JP2 Power](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B4 · Sensor cable](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a62afa&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_a62afa_b4](../../navigation/functional_block/connector/header/sparkfun/spar_a62afa_b4/README.md) | [JP4 Power](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B5 · Signal row](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a62afa&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_a62afa_b5](../../navigation/functional_block/connector/header/sparkfun/spar_a62afa_b5/README.md) | [JP5 Power](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B6 · Signal row](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a62afa&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_a62afa_b5](../../navigation/functional_block/connector/header/sparkfun/spar_a62afa_b5/README.md) | [JP6 Power](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

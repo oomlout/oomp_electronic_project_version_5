@@ -44,6 +44,27 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Papilio_Audio_Wing)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f00eb8) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_papilio_audio_wing_papilio_audio_wing_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [sparkfun](../../navigation/board_pattern/audio/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Papilio Audio Wing modules">](oomp_normalized/presentation/module_square.svg)
+
+[Connector](#connector-blocks)
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Filtered jack](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f00eb8&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [audio](../../navigation/functional_block/connector/audio/README.md) / [sparkfun](../../navigation/functional_block/connector/audio/sparkfun/README.md) / [spar_f00eb8](../../navigation/functional_block/connector/audio/sparkfun/spar_f00eb8/README.md) | AJ1 AUDIO-JACK2SMD (unmatched) · [R1 3.3k](https://oom.lt/electronic_resistor_0402_3300_ohm) · [R2 3.3k](https://oom.lt/electronic_resistor_0402_3300_ohm) · [C1 4.7nF](https://oom.lt/electronic_capacitor_0402_4_7_nano_farad) · [C2 4.7nF](https://oom.lt/electronic_capacitor_0402_4_7_nano_farad) |
+| [B2 · Filtered jack](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f00eb8&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [audio](../../navigation/functional_block/connector/audio/README.md) / [sparkfun](../../navigation/functional_block/connector/audio/sparkfun/README.md) / [spar_f00eb8_b2](../../navigation/functional_block/connector/audio/sparkfun/spar_f00eb8_b2/README.md) | AJ2 AUDIO-JACK2SMD (unmatched) · [R3 3.3k](https://oom.lt/electronic_resistor_0402_3300_ohm) · [R4 3.3k](https://oom.lt/electronic_resistor_0402_3300_ohm) · [C3 4.7nF](https://oom.lt/electronic_capacitor_0402_4_7_nano_farad) · [C4 4.7nF](https://oom.lt/electronic_capacitor_0402_4_7_nano_farad) |
+| [B3 · Sleeve return and spare rail](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f00eb8&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_f00eb8](../../navigation/functional_block/connector/header/sparkfun/spar_f00eb8/README.md) | [JP1 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B4 · Dual jack and sense](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f00eb8&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_f00eb8_b4](../../navigation/functional_block/connector/header/sparkfun/spar_f00eb8_b4/README.md) | [JP2 M081X08](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

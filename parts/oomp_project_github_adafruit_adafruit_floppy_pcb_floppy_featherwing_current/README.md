@@ -43,6 +43,34 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit_Floppy_PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6e57e9) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_floppy_pcb_floppy_featherwing_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [floppy](../../navigation/board_pattern/passive_adapter/floppy/README.md) / [adafruit](../../navigation/board_pattern/passive_adapter/floppy/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="floppy featherwing modules">](oomp_normalized/presentation/module_square.svg)
+
+[Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Pullup](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6e57e9&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [pullup](../../navigation/functional_block/configuration/pullup/README.md) / [adafruit](../../navigation/functional_block/configuration/pullup/adafruit/README.md) / [adaf_6e57e9](../../navigation/functional_block/configuration/pullup/adafruit/adaf_6e57e9/README.md) | [R1 2.2K](https://oom.lt/electronic_resistor_0805_2200_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Disk signals](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6e57e9&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_6e57e9](../../navigation/functional_block/connector/header/adafruit/adaf_6e57e9/README.md) | [JP1 HEADER-1X12](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_12_pin) |
+| [B3 · Disk controls](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6e57e9&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_6e57e9_b3](../../navigation/functional_block/connector/header/adafruit/adaf_6e57e9_b3/README.md) | [JP3 HEADER-1X16ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_16_pin) |
+| [B4 · Feather](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6e57e9&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [feather](../../navigation/functional_block/connector/header/feather/README.md) / [adafruit](../../navigation/functional_block/connector/header/feather/adafruit/README.md) / [adaf_6e57e9](../../navigation/functional_block/connector/header/feather/adafruit/adaf_6e57e9/README.md) | MS1 FEATHERWING (unmatched) |
+| [B5 · Floppy](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6e57e9&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [floppy](../../navigation/functional_block/connector/header/floppy/README.md) / [adafruit](../../navigation/functional_block/connector/header/floppy/adafruit/README.md) / [adaf_6e57e9](../../navigation/functional_block/connector/header/floppy/adafruit/adaf_6e57e9/README.md) | FDD1 FLOPPY_IDC_SHROUDED (unmatched) |
+| [B6 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6e57e9&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [adafruit](../../navigation/functional_block/connector/terminal/adafruit/README.md) / [adaf_6e57e9](../../navigation/functional_block/connector/terminal/adafruit/adaf_6e57e9/README.md) | X1 3.5mm (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

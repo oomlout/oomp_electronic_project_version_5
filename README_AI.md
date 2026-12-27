@@ -29,6 +29,8 @@ The first command populates, converts, matches and publishes. The second just re
 
 ## Functional block research
 
+See the [pattern guide](boards/functional_blocks/PATTERN_GUIDE.md) and [square viewer build instructions](boards/functional_blocks/squares/README.md). The browser reads saved catalogue data. Three examples have proposed rule bindings. Preserve recorded review status and public IDs.
+
 See the [Wave A report](report/functional_blocks/harvest/wave_a/README.md), [agent instructions](boards/functional_blocks/AGENTS.md) and [build guide](boards/functional_blocks/README.md). Run `python -m boards.functional_blocks.working --check` to verify the ten approved board partitions. Query `search_functional_blocks` for assigned examples. Keep source-only examples separate from completed partitions.
 
 ## Module map

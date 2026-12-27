@@ -66,6 +66,30 @@ The last fabrication report lists **49 DRC violations** (1 errors and 48 warning
 [Original KICAD files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/electrolama/tpm-modules)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=79e3a5) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_electrolama_tpm_modules_tpm_module_14pin_lpc_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [security](../../navigation/board_pattern/security/README.md) / [lpc](../../navigation/board_pattern/security/lpc/README.md) / [electrolama](../../navigation/board_pattern/security/lpc/electrolama/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="TPM Module 14 Pin LPC modules">](oomp_normalized/presentation/module_square.svg)
+
+[Security](#security-blocks) | [Connector](#connector-blocks)
+
+### Security blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · LPC TPM](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=79e3a5&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [security](../../navigation/functional_block/security/README.md) / [trusted_platform_module](../../navigation/functional_block/security/trusted_platform_module/README.md) / [lpc](../../navigation/functional_block/security/trusted_platform_module/lpc/README.md) / [slb9665](../../navigation/functional_block/security/trusted_platform_module/lpc/slb9665/README.md) / [electrolama](../../navigation/functional_block/security/trusted_platform_module/lpc/slb9665/electrolama/README.md) / [elec_79e3a5](../../navigation/functional_block/security/trusted_platform_module/lpc/slb9665/electrolama/elec_79e3a5/README.md) | [IC1 Infineon-SLB9665](https://oom.lt/electronic_ic_trusted_platform_module_trusted_platform_module_qfn_32_5_mm_x_5_mm_infineon_slb9665) · [C1 4u7](https://oom.lt/electronic_capacitor_0402_4_7_micro_farad) · [C2 100n](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C3 100n](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C4 100n](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C5 100n](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C6 100n](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [R1 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R2 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · LPC host](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=79e3a5&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [electrolama](../../navigation/functional_block/connector/header/electrolama/README.md) / [elec_79e3a5](../../navigation/functional_block/connector/header/electrolama/elec_79e3a5/README.md) | [J1 Conn_02x07](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_14_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

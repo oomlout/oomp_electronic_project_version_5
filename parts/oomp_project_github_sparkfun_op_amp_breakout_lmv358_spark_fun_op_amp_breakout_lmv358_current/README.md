@@ -46,6 +46,30 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/OpAmp_Breakout-LMV358)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f718d0) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_op_amp_breakout_lmv358_spark_fun_op_amp_breakout_lmv358_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [analog](../../navigation/board_pattern/analog/README.md) / [amplifier](../../navigation/board_pattern/analog/amplifier/README.md) / [sparkfun](../../navigation/board_pattern/analog/amplifier/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Op Amp Breakout LMV358 modules">](oomp_normalized/presentation/module_square.svg)
+
+[Analog](#analog-blocks) | [Connector](#connector-blocks)
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Two gain stages](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f718d0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [lmv358](../../navigation/functional_block/analog/amplifier/lmv358/README.md) / [sparkfun](../../navigation/functional_block/analog/amplifier/lmv358/sparkfun/README.md) / [spar_f718d0](../../navigation/functional_block/analog/amplifier/lmv358/sparkfun/spar_f718d0/README.md) | IC1 LMV358 (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C5 1uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [R2 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R1 100K](https://oom.lt/electronic_resistor_0402_100000_ohm) · [C1 100pF](https://oom.lt/electronic_capacitor_0402_100_pico_farad) · [R3 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R8 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · R7 100K (unmatched) · [C6 1uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [R5 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R4 100K](https://oom.lt/electronic_resistor_0402_100000_ohm) · [C3 100pF](https://oom.lt/electronic_capacitor_0402_100_pico_farad) · [R6 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R9 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Amplifier I/O](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f718d0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_f718d0](../../navigation/functional_block/connector/header/sparkfun/spar_f718d0/README.md) | [JP1 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

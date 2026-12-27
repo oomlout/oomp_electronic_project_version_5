@@ -76,6 +76,38 @@ The last fabrication report lists **84 DRC violations** (2 errors and 82 warning
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit_MintyBoost_PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3f79f5) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_minty_boost_pcb_mintyboostv3_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [boost](../../navigation/board_pattern/power_converter/boost/README.md) / [adafruit](../../navigation/board_pattern/power_converter/boost/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="mintyboostv3 modules">](oomp_normalized/presentation/module_square.svg)
+
+[Power supply](#power-supply-blocks) | [Communication](#communication-blocks) | [Connector](#connector-blocks)
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · LT1302](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3f79f5&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [lt1302](../../navigation/functional_block/power_supply/switching_converter/boost/lt1302/README.md) / [adafruit](../../navigation/functional_block/power_supply/switching_converter/boost/lt1302/adafruit/README.md) / [adaf_3f79f5](../../navigation/functional_block/power_supply/switching_converter/boost/lt1302/adafruit/adaf_3f79f5/README.md) | IC1 LT1302 (unmatched) · L1 L (unmatched) · D1 1N5817 (unmatched) · C1 0.1uF (unmatched) · C3 220uF (unmatched) · C4 220uF (unmatched) · R5 3.3k (unmatched) · C2 0.1uF (unmatched) |
+
+### Communication blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · USB data bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3f79f5&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb](../../navigation/functional_block/communication/usb/README.md) / [data_bias](../../navigation/functional_block/communication/usb/data_bias/README.md) / [adafruit](../../navigation/functional_block/communication/usb/data_bias/adafruit/README.md) / [adaf_f6e36e](../../navigation/functional_block/communication/usb/data_bias/adafruit/adaf_f6e36e/README.md) | R2 75K (unmatched) · R1 49.9K (unmatched) · R4 75K (unmatched) · R3 49.9K (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3f79f5&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_f6e36e](../../navigation/functional_block/connector/header/adafruit/adaf_f6e36e/README.md) | [+0 PINHD-1X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+| [B4 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3f79f5&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_f6e36e_b4](../../navigation/functional_block/connector/header/adafruit/adaf_f6e36e_b4/README.md) | [-0 PINHD-1X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+| [B5 · Usb](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3f79f5&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [adafruit](../../navigation/functional_block/connector/usb/adafruit/README.md) / [adaf_f6e36e](../../navigation/functional_block/connector/usb/adafruit/adaf_f6e36e/README.md) | X1 PN87520 (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

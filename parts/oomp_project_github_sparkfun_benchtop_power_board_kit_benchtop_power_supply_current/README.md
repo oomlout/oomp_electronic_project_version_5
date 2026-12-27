@@ -60,6 +60,49 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Benchtop_Power_Board_Kit)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_benchtop_power_board_kit_benchtop_power_supply_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_distribution](../../navigation/board_pattern/power_distribution/README.md) / [atx](../../navigation/board_pattern/power_distribution/atx/README.md) / [sparkfun](../../navigation/board_pattern/power_distribution/atx/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Benchtop Power Supply modules">](oomp_normalized/presentation/module_square.svg)
+
+[Protection](#protection-blocks) | [Indicator](#indicator-blocks) | [Connector](#connector-blocks) | [Power supply](#power-supply-blocks)
+
+### Protection blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Fused 5V](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [fuse](../../navigation/functional_block/protection/fuse/README.md) / [output](../../navigation/functional_block/protection/fuse/output/README.md) / [sparkfun](../../navigation/functional_block/protection/fuse/output/sparkfun/README.md) / [spar_8a645f](../../navigation/functional_block/protection/fuse/output/sparkfun/spar_8a645f/README.md) | F1 FUSEX20MM (unmatched) · S4 BINDING_POST (unmatched) |
+| [B2 · Fused 3.3V](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [fuse](../../navigation/functional_block/protection/fuse/README.md) / [output](../../navigation/functional_block/protection/fuse/output/README.md) / [sparkfun](../../navigation/functional_block/protection/fuse/output/sparkfun/README.md) / [spar_8a645f_b2](../../navigation/functional_block/protection/fuse/output/sparkfun/spar_8a645f_b2/README.md) | F2 FUSEX20MM (unmatched) · S2 BINDING_POST (unmatched) |
+| [B3 · Fused 12V](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [fuse](../../navigation/functional_block/protection/fuse/README.md) / [output](../../navigation/functional_block/protection/fuse/output/README.md) / [sparkfun](../../navigation/functional_block/protection/fuse/output/sparkfun/README.md) / [spar_8a645f_b3](../../navigation/functional_block/protection/fuse/output/sparkfun/spar_8a645f_b3/README.md) | F3 FUSEX20MM (unmatched) · S6 BINDING_POST (unmatched) |
+| [B4 · Fused -12V](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [fuse](../../navigation/functional_block/protection/fuse/README.md) / [output](../../navigation/functional_block/protection/fuse/output/README.md) / [sparkfun](../../navigation/functional_block/protection/fuse/output/sparkfun/README.md) / [spar_8a645f_b4](../../navigation/functional_block/protection/fuse/output/sparkfun/spar_8a645f_b4/README.md) | F4 FUSEX20MM (unmatched) · S8 BINDING_POST (unmatched) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [sparkfun](../../navigation/functional_block/indicator/status/power/sparkfun/README.md) / [spar_8a645f](../../navigation/functional_block/indicator/status/power/sparkfun/spar_8a645f/README.md) | LED1 RED (unmatched) · R1 1K (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Binding post](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [binding_post](../../navigation/functional_block/connector/binding_post/README.md) / [sparkfun](../../navigation/functional_block/connector/binding_post/sparkfun/README.md) / [spar_8a645f](../../navigation/functional_block/connector/binding_post/sparkfun/spar_8a645f/README.md) | S1 BINDING_POST (unmatched) |
+| [B7 · Binding post](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [binding_post](../../navigation/functional_block/connector/binding_post/README.md) / [sparkfun](../../navigation/functional_block/connector/binding_post/sparkfun/README.md) / [spar_8a645f](../../navigation/functional_block/connector/binding_post/sparkfun/spar_8a645f/README.md) | S3 BINDING_POST (unmatched) |
+| [B8 · Binding post](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [binding_post](../../navigation/functional_block/connector/binding_post/README.md) / [sparkfun](../../navigation/functional_block/connector/binding_post/sparkfun/README.md) / [spar_8a645f](../../navigation/functional_block/connector/binding_post/sparkfun/spar_8a645f/README.md) | S5 BINDING_POST (unmatched) |
+| [B9 · Binding post](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [binding_post](../../navigation/functional_block/connector/binding_post/README.md) / [sparkfun](../../navigation/functional_block/connector/binding_post/sparkfun/README.md) / [spar_8a645f](../../navigation/functional_block/connector/binding_post/sparkfun/spar_8a645f/README.md) | S7 BINDING_POST (unmatched) |
+| [B10 · Atx](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [atx](../../navigation/functional_block/connector/power/atx/README.md) / [sparkfun](../../navigation/functional_block/connector/power/atx/sparkfun/README.md) / [spar_8a645f](../../navigation/functional_block/connector/power/atx/sparkfun/spar_8a645f/README.md) | J1 ATX24RH (unmatched) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B11 · Enable](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [enable](../../navigation/functional_block/power_supply/enable/README.md) / [sparkfun](../../navigation/functional_block/power_supply/enable/sparkfun/README.md) / [spar_8a645f](../../navigation/functional_block/power_supply/enable/sparkfun/spar_8a645f/README.md) | S9 SWITCH-SPDTKIT (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

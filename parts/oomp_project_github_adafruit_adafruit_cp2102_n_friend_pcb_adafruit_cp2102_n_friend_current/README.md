@@ -74,6 +74,44 @@ The last fabrication report lists **73 DRC violations** (17 errors and 56 warnin
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-CP2102N-Friend-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa39e5) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_cp2102_n_friend_pcb_adafruit_cp2102_n_friend_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [usb_uart](../../navigation/board_pattern/usb_uart/README.md) / [adafruit](../../navigation/board_pattern/usb_uart/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit CP2102N Friend modules">](oomp_normalized/presentation/module_square.svg)
+
+[Connector](#connector-blocks) | [Communication](#communication-blocks) | [Power supply](#power-supply-blocks) | [Indicator](#indicator-blocks)
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · USB-C](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa39e5&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [type_c](../../navigation/functional_block/connector/usb/type_c/README.md) / [dual_rd](../../navigation/functional_block/connector/usb/type_c/dual_rd/README.md) / [adafruit](../../navigation/functional_block/connector/usb/type_c/dual_rd/adafruit/README.md) / [adaf_aa39e5](../../navigation/functional_block/connector/usb/type_c/dual_rd/adafruit/adaf_aa39e5/README.md) | [X2 USB_C](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin) (candidate) · [R4 5.1K](https://oom.lt/electronic_resistor_0603_5100_ohm) · [R3 5.1K](https://oom.lt/electronic_resistor_0603_5100_ohm) |
+| [B3 · Serial header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa39e5&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [uart_six](../../navigation/functional_block/connector/header/uart_six/README.md) / [adafruit](../../navigation/functional_block/connector/header/uart_six/adafruit/README.md) / [adaf_aa39e5](../../navigation/functional_block/connector/header/uart_six/adafruit/adaf_aa39e5/README.md) | [JP1 FTDI](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B6 · Side headers](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa39e5&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [modem_control](../../navigation/functional_block/connector/header/modem_control/README.md) / [adafruit](../../navigation/functional_block/connector/header/modem_control/adafruit/README.md) / [adaf_aa39e5](../../navigation/functional_block/connector/header/modem_control/adafruit/adaf_aa39e5/README.md) | [JP2 Modem](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) · [JP4 Control](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+
+### Communication blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · CP2102N](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa39e5&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_uart](../../navigation/functional_block/communication/usb_uart/README.md) / [cp2102n](../../navigation/functional_block/communication/usb_uart/cp2102n/README.md) / [adafruit](../../navigation/functional_block/communication/usb_uart/cp2102n/adafruit/README.md) / [adaf_aa39e5](../../navigation/functional_block/communication/usb_uart/cp2102n/adafruit/adaf_aa39e5/README.md) | IC1 CP2102N-24 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C5 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · VBUS sense](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa39e5&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [voltage_divider](../../navigation/functional_block/power_supply/voltage_divider/README.md) / [vbus_detect](../../navigation/functional_block/power_supply/voltage_divider/vbus_detect/README.md) / [adafruit](../../navigation/functional_block/power_supply/voltage_divider/vbus_detect/adafruit/README.md) / [adaf_aa39e5](../../navigation/functional_block/power_supply/voltage_divider/vbus_detect/adafruit/adaf_aa39e5/README.md) | [R6 20K](https://oom.lt/electronic_resistor_0603_20000_ohm) · [R5 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Activity](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa39e5&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [dual](../../navigation/functional_block/indicator/activity/dual/README.md) / [gpio](../../navigation/functional_block/indicator/activity/dual/gpio/README.md) / [adafruit](../../navigation/functional_block/indicator/activity/dual/gpio/adafruit/README.md) / [adaf_aa39e5](../../navigation/functional_block/indicator/activity/dual/gpio/adafruit/adaf_aa39e5/README.md) | [D1 RED](https://oom.lt/electronic_led_0603_red) · [R1 20K](https://oom.lt/electronic_resistor_0603_20000_ohm) · [D2 GREEN](https://oom.lt/electronic_led_0603_green) · [R2 20K](https://oom.lt/electronic_resistor_0603_20000_ohm) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

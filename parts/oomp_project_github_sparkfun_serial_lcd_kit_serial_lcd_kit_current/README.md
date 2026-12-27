@@ -55,6 +55,61 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Serial-LCD-Kit)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5abc24) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_serial_lcd_kit_serial_lcd_kit_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [uart](../../navigation/board_pattern/display_breakout/uart/README.md) / [sparkfun](../../navigation/board_pattern/display_breakout/uart/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Serial LCD Kit modules">](oomp_normalized/presentation/module_square.svg)
+
+[Clock](#clock-blocks) | [Programming](#programming-blocks) | [Display](#display-blocks) | [Controller](#controller-blocks) | [Connector](#connector-blocks) | [Power supply](#power-supply-blocks)
+
+### Clock blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Crystal network](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5abc24&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [crystal_network](../../navigation/functional_block/clock/crystal_network/README.md) / [sparkfun](../../navigation/functional_block/clock/crystal_network/sparkfun/README.md) / [spar_5abc24](../../navigation/functional_block/clock/crystal_network/sparkfun/spar_5abc24/README.md) | Y1 16MHz (unmatched) · C1 22pF (unmatched) · C2 22pF (unmatched) |
+
+### Programming blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Reset](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5abc24&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [sparkfun](../../navigation/functional_block/programming/reset/sparkfun/README.md) / [spar_5abc24](../../navigation/functional_block/programming/reset/sparkfun/spar_5abc24/README.md) | R1 10k (unmatched) · C5 0.1uF (unmatched) |
+| [B13 · Debug port](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5abc24&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [debug_port](../../navigation/functional_block/programming/debug_port/README.md) / [sparkfun](../../navigation/functional_block/programming/debug_port/sparkfun/README.md) / [spar_5abc24](../../navigation/functional_block/programming/debug_port/sparkfun/spar_5abc24/README.md) | J1 AVR_SPI_PRG_6PTH (unmatched) |
+
+### Display blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Panel](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5abc24&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [panel](../../navigation/functional_block/display/panel/README.md) / [sparkfun](../../navigation/functional_block/display/panel/sparkfun/README.md) / [spar_5abc24](../../navigation/functional_block/display/panel/sparkfun/spar_5abc24/README.md) | U1 LCD-16X2NOSILK (unmatched) · R4 TRIMPOT-PTH-KNOB (unmatched) · Q1 2N3904 (unmatched) |
+
+### Controller blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · ATmega328-DIP-Prgrammed](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5abc24&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [atmega328](../../navigation/functional_block/controller/microcontroller/atmega328/README.md) / [sparkfun](../../navigation/functional_block/controller/microcontroller/atmega328/sparkfun/README.md) / [spar_5abc24](../../navigation/functional_block/controller/microcontroller/atmega328/sparkfun/spar_5abc24/README.md) | IC1 ATmega328-DIP-Prgrammed (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Control and status](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5abc24&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_5abc24](../../navigation/functional_block/connector/header/sparkfun/spar_5abc24/README.md) | [JP2 M01PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+| [B6 · Analog channels A0 to A5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5abc24&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_5abc24_b6](../../navigation/functional_block/connector/header/sparkfun/spar_5abc24_b6/README.md) | [JP7 M06SIP](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B7 · UART serial](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5abc24&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_5abc24_b7](../../navigation/functional_block/connector/header/sparkfun/spar_5abc24_b7/README.md) | [JP5 M08](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+| [B8 · Uart](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5abc24&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [uart](../../navigation/functional_block/connector/uart/README.md) / [sparkfun](../../navigation/functional_block/connector/uart/sparkfun/README.md) / [spar_5abc24](../../navigation/functional_block/connector/uart/sparkfun/spar_5abc24/README.md) | JP1 JST-PTH (unmatched) |
+| [B9 · Uart](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5abc24&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [uart](../../navigation/functional_block/connector/uart/README.md) / [sparkfun](../../navigation/functional_block/connector/uart/sparkfun/README.md) / [spar_5abc24_b9](../../navigation/functional_block/connector/uart/sparkfun/spar_5abc24_b9/README.md) | [JP6 M03PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B10 · Uart](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5abc24&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [uart](../../navigation/functional_block/connector/uart/README.md) / [sparkfun](../../navigation/functional_block/connector/uart/sparkfun/README.md) / [spar_5abc24_b10](../../navigation/functional_block/connector/uart/sparkfun/spar_5abc24_b10/README.md) | [JP4 M06SIP](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B11 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5abc24&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [sparkfun](../../navigation/functional_block/power_supply/bypass/sparkfun/README.md) / [spar_5abc24](../../navigation/functional_block/power_supply/bypass/sparkfun/spar_5abc24/README.md) | C4 0.1uF (unmatched) |
+| [B12 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5abc24&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [sparkfun](../../navigation/functional_block/power_supply/bypass/sparkfun/README.md) / [spar_5abc24_b12](../../navigation/functional_block/power_supply/bypass/sparkfun/spar_5abc24_b12/README.md) | C3 10uF (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

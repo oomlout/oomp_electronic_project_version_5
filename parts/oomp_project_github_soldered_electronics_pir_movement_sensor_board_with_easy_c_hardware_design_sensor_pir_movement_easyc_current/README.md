@@ -64,6 +64,54 @@ Fabrication outputs have not been generated.
 [Original KICAD files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/SolderedElectronics/PIR-Movement-sensor-board-with-easyC-hardware-design)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c34e50) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_soldered_electronics_pir_movement_sensor_board_with_easy_c_hardware_design_sensor_pir_movement_easyc_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [soldered_electronics](../../navigation/board_pattern/sensor_breakout/i2c/soldered_electronics/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="PIR Movement Sensor easyC modules">](oomp_normalized/presentation/module_square.svg)
+
+[Connector](#connector-blocks) | [Indicator](#indicator-blocks) | [Controller](#controller-blocks) | [Sensor](#sensor-blocks) | [Configuration](#configuration-blocks) | [Programming](#programming-blocks)
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · I2C access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c34e50&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [easyc](../../navigation/functional_block/connector/i2c/easyc/README.md) / [soldered_electronics](../../navigation/functional_block/connector/i2c/easyc/soldered_electronics/README.md) / [sold_c34e50_b1](../../navigation/functional_block/connector/i2c/easyc/soldered_electronics/sold_c34e50_b1/README.md) | [K1 easyC-SMD](https://oom.lt/electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf) (candidate) · [K3 easyC-SMD](https://oom.lt/electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf) (candidate) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c34e50&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [soldered_electronics](../../navigation/functional_block/indicator/activity/soldered_electronics/README.md) / [sold_c34e50_b2](../../navigation/functional_block/indicator/activity/soldered_electronics/sold_c34e50_b2/README.md) | [D1 Purple](https://oom.lt/electronic_led_0402) · [R1 2k2](https://oom.lt/electronic_resistor_0402_2200_ohm) |
+
+### Controller blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · ATTINY404-SSNR](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c34e50&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny404](../../navigation/functional_block/controller/microcontroller/attiny404/README.md) / [soldered_electronics](../../navigation/functional_block/controller/microcontroller/attiny404/soldered_electronics/README.md) / [sold_c34e50_b3](../../navigation/functional_block/controller/microcontroller/attiny404/soldered_electronics/sold_c34e50_b3/README.md) | [U3 ATTINY404-SSNR](https://oom.lt/electronic_ic_microcontroller_8_bit_avr_soic_14_microchip_attiny404_ssnr) · [C3 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+### Sensor blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · AM312](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c34e50&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [am312](../../navigation/functional_block/sensor/motion/am312/README.md) / [soldered_electronics](../../navigation/functional_block/sensor/motion/am312/soldered_electronics/README.md) / [sold_c34e50_b4](../../navigation/functional_block/sensor/motion/am312/soldered_electronics/sold_c34e50_b4/README.md) | [U2 AM312](https://oom.lt/electronic_sensor_pir_3_pin_am312) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Address](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c34e50&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [soldered_electronics](../../navigation/functional_block/configuration/address/soldered_electronics/README.md) / [sold_a43969](../../navigation/functional_block/configuration/address/soldered_electronics/sold_a43969/README.md) | [K4 DSHP03TS-S](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_dshp03ts_s) |
+
+### Programming blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Updi](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c34e50&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [updi](../../navigation/functional_block/programming/updi/README.md) / [soldered_electronics](../../navigation/functional_block/programming/updi/soldered_electronics/README.md) / [sold_a43969](../../navigation/functional_block/programming/updi/soldered_electronics/sold_a43969/README.md) | [K2 HEADER-UPDI](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

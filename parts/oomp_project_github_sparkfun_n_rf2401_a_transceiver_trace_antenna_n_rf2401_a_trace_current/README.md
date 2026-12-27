@@ -51,6 +51,51 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/nRF2401A_Transceiver-Trace_Antenna)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=64b767) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_n_rf2401_a_transceiver_trace_antenna_n_rf2401_a_trace_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [synchronous](../../navigation/board_pattern/radio/synchronous/README.md) / [sparkfun](../../navigation/board_pattern/radio/synchronous/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="SparkFun nRF2401A Transceiver with Trace Antenna modules">](oomp_normalized/presentation/module_square.svg)
+
+[Clock](#clock-blocks) | [Communication](#communication-blocks) | [Analog](#analog-blocks) | [Connector](#connector-blocks) | [Power supply](#power-supply-blocks)
+
+### Clock blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Crystal network](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=64b767&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [crystal_network](../../navigation/functional_block/clock/crystal_network/README.md) / [sparkfun](../../navigation/functional_block/clock/crystal_network/sparkfun/README.md) / [spar_64b767](../../navigation/functional_block/clock/crystal_network/sparkfun/spar_64b767/README.md) | Q1 16MHz (unmatched) · [C1 22pF](https://oom.lt/electronic_capacitor_0402_22_pico_farad) · [C2 22pF](https://oom.lt/electronic_capacitor_0402_22_pico_farad) · [R1 1M](https://oom.lt/electronic_resistor_0402_1000000_ohm) |
+
+### Communication blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Antenna network](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=64b767&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [radio](../../navigation/functional_block/communication/radio/README.md) / [matching](../../navigation/functional_block/communication/radio/matching/README.md) / [sparkfun](../../navigation/functional_block/communication/radio/matching/sparkfun/README.md) / [spar_64b767](../../navigation/functional_block/communication/radio/matching/sparkfun/spar_64b767/README.md) | [L1 3.3nH](https://oom.lt/electronic_inductor_0402_3_3_nano_henry) (candidate) · [L2 33nH](https://oom.lt/electronic_inductor_0402_33_nano_henry) (candidate) · [C6 1.0pF](https://oom.lt/electronic_capacitor_0402_1_pico_farad) · [C7 1.0pF](https://oom.lt/electronic_capacitor_0402_1_pico_farad) · [C4 2.2nF](https://oom.lt/electronic_capacitor_0402_2_2_nano_farad) · [C5 22pF](https://oom.lt/electronic_capacitor_0402_22_pico_farad) |
+| [B5 · Radio](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=64b767&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [radio](../../navigation/functional_block/communication/radio/README.md) / [sparkfun](../../navigation/functional_block/communication/radio/sparkfun/README.md) / [spar_64b767](../../navigation/functional_block/communication/radio/sparkfun/spar_64b767/README.md) | U1 NRF2401ASMD (unmatched) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=64b767&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [sparkfun](../../navigation/functional_block/analog/capacitor/sparkfun/README.md) / [spar_64b767](../../navigation/functional_block/analog/capacitor/sparkfun/spar_64b767/README.md) | [C3 33nF](https://oom.lt/electronic_capacitor_0402_33_nano_farad) (candidate) |
+| [B4 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=64b767&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [sparkfun](../../navigation/functional_block/analog/rail_bias/sparkfun/README.md) / [spar_64b767](../../navigation/functional_block/analog/rail_bias/sparkfun/spar_64b767/README.md) | [R2 22K](https://oom.lt/electronic_resistor_0402_22000_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=64b767&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_64b767](../../navigation/functional_block/connector/header/sparkfun/spar_64b767/README.md) | [JP1 M07](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=64b767&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [sparkfun](../../navigation/functional_block/power_supply/bypass/sparkfun/README.md) / [spar_64b767](../../navigation/functional_block/power_supply/bypass/sparkfun/spar_64b767/README.md) | [C8 10nF](https://oom.lt/electronic_capacitor_0402_10_nano_farad) |
+| [B8 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=64b767&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [sparkfun](../../navigation/functional_block/power_supply/bypass/sparkfun/README.md) / [spar_64b767_b8](../../navigation/functional_block/power_supply/bypass/sparkfun/spar_64b767_b8/README.md) | [C9 1nF](https://oom.lt/electronic_capacitor_0402_1_nano_farad) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

@@ -65,6 +65,38 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/FemtoBuck)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a377d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_femto_buck_femtobuck_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [led_driver](../../navigation/board_pattern/power_converter/led_driver/README.md) / [sparkfun](../../navigation/board_pattern/power_converter/led_driver/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="femtobuck modules">](oomp_normalized/presentation/module_square.svg)
+
+[Lighting](#lighting-blocks) | [Analog](#analog-blocks) | [Connector](#connector-blocks)
+
+### Lighting blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · AL8860 1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a377d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [lighting](../../navigation/functional_block/lighting/README.md) / [led_driver](../../navigation/functional_block/lighting/led_driver/README.md) / [buck](../../navigation/functional_block/lighting/led_driver/buck/README.md) / [al8860](../../navigation/functional_block/lighting/led_driver/buck/al8860/README.md) / [sparkfun](../../navigation/functional_block/lighting/led_driver/buck/al8860/sparkfun/README.md) / [spar_8a377d](../../navigation/functional_block/lighting/led_driver/buck/al8860/sparkfun/spar_8a377d/README.md) | U1 AL8860 (unmatched) · L1 33µH/±20%/1.4A (unmatched) · D1 MBRA140 (unmatched) · [C1 1uF](https://oom.lt/electronic_capacitor_1206_1_micro_farad) · [C2 2.2uF](https://oom.lt/electronic_capacitor_1206_2_2_micro_farad) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · SET network 1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a377d&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [current_sense](../../navigation/functional_block/analog/current_sense/README.md) / [sparkfun](../../navigation/functional_block/analog/current_sense/sparkfun/README.md) / [spar_8a377d](../../navigation/functional_block/analog/current_sense/sparkfun/spar_8a377d/README.md) | [R2 0.3R](https://oom.lt/electronic_resistor_0805_0_3_ohm) (candidate) · [R1 0.3R](https://oom.lt/electronic_resistor_0805_0_3_ohm) (candidate) · SJ2 NO Jumper (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a377d&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_8a377d](../../navigation/functional_block/connector/header/sparkfun/spar_8a377d/README.md) | [JP2 M02PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+| [B4 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a377d&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_8a377d_b4](../../navigation/functional_block/connector/header/sparkfun/spar_8a377d_b4/README.md) | [JP1 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B5 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a377d&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [sparkfun](../../navigation/functional_block/connector/terminal/sparkfun/README.md) / [spar_8a377d](../../navigation/functional_block/connector/terminal/sparkfun/spar_8a377d/README.md) | CH1 CONN_023.5MM_LOCK (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

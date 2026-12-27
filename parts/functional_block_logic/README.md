@@ -1,5 +1,17 @@
 
 
+<!-- square:start -->
+## Browse this branch
+
+[Browse by function](../../docs/functional_blocks/logic/README.md) · [functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md)
+
+[<img width="360" src="../oomp_project_github_adafruit_adafruit_chainable_ds18_b20_extender_breakout_pcb_adafruit_chainable_ds18_b20_extender_breakout_current/oomp_normalized/presentation/module_square.svg" alt="60bece modules">](../oomp_project_github_adafruit_adafruit_chainable_ds18_b20_extender_breakout_pcb_adafruit_chainable_ds18_b20_extender_breakout_current/README.md#inside-the-board)
+
+[Adafruit Chainable DS18 B20 Extender Breakout · 60bece](../oomp_project_github_adafruit_adafruit_chainable_ds18_b20_extender_breakout_pcb_adafruit_chainable_ds18_b20_extender_breakout_current/README.md#inside-the-board) · [Open B10 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=60bece&block=B10)
+<!-- square:end -->
+
+
+
 <!-- catalogue-blocks:start -->
 # Logic
 

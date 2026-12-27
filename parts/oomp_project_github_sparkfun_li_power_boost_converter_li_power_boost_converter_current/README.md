@@ -48,6 +48,34 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/LiPower_Boost_Converter)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69fea7) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_li_power_boost_converter_li_power_boost_converter_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [boost](../../navigation/board_pattern/power_converter/boost/README.md) / [sparkfun](../../navigation/board_pattern/power_converter/boost/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Li Power Boost Converter modules">](oomp_normalized/presentation/module_square.svg)
+
+[Power supply](#power-supply-blocks) | [Connector](#connector-blocks)
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · TPS61200](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69fea7&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [tps61200](../../navigation/functional_block/power_supply/switching_converter/boost/tps61200/README.md) / [sparkfun](../../navigation/functional_block/power_supply/switching_converter/boost/tps61200/sparkfun/README.md) / [spar_69fea7](../../navigation/functional_block/power_supply/switching_converter/boost/tps61200/sparkfun/spar_69fea7/README.md) | U1 TPS61200 (unmatched) · L1 4.7uH, 1.2A (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) · [C3 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B2 · Feedback](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69fea7&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [feedback](../../navigation/functional_block/power_supply/feedback/README.md) / [divider](../../navigation/functional_block/power_supply/feedback/divider/README.md) / [selectable](../../navigation/functional_block/power_supply/feedback/divider/selectable/README.md) / [sparkfun](../../navigation/functional_block/power_supply/feedback/divider/selectable/sparkfun/README.md) / [spar_69fea7](../../navigation/functional_block/power_supply/feedback/divider/selectable/sparkfun/spar_69fea7/README.md) | SJ1 SOLDERJUMPER_2WAYPASTE2&amp;3 (unmatched) · [R5 1.2M](https://oom.lt/electronic_resistor_0603_1200000_ohm) · [R7 2M](https://oom.lt/electronic_resistor_0603_2000000_ohm) · [R6 220k](https://oom.lt/electronic_resistor_0603_220000_ohm) |
+| [B3 · UVLO divider](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69fea7&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [undervoltage](../../navigation/functional_block/power_supply/undervoltage/README.md) / [sparkfun](../../navigation/functional_block/power_supply/undervoltage/sparkfun/README.md) / [spar_69fea7](../../navigation/functional_block/power_supply/undervoltage/sparkfun/spar_69fea7/README.md) | [R3 2M](https://oom.lt/electronic_resistor_0603_2000000_ohm) · [R4 220k](https://oom.lt/electronic_resistor_0603_220000_ohm) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Battery](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69fea7&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [battery](../../navigation/functional_block/connector/battery/README.md) / [sparkfun](../../navigation/functional_block/connector/battery/sparkfun/README.md) / [spar_69fea7](../../navigation/functional_block/connector/battery/sparkfun/spar_69fea7/README.md) | JP3 JST (unmatched) |
+| [B5 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69fea7&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_69fea7](../../navigation/functional_block/connector/header/sparkfun/spar_69fea7/README.md) | [JP7 VIN](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+| [B6 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69fea7&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_69fea7_b6](../../navigation/functional_block/connector/header/sparkfun/spar_69fea7_b6/README.md) | [JP1 VOUT](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

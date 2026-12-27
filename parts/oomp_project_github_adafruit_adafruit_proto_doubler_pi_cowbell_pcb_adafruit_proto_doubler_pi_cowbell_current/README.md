@@ -54,6 +54,64 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit-Proto-Doubler-PiCowbell-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=95be97) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_proto_doubler_pi_cowbell_pcb_adafruit_proto_doubler_pi_cowbell_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [carrier](../../navigation/board_pattern/carrier/README.md) / [picowbell](../../navigation/board_pattern/carrier/picowbell/README.md) / [adafruit](../../navigation/board_pattern/carrier/picowbell/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit Proto Doubler Pi Cowbell modules">](oomp_normalized/presentation/module_square.svg)
+
+[Battery](#battery-blocks) | [Power supply](#power-supply-blocks) | [Indicator](#indicator-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks) | [Programming](#programming-blocks)
+
+### Battery blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Battery charger](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=95be97&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charger](../../navigation/functional_block/battery/charger/README.md) / [mcp73831](../../navigation/functional_block/battery/charger/mcp73831/README.md) / [adafruit](../../navigation/functional_block/battery/charger/mcp73831/adafruit/README.md) / [adaf_95be97](../../navigation/functional_block/battery/charger/mcp73831/adafruit/adaf_95be97/README.md) | U1 MCP73831T-2ACI/OT (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B2 · Charge programming](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=95be97&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charge_program](../../navigation/functional_block/battery/charge_program/README.md) / [adafruit](../../navigation/functional_block/battery/charge_program/adafruit/README.md) / [adaf_95be97](../../navigation/functional_block/battery/charge_program/adafruit/adaf_95be97/README.md) | [R3 4.7K](https://oom.lt/electronic_resistor_0402_4700_ohm) · [R4 4.7K](https://oom.lt/electronic_resistor_0402_4700_ohm) · SJ1 SOLDERJUMPERCLOSED (unmatched) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Battery switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=95be97&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [load_switch](../../navigation/functional_block/power_supply/load_switch/README.md) / [adafruit](../../navigation/functional_block/power_supply/load_switch/adafruit/README.md) / [adaf_95be97](../../navigation/functional_block/power_supply/load_switch/adafruit/adaf_95be97/README.md) | Q3 DMG3415UFY (unmatched) · [R5 22K](https://oom.lt/electronic_resistor_0402_22000_ohm) |
+| [B14 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=95be97&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [adafruit](../../navigation/functional_block/power_supply/bypass/adafruit/README.md) / [adaf_95be97](../../navigation/functional_block/power_supply/bypass/adafruit/adaf_95be97/README.md) | [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B15 · Rail isolation](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=95be97&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [rail_isolation](../../navigation/functional_block/power_supply/rail_isolation/README.md) / [adafruit](../../navigation/functional_block/power_supply/rail_isolation/adafruit/README.md) / [adaf_95be97](../../navigation/functional_block/power_supply/rail_isolation/adafruit/adaf_95be97/README.md) | SJ2 SOLDERJUMPERCLOSED (unmatched) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Charge status](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=95be97&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [charge](../../navigation/functional_block/indicator/status/charge/README.md) / [adafruit](../../navigation/functional_block/indicator/status/charge/adafruit/README.md) / [adaf_95be97](../../navigation/functional_block/indicator/status/charge/adafruit/adaf_95be97/README.md) | [LED1 ORANGE](https://oom.lt/electronic_led_0603) · [R1 4.7K](https://oom.lt/electronic_resistor_0402_4700_ohm) · [LED2 GREEN](https://oom.lt/electronic_led_0603_green) · [R2 22K](https://oom.lt/electronic_resistor_0402_22000_ohm) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Enable](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=95be97&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [enable](../../navigation/functional_block/configuration/enable/README.md) / [adafruit](../../navigation/functional_block/configuration/enable/adafruit/README.md) / [adaf_95be97](../../navigation/functional_block/configuration/enable/adafruit/adaf_95be97/README.md) | ENA_SW0 SPDT_RA (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Battery](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=95be97&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [battery](../../navigation/functional_block/connector/battery/README.md) / [adafruit](../../navigation/functional_block/connector/battery/adafruit/README.md) / [adaf_95be97](../../navigation/functional_block/connector/battery/adafruit/adaf_95be97/README.md) | X3 JST_2PH (unmatched) |
+| [B7 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=95be97&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_95be97](../../navigation/functional_block/connector/header/adafruit/adaf_95be97/README.md) | [JP5 HEADER-1X19](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_19_pin) |
+| [B8 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=95be97&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_95be97_b8](../../navigation/functional_block/connector/header/adafruit/adaf_95be97_b8/README.md) | [JP6 HEADER-1X19](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_19_pin) |
+| [B9 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=95be97&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_95be97_b9](../../navigation/functional_block/connector/header/adafruit/adaf_95be97_b9/README.md) | [JP1 HEADER-1X20_70MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_20_pin) |
+| [B10 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=95be97&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_95be97_b10](../../navigation/functional_block/connector/header/adafruit/adaf_95be97_b10/README.md) | [JP2 HEADER-1X20_70MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_20_pin) |
+| [B11 · Stemma qt](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=95be97&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [stemma_qt](../../navigation/functional_block/connector/i2c/stemma_qt/README.md) / [adafruit](../../navigation/functional_block/connector/i2c/stemma_qt/adafruit/README.md) / [adaf_95be97](../../navigation/functional_block/connector/i2c/stemma_qt/adafruit/adaf_95be97/README.md) | [CONN1 STEMMA_I2C_QT](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) |
+| [B12 · Picowbell](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=95be97&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [picowbell](../../navigation/functional_block/connector/picowbell/README.md) / [adafruit](../../navigation/functional_block/connector/picowbell/adafruit/README.md) / [adaf_95be97](../../navigation/functional_block/connector/picowbell/adafruit/adaf_95be97/README.md) | CB1 PICOWBELL_DUALSMTTHM (unmatched) |
+| [B13 · Picowbell](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=95be97&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [picowbell](../../navigation/functional_block/connector/picowbell/README.md) / [adafruit](../../navigation/functional_block/connector/picowbell/adafruit/README.md) / [adaf_95be97_b13](../../navigation/functional_block/connector/picowbell/adafruit/adaf_95be97_b13/README.md) | CB2 PICOWBELL_DUALSMTTHM (unmatched) |
+
+### Programming blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B16 · Reset](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=95be97&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [adafruit](../../navigation/functional_block/programming/reset/adafruit/README.md) / [adaf_95be97](../../navigation/functional_block/programming/reset/adafruit/adaf_95be97/README.md) | SW1 RA Tact (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

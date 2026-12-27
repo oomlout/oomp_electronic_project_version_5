@@ -46,6 +46,38 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/MAX31855K_Thermocouple_Breakout)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c9afe0) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_max31855_k_thermocouple_breakout_spark_fun_thermocouple_breakout_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [sparkfun](../../navigation/board_pattern/sensor_breakout/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Thermocouple Breakout modules">](oomp_normalized/presentation/module_square.svg)
+
+[Sensor](#sensor-blocks) | [Connector](#connector-blocks) | [Test](#test-blocks)
+
+### Sensor blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Thermocouple](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c9afe0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [thermocouple](../../navigation/functional_block/sensor/thermocouple/README.md) / [max31855](../../navigation/functional_block/sensor/thermocouple/max31855/README.md) / [sparkfun](../../navigation/functional_block/sensor/thermocouple/max31855/sparkfun/README.md) / [spar_c9afe0](../../navigation/functional_block/sensor/thermocouple/max31855/sparkfun/spar_c9afe0/README.md) | U1 MAX31855K (unmatched) · L2 470OHM (unmatched) · L1 470OHM (unmatched) · [C2 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Thermocouple SPI, DNP](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c9afe0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_c9afe0](../../navigation/functional_block/connector/header/sparkfun/spar_c9afe0/README.md) | JP1 DNP (unmatched) |
+| [B3 · Sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c9afe0&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sensor](../../navigation/functional_block/connector/sensor/README.md) / [sparkfun](../../navigation/functional_block/connector/sensor/sparkfun/README.md) / [spar_c9afe0](../../navigation/functional_block/connector/sensor/sparkfun/spar_c9afe0/README.md) | JP2 PCB_THERMOCOUPLE (unmatched) |
+
+### Test blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c9afe0&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [sparkfun](../../navigation/functional_block/test/contact/sparkfun/README.md) / [spar_c9afe0](../../navigation/functional_block/test/contact/sparkfun/spar_c9afe0/README.md) | TP1 TEST-POINTTP_15TH_THRU (unmatched) |
+| [B5 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c9afe0&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [sparkfun](../../navigation/functional_block/test/contact/sparkfun/README.md) / [spar_c9afe0_b5](../../navigation/functional_block/test/contact/sparkfun/spar_c9afe0_b5/README.md) | TP2 TEST-POINTTP_15TH_THRU (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

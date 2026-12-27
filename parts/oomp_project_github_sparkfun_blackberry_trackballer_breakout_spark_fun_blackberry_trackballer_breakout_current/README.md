@@ -70,6 +70,56 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Blackberry_Trackballer_Breakout)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_blackberry_trackballer_breakout_spark_fun_blackberry_trackballer_breakout_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [trackball](../../navigation/board_pattern/input/trackball/README.md) / [sparkfun](../../navigation/board_pattern/input/trackball/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Blackberry Trackballer Breakout modules">](oomp_normalized/presentation/module_square.svg)
+
+[Sensor](#sensor-blocks) | [Indicator](#indicator-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks) | [Input](#input-blocks)
+
+### Sensor blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · UP sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [magnetic](../../navigation/functional_block/sensor/magnetic/README.md) / [hall](../../navigation/functional_block/sensor/magnetic/hall/README.md) / [sparkfun](../../navigation/functional_block/sensor/magnetic/hall/sparkfun/README.md) / [spar_ff6def](../../navigation/functional_block/sensor/magnetic/hall/sparkfun/spar_ff6def/README.md) | U1 HALL-EFFECTSMD (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R6 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B2 · DWN sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [magnetic](../../navigation/functional_block/sensor/magnetic/README.md) / [hall](../../navigation/functional_block/sensor/magnetic/hall/README.md) / [sparkfun](../../navigation/functional_block/sensor/magnetic/hall/sparkfun/README.md) / [spar_ff6def_b2](../../navigation/functional_block/sensor/magnetic/hall/sparkfun/spar_ff6def_b2/README.md) | U2 HALL-EFFECTSMD (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R7 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B3 · LFT sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [magnetic](../../navigation/functional_block/sensor/magnetic/README.md) / [hall](../../navigation/functional_block/sensor/magnetic/hall/README.md) / [sparkfun](../../navigation/functional_block/sensor/magnetic/hall/sparkfun/README.md) / [spar_ff6def_b3](../../navigation/functional_block/sensor/magnetic/hall/sparkfun/spar_ff6def_b3/README.md) | U3 HALL-EFFECTSMD (unmatched) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R8 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B4 · RHT sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [magnetic](../../navigation/functional_block/sensor/magnetic/README.md) / [hall](../../navigation/functional_block/sensor/magnetic/hall/README.md) / [sparkfun](../../navigation/functional_block/sensor/magnetic/hall/sparkfun/README.md) / [spar_ff6def_b4](../../navigation/functional_block/sensor/magnetic/hall/sparkfun/spar_ff6def_b4/README.md) | U4 HALL-EFFECTSMD (unmatched) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R9 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [sparkfun](../../navigation/functional_block/indicator/activity/sparkfun/README.md) / [spar_ff6def](../../navigation/functional_block/indicator/activity/sparkfun/spar_ff6def/README.md) | [D1 BLU](https://oom.lt/electronic_led_0603_blue) · [R4 180](https://oom.lt/electronic_resistor_0603_180_ohm) |
+| [B6 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [sparkfun](../../navigation/functional_block/indicator/activity/sparkfun/README.md) / [spar_ff6def_b6](../../navigation/functional_block/indicator/activity/sparkfun/spar_ff6def_b6/README.md) | [D3 GRN](https://oom.lt/electronic_led_0603_green) · [R2 180](https://oom.lt/electronic_resistor_0603_180_ohm) |
+| [B7 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [sparkfun](../../navigation/functional_block/indicator/activity/sparkfun/README.md) / [spar_ff6def_b7](../../navigation/functional_block/indicator/activity/sparkfun/spar_ff6def_b7/README.md) | [D2 RED](https://oom.lt/electronic_led_0603_red) · [R3 180](https://oom.lt/electronic_resistor_0603_180_ohm) |
+| [B8 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [sparkfun](../../navigation/functional_block/indicator/activity/sparkfun/README.md) / [spar_ff6def_b8](../../navigation/functional_block/indicator/activity/sparkfun/spar_ff6def_b8/README.md) | [D4 WHT](https://oom.lt/electronic_led_0603_white) · [R1 180](https://oom.lt/electronic_resistor_0603_180_ohm) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · Pullup](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [pullup](../../navigation/functional_block/configuration/pullup/README.md) / [sparkfun](../../navigation/functional_block/configuration/pullup/sparkfun/README.md) / [spar_ff6def](../../navigation/functional_block/configuration/pullup/sparkfun/spar_ff6def/README.md) | [R5 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · Trackball switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_ff6def](../../navigation/functional_block/connector/header/sparkfun/spar_ff6def/README.md) | [JP1 M03PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B11 · Lighting control](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_ff6def_b11](../../navigation/functional_block/connector/header/sparkfun/spar_ff6def_b11/README.md) | [JP2 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B12 · Direction outputs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_ff6def_b12](../../navigation/functional_block/connector/header/sparkfun/spar_ff6def_b12/README.md) | [JP3 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+
+### Input blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B13 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [sparkfun](../../navigation/functional_block/input/switch/sparkfun/README.md) / [spar_ff6def](../../navigation/functional_block/input/switch/sparkfun/spar_ff6def/README.md) | S1 SWITCH-MOMENTARY-2SMD-2 (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

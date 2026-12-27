@@ -71,6 +71,42 @@ The last fabrication report lists **50 DRC violations** (17 errors and 33 warnin
 [Original KICAD files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/SolderedElectronics/Ammonia-sensor-MQ137-breakout-hardware-design)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2545f5) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_soldered_electronics_ammonia_sensor_mq137_breakout_hardware_design_sensor_gas_mq137_breakout_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [soldered_electronics](../../navigation/board_pattern/sensor_breakout/soldered_electronics/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="MQ137 Breakout modules">](oomp_normalized/presentation/module_square.svg)
+
+[Connector](#connector-blocks) | [Sensor](#sensor-blocks) | [Analog](#analog-blocks) | [Indicator](#indicator-blocks)
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Signal header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2545f5&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [soldered_electronics](../../navigation/functional_block/connector/header/soldered_electronics/README.md) / [sold_8a0ace](../../navigation/functional_block/connector/header/soldered_electronics/sold_8a0ace/README.md) | [K1 HEADER_MALE_4X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+
+### Sensor blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · MQ sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2545f5&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [gas](../../navigation/functional_block/sensor/gas/README.md) / [mq_series](../../navigation/functional_block/sensor/gas/mq_series/README.md) / [soldered_electronics](../../navigation/functional_block/sensor/gas/mq_series/soldered_electronics/README.md) / [sold_8a0ace](../../navigation/functional_block/sensor/gas/mq_series/soldered_electronics/sold_8a0ace/README.md) | [U1 MQ-X](https://oom.lt/electronic_sensor_mq_6_pin) · [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · LM393](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2545f5&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [comparator](../../navigation/functional_block/analog/comparator/README.md) / [adjustable](../../navigation/functional_block/analog/comparator/adjustable/README.md) / [lm393](../../navigation/functional_block/analog/comparator/adjustable/lm393/README.md) / [soldered_electronics](../../navigation/functional_block/analog/comparator/adjustable/lm393/soldered_electronics/README.md) / [sold_8a0ace](../../navigation/functional_block/analog/comparator/adjustable/lm393/soldered_electronics/sold_8a0ace/README.md) | [U2 LM393](https://oom.lt/electronic_ic_logic_comparator_soic_8_lm393) · R2 TC33X-2-103E (unmatched) · [R3 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · D0 indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2545f5&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [output](../../navigation/functional_block/indicator/status/output/README.md) / [soldered_electronics](../../navigation/functional_block/indicator/status/output/soldered_electronics/README.md) / [sold_8a0ace](../../navigation/functional_block/indicator/status/output/soldered_electronics/sold_8a0ace/README.md) | [D1 purple](https://oom.lt/electronic_led_0402) · [R4 2k2](https://oom.lt/electronic_resistor_0402_2200_ohm) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

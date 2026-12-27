@@ -69,6 +69,64 @@ Fabrication outputs have not been generated.
 [Original KICAD files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/SolderedElectronics/Load-cell-amplifier-HX711-board-qwiic-hardware-design)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=29ad9a) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_soldered_electronics_load_cell_ampfilier_hx711_board_qwiic_hardware_design_sensor_load_cell_hx711_qwiic_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_interface](../../navigation/board_pattern/sensor_interface/README.md) / [load_cell](../../navigation/board_pattern/sensor_interface/load_cell/README.md) / [soldered_electronics](../../navigation/board_pattern/sensor_interface/load_cell/soldered_electronics/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="HX711 Load Cell qwiic modules">](oomp_normalized/presentation/module_square.svg)
+
+[Analog](#analog-blocks) | [Connector](#connector-blocks) | [Communication](#communication-blocks) | [Controller](#controller-blocks) | [Configuration](#configuration-blocks) | [Power supply](#power-supply-blocks) | [Programming](#programming-blocks)
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Load cell ADC](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=29ad9a&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [converter](../../navigation/functional_block/analog/converter/README.md) / [hx711](../../navigation/functional_block/analog/converter/hx711/README.md) / [soldered_electronics](../../navigation/functional_block/analog/converter/hx711/soldered_electronics/README.md) / [sold_0b3ba5](../../navigation/functional_block/analog/converter/hx711/soldered_electronics/sold_0b3ba5/README.md) | [U1 HX711](https://oom.lt/electronic_ic_converter_load_cell_amplifier_sop_16_avia_semiconductor_hx711) · [Q1 MMBT4403](https://oom.lt/electronic_transistor_sot_23_bipolar_pnp_40_volt_600_milliamp_onsemi_mmbt4403) · [R3 20k](https://oom.lt/electronic_resistor_0603_20000_ohm) · [R4 8.2k](https://oom.lt/electronic_resistor_0603_8200_ohm) · [R7 10R](https://oom.lt/electronic_resistor_0603_10_ohm) · [C1 100nF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) · [C3 100nF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B2 · Channel A](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=29ad9a&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rc_filter](../../navigation/functional_block/analog/rc_filter/README.md) / [soldered_electronics](../../navigation/functional_block/analog/rc_filter/soldered_electronics/README.md) / [sold_0b3ba5](../../navigation/functional_block/analog/rc_filter/soldered_electronics/sold_0b3ba5/README.md) | [R1 100R](https://oom.lt/electronic_resistor_0603_100_ohm) · [R2 100R](https://oom.lt/electronic_resistor_0603_100_ohm) · [C4 100nF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · I2C access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=29ad9a&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [easyc](../../navigation/functional_block/connector/i2c/easyc/README.md) / [soldered_electronics](../../navigation/functional_block/connector/i2c/easyc/soldered_electronics/README.md) / [sold_a43969](../../navigation/functional_block/connector/i2c/easyc/soldered_electronics/sold_a43969/README.md) | [K3 easyC-SMD](https://oom.lt/electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf) (candidate) · [K5 easyC-SMD](https://oom.lt/electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf) (candidate) |
+| [B7 · Load cell channel B](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=29ad9a&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [soldered_electronics](../../navigation/functional_block/connector/header/soldered_electronics/README.md) / [sold_0b3ba5](../../navigation/functional_block/connector/header/soldered_electronics/sold_0b3ba5/README.md) | [K2 HEADER_MALE_2X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+| [B8 · Load cell channel A](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=29ad9a&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [soldered_electronics](../../navigation/functional_block/connector/header/soldered_electronics/README.md) / [sold_0b3ba5_b8](../../navigation/functional_block/connector/header/soldered_electronics/sold_0b3ba5_b8/README.md) | [K1 HEADER_MALE_5X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+
+### Communication blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=29ad9a&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [soldered_electronics](../../navigation/functional_block/communication/i2c/pullups/soldered_electronics/README.md) / [sold_a43969](../../navigation/functional_block/communication/i2c/pullups/soldered_electronics/sold_a43969/README.md) | [R5 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R6 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+### Controller blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · ATTINY404-SSNR](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=29ad9a&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [avr](../../navigation/functional_block/controller/microcontroller/avr/README.md) / [attiny404](../../navigation/functional_block/controller/microcontroller/avr/attiny404/README.md) / [soldered_electronics](../../navigation/functional_block/controller/microcontroller/avr/attiny404/soldered_electronics/README.md) / [sold_0b3ba5](../../navigation/functional_block/controller/microcontroller/avr/attiny404/soldered_electronics/sold_0b3ba5/README.md) | [U2 ATTINY404-SSNR](https://oom.lt/electronic_ic_microcontroller_8_bit_avr_soic_14_microchip_attiny404_ssnr) · [C7 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=29ad9a&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [switch](../../navigation/functional_block/configuration/address/switch/README.md) / [soldered_electronics](../../navigation/functional_block/configuration/address/switch/soldered_electronics/README.md) / [sold_13f1cb](../../navigation/functional_block/configuration/address/switch/soldered_electronics/sold_13f1cb/README.md) | [K6 DSHP03TS-S](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_dshp03ts_s) (candidate) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=29ad9a&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [soldered_electronics](../../navigation/functional_block/power_supply/bypass/soldered_electronics/README.md) / [sold_0b3ba5](../../navigation/functional_block/power_supply/bypass/soldered_electronics/sold_0b3ba5/README.md) | [C5 100nF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B10 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=29ad9a&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [soldered_electronics](../../navigation/functional_block/power_supply/bypass/soldered_electronics/README.md) / [sold_0b3ba5_b10](../../navigation/functional_block/power_supply/bypass/soldered_electronics/sold_0b3ba5_b10/README.md) | [C6 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) |
+
+### Programming blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B11 · Updi](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=29ad9a&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [updi](../../navigation/functional_block/programming/updi/README.md) / [soldered_electronics](../../navigation/functional_block/programming/updi/soldered_electronics/README.md) / [sold_a43969](../../navigation/functional_block/programming/updi/soldered_electronics/sold_a43969/README.md) | [K4 HEADER-UPDI](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

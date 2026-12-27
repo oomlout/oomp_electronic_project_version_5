@@ -78,6 +78,50 @@ The last fabrication report lists **342 DRC violations** (73 errors and 269 warn
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-USB-Type-C-Power-Delivery-Dummy-Breakout-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa3245) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_usb_type_c_power_delivery_dummy_breakout_pcb_adafruit_husb238_usb_c_pd_breakout_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [usb_pd](../../navigation/board_pattern/power_converter/usb_pd/README.md) / [adafruit](../../navigation/board_pattern/power_converter/usb_pd/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit HUSB238 USB C PD Breakout modules">](oomp_normalized/presentation/module_square.svg)
+
+[Configuration](#configuration-blocks) | [Power supply](#power-supply-blocks) | [Communication](#communication-blocks) | [Connector](#connector-blocks)
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Voltage selection](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa3245&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [voltage_select](../../navigation/functional_block/configuration/voltage_select/README.md) / [adafruit](../../navigation/functional_block/configuration/voltage_select/adafruit/README.md) / [adaf_fa3245](../../navigation/functional_block/configuration/voltage_select/adafruit/adaf_fa3245/README.md) | SJ1 SOLDERJUMPERCLOSED (unmatched) · [R1 6K](https://oom.lt/electronic_resistor_0603_6000_ohm) (candidate) · SJ2 SOLDERJUMPER (unmatched) · [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · SJ3 SOLDERJUMPER (unmatched) · [R6 14K](https://oom.lt/electronic_resistor_0603_14000_ohm) (candidate) · SJ4 SOLDERJUMPER (unmatched) · [R7 18K](https://oom.lt/electronic_resistor_0603_18000_ohm) · SJ5 SOLDERJUMPER (unmatched) |
+| [B2 · Current selection](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa3245&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [current_select](../../navigation/functional_block/configuration/current_select/README.md) / [adafruit](../../navigation/functional_block/configuration/current_select/adafruit/README.md) / [adaf_fa3245](../../navigation/functional_block/configuration/current_select/adafruit/adaf_fa3245/README.md) | SJ6 SOLDERJUMPERCLOSED (unmatched) · [R8 14K](https://oom.lt/electronic_resistor_0603_14000_ohm) (candidate) · SJ7 SOLDERJUMPER (unmatched) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Output switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa3245&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [load_switch](../../navigation/functional_block/power_supply/load_switch/README.md) / [adafruit](../../navigation/functional_block/power_supply/load_switch/adafruit/README.md) / [adaf_fa3245](../../navigation/functional_block/power_supply/load_switch/adafruit/adaf_fa3245/README.md) | Q1 AONR21307 (unmatched) · [R4 5.1K](https://oom.lt/electronic_resistor_0603_5100_ohm) · [R5 49.9K](https://oom.lt/electronic_resistor_0603_49900_ohm) |
+| [B4 · Controller supply](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa3245&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [rc_filter](../../navigation/functional_block/power_supply/rc_filter/README.md) / [adafruit](../../navigation/functional_block/power_supply/rc_filter/adafruit/README.md) / [adaf_fa3245](../../navigation/functional_block/power_supply/rc_filter/adafruit/adaf_fa3245/README.md) | [R3 10 ohm](https://oom.lt/electronic_resistor_0603_10_ohm) · [C1 1uF/50V](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
+| [B10 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa3245&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [adafruit](../../navigation/functional_block/power_supply/bypass/adafruit/README.md) / [adaf_5be84f](../../navigation/functional_block/power_supply/bypass/adafruit/adaf_5be84f/README.md) | [C2 4.7uF](https://oom.lt/electronic_capacitor_0805_4_7_micro_farad) |
+| [B11 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa3245&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [adafruit](../../navigation/functional_block/power_supply/bypass/adafruit/README.md) / [adaf_5be84f](../../navigation/functional_block/power_supply/bypass/adafruit/adaf_5be84f/README.md) | [C3 4.7uF](https://oom.lt/electronic_capacitor_0805_4_7_micro_farad) |
+| [B12 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa3245&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [adafruit](../../navigation/functional_block/power_supply/bypass/adafruit/README.md) / [adaf_5be84f](../../navigation/functional_block/power_supply/bypass/adafruit/adaf_5be84f/README.md) | [C4 4.7uF](https://oom.lt/electronic_capacitor_0805_4_7_micro_farad) |
+
+### Communication blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Husb238](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa3245&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_pd](../../navigation/functional_block/communication/usb_pd/README.md) / [husb238](../../navigation/functional_block/communication/usb_pd/husb238/README.md) / [adafruit](../../navigation/functional_block/communication/usb_pd/husb238/adafruit/README.md) / [adaf_fa3245](../../navigation/functional_block/communication/usb_pd/husb238/adafruit/adaf_fa3245/README.md) | X3 HUSB238 (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa3245&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_fa3245](../../navigation/functional_block/connector/header/adafruit/adaf_fa3245/README.md) | [JP3 HEADER-1X3ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B7 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa3245&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_fa3245_b7](../../navigation/functional_block/connector/header/adafruit/adaf_fa3245_b7/README.md) | [JP4 HEADER-1X3ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B8 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa3245&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [adafruit](../../navigation/functional_block/connector/terminal/adafruit/README.md) / [adaf_fa3245](../../navigation/functional_block/connector/terminal/adafruit/adaf_fa3245/README.md) | X4 3.5mm (unmatched) |
+| [B9 · Usb](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa3245&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [adafruit](../../navigation/functional_block/connector/usb/adafruit/README.md) / [adaf_53b5b4](../../navigation/functional_block/connector/usb/adafruit/adaf_53b5b4/README.md) | [X1 USB Type C](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin) (candidate) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

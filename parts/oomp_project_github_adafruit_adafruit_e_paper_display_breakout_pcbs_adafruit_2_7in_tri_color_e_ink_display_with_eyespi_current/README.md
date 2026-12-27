@@ -79,6 +79,67 @@ The last fabrication report lists **85 DRC violations** (4 errors and 81 warning
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-E-Paper-Display-Breakout-PCBs)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b5c6e) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_2_7in_tri_color_e_ink_display_with_eyespi_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [spi](../../navigation/board_pattern/display_breakout/spi/README.md) / [adafruit](../../navigation/board_pattern/display_breakout/spi/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit 2.7in Tri Color e Ink Display with EYESPI modules">](oomp_normalized/presentation/module_square.svg)
+
+[Display](#display-blocks) | [Power supply](#power-supply-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks) | [Level translation](#level-translation-blocks) | [Memory](#memory-blocks) | [Programming](#programming-blocks)
+
+### Display blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · E-paper bias pins](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b5c6e&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [eink](../../navigation/functional_block/display/eink/README.md) / [adafruit](../../navigation/functional_block/display/eink/adafruit/README.md) / [adaf_2b5c6e](../../navigation/functional_block/display/eink/adafruit/adaf_2b5c6e/README.md) | EINK1 EINK_24PIN_270IN_V2 (unmatched) · [C2 1uF/25V](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C6 1uF/25V](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C16 1uF/25V](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C22 1uF/25V](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C23 1uF/25V](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C24 1uF/25V](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C7 1uF/25V](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Gate rail converter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b5c6e&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [display_bias](../../navigation/functional_block/power_supply/display_bias/README.md) / [adafruit](../../navigation/functional_block/power_supply/display_bias/adafruit/README.md) / [adaf_2b5c6e](../../navigation/functional_block/power_supply/display_bias/adafruit/adaf_2b5c6e/README.md) | Q5 IRLML0100 (unmatched) · L1 10uH (unmatched) · [D1 MBR0540](https://oom.lt/electronic_diode_schottky_sod_123) (candidate) · [D2 MBR0540](https://oom.lt/electronic_diode_schottky_sod_123) (candidate) · [D3 MBR0540](https://oom.lt/electronic_diode_schottky_sod_123) (candidate) · [C3 1uF/25V](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C4 1uF/25V](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C5 10uF/16V](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [R4 0.47ohm](https://oom.lt/electronic_resistor_0603_0_47_ohm) (candidate) · R7 DNP (unmatched) |
+| [B3 · AP2112K-3.3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b5c6e&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [ap2112k](../../navigation/functional_block/power_supply/linear_regulator/ap2112k/README.md) / [adafruit](../../navigation/functional_block/power_supply/linear_regulator/ap2112k/adafruit/README.md) / [adaf_2b5c6e](../../navigation/functional_block/power_supply/linear_regulator/ap2112k/adafruit/adaf_2b5c6e/README.md) | [U2 AP2112K-3.3](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) · [C15 10uF/16V](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C20 10uF/16V](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C21 10uF/16V](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B13 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b5c6e&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [adafruit](../../navigation/functional_block/power_supply/bypass/adafruit/README.md) / [adaf_6e5095_b14](../../navigation/functional_block/power_supply/bypass/adafruit/adaf_6e5095_b14/README.md) | [C1 1uF/25V](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Enable pullup](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b5c6e&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [enable_pullup](../../navigation/functional_block/configuration/enable_pullup/README.md) / [adafruit](../../navigation/functional_block/configuration/enable_pullup/adafruit/README.md) / [adaf_6e5095](../../navigation/functional_block/configuration/enable_pullup/adafruit/adaf_6e5095/README.md) | [R1 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+| [B5 · Pullup](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b5c6e&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [pullup](../../navigation/functional_block/configuration/pullup/README.md) / [adafruit](../../navigation/functional_block/configuration/pullup/adafruit/README.md) / [adaf_6e5095](../../navigation/functional_block/configuration/pullup/adafruit/adaf_6e5095/README.md) | [R2 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+| [B6 · Pullup](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b5c6e&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [pullup](../../navigation/functional_block/configuration/pullup/README.md) / [adafruit](../../navigation/functional_block/configuration/pullup/adafruit/README.md) / [adaf_6e5095_b6](../../navigation/functional_block/configuration/pullup/adafruit/adaf_6e5095_b6/README.md) | [R3 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+| [B7 · Pullup](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b5c6e&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [pullup](../../navigation/functional_block/configuration/pullup/README.md) / [adafruit](../../navigation/functional_block/configuration/pullup/adafruit/README.md) / [adaf_6e5095_b7](../../navigation/functional_block/configuration/pullup/adafruit/adaf_6e5095_b7/README.md) | [R5 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Eyespi](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b5c6e&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [fpc](../../navigation/functional_block/connector/fpc/README.md) / [eyespi](../../navigation/functional_block/connector/fpc/eyespi/README.md) / [adafruit](../../navigation/functional_block/connector/fpc/eyespi/adafruit/README.md) / [adaf_4b0ba4](../../navigation/functional_block/connector/fpc/eyespi/adafruit/adaf_4b0ba4/README.md) | X2 EYE_SPI_DISPLAY_FLIP (unmatched) |
+| [B9 · E-paper and SRAM SPI](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b5c6e&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_0ab7f0](../../navigation/functional_block/connector/header/adafruit/adaf_0ab7f0/README.md) | [JP2 HEADER-1X13](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_13_pin) |
+
+### Level translation blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · 74lvc245](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b5c6e&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [74lvc245](../../navigation/functional_block/level_translation/integrated/74lvc245/README.md) / [adafruit](../../navigation/functional_block/level_translation/integrated/74lvc245/adafruit/README.md) / [adaf_6e5095](../../navigation/functional_block/level_translation/integrated/74lvc245/adafruit/adaf_6e5095/README.md) | U1 74LVC245 (unmatched) |
+
+### Memory blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B11 · Removable](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b5c6e&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [removable](../../navigation/functional_block/memory/removable/README.md) / [adafruit](../../navigation/functional_block/memory/removable/adafruit/README.md) / [adaf_2b5c6e](../../navigation/functional_block/memory/removable/adafruit/adaf_2b5c6e/README.md) | X1 MicroSD (unmatched) |
+| [B12 · Spi](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b5c6e&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [sram](../../navigation/functional_block/memory/sram/README.md) / [spi](../../navigation/functional_block/memory/sram/spi/README.md) / [adafruit](../../navigation/functional_block/memory/sram/spi/adafruit/README.md) / [adaf_5c5bfd](../../navigation/functional_block/memory/sram/spi/adafruit/adaf_5c5bfd/README.md) | U4 23K256-I/SN (unmatched) |
+
+### Programming blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B14 · Reset bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b5c6e&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset_bias](../../navigation/functional_block/programming/reset_bias/README.md) / [adafruit](../../navigation/functional_block/programming/reset_bias/adafruit/README.md) / [adaf_6e5095](../../navigation/functional_block/programming/reset_bias/adafruit/adaf_6e5095/README.md) | [R6 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

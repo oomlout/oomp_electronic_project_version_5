@@ -70,6 +70,45 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/SparkFun_Buck_Regulator_AP63357DV-7)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5d081c) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_buck_regulator_ap63357_dv_7_spark_fun_buck_regulator_ap63357_dv_7_buck5_v_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [buck](../../navigation/board_pattern/power_converter/buck/README.md) / [sparkfun](../../navigation/board_pattern/power_converter/buck/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Buck Regulator AP63357 DV 7 Buck5 V modules">](oomp_normalized/presentation/module_square.svg)
+
+[Power supply](#power-supply-blocks) | [Configuration](#configuration-blocks) | [Indicator](#indicator-blocks) | [Connector](#connector-blocks)
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Buck stage](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5d081c&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [buck](../../navigation/functional_block/power_supply/switching_converter/buck/README.md) / [ap63357](../../navigation/functional_block/power_supply/switching_converter/buck/ap63357/README.md) / [sparkfun](../../navigation/functional_block/power_supply/switching_converter/buck/ap63357/sparkfun/README.md) / [spar_778ebc](../../navigation/functional_block/power_supply/switching_converter/buck/ap63357/sparkfun/spar_778ebc/README.md) | U1 AP63357 (unmatched) · L1 6.8UH (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C5 4.7uF](https://oom.lt/electronic_capacitor_0805_4_7_micro_farad) · [C6 4.7uF](https://oom.lt/electronic_capacitor_0805_4_7_micro_farad) · [C3 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C4 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) |
+| [B2 · Feedback and feedforward](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5d081c&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [feedback](../../navigation/functional_block/power_supply/feedback/README.md) / [divider](../../navigation/functional_block/power_supply/feedback/divider/README.md) / [feedforward](../../navigation/functional_block/power_supply/feedback/divider/feedforward/README.md) / [sparkfun](../../navigation/functional_block/power_supply/feedback/divider/feedforward/sparkfun/README.md) / [spar_778ebc](../../navigation/functional_block/power_supply/feedback/divider/feedforward/sparkfun/spar_778ebc/README.md) | [R1 220K](https://oom.lt/electronic_resistor_0402_220000_ohm) · [R2 41.2K](https://oom.lt/electronic_resistor_0402_41200_ohm) (candidate) · [C1 47pF](https://oom.lt/electronic_capacitor_0402_47_pico_farad) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Enable divider](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5d081c&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [enable_bias](../../navigation/functional_block/configuration/enable_bias/README.md) / [sparkfun](../../navigation/functional_block/configuration/enable_bias/sparkfun/README.md) / [spar_778ebc](../../navigation/functional_block/configuration/enable_bias/sparkfun/spar_778ebc/README.md) | [R3 93.1k](https://oom.lt/electronic_resistor_0402_93100_ohm) (candidate) · [R4 22k](https://oom.lt/electronic_resistor_0402_22000_ohm) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5d081c&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [sparkfun](../../navigation/functional_block/indicator/status/power/sparkfun/README.md) / [spar_5d081c](../../navigation/functional_block/indicator/status/power/sparkfun/spar_5d081c/README.md) | [D1 RED](https://oom.lt/electronic_led_0603_red) · [R5 2.2k](https://oom.lt/electronic_resistor_0402_2200_ohm) · PWR0 JUMPER-SMT_2_NC_TRACE_SILK (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5d081c&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_5d081c](../../navigation/functional_block/connector/header/sparkfun/spar_5d081c/README.md) | [J2 CONN_05NO_SILK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+| [B6 · Power](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5d081c&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [sparkfun](../../navigation/functional_block/connector/power/sparkfun/README.md) / [spar_5d081c](../../navigation/functional_block/connector/power/sparkfun/spar_5d081c/README.md) | J3 POWER_JACK (unmatched) |
+| [B7 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5d081c&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [sparkfun](../../navigation/functional_block/connector/terminal/sparkfun/README.md) / [spar_5d081c](../../navigation/functional_block/connector/terminal/sparkfun/spar_5d081c/README.md) | J1 CONN_04SCREW (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

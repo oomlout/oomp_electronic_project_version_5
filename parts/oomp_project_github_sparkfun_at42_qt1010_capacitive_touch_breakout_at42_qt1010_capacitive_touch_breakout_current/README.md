@@ -69,6 +69,46 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/AT42QT1010_Capacitive_Touch_Breakout)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff5647) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_at42_qt1010_capacitive_touch_breakout_at42_qt1010_capacitive_touch_breakout_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [touch](../../navigation/board_pattern/input/touch/README.md) / [sparkfun](../../navigation/board_pattern/input/touch/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="AT42 QT1010 Capacitive Touch Breakout modules">](oomp_normalized/presentation/module_square.svg)
+
+[Input](#input-blocks) | [Indicator](#indicator-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+
+### Input blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Touch sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff5647&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [touch](../../navigation/functional_block/input/touch/README.md) / [at42qt1010](../../navigation/functional_block/input/touch/at42qt1010/README.md) / [sparkfun](../../navigation/functional_block/input/touch/at42qt1010/sparkfun/README.md) / [spar_ff5647](../../navigation/functional_block/input/touch/at42qt1010/sparkfun/spar_ff5647/README.md) | U1 AT42QT1010 - UDFN (unmatched) · [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C2 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · LED sink](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff5647&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [sparkfun](../../navigation/functional_block/indicator/activity/sparkfun/README.md) / [spar_ff5647](../../navigation/functional_block/indicator/activity/sparkfun/spar_ff5647/README.md) | [LED1 Green](https://oom.lt/electronic_led_1206_bottom_green) · [R3 200](https://oom.lt/electronic_resistor_0603_200_ohm) · Q1 600mA/40V (unmatched) · [R2 2.2k](https://oom.lt/electronic_resistor_0603_2200_ohm) · [C3 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Mode](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff5647&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode](../../navigation/functional_block/configuration/mode/README.md) / [sparkfun](../../navigation/functional_block/configuration/mode/sparkfun/README.md) / [spar_ff5647](../../navigation/functional_block/configuration/mode/sparkfun/spar_ff5647/README.md) | JP8 JUMPER-SMT_3_1-NC_PASTE_SILK (unmatched) |
+| [B4 · Signal link](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff5647&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [signal_link](../../navigation/functional_block/configuration/signal_link/README.md) / [sparkfun](../../navigation/functional_block/configuration/signal_link/sparkfun/README.md) / [spar_ff5647](../../navigation/functional_block/configuration/signal_link/sparkfun/spar_ff5647/README.md) | JP7 JUMPER-SMT_2_NC_PASTE_SILK (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff5647&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [sparkfun](../../navigation/functional_block/connector/contact/sparkfun/README.md) / [spar_ff5647](../../navigation/functional_block/connector/contact/sparkfun/spar_ff5647/README.md) | JP9 M01SMD-4.5X1.5 (unmatched) |
+| [B6 · Sensor plate](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff5647&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_ff5647](../../navigation/functional_block/connector/header/sparkfun/spar_ff5647/README.md) | [JP5 CONN_01](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+| [B7 · Touch output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff5647&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_ff5647_b7](../../navigation/functional_block/connector/header/sparkfun/spar_ff5647_b7/README.md) | [J1 CONN_04](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B8 · Touch output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff5647&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_ff5647_b8](../../navigation/functional_block/connector/header/sparkfun/spar_ff5647_b8/README.md) | JP6 SMD (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

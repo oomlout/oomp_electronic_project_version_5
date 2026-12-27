@@ -65,6 +65,72 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Zio-Qwiic-Ultrasonic-Distance-Sensor)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=15a576) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_zio_qwiic_ultrasonic_distance_sensor_zio_ultrasonic_distance_sensor_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [sparkfun](../../navigation/board_pattern/sensor_breakout/i2c/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Zio Ultrasonic Distance Sensor modules">](oomp_normalized/presentation/module_square.svg)
+
+[Controller](#controller-blocks) | [Programming](#programming-blocks) | [Drive](#drive-blocks) | [Sensor](#sensor-blocks) | [Analog](#analog-blocks) | [Connector](#connector-blocks) | [Communication](#communication-blocks) | [Test](#test-blocks)
+
+### Controller blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Ranging controller](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=15a576&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [stm8l051](../../navigation/functional_block/controller/microcontroller/stm8l051/README.md) / [sparkfun](../../navigation/functional_block/controller/microcontroller/stm8l051/sparkfun/README.md) / [spar_15a576](../../navigation/functional_block/controller/microcontroller/stm8l051/sparkfun/spar_15a576/README.md) | U2 STM8L051 (unmatched) · [C5 100nF ±10% 50V](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R21 10K ±1%](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+### Programming blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Reset network](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=15a576&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [sparkfun](../../navigation/functional_block/programming/reset/sparkfun/README.md) / [spar_15a576](../../navigation/functional_block/programming/reset/sparkfun/spar_15a576/README.md) | [R19 10K ±1%](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C4 100nF ±10% 50V](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+### Drive blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Transmit driver](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=15a576&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [ultrasonic](../../navigation/functional_block/drive/ultrasonic/README.md) / [sparkfun](../../navigation/functional_block/drive/ultrasonic/sparkfun/README.md) / [spar_15a576](../../navigation/functional_block/drive/ultrasonic/sparkfun/spar_15a576/README.md) | U5 UT3232G-S16-RSOIC-16 (unmatched) · [C7 1uF ±10% 50V](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C8 1uF ±10% 50V](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C9 1uF ±10% 50V](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C17 1uF ±10% 50V](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C10 1uF ±10% 50V](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B8 · Interrupt stage](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=15a576&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [low_side_transistor](../../navigation/functional_block/drive/low_side_transistor/README.md) / [sparkfun](../../navigation/functional_block/drive/low_side_transistor/sparkfun/README.md) / [spar_15a576](../../navigation/functional_block/drive/low_side_transistor/sparkfun/spar_15a576/README.md) | Q1 847 (unmatched) · [R6 10K ±1%](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R5 3.9K ±1%](https://oom.lt/electronic_resistor_0603_3900_ohm) · [R8 1K ±1%](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+
+### Sensor blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Receiver input](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=15a576&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [ultrasonic](../../navigation/functional_block/sensor/ultrasonic/README.md) / [receiver](../../navigation/functional_block/sensor/ultrasonic/receiver/README.md) / [sparkfun](../../navigation/functional_block/sensor/ultrasonic/receiver/sparkfun/README.md) / [spar_15a576](../../navigation/functional_block/sensor/ultrasonic/receiver/sparkfun/spar_15a576/README.md) | U4 TCT40-16R (unmatched) · [R17 10K ±1%](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C14 10nF ±10% 50V](https://oom.lt/electronic_capacitor_0603_10_nano_farad) |
+| [B11 · TCT40-16T](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=15a576&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [ultrasonic](../../navigation/functional_block/sensor/ultrasonic/README.md) / [transmitter](../../navigation/functional_block/sensor/ultrasonic/transmitter/README.md) / [sparkfun](../../navigation/functional_block/sensor/ultrasonic/transmitter/sparkfun/README.md) / [spar_15a576](../../navigation/functional_block/sensor/ultrasonic/transmitter/sparkfun/spar_15a576/README.md) | U3 TCT40-16T (unmatched) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Receive amplifier](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=15a576&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [lmv324](../../navigation/functional_block/analog/amplifier/lmv324/README.md) / [sparkfun](../../navigation/functional_block/analog/amplifier/lmv324/sparkfun/README.md) / [spar_15a576](../../navigation/functional_block/analog/amplifier/lmv324/sparkfun/spar_15a576/README.md) | U1 LMV324 (unmatched) · [C2 1uF ±1% 50V](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [R16 75K ±1%](https://oom.lt/electronic_resistor_0603_75000_ohm) · [R15 6.8K ±1%](https://oom.lt/electronic_resistor_0603_6800_ohm) · [C11 1nF ±10% 50V](https://oom.lt/electronic_capacitor_0603_1_nano_farad) · [R14 220R ±1%](https://oom.lt/electronic_resistor_0603_220_ohm) · [C13 1nF ±10% 50V](https://oom.lt/electronic_capacitor_0603_1_nano_farad) · [C12 68pF ±10% 50V](https://oom.lt/electronic_capacitor_0603_68_pico_farad) · [R13 75K ±1%](https://oom.lt/electronic_resistor_0603_75000_ohm) · [R1 10K ±1%](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C1 10nF ±10% 50V](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [R2 75K ±1%](https://oom.lt/electronic_resistor_0603_75000_ohm) · [R3 4.3K ±1%](https://oom.lt/electronic_resistor_0603_4300_ohm) (candidate) · [R4 120K ±1%](https://oom.lt/electronic_resistor_0603_120000_ohm) |
+| [B6 · Receive reference](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=15a576&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [reference_filter](../../navigation/functional_block/analog/reference_filter/README.md) / [sparkfun](../../navigation/functional_block/analog/reference_filter/sparkfun/README.md) / [spar_15a576](../../navigation/functional_block/analog/reference_filter/sparkfun/spar_15a576/README.md) | [R12 10K ±1%](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R18 10K ±1%](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C15 1uF ±10% 50V](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C16 1nF ±10% 50V](https://oom.lt/electronic_capacitor_0603_1_nano_farad) |
+| [B7 · Threshold network](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=15a576&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rc_filter](../../navigation/functional_block/analog/rc_filter/README.md) / [sparkfun](../../navigation/functional_block/analog/rc_filter/sparkfun/README.md) / [spar_15a576](../../navigation/functional_block/analog/rc_filter/sparkfun/spar_15a576/README.md) | [R10 100K ±1%](https://oom.lt/electronic_resistor_0603_100000_ohm) · [R7 3.3M ±1%](https://oom.lt/electronic_resistor_0603_3300000_ohm) · [C3 1nF ±10% 50V](https://oom.lt/electronic_capacitor_0603_1_nano_farad) · [R9 120K ±1%](https://oom.lt/electronic_resistor_0603_120000_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · I2C access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=15a576&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [jst_sh](../../navigation/functional_block/connector/i2c/jst_sh/README.md) / [sparkfun](../../navigation/functional_block/connector/i2c/jst_sh/sparkfun/README.md) / [spar_15a576](../../navigation/functional_block/connector/i2c/jst_sh/sparkfun/spar_15a576/README.md) | J2 BM04B-SRSS-TB (unmatched) · J3 BM04B-SRSS-TB (unmatched) |
+| [B12 · Ultrasonic trigger and echo](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=15a576&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_15a576](../../navigation/functional_block/connector/header/sparkfun/spar_15a576/README.md) | J1 HEADER-4P-60/35MIL (unmatched) |
+| [B13 · STM8 programming and reset](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=15a576&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_15a576_b13](../../navigation/functional_block/connector/header/sparkfun/spar_15a576_b13/README.md) | J5 HEADER-4P-TEST_3.08_4P (unmatched) |
+
+### Communication blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=15a576&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [sparkfun](../../navigation/functional_block/communication/i2c/pullups/sparkfun/README.md) / [spar_15a576](../../navigation/functional_block/communication/i2c/pullups/sparkfun/spar_15a576/README.md) | [R22 4.7K ±1%](https://oom.lt/electronic_resistor_0603_4700_ohm) · [R23 4.7K ±1%](https://oom.lt/electronic_resistor_0603_4700_ohm) · JP2 SMT-JUMPER_3_2-NC_TRACE (unmatched) |
+
+### Test blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B14 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=15a576&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [sparkfun](../../navigation/functional_block/test/contact/sparkfun/README.md) / [spar_15a576](../../navigation/functional_block/test/contact/sparkfun/spar_15a576/README.md) | ADDR_RST0 TEST_POINT35MIL (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

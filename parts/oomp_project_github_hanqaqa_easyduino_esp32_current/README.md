@@ -74,6 +74,70 @@ The last fabrication report lists **8 DRC violations** (4 errors and 4 warnings)
 [Original KICAD files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/Hanqaqa/Easyduino)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=63cfd7) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_hanqaqa_easyduino_esp32_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [hanqaqa](../../navigation/board_pattern/mcu_breakout/hanqaqa/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="ESP32 modules">](oomp_normalized/presentation/module_square.svg)
+
+[Programming](#programming-blocks) | [Indicator](#indicator-blocks) | [Controller](#controller-blocks) | [Power supply](#power-supply-blocks) | [Analog](#analog-blocks) | [Communication](#communication-blocks) | [Connector](#connector-blocks)
+
+### Programming blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Boot control](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=63cfd7&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [auto_reset](../../navigation/functional_block/programming/auto_reset/README.md) / [hanqaqa](../../navigation/functional_block/programming/auto_reset/hanqaqa/README.md) / [hanq_63cfd7](../../navigation/functional_block/programming/auto_reset/hanqaqa/hanq_63cfd7/README.md) | [Q1 SS8050](https://oom.lt/electronic_transistor_sot_23_bipolar_npn_25_volt_1_5_amp_jsmsemi_ss8050) (candidate) · [Q2 SS8050](https://oom.lt/electronic_transistor_sot_23_bipolar_npn_25_volt_1_5_amp_jsmsemi_ss8050) (candidate) · [R4 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R5 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R1 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) · [C4 100n](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C9 100n](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C10 100n](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [SW1 SW_Push](https://oom.lt/electronic_switch_tactile_surface_mount_xunpu_ts_1088_ar02016) (candidate) · [SW2 SW_Push](https://oom.lt/electronic_switch_tactile_surface_mount_xunpu_ts_1088_ar02016) (candidate) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=63cfd7&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [hanqaqa](../../navigation/functional_block/indicator/status/power/hanqaqa/README.md) / [hanq_63cfd7](../../navigation/functional_block/indicator/status/power/hanqaqa/hanq_63cfd7/README.md) | [D2 LED](https://oom.lt/electronic_led_0402_blue) (candidate) · [R6 2k](https://oom.lt/electronic_resistor_0402_2000_ohm) |
+
+### Controller blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · ESP32-WROOM-E](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=63cfd7&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [esp32](../../navigation/functional_block/controller/microcontroller/esp32/README.md) / [hanqaqa](../../navigation/functional_block/controller/microcontroller/esp32/hanqaqa/README.md) / [hanq_63cfd7](../../navigation/functional_block/controller/microcontroller/esp32/hanqaqa/hanq_63cfd7/README.md) | [U2 ESP32-WROOM-E](https://oom.lt/electronic_ic_microcontroller_wifi_bluetooth_8_mb_flash_esp32_wroom_32e_espressif_esp32_wroom_32e_n8) (candidate) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · AMS1117-3.3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=63cfd7&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [ams1117](../../navigation/functional_block/power_supply/linear_regulator/ams1117/README.md) / [hanqaqa](../../navigation/functional_block/power_supply/linear_regulator/ams1117/hanqaqa/README.md) / [hanq_63cfd7](../../navigation/functional_block/power_supply/linear_regulator/ams1117/hanqaqa/hanq_63cfd7/README.md) | [U3 AMS1117-3.3](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_223_3_advanced_monolithic_systems_ams1117_3_3) · [C6 100n](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C8 22u](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_22_micro_farad_10_volt) |
+| [B14 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=63cfd7&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [hanqaqa](../../navigation/functional_block/power_supply/bypass/hanqaqa/README.md) / [hanq_63cfd7](../../navigation/functional_block/power_supply/bypass/hanqaqa/hanq_63cfd7/README.md) | [C2 100n](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
+| [B15 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=63cfd7&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [hanqaqa](../../navigation/functional_block/power_supply/bypass/hanqaqa/README.md) / [hanq_63cfd7_b15](../../navigation/functional_block/power_supply/bypass/hanqaqa/hanq_63cfd7_b15/README.md) | [C1 1u](https://oom.lt/electronic_capacitor_0402_1_micro_farad) |
+| [B16 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=63cfd7&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [hanqaqa](../../navigation/functional_block/power_supply/bypass/hanqaqa/README.md) / [hanq_63cfd7_b16](../../navigation/functional_block/power_supply/bypass/hanqaqa/hanq_63cfd7_b16/README.md) | [C5 22u](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_22_micro_farad_10_volt) |
+| [B17 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=63cfd7&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [hanqaqa](../../navigation/functional_block/power_supply/bypass/hanqaqa/README.md) / [hanq_63cfd7_b17](../../navigation/functional_block/power_supply/bypass/hanqaqa/hanq_63cfd7_b17/README.md) | [C7 22u](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_22_micro_farad_10_volt) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=63cfd7&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [hanqaqa](../../navigation/functional_block/analog/capacitor/hanqaqa/README.md) / [hanq_63cfd7](../../navigation/functional_block/analog/capacitor/hanqaqa/hanq_63cfd7/README.md) | [C3 100n](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
+| [B6 · Diode](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=63cfd7&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [hanqaqa](../../navigation/functional_block/analog/diode/hanqaqa/README.md) / [hanq_63cfd7](../../navigation/functional_block/analog/diode/hanqaqa/hanq_63cfd7/README.md) | [D1 SP0503BAHT](https://oom.lt/electronic_diode_tvs_array_sot_143_littelfuse_sp0503bahtg) |
+| [B7 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=63cfd7&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [hanqaqa](../../navigation/functional_block/analog/rail_bias/hanqaqa/README.md) / [hanq_63cfd7](../../navigation/functional_block/analog/rail_bias/hanqaqa/hanq_63cfd7/README.md) | [R7 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) |
+| [B8 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=63cfd7&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [hanqaqa](../../navigation/functional_block/analog/rail_bias/hanqaqa/README.md) / [hanq_10a0b7](../../navigation/functional_block/analog/rail_bias/hanqaqa/hanq_10a0b7/README.md) | [R2 5.1k](https://oom.lt/electronic_resistor_0402_5100_ohm) |
+| [B9 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=63cfd7&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [hanqaqa](../../navigation/functional_block/analog/rail_bias/hanqaqa/README.md) / [hanq_10a0b7_b10](../../navigation/functional_block/analog/rail_bias/hanqaqa/hanq_10a0b7_b10/README.md) | [R3 5.1k](https://oom.lt/electronic_resistor_0402_5100_ohm) |
+| [B10 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=63cfd7&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [hanqaqa](../../navigation/functional_block/analog/rail_bias/hanqaqa/README.md) / [hanq_63cfd7_b10](../../navigation/functional_block/analog/rail_bias/hanqaqa/hanq_63cfd7_b10/README.md) | [R8 5.1k](https://oom.lt/electronic_resistor_0402_5100_ohm) |
+
+### Communication blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B11 · Cp2102](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=63cfd7&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_uart](../../navigation/functional_block/communication/usb_uart/README.md) / [cp2102](../../navigation/functional_block/communication/usb_uart/cp2102/README.md) / [hanqaqa](../../navigation/functional_block/communication/usb_uart/cp2102/hanqaqa/README.md) / [hanq_63cfd7](../../navigation/functional_block/communication/usb_uart/cp2102/hanqaqa/hanq_63cfd7/README.md) | [U1 CP2102N-Axx-xQFN28](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_qfn_28_5_mm_x_5_mm_silicon_labs_cp2102n_a01_gqfn28r) (candidate) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B12 · Esp32](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=63cfd7&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [host](../../navigation/functional_block/connector/host/README.md) / [esp32](../../navigation/functional_block/connector/host/esp32/README.md) / [hanqaqa](../../navigation/functional_block/connector/host/esp32/hanqaqa/README.md) / [hanq_63cfd7](../../navigation/functional_block/connector/host/esp32/hanqaqa/hanq_63cfd7/README.md) | U4 ESP32-DevKitC (unmatched) |
+| [B13 · Usb](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=63cfd7&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [hanqaqa](../../navigation/functional_block/connector/usb/hanqaqa/README.md) / [hanq_63cfd7](../../navigation/functional_block/connector/usb/hanqaqa/hanq_63cfd7/README.md) | [J1 USB_C_Receptacle_USB2.0](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073) (candidate) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

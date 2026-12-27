@@ -49,6 +49,38 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit-MAX98306-Class-D-Amp-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c23608) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_max98306_class_d_amp_pcb_adafruit_max98306_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [adafruit](../../navigation/board_pattern/audio/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit MAX98306 modules">](oomp_normalized/presentation/module_square.svg)
+
+[Audio](#audio-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+
+### Audio blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Stereo amplifier](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c23608&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [adafruit](../../navigation/functional_block/audio/amplifier/adafruit/README.md) / [adaf_c23608](../../navigation/functional_block/audio/amplifier/adafruit/adaf_c23608/README.md) | U1 MAX98306ETD+T (unmatched) · [C2 1µF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C3 1µF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C4 1µF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C5 1µF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C1 0.1µF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C6 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [R5 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Gain selection](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c23608&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode](../../navigation/functional_block/configuration/mode/README.md) / [adafruit](../../navigation/functional_block/configuration/mode/adafruit/README.md) / [adaf_c23608](../../navigation/functional_block/configuration/mode/adafruit/adaf_c23608/README.md) | JP1 PINHD-2X4 (unmatched) · [R1 100K](https://oom.lt/electronic_resistor_0805_100000_ohm) · [R3 100K](https://oom.lt/electronic_resistor_0805_100000_ohm) · [R4 100K](https://oom.lt/electronic_resistor_0805_100000_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Stereo inputs and gain](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c23608&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_c23608](../../navigation/functional_block/connector/header/adafruit/adaf_c23608/README.md) | [JP3 HEADER-1X970MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_9_pin) |
+| [B4 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c23608&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [adafruit](../../navigation/functional_block/connector/terminal/adafruit/README.md) / [adaf_c23608](../../navigation/functional_block/connector/terminal/adafruit/adaf_c23608/README.md) | J1 OUTL (unmatched) |
+| [B5 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c23608&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [adafruit](../../navigation/functional_block/connector/terminal/adafruit/README.md) / [adaf_c23608_b5](../../navigation/functional_block/connector/terminal/adafruit/adaf_c23608_b5/README.md) | J2 OUTR (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

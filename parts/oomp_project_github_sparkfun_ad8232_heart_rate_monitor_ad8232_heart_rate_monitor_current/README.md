@@ -74,6 +74,47 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/AD8232_Heart_Rate_Monitor)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3062dd) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_ad8232_heart_rate_monitor_ad8232_heart_rate_monitor_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [analog](../../navigation/board_pattern/sensor_breakout/analog/README.md) / [sparkfun](../../navigation/board_pattern/sensor_breakout/analog/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="AD8232 Heart Rate Monitor modules">](oomp_normalized/presentation/module_square.svg)
+
+[Analog](#analog-blocks) | [Configuration](#configuration-blocks) | [Indicator](#indicator-blocks) | [Connector](#connector-blocks)
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · AD8232 front end](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3062dd&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [ad8232](../../navigation/functional_block/analog/amplifier/ad8232/README.md) / [sparkfun](../../navigation/functional_block/analog/amplifier/ad8232/sparkfun/README.md) / [spar_3062dd](../../navigation/functional_block/analog/amplifier/ad8232/sparkfun/spar_3062dd/README.md) | U1 AD8232 (unmatched) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R3 180k](https://oom.lt/electronic_resistor_0603_180000_ohm) · [R4 180k](https://oom.lt/electronic_resistor_0603_180000_ohm) · [R5 360k](https://oom.lt/electronic_resistor_0603_360000_ohm) (candidate) · [C2 1nF](https://oom.lt/electronic_capacitor_0603_1_nano_farad) · [R15 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B3 · Reference divider](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3062dd&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [reference_filter](../../navigation/functional_block/analog/reference_filter/README.md) / [sparkfun](../../navigation/functional_block/analog/reference_filter/sparkfun/README.md) / [spar_3062dd](../../navigation/functional_block/analog/reference_filter/sparkfun/spar_3062dd/README.md) | [R10 10M](https://oom.lt/electronic_resistor_0603_10000000_ohm) · [R14 10M](https://oom.lt/electronic_resistor_0603_10000000_ohm) · [C7 0.1uf](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B4 · High-pass network](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3062dd&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rc_filter](../../navigation/functional_block/analog/rc_filter/README.md) / [sparkfun](../../navigation/functional_block/analog/rc_filter/sparkfun/README.md) / [spar_3062dd](../../navigation/functional_block/analog/rc_filter/sparkfun/spar_3062dd/README.md) | [C4 0.33uF](https://oom.lt/electronic_capacitor_0805_330_nano_farad) · [R11 10M](https://oom.lt/electronic_resistor_0603_10000000_ohm) · [R12 1.4M](https://oom.lt/electronic_resistor_0603_1400000_ohm) (candidate) · [R13 10M](https://oom.lt/electronic_resistor_0603_10000000_ohm) · [C6 0.33uF](https://oom.lt/electronic_capacitor_0805_330_nano_farad) |
+| [B5 · Output filter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3062dd&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rc_filter](../../navigation/functional_block/analog/rc_filter/README.md) / [sparkfun](../../navigation/functional_block/analog/rc_filter/sparkfun/README.md) / [spar_3062dd_b5](../../navigation/functional_block/analog/rc_filter/sparkfun/spar_3062dd_b5/README.md) | [R6 1M](https://oom.lt/electronic_resistor_0603_1000000_ohm) · [R7 1M](https://oom.lt/electronic_resistor_0603_1000000_ohm) · [C1 1.5nF](https://oom.lt/electronic_capacitor_0603_1_5_nano_farad) · [C3 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [R8 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · [R9 1M](https://oom.lt/electronic_resistor_0603_1000000_ohm) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Input bias options](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3062dd&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode](../../navigation/functional_block/configuration/mode/README.md) / [sparkfun](../../navigation/functional_block/configuration/mode/sparkfun/README.md) / [spar_3062dd](../../navigation/functional_block/configuration/mode/sparkfun/spar_3062dd/README.md) | [R17 0](https://oom.lt/electronic_resistor_0603_0_ohm) · [R1 10M](https://oom.lt/electronic_resistor_0603_10000000_ohm) · [R2 10M](https://oom.lt/electronic_resistor_0603_10000000_ohm) · R18 DNP (unmatched) · [R19 0](https://oom.lt/electronic_resistor_0603_0_ohm) · R20 DNP (unmatched) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3062dd&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [sparkfun](../../navigation/functional_block/indicator/activity/sparkfun/README.md) / [spar_3062dd](../../navigation/functional_block/indicator/activity/sparkfun/spar_3062dd/README.md) | [D1 RED](https://oom.lt/electronic_led_0603_red) · [R16 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) · SJ4 LED DISABLE (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Audio](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3062dd&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [audio](../../navigation/functional_block/connector/audio/README.md) / [sparkfun](../../navigation/functional_block/connector/audio/sparkfun/README.md) / [spar_3062dd](../../navigation/functional_block/connector/audio/sparkfun/spar_3062dd/README.md) | JP2 AUDIO-JACKSMD2 (unmatched) |
+| [B8 · AD8232 electrode contacts](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3062dd&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_3062dd](../../navigation/functional_block/connector/header/sparkfun/spar_3062dd/README.md) | [JP1 M03PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B9 · AD8232 output and lead status](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3062dd&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_3062dd_b9](../../navigation/functional_block/connector/header/sparkfun/spar_3062dd_b9/README.md) | [JP3 M06SIP](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

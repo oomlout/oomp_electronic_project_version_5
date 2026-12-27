@@ -74,6 +74,47 @@ The last fabrication report lists **64 DRC violations** (22 errors and 42 warnin
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-RP2350-HSTX-to-DVI-Adapter-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9df1fd) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_rp2350_hstx_to_dvi_adapter_pcb_adafruit_rp2350_hstx_to_dvi_adapter_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [host_shield](../../navigation/board_pattern/host_shield/README.md) / [dvi](../../navigation/board_pattern/host_shield/dvi/README.md) / [adafruit](../../navigation/board_pattern/host_shield/dvi/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit RP2350 HSTX to DVI Adapter modules">](oomp_normalized/presentation/module_square.svg)
+
+[Power supply](#power-supply-blocks) | [Configuration](#configuration-blocks) | [Level translation](#level-translation-blocks) | [Connector](#connector-blocks)
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Charge pump](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9df1fd&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [charge_pump](../../navigation/functional_block/power_supply/charge_pump/README.md) / [adafruit](../../navigation/functional_block/power_supply/charge_pump/adafruit/README.md) / [adaf_9df1fd](../../navigation/functional_block/power_supply/charge_pump/adafruit/adaf_9df1fd/README.md) | U4 AP3602 (unmatched) · [C21 1uF/25V](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C16 10uF/16V](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C19 10uF/16V](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C26 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C28 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B2 · Voltage divider](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9df1fd&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [voltage_divider](../../navigation/functional_block/power_supply/voltage_divider/README.md) / [adafruit](../../navigation/functional_block/power_supply/voltage_divider/adafruit/README.md) / [adaf_9df1fd](../../navigation/functional_block/power_supply/voltage_divider/adafruit/adaf_9df1fd/README.md) | [R3 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) · [R4 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) · SJ1 SOLDERJUMPER_CLOSED (unmatched) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Resistor array](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9df1fd&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [adafruit](../../navigation/functional_block/configuration/resistor_network/adafruit/README.md) / [adaf_9df1fd](../../navigation/functional_block/configuration/resistor_network/adafruit/adaf_9df1fd/README.md) | [R2 220 Pack](https://oom.lt/electronic_resistor_array_4_x_0603_convex_220_ohm_8_pin) (candidate) |
+| [B4 · Resistor array](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9df1fd&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [adafruit](../../navigation/functional_block/configuration/resistor_network/adafruit/README.md) / [adaf_9df1fd_b4](../../navigation/functional_block/configuration/resistor_network/adafruit/adaf_9df1fd_b4/README.md) | [R5 220 Pack](https://oom.lt/electronic_resistor_array_4_x_0603_convex_220_ohm_8_pin) (candidate) |
+| [B5 · Resistor array](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9df1fd&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [adafruit](../../navigation/functional_block/configuration/resistor_network/adafruit/README.md) / [adaf_9df1fd_b5](../../navigation/functional_block/configuration/resistor_network/adafruit/adaf_9df1fd_b5/README.md) | [R1 10K](https://oom.lt/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin) |
+| [B7 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9df1fd&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [adafruit](../../navigation/functional_block/configuration/strap/adafruit/README.md) / [adaf_9df1fd](../../navigation/functional_block/configuration/strap/adafruit/adaf_9df1fd/README.md) | SJ2 SOLDERJUMPER_CLOSED (unmatched) |
+
+### Level translation blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Bus translation](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9df1fd&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [mosfet](../../navigation/functional_block/level_translation/mosfet/README.md) / [dual_i2c](../../navigation/functional_block/level_translation/mosfet/dual_i2c/README.md) / [adafruit](../../navigation/functional_block/level_translation/mosfet/dual_i2c/adafruit/README.md) / [adaf_9df1fd](../../navigation/functional_block/level_translation/mosfet/dual_i2c/adafruit/adaf_9df1fd/README.md) | [Q2 BSS138](https://oom.lt/electronic_transistor_sot_363_6_mosfet_n_channel_dual) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Flex](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9df1fd&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [flex](../../navigation/functional_block/connector/flex/README.md) / [adafruit](../../navigation/functional_block/connector/flex/adafruit/README.md) / [adaf_9df1fd](../../navigation/functional_block/connector/flex/adafruit/adaf_9df1fd/README.md) | CN1 22p BOTTOM 0.5mm FPC (unmatched) |
+| [B9 · Hdmi](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9df1fd&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [hdmi](../../navigation/functional_block/connector/hdmi/README.md) / [adafruit](../../navigation/functional_block/connector/hdmi/adafruit/README.md) / [adaf_9df1fd](../../navigation/functional_block/connector/hdmi/adafruit/adaf_9df1fd/README.md) | X1 47151-0001 (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

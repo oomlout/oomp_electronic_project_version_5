@@ -70,6 +70,49 @@ The last fabrication report lists **58 DRC violations** (1 errors and 57 warning
 [Original KICAD files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/electrolama/nandcat)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4512f5) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_electrolama_nandcat_nand_cat_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [unclassified](../../navigation/board_pattern/unclassified/README.md) / [pcb_only](../../navigation/board_pattern/unclassified/pcb_only/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="NAND Cat modules">](oomp_normalized/presentation/module_square.svg)
+
+[Indicator](#indicator-blocks) | [Connector](#connector-blocks) | [Analog](#analog-blocks) | [Input](#input-blocks)
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Status](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4512f5&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [electrolama](../../navigation/functional_block/indicator/status/electrolama/README.md) / [elec_4512f5](../../navigation/functional_block/indicator/status/electrolama/elec_4512f5/README.md) | D1 LED (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4512f5&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [electrolama](../../navigation/functional_block/connector/header/electrolama/README.md) / [elec_4512f5](../../navigation/functional_block/connector/header/electrolama/elec_4512f5/README.md) | [J1 Conn_02x03_Odd_Even](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Transistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4512f5&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [electrolama](../../navigation/functional_block/analog/transistor/electrolama/README.md) / [elec_4512f5](../../navigation/functional_block/analog/transistor/electrolama/elec_4512f5/README.md) | Q1 BC847B (unmatched) |
+| [B4 · Transistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4512f5&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [electrolama](../../navigation/functional_block/analog/transistor/electrolama/README.md) / [elec_4512f5_b4](../../navigation/functional_block/analog/transistor/electrolama/elec_4512f5_b4/README.md) | Q2 BC847B (unmatched) |
+| [B5 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4512f5&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [electrolama](../../navigation/functional_block/analog/rail_bias/electrolama/README.md) / [elec_4512f5](../../navigation/functional_block/analog/rail_bias/electrolama/elec_4512f5/README.md) | [R1 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+| [B6 · Resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4512f5&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [electrolama](../../navigation/functional_block/analog/resistor/electrolama/README.md) / [elec_4512f5](../../navigation/functional_block/analog/resistor/electrolama/elec_4512f5/README.md) | [R2 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+| [B7 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4512f5&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [electrolama](../../navigation/functional_block/analog/rail_bias/electrolama/README.md) / [elec_4512f5_b7](../../navigation/functional_block/analog/rail_bias/electrolama/elec_4512f5_b7/README.md) | [R3 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+| [B8 · Resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4512f5&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [electrolama](../../navigation/functional_block/analog/resistor/electrolama/README.md) / [elec_4512f5_b8](../../navigation/functional_block/analog/resistor/electrolama/elec_4512f5_b8/README.md) | [R4 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+| [B9 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4512f5&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [electrolama](../../navigation/functional_block/analog/rail_bias/electrolama/README.md) / [elec_4512f5_b9](../../navigation/functional_block/analog/rail_bias/electrolama/elec_4512f5_b9/README.md) | [R5 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+
+### Input blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4512f5&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [electrolama](../../navigation/functional_block/input/switch/electrolama/README.md) / [elec_4512f5](../../navigation/functional_block/input/switch/electrolama/elec_4512f5/README.md) | SW1 SW_Push (unmatched) |
+| [B11 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4512f5&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [electrolama](../../navigation/functional_block/input/switch/electrolama/README.md) / [elec_4512f5_b11](../../navigation/functional_block/input/switch/electrolama/elec_4512f5_b11/README.md) | SW2 SW_Push (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

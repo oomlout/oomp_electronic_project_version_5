@@ -47,6 +47,44 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/LogicBlocks)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e7b816) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_or_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [logic](../../navigation/board_pattern/logic/README.md) / [or](../../navigation/board_pattern/logic/or/README.md) / [sparkfun](../../navigation/board_pattern/logic/or/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="logic Blocks OR modules">](oomp_normalized/presentation/module_square.svg)
+
+[Logic](#logic-blocks) | [Analog](#analog-blocks) | [Indicator](#indicator-blocks) | [Connector](#connector-blocks)
+
+### Logic blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · OR gate](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e7b816&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [or](../../navigation/functional_block/logic/or/README.md) / [sparkfun](../../navigation/functional_block/logic/or/sparkfun/README.md) / [spar_e7b816](../../navigation/functional_block/logic/or/sparkfun/spar_e7b816/README.md) | U1 7432SE (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Output filter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e7b816&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rc_filter](../../navigation/functional_block/analog/rc_filter/README.md) / [sparkfun](../../navigation/functional_block/analog/rc_filter/sparkfun/README.md) / [spar_e7b816](../../navigation/functional_block/analog/rc_filter/sparkfun/spar_e7b816/README.md) | [R2 499k](https://oom.lt/electronic_resistor_0402_499000_ohm) · [C2 1uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e7b816&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [sparkfun](../../navigation/functional_block/indicator/activity/sparkfun/README.md) / [spar_e7b816](../../navigation/functional_block/indicator/activity/sparkfun/spar_e7b816/README.md) | [LED1 YELLOW](https://oom.lt/electronic_led_1206_yellow) · [R1 200](https://oom.lt/electronic_resistor_0402_200_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Logic](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e7b816&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [logic](../../navigation/functional_block/connector/header/logic/README.md) / [sparkfun](../../navigation/functional_block/connector/header/logic/sparkfun/README.md) / [spar_e7b816](../../navigation/functional_block/connector/header/logic/sparkfun/spar_e7b816/README.md) | JP1 INPUT (unmatched) |
+| [B5 · Logic](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e7b816&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [logic](../../navigation/functional_block/connector/header/logic/README.md) / [sparkfun](../../navigation/functional_block/connector/header/logic/sparkfun/README.md) / [spar_e7b816_b5](../../navigation/functional_block/connector/header/logic/sparkfun/spar_e7b816_b5/README.md) | JP2 INPUT (unmatched) |
+| [B6 · Logic](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e7b816&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [logic](../../navigation/functional_block/connector/header/logic/README.md) / [sparkfun](../../navigation/functional_block/connector/header/logic/sparkfun/README.md) / [spar_e7b816_b6](../../navigation/functional_block/connector/header/logic/sparkfun/spar_e7b816_b6/README.md) | JP9 M03SMD_RA_MALE_POST (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

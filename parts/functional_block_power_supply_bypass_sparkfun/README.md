@@ -1,5 +1,19 @@
 
 
+<!-- square:start -->
+## Browse this branch
+
+[Browse by function](../../docs/functional_blocks/power_supply/README.md) · [functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [sparkfun](../../navigation/functional_block/power_supply/bypass/sparkfun/README.md)
+
+[<img width="360" src="../oomp_project_github_sparkfun_ws2812_breakout_spark_funws2812b_breakout_current/oomp_normalized/presentation/module_square.svg" alt="9cb623 modules">](../oomp_project_github_sparkfun_ws2812_breakout_spark_funws2812b_breakout_current/README.md#inside-the-board)
+
+[Spark Funws2812b Breakout · 9cb623](../oomp_project_github_sparkfun_ws2812_breakout_spark_funws2812b_breakout_current/README.md#inside-the-board) · [Open B4 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9cb623&block=B4)
+
+[Sparkfun Mi P Pro Mini Pack · 43bf0b](../oomp_project_github_sparkfun_mi_p_pro_mini_pack_sparkfun_mi_p_pro_mini_pack_current/README.md#inside-the-board) · [The Flying Jalapeno · d8718e](../oomp_project_github_sparkfun_the_flying_jalapeno_the_flying_jalapeno_current/README.md#inside-the-board)
+<!-- square:end -->
+
+
+
 <!-- catalogue-blocks:start -->
 # Sparkfun
 

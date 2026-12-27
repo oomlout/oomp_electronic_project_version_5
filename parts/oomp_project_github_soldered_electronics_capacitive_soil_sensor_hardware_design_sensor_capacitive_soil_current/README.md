@@ -78,6 +78,43 @@ The last fabrication report lists **64 DRC violations** (9 errors and 55 warning
 [Original KICAD files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/SolderedElectronics/Capacitive-soil-sensor-hardware-design)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef5a9d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_soldered_electronics_capacitive_soil_sensor_hardware_design_sensor_capacitive_soil_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [analog](../../navigation/board_pattern/sensor_breakout/analog/README.md) / [soldered_electronics](../../navigation/board_pattern/sensor_breakout/analog/soldered_electronics/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Capacitive Soil Sensor modules">](oomp_normalized/presentation/module_square.svg)
+
+[Clock](#clock-blocks) | [Sensor](#sensor-blocks) | [Analog](#analog-blocks) | [Connector](#connector-blocks)
+
+### Clock blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Sensor oscillator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef5a9d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [timer](../../navigation/functional_block/clock/timer/README.md) / [tlc555](../../navigation/functional_block/clock/timer/tlc555/README.md) / [soldered_electronics](../../navigation/functional_block/clock/timer/tlc555/soldered_electronics/README.md) / [sold_ef5a9d](../../navigation/functional_block/clock/timer/tlc555/soldered_electronics/sold_ef5a9d/README.md) | [U1 TLC555CD](https://oom.lt/electronic_ic_timer_555_timer_soic_8_texas_instruments_tlc555cd) · [R3 330R](https://oom.lt/electronic_resistor_0603_330_ohm) · [R4 1K6](https://oom.lt/electronic_resistor_0603_1600_ohm) · [C4 470p](https://oom.lt/electronic_capacitor_0603_470_pico_farad) · [C2 10n](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [C3 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+### Sensor blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Probe and detector](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef5a9d&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [capacitive](../../navigation/functional_block/sensor/capacitive/README.md) / [soil](../../navigation/functional_block/sensor/capacitive/soil/README.md) / [soldered_electronics](../../navigation/functional_block/sensor/capacitive/soil/soldered_electronics/README.md) / [sold_ef5a9d](../../navigation/functional_block/sensor/capacitive/soil/soldered_electronics/sold_ef5a9d/README.md) | PAD1 PAD_2x1.5 (unmatched) · PAD2 PAD_2x1.5 (unmatched) · [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [D1 BAT20J](https://oom.lt/electronic_diode_schottky_sod_323_infineon_bat20j) · [R1 1M](https://oom.lt/electronic_resistor_0603_1000000_ohm) · [C1 1u](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Differential stage](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef5a9d&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [sgm358](../../navigation/functional_block/analog/amplifier/sgm358/README.md) / [soldered_electronics](../../navigation/functional_block/analog/amplifier/sgm358/soldered_electronics/README.md) / [sold_ef5a9d](../../navigation/functional_block/analog/amplifier/sgm358/soldered_electronics/sold_ef5a9d/README.md) | [U2 SGM358YMS/TR](https://oom.lt/electronic_ic_amplifier_operational_amplifier_msop_8_sg_micro_sgm358yms_tr) · [R5 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R6 47k](https://oom.lt/electronic_resistor_0603_47000_ohm) · [R7 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · [R9 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R10 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · [R11 47k](https://oom.lt/electronic_resistor_0603_47000_ohm) · [C8 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B4 · Offset trimmer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef5a9d&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [reference_filter](../../navigation/functional_block/analog/reference_filter/README.md) / [soldered_electronics](../../navigation/functional_block/analog/reference_filter/soldered_electronics/README.md) / [sold_ef5a9d](../../navigation/functional_block/analog/reference_filter/soldered_electronics/sold_ef5a9d/README.md) | R8 tc33x-2-103e (unmatched) · [C7 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Soil sensor analog output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef5a9d&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [soldered_electronics](../../navigation/functional_block/connector/header/soldered_electronics/README.md) / [sold_ef5a9d](../../navigation/functional_block/connector/header/soldered_electronics/sold_ef5a9d/README.md) | [K1 HEADER_MALE_3X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

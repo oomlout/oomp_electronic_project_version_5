@@ -50,6 +50,44 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Rotary_Switch_Potentiometer)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e2dc1f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_rotary_switch_potentiometer_rotary_switch_potentiometer_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [sparkfun](../../navigation/board_pattern/input/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Rotary Switch Potentiometer modules">](oomp_normalized/presentation/module_square.svg)
+
+[Analog](#analog-blocks) | [Connector](#connector-blocks) | [Input](#input-blocks)
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e2dc1f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [sparkfun](../../navigation/functional_block/analog/resistor/sparkfun/README.md) / [spar_e2dc1f](../../navigation/functional_block/analog/resistor/sparkfun/spar_e2dc1f/README.md) | R1 RESISTORPTH-1/4W-VERT-KIT (unmatched) |
+| [B2 · Resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e2dc1f&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [sparkfun](../../navigation/functional_block/analog/resistor/sparkfun/README.md) / [spar_e2dc1f_b2](../../navigation/functional_block/analog/resistor/sparkfun/spar_e2dc1f_b2/README.md) | R2 RESISTORPTH-1/4W-VERT-KIT (unmatched) |
+| [B3 · Resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e2dc1f&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [sparkfun](../../navigation/functional_block/analog/resistor/sparkfun/README.md) / [spar_e2dc1f_b3](../../navigation/functional_block/analog/resistor/sparkfun/spar_e2dc1f_b3/README.md) | R3 RESISTORPTH-1/4W-VERT-KIT (unmatched) |
+| [B4 · Resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e2dc1f&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [sparkfun](../../navigation/functional_block/analog/resistor/sparkfun/README.md) / [spar_e2dc1f_b4](../../navigation/functional_block/analog/resistor/sparkfun/spar_e2dc1f_b4/README.md) | R4 RESISTORPTH-1/4W-VERT-KIT (unmatched) |
+| [B5 · Resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e2dc1f&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [sparkfun](../../navigation/functional_block/analog/resistor/sparkfun/README.md) / [spar_e2dc1f_b5](../../navigation/functional_block/analog/resistor/sparkfun/spar_e2dc1f_b5/README.md) | R5 RESISTORPTH-1/4W-VERT-KIT (unmatched) |
+| [B6 · Resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e2dc1f&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [sparkfun](../../navigation/functional_block/analog/resistor/sparkfun/README.md) / [spar_e2dc1f_b6](../../navigation/functional_block/analog/resistor/sparkfun/spar_e2dc1f_b6/README.md) | R6 RESISTORPTH-1/4W-VERT-KIT (unmatched) |
+| [B7 · Resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e2dc1f&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [sparkfun](../../navigation/functional_block/analog/resistor/sparkfun/README.md) / [spar_e2dc1f_b7](../../navigation/functional_block/analog/resistor/sparkfun/spar_e2dc1f_b7/README.md) | R7 RESISTORPTH-1/4W-VERT-KIT (unmatched) |
+| [B8 · Resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e2dc1f&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [sparkfun](../../navigation/functional_block/analog/resistor/sparkfun/README.md) / [spar_e2dc1f_b8](../../navigation/functional_block/analog/resistor/sparkfun/spar_e2dc1f_b8/README.md) | R8 RESISTORPTH-1/4W-VERT-KIT (unmatched) |
+| [B9 · Resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e2dc1f&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [sparkfun](../../navigation/functional_block/analog/resistor/sparkfun/README.md) / [spar_e2dc1f_b9](../../navigation/functional_block/analog/resistor/sparkfun/spar_e2dc1f_b9/README.md) | R9 RESISTORPTH-1/4W-VERT-KIT (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e2dc1f&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_e2dc1f](../../navigation/functional_block/connector/header/sparkfun/spar_e2dc1f/README.md) | [JP1 M031X03_NO_SILK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+
+### Input blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B11 · Rotary switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e2dc1f&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [rotary_switch](../../navigation/functional_block/input/rotary_switch/README.md) / [sparkfun](../../navigation/functional_block/input/rotary_switch/sparkfun/README.md) / [spar_e2dc1f](../../navigation/functional_block/input/rotary_switch/sparkfun/spar_e2dc1f/README.md) | SW1 1x10 (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

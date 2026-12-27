@@ -72,6 +72,63 @@ The last fabrication report lists **163 DRC violations** (9 errors and 154 warni
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-I2C-SPI-LCD-Backpack-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa8031) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_i2_c_spi_lcd_backpack_pcb_i2c_spi_lcd_backpack_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [adafruit](../../navigation/board_pattern/display_breakout/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="I2C SPI LCD Backpack modules">](oomp_normalized/presentation/module_square.svg)
+
+[Communication](#communication-blocks) | [Configuration](#configuration-blocks) | [Drive](#drive-blocks) | [Analog](#analog-blocks) | [Connector](#connector-blocks) | [Logic](#logic-blocks) | [Power supply](#power-supply-blocks)
+
+### Communication blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · LCD expander](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa8031&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [io_expander](../../navigation/functional_block/communication/io_expander/README.md) / [adafruit](../../navigation/functional_block/communication/io_expander/adafruit/README.md) / [adaf_fa8031](../../navigation/functional_block/communication/io_expander/adafruit/adaf_fa8031/README.md) | IC1 MCP2300X/SO (unmatched) · A0 SJ (unmatched) · A1 SJ (unmatched) · A2 SJ (unmatched) · [R3 10k](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R2 10k](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R1 10k](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B3 · Clock and data](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa8031&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [adafruit](../../navigation/functional_block/communication/i2c/pullups/adafruit/README.md) / [adaf_fa8031](../../navigation/functional_block/communication/i2c/pullups/adafruit/adaf_fa8031/README.md) | [R5 4.7k](https://oom.lt/electronic_resistor_0805_4700_ohm) · [R4 4.7k](https://oom.lt/electronic_resistor_0805_4700_ohm) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · LCD interface](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa8031&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode](../../navigation/functional_block/configuration/mode/README.md) / [adafruit](../../navigation/functional_block/configuration/mode/adafruit/README.md) / [adaf_fa8031](../../navigation/functional_block/configuration/mode/adafruit/adaf_fa8031/README.md) | SPI0 SJ (unmatched) · [R6 10k](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+
+### Drive blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · LCD lighting](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa8031&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [backlight](../../navigation/functional_block/drive/backlight/README.md) / [npn_low_side](../../navigation/functional_block/drive/backlight/npn_low_side/README.md) / [adafruit](../../navigation/functional_block/drive/backlight/npn_low_side/adafruit/README.md) / [adaf_fa8031](../../navigation/functional_block/drive/backlight/npn_low_side/adafruit/adaf_fa8031/README.md) | Q1 -NPN-SOT23-BECMMBT2222ALT1 (unmatched) · [R7 10k](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Potentiometer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa8031&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [potentiometer](../../navigation/functional_block/analog/potentiometer/README.md) / [adafruit](../../navigation/functional_block/analog/potentiometer/adafruit/README.md) / [adaf_fa8031](../../navigation/functional_block/analog/potentiometer/adafruit/adaf_fa8031/README.md) | CONTRAST0 10K (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Four-bit LCD](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa8031&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_fa8031](../../navigation/functional_block/connector/header/adafruit/adaf_fa8031/README.md) | [JP1 PINHD-1X16](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_16_pin) |
+| [B7 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa8031&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [adafruit](../../navigation/functional_block/connector/terminal/adafruit/README.md) / [adaf_fa8031](../../navigation/functional_block/connector/terminal/adafruit/adaf_fa8031/README.md) | J1 1X5 (unmatched) |
+
+### Logic blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Shift register](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa8031&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [shift_register](../../navigation/functional_block/logic/shift_register/README.md) / [adafruit](../../navigation/functional_block/logic/shift_register/adafruit/README.md) / [adaf_fa8031](../../navigation/functional_block/logic/shift_register/adafruit/adaf_fa8031/README.md) | IC2 74LS595D (unmatched) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa8031&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [adafruit](../../navigation/functional_block/power_supply/bypass/adafruit/README.md) / [adaf_fa8031](../../navigation/functional_block/power_supply/bypass/adafruit/adaf_fa8031/README.md) | [C2 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
+| [B10 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa8031&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [adafruit](../../navigation/functional_block/power_supply/bypass/adafruit/README.md) / [adaf_fa8031_b10](../../navigation/functional_block/power_supply/bypass/adafruit/adaf_fa8031_b10/README.md) | [C1 10uF](https://oom.lt/electronic_capacitor_3216_10_micro_farad) (candidate) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

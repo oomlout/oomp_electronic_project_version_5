@@ -48,6 +48,37 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/SparkFun_Analog_MEMS_Microphone_Breakout_SPH8878LR5H-1)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2c77ef) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_analog_mems_microphone_breakout_sph8878_lr5_h_1_spark_fun_analog_mems_microphone_breakout_sph8878_lr5_h_1_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [sparkfun](../../navigation/board_pattern/audio/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Analog MEMS Microphone Breakout SPH8878 LR5 H 1 modules">](oomp_normalized/presentation/module_square.svg)
+
+[Audio](#audio-blocks) | [Connector](#connector-blocks) | [Test](#test-blocks)
+
+### Audio blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · MEMS microphone](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2c77ef&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [microphone](../../navigation/functional_block/audio/microphone/README.md) / [sparkfun](../../navigation/functional_block/audio/microphone/sparkfun/README.md) / [spar_2c77ef](../../navigation/functional_block/audio/microphone/sparkfun/spar_2c77ef/README.md) | U3 SPH8878LR5H-1 (unmatched) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B2 · Mic preamplifier](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2c77ef&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [sparkfun](../../navigation/functional_block/audio/amplifier/sparkfun/README.md) / [spar_2c77ef](../../navigation/functional_block/audio/amplifier/sparkfun/spar_2c77ef/README.md) | [U1 OPA344](https://oom.lt/electronic_ic_amplifier_operational_amplifier_sot_23_5_texas_instruments_opa344) · [C1 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) · [R3 4.7k](https://oom.lt/electronic_resistor_0603_4700_ohm) · [R4 300k](https://oom.lt/electronic_resistor_0603_300000_ohm) · [C3 27pF](https://oom.lt/electronic_capacitor_0603_27_pico_farad) · [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R2 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C2 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Amplified mic output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2c77ef&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_eb7747](../../navigation/functional_block/connector/header/sparkfun/spar_eb7747/README.md) | [JP1 CONN_031X03_NO_SILK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+
+### Test blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Point](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2c77ef&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [point](../../navigation/functional_block/test/point/README.md) / [sparkfun](../../navigation/functional_block/test/point/sparkfun/README.md) / [spar_2c77ef](../../navigation/functional_block/test/point/sparkfun/spar_2c77ef/README.md) | OUT-0 TEST-POINTTP_15TH_THRU (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

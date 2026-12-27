@@ -1,5 +1,17 @@
 
 
+<!-- square:start -->
+## Browse this branch
+
+[Browse by function](../../docs/functional_blocks/unresolved/README.md) · [functional_block](../../navigation/functional_block/README.md) / [unresolved](../../navigation/functional_block/unresolved/README.md)
+
+[<img width="360" src="../oomp_project_github_sparkfun_spark_fun_t5403_barometric_breakout_spark_fun_t5403_barometer_breakout_current/oomp_normalized/presentation/module_square.svg" alt="b8811a modules">](../oomp_project_github_sparkfun_spark_fun_t5403_barometric_breakout_spark_fun_t5403_barometer_breakout_current/README.md#inside-the-board)
+
+[Spark Fun T5403 Barometer Breakout · b8811a](../oomp_project_github_sparkfun_spark_fun_t5403_barometric_breakout_spark_fun_t5403_barometer_breakout_current/README.md#inside-the-board) · [Open B6 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b8811a&block=B6)
+<!-- square:end -->
+
+
+
 <!-- catalogue-blocks:start -->
 # Unresolved
 

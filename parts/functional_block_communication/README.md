@@ -1,6 +1,16 @@
 <!-- functional-block:start -->
 # Communication
 
+<!-- square:start -->
+[Browse by function](../../docs/functional_blocks/communication/README.md) · [functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md)
+
+[<img width="360" src="../oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current/oomp_normalized/presentation/module_square.svg" alt="0c4fe4 modules">](../oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current/README.md#inside-the-board)
+
+[SparkFun BMP384 · 0c4fe4](../oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current/README.md#inside-the-board) · [Open B3 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0c4fe4&block=B3)
+<!-- square:end -->
+
+
+
 Function · 9 boards · 19 occurrences
 
 **Digital** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[communication](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/communication)

@@ -66,6 +66,76 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/fabFM-Kit)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b5deec) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_fab_fm_kit_fabfm_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [fm](../../navigation/board_pattern/radio/fm/README.md) / [sparkfun](../../navigation/board_pattern/radio/fm/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="fabfm modules">](oomp_normalized/presentation/module_square.svg)
+
+[Programming](#programming-blocks) | [Audio](#audio-blocks) | [Indicator](#indicator-blocks) | [Controller](#controller-blocks) | [Power supply](#power-supply-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks) | [Input](#input-blocks)
+
+### Programming blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Reset](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b5deec&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [sparkfun](../../navigation/functional_block/programming/reset/sparkfun/README.md) / [spar_b5deec](../../navigation/functional_block/programming/reset/sparkfun/spar_b5deec/README.md) | R1 10k (unmatched) · C1 0.1uF (unmatched) |
+| [B18 · Debug port](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b5deec&block=B18)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [debug_port](../../navigation/functional_block/programming/debug_port/README.md) / [sparkfun](../../navigation/functional_block/programming/debug_port/sparkfun/README.md) / [spar_b5deec](../../navigation/functional_block/programming/debug_port/sparkfun/spar_b5deec/README.md) | J2 AVR_SPI_PRG_6PTH (unmatched) |
+
+### Audio blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Lm386](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b5deec&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [lm386](../../navigation/functional_block/audio/amplifier/lm386/README.md) / [sparkfun](../../navigation/functional_block/audio/amplifier/lm386/sparkfun/README.md) / [spar_b5deec](../../navigation/functional_block/audio/amplifier/lm386/sparkfun/spar_b5deec/README.md) | U1 LM386 (unmatched) · C12 10uF (unmatched) · R2 15k (unmatched) · C7 1nF (unmatched) · C9 0.1uF (unmatched) · C10 0.1uF (unmatched) · R5 10 (unmatched) · C11 220uF (unmatched) · [JP4 M02PTH4](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) · C8 0.1uF (unmatched) · U3 POT_SWITCHPOT_PTH_SWITCH (unmatched) · R3 15k (unmatched) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b5deec&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [sparkfun](../../navigation/functional_block/indicator/activity/sparkfun/README.md) / [spar_b5deec](../../navigation/functional_block/indicator/activity/sparkfun/spar_b5deec/README.md) | LED1 DNP (unmatched) · R4 DNP-330 (unmatched) |
+
+### Controller blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · ATMEGA328P_PDIP_EZ_PB0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b5deec&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [atmega328](../../navigation/functional_block/controller/microcontroller/atmega328/README.md) / [sparkfun](../../navigation/functional_block/controller/microcontroller/atmega328/sparkfun/README.md) / [spar_b5deec](../../navigation/functional_block/controller/microcontroller/atmega328/sparkfun/spar_b5deec/README.md) | IC2 ATMEGA328P_PDIP_EZ_PB0 (unmatched) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · V_REG_317SINK](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b5deec&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [sparkfun](../../navigation/functional_block/power_supply/linear_regulator/sparkfun/README.md) / [spar_b5deec](../../navigation/functional_block/power_supply/linear_regulator/sparkfun/spar_b5deec/README.md) | U5 V_REG_317SINK (unmatched) |
+| [B13 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b5deec&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [sparkfun](../../navigation/functional_block/power_supply/bypass/sparkfun/README.md) / [spar_b5deec](../../navigation/functional_block/power_supply/bypass/sparkfun/spar_b5deec/README.md) | C3 0.1uF (unmatched) |
+| [B14 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b5deec&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [sparkfun](../../navigation/functional_block/power_supply/bypass/sparkfun/README.md) / [spar_b5deec](../../navigation/functional_block/power_supply/bypass/sparkfun/spar_b5deec/README.md) | C4 0.1uF (unmatched) |
+| [B15 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b5deec&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [sparkfun](../../navigation/functional_block/power_supply/bypass/sparkfun/README.md) / [spar_b5deec_b15](../../navigation/functional_block/power_supply/bypass/sparkfun/spar_b5deec_b15/README.md) | C5 0.1uF (unmatched) |
+| [B16 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b5deec&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [sparkfun](../../navigation/functional_block/power_supply/bypass/sparkfun/README.md) / [spar_b5deec_b16](../../navigation/functional_block/power_supply/bypass/sparkfun/spar_b5deec_b16/README.md) | C2 100uF (unmatched) |
+| [B17 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b5deec&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [sparkfun](../../navigation/functional_block/power_supply/bypass/sparkfun/README.md) / [spar_b5deec_b17](../../navigation/functional_block/power_supply/bypass/sparkfun/spar_b5deec_b17/README.md) | C6 10uF (unmatched) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b5deec&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [sparkfun](../../navigation/functional_block/configuration/strap/sparkfun/README.md) / [spar_b5deec](../../navigation/functional_block/configuration/strap/sparkfun/spar_b5deec/README.md) | SJ1 SOLDERJUMPERNO (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Digital I/O](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b5deec&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_b5deec](../../navigation/functional_block/connector/header/sparkfun/spar_b5deec/README.md) | [JP12 M07](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+| [B8 · Module](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b5deec&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [module](../../navigation/functional_block/connector/module/README.md) / [sparkfun](../../navigation/functional_block/connector/module/sparkfun/README.md) / [spar_b5deec](../../navigation/functional_block/connector/module/sparkfun/spar_b5deec/README.md) | [JP2 M10LOCK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) |
+| [B9 · Power](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b5deec&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [sparkfun](../../navigation/functional_block/connector/power/sparkfun/README.md) / [spar_b5deec](../../navigation/functional_block/connector/power/sparkfun/spar_b5deec/README.md) | [JP3 M02PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+| [B10 · Power](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b5deec&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [sparkfun](../../navigation/functional_block/connector/power/sparkfun/README.md) / [spar_b5deec_b10](../../navigation/functional_block/connector/power/sparkfun/spar_b5deec_b10/README.md) | J1 POWER_JACKPTH_LOCK (unmatched) |
+| [B11 · Uart](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b5deec&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [uart](../../navigation/functional_block/connector/uart/README.md) / [sparkfun](../../navigation/functional_block/connector/uart/sparkfun/README.md) / [spar_b5deec](../../navigation/functional_block/connector/uart/sparkfun/spar_b5deec/README.md) | JP1 FTDI_BASICPTH (unmatched) |
+
+### Input blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B12 · Rotary encoder](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b5deec&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [rotary_encoder](../../navigation/functional_block/input/rotary_encoder/README.md) / [sparkfun](../../navigation/functional_block/input/rotary_encoder/sparkfun/README.md) / [spar_b5deec](../../navigation/functional_block/input/rotary_encoder/sparkfun/spar_b5deec/README.md) | U2 Encoder (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

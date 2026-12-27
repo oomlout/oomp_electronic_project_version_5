@@ -71,6 +71,55 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Bar_Graph_Breakout_Kit)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=29d15f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_bar_graph_breakout_kit_spark_fun_bar_graph_breakout_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [parallel](../../navigation/board_pattern/display_breakout/parallel/README.md) / [sparkfun](../../navigation/board_pattern/display_breakout/parallel/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Bar Graph Breakout modules">](oomp_normalized/presentation/module_square.svg)
+
+[Logic](#logic-blocks) | [Indicator](#indicator-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks) | [Power supply](#power-supply-blocks)
+
+### Logic blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Register 1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=29d15f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [shift_register](../../navigation/functional_block/logic/shift_register/README.md) / [74ls595](../../navigation/functional_block/logic/shift_register/74ls595/README.md) / [sparkfun](../../navigation/functional_block/logic/shift_register/74ls595/sparkfun/README.md) / [spar_29d15f](../../navigation/functional_block/logic/shift_register/74ls595/sparkfun/spar_29d15f/README.md) | IC1 74LS595N (unmatched) · C1 0.1uF (unmatched) |
+| [B2 · Register 2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=29d15f&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [shift_register](../../navigation/functional_block/logic/shift_register/README.md) / [74ls595](../../navigation/functional_block/logic/shift_register/74ls595/README.md) / [sparkfun](../../navigation/functional_block/logic/shift_register/74ls595/sparkfun/README.md) / [spar_29d15f_b2](../../navigation/functional_block/logic/shift_register/74ls595/sparkfun/spar_29d15f_b2/README.md) | IC2 74LS595N (unmatched) · C2 0.1uF (unmatched) |
+| [B3 · Register 3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=29d15f&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [shift_register](../../navigation/functional_block/logic/shift_register/README.md) / [74ls595](../../navigation/functional_block/logic/shift_register/74ls595/README.md) / [sparkfun](../../navigation/functional_block/logic/shift_register/74ls595/sparkfun/README.md) / [spar_29d15f_b3](../../navigation/functional_block/logic/shift_register/74ls595/sparkfun/spar_29d15f_b3/README.md) | IC3 74LS595N (unmatched) · C3 0.1uF (unmatched) |
+| [B4 · Register 4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=29d15f&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [shift_register](../../navigation/functional_block/logic/shift_register/README.md) / [74ls595](../../navigation/functional_block/logic/shift_register/74ls595/README.md) / [sparkfun](../../navigation/functional_block/logic/shift_register/74ls595/sparkfun/README.md) / [spar_29d15f_b4](../../navigation/functional_block/logic/shift_register/74ls595/sparkfun/spar_29d15f_b4/README.md) | IC4 74LS595N (unmatched) · C4 0.1uF (unmatched) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Bar 1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=29d15f&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [led_matrix](../../navigation/functional_block/indicator/led_matrix/README.md) / [sparkfun](../../navigation/functional_block/indicator/led_matrix/sparkfun/README.md) / [spar_29d15f](../../navigation/functional_block/indicator/led_matrix/sparkfun/spar_29d15f/README.md) | D1 LED_BARGRAPH_10 (unmatched) · R2 330 (unmatched) · R3 330 (unmatched) |
+| [B6 · Bar 2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=29d15f&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [led_matrix](../../navigation/functional_block/indicator/led_matrix/README.md) / [sparkfun](../../navigation/functional_block/indicator/led_matrix/sparkfun/README.md) / [spar_29d15f_b6](../../navigation/functional_block/indicator/led_matrix/sparkfun/spar_29d15f_b6/README.md) | D2 LED_BARGRAPH_10 (unmatched) · R4 330 (unmatched) · R5 330 (unmatched) |
+| [B7 · Bar 3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=29d15f&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [led_matrix](../../navigation/functional_block/indicator/led_matrix/README.md) / [sparkfun](../../navigation/functional_block/indicator/led_matrix/sparkfun/README.md) / [spar_29d15f_b7](../../navigation/functional_block/indicator/led_matrix/sparkfun/spar_29d15f_b7/README.md) | D3 LED_BARGRAPH_10 (unmatched) · R6 330 (unmatched) · R7 330 (unmatched) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Pullup](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=29d15f&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [pullup](../../navigation/functional_block/configuration/pullup/README.md) / [sparkfun](../../navigation/functional_block/configuration/pullup/sparkfun/README.md) / [spar_29d15f](../../navigation/functional_block/configuration/pullup/sparkfun/spar_29d15f/README.md) | R1 1K (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · Serial input](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=29d15f&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_29d15f](../../navigation/functional_block/connector/header/sparkfun/spar_29d15f/README.md) | [JP1 IN](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B10 · Spare outputs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=29d15f&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_29d15f_b10](../../navigation/functional_block/connector/header/sparkfun/spar_29d15f_b10/README.md) | [JP3 M02PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+| [B11 · Serial output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=29d15f&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_29d15f_b11](../../navigation/functional_block/connector/header/sparkfun/spar_29d15f_b11/README.md) | [JP2 OUT](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B12 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=29d15f&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [sparkfun](../../navigation/functional_block/power_supply/bypass/sparkfun/README.md) / [spar_29d15f](../../navigation/functional_block/power_supply/bypass/sparkfun/spar_29d15f/README.md) | C5 10uF (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

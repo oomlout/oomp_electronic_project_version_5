@@ -51,6 +51,45 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit-MIDI-FeatherWing-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=85c7ea) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_midi_feather_wing_pcb_adafruit_midi_feather_wing_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [midi](../../navigation/board_pattern/interface/midi/README.md) / [adafruit](../../navigation/board_pattern/interface/midi/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit MIDI Feather Wing modules">](oomp_normalized/presentation/module_square.svg)
+
+[Isolation](#isolation-blocks) | [Communication](#communication-blocks) | [Indicator](#indicator-blocks) | [Connector](#connector-blocks)
+
+### Isolation blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · MIDI receiver](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=85c7ea&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [isolation](../../navigation/functional_block/isolation/README.md) / [optocoupler](../../navigation/functional_block/isolation/optocoupler/README.md) / [adafruit](../../navigation/functional_block/isolation/optocoupler/adafruit/README.md) / [adaf_85c7ea](../../navigation/functional_block/isolation/optocoupler/adafruit/adaf_85c7ea/README.md) | OK2 H11L1MS (unmatched) · [D1 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) · [R2 220](https://oom.lt/electronic_resistor_0603_220_ohm) · [R3 470](https://oom.lt/electronic_resistor_0603_470_ohm) |
+
+### Communication blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · MIDI output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=85c7ea&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [midi](../../navigation/functional_block/communication/midi/README.md) / [transmitter](../../navigation/functional_block/communication/midi/transmitter/README.md) / [adafruit](../../navigation/functional_block/communication/midi/transmitter/adafruit/README.md) / [adaf_85c7ea](../../navigation/functional_block/communication/midi/transmitter/adafruit/adaf_85c7ea/README.md) | MIDIOUT0 DIN_5 (unmatched) · X2 3.5mm (unmatched) · [R1 33](https://oom.lt/electronic_resistor_0603_33_ohm) · [R4 10](https://oom.lt/electronic_resistor_0603_10_ohm) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=85c7ea&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [adafruit](../../navigation/functional_block/indicator/activity/adafruit/README.md) / [adaf_85c7ea](../../navigation/functional_block/indicator/activity/adafruit/adaf_85c7ea/README.md) | [D2 BLUE](https://oom.lt/electronic_led_0603_blue) · [R5 2.2K](https://oom.lt/electronic_resistor_0603_2200_ohm) |
+| [B4 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=85c7ea&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [adafruit](../../navigation/functional_block/indicator/activity/adafruit/README.md) / [adaf_85c7ea_b4](../../navigation/functional_block/indicator/activity/adafruit/adaf_85c7ea_b4/README.md) | [D3 BLUE](https://oom.lt/electronic_led_0603_blue) · [R6 2.2K](https://oom.lt/electronic_resistor_0603_2200_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Feather](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=85c7ea&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [feather](../../navigation/functional_block/connector/header/feather/README.md) / [adafruit](../../navigation/functional_block/connector/header/feather/adafruit/README.md) / [adaf_85c7ea](../../navigation/functional_block/connector/header/feather/adafruit/adaf_85c7ea/README.md) | MS1 FEATHERWING_NODIM (unmatched) |
+| [B6 · Serial](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=85c7ea&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [serial](../../navigation/functional_block/connector/serial/README.md) / [adafruit](../../navigation/functional_block/connector/serial/adafruit/README.md) / [adaf_85c7ea](../../navigation/functional_block/connector/serial/adafruit/adaf_85c7ea/README.md) | X1 3.5mm (unmatched) |
+| [B7 · Serial](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=85c7ea&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [serial](../../navigation/functional_block/connector/serial/README.md) / [adafruit](../../navigation/functional_block/connector/serial/adafruit/README.md) / [adaf_85c7ea_b7](../../navigation/functional_block/connector/serial/adafruit/adaf_85c7ea_b7/README.md) | MIDIIN0 DIN_5 (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

@@ -46,6 +46,43 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/XMega100_Breakout)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=779999) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_xmega100_breakout_spark_fun_xmega100_breakout_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [sparkfun](../../navigation/board_pattern/mcu_breakout/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun XMega100 Breakout modules">](oomp_normalized/presentation/module_square.svg)
+
+[Controller](#controller-blocks) | [Indicator](#indicator-blocks) | [Connector](#connector-blocks)
+
+### Controller blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · XMEGA 100-pin](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=779999&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [xmega](../../navigation/functional_block/controller/microcontroller/xmega/README.md) / [sparkfun](../../navigation/functional_block/controller/microcontroller/xmega/sparkfun/README.md) / [spar_779999](../../navigation/functional_block/controller/microcontroller/xmega/sparkfun/spar_779999/README.md) | U1 XMEGA-100SMD (unmatched) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C6 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C7 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C8 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C9 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C10 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C11 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C13 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=779999&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [sparkfun](../../navigation/functional_block/indicator/status/power/sparkfun/README.md) / [spar_e4f940](../../navigation/functional_block/indicator/status/power/sparkfun/spar_e4f940/README.md) | [LED1 Red](https://oom.lt/electronic_led_0603_red) · [R1 330](https://oom.lt/electronic_resistor_0402_330_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Ports D to F](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=779999&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_779999](../../navigation/functional_block/connector/header/sparkfun/spar_779999/README.md) | [U6 BottomEdge](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_13_pin) |
+| [B4 · Ports D to F](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=779999&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_779999_b4](../../navigation/functional_block/connector/header/sparkfun/spar_779999_b4/README.md) | [U5 BottonInside](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_13_pin) |
+| [B5 · Port B](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=779999&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_779999_b5](../../navigation/functional_block/connector/header/sparkfun/spar_779999_b5/README.md) | [JP6 Left Port B](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+| [B6 · Port C](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=779999&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_779999_b6](../../navigation/functional_block/connector/header/sparkfun/spar_779999_b6/README.md) | [JP7 Left Port C](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+| [B7 · Port H](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=779999&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_779999_b7](../../navigation/functional_block/connector/header/sparkfun/spar_779999_b7/README.md) | [JP8 Right Port H](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+| [B8 · Port J](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=779999&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_779999_b8](../../navigation/functional_block/connector/header/sparkfun/spar_779999_b8/README.md) | [JP9 Right Port J](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+| [B9 · PDI and port A](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=779999&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_779999_b9](../../navigation/functional_block/connector/header/sparkfun/spar_779999_b9/README.md) | [JP10 TopEdge](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_16_pin) |
+| [B10 · Port K and rails](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=779999&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_779999_b10](../../navigation/functional_block/connector/header/sparkfun/spar_779999_b10/README.md) | [JP11 TopInside](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_16_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

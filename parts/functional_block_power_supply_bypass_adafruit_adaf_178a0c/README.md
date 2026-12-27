@@ -1,5 +1,17 @@
 
 
+<!-- square:start -->
+## Browse this branch
+
+[Browse by function](../../docs/functional_blocks/power_supply/README.md) · [functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [adafruit](../../navigation/functional_block/power_supply/bypass/adafruit/README.md) / [adaf_178a0c](../../navigation/functional_block/power_supply/bypass/adafruit/adaf_178a0c/README.md)
+
+[<img width="360" src="../oomp_project_github_adafruit_adafruit_neo_pixel_ring_adafruit_neo_pixel_ring_12_current/oomp_normalized/presentation/module_square.svg" alt="178a0c modules">](../oomp_project_github_adafruit_adafruit_neo_pixel_ring_adafruit_neo_pixel_ring_12_current/README.md#inside-the-board)
+
+[Adafruit Neo Pixel Ring 12 · 178a0c](../oomp_project_github_adafruit_adafruit_neo_pixel_ring_adafruit_neo_pixel_ring_12_current/README.md#inside-the-board) · [Open B6 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=178a0c&block=B6)
+<!-- square:end -->
+
+
+
 <!-- catalogue-blocks:start -->
 # Bypass
 

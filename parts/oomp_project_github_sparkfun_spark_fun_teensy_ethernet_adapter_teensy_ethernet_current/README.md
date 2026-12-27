@@ -45,6 +45,32 @@ Fabrication outputs have not been generated.
 [Original KICAD files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/SparkFun_Teensy_Ethernet_Adapter)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=faafa7) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_teensy_ethernet_adapter_teensy_ethernet_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [host_adapter](../../navigation/board_pattern/host_adapter/README.md) / [ethernet](../../navigation/board_pattern/host_adapter/ethernet/README.md) / [sparkfun](../../navigation/board_pattern/host_adapter/ethernet/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="SparkFun Ethernet Adapter for Teensy modules">](oomp_normalized/presentation/module_square.svg)
+
+[Communication](#communication-blocks) | [Connector](#connector-blocks)
+
+### Communication blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Magnetics](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=faafa7&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [ethernet](../../navigation/functional_block/communication/ethernet/README.md) / [magnetics](../../navigation/functional_block/communication/ethernet/magnetics/README.md) / [sparkfun](../../navigation/functional_block/communication/ethernet/magnetics/sparkfun/README.md) / [spar_faafa7](../../navigation/functional_block/communication/ethernet/magnetics/sparkfun/spar_faafa7/README.md) | U1 B10601S (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B2 · Termination](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=faafa7&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [ethernet](../../navigation/functional_block/communication/ethernet/README.md) / [termination](../../navigation/functional_block/communication/ethernet/termination/README.md) / [sparkfun](../../navigation/functional_block/communication/ethernet/termination/sparkfun/README.md) / [spar_faafa7](../../navigation/functional_block/communication/ethernet/termination/sparkfun/spar_faafa7/README.md) | [R5 75](https://oom.lt/electronic_resistor_0603_75_ohm) · [R6 75](https://oom.lt/electronic_resistor_0603_75_ohm) · [R7 75](https://oom.lt/electronic_resistor_0603_75_ohm) · [R8 75](https://oom.lt/electronic_resistor_0603_75_ohm) · [C1 1nF](https://oom.lt/electronic_capacitor_1206_1_nano_farad) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Ethernet](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=faafa7&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [ethernet](../../navigation/functional_block/connector/ethernet/README.md) / [sparkfun](../../navigation/functional_block/connector/ethernet/sparkfun/README.md) / [spar_faafa7](../../navigation/functional_block/connector/ethernet/sparkfun/spar_faafa7/README.md) | J2 RC01812 (unmatched) |
+| [B4 · Ethernet pairs and LED](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=faafa7&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_faafa7](../../navigation/functional_block/connector/header/sparkfun/spar_faafa7/README.md) | J1 Conn_02x03_2.0mm_SMD (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

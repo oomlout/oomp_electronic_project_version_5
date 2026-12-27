@@ -49,6 +49,35 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/MOSFET_Power_Controller)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75a700) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_mosfet_power_controller_spark_fun_mosfet_power_controller_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [load_switch](../../navigation/board_pattern/drive/load_switch/README.md) / [sparkfun](../../navigation/board_pattern/drive/load_switch/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun MOSFET Power Controller modules">](oomp_normalized/presentation/module_square.svg)
+
+[Drive](#drive-blocks) | [Connector](#connector-blocks)
+
+### Drive blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Load return](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75a700&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [low_side_mosfet](../../navigation/functional_block/drive/low_side_mosfet/README.md) / [sparkfun](../../navigation/functional_block/drive/low_side_mosfet/sparkfun/README.md) / [spar_75a700](../../navigation/functional_block/drive/low_side_mosfet/sparkfun/spar_75a700/README.md) | Q1 FDS6630A (unmatched) · [R1 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R2 1M](https://oom.lt/electronic_resistor_0402_1000000_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Sew tabs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75a700&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [sparkfun](../../navigation/functional_block/connector/sew_tab/sparkfun/README.md) / [spar_75a700](../../navigation/functional_block/connector/sew_tab/sparkfun/spar_75a700/README.md) | BH3 OUT+ (unmatched) · BH4 OUT- (unmatched) · BH1 TRIG+ (unmatched) · BH2 TRIG- (unmatched) |
+| [B3 · Load supply](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75a700&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_75a700](../../navigation/functional_block/connector/header/sparkfun/spar_75a700/README.md) | [JP2 M02PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+| [B4 · Trigger](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75a700&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_75a700_b4](../../navigation/functional_block/connector/header/sparkfun/spar_75a700_b4/README.md) | [JP5 M02PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+| [B5 · Jst](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75a700&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [sparkfun](../../navigation/functional_block/connector/jst/sparkfun/README.md) / [spar_75a700](../../navigation/functional_block/connector/jst/sparkfun/spar_75a700/README.md) | JP3 JST-PTH (unmatched) |
+| [B6 · Jst](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75a700&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [sparkfun](../../navigation/functional_block/connector/jst/sparkfun/README.md) / [spar_75a700_b6](../../navigation/functional_block/connector/jst/sparkfun/spar_75a700_b6/README.md) | JP4 JST-PTH (unmatched) |
+| [B7 · Jst](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75a700&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [sparkfun](../../navigation/functional_block/connector/jst/sparkfun/README.md) / [spar_75a700_b7](../../navigation/functional_block/connector/jst/sparkfun/spar_75a700_b7/README.md) | JP1 JST-SMT (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

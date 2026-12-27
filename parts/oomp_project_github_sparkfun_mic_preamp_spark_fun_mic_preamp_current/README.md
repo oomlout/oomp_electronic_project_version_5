@@ -53,6 +53,41 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Mic_Preamp)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6552fa) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_mic_preamp_spark_fun_mic_preamp_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [sparkfun](../../navigation/board_pattern/audio/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Mic Preamp modules">](oomp_normalized/presentation/module_square.svg)
+
+[Power supply](#power-supply-blocks) | [Audio](#audio-blocks) | [Connector](#connector-blocks)
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Switched supply](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6552fa&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [filter](../../navigation/functional_block/power_supply/filter/README.md) / [sparkfun](../../navigation/functional_block/power_supply/filter/sparkfun/README.md) / [spar_6552fa](../../navigation/functional_block/power_supply/filter/sparkfun/spar_6552fa/README.md) | S1 On/Off (unmatched) · LED1 Red (unmatched) · R1 120 (unmatched) · C4 100uF (unmatched) |
+
+### Audio blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · NPN preamplifier](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6552fa&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [sparkfun](../../navigation/functional_block/audio/amplifier/sparkfun/README.md) / [spar_6552fa](../../navigation/functional_block/audio/amplifier/sparkfun/spar_6552fa/README.md) | Q1 TRANSISTOR_NPN_2PTH (unmatched) · R2 2.2K (unmatched) · R4 220K (unmatched) · C3 10uF (unmatched) |
+| [B3 · Mic inputs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6552fa&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [input](../../navigation/functional_block/audio/input/README.md) / [sparkfun](../../navigation/functional_block/audio/input/sparkfun/README.md) / [spar_6552fa](../../navigation/functional_block/audio/input/sparkfun/spar_6552fa/README.md) | C1 10uF (unmatched) · C2 10uF (unmatched) · C5 10uF (unmatched) · R3 4.7K (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Audio](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6552fa&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [audio](../../navigation/functional_block/connector/audio/README.md) / [sparkfun](../../navigation/functional_block/connector/audio/sparkfun/README.md) / [spar_6552fa](../../navigation/functional_block/connector/audio/sparkfun/spar_6552fa/README.md) | J1 POWER_JACKRCA_LOCK (unmatched) |
+| [B5 · Dynamic mic input](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6552fa&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_6552fa](../../navigation/functional_block/connector/header/sparkfun/spar_6552fa/README.md) | [JP1 M02PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+| [B6 · Electret mic input](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6552fa&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_6552fa_b6](../../navigation/functional_block/connector/header/sparkfun/spar_6552fa_b6/README.md) | [JP2 M02PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+| [B7 · Switched preamp power](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6552fa&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_a6fd92](../../navigation/functional_block/connector/header/sparkfun/spar_a6fd92/README.md) | [JP3 M02PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+| [B8 · Preamp output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6552fa&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_6552fa_b8](../../navigation/functional_block/connector/header/sparkfun/spar_6552fa_b8/README.md) | [JP4 M02PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

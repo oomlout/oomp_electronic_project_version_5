@@ -67,6 +67,31 @@ The last fabrication report lists **44 DRC violations** (44 errors and 0 warning
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-SMT-Breakout-PCBs)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cfc858) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_44_pin_qfn_tqfp_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [adafruit](../../navigation/board_pattern/passive_adapter/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="44 pin QFN+TQFP modules">](oomp_normalized/presentation/module_square.svg)
+
+[Connector](#connector-blocks)
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Package adapter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cfc858&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [package_adapter](../../navigation/functional_block/connector/package_adapter/README.md) / [adafruit](../../navigation/functional_block/connector/package_adapter/adafruit/README.md) / [adaf_cfc858_b1](../../navigation/functional_block/connector/package_adapter/adafruit/adaf_cfc858_b1/README.md) | U$1 44-PINQFN (unmatched) |
+| [B2 · Package adapter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cfc858&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [package_adapter](../../navigation/functional_block/connector/package_adapter/README.md) / [adafruit](../../navigation/functional_block/connector/package_adapter/adafruit/README.md) / [adaf_cfc858_b2_revision_2](../../navigation/functional_block/connector/package_adapter/adafruit/adaf_cfc858_b2_revision_2/README.md) | U$2 44-PINTQFP (unmatched) |
+| [B3 · Pad row](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cfc858&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [pad_row](../../navigation/functional_block/connector/pad_row/README.md) / [adafruit](../../navigation/functional_block/connector/pad_row/adafruit/README.md) / [adaf_cfc858_b3](../../navigation/functional_block/connector/pad_row/adafruit/adaf_cfc858_b3/README.md) | JP1 PADS-6 (unmatched) |
+| [B4 · Pad row](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cfc858&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [pad_row](../../navigation/functional_block/connector/pad_row/README.md) / [adafruit](../../navigation/functional_block/connector/pad_row/adafruit/README.md) / [adaf_cfc858_b4](../../navigation/functional_block/connector/pad_row/adafruit/adaf_cfc858_b4/README.md) | JP2 PADS-6 (unmatched) |
+| [B5 · Pad row](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cfc858&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [pad_row](../../navigation/functional_block/connector/pad_row/README.md) / [adafruit](../../navigation/functional_block/connector/pad_row/adafruit/README.md) / [adaf_cfc858_b5](../../navigation/functional_block/connector/pad_row/adafruit/adaf_cfc858_b5/README.md) | JP3 PADS-8CLEANBIG (unmatched) |
+| [B6 · Pad row](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cfc858&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [pad_row](../../navigation/functional_block/connector/pad_row/README.md) / [adafruit](../../navigation/functional_block/connector/pad_row/adafruit/README.md) / [adaf_cfc858_b6](../../navigation/functional_block/connector/pad_row/adafruit/adaf_cfc858_b6/README.md) | JP4 PADS-8CLEANBIG (unmatched) |
+| [B7 · Pad row](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cfc858&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [pad_row](../../navigation/functional_block/connector/pad_row/README.md) / [adafruit](../../navigation/functional_block/connector/pad_row/adafruit/README.md) / [adaf_cfc858_b7](../../navigation/functional_block/connector/pad_row/adafruit/adaf_cfc858_b7/README.md) | JP5 PADS-8CLEANBIG (unmatched) |
+| [B8 · Pad row](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cfc858&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [pad_row](../../navigation/functional_block/connector/pad_row/README.md) / [adafruit](../../navigation/functional_block/connector/pad_row/adafruit/README.md) / [adaf_cfc858_b8_revision_2](../../navigation/functional_block/connector/pad_row/adafruit/adaf_cfc858_b8_revision_2/README.md) | JP6 PADS-8CLEANBIG (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

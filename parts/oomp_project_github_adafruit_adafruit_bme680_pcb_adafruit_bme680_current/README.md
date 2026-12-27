@@ -82,3 +82,49 @@ The last fabrication report lists **81 DRC violations** (11 errors and 70 warnin
 
 U2 supplies 3.3 V. Q2 translates clock and data with 10 kOhm pull-ups to each rail. D2 links CS to CS_3V. Verify the SJ1 address strap and unmatched IC1. C1 as local bypass is inferred from placement.
 <!-- oomp:blocks:end -->
+
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d42e21) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current/functional_blocks.html)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit BME680 modules">](oomp_normalized/presentation/module_square.svg)
+
+[Connector](#connector-blocks) | [Level translation](#level-translation-blocks) | [Sensor](#sensor-blocks) | [Power supply](#power-supply-blocks) | [Indicator](#indicator-blocks) | [Communication](#communication-blocks)
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Bus access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d42e21&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [stemma_qt](../../navigation/functional_block/connector/i2c/stemma_qt/README.md) / [adafruit](../../navigation/functional_block/connector/i2c/stemma_qt/adafruit/README.md) / [stemma_qt](../../navigation/functional_block/connector/i2c/stemma_qt/adafruit/stemma_qt/README.md) / [adaf_bme680](../../navigation/functional_block/connector/i2c/stemma_qt/adafruit/stemma_qt/adaf_bme680/README.md) | [CONN3 STEMMA_I2C_QT](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) · [CONN4 STEMMA_I2C_QT](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) · [JP1 ](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+
+### Level translation blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Level shift](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d42e21&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [mosfet](../../navigation/functional_block/level_translation/mosfet/README.md) / [dual_i2c](../../navigation/functional_block/level_translation/mosfet/dual_i2c/README.md) / [adafruit](../../navigation/functional_block/level_translation/mosfet/dual_i2c/adafruit/README.md) / [stemma_qt](../../navigation/functional_block/level_translation/mosfet/dual_i2c/adafruit/stemma_qt/README.md) / [adaf_1231](../../navigation/functional_block/level_translation/mosfet/dual_i2c/adafruit/stemma_qt/adaf_1231/README.md) | [Q2 BSS138](https://oom.lt/electronic_transistor_sot_363_6_mosfet_n_channel_dual) · [R3 10K](https://oom.lt/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin) |
+
+### Sensor blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · BME680](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d42e21&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [bme680](../../navigation/functional_block/sensor/environmental/bme680/README.md) / [adafruit](../../navigation/functional_block/sensor/environmental/bme680/adafruit/README.md) / [stemma_qt](../../navigation/functional_block/sensor/environmental/bme680/adafruit/stemma_qt/README.md) / [adaf_bme680](../../navigation/functional_block/sensor/environmental/bme680/adafruit/stemma_qt/adaf_bme680/README.md) | IC1 BME680 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · AP2112K](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d42e21&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [3_3_volt](../../navigation/functional_block/power_supply/linear_regulator/3_3_volt/README.md) / [ap2112k](../../navigation/functional_block/power_supply/linear_regulator/3_3_volt/ap2112k/README.md) / [adafruit](../../navigation/functional_block/power_supply/linear_regulator/3_3_volt/ap2112k/adafruit/README.md) / [stemma_qt](../../navigation/functional_block/power_supply/linear_regulator/3_3_volt/ap2112k/adafruit/stemma_qt/README.md) / [adaf_1231](../../navigation/functional_block/power_supply/linear_regulator/3_3_volt/ap2112k/adafruit/stemma_qt/adaf_1231/README.md) | [U2 AP2112K-3.3](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Power light](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d42e21&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [adafruit](../../navigation/functional_block/indicator/status/power/adafruit/README.md) / [stemma_qt](../../navigation/functional_block/indicator/status/power/adafruit/stemma_qt/README.md) / [adaf_bme680](../../navigation/functional_block/indicator/status/power/adafruit/stemma_qt/adaf_bme680/README.md) | [D1 GREEN](https://oom.lt/electronic_led_0603_green) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+### Communication blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · CS and address](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d42e21&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [handshake](../../navigation/functional_block/communication/handshake/README.md) / [cs_address](../../navigation/functional_block/communication/handshake/cs_address/README.md) / [adafruit](../../navigation/functional_block/communication/handshake/cs_address/adafruit/README.md) / [stemma_qt](../../navigation/functional_block/communication/handshake/cs_address/adafruit/stemma_qt/README.md) / [adaf_bme680](../../navigation/functional_block/communication/handshake/cs_address/adafruit/stemma_qt/adaf_bme680/README.md) | [D2 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) · [R5 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R4 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · SJ1 SOLDERJUMPER (unmatched) |
+<!-- square:end -->

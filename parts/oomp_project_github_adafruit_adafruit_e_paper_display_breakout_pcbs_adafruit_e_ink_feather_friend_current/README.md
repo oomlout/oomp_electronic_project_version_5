@@ -82,6 +82,62 @@ The last fabrication report lists **173 DRC violations** (60 errors and 113 warn
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-E-Paper-Display-Breakout-PCBs)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7ed2bc) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_e_ink_feather_friend_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [host_shield](../../navigation/board_pattern/host_shield/README.md) / [feather](../../navigation/board_pattern/host_shield/feather/README.md) / [eink](../../navigation/board_pattern/host_shield/feather/eink/README.md) / [adafruit](../../navigation/board_pattern/host_shield/feather/eink/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit e Ink Feather Friend modules">](oomp_normalized/presentation/module_square.svg)
+
+[Programming](#programming-blocks) | [Memory](#memory-blocks) | [Power supply](#power-supply-blocks) | [Display](#display-blocks) | [Connector](#connector-blocks) | [Test](#test-blocks)
+
+### Programming blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Display reset](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7ed2bc&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [adafruit](../../navigation/functional_block/programming/reset/adafruit/README.md) / [adaf_7ed2bc](../../navigation/functional_block/programming/reset/adafruit/adaf_7ed2bc/README.md) | IC5 AXP803 (unmatched) · [R8 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) · [D4 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) · SJ5 SOLDERJUMPER_CLOSED (unmatched) |
+| [B13 · Reset](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7ed2bc&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [adafruit](../../navigation/functional_block/programming/reset/adafruit/README.md) / [adaf_7ed2bc_b13](../../navigation/functional_block/programming/reset/adafruit/adaf_7ed2bc_b13/README.md) | SW1 6mm SMT (unmatched) |
+
+### Memory blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · SPI SRAM](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7ed2bc&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [sram](../../navigation/functional_block/memory/sram/README.md) / [adafruit](../../navigation/functional_block/memory/sram/adafruit/README.md) / [adaf_7ed2bc](../../navigation/functional_block/memory/sram/adafruit/adaf_7ed2bc/README.md) | U4 23K256-I/SN (unmatched) · SJ2 SOLDERJUMPER_CLOSED (unmatched) · [R7 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+| [B3 · SD socket](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7ed2bc&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [removable](../../navigation/functional_block/memory/removable/README.md) / [adafruit](../../navigation/functional_block/memory/removable/adafruit/README.md) / [adaf_7ed2bc](../../navigation/functional_block/memory/removable/adafruit/adaf_7ed2bc/README.md) | X1 MICROSD (unmatched) · SJ3 SOLDERJUMPER_CLOSED (unmatched) · [R6 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Panel bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7ed2bc&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [display_bias](../../navigation/functional_block/power_supply/display_bias/README.md) / [adafruit](../../navigation/functional_block/power_supply/display_bias/adafruit/README.md) / [adaf_7ed2bc](../../navigation/functional_block/power_supply/display_bias/adafruit/adaf_7ed2bc/README.md) | Q5 IRLML0100 (unmatched) · L1 10uH (unmatched) · [R4 .47ohm](https://oom.lt/electronic_resistor_0805_0_47_ohm) (candidate) · [D3 MBR0530](https://oom.lt/electronic_diode_schottky_sod_123) (candidate) · [C3 1uF/25V](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C5 10uF/25V](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [D1 MBR0530](https://oom.lt/electronic_diode_schottky_sod_123) (candidate) · [D2 MBR0530](https://oom.lt/electronic_diode_schottky_sod_123) (candidate) · [C4 1uF/25V](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
+| [B10 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7ed2bc&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [adafruit](../../navigation/functional_block/power_supply/bypass/adafruit/README.md) / [adaf_7ed2bc](../../navigation/functional_block/power_supply/bypass/adafruit/adaf_7ed2bc/README.md) | [C15 10uF/10V+](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B11 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7ed2bc&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [adafruit](../../navigation/functional_block/power_supply/bypass/adafruit/README.md) / [adaf_7ed2bc_b11](../../navigation/functional_block/power_supply/bypass/adafruit/adaf_7ed2bc_b11/README.md) | [C21 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B12 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7ed2bc&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [adafruit](../../navigation/functional_block/power_supply/bypass/adafruit/README.md) / [adaf_7ed2bc_b12](../../navigation/functional_block/power_supply/bypass/adafruit/adaf_7ed2bc_b12/README.md) | [C1 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
+
+### Display blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Panel connector](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7ed2bc&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [eink](../../navigation/functional_block/display/eink/README.md) / [adafruit](../../navigation/functional_block/display/eink/adafruit/README.md) / [adaf_7ed2bc](../../navigation/functional_block/display/eink/adafruit/adaf_7ed2bc/README.md) | EINK1 EINK_24PIN_CONNECTOR (unmatched) · [C2 1uF/10V](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C6 1uF/10V](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C16 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C22 1uF/25V](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C23 1uF/25V](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C24 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · SJ1 SOLDERJUMPER_CLOSED (unmatched) · [R1 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) · SJ4 SOLDERJUMPER_CLOSED (unmatched) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · SPI access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7ed2bc&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_7ed2bc](../../navigation/functional_block/connector/header/adafruit/adaf_7ed2bc/README.md) | MS1 FEATHERWING_NOHOLES (unmatched) |
+| [B7 · Digital I/O](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7ed2bc&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_7ed2bc_b7](../../navigation/functional_block/connector/header/adafruit/adaf_7ed2bc_b7/README.md) | [JP2 HEADER-1X10ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) |
+| [B8 · SPI access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7ed2bc&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_7ed2bc_b8](../../navigation/functional_block/connector/header/adafruit/adaf_7ed2bc_b8/README.md) | [JP1 HEADER-1X16ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_16_pin) |
+| [B9 · Feather battery and enable](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7ed2bc&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_7ed2bc_b9](../../navigation/functional_block/connector/header/adafruit/adaf_7ed2bc_b9/README.md) | [JP3 HEADER-1X2ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+
+### Test blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B14 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7ed2bc&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [adafruit](../../navigation/functional_block/test/contact/adafruit/README.md) / [adaf_7ed2bc](../../navigation/functional_block/test/contact/adafruit/adaf_7ed2bc/README.md) | BUSY0 TPTP15SQ (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

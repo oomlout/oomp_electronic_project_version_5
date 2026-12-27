@@ -64,6 +64,43 @@ Fabrication outputs have not been generated.
 [Original KICAD files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/SolderedElectronics/Thermocouple-sensor-AD8495-breakout-hardware-design)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=25e881) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_soldered_electronics_thermocouple_sensor_ad8495_breakout_hardware_design_sensor_thermocouple_ad8495_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [soldered_electronics](../../navigation/board_pattern/sensor_breakout/soldered_electronics/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="AD8495 Breakout modules">](oomp_normalized/presentation/module_square.svg)
+
+[Sensor](#sensor-blocks) | [Analog](#analog-blocks) | [Power supply](#power-supply-blocks) | [Connector](#connector-blocks)
+
+### Sensor blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Thermocouple](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=25e881&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [thermocouple](../../navigation/functional_block/sensor/thermocouple/README.md) / [ad8495](../../navigation/functional_block/sensor/thermocouple/ad8495/README.md) / [soldered_electronics](../../navigation/functional_block/sensor/thermocouple/ad8495/soldered_electronics/README.md) / [sold_25e881](../../navigation/functional_block/sensor/thermocouple/ad8495/soldered_electronics/sold_25e881/README.md) | [U2 AD8495ARMZ](https://oom.lt/electronic_ic_amplifier_thermocouple_amplifier_msop_8_texas_instruments_ad8495armz) (candidate) · [R2 100R](https://oom.lt/electronic_resistor_0603_100_ohm) · [R3 100R](https://oom.lt/electronic_resistor_0603_100_ohm) · [R1 1M](https://oom.lt/electronic_resistor_0603_1000000_ohm) · [C1 0.01uF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [C3 0.01uF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Shunt reference](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=25e881&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [shunt_reference](../../navigation/functional_block/analog/shunt_reference/README.md) / [tl431](../../navigation/functional_block/analog/shunt_reference/tl431/README.md) / [soldered_electronics](../../navigation/functional_block/analog/shunt_reference/tl431/soldered_electronics/README.md) / [sold_25e881](../../navigation/functional_block/analog/shunt_reference/tl431/soldered_electronics/sold_25e881/README.md) | [U1 TL431ACDBZ](https://oom.lt/electronic_ic_power_management_shunt_regulator_sot_23_3_texas_instruments_tl431acdbz) · [R4 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Supply filter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=25e881&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [ferrite](../../navigation/functional_block/power_supply/ferrite/README.md) / [soldered_electronics](../../navigation/functional_block/power_supply/ferrite/soldered_electronics/README.md) / [sold_25e881](../../navigation/functional_block/power_supply/ferrite/soldered_electronics/sold_25e881/README.md) | [L1 Ferrite bead](https://oom.lt/electronic_ferrite_bead_0603_600_ohm_500_milliamp) (candidate) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Thermocouple amplifier output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=25e881&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [soldered_electronics](../../navigation/functional_block/connector/header/soldered_electronics/README.md) / [sold_25e881](../../navigation/functional_block/connector/header/soldered_electronics/sold_25e881/README.md) | [K2 HEADER_MALE_3X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B5 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=25e881&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [soldered_electronics](../../navigation/functional_block/connector/terminal/soldered_electronics/README.md) / [sold_25e881](../../navigation/functional_block/connector/terminal/soldered_electronics/sold_25e881/README.md) | [K1 TERMINAL_KF235-5.0-2P](https://oom.lt/electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin_kf235_5_0_2p) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

@@ -58,6 +58,38 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Motor_Driver-Dual_TB6612FNG)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69ca77) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_motor_driver_dual_tb6612_fng_spark_fun_motor_driver_tb6612_fng_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [motor_driver](../../navigation/board_pattern/motor_driver/README.md) / [sparkfun](../../navigation/board_pattern/motor_driver/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="SparkFun TB6612FNG v11 modules">](oomp_normalized/presentation/module_square.svg)
+
+[Connector](#connector-blocks) | [Drive](#drive-blocks) | [Power supply](#power-supply-blocks)
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Control header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69ca77&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [motor_control](../../navigation/functional_block/connector/header/motor_control/README.md) / [sparkfun](../../navigation/functional_block/connector/header/motor_control/sparkfun/README.md) / [spar_69ca77](../../navigation/functional_block/connector/header/motor_control/sparkfun/spar_69ca77/README.md) | [JP2 M0875_PERCENT_REDUCED](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+| [B3 · Motor header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69ca77&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [motor_outputs_power](../../navigation/functional_block/connector/header/motor_outputs_power/README.md) / [sparkfun](../../navigation/functional_block/connector/header/motor_outputs_power/sparkfun/README.md) / [spar_69ca77](../../navigation/functional_block/connector/header/motor_outputs_power/sparkfun/spar_69ca77/README.md) | [JP1 M0875_PERCENT_REDUCED](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+
+### Drive blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · TB6612FNG](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69ca77&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [dual_h_bridge](../../navigation/functional_block/drive/motor/dual_h_bridge/README.md) / [tb6612fng](../../navigation/functional_block/drive/motor/dual_h_bridge/tb6612fng/README.md) / [sparkfun](../../navigation/functional_block/drive/motor/dual_h_bridge/tb6612fng/sparkfun/README.md) / [spar_69ca77](../../navigation/functional_block/drive/motor/dual_h_bridge/tb6612fng/sparkfun/spar_69ca77/README.md) | U1 TB6612FNG (unmatched) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Logic bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69ca77&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [logic](../../navigation/functional_block/power_supply/bypass/logic/README.md) / [sparkfun](../../navigation/functional_block/power_supply/bypass/logic/sparkfun/README.md) / [spar_69ca77](../../navigation/functional_block/power_supply/bypass/logic/sparkfun/spar_69ca77/README.md) | [C2 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
+| [B5 · Motor bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69ca77&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [motor](../../navigation/functional_block/power_supply/bypass/motor/README.md) / [sparkfun](../../navigation/functional_block/power_supply/bypass/motor/sparkfun/README.md) / [spar_69ca77](../../navigation/functional_block/power_supply/bypass/motor/sparkfun/spar_69ca77/README.md) | [C1 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · C3 10uF (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

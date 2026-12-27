@@ -44,6 +44,36 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit-MiCS-5524-Gas-Sensor-Breakout-PCB)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9cd6a6) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_mi_cs_5524_gas_sensor_breakout_pcb_adafruit_mics_5524_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [adafruit](../../navigation/board_pattern/sensor_breakout/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit MICS 5524 modules">](oomp_normalized/presentation/module_square.svg)
+
+[Sensor](#sensor-blocks) | [Power supply](#power-supply-blocks) | [Connector](#connector-blocks)
+
+### Sensor blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Gas sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9cd6a6&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [gas](../../navigation/functional_block/sensor/gas/README.md) / [mics5524](../../navigation/functional_block/sensor/gas/mics5524/README.md) / [adafruit](../../navigation/functional_block/sensor/gas/mics5524/adafruit/README.md) / [adaf_9cd6a6](../../navigation/functional_block/sensor/gas/mics5524/adafruit/adaf_9cd6a6/README.md) | U1 MiCS-5524 (unmatched) · [R1 82Ω 1%](https://oom.lt/electronic_resistor_0805_82_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Sensor supply](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9cd6a6&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [load_switch](../../navigation/functional_block/power_supply/load_switch/README.md) / [adafruit](../../navigation/functional_block/power_supply/load_switch/adafruit/README.md) / [adaf_9cd6a6](../../navigation/functional_block/power_supply/load_switch/adafruit/adaf_9cd6a6/README.md) | Q1 DMG3415U (unmatched) · [R3 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Gas signal and enable](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9cd6a6&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_9cd6a6](../../navigation/functional_block/connector/header/adafruit/adaf_9cd6a6/README.md) | [JP2 HEADER-1X476MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

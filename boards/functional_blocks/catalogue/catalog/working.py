@@ -1,5 +1,6 @@
 """Catalogue navigation and comparisons. Preserve the ten baseline records verbatim."""
 import os, io, csv
+from project_config import PAGES_URL
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 from collections import Counter,defaultdict
@@ -136,7 +137,7 @@ def build(items,rows,batch,marked):
                     continue
                 seen.add(x['board'])
                 p=ROOT/'parts'/x['project']
-                html=rel(p/'oomp_normalized/presentation'/local_view(x['board']))+'#'+x['block']
+                html=PAGES_URL+'/parts/'+x['project']+'/functional_blocks.html#'+x['block']
                 if x['part'] is None:
                     html=html.split('#')[0]
                 md.append(f"| [{x['title'].replace('|','/')} · {x['board']}]({rel(p/'README.md')}) | [{x['block']}]({html}) | {x['layout']} | {x['review']} |")

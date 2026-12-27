@@ -76,6 +76,60 @@ The last fabrication report lists **101 DRC violations** (43 errors and 58 warni
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/sparkfun/MyoWare_LED_Shield)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=444351) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_myo_ware_led_shield_myo_ware_led_shield_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_shield](../../navigation/board_pattern/display_shield/README.md) / [analog](../../navigation/board_pattern/display_shield/analog/README.md) / [sparkfun](../../navigation/board_pattern/display_shield/analog/sparkfun/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Myo Ware LED Shield modules">](oomp_normalized/presentation/module_square.svg)
+
+[Display](#display-blocks) | [Battery](#battery-blocks) | [Indicator](#indicator-blocks) | [Analog](#analog-blocks) | [Connector](#connector-blocks) | [Power supply](#power-supply-blocks)
+
+### Display blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · Level display](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=444351&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [led_driver](../../navigation/functional_block/display/led_driver/README.md) / [lm3914](../../navigation/functional_block/display/led_driver/lm3914/README.md) / [sparkfun](../../navigation/functional_block/display/led_driver/lm3914/sparkfun/README.md) / [spar_444351](../../navigation/functional_block/display/led_driver/lm3914/sparkfun/spar_444351/README.md) | U2 LM3914V (unmatched) · [R1 6.49k](https://oom.lt/electronic_resistor_0603_6490_ohm) (candidate) · [R2 7.5k](https://oom.lt/electronic_resistor_0603_7500_ohm) · MODE0 JUMPER-PAD-2-NC_BY_TRACE (unmatched) |
+| [B5 · SMA-B500](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=444351&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [led_bar](../../navigation/functional_block/display/led_bar/README.md) / [sparkfun](../../navigation/functional_block/display/led_bar/sparkfun/README.md) / [spar_444351](../../navigation/functional_block/display/led_bar/sparkfun/spar_444351/README.md) | D3 SMA-B500 (unmatched) |
+| [B6 · SMA-B500](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=444351&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [led_bar](../../navigation/functional_block/display/led_bar/README.md) / [sparkfun](../../navigation/functional_block/display/led_bar/sparkfun/README.md) / [spar_444351_b6](../../navigation/functional_block/display/led_bar/sparkfun/spar_444351_b6/README.md) | D4 SMA-B500 (unmatched) |
+
+### Battery blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · LiPo charger](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=444351&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charger](../../navigation/functional_block/battery/charger/README.md) / [mcp73831](../../navigation/functional_block/battery/charger/mcp73831/README.md) / [sparkfun](../../navigation/functional_block/battery/charger/mcp73831/sparkfun/README.md) / [spar_444351](../../navigation/functional_block/battery/charger/mcp73831/sparkfun/spar_444351/README.md) | U1 MCP73831 (unmatched) · [R4 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=444351&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [sparkfun](../../navigation/functional_block/indicator/activity/sparkfun/README.md) / [spar_444351](../../navigation/functional_block/indicator/activity/sparkfun/spar_444351/README.md) | [D2 GREEN](https://oom.lt/electronic_led_0603_green) · [R5 330](https://oom.lt/electronic_resistor_0603_330_ohm) |
+| [B4 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=444351&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [sparkfun](../../navigation/functional_block/indicator/activity/sparkfun/README.md) / [spar_444351_b4](../../navigation/functional_block/indicator/activity/sparkfun/spar_444351_b4/README.md) | [D1 RED](https://oom.lt/electronic_led_0603_red) · [R3 330](https://oom.lt/electronic_resistor_0603_330_ohm) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=444351&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [sparkfun](../../navigation/functional_block/analog/capacitor/sparkfun/README.md) / [spar_444351](../../navigation/functional_block/analog/capacitor/sparkfun/spar_444351/README.md) | [C2 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Sensor supply](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=444351&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_444351](../../navigation/functional_block/connector/header/sparkfun/spar_444351/README.md) | [JP3 LiPo](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+| [B9 · Muscle sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=444351&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_444351_b9](../../navigation/functional_block/connector/header/sparkfun/spar_444351_b9/README.md) | [JP1 Power](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B10 · Muscle sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=444351&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_444351_b10](../../navigation/functional_block/connector/header/sparkfun/spar_444351_b10/README.md) | [JP2 Signal](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B11 · Usb](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=444351&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [sparkfun](../../navigation/functional_block/connector/usb/sparkfun/README.md) / [spar_444351](../../navigation/functional_block/connector/usb/sparkfun/spar_444351/README.md) | JP4 USB_MICROB_PLUGCONN-11752 (unmatched) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B12 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=444351&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [sparkfun](../../navigation/functional_block/power_supply/bypass/sparkfun/README.md) / [spar_444351](../../navigation/functional_block/power_supply/bypass/sparkfun/spar_444351/README.md) | [C1 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 

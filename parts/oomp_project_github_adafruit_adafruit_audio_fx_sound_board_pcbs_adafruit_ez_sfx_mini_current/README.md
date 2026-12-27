@@ -56,6 +56,82 @@ Fabrication outputs have not been generated.
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/Adafruit-Audio-FX-Sound-Board-PCBs)
 
 
+<!-- square:start -->
+## Inside the board
+
+[Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ed33ff) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_mini_current/functional_blocks.html)
+
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [adafruit](../../navigation/board_pattern/audio/adafruit/README.md)
+
+[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit EZ SFX Mini modules">](oomp_normalized/presentation/module_square.svg)
+
+[Audio](#audio-blocks) | [Clock](#clock-blocks) | [Power supply](#power-supply-blocks) | [Configuration](#configuration-blocks) | [Indicator](#indicator-blocks) | [Analog](#analog-blocks) | [Connector](#connector-blocks) | [Memory](#memory-blocks) | [Test](#test-blocks)
+
+### Audio blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B1 · VS1000 player](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ed33ff&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [playback](../../navigation/functional_block/audio/playback/README.md) / [adafruit](../../navigation/functional_block/audio/playback/adafruit/README.md) / [adaf_ed33ff](../../navigation/functional_block/audio/playback/adafruit/adaf_ed33ff/README.md) | U2 VS1000 (unmatched) · [C3 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C6 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C7 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C8 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C10 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
+| [B2 · Stereo coupling](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ed33ff&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [filter](../../navigation/functional_block/audio/filter/README.md) / [adafruit](../../navigation/functional_block/audio/filter/adafruit/README.md) / [adaf_ed33ff](../../navigation/functional_block/audio/filter/adafruit/adaf_ed33ff/README.md) | [R3 470](https://oom.lt/electronic_resistor_0805_470_ohm) · [C11 4.7nF](https://oom.lt/electronic_capacitor_0805_4_7_nano_farad) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [R6 470](https://oom.lt/electronic_resistor_0805_470_ohm) · [C12 4.7nF](https://oom.lt/electronic_capacitor_0805_4_7_nano_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+### Clock blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Player clock](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ed33ff&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [resonator](../../navigation/functional_block/clock/resonator/README.md) / [three_pad](../../navigation/functional_block/clock/resonator/three_pad/README.md) / [adafruit](../../navigation/functional_block/clock/resonator/three_pad/adafruit/README.md) / [adaf_ed33ff](../../navigation/functional_block/clock/resonator/three_pad/adafruit/adaf_ed33ff/README.md) | Y2 12MHz (unmatched) · [R1 1M](https://oom.lt/electronic_resistor_0805_1000000_ohm) |
+
+### Power supply blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Supply inputs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ed33ff&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [diode_or](../../navigation/functional_block/power_supply/diode_or/README.md) / [adafruit](../../navigation/functional_block/power_supply/diode_or/adafruit/README.md) / [adaf_ed33ff](../../navigation/functional_block/power_supply/diode_or/adafruit/adaf_ed33ff/README.md) | [D3 MBR120](https://oom.lt/electronic_diode_schottky_sod_123) (candidate) · [D4 MBR120](https://oom.lt/electronic_diode_schottky_sod_123) (candidate) · [C9 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+### Configuration blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Resistor array](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ed33ff&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [adafruit](../../navigation/functional_block/configuration/resistor_network/adafruit/README.md) / [adaf_ed33ff](../../navigation/functional_block/configuration/resistor_network/adafruit/adaf_ed33ff/README.md) | [R10 100K](https://oom.lt/electronic_resistor_array_4_x_0603_convex_100000_ohm_8_pin) |
+| [B6 · Resistor array](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ed33ff&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [adafruit](../../navigation/functional_block/configuration/resistor_network/adafruit/README.md) / [adaf_ed33ff_b6](../../navigation/functional_block/configuration/resistor_network/adafruit/adaf_ed33ff_b6/README.md) | [R11 100K](https://oom.lt/electronic_resistor_array_4_x_0603_convex_100000_ohm_8_pin) |
+| [B7 · Resistor array](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ed33ff&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [adafruit](../../navigation/functional_block/configuration/resistor_network/adafruit/README.md) / [adaf_ed33ff_b7](../../navigation/functional_block/configuration/resistor_network/adafruit/adaf_ed33ff_b7/README.md) | [R2 100K](https://oom.lt/electronic_resistor_array_4_x_0603_convex_100000_ohm_8_pin) |
+| [B8 · Resistor array](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ed33ff&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [adafruit](../../navigation/functional_block/configuration/resistor_network/adafruit/README.md) / [adaf_ed33ff_b8](../../navigation/functional_block/configuration/resistor_network/adafruit/adaf_ed33ff_b8/README.md) | [R9 100K](https://oom.lt/electronic_resistor_array_4_x_0603_convex_100000_ohm_8_pin) |
+
+### Indicator blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ed33ff&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [adafruit](../../navigation/functional_block/indicator/activity/adafruit/README.md) / [adaf_ed33ff](../../navigation/functional_block/indicator/activity/adafruit/adaf_ed33ff/README.md) | [LED4 Green](https://oom.lt/electronic_led_0805_green) · [R7 470](https://oom.lt/electronic_resistor_0805_470_ohm) |
+| [B10 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ed33ff&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [adafruit](../../navigation/functional_block/indicator/activity/adafruit/README.md) / [adaf_ed33ff_b10](../../navigation/functional_block/indicator/activity/adafruit/adaf_ed33ff_b10/README.md) | [GREEN0 RED](https://oom.lt/electronic_led_0805_red) · [R8 470](https://oom.lt/electronic_resistor_0805_470_ohm) |
+
+### Analog blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B11 · Diode](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ed33ff&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [adafruit](../../navigation/functional_block/analog/diode/adafruit/README.md) / [adaf_e029f8](../../navigation/functional_block/analog/diode/adafruit/adaf_e029f8/README.md) | [D2 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) |
+
+### Connector blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B12 · Playback GPIO](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ed33ff&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_ed33ff](../../navigation/functional_block/connector/header/adafruit/adaf_ed33ff/README.md) | [JP1 HEADER-1X1176MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_11_pin) |
+| [B13 · Playback and audio](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ed33ff&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_ed33ff_b13](../../navigation/functional_block/connector/header/adafruit/adaf_ed33ff_b13/README.md) | [JP2 HEADER-1X1176MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_11_pin) |
+| [B14 · Jst](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ed33ff&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [adafruit](../../navigation/functional_block/connector/jst/adafruit/README.md) / [adaf_ed33ff](../../navigation/functional_block/connector/jst/adafruit/adaf_ed33ff/README.md) | X2 JST_PH_2 (unmatched) |
+| [B15 · Usb](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ed33ff&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [adafruit](../../navigation/functional_block/connector/usb/adafruit/README.md) / [adaf_ed33ff](../../navigation/functional_block/connector/usb/adafruit/adaf_ed33ff/README.md) | X1 Micro B (unmatched) |
+
+### Memory blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B16 · Spi](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ed33ff&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [flash](../../navigation/functional_block/memory/flash/README.md) / [spi](../../navigation/functional_block/memory/flash/spi/README.md) / [adafruit](../../navigation/functional_block/memory/flash/spi/adafruit/README.md) / [adaf_ed33ff](../../navigation/functional_block/memory/flash/spi/adafruit/adaf_ed33ff/README.md) | U1  MX25L1606 (unmatched) |
+
+### Test blocks
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B17 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ed33ff&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [adafruit](../../navigation/functional_block/test/contact/adafruit/README.md) / [adaf_ed33ff](../../navigation/functional_block/test/contact/adafruit/adaf_ed33ff/README.md) | TP1 TPB1,27 (unmatched) |
+| [B18 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ed33ff&block=B18)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [adafruit](../../navigation/functional_block/test/contact/adafruit/README.md) / [adaf_ed33ff_b18](../../navigation/functional_block/test/contact/adafruit/adaf_ed33ff_b18/README.md) | TP2 TPB1,27 (unmatched) |
+| [B19 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ed33ff&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [adafruit](../../navigation/functional_block/test/contact/adafruit/README.md) / [adaf_ed33ff_b19](../../navigation/functional_block/test/contact/adafruit/adaf_ed33ff_b19/README.md) | TP3 TPB1,27 (unmatched) |
+<!-- square:end -->
+
 <!-- catalogue-blocks:start -->
 ## Functional blocks
 
