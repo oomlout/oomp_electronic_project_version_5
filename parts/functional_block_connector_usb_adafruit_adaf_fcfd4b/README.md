@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Usb
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_connector_usb_adafruit_adaf_fcfd4b](README.md)
+
+[![Example from fcfd4b](../oomp_project_github_adafruit_adafruit_reversible_usb_type_a_plug_connector_breakout_pcb_adafruitrsible_usb_type_a_plug_connector_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_reversible_usb_type_a_plug_connector_breakout_pcb_adafruitrsible_usb_type_a_plug_connector_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/connector/usb/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruitrsible USB Type A Plug Connector Breakout · fcfd4b](../oomp_project_github_adafruit_adafruit_reversible_usb_type_a_plug_connector_breakout_pcb_adafruitrsible_usb_type_a_plug_connector_breakout_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_reversible_usb_type_a_plug_connector_breakout_pcb_adafruitrsible_usb_type_a_plug_connector_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

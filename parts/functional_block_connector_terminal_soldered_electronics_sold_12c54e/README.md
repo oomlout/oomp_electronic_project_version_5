@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Terminal
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_connector_terminal_soldered_electronics_sold_12c54e](README.md)
+
+[![Example from 12c54e](../oomp_project_github_soldered_electronics_current_sensor_30_a_acs712_breakout_hardware_design_sensor_current_acs712_30a_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_soldered_electronics_current_sensor_30_a_acs712_breakout_hardware_design_sensor_current_acs712_30a_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/connector/terminal/soldered_electronics/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [ACS712 30A · 12c54e](../oomp_project_github_soldered_electronics_current_sensor_30_a_acs712_breakout_hardware_design_sensor_current_acs712_30a_current/README.md) | [B5](../oomp_project_github_soldered_electronics_current_sensor_30_a_acs712_breakout_hardware_design_sensor_current_acs712_30a_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

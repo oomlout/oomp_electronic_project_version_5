@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Four-digit display
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_display_seven_segment_adafruit_adaf_7ad396](README.md)
+
+[![Example from 7ad396](../oomp_project_github_adafruit_adafruit_led_backpack_feather_wing_pcb_7_seg_featherwing_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_led_backpack_feather_wing_pcb_7_seg_featherwing_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/display/seven_segment/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [7 seg featherwing · 7ad396](../oomp_project_github_adafruit_adafruit_led_backpack_feather_wing_pcb_7_seg_featherwing_current/README.md) | [B4](../oomp_project_github_adafruit_adafruit_led_backpack_feather_wing_pcb_7_seg_featherwing_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

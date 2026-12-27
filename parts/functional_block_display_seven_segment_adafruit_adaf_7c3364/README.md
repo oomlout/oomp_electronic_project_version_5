@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# BL-Q120X-41
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_display_seven_segment_adafruit_adaf_7c3364](README.md)
+
+[![Example from 7c3364](../oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_1_2in_7_segment_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_1_2in_7_segment_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/display/seven_segment/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit 1.2in 7 segment · 7c3364](../oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_1_2in_7_segment_current/README.md) | [B4](../oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_1_2in_7_segment_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

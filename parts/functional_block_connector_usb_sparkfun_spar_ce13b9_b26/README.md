@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Usb
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_connector_usb_sparkfun_spar_ce13b9_b26](README.md)
+
+[![Example from ce13b9](../oomp_project_github_sparkfun_spark_fun_gnss_mosaic_g5_p3_spark_fun_gnss_mosaic_g5_p3_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_gnss_mosaic_g5_p3_spark_fun_gnss_mosaic_g5_p3_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/connector/usb/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [SparkFun Allband GNSS RTK Breakout - mosaic-G5 P3 · ce13b9](../oomp_project_github_sparkfun_spark_fun_gnss_mosaic_g5_p3_spark_fun_gnss_mosaic_g5_p3_current/README.md) | [B26](../oomp_project_github_sparkfun_spark_fun_gnss_mosaic_g5_p3_spark_fun_gnss_mosaic_g5_p3_current/oomp_normalized/presentation/functional_blocks.html#B26) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

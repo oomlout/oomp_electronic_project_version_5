@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Touchscreen
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_connector_touchscreen_sparkfun_spar_68a0ff](README.md)
+
+[![Example from 68a0ff](../oomp_project_github_sparkfun_touch_screen_connector_breakout_nintendo_ds_spark_fun_touch_screen_connector_breakout_ds_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_touch_screen_connector_breakout_nintendo_ds_spark_fun_touch_screen_connector_breakout_ds_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/connector/touchscreen/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Spark Fun Touch Screen Connector Breakout DS · 68a0ff](../oomp_project_github_sparkfun_touch_screen_connector_breakout_nintendo_ds_spark_fun_touch_screen_connector_breakout_ds_current/README.md) | [B2](../oomp_project_github_sparkfun_touch_screen_connector_breakout_nintendo_ds_spark_fun_touch_screen_connector_breakout_ds_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

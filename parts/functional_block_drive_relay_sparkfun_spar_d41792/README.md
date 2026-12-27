@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Relay driver
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_drive_relay_sparkfun_spar_d41792](README.md)
+
+[![Example from d41792](../oomp_project_github_sparkfun_beefcake_relay_control_kit_spark_fun_beefcake_relay_control_kit_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_beefcake_relay_control_kit_spark_fun_beefcake_relay_control_kit_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/drive/relay/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Spark Fun Beefcake Relay Control Kit · d41792](../oomp_project_github_sparkfun_beefcake_relay_control_kit_spark_fun_beefcake_relay_control_kit_current/README.md) | [B1](../oomp_project_github_sparkfun_beefcake_relay_control_kit_spark_fun_beefcake_relay_control_kit_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

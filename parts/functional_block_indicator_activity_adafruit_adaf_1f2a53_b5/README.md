@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Indicator
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_indicator_activity_adafruit_adaf_1f2a53_b5](README.md)
+
+[![Example from 1f2a53](../oomp_project_github_adafruit_adafruit_itsy_bitsy_rp2040_pcb_adafruit_itsy_bitsy_rp2040_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_itsy_bitsy_rp2040_pcb_adafruit_itsy_bitsy_rp2040_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/indicator/activity/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit Itsy Bitsy RP2040 · 1f2a53](../oomp_project_github_adafruit_adafruit_itsy_bitsy_rp2040_pcb_adafruit_itsy_bitsy_rp2040_current/README.md) | [B5](../oomp_project_github_adafruit_adafruit_itsy_bitsy_rp2040_pcb_adafruit_itsy_bitsy_rp2040_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | partial |
+<!-- catalogue-blocks:end -->

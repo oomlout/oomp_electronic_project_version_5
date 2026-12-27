@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Usb
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_connector_usb_adafruit_adaf_a451b6](README.md)
+
+[![Example from a451b6](../oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_with_headphone_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_with_headphone_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/connector/usb/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit EZ SFX with Headphone · a451b6](../oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_with_headphone_current/README.md) | [B17](../oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_with_headphone_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

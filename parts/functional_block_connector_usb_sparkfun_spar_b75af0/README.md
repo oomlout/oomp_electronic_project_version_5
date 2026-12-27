@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Usb
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_connector_usb_sparkfun_spar_b75af0](README.md)
+
+[![Example from b75af0](../oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/connector/usb/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Spark Fun ESP8266 Thinga · b75af0](../oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/README.md) | [B33](../oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/oomp_normalized/presentation/functional_blocks.html#B33) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->
