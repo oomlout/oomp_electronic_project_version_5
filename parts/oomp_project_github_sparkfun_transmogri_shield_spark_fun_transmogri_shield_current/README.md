@@ -53,25 +53,62 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=555b81) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_transmogri_shield_spark_fun_transmogri_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [sparkfun](../../navigation/board_pattern/passive_adapter/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [example_0016](../board_pattern_passive_adapter/example/example_0016/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Transmogri Shield modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Transmogri Shield modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0353/README.md) · [SPI](../interface_digital_spi/example/example_0158/README.md) |
 
-### Connector blocks
+[SPI header](#circuit-1) | [GPIO header](#circuit-2) | [GPIO header](#circuit-3) | [Power and data header](#circuit-4) | [I²C header](#circuit-5) | [Data only header](#circuit-6)
+
+<a name="circuit-1"></a>
+### SPI header · J2 · 6 pads
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · SPI adapter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=555b81&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0166](../functional_block_connector_contact/example/example_0166/README.md) | J2 Female (unmatched) |
-| [B2 · Digital and I2C row](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=555b81&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0167](../functional_block_connector_contact/example/example_0167/README.md) | JP1 Male (unmatched) |
-| [B3 · Digital I/O](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=555b81&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1856](../functional_block_connector_header/example/example_1856/README.md) | JP2 Female (unmatched) |
-| [B4 · SPI and GPIO](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=555b81&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1857](../functional_block_connector_header/example/example_1857/README.md) | JP3 Female (unmatched) |
-| [B5 · Power and control](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=555b81&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1858](../functional_block_connector_header/example/example_1858/README.md) | JP6 Female (unmatched) |
-| [B6 · Host I²C](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=555b81&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1859](../functional_block_connector_header/example/example_1859/README.md) | JP9 Female (unmatched) |
-| [B7 · Host breakout](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=555b81&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1860](../functional_block_connector_header/example/example_1860/README.md) | JP4 Male (unmatched) |
-| [B8 · Power and control](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=555b81&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1861](../functional_block_connector_header/example/example_1861/README.md) | JP7 Male (unmatched) |
-| [B9 · Digital I/O](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=555b81&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1862](../functional_block_connector_header/example/example_1862/README.md) | JP8 Male (unmatched) |
+| [B1 · SPI header · J2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=555b81&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0166](../functional_block_connector_contact/example/example_0166/README.md)<br>J2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [spi](../../navigation/functional_block/connector/spi/README.md) / [header](../../navigation/functional_block/connector/spi/header/README.md) | J2 Female (unmatched) |
+
+<a name="circuit-2"></a>
+### GPIO header · 10 pads · 2.54 mm · 8 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · GPIO header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=555b81&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0167](../functional_block_connector_contact/example/example_0167/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/gpio/header/2_54_mm/README.md) | JP1 Male (unmatched) |
+| [B9 · GPIO header · JP8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=555b81&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1862](../functional_block_connector_header/example/example_1862/README.md)<br>JP8 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/gpio/header/2_54_mm/README.md) | JP8 Male (unmatched) |
+
+<a name="circuit-3"></a>
+### GPIO header · 2 × 16 pads
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · GPIO header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=555b81&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1856](../functional_block_connector_header/example/example_1856/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) | JP2 Female (unmatched) |
+| [B4 · GPIO header · JP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=555b81&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1857](../functional_block_connector_header/example/example_1857/README.md)<br>JP3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) | JP3 Female (unmatched) |
+
+<a name="circuit-4"></a>
+### Power and data header · 6 pads · 2.54 mm · 8 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Power and data header · JP6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=555b81&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1858](../functional_block_connector_header/example/example_1858/README.md)<br>JP6 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | JP6 Female (unmatched) |
+| [B8 · Power and data header · JP7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=555b81&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1861](../functional_block_connector_header/example/example_1861/README.md)<br>JP7 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | JP7 Male (unmatched) |
+
+<a name="circuit-5"></a>
+### I²C header · JP9 · 6 pads · 2.54 mm
+
+This connector exposes the I²C clock and data lines.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · I²C header · JP9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=555b81&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1859](../functional_block_connector_header/example/example_1859/README.md)<br>JP9 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [header](../../navigation/functional_block/connector/i2c/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/i2c/header/2_54_mm/README.md) | JP9 Female (unmatched) |
+
+<a name="circuit-6"></a>
+### Data only header · JP4 · 6 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Data only header · JP4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=555b81&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1860](../functional_block_connector_header/example/example_1860/README.md)<br>JP4 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/data/header/2_54_mm/README.md) | JP4 Male (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

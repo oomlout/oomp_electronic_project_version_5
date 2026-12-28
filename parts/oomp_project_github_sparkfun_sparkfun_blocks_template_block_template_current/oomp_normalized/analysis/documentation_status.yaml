@@ -6,11 +6,15 @@ function:
 - other
 function_source: inferred
 complexity: moderate
-interface: []
-form_factor:
-- Portrait
-block_part_id: []
-functional_blocks: pending
+interface:
+- interface_digital_i2c
+- interface_digital_uart
+- interface_digital_usb
+form_factor: []
+block_part_id:
+- functional_block_connector_header_edison
+- functional_block_connector_host_edison
+functional_blocks: available
 width: 30.48
 height: 44.45
 components: 2
@@ -68,14 +72,17 @@ status:
     - parts/oomp_project_github_sparkfun_sparkfun_blocks_template_block_template_current/oomp_normalized/mcp_assets/routing.json
     next_action: Resolve blank pin nets against the schematic.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_sparkfun_sparkfun_blocks_template_block_template_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_sparkfun_sparkfun_blocks_template_block_template_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_sparkfun_sparkfun_blocks_template_block_template_current/oomp_normalized/presentation/previews/survey.webp
     - parts/oomp_project_github_sparkfun_sparkfun_blocks_template_block_template_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_sparkfun_sparkfun_blocks_template_block_template_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -84,3 +91,9 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Portrait
+connector_standard: []
+component_role: []
+board_pattern:
+- board_pattern_adapter

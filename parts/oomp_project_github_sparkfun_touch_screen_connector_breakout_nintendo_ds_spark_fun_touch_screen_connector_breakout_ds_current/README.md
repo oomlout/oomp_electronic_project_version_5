@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **1 of 2 eligible references (50.0%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 4 other references. The PCB contains 5 footprints. The last render placed 1 component models.
+OOMP matched **1 of 2 eligible references (50.0%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 4 other references. The PCB contains 5 footprints. The last render placed 1 component model. Check model coverage for U$1.
 
 ### Matched parts
 
@@ -61,18 +61,25 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68a0ff) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_touch_screen_connector_breakout_nintendo_ds_spark_fun_touch_screen_connector_breakout_ds_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [sparkfun](../../navigation/board_pattern/passive_adapter/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [example_0021](../board_pattern_passive_adapter/example/example_0021/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Touch Screen Connector Breakout DS modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Touch Screen Connector Breakout DS modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks)
+[Data only header](#circuit-1) | [Touchscreen](#circuit-2)
 
-### Connector blocks
+<a name="circuit-1"></a>
+### Data only header · JP1 · 4 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68a0ff&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2014](../functional_block_connector_header/example/example_2014/README.md) | [JP1 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
-| [B2 · Touchscreen](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68a0ff&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [touchscreen](../../navigation/functional_block/connector/touchscreen/README.md) / [example_0001](../functional_block_connector_touchscreen/example/example_0001/README.md) | U$1 DS_TOUCH_CONNECTOR (unmatched) |
+| [B1 · Data only header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68a0ff&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2014](../functional_block_connector_header/example/example_2014/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/data/header/2_54_mm/README.md) | [JP1 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+
+<a name="circuit-2"></a>
+### Touchscreen · U$1 · DS_TOUCH_CONNECTOR
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Touchscreen · U$1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68a0ff&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [touchscreen](../../navigation/functional_block/connector/touchscreen/README.md) / [example_0001](../functional_block_connector_touchscreen/example/example_0001/README.md) | U$1 DS_TOUCH_CONNECTOR (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

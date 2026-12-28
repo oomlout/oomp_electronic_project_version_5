@@ -47,31 +47,40 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6e46b0) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_tilt_a_whirl_breakout_tilt_a_whirl_rpi_1031_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [sparkfun](../../navigation/board_pattern/sensor_breakout/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [example_0033](../board_pattern_sensor_breakout/example/example_0033/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Tilt A Whirl RPI 1031 modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Tilt A Whirl RPI 1031 modules">](oomp_normalized/presentation/module_square.svg)
 
-[Sensor](#sensor-blocks) | [Analog](#analog-blocks) | [Connector](#connector-blocks)
+[Motion sensor](#circuit-1) | [Rail bias](#circuit-2) | [Series resistor](#circuit-3) | [Power and data header](#circuit-4)
 
-### Sensor blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · RPI-1031](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6e46b0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [rpi1031](../../navigation/functional_block/sensor/motion/rpi1031/README.md) / [example_0001](../functional_block_sensor_motion_rpi1031/example/example_0001/README.md) | U1 RPI-1031 (unmatched) |
-
-### Analog blocks
+<a name="circuit-1"></a>
+### Motion sensor · U1 · RPI-1031
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6e46b0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1404](../functional_block_analog_rail_bias/example/example_1404/README.md) | [R1 22k](https://oom.lt/electronic_resistor_0603_22000_ohm) |
-| [B3 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6e46b0&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1405](../functional_block_analog_rail_bias/example/example_1405/README.md) | [R2 22k](https://oom.lt/electronic_resistor_0603_22000_ohm) |
-| [B4 · Series resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6e46b0&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [series_resistor](../../navigation/functional_block/analog/series_resistor/README.md) / [example_0041](../functional_block_analog_series_resistor/example/example_0041/README.md) | [R3 240](https://oom.lt/electronic_resistor_0603_240_ohm) |
+| [B1 · Motion sensor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6e46b0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [rpi1031](../../navigation/functional_block/sensor/motion/rpi1031/README.md) / [example_0001](../functional_block_sensor_motion_rpi1031/example/example_0001/README.md) | U1 RPI-1031 (unmatched) |
 
-### Connector blocks
+<a name="circuit-2"></a>
+### Rail bias · 2 × 22k
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6e46b0&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2046](../functional_block_connector_header/example/example_2046/README.md) | [JP1 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B2 · Rail bias · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6e46b0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1404](../functional_block_analog_rail_bias/example/example_1404/README.md) | [R1 22k](https://oom.lt/electronic_resistor_0603_22000_ohm) |
+| [B3 · Rail bias · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6e46b0&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1405](../functional_block_analog_rail_bias/example/example_1405/README.md) | [R2 22k](https://oom.lt/electronic_resistor_0603_22000_ohm) |
+
+<a name="circuit-3"></a>
+### Series resistor · R3 · 240
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Series resistor · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6e46b0&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [series_resistor](../../navigation/functional_block/analog/series_resistor/README.md) / [example_0041](../functional_block_analog_series_resistor/example/example_0041/README.md) | [R3 240](https://oom.lt/electronic_resistor_0603_240_ohm) |
+
+<a name="circuit-4"></a>
+### Power and data header · JP1 · 4 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Power and data header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6e46b0&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2046](../functional_block_connector_header/example/example_2046/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP1 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

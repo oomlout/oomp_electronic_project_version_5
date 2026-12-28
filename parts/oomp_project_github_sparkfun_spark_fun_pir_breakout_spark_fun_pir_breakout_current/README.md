@@ -49,35 +49,43 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fc11b7) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_pir_breakout_spark_fun_pir_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [sparkfun](../../navigation/board_pattern/sensor_breakout/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [example_0071](../board_pattern_sensor_breakout/example/example_0071/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun PIR Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun PIR Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Sensor](#sensor-blocks) | [Analog](#analog-blocks) | [Connector](#connector-blocks) | [Protection](#protection-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0908/README.md) |
 
-### Sensor blocks
+[Motion sensor](#circuit-1) | [Rail bias](#circuit-2) | [Power and data header](#circuit-3) | [Transient suppression](#circuit-4)
+
+<a name="circuit-1"></a>
+### Motion sensor · U1 · EKMC4607112k
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · EKMC4607112k](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fc11b7&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [pir](../../navigation/functional_block/sensor/motion/pir/README.md) / [example_0003](../functional_block_sensor_motion_pir/example/example_0003/README.md) | U1 EKMC4607112k (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B1 · Motion sensor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fc11b7&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [pir](../../navigation/functional_block/sensor/motion/pir/README.md) / [example_0003](../functional_block_sensor_motion_pir/example/example_0003/README.md)<br>↳ Local bypass · C1 0.1uF · 3.3V to GND | U1 EKMC4607112k (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
-### Analog blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fc11b7&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_2174](../functional_block_analog_rail_bias/example/example_2174/README.md) | [R5 47k](https://oom.lt/electronic_resistor_0603_47000_ohm) |
-
-### Connector blocks
+<a name="circuit-2"></a>
+### Rail bias · R5 · 47k
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fc11b7&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_3026](../functional_block_connector_header/example/example_3026/README.md) | [J1 CONN_031X03_NO_SILK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B2 · Rail bias · R5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fc11b7&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_2174](../functional_block_analog_rail_bias/example/example_2174/README.md) | [R5 47k](https://oom.lt/electronic_resistor_0603_47000_ohm) |
 
-### Protection blocks
+<a name="circuit-3"></a>
+### Power and data header · J1 · 3 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Transient suppression](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fc11b7&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [transient_suppression](../../navigation/functional_block/protection/transient_suppression/README.md) / [example_0117](../functional_block_protection_transient_suppression/example/example_0117/README.md) | D1 24V (unmatched) |
+| [B3 · Power and data header · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fc11b7&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_3026](../functional_block_connector_header/example/example_3026/README.md)<br>J1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [J1 CONN_031X03_NO_SILK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+
+<a name="circuit-4"></a>
+### Transient suppression · D1 · 24V
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Transient suppression · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fc11b7&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [transient_suppression](../../navigation/functional_block/protection/transient_suppression/README.md) / [example_0117](../functional_block_protection_transient_suppression/example/example_0117/README.md) | D1 24V (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

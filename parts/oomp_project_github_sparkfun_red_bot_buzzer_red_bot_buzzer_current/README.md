@@ -46,23 +46,25 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0c8ef1) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_red_bot_buzzer_red_bot_buzzer_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [sparkfun](../../navigation/board_pattern/audio/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0001](../board_pattern_audio/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Red Bot Buzzer modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Red Bot Buzzer modules">](oomp_normalized/presentation/module_square.svg)
 
-[Audio](#audio-blocks) | [Connector](#connector-blocks)
+[Buzzer](#circuit-1) | [Contact](#circuit-2)
 
-### Audio blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Buzzer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0c8ef1&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [buzzer](../../navigation/functional_block/audio/buzzer/README.md) / [example_0006](../functional_block_audio_buzzer/example/example_0006/README.md) | B1 Buzzer (unmatched) |
-
-### Connector blocks
+<a name="circuit-1"></a>
+### Buzzer · B1 · Buzzer
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0c8ef1&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0120](../functional_block_connector_contact/example/example_0120/README.md) | JP1 1x3 RA Female .1" (unmatched) |
+| [B1 · Buzzer · B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0c8ef1&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [buzzer](../../navigation/functional_block/audio/buzzer/README.md) / [example_0006](../functional_block_audio_buzzer/example/example_0006/README.md) | B1 Buzzer (unmatched) |
+
+<a name="circuit-2"></a>
+### Contact · JP1 · 1x3 RA Female .1"
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Contact · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0c8ef1&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0120](../functional_block_connector_contact/example/example_0120/README.md) | JP1 1x3 RA Female .1" (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

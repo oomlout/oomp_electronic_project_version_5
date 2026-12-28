@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **3 of 11 eligible references (27.3%)**. Those matches cover 2 distinct catalogue entries. The matcher excluded 15 other references. The PCB contains 16 footprints. The last render placed 3 component models.
+OOMP matched **3 of 11 eligible references (27.3%)**. Those matches cover 2 distinct catalogue entries. The matcher excluded 15 other references. The PCB contains 16 footprints. The last render placed 3 component models. Check model coverage for R1, JP4, C1, R2, Q1, IC1, Y1, U$1.
 
 ### Matched parts
 
@@ -69,62 +69,88 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_serial_enabled_lcd_backpack_serial_lcd_backpack_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [sparkfun](../../navigation/board_pattern/display_breakout/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [example_0001](../board_pattern_display_breakout/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Serial LCD Backpack modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Serial LCD Backpack modules">](oomp_normalized/presentation/module_square.svg)
 
-[Drive](#drive-blocks) | [Controller](#controller-blocks) | [Analog](#analog-blocks) | [Clock](#clock-blocks) | [Connector](#connector-blocks) | [Power supply](#power-supply-blocks) | [Programming](#programming-blocks) | [Test](#test-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0085/README.md) |
 
-### Drive blocks
+Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement suggests the pairing.
+
+[Backlight](#circuit-1) | [Microcontroller](#circuit-2) | [Trimmer](#circuit-3) | [Resonator](#circuit-4) | [Power and data header](#circuit-5) | [Power and data header](#circuit-6) | [Data only header](#circuit-7) | [Terminal](#circuit-8) | [Debug port](#circuit-9) | [Test contacts](#circuit-10)
+
+<a name="circuit-1"></a>
+### Backlight · Q1 · TRANSISTOR_PNPSMD
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · LCD lighting](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [backlight](../../navigation/functional_block/drive/backlight/README.md) / [example_0040](../functional_block_drive_backlight/example/example_0040/README.md) | Q1 TRANSISTOR_PNPSMD (unmatched) · R1 RESISTOR0402-RES (unmatched) |
+| [B1 · Backlight · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [backlight](../../navigation/functional_block/drive/backlight/README.md) / [example_0040](../functional_block_drive_backlight/example/example_0040/README.md) | Q1 TRANSISTOR_PNPSMD (unmatched) · R1 RESISTOR0402-RES (unmatched) |
 
-### Controller blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · PIC16F88-SSOP](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [pic16f88](../../navigation/functional_block/controller/microcontroller/pic16f88/README.md) / [example_0001](../functional_block_controller_microcontroller_pic16f88/example/example_0001/README.md) | IC1 PIC16F88-SSOP (unmatched) |
-
-### Analog blocks
+<a name="circuit-2"></a>
+### Microcontroller · IC1 · PIC16F88-SSOP
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Trimmer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [trimmer](../../navigation/functional_block/analog/trimmer/README.md) / [example_0005](../functional_block_analog_trimmer/example/example_0005/README.md) | R2 TRIMPOTSMD (unmatched) |
+| [B2 · Microcontroller · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [pic16f88](../../navigation/functional_block/controller/microcontroller/pic16f88/README.md) / [example_0001](../functional_block_controller_microcontroller_pic16f88/example/example_0001/README.md)<br>↳ Local bypass · C1 CAP0402-CAP · VCC to GND (inferred, 3.14 mm) | IC1 PIC16F88-SSOP (unmatched) |
+| [B9 · Local bypass for IC1 (inferred) · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0969](../functional_block_power_supply_bypass/example/example_0969/README.md) | C1 CAP0402-CAP (unmatched) |
 
-### Clock blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B4 · Three pad](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [resonator](../../navigation/functional_block/clock/resonator/README.md) / [three_pad](../../navigation/functional_block/clock/resonator/three_pad/README.md) / [example_0003](../functional_block_clock_resonator_three_pad/example/example_0003/README.md) | Y1 RESONATORSMD (unmatched) |
-
-### Connector blocks
+<a name="circuit-3"></a>
+### Trimmer · R2 · TRIMPOTSMD
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Serial LCD receive](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1480](../functional_block_connector_header/example/example_1480/README.md) | [JP3 M03PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
-| [B6 · LCD control and contrast](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1481](../functional_block_connector_header/example/example_1481/README.md) | [JP1 M06LOCK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
-| [B7 · LCD data and lighting](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1482](../functional_block_connector_header/example/example_1482/README.md) | [JP2 M06LOCK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
-| [B8 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0162](../functional_block_connector_terminal/example/example_0162/README.md) | JP4 M03SCREW_LOCK (unmatched) |
+| [B3 · Trimmer · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [trimmer](../../navigation/functional_block/analog/trimmer/README.md) / [example_0005](../functional_block_analog_trimmer/example/example_0005/README.md) | R2 TRIMPOTSMD (unmatched) |
 
-### Power supply blocks
+<a name="circuit-4"></a>
+### Resonator · Y1 · RESONATORSMD
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B9 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0969](../functional_block_power_supply_bypass/example/example_0969/README.md) | C1 CAP0402-CAP (unmatched) |
+| [B4 · Resonator · Y1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [resonator](../../navigation/functional_block/clock/resonator/README.md) / [three_pad](../../navigation/functional_block/clock/resonator/three_pad/README.md) / [example_0003](../functional_block_clock_resonator_three_pad/example/example_0003/README.md) | Y1 RESONATORSMD (unmatched) |
 
-### Programming blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B10 · Debug port](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [debug_port](../../navigation/functional_block/programming/debug_port/README.md) / [example_0020](../functional_block_programming_debug_port/example/example_0020/README.md) | U$1 PIC-ICSP-MINI (unmatched) |
-
-### Test blocks
+<a name="circuit-5"></a>
+### Power and data header · JP3 · 3 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B11 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0561](../functional_block_test_contact/example/example_0561/README.md) | TP1 TEST-POINT3X5 (unmatched) |
+| [B5 · Power and data header · JP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1480](../functional_block_connector_header/example/example_1480/README.md)<br>JP3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP3 M03PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+
+<a name="circuit-6"></a>
+### Power and data header · JP1 · 6 pads
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Power and data header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1481](../functional_block_connector_header/example/example_1481/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) | [JP1 M06LOCK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+
+<a name="circuit-7"></a>
+### Data only header · JP2 · 6 pads
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Data only header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1482](../functional_block_connector_header/example/example_1482/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) | [JP2 M06LOCK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+
+<a name="circuit-8"></a>
+### Terminal · JP4 · M03SCREW_LOCK
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Terminal · JP4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0162](../functional_block_connector_terminal/example/example_0162/README.md) | JP4 M03SCREW_LOCK (unmatched) |
+
+<a name="circuit-9"></a>
+### Debug port · U$1 · PIC-ICSP-MINI
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · Debug port · U$1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [debug_port](../../navigation/functional_block/programming/debug_port/README.md) / [example_0020](../functional_block_programming_debug_port/example/example_0020/README.md) | U$1 PIC-ICSP-MINI (unmatched) |
+
+<a name="circuit-10"></a>
+### Test contacts · TP1 · TEST-POINT3X5
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B11 · Test contacts · TP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16803c&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0561](../functional_block_test_contact/example/example_0561/README.md) | TP1 TEST-POINT3X5 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

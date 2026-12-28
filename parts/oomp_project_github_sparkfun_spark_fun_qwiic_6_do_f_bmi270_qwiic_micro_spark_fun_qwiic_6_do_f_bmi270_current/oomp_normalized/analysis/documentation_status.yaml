@@ -7,16 +7,23 @@ function:
 function_source: inferred
 complexity: moderate
 interface:
-- I2C
-form_factor:
-- Qwiic
-- Portrait
-block_part_id: []
-functional_blocks: pending
+- interface_digital_i2c
+form_factor: []
+block_part_id:
+- functional_block_communication_i2c_pullups
+- functional_block_configuration_address
+- functional_block_configuration_address_bias
+- functional_block_configuration_chip_select
+- functional_block_connector_header
+- functional_block_connector_i2c_qwiic
+- functional_block_indicator_status_power
+- functional_block_sensor_motion_bmi270
+- functional_block_test_contact
+functional_blocks: available
 width: 7.62
 height: 19.05
 components: 13
-pins: 8
+pins: 6
 layers: 2
 tracks: 101
 vias: 22
@@ -53,7 +60,7 @@ status:
     - parts/oomp_project_github_sparkfun_spark_fun_qwiic_6_do_f_bmi270_qwiic_micro_spark_fun_qwiic_6_do_f_bmi270_current/oomp_normalized/mcp_assets/layers.json
     next_action: Check printed dimensions and hole centres against the physical board.
   electrical:
-    state: partial
+    state: inferred
     evidence:
     - parts/oomp_project_github_sparkfun_spark_fun_qwiic_6_do_f_bmi270_qwiic_micro_spark_fun_qwiic_6_do_f_bmi270_current/oomp_normalized/presentation/bom.csv
     - parts/oomp_project_github_sparkfun_spark_fun_qwiic_6_do_f_bmi270_qwiic_micro_spark_fun_qwiic_6_do_f_bmi270_current/oomp_normalized/presentation/pinout.csv
@@ -61,16 +68,19 @@ status:
     - parts/oomp_project_github_sparkfun_spark_fun_qwiic_6_do_f_bmi270_qwiic_micro_spark_fun_qwiic_6_do_f_bmi270_current/oomp_normalized/mcp_assets/schematic/netlist.json
     - parts/oomp_project_github_sparkfun_spark_fun_qwiic_6_do_f_bmi270_qwiic_micro_spark_fun_qwiic_6_do_f_bmi270_current/oomp_normalized/mcp_assets/layers.json
     - parts/oomp_project_github_sparkfun_spark_fun_qwiic_6_do_f_bmi270_qwiic_micro_spark_fun_qwiic_6_do_f_bmi270_current/oomp_normalized/mcp_assets/routing.json
-    next_action: Resolve blank pin nets against the schematic.
+    next_action: Cross-check connector numbering, signal roles and supplies against schematic pins.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_sparkfun_spark_fun_qwiic_6_do_f_bmi270_qwiic_micro_spark_fun_qwiic_6_do_f_bmi270_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_sparkfun_spark_fun_qwiic_6_do_f_bmi270_qwiic_micro_spark_fun_qwiic_6_do_f_bmi270_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_sparkfun_spark_fun_qwiic_6_do_f_bmi270_qwiic_micro_spark_fun_qwiic_6_do_f_bmi270_current/oomp_normalized/presentation/previews/board.webp
     - parts/oomp_project_github_sparkfun_spark_fun_qwiic_6_do_f_bmi270_qwiic_micro_spark_fun_qwiic_6_do_f_bmi270_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_sparkfun_spark_fun_qwiic_6_do_f_bmi270_qwiic_micro_spark_fun_qwiic_6_do_f_bmi270_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -79,3 +89,14 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Portrait
+connector_standard:
+- connector_standard_i2c_qwiic
+component_role:
+- component_role_communication_i2c_bus_pull_up_resistor
+- component_role_indicator_current_limiting_resistor
+- component_role_indicator_led
+- component_role_power_supply_local_bypass_capacitor
+board_pattern:
+- board_pattern_sensor_breakout_i2c

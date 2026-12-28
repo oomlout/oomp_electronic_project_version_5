@@ -46,25 +46,33 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a5d427) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_red_bot_whisker_bumper_red_bot_whisker_bumper_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mixed](../../navigation/board_pattern/mixed/README.md) / [sparkfun](../../navigation/board_pattern/mixed/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mixed](../../navigation/board_pattern/mixed/README.md) / [example_0002](../board_pattern_mixed/example/example_0002/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Red Bot Whisker Bumper modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Red Bot Whisker Bumper modules">](oomp_normalized/presentation/module_square.svg)
 
-[Analog](#analog-blocks) | [Connector](#connector-blocks)
+[Rail bias](#circuit-1) | [Contact](#circuit-2) | [Electrical standoff](#circuit-3)
 
-### Analog blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a5d427&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1666](../functional_block_analog_rail_bias/example/example_1666/README.md) | [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
-
-### Connector blocks
+<a name="circuit-1"></a>
+### Rail bias · R1 · 10K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a5d427&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0363](../functional_block_connector_contact/example/example_0363/README.md) | JP1 M03SMD_RA_MALE (unmatched) |
-| [B3 · Electrical standoff](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a5d427&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [electrical_standoff](../../navigation/functional_block/connector/electrical_standoff/README.md) / [example_0021](../functional_block_connector_electrical_standoff/example/example_0021/README.md) | S1 STANDOFF_ELECTRICAL (unmatched) |
-| [B4 · Electrical standoff](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a5d427&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [electrical_standoff](../../navigation/functional_block/connector/electrical_standoff/README.md) / [example_0022](../functional_block_connector_electrical_standoff/example/example_0022/README.md) | S2 STANDOFF_ELECTRICAL (unmatched) |
+| [B1 · Rail bias · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a5d427&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1666](../functional_block_analog_rail_bias/example/example_1666/README.md) | [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+<a name="circuit-2"></a>
+### Contact · JP1 · M03SMD_RA_MALE
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Contact · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a5d427&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0363](../functional_block_connector_contact/example/example_0363/README.md) | JP1 M03SMD_RA_MALE (unmatched) |
+
+<a name="circuit-3"></a>
+### Electrical standoff · 2 × STANDOFF_ELECTRICAL
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Electrical standoff · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a5d427&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [electrical_standoff](../../navigation/functional_block/connector/electrical_standoff/README.md) / [example_0021](../functional_block_connector_electrical_standoff/example/example_0021/README.md) | [S1 STANDOFF_ELECTRICAL](https://oom.lt/mechanical_mounting_hole_3_2_mm_round_plated) |
+| [B4 · Electrical standoff · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a5d427&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [electrical_standoff](../../navigation/functional_block/connector/electrical_standoff/README.md) / [example_0022](../functional_block_connector_electrical_standoff/example/example_0022/README.md) | [S2 STANDOFF_ELECTRICAL](https://oom.lt/mechanical_mounting_hole_3_2_mm_round_plated) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

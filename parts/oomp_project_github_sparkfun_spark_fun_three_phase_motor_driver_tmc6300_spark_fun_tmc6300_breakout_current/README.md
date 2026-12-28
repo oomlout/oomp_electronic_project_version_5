@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **17 of 19 eligible references (89.5%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 56 other references. The PCB contains 56 footprints. The last render placed 17 component models.
+OOMP matched **17 of 19 eligible references (89.5%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 56 other references. The PCB contains 56 footprints. The last render placed 17 component models. Check model coverage for R15, U1.
 
 ### Matched parts
 
@@ -71,44 +71,72 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_three_phase_motor_driver_tmc6300_spark_fun_tmc6300_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [motor](../../navigation/board_pattern/driver/motor/README.md) / [sparkfun](../../navigation/board_pattern/driver/motor/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [motor](../../navigation/board_pattern/driver/motor/README.md) / [example_0004](../board_pattern_driver_motor/example/example_0004/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun TMC6300 Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun TMC6300 Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Indicator](#indicator-blocks) | [Drive](#drive-blocks) | [Analog](#analog-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0521/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0582/README.md) |
 
-### Indicator blocks
+[Activity](#circuit-1) | [Indicator](#circuit-2) | [Motor](#circuit-3) | [Current sense](#circuit-4) | [Rail bias](#circuit-5) | [Power and data header](#circuit-6) | [Phases and feedback header](#circuit-7)
+
+<a name="circuit-1"></a>
+### Activity · BLUE · GREEN
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0759](../functional_block_indicator_activity/example/example_0759/README.md) | [D3 BLUE](https://oom.lt/electronic_led_0603_blue) · [R1 2.2k](https://oom.lt/electronic_resistor_0603_2200_ohm) · S0 JUMPER-SMT_2_NC_TRACE_SILK (unmatched) |
-| [B2 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0760](../functional_block_indicator_activity/example/example_0760/README.md) | [D4 GREEN](https://oom.lt/electronic_led_0603_green) · [R14 330](https://oom.lt/electronic_resistor_0603_330_ohm) · D0 JUMPER-SMT_2_NC_TRACE_SILK (unmatched) |
-| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0296](../functional_block_indicator_status_power/example/example_0296/README.md) | [D1 RED](https://oom.lt/electronic_led_0603_red) · [R3 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) · V0 JUMPER-SMT_2_NC_TRACE_SILK (unmatched) |
+| [B1 · Activity · D3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0759](../functional_block_indicator_activity/example/example_0759/README.md) | [D3 BLUE](https://oom.lt/electronic_led_0603_blue) · [R1 2.2k](https://oom.lt/electronic_resistor_0603_2200_ohm) · S0 JUMPER-SMT_2_NC_TRACE_SILK (unmatched) |
+| [B2 · Activity · D4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0760](../functional_block_indicator_activity/example/example_0760/README.md) | [D4 GREEN](https://oom.lt/electronic_led_0603_green) · [R14 330](https://oom.lt/electronic_resistor_0603_330_ohm) · D0 JUMPER-SMT_2_NC_TRACE_SILK (unmatched) |
 
-### Drive blocks
+<a name="circuit-2"></a>
+### Indicator · D1 · RED
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B4 · TMC6300](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [tmc6300](../../navigation/functional_block/drive/motor/tmc6300/README.md) / [example_0002](../functional_block_drive_motor_tmc6300/example/example_0002/README.md) | U1 TMC6300 (unmatched) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
-
-### Analog blocks
+The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Current sense](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [current_sense](../../navigation/functional_block/analog/current_sense/README.md) / [example_0016](../functional_block_analog_current_sense/example/example_0016/README.md) | [R15 0.12](https://oom.lt/electronic_resistor_1206_0_12_ohm) (candidate) |
-| [B6 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1648](../functional_block_analog_rail_bias/example/example_1648/README.md) | [R10 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) |
-| [B7 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1651](../functional_block_analog_rail_bias/example/example_1651/README.md) | [R5 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) |
-| [B8 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1652](../functional_block_analog_rail_bias/example/example_1652/README.md) | [R6 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) |
-| [B9 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1653](../functional_block_analog_rail_bias/example/example_1653/README.md) | [R7 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) |
-| [B10 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1649](../functional_block_analog_rail_bias/example/example_1649/README.md) | [R8 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) |
-| [B11 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1650](../functional_block_analog_rail_bias/example/example_1650/README.md) | [R9 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+| [B3 · Indicator · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0296](../functional_block_indicator_status_power/example/example_0296/README.md) | [D1 RED](https://oom.lt/electronic_led_0603_red) · [R3 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) · V0 JUMPER-SMT_2_NC_TRACE_SILK (unmatched) |
 
-### Connector blocks
+<a name="circuit-3"></a>
+### Motor · U1 · TMC6300
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B12 · Three-phase controls](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2452](../functional_block_connector_header/example/example_2452/README.md) | [J1 CONN_08LOCK_NO_SILK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
-| [B13 · Phases and feedback](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2453](../functional_block_connector_header/example/example_2453/README.md) | [J2 CONN_08LOCK_NO_SILK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+| [B4 · Motor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [tmc6300](../../navigation/functional_block/drive/motor/tmc6300/README.md) / [example_0002](../functional_block_drive_motor_tmc6300/example/example_0002/README.md) | U1 TMC6300 (unmatched) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+<a name="circuit-4"></a>
+### Current sense · R15 · 0.12
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Current sense · R15](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [current_sense](../../navigation/functional_block/analog/current_sense/README.md) / [example_0016](../functional_block_analog_current_sense/example/example_0016/README.md) | R15 0.12 (unmatched) |
+
+<a name="circuit-5"></a>
+### Rail bias · 6 × 100k
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Rail bias · R10](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1648](../functional_block_analog_rail_bias/example/example_1648/README.md) | [R10 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+| [B7 · Rail bias · R5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1651](../functional_block_analog_rail_bias/example/example_1651/README.md) | [R5 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+| [B8 · Rail bias · R6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1652](../functional_block_analog_rail_bias/example/example_1652/README.md) | [R6 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+| [B9 · Rail bias · R7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1653](../functional_block_analog_rail_bias/example/example_1653/README.md) | [R7 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+| [B10 · Rail bias · R8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1649](../functional_block_analog_rail_bias/example/example_1649/README.md) | [R8 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+| [B11 · Rail bias · R9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1650](../functional_block_analog_rail_bias/example/example_1650/README.md) | [R9 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+
+<a name="circuit-6"></a>
+### Power and data header · J1 · 8 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B12 · Power and data header · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2452](../functional_block_connector_header/example/example_2452/README.md)<br>J1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [J1 CONN_08LOCK_NO_SILK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+
+<a name="circuit-7"></a>
+### Phases and feedback header · J2 · 8 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B13 · Phases and feedback header · J2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2453](../functional_block_connector_header/example/example_2453/README.md)<br>J2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/unclassified/header/2_54_mm/README.md) | [J2 CONN_08LOCK_NO_SILK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

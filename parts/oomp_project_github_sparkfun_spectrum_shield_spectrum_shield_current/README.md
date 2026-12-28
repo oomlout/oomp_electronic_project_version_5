@@ -58,53 +58,81 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spectrum_shield_spectrum_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio_shield](../../navigation/board_pattern/audio_shield/README.md) / [analyzer](../../navigation/board_pattern/audio_shield/analyzer/README.md) / [sparkfun](../../navigation/board_pattern/audio_shield/analyzer/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio_shield](../../navigation/board_pattern/audio_shield/README.md) / [analyzer](../../navigation/board_pattern/audio_shield/analyzer/README.md) / [example_0001](../board_pattern_audio_shield_analyzer/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spectrum Shield modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spectrum Shield modules">](oomp_normalized/presentation/module_square.svg)
 
-[Audio](#audio-blocks) | [Indicator](#indicator-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks) | [Input](#input-blocks) | [Power supply](#power-supply-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Form factor](../form_factor/README.md) | [Arduino Uno](../form_factor_arduino_uno/example/example_0024/README.md) |
+| [Connector standard](../connector_standard/README.md) | [Arduino Uno headers](../connector_standard_expansion_arduino_uno/example/example_0024/README.md) |
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0675/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0753/README.md) |
 
-### Audio blocks
+[Spectrum analyzer](#circuit-1) | [Indicator](#circuit-2) | [Strap](#circuit-3) | [Arduino shield](#circuit-4) | [Contact](#circuit-5) | [GPIO header](#circuit-6) | [Switch](#circuit-7) | [VCC rail bypass](#circuit-8)
+
+<a name="circuit-1"></a>
+### Spectrum analyzer · 2 × MSGEQ7SOIC
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Spectrum channel](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [spectrum_analyzer](../../navigation/functional_block/audio/spectrum_analyzer/README.md) / [msgeq7](../../navigation/functional_block/audio/spectrum_analyzer/msgeq7/README.md) / [example_0001](../functional_block_audio_spectrum_analyzer_msgeq7/example/example_0001/README.md) | U2 MSGEQ7SOIC (unmatched) · [C1 1nF](https://oom.lt/electronic_capacitor_0603_1_nano_farad) · [C2 33pF](https://oom.lt/electronic_capacitor_0603_33_pico_farad) · [C6 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R2 200k](https://oom.lt/electronic_resistor_0603_200000_ohm) |
-| [B2 · Spectrum channel](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [spectrum_analyzer](../../navigation/functional_block/audio/spectrum_analyzer/README.md) / [msgeq7](../../navigation/functional_block/audio/spectrum_analyzer/msgeq7/README.md) / [example_0002](../functional_block_audio_spectrum_analyzer_msgeq7/example/example_0002/README.md) | U3 MSGEQ7SOIC (unmatched) · [C3 1nF](https://oom.lt/electronic_capacitor_0603_1_nano_farad) · [C4 33pF](https://oom.lt/electronic_capacitor_0603_33_pico_farad) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R1 200k](https://oom.lt/electronic_resistor_0603_200000_ohm) |
+| [B1 · Spectrum analyzer · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [spectrum_analyzer](../../navigation/functional_block/audio/spectrum_analyzer/README.md) / [msgeq7](../../navigation/functional_block/audio/spectrum_analyzer/msgeq7/README.md) / [example_0001](../functional_block_audio_spectrum_analyzer_msgeq7/example/example_0001/README.md) | U2 MSGEQ7SOIC (unmatched) · [C1 1nF](https://oom.lt/electronic_capacitor_0603_1_nano_farad) · [C2 33pF](https://oom.lt/electronic_capacitor_0603_33_pico_farad) · [C6 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R2 200k](https://oom.lt/electronic_resistor_0603_200000_ohm) |
+| [B2 · Spectrum analyzer · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [spectrum_analyzer](../../navigation/functional_block/audio/spectrum_analyzer/README.md) / [msgeq7](../../navigation/functional_block/audio/spectrum_analyzer/msgeq7/README.md) / [example_0002](../functional_block_audio_spectrum_analyzer_msgeq7/example/example_0002/README.md) | U3 MSGEQ7SOIC (unmatched) · [C3 1nF](https://oom.lt/electronic_capacitor_0603_1_nano_farad) · [C4 33pF](https://oom.lt/electronic_capacitor_0603_33_pico_farad) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R1 200k](https://oom.lt/electronic_resistor_0603_200000_ohm) |
 
-### Indicator blocks
+<a name="circuit-2"></a>
+### Indicator · D1 · RED
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0330](../functional_block_indicator_status_power/example/example_0330/README.md) | [D1 RED](https://oom.lt/electronic_led_0603_red) · [R3 330](https://oom.lt/electronic_resistor_0603_330_ohm) |
-
-### Configuration blocks
+The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0982](../functional_block_configuration_strap/example/example_0982/README.md) | [AUDIO_IN0 JUMPER-3PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B3 · Indicator · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0330](../functional_block_indicator_status_power/example/example_0330/README.md) | [D1 RED](https://oom.lt/electronic_led_0603_red) · [R3 330](https://oom.lt/electronic_resistor_0603_330_ohm) |
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B5 · Arduino](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [arduino](../../navigation/functional_block/connector/arduino/README.md) / [example_0056](../functional_block_connector_arduino/example/example_0056/README.md) | U1 ARDUINO_R3_SHIELD (unmatched) |
-| [B6 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0401](../functional_block_connector_contact/example/example_0401/README.md) | JP1 3.5mm Audio Jack (unmatched) |
-| [B7 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0401](../functional_block_connector_contact/example/example_0401/README.md) | JP6 3.5mm Audio Jack (unmatched) |
-| [B8 · Digital I/O](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2691](../functional_block_connector_header/example/example_2691/README.md) | [JP2 M02PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
-| [B9 · Digital I/O](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2692](../functional_block_connector_header/example/example_2692/README.md) | [JP3 M06SIP](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
-
-### Input blocks
+<a name="circuit-3"></a>
+### Strap · AUDIO_IN0 · JUMPER-3PTH
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B10 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0685](../functional_block_input_switch/example/example_0685/README.md) | S1 TAC_SWITCHSMD (unmatched) |
+| [B4 · Strap · AUDIO_IN0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0982](../functional_block_configuration_strap/example/example_0982/README.md)<br>AUDIO_IN0 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/unclassified/header/2_54_mm/README.md) | [AUDIO_IN0 JUMPER-3PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
 
-### Power supply blocks
+<a name="circuit-4"></a>
+### Arduino shield · U1 · 32 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B11 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0982](../functional_block_power_supply_bypass/example/example_0982/README.md) | [C7 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
-| [B12 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0982](../functional_block_power_supply_bypass/example/example_0982/README.md) | [C8 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B5 · Arduino shield · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [arduino](../../navigation/functional_block/connector/arduino/README.md) / [example_0056](../functional_block_connector_arduino/example/example_0056/README.md)<br>U1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [arduino_shield](../../navigation/functional_block/connector/arduino_shield/README.md) / [header](../../navigation/functional_block/connector/arduino_shield/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/arduino_shield/header/2_54_mm/README.md) / [multi_bank](../../navigation/functional_block/connector/arduino_shield/header/2_54_mm/multi_bank/README.md) | U1 ARDUINO_R3_SHIELD (unmatched) |
+
+<a name="circuit-5"></a>
+### Contact · 2 × 3.5mm Audio Jack
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Contact · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0401](../functional_block_connector_contact/example/example_0401/README.md) | JP1 3.5mm Audio Jack (unmatched) |
+| [B7 · Contact · JP6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0401](../functional_block_connector_contact/example/example_0401/README.md) | JP6 3.5mm Audio Jack (unmatched) |
+
+<a name="circuit-6"></a>
+### GPIO header · 2 pads · 2.54 mm · 6 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · GPIO header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2691](../functional_block_connector_header/example/example_2691/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/gpio/header/2_54_mm/README.md) | [JP2 M02PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+| [B9 · GPIO header · JP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2692](../functional_block_connector_header/example/example_2692/README.md)<br>JP3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/gpio/header/2_54_mm/README.md) | [JP3 M06SIP](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+
+<a name="circuit-7"></a>
+### Switch · S1 · TAC_SWITCHSMD
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0685](../functional_block_input_switch/example/example_0685/README.md) | S1 TAC_SWITCHSMD (unmatched) |
+
+<a name="circuit-8"></a>
+### VCC rail bypass · 2 × 0.1uF
+
+A bypass capacitor sits between a rail and its return.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B11 · VCC rail bypass · C7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0982](../functional_block_power_supply_bypass/example/example_0982/README.md) | [C7 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B12 · VCC rail bypass · C8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce1ace&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0982](../functional_block_power_supply_bypass/example/example_0982/README.md) | [C8 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

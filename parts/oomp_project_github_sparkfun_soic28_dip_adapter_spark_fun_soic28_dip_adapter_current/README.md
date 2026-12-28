@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **2 of 3 eligible references (66.7%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 3 other references. The PCB contains 5 footprints. The last render placed 2 component models.
+OOMP matched **2 of 3 eligible references (66.7%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 3 other references. The PCB contains 5 footprints. The last render placed 2 component models. Check model coverage for U$3.
 
 ### Matched parts
 
@@ -61,19 +61,26 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=77f3f6) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_soic28_dip_adapter_spark_fun_soic28_dip_adapter_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [sparkfun](../../navigation/board_pattern/passive_adapter/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [example_0024](../board_pattern_passive_adapter/example/example_0024/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun SOIC28 DIP Adapter modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun SOIC28 DIP Adapter modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks)
+[Header](#circuit-1) | [Package adapter](#circuit-2)
 
-### Connector blocks
+<a name="circuit-1"></a>
+### Header · 2 × 14 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=77f3f6&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2141](../functional_block_connector_header/example/example_2141/README.md) | [JP1 M14](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_14_pin) |
-| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=77f3f6&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2142](../functional_block_connector_header/example/example_2142/README.md) | [JP2 M14](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_14_pin) |
-| [B3 · Package adapter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=77f3f6&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [package_adapter](../../navigation/functional_block/connector/package_adapter/README.md) / [example_0034](../functional_block_connector_package_adapter/example/example_0034/README.md) | U$3 PIC18F2455SMD (unmatched) |
+| [B1 · Header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=77f3f6&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2141](../functional_block_connector_header/example/example_2141/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/unclassified/header/2_54_mm/README.md) | [JP1 M14](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_14_pin) |
+| [B2 · Header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=77f3f6&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2142](../functional_block_connector_header/example/example_2142/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/unclassified/header/2_54_mm/README.md) | [JP2 M14](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_14_pin) |
+
+<a name="circuit-2"></a>
+### Package adapter · U$3 · PIC18F2455SMD
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Package adapter · U$3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=77f3f6&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [package_adapter](../../navigation/functional_block/connector/package_adapter/README.md) / [example_0034](../functional_block_connector_package_adapter/example/example_0034/README.md) | U$3 PIC18F2455SMD (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

@@ -46,19 +46,32 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=56f114) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_rfid_reader_breakout_rfid_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [rfid](../../navigation/board_pattern/passive_adapter/rfid/README.md) / [sparkfun](../../navigation/board_pattern/passive_adapter/rfid/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [rfid](../../navigation/board_pattern/passive_adapter/rfid/README.md) / [example_0001](../board_pattern_passive_adapter_rfid/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="RFID Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="RFID Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks)
+[Data only header](#circuit-1) | [GPIO header](#circuit-2) | [Rfid](#circuit-3)
 
-### Connector blocks
+<a name="circuit-1"></a>
+### Data only header · JP5 · 5 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=56f114&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1874](../functional_block_connector_header/example/example_1874/README.md) | [JP5 M05PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
-| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=56f114&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1875](../functional_block_connector_header/example/example_1875/README.md) | [JP4 M06SIP](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
-| [B3 · Rfid](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=56f114&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [module](../../navigation/functional_block/connector/module/README.md) / [rfid](../../navigation/functional_block/connector/module/rfid/README.md) / [example_0001](../functional_block_connector_module_rfid/example/example_0001/README.md) | U1 RFID (unmatched) |
+| [B1 · Data only header · JP5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=56f114&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1874](../functional_block_connector_header/example/example_1874/README.md)<br>JP5 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/data/header/2_54_mm/README.md) | [JP5 M05PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+
+<a name="circuit-2"></a>
+### GPIO header · JP4 · 6 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · GPIO header · JP4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=56f114&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1875](../functional_block_connector_header/example/example_1875/README.md)<br>JP4 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/gpio/header/2_54_mm/README.md) | [JP4 M06SIP](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+
+<a name="circuit-3"></a>
+### Rfid · U1 · RFID
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Rfid · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=56f114&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [module](../../navigation/functional_block/connector/module/README.md) / [rfid](../../navigation/functional_block/connector/module/rfid/README.md) / [example_0001](../functional_block_connector_module_rfid/example/example_0001/README.md) | U1 RFID (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

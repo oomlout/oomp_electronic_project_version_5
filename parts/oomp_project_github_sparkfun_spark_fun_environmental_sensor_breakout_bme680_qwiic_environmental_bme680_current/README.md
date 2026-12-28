@@ -49,7 +49,7 @@ Fabrication outputs have not been generated.
 <!-- oomp:blocks:start -->
 ## Functional blocks
 
-[Board pattern](../board_pattern_sensor_breakout_i2c_sparkfun/README.md) · [Interactive comparison](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_environmental_sensor_breakout_bme680_qwiic_environmental_bme680_current/functional_blocks.html) · [Component details](oomp_normalized/presentation/functional_block_details.pdf)
+[Board pattern](../board_pattern_sensor_breakout_i2c/example/example_0208/README.md) · [Interactive comparison](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_environmental_sensor_breakout_bme680_qwiic_environmental_bme680_current/functional_blocks.html) · [Component details](oomp_normalized/presentation/functional_block_details.pdf)
 
 [<img src="oomp_normalized/presentation/functional_blocks.png" width="680" alt="Functional block diagram">](oomp_normalized/presentation/functional_blocks.pdf)
 
@@ -61,33 +61,63 @@ U1 and both Qwiic sockets share 3.3 V. Two 4.7 kOhm resistors connect the bus to
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a1aca7) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_environmental_sensor_breakout_bme680_qwiic_environmental_bme680_current/functional_blocks.html)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="SparkFun BME680 modules">](oomp_normalized/presentation/module_square.svg)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0208](../board_pattern_sensor_breakout_i2c/example/example_0208/README.md)
 
-[Connector](#connector-blocks) | [Sensor](#sensor-blocks) | [Communication](#communication-blocks) | [Indicator](#indicator-blocks)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="SparkFun BME680 modules">](oomp_normalized/presentation/module_square.svg)
 
-### Connector blocks
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0645/README.md) |
+| [Connector standard](../connector_standard/README.md) | [Qwiic](../connector_standard_i2c_qwiic/example/example_0158/README.md) |
+| [Component role](../component_role/README.md) | [Address strap](../component_role_communication_i2c_address_strap/example/example_0092/README.md) · [I²C bus pull-up resistor](../component_role_communication_i2c_bus_pull_up_resistor/example/example_0298/README.md) · [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0523/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0584/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0584/README.md) |
+
+[I²C · JST](#circuit-1) | [Environmental sensor](#circuit-2) | [CS and address](#circuit-3) | [Pullups · I²C](#circuit-4) | [Power light](#circuit-5) | [Power and data header](#circuit-6)
+
+<a name="circuit-1"></a>
+### I²C · JST · J5 · 4 pads · 1 mm
+
+This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Bus access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a1aca7&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [qwiic](../../navigation/functional_block/connector/i2c/qwiic/README.md) / [example_0001](../functional_block_connector_i2c_qwiic/example/example_0001/README.md) | [J5 QWIIC](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) (candidate) · [J7 QWIIC](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) (candidate) · [J1 I2C](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
-| [B6 · SPI header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a1aca7&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [auxiliary](../../navigation/functional_block/connector/header/auxiliary/README.md) / [example_0002](../functional_block_connector_header_auxiliary/example/example_0002/README.md) | [J2 SPI](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B1 · I²C · JST · J5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a1aca7&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [qwiic](../../navigation/functional_block/connector/i2c/qwiic/README.md) / [example_0001](../functional_block_connector_i2c_qwiic/example/example_0001/README.md)<br>J5 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [jst](../../navigation/functional_block/connector/i2c/jst/README.md) / [1_mm](../../navigation/functional_block/connector/i2c/jst/1_mm/README.md)<br>J7 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [jst](../../navigation/functional_block/connector/i2c/jst/README.md) / [1_mm](../../navigation/functional_block/connector/i2c/jst/1_mm/README.md)<br>J1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [header](../../navigation/functional_block/connector/i2c/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/i2c/header/2_54_mm/README.md) | J5 QWIIC (unmatched) · J7 QWIIC (unmatched) · [J1 I2C](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
 
-### Sensor blocks
+<a name="circuit-2"></a>
+### Environmental sensor · U1 · BME680 Air Quality Sensor
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · BME680](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a1aca7&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [bme680](../../navigation/functional_block/sensor/environmental/bme680/README.md) / [example_0004](../functional_block_sensor_environmental_bme680/example/example_0004/README.md) | U1 BME680 Air Quality Sensor (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
-
-### Communication blocks
+The sensor measures environmental conditions and makes the readings available to the host.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · CS and address](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a1aca7&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [handshake](../../navigation/functional_block/communication/handshake/README.md) / [cs_address](../../navigation/functional_block/communication/handshake/cs_address/README.md) / [example_0005](../functional_block_communication_handshake_cs_address/example/example_0005/README.md) | [R5 4.7k](https://oom.lt/electronic_resistor_0603_4700_ohm) · [R1 4.7k](https://oom.lt/electronic_resistor_0603_4700_ohm) · ADDR0 JUMPER-SMT_2_NO_SILK (unmatched) |
-| [B4 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a1aca7&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0094](../functional_block_communication_i2c_pullups/example/example_0094/README.md) | [R3 4.7k](https://oom.lt/electronic_resistor_0603_4700_ohm) · [R4 4.7k](https://oom.lt/electronic_resistor_0603_4700_ohm) · I2CPU0 I2C PU (unmatched) |
+| [B2 · Environmental sensor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a1aca7&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [bme680](../../navigation/functional_block/sensor/environmental/bme680/README.md) / [example_0004](../functional_block_sensor_environmental_bme680/example/example_0004/README.md)<br>↳ Local bypass · C1 0.1uF · 3.3V to GND<br>↳ Local bypass · C2 0.1uF · 3.3V to GND | U1 BME680 Air Quality Sensor (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
-### Indicator blocks
+<a name="circuit-3"></a>
+### CS and address · R5 · 4.7k
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Power light](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a1aca7&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0150](../functional_block_indicator_status_power/example/example_0150/README.md) | [D1 RED](https://oom.lt/electronic_led_0603_red) · [R2 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) · PWRLED0 JUMPER-SMT_2_NC_TRACE_SILK (unmatched) |
+| [B3 · CS and address · R5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a1aca7&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [handshake](../../navigation/functional_block/communication/handshake/README.md) / [cs_address](../../navigation/functional_block/communication/handshake/cs_address/README.md) / [example_0005](../functional_block_communication_handshake_cs_address/example/example_0005/README.md) | [R5 4.7k](https://oom.lt/electronic_resistor_0603_4700_ohm) · [R1 4.7k](https://oom.lt/electronic_resistor_0603_4700_ohm) · ADDR0 JUMPER-SMT_2_NO_SILK (unmatched) |
+
+<a name="circuit-4"></a>
+### Pullups · I²C · R3 · 4.7k
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Pullups · I²C · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a1aca7&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0094](../functional_block_communication_i2c_pullups/example/example_0094/README.md) | [R3 4.7k](https://oom.lt/electronic_resistor_0603_4700_ohm) · [R4 4.7k](https://oom.lt/electronic_resistor_0603_4700_ohm) · I2CPU0 I2C PU (unmatched) |
+
+<a name="circuit-5"></a>
+### Power light · D1 · RED
+
+The indicator makes the state of a supply or signal visible.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Power light · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a1aca7&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0150](../functional_block_indicator_status_power/example/example_0150/README.md) | [D1 RED](https://oom.lt/electronic_led_0603_red) · [R2 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) · PWRLED0 JUMPER-SMT_2_NC_TRACE_SILK (unmatched) |
+
+<a name="circuit-6"></a>
+### Power and data header · J2 · 6 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Power and data header · J2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a1aca7&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [auxiliary](../../navigation/functional_block/connector/header/auxiliary/README.md) / [example_0002](../functional_block_connector_header_auxiliary/example/example_0002/README.md)<br>J2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [J2 SPI](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
 <!-- square:end -->

@@ -8,22 +8,21 @@ function:
 function_source: inferred
 complexity: moderate
 interface:
-- UART
-- USB
-form_factor:
-- Landscape
+- interface_digital_uart
+- interface_digital_usb
+form_factor: []
 block_part_id:
-- functional_block_communication_usb_uart_ch340c_sparkfun_serial_basic_design_6e9a9b54f5247da5_layout_efd41e1b6fa0a18e
-- functional_block_connector_header_uart_six_sparkfun_serial_basic_design_60dca9c05de7ff19_layout_50c3e4f1d827a13f
-- functional_block_connector_usb_type_c_dual_rd_sparkfun_serial_basic_design_e681a495b9eb36f6_layout_844e766b60a7fe9c
-- functional_block_indicator_activity_dual_direct_sparkfun_serial_basic_design_f633d3be430b7b04_layout_4a6870c2fa2f5d09
-- functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_sparkfun_serial_basic_design_95c8c024cab35ed0_layout_98794e183c6f3a85
-- functional_block_power_supply_rail_selector_three_pad_trace_sparkfun_serial_basic_design_75e4871274a3c7b2_layout_e768efe212d0a204
+- functional_block_communication_usb_uart_ch340c
+- functional_block_connector_header_uart_six
+- functional_block_connector_usb_type_c_dual_rd
+- functional_block_indicator_activity_dual_direct
+- functional_block_power_supply_linear_regulator_3_3_volt_ap2112k
+- functional_block_power_supply_rail_selector_three_pad_trace
 functional_blocks: available
 width: 21.59
 height: 16.51
 components: 14
-pins: 30
+pins: 26
 layers: 2
 tracks: 159
 vias: 25
@@ -92,3 +91,16 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Landscape
+connector_standard: []
+component_role:
+- component_role_connector_usb_cc_termination_resistor
+- component_role_connector_usb_receptacle
+- component_role_indicator_current_limiting_resistor
+- component_role_indicator_led
+- component_role_power_supply_input_bypass_capacitor
+- component_role_power_supply_output_bypass_capacitor
+- component_role_power_supply_regulating_element
+board_pattern:
+- board_pattern_usb_uart

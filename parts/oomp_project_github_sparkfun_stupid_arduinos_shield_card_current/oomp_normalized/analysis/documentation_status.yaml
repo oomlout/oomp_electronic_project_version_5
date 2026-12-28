@@ -9,10 +9,10 @@ function_source: inferred
 complexity: simple
 interface: []
 form_factor:
-- shield
-- Landscape
-block_part_id: []
-functional_blocks: pending
+- form_factor_arduino_uno
+block_part_id:
+- functional_block_unresolved_device
+functional_blocks: available
 width: 71.501
 height: 62.992
 components: 4
@@ -66,14 +66,17 @@ status:
     - parts/oomp_project_github_sparkfun_stupid_arduinos_shield_card_current/oomp_normalized/mcp_assets/routing.json
     next_action: Locate the parent schematic and check the terminal export. Resolve blank pin nets against the schematic.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_sparkfun_stupid_arduinos_shield_card_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_sparkfun_stupid_arduinos_shield_card_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_sparkfun_stupid_arduinos_shield_card_current/oomp_normalized/presentation/previews/survey.webp
     - parts/oomp_project_github_sparkfun_stupid_arduinos_shield_card_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_sparkfun_stupid_arduinos_shield_card_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -82,3 +85,10 @@ status:
 applicability:
   sheet_annotations: not applicable
   outline_overlay: pending
+orientation:
+- Landscape
+connector_standard:
+- connector_standard_expansion_arduino_uno
+component_role: []
+board_pattern:
+- board_pattern_unclassified_pcb_only

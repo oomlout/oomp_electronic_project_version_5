@@ -47,25 +47,33 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e77461) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_rotary_encoder_breakout_illuminated_spark_fun_rotary_encoder_illuminated_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [sparkfun](../../navigation/board_pattern/input/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [example_0029](../board_pattern_input/example/example_0029/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Rotary Encoder Illuminated modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Rotary Encoder Illuminated modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks) | [Input](#input-blocks)
+[Data only header](#circuit-1) | [Header](#circuit-2) | [Illuminated encoder](#circuit-3)
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e77461&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2837](../functional_block_connector_header/example/example_2837/README.md) | [JP1 M03PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
-| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e77461&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2838](../functional_block_connector_header/example/example_2838/README.md) | [JP2 M05PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
-
-### Input blocks
+<a name="circuit-1"></a>
+### Data only header · JP1 · 3 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Illuminated encoder](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e77461&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [illuminated_encoder](../../navigation/functional_block/input/illuminated_encoder/README.md) / [example_0003](../functional_block_input_illuminated_encoder/example/example_0003/README.md) | U1 ENCODER_2LEDKIT (unmatched) |
-| [B4 · Illuminated encoder](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e77461&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [illuminated_encoder](../../navigation/functional_block/input/illuminated_encoder/README.md) / [example_0004](../functional_block_input_illuminated_encoder/example/example_0004/README.md) | SW1 ENCODER_RGB_CAKIT (unmatched) |
+| [B1 · Data only header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e77461&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2837](../functional_block_connector_header/example/example_2837/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/data/header/2_54_mm/README.md) | [JP1 M03PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+
+<a name="circuit-2"></a>
+### Header · JP2 · 5 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e77461&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2838](../functional_block_connector_header/example/example_2838/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/unclassified/header/2_54_mm/README.md) | [JP2 M05PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+
+<a name="circuit-3"></a>
+### Illuminated encoder · ENCODER_2LEDKIT · ENCODER_RGB_CAKIT
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Illuminated encoder · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e77461&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [illuminated_encoder](../../navigation/functional_block/input/illuminated_encoder/README.md) / [example_0003](../functional_block_input_illuminated_encoder/example/example_0003/README.md) | U1 ENCODER_2LEDKIT (unmatched) |
+| [B4 · Illuminated encoder · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e77461&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [illuminated_encoder](../../navigation/functional_block/input/illuminated_encoder/README.md) / [example_0004](../functional_block_input_illuminated_encoder/example/example_0004/README.md) | SW1 ENCODER_RGB_CAKIT (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

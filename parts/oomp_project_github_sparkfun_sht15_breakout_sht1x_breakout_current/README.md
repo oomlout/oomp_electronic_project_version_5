@@ -48,29 +48,38 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4e669e) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_sht15_breakout_sht1x_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [sparkfun](../../navigation/board_pattern/sensor_breakout/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [example_0021](../board_pattern_sensor_breakout/example/example_0021/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="SHT1x Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="SHT1x Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Sensor](#sensor-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0285/README.md) |
 
-### Sensor blocks
+[Environmental sensor](#circuit-1) | [Pullup](#circuit-2) | [Power and data header](#circuit-3)
+
+<a name="circuit-1"></a>
+### Environmental sensor · U1 · SHT1XSMD
+
+The sensor measures environmental conditions and makes the readings available to the host.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · SHT1x sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4e669e&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [sht1](../../navigation/functional_block/sensor/environmental/sht1/README.md) / [example_0001](../functional_block_sensor_environmental_sht1/example/example_0001/README.md) | U1 SHT1XSMD (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B1 · Environmental sensor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4e669e&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [sht1](../../navigation/functional_block/sensor/environmental/sht1/README.md) / [example_0001](../functional_block_sensor_environmental_sht1/example/example_0001/README.md)<br>↳ Local bypass · C1 0.1uF · VCC to GND | U1 SHT1XSMD (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
-### Configuration blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Data pull-up](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4e669e&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [pullup](../../navigation/functional_block/configuration/pullup/README.md) / [example_0031](../functional_block_configuration_pullup/example/example_0031/README.md) | [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · SJ1 JUMPER (unmatched) |
-
-### Connector blocks
+<a name="circuit-2"></a>
+### Pullup · R1 · 10K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · SHT1x serial interface](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4e669e&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1817](../functional_block_connector_header/example/example_1817/README.md) | [JP1 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B2 · Pullup · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4e669e&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [pullup](../../navigation/functional_block/configuration/pullup/README.md) / [example_0031](../functional_block_configuration_pullup/example/example_0031/README.md) | [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · SJ1 JUMPER (unmatched) |
+
+<a name="circuit-3"></a>
+### Power and data header · JP1 · 4 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Power and data header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4e669e&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1817](../functional_block_connector_header/example/example_1817/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP1 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

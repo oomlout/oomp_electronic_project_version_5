@@ -8,8 +8,8 @@
 |---|---:|---:|---:|---:|---:|
 | identification | 0 | 0 | 0 | 1,883 | 0 |
 | mechanical | 4 | 0 | 0 | 1,879 | 0 |
-| electrical | 22 | 887 | 974 | 0 | 0 |
-| explanation | 1,878 | 0 | 5 | 0 | 0 |
+| electrical | 22 | 795 | 1,066 | 0 | 0 |
+| explanation | 0 | 0 | 1,883 | 0 | 0 |
 | illustrations | 0 | 1,878 | 5 | 0 | 0 |
 | review | 1,883 | 0 | 0 | 0 | 0 |
 
@@ -19,11 +19,11 @@ Applicability is recorded separately for drawings that depend on a sheet or outl
 
 - Matching original source sets — 1,883 boards
 - Nonempty BOM — 1,847 boards
-- Connector rows — 1,828 boards
+- Connector rows — 1,835 boards
 - Schematic sheets — 1,832 boards
 - Nonempty layer plots — 1,883 boards
 - Consistent CAD, routing and layer hash fields — 1,883 boards
-- Functional block pair available — 5 boards
+- Functional block pair available — 1,883 boards
 - Pilot guides — 5 boards
 - Authored MCP functions — 3 boards
 - Original files checked — 5,607
@@ -32,12 +32,9 @@ Applicability is recorded separately for drawings that depend on a sheet or outl
 
 ## Exceptions to inspect first
 
-- [Adafruit 128x64 OLED Bonnet](../../parts/oomp_project_github_adafruit_adafruit_128x64_oled_bonnet_for_raspberry_pi_pcb_adafruit_128x64_oled_bonnet_current/oomp_normalized/analysis/documentation_status.yaml) — Inspect both faces for edge contacts and custom connectors.
 - [Adafruit tftcaptouchshield](../../parts/oomp_project_github_adafruit_adafruit_2_8_tft_shield_v2_pcb_adafruit_tftcaptouchshield_current/oomp_normalized/analysis/documentation_status.yaml) — Inspect both faces for edge contacts and custom connectors.
 - [Adafruit tfttouchshield](../../parts/oomp_project_github_adafruit_adafruit_2_8_tft_shield_v2_pcb_adafruit_tfttouchshield_current/oomp_normalized/analysis/documentation_status.yaml) — Inspect both faces for edge contacts and custom connectors.
-- [Adafruit Charlie Plex Bonnet](../../parts/oomp_project_github_adafruit_adafruit_charlie_plex_bonnet_pcbs_adafruit_charlie_plex_bonnet_current/oomp_normalized/analysis/documentation_status.yaml) — Inspect both faces for edge contacts and custom connectors.
 - [Tiny FPGA A Programmer](../../parts/oomp_project_github_adafruit_adafruit_circuit_python_jtag_tiny_fpga_a_programmer_current/oomp_normalized/analysis/documentation_status.yaml) — Locate the parent schematic and check the terminal export.
-- [Adafruit Flora TCS34725](../../parts/oomp_project_github_adafruit_adafruit_flora_tcs34725_color_sensor_pcb_adafruit_flora_tcs34725_current/oomp_normalized/analysis/documentation_status.yaml) — Inspect both faces for edge contacts and custom connectors.
 - [Adafruit Fruit Jam Front Plate](../../parts/oomp_project_github_adafruit_adafruit_fruit_jam_pcb_adafruit_fruit_jam_front_plate_current/oomp_normalized/analysis/documentation_status.yaml) — Locate the parent schematic and check the terminal export. Inspect both faces for edge contacts and custom connectors. Check the component list against PCB footprints.
 - [iCufflinks](../../parts/oomp_project_github_adafruit_adafruit_i_cufflinks_icufflinks_current/oomp_normalized/analysis/documentation_status.yaml) — Inspect both faces for edge contacts and custom connectors.
 - [525floppy](../../parts/oomp_project_github_adafruit_adafruit_learning_system_guides_525floppy_current/oomp_normalized/analysis/documentation_status.yaml) — Locate the parent schematic and check the terminal export. Inspect both faces for edge contacts and custom connectors. Check the component list against PCB footprints.
@@ -48,12 +45,9 @@ Applicability is recorded separately for drawings that depend on a sheet or outl
 - [Adafruit MEMENTO Backplate](../../parts/oomp_project_github_adafruit_adafruit_memento_pcb_adafruit_memento_backplate_current/oomp_normalized/analysis/documentation_status.yaml) — Locate the parent schematic and check the terminal export. Inspect both faces for edge contacts and custom connectors. Check the component list against PCB footprints.
 - [Adafruit Neo Pixel Ring 60 Quarter](../../parts/oomp_project_github_adafruit_adafruit_neo_pixel_ring_adafruit_neo_pixel_ring_60_quarter_current/oomp_normalized/analysis/documentation_status.yaml) — Inspect both faces for edge contacts and custom connectors.
 - [adafruit minty permaproto](../../parts/oomp_project_github_adafruit_adafruit_perma_proto_pcb_adafruit_minty_permaproto_current/oomp_normalized/analysis/documentation_status.yaml) — Locate the parent schematic and check the terminal export. Inspect both faces for edge contacts and custom connectors. Check the component list against PCB footprints.
-- [Adafruit 128x32 Pi OLED](../../parts/oomp_project_github_adafruit_adafruit_pi_oled_128x32_pcb_adafruit_128x32_pi_oled_current/oomp_normalized/analysis/documentation_status.yaml) — Inspect both faces for edge contacts and custom connectors.
-- [Adafruit Pi RTC PCF8523](../../parts/oomp_project_github_adafruit_adafruit_pi_rtc_rtc_for_raspberry_pi_pcb_adafruit_pi_rtc_pcf8523_current/oomp_normalized/analysis/documentation_status.yaml) — Inspect both faces for edge contacts and custom connectors.
 - [RGB LCD Shield](../../parts/oomp_project_github_adafruit_adafruit_rgb_lcd_shield_pcb_rgb_lcd_shield_current/oomp_normalized/analysis/documentation_status.yaml) — Inspect both faces for edge contacts and custom connectors.
 - [RGB LCD Shield Rev B](../../parts/oomp_project_github_adafruit_adafruit_rgb_lcd_shield_pcb_rgb_lcd_shield_rev_b_current/oomp_normalized/analysis/documentation_status.yaml) — Inspect both faces for edge contacts and custom connectors.
 - [20 pin SOIC+TSSOP](../../parts/oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_20_pin_soic_tssop_current/oomp_normalized/analysis/documentation_status.yaml) — Inspect both faces for edge contacts and custom connectors.
-- [SOIC+TSSOP 8 300mil DIP](../../parts/oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_soic_tssop_8_300mil_dip_current/oomp_normalized/analysis/documentation_status.yaml) — Inspect both faces for edge contacts and custom connectors.
 - [10x10](../../parts/oomp_project_github_adafruit_adafruit_swirly_grid_pcb_10x10_current/oomp_normalized/analysis/documentation_status.yaml) — Locate the parent schematic and check the terminal export. Inspect both faces for edge contacts and custom connectors. Check the component list against PCB footprints.
 - [13x16](../../parts/oomp_project_github_adafruit_adafruit_swirly_grid_pcb_13x16_current/oomp_normalized/analysis/documentation_status.yaml) — Locate the parent schematic and check the terminal export. Inspect both faces for edge contacts and custom connectors. Check the component list against PCB footprints.
 - [2x10](../../parts/oomp_project_github_adafruit_adafruit_swirly_grid_pcb_2x10_current/oomp_normalized/analysis/documentation_status.yaml) — Locate the parent schematic and check the terminal export. Inspect both faces for edge contacts and custom connectors. Check the component list against PCB footprints.
@@ -87,7 +81,6 @@ Applicability is recorded separately for drawings that depend on a sheet or outl
 - [picodvi pmod](../../parts/oomp_project_github_adafruit_pico_dvi_picodvi_pmod_current/oomp_normalized/analysis/documentation_status.yaml) — Locate the parent schematic and check the terminal export.
 - [pmod hyperram](../../parts/oomp_project_github_adafruit_pico_dvi_pmod_hyperram_current/oomp_normalized/analysis/documentation_status.yaml) — Locate the parent schematic and check the terminal export.
 - [pmod qspi psram](../../parts/oomp_project_github_adafruit_pico_dvi_pmod_qspi_psram_current/oomp_normalized/analysis/documentation_status.yaml) — Locate the parent schematic and check the terminal export.
-- [Pixie](../../parts/oomp_project_github_adafruit_pixie_3_w_smart_led_pcb_pixie_current/oomp_normalized/analysis/documentation_status.yaml) — Inspect both faces for edge contacts and custom connectors.
 - [pico dev](../../parts/oomp_project_github_adafruit_u2if_pico_dev_current/oomp_normalized/analysis/documentation_status.yaml) — Locate the parent schematic and check the terminal export.
 - [pico dev](../../parts/oomp_project_github_adafruit_u2if_pico_dev_pico_dev_current/oomp_normalized/analysis/documentation_status.yaml) — Locate the parent schematic and check the terminal export.
 - [pico hub75](../../parts/oomp_project_github_adafruit_u2if_pico_hub75_current/oomp_normalized/analysis/documentation_status.yaml) — Locate the parent schematic and check the terminal export.

@@ -7,10 +7,20 @@ function:
 function_source: inferred
 complexity: moderate
 interface: []
-form_factor:
-- Portrait
-block_part_id: []
-functional_blocks: pending
+form_factor: []
+block_part_id:
+- functional_block_analog_capacitor
+- functional_block_communication_radio
+- functional_block_configuration_enable_pulldown
+- functional_block_connector_arduino
+- functional_block_connector_header
+- functional_block_indicator_activity
+- functional_block_indicator_status_power
+- functional_block_level_translation_integrated_74hc4050
+- functional_block_power_supply_linear_regulator_ap7311
+- functional_block_power_supply_linear_regulator_mic521930
+- functional_block_power_supply_linear_regulator_mic521933
+functional_blocks: available
 width: 55.0
 height: 68.0
 components: 32
@@ -66,14 +76,17 @@ status:
     - parts/oomp_project_github_sparkfun_run_spot_run_sat_uplink_current/oomp_normalized/mcp_assets/routing.json
     next_action: Resolve blank pin nets against the schematic.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_sparkfun_run_spot_run_sat_uplink_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_sparkfun_run_spot_run_sat_uplink_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_sparkfun_run_spot_run_sat_uplink_current/oomp_normalized/presentation/previews/survey.webp
     - parts/oomp_project_github_sparkfun_run_spot_run_sat_uplink_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_sparkfun_run_spot_run_sat_uplink_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -82,3 +95,14 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Portrait
+connector_standard: []
+component_role:
+- component_role_indicator_current_limiting_resistor
+- component_role_indicator_led
+- component_role_power_supply_input_bypass_capacitor
+- component_role_power_supply_output_bypass_capacitor
+- component_role_power_supply_regulating_element
+board_pattern:
+- board_pattern_host_shield_arduino_satellite

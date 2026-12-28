@@ -12,6 +12,34 @@ For local model training, see [KiCad fundamentals and starter workflows](dataset
 
 *Eight boards at the same scale, rendered together in Blender. The colours are illustrative. Components appear where a matching 3D model could be placed.*
 
+## From a board to its circuits
+
+Follow the Adafruit BME680 from a family of sensor boards down to one voltage regulator. All three views work directly on GitHub.
+
+| [Project](parts/oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current/README.md#inside-the-board) | [Pattern](parts/board_pattern_sensor_breakout_i2c/README.md) | [Function](parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k/example/example_0002/README.md) |
+|---|---|---|
+| [<img src="report/functional_blocks/circuits/d42e21.png" width="290" alt="BME680 board modules">](parts/board_pattern_sensor_breakout_i2c/example/example_0276/README.md) | [<img src="report/functional_blocks/circuits/d42e21_pattern.png" width="290" alt="Observed functions across I²C sensor boards">](parts/board_pattern_sensor_breakout_i2c/README.md) | [<img src="report/functional_blocks/circuits/d42e21_function.png" width="290" alt="AP2112K input and output capacitors">](parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k/example/example_0002/README.md) |
+| Find the sensor, bus and regulator on one board. | Compare [331 I²C sensor boards](parts/board_pattern_sensor_breakout_i2c/example/README.md) across four sources. | Trace C2 from VCC to ground and C3 from 3.3 V to ground. |
+
+[Compare the BME680 and magnetic tile](report/functional_blocks/circuits/README.md) · [All board patterns](navigation/board_pattern/README.md) · [Functional blocks](navigation/functional_block/README.md) · [Connectors by use and pitch](navigation/functional_block/connector/README.md)
+
+<!-- atlas-overview:start -->
+## [Explore the board atlas](navigation/atlas/README.md)
+
+Browse 1,883 projects. The CAD and project records support at least one of these classifications for 1,623 boards. One board can appear in several groups.
+
+| Browse by | Boards | Design question | Example |
+|---|---:|---|---|
+| [Interface](parts/interface/README.md) | 1,368 | Which signals carry the data? | [I²C](parts/interface_digital_i2c/example/example_0844/README.md) |
+| [Connector standard](parts/connector_standard/README.md) | 662 | How are power and data arranged? | [Qwiic](parts/connector_standard_i2c_qwiic/example/example_0158/README.md) |
+| [Form factor](parts/form_factor/README.md) | 174 | Which mechanical layout should I check? | [Uno header banks](parts/form_factor_arduino_uno/example/example_0020/README.md) |
+| [Component role](parts/component_role/README.md) | 1,536 | What does this component do? | [Regulator input capacitor](parts/component_role_power_supply_input_bypass_capacitor/example/example_0474/README.md) |
+
+[![Board outlines, named contacts and component roles](report/board_atlas/categories.png)](navigation/atlas/README.md)
+
+The [13 role sketches](report/board_atlas/component_roles.png) illustrate typical circuits. Board examples list the actual reference, pins and nets in Markdown. Check fit, voltage and pin order before reusing a design.
+<!-- atlas-overview:end -->
+
 ## Inspect a design
 
 The [local board inspector and MCP server](mcp_server/README.md) let you search by purpose, complexity, part, schematic symbol or signal. Open a [schematic](mcp_server/README.md#inspect-a-schematic), zoom in on an IC and follow its pins to the copper layers. Check [schematic coverage](report/mcp_schematics.md) and [PCB coverage](report/mcp_assets.md).

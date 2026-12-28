@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **1 of 4 eligible references (25.0%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 13 other references. The PCB contains 7 footprints. The last render placed 1 component models.
+OOMP matched **1 of 4 eligible references (25.0%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 13 other references. The PCB contains 7 footprints. The last render placed 1 component model. Check model coverage for JP1, J1, J2.
 
 ### Matched parts
 
@@ -63,20 +63,49 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce27df) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_speed_trap_large_digit_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [display](../../navigation/board_pattern/passive_adapter/display/README.md) / [sparkfun](../../navigation/board_pattern/passive_adapter/display/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [display](../../navigation/board_pattern/passive_adapter/display/README.md) / [example_0003](../board_pattern_passive_adapter_display/example/example_0003/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Large Digit Shield modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Large Digit Shield modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0834/README.md) |
+| [Form factor](../form_factor/README.md) | [Arduino Uno](../form_factor_arduino_uno/example/example_0025/README.md) |
+| [Connector standard](../connector_standard/README.md) | [Arduino Uno headers](../connector_standard_expansion_arduino_uno/example/example_0025/README.md) |
 
-### Connector blocks
+[Power and data header](#circuit-1) | [Arduino shield](#circuit-2) | [I²C · JST](#circuit-3) | [Power](#circuit-4)
+
+<a name="circuit-1"></a>
+### Power and data header · JP2 · 6 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Digit signals](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce27df&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2693](../functional_block_connector_header/example/example_2693/README.md) | [JP2 OUT](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
-| [B2 · Arduino](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce27df&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [arduino](../../navigation/functional_block/connector/header/arduino/README.md) / [example_0031](../functional_block_connector_header_arduino/example/example_0031/README.md) | J1 ARDUINO_R3_SHIELD (unmatched) |
-| [B3 · Jst](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce27df&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0122](../functional_block_connector_jst/example/example_0122/README.md) | JP1 LIDAR (unmatched) |
-| [B4 · Power](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce27df&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [example_0032](../functional_block_connector_power/example/example_0032/README.md) | J2 Power (unmatched) |
+| [B1 · Power and data header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce27df&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2693](../functional_block_connector_header/example/example_2693/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP2 OUT](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+
+<a name="circuit-2"></a>
+### Arduino shield · J1 · 32 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Arduino shield · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce27df&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [arduino](../../navigation/functional_block/connector/header/arduino/README.md) / [example_0031](../functional_block_connector_header_arduino/example/example_0031/README.md)<br>J1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [arduino_shield](../../navigation/functional_block/connector/arduino_shield/README.md) / [header](../../navigation/functional_block/connector/arduino_shield/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/arduino_shield/header/2_54_mm/README.md) / [multi_bank](../../navigation/functional_block/connector/arduino_shield/header/2_54_mm/multi_bank/README.md) | J1 ARDUINO_R3_SHIELD (unmatched) |
+
+<a name="circuit-3"></a>
+### I²C · JST · JP1 · 4 pads · 2 mm
+
+This connector exposes the I²C clock and data lines.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · I²C · JST · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce27df&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0122](../functional_block_connector_jst/example/example_0122/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [jst](../../navigation/functional_block/connector/i2c/jst/README.md) / [2_mm](../../navigation/functional_block/connector/i2c/jst/2_mm/README.md) | JP1 LIDAR (unmatched) |
+
+<a name="circuit-4"></a>
+### Power · J2 · Power
+
+The connector carries power.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Power · J2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce27df&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [example_0032](../functional_block_connector_power/example/example_0032/README.md) | J2 Power (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

@@ -62,45 +62,83 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=81b635) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_transceiver_breakout_n_rf24_l01_rp_sma_spark_fun_transceiver_breakout_rpsma_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [spi](../../navigation/board_pattern/radio/spi/README.md) / [sparkfun](../../navigation/board_pattern/radio/spi/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [spi](../../navigation/board_pattern/radio/spi/README.md) / [example_0004](../board_pattern_radio_spi/example/example_0004/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Transceiver Breakout RPSMA modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Transceiver Breakout RPSMA modules">](oomp_normalized/presentation/module_square.svg)
 
-[Clock](#clock-blocks) | [Communication](#communication-blocks) | [Power supply](#power-supply-blocks) | [Analog](#analog-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [SPI](../interface_digital_spi/example/example_0227/README.md) |
+| [Component role](../component_role/README.md) | [Output bypass capacitor](../component_role_power_supply_output_bypass_capacitor/example/example_0311/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0403/README.md) |
 
-### Clock blocks
+[Crystal network](#circuit-1) | [Radio](#circuit-2) | [Linear regulator](#circuit-3) | [Capacitor](#circuit-4) | [Rail bias](#circuit-5) | [Radio](#circuit-6) | [Coaxial](#circuit-7) | [SPI header](#circuit-8) | [VCC rail bypass](#circuit-9)
+
+<a name="circuit-1"></a>
+### Crystal network · Q1 · 16MHz
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Crystal network](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=81b635&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [crystal_network](../../navigation/functional_block/clock/crystal_network/README.md) / [example_0022](../functional_block_clock_crystal_network/example/example_0022/README.md) | Q1 16MHz (unmatched) · [C1 22pF](https://oom.lt/electronic_capacitor_0402_22_pico_farad) · [C2 22pF](https://oom.lt/electronic_capacitor_0402_22_pico_farad) · [R1 1M](https://oom.lt/electronic_resistor_0402_1000000_ohm) |
+| [B1 · Crystal network · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=81b635&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [crystal_network](../../navigation/functional_block/clock/crystal_network/README.md) / [example_0022](../functional_block_clock_crystal_network/example/example_0022/README.md) | Q1 16MHz (unmatched) · [C1 22pF](https://oom.lt/electronic_capacitor_0402_22_pico_farad) · [C2 22pF](https://oom.lt/electronic_capacitor_0402_22_pico_farad) · [R1 1M](https://oom.lt/electronic_resistor_0402_1000000_ohm) |
 
-### Communication blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Antenna network](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=81b635&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [radio](../../navigation/functional_block/communication/radio/README.md) / [matching](../../navigation/functional_block/communication/radio/matching/README.md) / [example_0008](../functional_block_communication_radio_matching/example/example_0008/README.md) | [L1 3.9nH](https://oom.lt/electronic_inductor_0402_3_9_nano_henry) (candidate) · [L2 2.7nH](https://oom.lt/electronic_inductor_0402_2_7_nano_henry) (candidate) · [L3 8.2nH](https://oom.lt/electronic_inductor_0402_8_2_nano_henry) (candidate) · [C6 1.0pF](https://oom.lt/electronic_capacitor_0402_1_pico_farad) · [C7 1.5pF](https://oom.lt/electronic_capacitor_0402_1_5_pico_farad) · [C4 2.2nF](https://oom.lt/electronic_capacitor_0402_2_2_nano_farad) · [C5 4.7pF](https://oom.lt/electronic_capacitor_0402_4_7_pico_farad) |
-| [B6 · Radio](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=81b635&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [radio](../../navigation/functional_block/communication/radio/README.md) / [example_0016](../functional_block_communication_radio/example/example_0016/README.md) | U1 NRF24L01SMD (unmatched) |
-
-### Power supply blocks
+<a name="circuit-2"></a>
+### Radio · L1 · 3.9nH
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · V_REG_LDOSMD](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=81b635&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [example_0086](../functional_block_power_supply_linear_regulator/example/example_0086/README.md) | U2 V_REG_LDOSMD (unmatched) · [C8 10nF](https://oom.lt/electronic_capacitor_0402_10_nano_farad) · [C9 1nF](https://oom.lt/electronic_capacitor_0402_1_nano_farad) |
-| [B9 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=81b635&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1123](../functional_block_power_supply_bypass/example/example_1123/README.md) | [C10 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) |
+| [B2 · Radio · L1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=81b635&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [radio](../../navigation/functional_block/communication/radio/README.md) / [matching](../../navigation/functional_block/communication/radio/matching/README.md) / [example_0008](../functional_block_communication_radio_matching/example/example_0008/README.md) | L1 3.9nH (unmatched) · L2 2.7nH (unmatched) · L3 8.2nH (unmatched) · [C6 1.0pF](https://oom.lt/electronic_capacitor_0402_1_pico_farad) · [C7 1.5pF](https://oom.lt/electronic_capacitor_0402_1_5_pico_farad) · [C4 2.2nF](https://oom.lt/electronic_capacitor_0402_2_2_nano_farad) · [C5 4.7pF](https://oom.lt/electronic_capacitor_0402_4_7_pico_farad) |
 
-### Analog blocks
+<a name="circuit-3"></a>
+### Linear regulator · U2 · V_REG_LDOSMD
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B4 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=81b635&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_1269](../functional_block_analog_capacitor/example/example_1269/README.md) | [C3 33nF](https://oom.lt/electronic_capacitor_0402_33_nano_farad) (candidate) |
-| [B5 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=81b635&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1493](../functional_block_analog_rail_bias/example/example_1493/README.md) | [R2 22K](https://oom.lt/electronic_resistor_0402_22000_ohm) |
-
-### Connector blocks
+A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · Coaxial](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=81b635&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [coaxial](../../navigation/functional_block/connector/coaxial/README.md) / [example_0010](../functional_block_connector_coaxial/example/example_0010/README.md) | [J$1 SMA_EDGE](https://oom.lt/electronic_connector_sma_edge_mount) |
-| [B8 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=81b635&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2199](../functional_block_connector_header/example/example_2199/README.md) | [JP1 M08](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+| [B3 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=81b635&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [example_0086](../functional_block_power_supply_linear_regulator/example/example_0086/README.md)<br>↳ Output bypass · C8 10nF · VCC to GND<br>↳ Output bypass · C9 1nF · VCC to GND | U2 V_REG_LDOSMD (unmatched) · [C8 10nF](https://oom.lt/electronic_capacitor_0402_10_nano_farad) · [C9 1nF](https://oom.lt/electronic_capacitor_0402_1_nano_farad) |
+
+<a name="circuit-4"></a>
+### Capacitor · C3 · 33nF
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Capacitor · C3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=81b635&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_1269](../functional_block_analog_capacitor/example/example_1269/README.md) | C3 33nF (unmatched) |
+
+<a name="circuit-5"></a>
+### Rail bias · R2 · 22K
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Rail bias · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=81b635&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1493](../functional_block_analog_rail_bias/example/example_1493/README.md) | [R2 22K](https://oom.lt/electronic_resistor_0402_22000_ohm) |
+
+<a name="circuit-6"></a>
+### Radio · U1 · NRF24L01SMD
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Radio · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=81b635&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [radio](../../navigation/functional_block/communication/radio/README.md) / [example_0016](../functional_block_communication_radio/example/example_0016/README.md) | U1 NRF24L01SMD (unmatched) |
+
+<a name="circuit-7"></a>
+### Coaxial · J$1 · SMA_EDGE
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Coaxial · J$1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=81b635&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [coaxial](../../navigation/functional_block/connector/coaxial/README.md) / [example_0010](../functional_block_connector_coaxial/example/example_0010/README.md) | [J$1 SMA_EDGE](https://oom.lt/electronic_connector_sma_edge_mount) |
+
+<a name="circuit-8"></a>
+### SPI header · JP1 · 8 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · SPI header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=81b635&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2199](../functional_block_connector_header/example/example_2199/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [spi](../../navigation/functional_block/connector/spi/README.md) / [header](../../navigation/functional_block/connector/spi/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/spi/header/2_54_mm/README.md) | [JP1 M08](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+
+<a name="circuit-9"></a>
+### VCC rail bypass · C10 · 10uF
+
+A bypass capacitor sits between a rail and its return.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · VCC rail bypass · C10](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=81b635&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1123](../functional_block_power_supply_bypass/example/example_1123/README.md) | [C10 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

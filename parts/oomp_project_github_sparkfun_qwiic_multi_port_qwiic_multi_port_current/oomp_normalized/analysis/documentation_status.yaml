@@ -8,16 +8,16 @@ function:
 function_source: inferred
 complexity: simple
 interface:
-- I2C
-form_factor:
-- Qwiic
-- Near square bounds
-block_part_id: []
-functional_blocks: pending
+- interface_digital_i2c
+form_factor: []
+block_part_id:
+- functional_block_connector_i2c_qwiic
+- functional_block_indicator_status_power
+functional_blocks: available
 width: 25.4
 height: 25.4
 components: 6
-pins: 24
+pins: 16
 layers: 2
 tracks: 54
 vias: 14
@@ -54,7 +54,7 @@ status:
     - parts/oomp_project_github_sparkfun_qwiic_multi_port_qwiic_multi_port_current/oomp_normalized/mcp_assets/layers.json
     next_action: Check printed dimensions and hole centres against the physical board.
   electrical:
-    state: partial
+    state: inferred
     evidence:
     - parts/oomp_project_github_sparkfun_qwiic_multi_port_qwiic_multi_port_current/oomp_normalized/presentation/bom.csv
     - parts/oomp_project_github_sparkfun_qwiic_multi_port_qwiic_multi_port_current/oomp_normalized/presentation/pinout.csv
@@ -62,16 +62,19 @@ status:
     - parts/oomp_project_github_sparkfun_qwiic_multi_port_qwiic_multi_port_current/oomp_normalized/mcp_assets/schematic/netlist.json
     - parts/oomp_project_github_sparkfun_qwiic_multi_port_qwiic_multi_port_current/oomp_normalized/mcp_assets/layers.json
     - parts/oomp_project_github_sparkfun_qwiic_multi_port_qwiic_multi_port_current/oomp_normalized/mcp_assets/routing.json
-    next_action: Resolve blank pin nets against the schematic.
+    next_action: Cross-check connector numbering, signal roles and supplies against schematic pins.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_sparkfun_qwiic_multi_port_qwiic_multi_port_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_sparkfun_qwiic_multi_port_qwiic_multi_port_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_sparkfun_qwiic_multi_port_qwiic_multi_port_current/oomp_normalized/presentation/previews/board.webp
     - parts/oomp_project_github_sparkfun_qwiic_multi_port_qwiic_multi_port_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_sparkfun_qwiic_multi_port_qwiic_multi_port_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -80,3 +83,12 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Near square bounds
+connector_standard:
+- connector_standard_i2c_qwiic
+component_role:
+- component_role_indicator_current_limiting_resistor
+- component_role_indicator_led
+board_pattern:
+- board_pattern_i2c_hub

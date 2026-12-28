@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **14 of 16 eligible references (87.5%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 48 other references. The PCB contains 46 footprints. Assembly placement coverage is unavailable.
+OOMP matched **14 of 16 eligible references (87.5%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 48 other references. The PCB contains 46 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -52,43 +52,74 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a27aa) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_co2_sensor_stcc4_sht40_qwiic_spark_fun_qwiic_co2_sensor_stcc4_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [sparkfun](../../navigation/board_pattern/sensor_breakout/i2c/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0154](../board_pattern_sensor_breakout_i2c/example/example_0154/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="SparkFun CO2 Sensor - STCC4/SHT40 (Qwiic) modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="SparkFun CO2 Sensor - STCC4/SHT40 (Qwiic) modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks) | [Communication](#communication-blocks) | [Indicator](#indicator-blocks) | [Sensor](#sensor-blocks) | [Configuration](#configuration-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0496/README.md) |
+| [Connector standard](../connector_standard/README.md) | [Qwiic](../connector_standard_i2c_qwiic/example/example_0117/README.md) |
+| [Component role](../component_role/README.md) | [Address strap](../component_role_communication_i2c_address_strap/example/example_0069/README.md) · [I²C bus pull-up resistor](../component_role_communication_i2c_bus_pull_up_resistor/example/example_0228/README.md) · [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0392/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0437/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0447/README.md) |
 
-### Connector blocks
+[I²C · JST](#circuit-1) | [Pullups · I²C](#circuit-2) | [Indicator](#circuit-3) | [Environmental sensor](#circuit-4) | [Environmental sensor](#circuit-5) | [Address bias](#circuit-6) | [Address](#circuit-7)
+
+<a name="circuit-1"></a>
+### I²C · JST · J1 · 4 pads · 1 mm
+
+This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · I2C access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a27aa&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [qwiic](../../navigation/functional_block/connector/i2c/qwiic/README.md) / [example_0107](../functional_block_connector_i2c_qwiic/example/example_0107/README.md) | [J1 Qwiic_RA](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_black_jst_sm04b_srss_tb) · [J2 Qwiic_RA](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_black_jst_sm04b_srss_tb) · [J3 Conn_01x06](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B1 · I²C · JST · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a27aa&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [qwiic](../../navigation/functional_block/connector/i2c/qwiic/README.md) / [example_0107](../functional_block_connector_i2c_qwiic/example/example_0107/README.md)<br>J1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [jst](../../navigation/functional_block/connector/i2c/jst/README.md) / [1_mm](../../navigation/functional_block/connector/i2c/jst/1_mm/README.md)<br>J2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [jst](../../navigation/functional_block/connector/i2c/jst/README.md) / [1_mm](../../navigation/functional_block/connector/i2c/jst/1_mm/README.md)<br>J3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [header](../../navigation/functional_block/connector/i2c/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/i2c/header/2_54_mm/README.md) | [J1 Qwiic_RA](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_black_jst_sm04b_srss_tb) · [J2 Qwiic_RA](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_black_jst_sm04b_srss_tb) · [J3 Conn_01x06](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
 
-### Communication blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a27aa&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0220](../functional_block_communication_i2c_pullups/example/example_0220/README.md) | [R4 2.2k](https://oom.lt/electronic_resistor_0603_2200_ohm) · [R5 2.2k](https://oom.lt/electronic_resistor_0603_2200_ohm) · JP2 I²C (unmatched) |
-
-### Indicator blocks
+<a name="circuit-2"></a>
+### Pullups · I²C · R4 · 2.2k
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a27aa&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0213](../functional_block_indicator_status_power/example/example_0213/README.md) | [D1 Red](https://oom.lt/electronic_led_0603_red) · [R3 4.7k](https://oom.lt/electronic_resistor_0603_4700_ohm) · JP1 LED (unmatched) |
+| [B2 · Pullups · I²C · R4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a27aa&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0220](../functional_block_communication_i2c_pullups/example/example_0220/README.md) | [R4 2.2k](https://oom.lt/electronic_resistor_0603_2200_ohm) · [R5 2.2k](https://oom.lt/electronic_resistor_0603_2200_ohm) · JP2 I²C (unmatched) |
 
-### Sensor blocks
+<a name="circuit-3"></a>
+### Indicator · D1 · Red
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B4 · SHT40](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a27aa&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [sht40](../../navigation/functional_block/sensor/environmental/sht40/README.md) / [example_0001](../functional_block_sensor_environmental_sht40/example/example_0001/README.md) | U3 SHT40 (unmatched) · [C10 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
-| [B5 · STCC4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a27aa&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [stcc4](../../navigation/functional_block/sensor/environmental/stcc4/README.md) / [example_0002](../functional_block_sensor_environmental_stcc4/example/example_0002/README.md) | U2 STCC4 (unmatched) · [C11 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
-
-### Configuration blocks
+The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Address bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a27aa&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address_bias](../../navigation/functional_block/configuration/address_bias/README.md) / [example_0066](../functional_block_configuration_address_bias/example/example_0066/README.md) | [R6 4.7k](https://oom.lt/electronic_resistor_0603_4700_ohm) |
-| [B7 · Address](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a27aa&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0201](../functional_block_configuration_address/example/example_0201/README.md) | JP3 ADDR (unmatched) |
+| [B3 · Indicator · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a27aa&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0213](../functional_block_indicator_status_power/example/example_0213/README.md) | [D1 Red](https://oom.lt/electronic_led_0603_red) · [R3 4.7k](https://oom.lt/electronic_resistor_0603_4700_ohm) · JP1 LED (unmatched) |
+
+<a name="circuit-4"></a>
+### Environmental sensor · U3 · SHT40
+
+The sensor measures environmental conditions and makes the readings available to the host.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Environmental sensor · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a27aa&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [sht40](../../navigation/functional_block/sensor/environmental/sht40/README.md) / [example_0001](../functional_block_sensor_environmental_sht40/example/example_0001/README.md)<br>↳ Local bypass · C10 0.1uF · 3.3V to GND | U3 SHT40 (unmatched) · [C10 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
+
+<a name="circuit-5"></a>
+### Environmental sensor · U2 · STCC4
+
+The sensor measures environmental conditions and makes the readings available to the host.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Environmental sensor · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a27aa&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [stcc4](../../navigation/functional_block/sensor/environmental/stcc4/README.md) / [example_0002](../functional_block_sensor_environmental_stcc4/example/example_0002/README.md)<br>↳ Local bypass · C11 0.1uF · 3.3V to GND | U2 STCC4 (unmatched) · [C11 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
+
+<a name="circuit-6"></a>
+### Address bias · R6 · 4.7k
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Address bias · R6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a27aa&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address_bias](../../navigation/functional_block/configuration/address_bias/README.md) / [example_0066](../functional_block_configuration_address_bias/example/example_0066/README.md) | [R6 4.7k](https://oom.lt/electronic_resistor_0603_4700_ohm) |
+
+<a name="circuit-7"></a>
+### Address · JP3 · ADDR
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Address · JP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a27aa&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0201](../functional_block_configuration_address/example/example_0201/README.md) | JP3 ADDR (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

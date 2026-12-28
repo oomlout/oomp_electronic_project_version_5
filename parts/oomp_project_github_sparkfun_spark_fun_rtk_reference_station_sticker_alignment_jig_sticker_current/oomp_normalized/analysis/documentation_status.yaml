@@ -8,10 +8,9 @@ function:
 function_source: inferred
 complexity: simple
 interface: []
-form_factor:
-- Landscape
+form_factor: []
 block_part_id: []
-functional_blocks: pending
+functional_blocks: available
 width: 200.0131
 height: 100.0119
 components: 0
@@ -60,14 +59,17 @@ status:
     next_action: Locate the parent schematic and check the terminal export. Inspect both faces for edge contacts and custom connectors.
       Check the component list against PCB footprints.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_sparkfun_spark_fun_rtk_reference_station_sticker_alignment_jig_sticker_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_sparkfun_spark_fun_rtk_reference_station_sticker_alignment_jig_sticker_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_sparkfun_spark_fun_rtk_reference_station_sticker_alignment_jig_sticker_current/oomp_normalized/presentation/previews/board.webp
     - parts/oomp_project_github_sparkfun_spark_fun_rtk_reference_station_sticker_alignment_jig_sticker_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_sparkfun_spark_fun_rtk_reference_station_sticker_alignment_jig_sticker_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -76,3 +78,9 @@ status:
 applicability:
   sheet_annotations: not applicable
   outline_overlay: pending
+orientation:
+- Landscape
+connector_standard: []
+component_role: []
+board_pattern:
+- board_pattern_non_electrical_mechanical

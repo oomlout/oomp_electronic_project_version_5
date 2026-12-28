@@ -46,18 +46,29 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=049b61) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_sparkfun_blocks_template_block_template_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [adapter](../../navigation/board_pattern/adapter/README.md) / [sparkfun](../../navigation/board_pattern/adapter/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [adapter](../../navigation/board_pattern/adapter/README.md) / [example_0001](../board_pattern_adapter/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Block Template modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Block Template modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0019/README.md) · [UART](../interface_digital_uart/example/example_0010/README.md) · [USB data](../interface_digital_usb/example/example_0010/README.md) |
 
-### Connector blocks
+[GPIO header](#circuit-1) | [Edison](#circuit-2)
+
+<a name="circuit-1"></a>
+### GPIO header · J2 · 2 × 37 · 0.4 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Edison](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=049b61&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [edison](../../navigation/functional_block/connector/header/edison/README.md) / [example_0001](../functional_block_connector_header_edison/example/example_0001/README.md) | J2 EDISON_CONNECTOR_FULLHEADER (unmatched) |
-| [B2 · Edison](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=049b61&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [host](../../navigation/functional_block/connector/host/README.md) / [edison](../../navigation/functional_block/connector/host/edison/README.md) / [example_0002](../functional_block_connector_host_edison/example/example_0002/README.md) | J1 EDISON_CONNECTOR_FULLMOUNTING_HOLES (unmatched) |
+| [B1 · GPIO header · J2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=049b61&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [edison](../../navigation/functional_block/connector/header/edison/README.md) / [example_0001](../functional_block_connector_header_edison/example/example_0001/README.md)<br>J2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) / [0_4_mm](../../navigation/functional_block/connector/gpio/header/0_4_mm/README.md) / [dual_row](../../navigation/functional_block/connector/gpio/header/0_4_mm/dual_row/README.md) | J2 EDISON_CONNECTOR_FULLHEADER (unmatched) |
+
+<a name="circuit-2"></a>
+### Edison · J1 · EDISON_CONNECTOR_FULLMOUNTING_HOLES
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Edison · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=049b61&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [host](../../navigation/functional_block/connector/host/README.md) / [edison](../../navigation/functional_block/connector/host/edison/README.md) / [example_0002](../functional_block_connector_host_edison/example/example_0002/README.md) | J1 EDISON_CONNECTOR_FULLMOUNTING_HOLES (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

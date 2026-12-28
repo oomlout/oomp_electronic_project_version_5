@@ -35,5 +35,10 @@ document.click({target:{dataset:{id:'0'}}});
 assert.ok($('compare').innerHTML.includes('<table>'));
 document.click({target:{dataset:{id:'0'}}}); assert.equal($('compare').innerHTML,'');
 $('clear').onclick(); assert.equal(pilot,false);
+$('interface').value='interface_digital_i2c';
+$('connector_standard').value='connector_standard_i2c_qwiic';
+$('search').value='BME680'; $('form').oninput();
+assert.ok($('cards').innerHTML.includes('connector_standard_i2c_qwiic/README.md'));
+assert.ok(!$('cards').innerHTML.includes('adafruit_bme680_pcb'));
 """
     subprocess.run(["node", "-"], input=(stub+js+tests).encode(), capture_output=True, check=True)

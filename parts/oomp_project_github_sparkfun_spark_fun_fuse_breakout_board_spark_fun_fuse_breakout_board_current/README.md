@@ -49,26 +49,42 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=41e253) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_fuse_breakout_board_spark_fun_fuse_breakout_board_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [protection](../../navigation/board_pattern/protection/README.md) / [sparkfun](../../navigation/board_pattern/protection/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [protection](../../navigation/board_pattern/protection/README.md) / [example_0001](../board_pattern_protection/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Fuse Breakout Board modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Fuse Breakout Board modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks) | [Protection](#protection-blocks)
+[Power](#circuit-1) | [Terminal](#circuit-2) | [Fuse](#circuit-3) | [Overcurrent](#circuit-4)
 
-### Connector blocks
+<a name="circuit-1"></a>
+### Power · J2 · POWER_JACKPTH_LOCK
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Power](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=41e253&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [example_0018](../functional_block_connector_power/example/example_0018/README.md) | J2 POWER_JACKPTH_LOCK (unmatched) |
-| [B2 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=41e253&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0184](../functional_block_connector_terminal/example/example_0184/README.md) | J1 CONN_025MM (unmatched) |
-| [B3 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=41e253&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0185](../functional_block_connector_terminal/example/example_0185/README.md) | J3 CONN_025MM (unmatched) |
-
-### Protection blocks
+The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Fuse](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=41e253&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [fuse](../../navigation/functional_block/protection/fuse/README.md) / [example_0017](../functional_block_protection_fuse/example/example_0017/README.md) | F1 FUSEX20MM (unmatched) |
-| [B5 · Overcurrent](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=41e253&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [overcurrent](../../navigation/functional_block/protection/overcurrent/README.md) / [example_0033](../functional_block_protection_overcurrent/example/example_0033/README.md) | F2 72V/0.25A (unmatched) |
+| [B1 · Power · J2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=41e253&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [example_0018](../functional_block_connector_power/example/example_0018/README.md) | J2 POWER_JACKPTH_LOCK (unmatched) |
+
+<a name="circuit-2"></a>
+### Terminal · 2 × CONN_025MM
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Terminal · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=41e253&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0184](../functional_block_connector_terminal/example/example_0184/README.md) | J1 CONN_025MM (unmatched) |
+| [B3 · Terminal · J3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=41e253&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0185](../functional_block_connector_terminal/example/example_0185/README.md) | J3 CONN_025MM (unmatched) |
+
+<a name="circuit-3"></a>
+### Fuse · F1 · FUSEX20MM
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Fuse · F1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=41e253&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [fuse](../../navigation/functional_block/protection/fuse/README.md) / [example_0017](../functional_block_protection_fuse/example/example_0017/README.md) | F1 FUSEX20MM (unmatched) |
+
+<a name="circuit-4"></a>
+### Overcurrent · F2 · 72V/0.25A
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Overcurrent · F2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=41e253&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [overcurrent](../../navigation/functional_block/protection/overcurrent/README.md) / [example_0033](../functional_block_protection_overcurrent/example/example_0033/README.md) | F2 72V/0.25A (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

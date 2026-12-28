@@ -43,9 +43,11 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b7ed25) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_sparkfun_big_red_box_proto_board_big_red_box_proto_board_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [unclassified](../../navigation/board_pattern/unclassified/README.md) / [pcb_only](../../navigation/board_pattern/unclassified/pcb_only/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [unclassified](../../navigation/board_pattern/unclassified/README.md) / [pcb_only](../../navigation/board_pattern/unclassified/pcb_only/README.md) / [example_0026](../board_pattern_unclassified_pcb_only/example/example_0026/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Big Red Box Proto Board modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Big Red Box Proto Board modules">](oomp_normalized/presentation/module_square.svg)
+
+**Still to verify** · Preserve the via field as PCB evidence. No assembled circuit is specified.
 
 Circuit membership remains unverified.
 <!-- square:end -->

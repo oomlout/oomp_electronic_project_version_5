@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **13 of 14 eligible references (92.9%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 48 other references. The PCB contains 45 footprints. The last render placed 9 component models.
+OOMP matched **13 of 14 eligible references (92.9%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 48 other references. The PCB contains 45 footprints. The last render placed 9 component models. Check model coverage for D1, U1, J3, J2. The match total includes 1 mounting hole. The component BOM excludes them.
 
 ### Matched parts
 
@@ -68,55 +68,95 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=500ef7) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_qwiic_6_do_f_bmi270_qwiic_micro_spark_fun_qwiic_6_do_f_bmi270_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [sparkfun](../../navigation/board_pattern/sensor_breakout/i2c/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0088](../board_pattern_sensor_breakout_i2c/example/example_0088/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Qwiic 6 Do F BMI270 modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Qwiic 6 Do F BMI270 modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks) | [Communication](#communication-blocks) | [Indicator](#indicator-blocks) | [Sensor](#sensor-blocks) | [Configuration](#configuration-blocks) | [Test](#test-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0337/README.md) |
+| [Connector standard](../connector_standard/README.md) | [Qwiic](../connector_standard_i2c_qwiic/example/example_0081/README.md) |
+| [Component role](../component_role/README.md) | [I²C bus pull-up resistor](../component_role_communication_i2c_bus_pull_up_resistor/example/example_0150/README.md) · [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0250/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0285/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0293/README.md) |
 
-### Connector blocks
+[I²C · JST](#circuit-1) | [Pullups · I²C](#circuit-2) | [Indicator](#circuit-3) | [Motion sensor](#circuit-4) | [Address bias](#circuit-5) | [Chip select](#circuit-6) | [Address](#circuit-7) | [Return only header](#circuit-8) | [Data only header](#circuit-9) | [Test contacts](#circuit-10)
+
+<a name="circuit-1"></a>
+### I²C · JST · J1 · 4 pads · 1 mm
+
+This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · I2C access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=500ef7&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [qwiic](../../navigation/functional_block/connector/i2c/qwiic/README.md) / [example_0080](../functional_block_connector_i2c_qwiic/example/example_0080/README.md) | [J1 QWIIC_RIGHT_ANGLE](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) |
-| [B9 · GND taps](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=500ef7&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1806](../functional_block_connector_header/example/example_1806/README.md) | [J2 CONN_01_1MM](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) (candidate) |
-| [B10 · Motion alert](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=500ef7&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2442](../functional_block_connector_header/example/example_2442/README.md) | [J3 CONN_01_1MM](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) (candidate) |
+| [B1 · I²C · JST · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=500ef7&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [qwiic](../../navigation/functional_block/connector/i2c/qwiic/README.md) / [example_0080](../functional_block_connector_i2c_qwiic/example/example_0080/README.md)<br>J1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [jst](../../navigation/functional_block/connector/i2c/jst/README.md) / [1_mm](../../navigation/functional_block/connector/i2c/jst/1_mm/README.md) | [J1 QWIIC_RIGHT_ANGLE](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) |
 
-### Communication blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=500ef7&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0123](../functional_block_communication_i2c_pullups/example/example_0123/README.md) | [R1 2.2k](https://oom.lt/electronic_resistor_0402_2200_ohm) · [R2 2.2k](https://oom.lt/electronic_resistor_0402_2200_ohm) · I2C0 JUMPER-SMT_3_2-NC_TRACE_SILK (unmatched) |
-
-### Indicator blocks
+<a name="circuit-2"></a>
+### Pullups · I²C · R1 · 2.2k
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=500ef7&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0217](../functional_block_indicator_status_power/example/example_0217/README.md) | [D1 RED](https://oom.lt/electronic_led_0402_red) · [R4 4.7k](https://oom.lt/electronic_resistor_0402_4700_ohm) · PWR0 JUMPER-SMT_2_NC_TRACE_SILK (unmatched) |
+| [B2 · Pullups · I²C · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=500ef7&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0123](../functional_block_communication_i2c_pullups/example/example_0123/README.md) | [R1 2.2k](https://oom.lt/electronic_resistor_0402_2200_ohm) · [R2 2.2k](https://oom.lt/electronic_resistor_0402_2200_ohm) · I2C0 JUMPER-SMT_3_2-NC_TRACE_SILK (unmatched) |
 
-### Sensor blocks
+<a name="circuit-3"></a>
+### Indicator · D1 · RED
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B4 · BMI270](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=500ef7&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [bmi270](../../navigation/functional_block/sensor/motion/bmi270/README.md) / [example_0001](../functional_block_sensor_motion_bmi270/example/example_0001/README.md) | U1 BMI270 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
-
-### Configuration blocks
+The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Address bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=500ef7&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address_bias](../../navigation/functional_block/configuration/address_bias/README.md) / [example_0054](../functional_block_configuration_address_bias/example/example_0054/README.md) | [R3 100k](https://oom.lt/electronic_resistor_0402_100000_ohm) |
-| [B6 · Address bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=500ef7&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address_bias](../../navigation/functional_block/configuration/address_bias/README.md) / [example_0055](../functional_block_configuration_address_bias/example/example_0055/README.md) | [R5 100k](https://oom.lt/electronic_resistor_0402_100000_ohm) |
-| [B7 · Chip select](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=500ef7&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [chip_select](../../navigation/functional_block/configuration/chip_select/README.md) / [example_0025](../functional_block_configuration_chip_select/example/example_0025/README.md) | [R6 100k](https://oom.lt/electronic_resistor_0402_100000_ohm) |
-| [B8 · Address](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=500ef7&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0181](../functional_block_configuration_address/example/example_0181/README.md) | ADR0 JUMPER-SMT_3_1-NC_TRACE_SILK (unmatched) |
+| [B3 · Indicator · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=500ef7&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0217](../functional_block_indicator_status_power/example/example_0217/README.md) | [D1 RED](https://oom.lt/electronic_led_0402_red) · [R4 4.7k](https://oom.lt/electronic_resistor_0402_4700_ohm) · PWR0 JUMPER-SMT_2_NC_TRACE_SILK (unmatched) |
 
-### Test blocks
+<a name="circuit-4"></a>
+### Motion sensor · U1 · BMI270
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B11 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=500ef7&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0716](../functional_block_test_contact/example/example_0716/README.md) | TP1 TEST-POINT3 (unmatched) |
-| [B12 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=500ef7&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0715](../functional_block_test_contact/example/example_0715/README.md) | TP2 TEST-POINT3 (unmatched) |
-| [B13 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=500ef7&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0714](../functional_block_test_contact/example/example_0714/README.md) | TP3 TEST-POINT3 (unmatched) |
-| [B14 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=500ef7&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0717](../functional_block_test_contact/example/example_0717/README.md) | TP4 TEST-POINT3 (unmatched) |
+| [B4 · Motion sensor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=500ef7&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [bmi270](../../navigation/functional_block/sensor/motion/bmi270/README.md) / [example_0001](../functional_block_sensor_motion_bmi270/example/example_0001/README.md)<br>↳ Local bypass · C1 0.1uF · 3.3V to GND<br>↳ Local bypass · C2 0.1uF · 3.3V to GND | U1 BMI270 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
+
+<a name="circuit-5"></a>
+### Address bias · 2 × 100k
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Address bias · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=500ef7&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address_bias](../../navigation/functional_block/configuration/address_bias/README.md) / [example_0054](../functional_block_configuration_address_bias/example/example_0054/README.md) | [R3 100k](https://oom.lt/electronic_resistor_0402_100000_ohm) |
+| [B6 · Address bias · R5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=500ef7&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address_bias](../../navigation/functional_block/configuration/address_bias/README.md) / [example_0055](../functional_block_configuration_address_bias/example/example_0055/README.md) | [R5 100k](https://oom.lt/electronic_resistor_0402_100000_ohm) |
+
+<a name="circuit-6"></a>
+### Chip select · R6 · 100k
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Chip select · R6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=500ef7&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [chip_select](../../navigation/functional_block/configuration/chip_select/README.md) / [example_0025](../functional_block_configuration_chip_select/example/example_0025/README.md) | [R6 100k](https://oom.lt/electronic_resistor_0402_100000_ohm) |
+
+<a name="circuit-7"></a>
+### Address · ADR0 · JUMPER-SMT_3_1-NC_TRACE_SILK
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Address · ADR0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=500ef7&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0181](../functional_block_configuration_address/example/example_0181/README.md) | ADR0 JUMPER-SMT_3_1-NC_TRACE_SILK (unmatched) |
+
+<a name="circuit-8"></a>
+### Return only header · J2 · 1 pads
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · Return only header · J2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=500ef7&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1806](../functional_block_connector_header/example/example_1806/README.md)<br>J2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [ground](../../navigation/functional_block/connector/ground/README.md) / [header](../../navigation/functional_block/connector/ground/header/README.md) | [J2 CONN_01_1MM](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+
+<a name="circuit-9"></a>
+### Data only header · J3 · 1 pads
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · Data only header · J3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=500ef7&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2442](../functional_block_connector_header/example/example_2442/README.md)<br>J3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) | [J3 CONN_01_1MM](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+
+<a name="circuit-10"></a>
+### Test contacts · 4 × TEST-POINT3
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B11 · Test contacts · TP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=500ef7&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0716](../functional_block_test_contact/example/example_0716/README.md) | TP1 TEST-POINT3 (unmatched) |
+| [B12 · Test contacts · TP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=500ef7&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0715](../functional_block_test_contact/example/example_0715/README.md) | TP2 TEST-POINT3 (unmatched) |
+| [B13 · Test contacts · TP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=500ef7&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0714](../functional_block_test_contact/example/example_0714/README.md) | TP3 TEST-POINT3 (unmatched) |
+| [B14 · Test contacts · TP4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=500ef7&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0717](../functional_block_test_contact/example/example_0717/README.md) | TP4 TEST-POINT3 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

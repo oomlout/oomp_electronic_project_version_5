@@ -57,25 +57,27 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e683d8) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_tri_color_breakout_tri_color_led_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [rgb](../../navigation/board_pattern/lighting/rgb/README.md) / [sparkfun](../../navigation/board_pattern/lighting/rgb/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [rgb](../../navigation/board_pattern/lighting/rgb/README.md) / [example_0003](../board_pattern_lighting_rgb/example/example_0003/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Tri color LED Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Tri color LED Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Drive](#drive-blocks) | [Connector](#connector-blocks)
+[Low side transistor](#circuit-1) | [RGB control header](#circuit-2)
 
-### Drive blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · RED driver](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e683d8&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [low_side_transistor](../../navigation/functional_block/drive/low_side_transistor/README.md) / [example_0010](../functional_block_drive_low_side_transistor/example/example_0010/README.md) | Q1 2N3904 (unmatched) · R4 330 (unmatched) · LED1 Red (unmatched) · R1 36 (unmatched) |
-| [B2 · GRN driver](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e683d8&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [low_side_transistor](../../navigation/functional_block/drive/low_side_transistor/README.md) / [example_0011](../functional_block_drive_low_side_transistor/example/example_0011/README.md) | Q2 2N3904 (unmatched) · R5 330 (unmatched) · LED2 Green (unmatched) · R2 22 (unmatched) |
-| [B3 · BLU driver](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e683d8&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [low_side_transistor](../../navigation/functional_block/drive/low_side_transistor/README.md) / [example_0012](../functional_block_drive_low_side_transistor/example/example_0012/README.md) | Q3 2N3904 (unmatched) · R6 330 (unmatched) · LED3 Blue (unmatched) · R3 22 (unmatched) |
-
-### Connector blocks
+<a name="circuit-1"></a>
+### Low side transistor · 3 × 2N3904
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · RGB control](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e683d8&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2834](../functional_block_connector_header/example/example_2834/README.md) | [JP6 M05PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+| [B1 · Low side transistor · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e683d8&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [low_side_transistor](../../navigation/functional_block/drive/low_side_transistor/README.md) / [example_0010](../functional_block_drive_low_side_transistor/example/example_0010/README.md) | Q1 2N3904 (unmatched) · R4 330 (unmatched) · LED1 Red (unmatched) · R1 36 (unmatched) |
+| [B2 · Low side transistor · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e683d8&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [low_side_transistor](../../navigation/functional_block/drive/low_side_transistor/README.md) / [example_0011](../functional_block_drive_low_side_transistor/example/example_0011/README.md) | Q2 2N3904 (unmatched) · R5 330 (unmatched) · LED2 Green (unmatched) · R2 22 (unmatched) |
+| [B3 · Low side transistor · Q3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e683d8&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [low_side_transistor](../../navigation/functional_block/drive/low_side_transistor/README.md) / [example_0012](../functional_block_drive_low_side_transistor/example/example_0012/README.md) | Q3 2N3904 (unmatched) · R6 330 (unmatched) · LED3 Blue (unmatched) · R3 22 (unmatched) |
+
+<a name="circuit-2"></a>
+### RGB control header · JP6 · 5 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · RGB control header · JP6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e683d8&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2834](../functional_block_connector_header/example/example_2834/README.md)<br>JP6 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/unclassified/header/2_54_mm/README.md) | [JP6 M05PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

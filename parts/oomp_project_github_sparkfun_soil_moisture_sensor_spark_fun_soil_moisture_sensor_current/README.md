@@ -48,24 +48,34 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5ed95c) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_soil_moisture_sensor_spark_fun_soil_moisture_sensor_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [sparkfun](../../navigation/board_pattern/sensor_breakout/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [example_0025](../board_pattern_sensor_breakout/example/example_0025/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Soil Moisture Sensor modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Soil Moisture Sensor modules">](oomp_normalized/presentation/module_square.svg)
 
-[Sensor](#sensor-blocks) | [Connector](#connector-blocks)
+[Environmental sensor](#circuit-1) | [Power and data header](#circuit-2) | [Terminal](#circuit-3)
 
-### Sensor blocks
+<a name="circuit-1"></a>
+### Environmental sensor · Q1 · 2N3904
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Soil readout](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5ed95c&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [soil_moisture](../../navigation/functional_block/sensor/environmental/soil_moisture/README.md) / [example_0002](../functional_block_sensor_environmental_soil_moisture/example/example_0002/README.md) | Q1 2N3904 (unmatched) · [R2 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
-
-### Connector blocks
+The sensor measures environmental conditions and makes the readings available to the host.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Soil signal, optional header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5ed95c&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1970](../functional_block_connector_header/example/example_1970/README.md) | JP1 DNP (unmatched) |
-| [B3 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5ed95c&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0195](../functional_block_connector_terminal/example/example_0195/README.md) | JP2 M03SCREW_LOCK (unmatched) |
+| [B1 · Environmental sensor · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5ed95c&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [soil_moisture](../../navigation/functional_block/sensor/environmental/soil_moisture/README.md) / [example_0002](../functional_block_sensor_environmental_soil_moisture/example/example_0002/README.md) | Q1 2N3904 (unmatched) · [R2 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+<a name="circuit-2"></a>
+### Power and data header · JP1 · 3 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Power and data header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5ed95c&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1970](../functional_block_connector_header/example/example_1970/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | JP1 DNP (unmatched) |
+
+<a name="circuit-3"></a>
+### Terminal · JP2 · M03SCREW_LOCK
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Terminal · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5ed95c&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0195](../functional_block_connector_terminal/example/example_0195/README.md) | JP2 M03SCREW_LOCK (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

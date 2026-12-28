@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **1 of 3 eligible references (33.3%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 14 other references. The PCB contains 10 footprints. The last render placed 1 component models.
+OOMP matched **1 of 3 eligible references (33.3%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 14 other references. The PCB contains 10 footprints. The last render placed 1 component model. Check model coverage for U1, U2.
 
 ### Matched parts
 
@@ -62,25 +62,39 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b706f5) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_sd_sniffer_sd_sniffer_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [sparkfun](../../navigation/board_pattern/passive_adapter/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [example_0040](../board_pattern_passive_adapter/example/example_0040/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="SD Sniffer modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="SD Sniffer modules">](oomp_normalized/presentation/module_square.svg)
 
-[Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+[Strap](#circuit-1) | [Power and data header](#circuit-2) | [Sd card edge](#circuit-3) | [Sd socket](#circuit-4)
 
-### Configuration blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b706f5&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0898](../functional_block_configuration_strap/example/example_0898/README.md) | SJ1 SOLDERJUMPERTRACE (unmatched) |
-
-### Connector blocks
+<a name="circuit-1"></a>
+### Strap · SJ1 · SOLDERJUMPERTRACE
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b706f5&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2556](../functional_block_connector_header/example/example_2556/README.md) | [JP4 M11PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_11_pin) |
-| [B3 · Sd card edge](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b706f5&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sd_card_edge](../../navigation/functional_block/connector/sd_card_edge/README.md) / [example_0002](../functional_block_connector_sd_card_edge/example/example_0002/README.md) | U2 SD_MMC_CARDSD_PCB (unmatched) |
-| [B4 · Sd socket](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b706f5&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sd_socket](../../navigation/functional_block/connector/sd_socket/README.md) / [example_0001](../functional_block_connector_sd_socket/example/example_0001/README.md) | U1 SD_CARD_SOCKET (unmatched) |
+| [B1 · Strap · SJ1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b706f5&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0898](../functional_block_configuration_strap/example/example_0898/README.md) | SJ1 SOLDERJUMPERTRACE (unmatched) |
+
+<a name="circuit-2"></a>
+### Power and data header · JP4 · 11 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Power and data header · JP4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b706f5&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2556](../functional_block_connector_header/example/example_2556/README.md)<br>JP4 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP4 M11PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_11_pin) |
+
+<a name="circuit-3"></a>
+### Sd card edge · U2 · SD_MMC_CARDSD_PCB
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Sd card edge · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b706f5&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sd_card_edge](../../navigation/functional_block/connector/sd_card_edge/README.md) / [example_0002](../functional_block_connector_sd_card_edge/example/example_0002/README.md) | U2 SD_MMC_CARDSD_PCB (unmatched) |
+
+<a name="circuit-4"></a>
+### Sd socket · U1 · SD_CARD_SOCKET
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Sd socket · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b706f5&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sd_socket](../../navigation/functional_block/connector/sd_socket/README.md) / [example_0001](../functional_block_connector_sd_socket/example/example_0001/README.md) | U1 SD_CARD_SOCKET (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

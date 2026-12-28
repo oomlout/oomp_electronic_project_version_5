@@ -6,6 +6,8 @@ Start with [the human overview](README.md), [the board schema](config/part_detai
 
 Run `make.bat all` for the local catalogue. It checks the live electronics index once and processes each configured project through conversion, matching and the reference build. A changed catalogue or matcher invalidates saved matches. An unchanged run can reuse them. Use the default mode for this task. The assets-only mode deliberately reuses previous matches. See the [intake rules and replay](boards/matching/README.md) for evidence levels and tests.
 
+The [shared publication pass](boards/build/catalogue/README.md) follows the individual projects. Use `make.bat all --assets-only` for a full documentation build from saved CAD and matches. Use `make.bat all --catalogue-only` to restart at the shared pass. This includes diagram generation, numbered functional and pattern examples, the four atlas families, Markdown, indices, contact sheets and local checks. Keep the original harvest and its source hashes intact. A change in circuit membership requires reconciliation before building.
+
 ## Rebuild one board
 
 For queue ingestion see [Terra's runbook](boards/ingestion/README.md). The [source worker](boards/ingestion/sources/working.py) consumes completed import packets and preserves the inspected Git commit alongside each source hash.
@@ -33,9 +35,15 @@ The first command populates, converts, matches and publishes. The second just re
 
 ## Functional block research
 
+Use the [MCP circuit walkthrough](mcp_server/AI.md#find-and-compare-circuits) for pattern discovery, board decomposition and comparisons. Start with `search_board_patterns`, then use `get_board_blocks` and `compare_functional_blocks`. The [read-only adapters](boards/functional_blocks/mcp/working.py) consume the published catalogue and example registry. They leave the harvest and CAD untouched.
+
+For interfaces, connector standards, form factors and component roles, join [the atlas index](report/board_atlas/categories.json) by full project ID. Its example paths are relative to parts. Read the [evidence rules and rebuild instructions](boards/board_atlas/README.md) before changing categories. Preserve the stable example numbers. Missing entries indicate insufficient evidence under the current rules.
+
 Use the [example registry guide](boards/functional_blocks/examples/README.md) to resolve an original design ID. A functional part owns its numbered examples and their layouts. Keep the historic source IDs in the harvest evidence.
 
 See the [pattern guide](boards/functional_blocks/PATTERN_GUIDE.md) and [square viewer build instructions](boards/functional_blocks/squares/README.md). The browser reads saved catalogue data. Three examples have proposed rule bindings. Preserve recorded review status and public IDs.
+
+[Numbered board patterns](boards/functional_blocks/pattern_examples/README.md) use a technical family and one permanent example address per source board. See [connector roles and measured pitch](boards/functional_blocks/connectors/README.md) and [circuit evidence](boards/functional_blocks/circuits/README.md) before attributing a header or bypass capacitor to a device.
 
 See the [Wave A report](report/functional_blocks/harvest/wave_a/README.md), [agent instructions](boards/functional_blocks/AGENTS.md) and [build guide](boards/functional_blocks/README.md). Run `python -m boards.functional_blocks.working --check` to verify the ten approved board partitions. Query `search_functional_blocks` for assigned examples. Keep source-only examples separate from completed partitions.
 

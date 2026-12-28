@@ -48,23 +48,25 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5eaea7) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_red_bot_line_sensor_red_bot_line_sensor_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [sparkfun](../../navigation/board_pattern/sensor_breakout/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [example_0024](../board_pattern_sensor_breakout/example/example_0024/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Red Bot Line Sensor modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Red Bot Line Sensor modules">](oomp_normalized/presentation/module_square.svg)
 
-[Sensor](#sensor-blocks) | [Connector](#connector-blocks)
+[Optical sensor](#circuit-1) | [Power and data header](#circuit-2)
 
-### Sensor blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Line sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5eaea7&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [reflective](../../navigation/functional_block/sensor/optical/reflective/README.md) / [qre1113](../../navigation/functional_block/sensor/optical/reflective/qre1113/README.md) / [example_0002](../functional_block_sensor_optical_reflective_qre1113/example/example_0002/README.md) | U1 QRE1113SMD-W (unmatched) · [R1 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [R2 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
-
-### Connector blocks
+<a name="circuit-1"></a>
+### Optical sensor · U1 · QRE1113SMD-W
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Line sensor output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5eaea7&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1969](../functional_block_connector_header/example/example_1969/README.md) | JP1 M031X03_SMD_RA_MALE_POST_SMALLER (unmatched) |
+| [B1 · Optical sensor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5eaea7&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [reflective](../../navigation/functional_block/sensor/optical/reflective/README.md) / [qre1113](../../navigation/functional_block/sensor/optical/reflective/qre1113/README.md) / [example_0002](../functional_block_sensor_optical_reflective_qre1113/example/example_0002/README.md) | U1 QRE1113SMD-W (unmatched) · [R1 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [R2 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+<a name="circuit-2"></a>
+### Power and data header · JP1 · 3 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Power and data header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5eaea7&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1969](../functional_block_connector_header/example/example_1969/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | JP1 M031X03_SMD_RA_MALE_POST_SMALLER (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

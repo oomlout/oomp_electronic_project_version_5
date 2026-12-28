@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **1 of 2 eligible references (50.0%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 11 other references. The PCB contains 9 footprints. The last render placed 1 component models.
+OOMP matched **1 of 2 eligible references (50.0%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 11 other references. The PCB contains 9 footprints. The last render placed 1 component model. Check model coverage for U1.
 
 ### Matched parts
 
@@ -61,18 +61,25 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=056a18) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_sd_mmc_breakout_sd_mmc_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [sparkfun](../../navigation/board_pattern/passive_adapter/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [example_0001](../board_pattern_passive_adapter/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="SD MMC Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="SD MMC Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks)
+[Power and data header](#circuit-1) | [Sd card](#circuit-2)
 
-### Connector blocks
+<a name="circuit-1"></a>
+### Power and data header · JP5 · 10 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=056a18&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1337](../functional_block_connector_header/example/example_1337/README.md) | [JP5 M10"](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) |
-| [B2 · Sd card](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=056a18&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sd_card](../../navigation/functional_block/connector/sd_card/README.md) / [example_0001](../functional_block_connector_sd_card/example/example_0001/README.md) | U1 SD_CARD_SOCKET (unmatched) |
+| [B1 · Power and data header · JP5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=056a18&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1337](../functional_block_connector_header/example/example_1337/README.md)<br>JP5 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP5 M10"](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) |
+
+<a name="circuit-2"></a>
+### Sd card · U1 · SD_CARD_SOCKET
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Sd card · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=056a18&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sd_card](../../navigation/functional_block/connector/sd_card/README.md) / [example_0001](../functional_block_connector_sd_card/example/example_0001/README.md) | U1 SD_CARD_SOCKET (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

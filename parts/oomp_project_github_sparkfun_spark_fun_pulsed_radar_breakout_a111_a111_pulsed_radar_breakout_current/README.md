@@ -54,54 +54,74 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=259aa0) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_pulsed_radar_breakout_a111_a111_pulsed_radar_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [spi](../../navigation/board_pattern/sensor_breakout/spi/README.md) / [sparkfun](../../navigation/board_pattern/sensor_breakout/spi/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [spi](../../navigation/board_pattern/sensor_breakout/spi/README.md) / [example_0001](../board_pattern_sensor_breakout_spi/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="A111 Pulsed Radar Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="A111 Pulsed Radar Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Clock](#clock-blocks) | [Power supply](#power-supply-blocks) | [Sensor](#sensor-blocks) | [Analog](#analog-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks) | [Level translation](#level-translation-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [SPI](../interface_digital_spi/example/example_0061/README.md) |
+| [Component role](../component_role/README.md) | [Input bypass capacitor](../component_role_power_supply_input_bypass_capacitor/example/example_0090/README.md) · [Output bypass capacitor](../component_role_power_supply_output_bypass_capacitor/example/example_0092/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0120/README.md) |
 
-### Clock blocks
+[Crystal network](#circuit-1) | [Linear regulator](#circuit-2) | [Radar sensor](#circuit-3) | [Rail bias](#circuit-4) | [Supply select](#circuit-5) | [SPI header](#circuit-6) | [SPI header](#circuit-7) | [Txb0108](#circuit-8)
+
+<a name="circuit-1"></a>
+### Crystal network · Y1 · 26MHz
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Radar clock](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=259aa0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [crystal_network](../../navigation/functional_block/clock/crystal_network/README.md) / [example_0015](../functional_block_clock_crystal_network/example/example_0015/README.md) | [Y1 26MHz](https://oom.lt/electronic_crystal_3225_surface_mount_4_pin_26_mhz_20_pf) (candidate) · [C3 10pF](https://oom.lt/electronic_capacitor_0603_10_pico_farad) · [C4 10pF](https://oom.lt/electronic_capacitor_0603_10_pico_farad) |
+| [B1 · Crystal network · Y1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=259aa0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [crystal_network](../../navigation/functional_block/clock/crystal_network/README.md) / [example_0015](../functional_block_clock_crystal_network/example/example_0015/README.md) | Y1 26MHz (unmatched) · [C3 10pF](https://oom.lt/electronic_capacitor_0603_10_pico_farad) · [C4 10pF](https://oom.lt/electronic_capacitor_0603_10_pico_farad) |
 
-### Power supply blocks
+<a name="circuit-2"></a>
+### Linear regulator · U2 · AP2127K-1.8V
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · AP2127K-1.8V](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=259aa0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [ap2127](../../navigation/functional_block/power_supply/linear_regulator/ap2127/README.md) / [example_0028](../functional_block_power_supply_linear_regulator_ap2127/example/example_0028/README.md) | U2 AP2127K-1.8V (unmatched) · [C10 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C9 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
-
-### Sensor blocks
+A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · A111](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=259aa0&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [radar](../../navigation/functional_block/sensor/radar/README.md) / [a111](../../navigation/functional_block/sensor/radar/a111/README.md) / [example_0001](../functional_block_sensor_radar_a111/example/example_0001/README.md) | U1 A111 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C7 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C6 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C8 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B2 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=259aa0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [ap2127](../../navigation/functional_block/power_supply/linear_regulator/ap2127/README.md) / [example_0028](../functional_block_power_supply_linear_regulator_ap2127/example/example_0028/README.md)<br>↳ Input bypass · C9 1.0uF · VIN to GND<br>↳ Output bypass · C10 1.0uF · 1.8V to GND | U2 AP2127K-1.8V (unmatched) · [C10 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C9 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
-### Analog blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B4 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=259aa0&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1020](../functional_block_analog_rail_bias/example/example_1020/README.md) | [R1 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) |
-
-### Configuration blocks
+<a name="circuit-3"></a>
+### Radar sensor · U1 · A111
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Supply select](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=259aa0&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [supply_select](../../navigation/functional_block/configuration/supply_select/README.md) / [example_0014](../functional_block_configuration_supply_select/example/example_0014/README.md) | BYP0 JUMPER-SMT_2_NO_SILK (unmatched) |
+| [B3 · Radar sensor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=259aa0&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [radar](../../navigation/functional_block/sensor/radar/README.md) / [a111](../../navigation/functional_block/sensor/radar/a111/README.md) / [example_0001](../functional_block_sensor_radar_a111/example/example_0001/README.md) | U1 A111 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C7 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C6 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C8 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B6 · Breakout](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=259aa0&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [breakout](../../navigation/functional_block/connector/header/breakout/README.md) / [example_0001](../functional_block_connector_header_breakout/example/example_0001/README.md) | [J1 CONN_09NO_SILK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_9_pin) |
-| [B7 · Raspberry pi](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=259aa0&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [raspberry_pi](../../navigation/functional_block/connector/header/raspberry_pi/README.md) / [example_0016](../functional_block_connector_header_raspberry_pi/example/example_0016/README.md) | J4 RASPBERRYPI-26-PIN-GPIO (unmatched) |
-
-### Level translation blocks
+<a name="circuit-4"></a>
+### Rail bias · R1 · 100k
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B8 · Txb0108](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=259aa0&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [txb0108](../../navigation/functional_block/level_translation/integrated/txb0108/README.md) / [example_0003](../functional_block_level_translation_integrated_txb0108/example/example_0003/README.md) | U4 TXB0108DQSR (unmatched) |
+| [B4 · Rail bias · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=259aa0&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1020](../functional_block_analog_rail_bias/example/example_1020/README.md) | [R1 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+
+<a name="circuit-5"></a>
+### Supply select · BYP0 · JUMPER-SMT_2_NO_SILK
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Supply select · BYP0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=259aa0&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [supply_select](../../navigation/functional_block/configuration/supply_select/README.md) / [example_0014](../functional_block_configuration_supply_select/example/example_0014/README.md) | BYP0 JUMPER-SMT_2_NO_SILK (unmatched) |
+
+<a name="circuit-6"></a>
+### SPI header · J1 · 9 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · SPI header · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=259aa0&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [breakout](../../navigation/functional_block/connector/header/breakout/README.md) / [example_0001](../functional_block_connector_header_breakout/example/example_0001/README.md)<br>J1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [spi](../../navigation/functional_block/connector/spi/README.md) / [header](../../navigation/functional_block/connector/spi/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/spi/header/2_54_mm/README.md) | [J1 CONN_09NO_SILK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_9_pin) |
+
+<a name="circuit-7"></a>
+### SPI header · J4 · 2 × 13 · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · SPI header · J4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=259aa0&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [raspberry_pi](../../navigation/functional_block/connector/header/raspberry_pi/README.md) / [example_0016](../functional_block_connector_header_raspberry_pi/example/example_0016/README.md)<br>J4 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [spi](../../navigation/functional_block/connector/spi/README.md) / [header](../../navigation/functional_block/connector/spi/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/spi/header/2_54_mm/README.md) / [dual_row](../../navigation/functional_block/connector/spi/header/2_54_mm/dual_row/README.md) | J4 RASPBERRYPI-26-PIN-GPIO (unmatched) |
+
+<a name="circuit-8"></a>
+### Txb0108 · U4 · TXB0108DQSR
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Txb0108 · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=259aa0&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [txb0108](../../navigation/functional_block/level_translation/integrated/txb0108/README.md) / [example_0003](../functional_block_level_translation_integrated_txb0108/example/example_0003/README.md) | U4 TXB0108DQSR (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

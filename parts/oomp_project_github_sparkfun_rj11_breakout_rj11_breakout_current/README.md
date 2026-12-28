@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **6 of 8 eligible references (75.0%)**. Those matches cover 2 distinct catalogue entries. The matcher excluded 7 other references. The PCB contains 15 footprints. The last render placed 2 component models.
+OOMP matched **6 of 8 eligible references (75.0%)**. Those matches cover 2 distinct catalogue entries. The matcher excluded 7 other references. The PCB contains 15 footprints. The last render placed 2 component models. Check model coverage for JP1, JP3. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -63,20 +63,27 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=54d1d0) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_rj11_breakout_rj11_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [sparkfun](../../navigation/board_pattern/passive_adapter/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [example_0015](../board_pattern_passive_adapter/example/example_0015/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="RJ11 Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="RJ11 Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks)
+[Data only header](#circuit-1) | [Modular](#circuit-2)
 
-### Connector blocks
+<a name="circuit-1"></a>
+### Data only header · 2 × 6 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=54d1d0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1854](../functional_block_connector_header/example/example_1854/README.md) | [JP2 Pins](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
-| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=54d1d0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1855](../functional_block_connector_header/example/example_1855/README.md) | [JP4 Pins](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
-| [B3 · Modular](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=54d1d0&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [modular](../../navigation/functional_block/connector/modular/README.md) / [example_0015](../functional_block_connector_modular/example/example_0015/README.md) | JP1 RJ11 (unmatched) |
-| [B4 · Modular](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=54d1d0&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [modular](../../navigation/functional_block/connector/modular/README.md) / [example_0016](../functional_block_connector_modular/example/example_0016/README.md) | JP3 RJ11 (unmatched) |
+| [B1 · Data only header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=54d1d0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1854](../functional_block_connector_header/example/example_1854/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/data/header/2_54_mm/README.md) | [JP2 Pins](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B2 · Data only header · JP4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=54d1d0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1855](../functional_block_connector_header/example/example_1855/README.md)<br>JP4 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/data/header/2_54_mm/README.md) | [JP4 Pins](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+
+<a name="circuit-2"></a>
+### Modular · 2 × RJ11
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Modular · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=54d1d0&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [modular](../../navigation/functional_block/connector/modular/README.md) / [example_0015](../functional_block_connector_modular/example/example_0015/README.md) | JP1 RJ11 (unmatched) |
+| [B4 · Modular · JP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=54d1d0&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [modular](../../navigation/functional_block/connector/modular/README.md) / [example_0016](../functional_block_connector_modular/example/example_0016/README.md) | JP3 RJ11 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

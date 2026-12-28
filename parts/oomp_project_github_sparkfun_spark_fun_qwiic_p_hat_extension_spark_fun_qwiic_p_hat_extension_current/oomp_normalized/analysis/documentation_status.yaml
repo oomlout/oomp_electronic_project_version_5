@@ -7,13 +7,16 @@ function:
 - breakout
 function_source: inferred
 complexity: moderate
-interface: []
+interface:
+- interface_digital_i2c
+- interface_digital_spi
+- interface_digital_uart
 form_factor:
-- HAT
-- Qwiic
-- Portrait
-block_part_id: []
-functional_blocks: pending
+- form_factor_raspberry_pi_hat
+block_part_id:
+- functional_block_connector_host_raspberry_pi
+- functional_block_connector_i2c_qwiic
+functional_blocks: available
 width: 65.0
 height: 78.419
 components: 4
@@ -69,14 +72,17 @@ status:
     - parts/oomp_project_github_sparkfun_spark_fun_qwiic_p_hat_extension_spark_fun_qwiic_p_hat_extension_current/oomp_normalized/mcp_assets/routing.json
     next_action: Cross-check connector numbering, signal roles and supplies against schematic pins.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_sparkfun_spark_fun_qwiic_p_hat_extension_spark_fun_qwiic_p_hat_extension_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_sparkfun_spark_fun_qwiic_p_hat_extension_spark_fun_qwiic_p_hat_extension_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_sparkfun_spark_fun_qwiic_p_hat_extension_spark_fun_qwiic_p_hat_extension_current/oomp_normalized/presentation/previews/survey.webp
     - parts/oomp_project_github_sparkfun_spark_fun_qwiic_p_hat_extension_spark_fun_qwiic_p_hat_extension_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_sparkfun_spark_fun_qwiic_p_hat_extension_spark_fun_qwiic_p_hat_extension_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -85,3 +91,11 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Portrait
+connector_standard:
+- connector_standard_expansion_raspberry_pi_40_pin
+- connector_standard_i2c_qwiic
+component_role: []
+board_pattern:
+- board_pattern_interface_shield_i2c

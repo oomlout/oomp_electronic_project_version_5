@@ -8,15 +8,27 @@ function:
 function_source: inferred
 complexity: moderate
 interface:
-- I2C
-form_factor:
-- shield
-- Portrait
-block_part_id: []
-functional_blocks: pending
+- interface_digital_i2c
+- interface_digital_uart
+- interface_industrial_rs485
+form_factor: []
+block_part_id:
+- functional_block_analog_capacitor
+- functional_block_analog_rail_bias
+- functional_block_analog_resistor
+- functional_block_communication_optocoupler
+- functional_block_communication_rs485_max3485
+- functional_block_communication_rs485_termination
+- functional_block_connector_header
+- functional_block_connector_xlr
+- functional_block_level_translation_integrated_txb0104
+- functional_block_power_supply_bypass
+- functional_block_power_supply_isolated_converter
+- functional_block_test_contact
+functional_blocks: available
 width: 60.96
 height: 68.58
-components: 29
+components: 30
 pins: 60
 layers: 2
 tracks: 248
@@ -64,14 +76,17 @@ status:
     - parts/oomp_project_github_sparkfun_spark_fun_esp32_thing_plus_dmx_to_led_shield_spark_fun_esp32_thing_plus_dmx_to_led_shield_current/oomp_normalized/mcp_assets/routing.json
     next_action: Cross-check connector numbering, signal roles and supplies against schematic pins.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_sparkfun_spark_fun_esp32_thing_plus_dmx_to_led_shield_spark_fun_esp32_thing_plus_dmx_to_led_shield_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_sparkfun_spark_fun_esp32_thing_plus_dmx_to_led_shield_spark_fun_esp32_thing_plus_dmx_to_led_shield_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_sparkfun_spark_fun_esp32_thing_plus_dmx_to_led_shield_spark_fun_esp32_thing_plus_dmx_to_led_shield_current/oomp_normalized/presentation/previews/board.webp
     - parts/oomp_project_github_sparkfun_spark_fun_esp32_thing_plus_dmx_to_led_shield_spark_fun_esp32_thing_plus_dmx_to_led_shield_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_sparkfun_spark_fun_esp32_thing_plus_dmx_to_led_shield_spark_fun_esp32_thing_plus_dmx_to_led_shield_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -80,3 +95,9 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Portrait
+connector_standard: []
+component_role: []
+board_pattern:
+- board_pattern_interface_shield_rs485

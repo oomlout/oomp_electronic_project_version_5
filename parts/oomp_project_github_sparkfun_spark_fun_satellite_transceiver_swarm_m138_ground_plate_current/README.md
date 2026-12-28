@@ -29,7 +29,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **2 of 2 eligible references (100.0%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 26 other references. The PCB contains 28 footprints. The last render placed 0 component models.
+OOMP matched **2 of 2 eligible references (100.0%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 26 other references. The PCB contains 28 footprints. The last render placed 0 component models. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -55,9 +55,11 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=df9be8) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_satellite_transceiver_swarm_m138_ground_plate_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [unclassified](../../navigation/board_pattern/unclassified/README.md) / [sparkfun](../../navigation/board_pattern/unclassified/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [unclassified](../../navigation/board_pattern/unclassified/README.md) / [example_0001](../board_pattern_unclassified/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Ground Plate modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Ground Plate modules">](oomp_normalized/presentation/module_square.svg)
+
+**Still to verify** · Ground structure needs antenna review
 
 Circuit membership remains unverified.
 <!-- square:end -->

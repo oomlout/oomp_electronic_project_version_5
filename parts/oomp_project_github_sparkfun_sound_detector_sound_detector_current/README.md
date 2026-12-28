@@ -60,46 +60,75 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39cfa9) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_sound_detector_sound_detector_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [sparkfun](../../navigation/board_pattern/audio/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0012](../board_pattern_audio/example/example_0012/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="sound detector modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="sound detector modules">](oomp_normalized/presentation/module_square.svg)
 
-[Audio](#audio-blocks) | [Analog](#analog-blocks) | [Indicator](#indicator-blocks) | [Connector](#connector-blocks) | [Power supply](#power-supply-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0180/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0211/README.md) |
 
-### Audio blocks
+[Microphone](#circuit-1) | [Amplifier](#circuit-2) | [Filter](#circuit-3) | [Rail bias](#circuit-4) | [Resistor](#circuit-5) | [Activity](#circuit-6) | [GPIO header](#circuit-7) | [VCC rail bypass](#circuit-8)
+
+<a name="circuit-1"></a>
+### Microphone · MIC1 · MIC9.7MM
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Microphone input](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39cfa9&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [microphone](../../navigation/functional_block/audio/microphone/README.md) / [example_0021](../functional_block_audio_microphone/example/example_0021/README.md) | MIC1 MIC9.7MM (unmatched) · [R1 2.2k](https://oom.lt/electronic_resistor_0603_2200_ohm) · [C2 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) · [R2 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
-| [B2 · Sound detection](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39cfa9&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [example_0041](../functional_block_audio_amplifier/example/example_0041/README.md) | IC1 LMV324 (unmatched) · [R3 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · R17 GAIN (unmatched) · [R5 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R6 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R19 100](https://oom.lt/electronic_resistor_0603_100_ohm) |
-| [B3 · Envelope detector](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39cfa9&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [filter](../../navigation/functional_block/audio/filter/README.md) / [example_0010](../functional_block_audio_filter/example/example_0010/README.md) | [D1 RB751](https://oom.lt/electronic_diode_schottky_sod_523) (candidate) · [D2 RB751](https://oom.lt/electronic_diode_schottky_sod_523) (candidate) · [R7 22K](https://oom.lt/electronic_resistor_0603_22000_ohm) · [R4 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C4 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [R8 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [R9 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C1 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) |
+| [B1 · Microphone · MIC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39cfa9&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [microphone](../../navigation/functional_block/audio/microphone/README.md) / [example_0021](../functional_block_audio_microphone/example/example_0021/README.md) | MIC1 MIC9.7MM (unmatched) · [R1 2.2k](https://oom.lt/electronic_resistor_0603_2200_ohm) · [C2 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) · [R2 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
 
-### Analog blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B4 · Gate reference](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39cfa9&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1116](../functional_block_analog_rail_bias/example/example_1116/README.md) | [R11 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · [R12 3.3k](https://oom.lt/electronic_resistor_0603_3300_ohm) |
-| [B5 · Gate feedback](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39cfa9&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0674](../functional_block_analog_resistor/example/example_0674/README.md) | [R13 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R14 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · [R15 100](https://oom.lt/electronic_resistor_0603_100_ohm) |
-| [B7 · Resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39cfa9&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0675](../functional_block_analog_resistor/example/example_0675/README.md) | [R18 100](https://oom.lt/electronic_resistor_0603_100_ohm) |
-| [B8 · Resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39cfa9&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0676](../functional_block_analog_resistor/example/example_0676/README.md) | [R10 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
-
-### Indicator blocks
+<a name="circuit-2"></a>
+### Amplifier · IC1 · LMV324
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39cfa9&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0473](../functional_block_indicator_activity/example/example_0473/README.md) | [D3 RED](https://oom.lt/electronic_led_0603_red) · [R16 2.2k](https://oom.lt/electronic_resistor_0603_2200_ohm) · SJ1 Disable LED (unmatched) |
+| [B2 · Amplifier · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39cfa9&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [example_0041](../functional_block_audio_amplifier/example/example_0041/README.md) | IC1 LMV324 (unmatched) · [R3 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · R17 GAIN (unmatched) · [R5 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R6 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R19 100](https://oom.lt/electronic_resistor_0603_100_ohm) |
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B9 · Audio, envelope and gate](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39cfa9&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1659](../functional_block_connector_header/example/example_1659/README.md) | [JP1 IO Connector](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
-
-### Power supply blocks
+<a name="circuit-3"></a>
+### Filter · D1 · RB751
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B10 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39cfa9&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1031](../functional_block_power_supply_bypass/example/example_1031/README.md) | [C3 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B3 · Filter · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39cfa9&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [filter](../../navigation/functional_block/audio/filter/README.md) / [example_0010](../functional_block_audio_filter/example/example_0010/README.md) | D1 RB751 (unmatched) · D2 RB751 (unmatched) · [R7 22K](https://oom.lt/electronic_resistor_0603_22000_ohm) · [R4 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C4 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [R8 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [R9 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C1 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) |
+
+<a name="circuit-4"></a>
+### Rail bias · R11 · 100k
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Rail bias · R11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39cfa9&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1116](../functional_block_analog_rail_bias/example/example_1116/README.md) | [R11 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · [R12 3.3k](https://oom.lt/electronic_resistor_0603_3300_ohm) |
+
+<a name="circuit-5"></a>
+### Resistor · 2 × 1K · 100
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Resistor · R13](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39cfa9&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0674](../functional_block_analog_resistor/example/example_0674/README.md) | [R13 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R14 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · [R15 100](https://oom.lt/electronic_resistor_0603_100_ohm) |
+| [B7 · Resistor · R18](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39cfa9&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0675](../functional_block_analog_resistor/example/example_0675/README.md) | [R18 100](https://oom.lt/electronic_resistor_0603_100_ohm) |
+| [B8 · Resistor · R10](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39cfa9&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0676](../functional_block_analog_resistor/example/example_0676/README.md) | [R10 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+
+<a name="circuit-6"></a>
+### Activity · D3 · RED
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Activity · D3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39cfa9&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0473](../functional_block_indicator_activity/example/example_0473/README.md) | [D3 RED](https://oom.lt/electronic_led_0603_red) · [R16 2.2k](https://oom.lt/electronic_resistor_0603_2200_ohm) · SJ1 Disable LED (unmatched) |
+
+<a name="circuit-7"></a>
+### GPIO header · JP1 · 5 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · GPIO header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39cfa9&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1659](../functional_block_connector_header/example/example_1659/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/gpio/header/2_54_mm/README.md) | [JP1 IO Connector](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+
+<a name="circuit-8"></a>
+### VCC rail bypass · C3 · 1.0uF
+
+A bypass capacitor sits between a rail and its return.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · VCC rail bypass · C3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39cfa9&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1031](../functional_block_power_supply_bypass/example/example_1031/README.md) | [C3 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

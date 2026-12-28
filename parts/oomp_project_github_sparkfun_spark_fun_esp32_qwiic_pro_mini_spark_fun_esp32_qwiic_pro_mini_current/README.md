@@ -57,52 +57,93 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7c6de6) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_esp32_qwiic_pro_mini_spark_fun_esp32_qwiic_pro_mini_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [wifi](../../navigation/board_pattern/mcu_breakout/wifi/README.md) / [sparkfun](../../navigation/board_pattern/mcu_breakout/wifi/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [wifi](../../navigation/board_pattern/mcu_breakout/wifi/README.md) / [example_0003](../board_pattern_mcu_breakout_wifi/example/example_0003/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="SparkFun Qwiic Pro Mini - ESP32 modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="SparkFun Qwiic Pro Mini - ESP32 modules">](oomp_normalized/presentation/module_square.svg)
 
-[Programming](#programming-blocks) | [Communication](#communication-blocks) | [Indicator](#indicator-blocks) | [Controller](#controller-blocks) | [Power supply](#power-supply-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [UART](../interface_digital_uart/example/example_0261/README.md) |
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0399/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0445/README.md) · [Input bypass capacitor](../component_role_power_supply_input_bypass_capacitor/example/example_0289/README.md) · [Output bypass capacitor](../component_role_power_supply_output_bypass_capacitor/example/example_0302/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0391/README.md) · [Reset bias resistor](../component_role_programming_reset_bias_resistor/example/example_0182/README.md) · [Reset switch](../component_role_programming_reset_switch/example/example_0156/README.md) |
 
-### Programming blocks
+[Reset](#circuit-1) | [Pullups · I²C](#circuit-2) | [Activity](#circuit-3) | [Indicator](#circuit-4) | [Microcontroller](#circuit-5) | [Linear regulator](#circuit-6) | [GPIO header](#circuit-7) | [I²C · JST](#circuit-8) | [UART header](#circuit-9) | [Boot](#circuit-10)
+
+<a name="circuit-1"></a>
+### Reset · SW1 · Reset
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Reset](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7c6de6&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0164](../functional_block_programming_reset/example/example_0164/README.md) | SW1 Reset (unmatched) · [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C3 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
-| [B11 · Boot](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7c6de6&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [boot](../../navigation/functional_block/programming/boot/README.md) / [example_0025](../functional_block_programming_boot/example/example_0025/README.md) | SW2 Boot (unmatched) |
+| [B1 · Reset · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7c6de6&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0164](../functional_block_programming_reset/example/example_0164/README.md) | SW1 Reset (unmatched) · [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C3 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
-### Communication blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Qwiic bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7c6de6&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0224](../functional_block_communication_i2c_pullups/example/example_0224/README.md) | [R3 2.2k](https://oom.lt/electronic_resistor_0603_2200_ohm) · [R4 2.2k](https://oom.lt/electronic_resistor_0603_2200_ohm) |
-
-### Indicator blocks
+<a name="circuit-2"></a>
+### Pullups · I²C · R3 · 2.2k
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7c6de6&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0651](../functional_block_indicator_activity/example/example_0651/README.md) | [D1 Green](https://oom.lt/electronic_led_0603_green) · [R2 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) |
-| [B4 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7c6de6&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0263](../functional_block_indicator_status_power/example/example_0263/README.md) | [D2 Red](https://oom.lt/electronic_led_0603_red) · [R5 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) · JP1 PWR (unmatched) |
+| [B2 · Pullups · I²C · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7c6de6&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0224](../functional_block_communication_i2c_pullups/example/example_0224/README.md) | [R3 2.2k](https://oom.lt/electronic_resistor_0603_2200_ohm) · [R4 2.2k](https://oom.lt/electronic_resistor_0603_2200_ohm) |
 
-### Controller blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B5 · ESP32-PICO-V3-02](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7c6de6&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [esp32](../../navigation/functional_block/controller/microcontroller/esp32/README.md) / [example_0047](../functional_block_controller_microcontroller_esp32/example/example_0047/README.md) | U1 ESP32-PICO-V3-02 (unmatched) |
-
-### Power supply blocks
+<a name="circuit-3"></a>
+### Activity · D1 · Green
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · AP2112K-3.3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7c6de6&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [ap2112k](../../navigation/functional_block/power_supply/linear_regulator/ap2112k/README.md) / [example_0106](../functional_block_power_supply_linear_regulator_ap2112k/example/example_0106/README.md) | [U2 AP2112K-3.3](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) · [C2 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C1 10uF](https://oom.lt/electronic_capacitor_0603_10_micro_farad) · [C6 10uF](https://oom.lt/electronic_capacitor_0603_10_micro_farad) |
+| [B3 · Activity · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7c6de6&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0651](../functional_block_indicator_activity/example/example_0651/README.md) | [D1 Green](https://oom.lt/electronic_led_0603_green) · [R2 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) |
 
-### Connector blocks
+<a name="circuit-4"></a>
+### Indicator · D2 · Red
+
+The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · ESP32 pins and rails](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7c6de6&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2169](../functional_block_connector_header/example/example_2169/README.md) | [J2 Conn_01x12](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_12_pin) |
-| [B8 · ESP32 pins and reset](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7c6de6&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2170](../functional_block_connector_header/example/example_2170/README.md) | [J3 Conn_01x12](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_12_pin) |
-| [B9 · Qwiic](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7c6de6&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [qwiic](../../navigation/functional_block/connector/i2c/qwiic/README.md) / [example_0109](../functional_block_connector_i2c_qwiic/example/example_0109/README.md) | J5 Qwiic_Vertical (unmatched) |
-| [B10 · Uart](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7c6de6&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [uart](../../navigation/functional_block/connector/uart/README.md) / [example_0025](../functional_block_connector_uart/example/example_0025/README.md) | [J1 Conn_01x06](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B4 · Indicator · D2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7c6de6&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0263](../functional_block_indicator_status_power/example/example_0263/README.md) | [D2 Red](https://oom.lt/electronic_led_0603_red) · [R5 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) · JP1 PWR (unmatched) |
+
+<a name="circuit-5"></a>
+### Microcontroller · U1 · ESP32-PICO-V3-02
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Microcontroller · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7c6de6&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [esp32](../../navigation/functional_block/controller/microcontroller/esp32/README.md) / [example_0047](../functional_block_controller_microcontroller_esp32/example/example_0047/README.md) | U1 ESP32-PICO-V3-02 (unmatched) |
+
+<a name="circuit-6"></a>
+### Linear regulator · U2 · AP2112K-3.3
+
+A linear regulator reduces an input voltage to a regulated output.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7c6de6&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [ap2112k](../../navigation/functional_block/power_supply/linear_regulator/ap2112k/README.md) / [example_0106](../functional_block_power_supply_linear_regulator_ap2112k/example/example_0106/README.md)<br>↳ Input bypass · C1 10uF · VCC to GND<br>↳ Input bypass · C2 1.0uF · VCC to GND<br>↳ Output bypass · C6 10uF · +3.3V to GND | [U2 AP2112K-3.3](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) · [C2 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C1 10uF](https://oom.lt/electronic_capacitor_0603_10_micro_farad) · [C6 10uF](https://oom.lt/electronic_capacitor_0603_10_micro_farad) |
+
+<a name="circuit-7"></a>
+### GPIO header · 2 × 12 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · GPIO header · J2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7c6de6&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2169](../functional_block_connector_header/example/example_2169/README.md)<br>J2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/gpio/header/2_54_mm/README.md) | [J2 Conn_01x12](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_12_pin) |
+| [B8 · GPIO header · J3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7c6de6&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2170](../functional_block_connector_header/example/example_2170/README.md)<br>J3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/gpio/header/2_54_mm/README.md) | [J3 Conn_01x12](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_12_pin) |
+
+<a name="circuit-8"></a>
+### I²C · JST · J5 · 4 pads · 1 mm
+
+This connector exposes the I²C clock and data lines.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · I²C · JST · J5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7c6de6&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [qwiic](../../navigation/functional_block/connector/i2c/qwiic/README.md) / [example_0109](../functional_block_connector_i2c_qwiic/example/example_0109/README.md)<br>J5 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [jst](../../navigation/functional_block/connector/i2c/jst/README.md) / [1_mm](../../navigation/functional_block/connector/i2c/jst/1_mm/README.md) | J5 Qwiic_Vertical (unmatched) |
+
+<a name="circuit-9"></a>
+### UART header · J1 · 6 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · UART header · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7c6de6&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [uart](../../navigation/functional_block/connector/uart/README.md) / [example_0025](../functional_block_connector_uart/example/example_0025/README.md)<br>J1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [uart](../../navigation/functional_block/connector/uart/README.md) / [header](../../navigation/functional_block/connector/uart/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/uart/header/2_54_mm/README.md) | [J1 Conn_01x06](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+
+<a name="circuit-10"></a>
+### Boot · SW2 · Boot
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B11 · Boot · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7c6de6&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [boot](../../navigation/functional_block/programming/boot/README.md) / [example_0025](../functional_block_programming_boot/example/example_0025/README.md) | SW2 Boot (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

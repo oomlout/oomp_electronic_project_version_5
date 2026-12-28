@@ -7,17 +7,44 @@ function:
 function_source: inferred
 complexity: complex
 interface:
-- I2C
-- UART
-- USB
-form_factor:
-- Landscape
-block_part_id: []
-functional_blocks: pending
+- interface_digital_i2c
+- interface_digital_spi
+- interface_digital_uart
+- interface_digital_usb
+- interface_programming_jtag
+- interface_programming_swd
+form_factor: []
+block_part_id:
+- functional_block_analog_capacitor
+- functional_block_analog_diode
+- functional_block_analog_rail_bias
+- functional_block_analog_transistor
+- functional_block_clock_oscillator
+- functional_block_clock_resonator
+- functional_block_communication_i2c_pullups
+- functional_block_configuration_strap
+- functional_block_connector_barrel
+- functional_block_connector_header
+- functional_block_connector_i2c_qwiic
+- functional_block_connector_usb
+- functional_block_controller_microcontroller_fe310
+- functional_block_indicator_activity
+- functional_block_indicator_status_power
+- functional_block_input_switch
+- functional_block_memory_flash
+- functional_block_power_supply_bypass
+- functional_block_power_supply_linear_regulator_ap2112
+- functional_block_power_supply_linear_regulator_ap2127
+- functional_block_power_supply_linear_regulator_lm1117
+- functional_block_programming_debug_controller
+- functional_block_programming_reset_bias
+- functional_block_protection_overcurrent
+- functional_block_test_contact
+functional_blocks: available
 width: 68.58
 height: 53.34
 components: 76
-pins: 108
+pins: 102
 layers: 2
 tracks: 900
 vias: 214
@@ -70,14 +97,17 @@ status:
     - parts/oomp_project_github_sparkfun_red_v_red_five_current/oomp_normalized/mcp_assets/routing.json
     next_action: Resolve blank pin nets against the schematic.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_sparkfun_red_v_red_five_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_sparkfun_red_v_red_five_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_sparkfun_red_v_red_five_current/oomp_normalized/presentation/previews/board.webp
     - parts/oomp_project_github_sparkfun_red_v_red_five_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_sparkfun_red_v_red_five_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -86,3 +116,21 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Landscape
+connector_standard:
+- connector_standard_i2c_qwiic
+- connector_standard_programming_cortex_debug
+component_role:
+- component_role_communication_i2c_bus_pull_up_resistor
+- component_role_connector_usb_receptacle
+- component_role_indicator_current_limiting_resistor
+- component_role_indicator_led
+- component_role_power_supply_input_bypass_capacitor
+- component_role_power_supply_local_bypass_capacitor
+- component_role_power_supply_output_bypass_capacitor
+- component_role_power_supply_regulating_element
+- component_role_programming_reset_bias_resistor
+- component_role_programming_reset_switch
+board_pattern:
+- board_pattern_mcu_breakout

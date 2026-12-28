@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **11 of 14 eligible references (78.6%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 25 other references. The PCB contains 36 footprints. Assembly placement coverage is unavailable.
+OOMP matched **11 of 14 eligible references (78.6%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 25 other references. The PCB contains 36 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -50,25 +50,39 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=faafa7) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_teensy_ethernet_adapter_teensy_ethernet_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [host_adapter](../../navigation/board_pattern/host_adapter/README.md) / [ethernet](../../navigation/board_pattern/host_adapter/ethernet/README.md) / [sparkfun](../../navigation/board_pattern/host_adapter/ethernet/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [host_adapter](../../navigation/board_pattern/host_adapter/README.md) / [ethernet](../../navigation/board_pattern/host_adapter/ethernet/README.md) / [example_0001](../board_pattern_host_adapter_ethernet/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="SparkFun Ethernet Adapter for Teensy modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="SparkFun Ethernet Adapter for Teensy modules">](oomp_normalized/presentation/module_square.svg)
 
-[Communication](#communication-blocks) | [Connector](#connector-blocks)
+[Ethernet](#circuit-1) | [Ethernet](#circuit-2) | [Ethernet](#circuit-3) | [Data only header](#circuit-4)
 
-### Communication blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Magnetics](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=faafa7&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [ethernet](../../navigation/functional_block/communication/ethernet/README.md) / [magnetics](../../navigation/functional_block/communication/ethernet/magnetics/README.md) / [example_0001](../functional_block_communication_ethernet_magnetics/example/example_0001/README.md) | U1 B10601S (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
-| [B2 · Termination](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=faafa7&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [ethernet](../../navigation/functional_block/communication/ethernet/README.md) / [termination](../../navigation/functional_block/communication/ethernet/termination/README.md) / [example_0001](../functional_block_communication_ethernet_termination/example/example_0001/README.md) | [R5 75](https://oom.lt/electronic_resistor_0603_75_ohm) · [R6 75](https://oom.lt/electronic_resistor_0603_75_ohm) · [R7 75](https://oom.lt/electronic_resistor_0603_75_ohm) · [R8 75](https://oom.lt/electronic_resistor_0603_75_ohm) · [C1 1nF](https://oom.lt/electronic_capacitor_1206_1_nano_farad) |
-
-### Connector blocks
+<a name="circuit-1"></a>
+### Ethernet · U1 · B10601S
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Ethernet](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=faafa7&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [ethernet](../../navigation/functional_block/connector/ethernet/README.md) / [example_0007](../functional_block_connector_ethernet/example/example_0007/README.md) | J2 RC01812 (unmatched) |
-| [B4 · Ethernet pairs and LED](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=faafa7&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_3020](../functional_block_connector_header/example/example_3020/README.md) | J1 Conn_02x03_2.0mm_SMD (unmatched) |
+| [B1 · Ethernet · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=faafa7&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [ethernet](../../navigation/functional_block/communication/ethernet/README.md) / [magnetics](../../navigation/functional_block/communication/ethernet/magnetics/README.md) / [example_0001](../functional_block_communication_ethernet_magnetics/example/example_0001/README.md) | U1 B10601S (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+<a name="circuit-2"></a>
+### Ethernet · R5 · 75
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Ethernet · R5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=faafa7&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [ethernet](../../navigation/functional_block/communication/ethernet/README.md) / [termination](../../navigation/functional_block/communication/ethernet/termination/README.md) / [example_0001](../functional_block_communication_ethernet_termination/example/example_0001/README.md) | [R5 75](https://oom.lt/electronic_resistor_0603_75_ohm) · [R6 75](https://oom.lt/electronic_resistor_0603_75_ohm) · [R7 75](https://oom.lt/electronic_resistor_0603_75_ohm) · [R8 75](https://oom.lt/electronic_resistor_0603_75_ohm) · [C1 1nF](https://oom.lt/electronic_capacitor_1206_1_nano_farad) |
+
+<a name="circuit-3"></a>
+### Ethernet · J2 · RC01812
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Ethernet · J2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=faafa7&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [ethernet](../../navigation/functional_block/connector/ethernet/README.md) / [example_0007](../functional_block_connector_ethernet/example/example_0007/README.md) | J2 RC01812 (unmatched) |
+
+<a name="circuit-4"></a>
+### Data only header · J1 · 2 × 3 · 2 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Data only header · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=faafa7&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_3020](../functional_block_connector_header/example/example_3020/README.md)<br>J1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) / [2_mm](../../navigation/functional_block/connector/data/header/2_mm/README.md) / [dual_row](../../navigation/functional_block/connector/data/header/2_mm/dual_row/README.md) | J1 Conn_02x03_2.0mm_SMD (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

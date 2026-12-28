@@ -78,7 +78,12 @@ def test_github_navigation_and_component_links():
     for block in data['blocks']:
         path=block['levels']
         assert block['category']==category(block['path'])['category']
-        for i in range(1,len(path)+1):
+        family=block.get('family',path)
+        if block['part']:
+            assert block['address']==lookup()[block['part']]
+            assert family==path[:len(family)] and len(family)<len(path)
+            assert not ROOT.joinpath('navigation',*path[:len(family)+1]).exists()
+        for i in range(1,len(family)+1):
             assert ROOT.joinpath('navigation',*path[:i],'README.md').is_file()
         for item in block['items']:
             part=item['oomp_id']
@@ -103,6 +108,10 @@ def test_github_navigation_and_component_links():
 
 
 def test_current_module_folders_and_patterns():
+    from boards.functional_blocks.examples.working import MAKERS
+    from boards.functional_blocks.pattern_examples.working import tree
+    members,_,direct=tree()
+    keys={"_".join(p):p for p in members}
     from boards.functional_blocks.patterns.working import records
     from boards.functional_blocks.navigation.working import taxonomy
 
@@ -116,7 +125,7 @@ def test_current_module_folders_and_patterns():
     assert not set(retired).intersection(catalogue)
     for key,row in retired.items():
         assert row['status']=='superseded' and not row['examples']
-        if key.startswith('functional_block'):
+        if key.startswith('functional_block') or row.get('path',[""])[-1] in MAKERS:
             assert not (ROOT/'parts'/key).exists()
         else:
             assert read(ROOT/'parts'/key/'working.yaml')==row
@@ -134,8 +143,17 @@ def test_current_module_folders_and_patterns():
             else:
                 assert (block_folder(key)/'working.yaml').is_file()
             return
-        filename='catalogue.yaml' if key in current or key in table else 'working.yaml'
-        assert json.loads((ROOT/'parts'/key/filename).read_bytes())==row
+        path=tuple(row["path"])
+        if path[-1] in MAKERS:
+            assert not (ROOT/'parts'/key).exists()
+            assert not (ROOT/'navigation').joinpath(*path).exists()
+            assert {x["board"] for x in row["examples"]}<={x["board"] for x in direct[path[:-1]] if x["vendor"]==path[-1]}
+            return
+        filename='catalogue.yaml' if key in table else 'working.yaml'
+        record=json.loads((ROOT/'parts'/key/filename).read_bytes())
+        assert record['id']==key and record['path']==row['path']
+        assert record["board_count"]==len(members[path]) and record["example_count"]==len(direct.get(path,[]))
+        assert {x["board"] for x in row["examples"]}<={x["board"] for x in members[path]}
     # Independent read-only checks. Propagate the first exception in inventory order.
     with ThreadPoolExecutor(max_workers=4) as workers:
         list(workers.map(compare,catalogue.items()))
@@ -143,6 +161,8 @@ def test_current_module_folders_and_patterns():
         expected=expected|{k for k in catalogue.keys()|retired.keys() if k.startswith(prefix)}
         if prefix=='functional_block':
             expected={block_folder(k).name for k in expected if k not in retired and k not in lookup()}
+        else:
+            expected=set(keys)|{k for k,v in retired.items() if k.startswith(prefix) and v["path"][-1] not in MAKERS}
         assert {p.name for p in (ROOT/'parts').glob(prefix+'*') if p.is_dir()}==expected
     assert set(table['board_pattern']['children'])=={'board_pattern_sensor_breakout','board_pattern_mcu_breakout'}
     for key,row in table.items():

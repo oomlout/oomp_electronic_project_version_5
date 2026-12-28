@@ -6,11 +6,37 @@ function:
 - radio
 function_source: inferred
 complexity: complex
-interface: []
-form_factor:
-- Portrait
-block_part_id: []
-functional_blocks: pending
+interface:
+- interface_digital_i2c
+- interface_digital_uart
+form_factor: []
+block_part_id:
+- functional_block_analog_capacitor
+- functional_block_analog_diode
+- functional_block_analog_op_amp
+- functional_block_analog_rail_bias
+- functional_block_analog_resistor
+- functional_block_analog_switch
+- functional_block_analog_transistor
+- functional_block_battery_backup
+- functional_block_communication_differential_driver
+- functional_block_communication_gnss
+- functional_block_configuration_strap
+- functional_block_connector_card_edge_micromod
+- functional_block_connector_coax
+- functional_block_connector_header
+- functional_block_connector_usb
+- functional_block_indicator_activity
+- functional_block_logic_buffer
+- functional_block_logic_inverter
+- functional_block_memory_eeprom
+- functional_block_power_supply_bypass
+- functional_block_power_supply_inductor
+- functional_block_power_supply_linear_regulator_ap2112k
+- functional_block_programming_reset_bias
+- functional_block_protection_transient_suppression
+- functional_block_test_contact
+functional_blocks: available
 width: 37.495
 height: 65.0
 components: 73
@@ -68,14 +94,17 @@ status:
     - parts/oomp_project_github_sparkfun_spark_fun_micro_mod_gnss_function_board_zed_f9_p_spark_fun_micro_mod_gnss_function_board_zed_f9_p_current/oomp_normalized/mcp_assets/routing.json
     next_action: Resolve blank pin nets against the schematic.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_sparkfun_spark_fun_micro_mod_gnss_function_board_zed_f9_p_spark_fun_micro_mod_gnss_function_board_zed_f9_p_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_sparkfun_spark_fun_micro_mod_gnss_function_board_zed_f9_p_spark_fun_micro_mod_gnss_function_board_zed_f9_p_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_sparkfun_spark_fun_micro_mod_gnss_function_board_zed_f9_p_spark_fun_micro_mod_gnss_function_board_zed_f9_p_current/oomp_normalized/presentation/previews/survey.webp
     - parts/oomp_project_github_sparkfun_spark_fun_micro_mod_gnss_function_board_zed_f9_p_spark_fun_micro_mod_gnss_function_board_zed_f9_p_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_sparkfun_spark_fun_micro_mod_gnss_function_board_zed_f9_p_spark_fun_micro_mod_gnss_function_board_zed_f9_p_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -84,3 +113,14 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Portrait
+connector_standard: []
+component_role:
+- component_role_indicator_current_limiting_resistor
+- component_role_indicator_led
+- component_role_power_supply_input_bypass_capacitor
+- component_role_power_supply_local_bypass_capacitor
+- component_role_power_supply_regulating_element
+board_pattern:
+- board_pattern_gnss_function_card

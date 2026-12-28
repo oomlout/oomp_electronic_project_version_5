@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **4 of 15 eligible references (26.7%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 57 other references. The PCB contains 62 footprints. The last render placed 4 component models.
+OOMP matched **4 of 15 eligible references (26.7%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 57 other references. The PCB contains 62 footprints. The last render placed 4 component models. Check model coverage for Q1, SW1, U1, R7, R1, R4, S1, J1, R3, R5.
 
 ### Matched parts
 
@@ -74,48 +74,68 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9bd48c) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_tpl5110_nano_power_timer_spark_fun_tpl5110_nano_power_switch_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_switch](../../navigation/board_pattern/power_switch/README.md) / [timer](../../navigation/board_pattern/power_switch/timer/README.md) / [sparkfun](../../navigation/board_pattern/power_switch/timer/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_switch](../../navigation/board_pattern/power_switch/README.md) / [timer](../../navigation/board_pattern/power_switch/timer/README.md) / [example_0001](../board_pattern_power_switch_timer/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun TPL5110 Nano Power Switch modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun TPL5110 Nano Power Switch modules">](oomp_normalized/presentation/module_square.svg)
 
-[Configuration](#configuration-blocks) | [Indicator](#indicator-blocks) | [Clock](#clock-blocks) | [Connector](#connector-blocks) | [Input](#input-blocks) | [Power supply](#power-supply-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0505/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0565/README.md) |
 
-### Configuration blocks
+[Timing](#circuit-1) | [Indicator](#circuit-2) | [Timer](#circuit-3) | [Power and data header](#circuit-4) | [Power · JST](#circuit-5) | [Switch](#circuit-6) | [Load switch](#circuit-7)
+
+<a name="circuit-1"></a>
+### Timing · SW1 · DIP-06
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Timing selection](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9bd48c&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [timing](../../navigation/functional_block/configuration/timing/README.md) / [example_0006](../functional_block_configuration_timing/example/example_0006/README.md) | SW1 DIP-06 (unmatched) · [R1 16.2k](https://oom.lt/electronic_resistor_0603_16200_ohm) (candidate) · [R2 22k](https://oom.lt/electronic_resistor_0603_22000_ohm) · [R3 93.1k](https://oom.lt/electronic_resistor_0603_93100_ohm) (candidate) · [R4 124k](https://oom.lt/electronic_resistor_0603_124000_ohm) (candidate) · [R5 169K](https://oom.lt/electronic_resistor_0603_169000_ohm) (candidate) · R7   (unmatched) · R8 ~ (unmatched) |
+| [B1 · Timing · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9bd48c&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [timing](../../navigation/functional_block/configuration/timing/README.md) / [example_0006](../functional_block_configuration_timing/example/example_0006/README.md) | SW1 DIP-06 (unmatched) · R1 16.2k (unmatched) · [R2 22k](https://oom.lt/electronic_resistor_0603_22000_ohm) · R3 93.1k (unmatched) · R4 124k (unmatched) · R5 169K (unmatched) · R7   (unmatched) · R8 ~ (unmatched) |
 
-### Indicator blocks
+<a name="circuit-2"></a>
+### Indicator · D1 · RED
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9bd48c&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0290](../functional_block_indicator_status_power/example/example_0290/README.md) | [D1 RED](https://oom.lt/electronic_led_0603_red) · [R6 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) · JP2 LED (unmatched) |
-
-### Clock blocks
+The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Tpl5110](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9bd48c&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [timer](../../navigation/functional_block/clock/timer/README.md) / [tpl5110](../../navigation/functional_block/clock/timer/tpl5110/README.md) / [example_0001](../functional_block_clock_timer_tpl5110/example/example_0001/README.md) | U1 TPL5110 (unmatched) |
+| [B2 · Indicator · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9bd48c&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0290](../functional_block_indicator_status_power/example/example_0290/README.md) | [D1 RED](https://oom.lt/electronic_led_0603_red) · [R6 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) · JP2 LED (unmatched) |
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B4 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9bd48c&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2427](../functional_block_connector_header/example/example_2427/README.md) | [J2 CONN_06NO_SILK_NO_POP](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
-| [B5 · Power](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9bd48c&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [example_0025](../functional_block_connector_power/example/example_0025/README.md) | J1 JST_2MM_MALE (unmatched) |
-
-### Input blocks
+<a name="circuit-3"></a>
+### Timer · U1 · TPL5110
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9bd48c&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0626](../functional_block_input_switch/example/example_0626/README.md) | S1 MOMENTARY-SWITCH-SPST-SMD-5.2MM-TALL (unmatched) |
+| [B3 · Timer · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9bd48c&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [timer](../../navigation/functional_block/clock/timer/README.md) / [tpl5110](../../navigation/functional_block/clock/timer/tpl5110/README.md) / [example_0001](../functional_block_clock_timer_tpl5110/example/example_0001/README.md) | U1 TPL5110 (unmatched) |
 
-### Power supply blocks
+<a name="circuit-4"></a>
+### Power and data header · J2 · 6 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · Load switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9bd48c&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [load_switch](../../navigation/functional_block/power_supply/load_switch/README.md) / [example_0021](../functional_block_power_supply_load_switch/example/example_0021/README.md) | Q1 1.1A/60V/600mΩ (unmatched) |
+| [B4 · Power and data header · J2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9bd48c&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2427](../functional_block_connector_header/example/example_2427/README.md)<br>J2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [J2 CONN_06NO_SILK_NO_POP](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+
+<a name="circuit-5"></a>
+### Power · JST · J1 · 2 pads · 2 mm
+
+The connector carries power.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Power · JST · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9bd48c&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [example_0025](../functional_block_connector_power/example/example_0025/README.md)<br>J1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [jst](../../navigation/functional_block/connector/power/jst/README.md) / [2_mm](../../navigation/functional_block/connector/power/jst/2_mm/README.md) | J1 JST_2MM_MALE (unmatched) |
+
+<a name="circuit-6"></a>
+### Switch · S1 · MOMENTARY-SWITCH-SPST-SMD-5.2MM-TALL
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9bd48c&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0626](../functional_block_input_switch/example/example_0626/README.md) | S1 MOMENTARY-SWITCH-SPST-SMD-5.2MM-TALL (unmatched) |
+
+<a name="circuit-7"></a>
+### Load switch · Q1 · 1.1A/60V/600mΩ
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Load switch · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9bd48c&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [load_switch](../../navigation/functional_block/power_supply/load_switch/README.md) / [example_0021](../functional_block_power_supply_load_switch/example/example_0021/README.md) | Q1 1.1A/60V/600mΩ (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

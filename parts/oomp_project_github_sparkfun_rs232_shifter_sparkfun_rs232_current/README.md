@@ -52,31 +52,45 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0582d0) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_rs232_shifter_sparkfun_rs232_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [rs232](../../navigation/board_pattern/interface/rs232/README.md) / [sparkfun](../../navigation/board_pattern/interface/rs232/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [rs232](../../navigation/board_pattern/interface/rs232/README.md) / [example_0001](../board_pattern_interface_rs232/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Sparkfun RS232 modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Sparkfun RS232 modules">](oomp_normalized/presentation/module_square.svg)
 
-[Communication](#communication-blocks) | [Indicator](#indicator-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [UART](../interface_digital_uart/example/example_0011/README.md) |
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0013/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0016/README.md) |
 
-### Communication blocks
+[Rs232](#circuit-1) | [Activity](#circuit-2) | [D sub](#circuit-3) | [UART header](#circuit-4)
+
+<a name="circuit-1"></a>
+### Rs232 · U2 · XN04312
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · RS232 interface](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0582d0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [rs232](../../navigation/functional_block/communication/rs232/README.md) / [transistor_pair](../../navigation/functional_block/communication/rs232/transistor_pair/README.md) / [example_0001](../functional_block_communication_rs232_transistor_pair/example/example_0001/README.md) | U2 XN04312 (unmatched) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [D1 BAS16](https://oom.lt/electronic_diode_schottky_sod_323) (candidate) · [C4 10uF](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt) (candidate) |
+| [B1 · Rs232 · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0582d0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [rs232](../../navigation/functional_block/communication/rs232/README.md) / [transistor_pair](../../navigation/functional_block/communication/rs232/transistor_pair/README.md) / [example_0001](../functional_block_communication_rs232_transistor_pair/example/example_0001/README.md) | U2 XN04312 (unmatched) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · D1 BAS16 (unmatched) · C4 10uF (unmatched) |
 
-### Indicator blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0582d0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0360](../functional_block_indicator_activity/example/example_0360/README.md) | [D5 Grn](https://oom.lt/electronic_led_1206_green) · [R4 330](https://oom.lt/electronic_resistor_0603_330_ohm) |
-| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0582d0&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0361](../functional_block_indicator_activity/example/example_0361/README.md) | [D4 Red](https://oom.lt/electronic_led_1206_red) · [R3 330](https://oom.lt/electronic_resistor_0603_330_ohm) |
-
-### Connector blocks
+<a name="circuit-2"></a>
+### Activity · Grn · Red
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · D sub](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0582d0&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [d_sub](../../navigation/functional_block/connector/d_sub/README.md) / [example_0001](../functional_block_connector_d_sub/example/example_0001/README.md) | JP1 DB9 (unmatched) |
-| [B5 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0582d0&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1338](../functional_block_connector_header/example/example_1338/README.md) | [JP2 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B2 · Activity · D5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0582d0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0360](../functional_block_indicator_activity/example/example_0360/README.md) | [D5 Grn](https://oom.lt/electronic_led_1206_green) · [R4 330](https://oom.lt/electronic_resistor_0603_330_ohm) |
+| [B3 · Activity · D4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0582d0&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0361](../functional_block_indicator_activity/example/example_0361/README.md) | [D4 Red](https://oom.lt/electronic_led_1206_red) · [R3 330](https://oom.lt/electronic_resistor_0603_330_ohm) |
+
+<a name="circuit-3"></a>
+### D sub · JP1 · DB9
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · D sub · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0582d0&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [d_sub](../../navigation/functional_block/connector/d_sub/README.md) / [example_0001](../functional_block_connector_d_sub/example/example_0001/README.md) | JP1 DB9 (unmatched) |
+
+<a name="circuit-4"></a>
+### UART header · JP2 · 4 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · UART header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0582d0&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1338](../functional_block_connector_header/example/example_1338/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [uart](../../navigation/functional_block/connector/uart/README.md) / [header](../../navigation/functional_block/connector/uart/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/uart/header/2_54_mm/README.md) | [JP2 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

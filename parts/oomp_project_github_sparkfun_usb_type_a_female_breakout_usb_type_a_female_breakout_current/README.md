@@ -47,24 +47,37 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6980f6) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_usb_type_a_female_breakout_usb_type_a_female_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [usb](../../navigation/board_pattern/passive_adapter/usb/README.md) / [sparkfun](../../navigation/board_pattern/passive_adapter/usb/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [usb](../../navigation/board_pattern/passive_adapter/usb/README.md) / [example_0004](../board_pattern_passive_adapter_usb/example/example_0004/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="USB Type A Female Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="USB Type A Female Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [USB data](../interface_digital_usb/example/example_0151/README.md) |
+| [Component role](../component_role/README.md) | [USB receptacle](../component_role_connector_usb_receptacle/example/example_0117/README.md) |
 
-### Configuration blocks
+[Shield link](#circuit-1) | [USB header](#circuit-2) | [USB](#circuit-3)
+
+<a name="circuit-1"></a>
+### Shield link · R1 · 0
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Shield link](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6980f6&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [shield_link](../../navigation/functional_block/configuration/shield_link/README.md) / [example_0002](../functional_block_configuration_shield_link/example/example_0002/README.md) | [R1 0](https://oom.lt/electronic_resistor_0603_0_ohm) |
+| [B1 · Shield link · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6980f6&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [shield_link](../../navigation/functional_block/configuration/shield_link/README.md) / [example_0002](../functional_block_configuration_shield_link/example/example_0002/README.md) | [R1 0](https://oom.lt/electronic_resistor_0603_0_ohm) |
 
-### Connector blocks
+<a name="circuit-2"></a>
+### USB header · JP2 · 4 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6980f6&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2021](../functional_block_connector_header/example/example_2021/README.md) | [JP2 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
-| [B3 · Usb](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6980f6&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0268](../functional_block_connector_usb/example/example_0268/README.md) | JP1 USB+SHIELDUSB-A-S-NOSILK-FEMALE (unmatched) |
+| [B2 · USB header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6980f6&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2021](../functional_block_connector_header/example/example_2021/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [header](../../navigation/functional_block/connector/usb/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/usb/header/2_54_mm/README.md) | [JP2 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+
+<a name="circuit-3"></a>
+### USB · JP1 · USB+SHIELDUSB-A-S-NOSILK-FEMALE
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · USB · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6980f6&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0268](../functional_block_connector_usb/example/example_0268/README.md) | JP1 USB+SHIELDUSB-A-S-NOSILK-FEMALE (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

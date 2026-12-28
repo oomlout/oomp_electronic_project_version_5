@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **5 of 9 eligible references (55.6%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 16 other references. The PCB contains 17 footprints. The last render placed 2 component models.
+OOMP matched **5 of 9 eligible references (55.6%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 16 other references. The PCB contains 17 footprints. The last render placed 2 component models. Check model coverage for C1, U2, OUTPUT0, INPUT0, U3. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -67,31 +67,48 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=936b9e) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_serial_alphanumeric_display_driver_serial_alphanumeric_display_driver_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [sparkfun](../../navigation/board_pattern/display_breakout/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [example_0018](../board_pattern_display_breakout/example/example_0018/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Serial Alphanumeric Display Driver modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Serial Alphanumeric Display Driver modules">](oomp_normalized/presentation/module_square.svg)
 
-[Display](#display-blocks) | [Power supply](#power-supply-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Input bypass capacitor](../component_role_power_supply_input_bypass_capacitor/example/example_0332/README.md) · [Output bypass capacitor](../component_role_power_supply_output_bypass_capacitor/example/example_0354/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0461/README.md) |
 
-### Display blocks
+**Still to verify** · Binary Eagle source. Exported schematic and copper only, original terminal groups unverified. &#124; Binary Eagle pair prevents independent verification of original signal and gate assignments. Recover XML or an independent native export.
+
+[Led driver](#circuit-1) | [Segment](#circuit-2) | [Linear regulator](#circuit-3) | [Power and data header](#circuit-4)
+
+<a name="circuit-1"></a>
+### Led driver · U3 · A6282-LP
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Segment driver](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=936b9e&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [led_driver](../../navigation/functional_block/display/led_driver/README.md) / [a6282](../../navigation/functional_block/display/led_driver/a6282/README.md) / [example_0001](../functional_block_display_led_driver_a6282/example/example_0001/README.md) | U3 A6282-LP (unmatched) · [R1 4.7k](https://oom.lt/electronic_resistor_0402_4700_ohm) · R2 DNP (unmatched) |
-| [B2 · DNP](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=936b9e&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [segment](../../navigation/functional_block/display/segment/README.md) / [example_0012](../functional_block_display_segment/example/example_0012/README.md) | U1 DNP (unmatched) |
+| [B1 · Led driver · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=936b9e&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [led_driver](../../navigation/functional_block/display/led_driver/README.md) / [a6282](../../navigation/functional_block/display/led_driver/a6282/README.md) / [example_0001](../functional_block_display_led_driver_a6282/example/example_0001/README.md) | U3 A6282-LP (unmatched) · [R1 4.7k](https://oom.lt/electronic_resistor_0402_4700_ohm) · R2 DNP (unmatched) |
 
-### Power supply blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B3 · V_REG_LDOSMD](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=936b9e&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [example_0093](../functional_block_power_supply_linear_regulator/example/example_0093/README.md) | U2 V_REG_LDOSMD (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C1 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) |
-
-### Connector blocks
+<a name="circuit-2"></a>
+### Segment · U1 · DNP
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Display chain output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=936b9e&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2361](../functional_block_connector_header/example/example_2361/README.md) | OUTPUT0 M06SMD (unmatched) |
-| [B5 · Display chain input](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=936b9e&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2362](../functional_block_connector_header/example/example_2362/README.md) | INPUT0 M06SMD-FEMALE-V2 (unmatched) |
+| [B2 · Segment · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=936b9e&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [segment](../../navigation/functional_block/display/segment/README.md) / [example_0012](../functional_block_display_segment/example/example_0012/README.md) | U1 DNP (unmatched) |
+
+<a name="circuit-3"></a>
+### Linear regulator · U2 · V_REG_LDOSMD
+
+A linear regulator reduces an input voltage to a regulated output.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=936b9e&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [example_0093](../functional_block_power_supply_linear_regulator/example/example_0093/README.md)<br>↳ Input bypass · C1 10uF · VCC to GND<br>↳ Output bypass · C2 0.1uF · 3.3V to GND | U2 V_REG_LDOSMD (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C1 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) |
+
+<a name="circuit-4"></a>
+### Power and data header · 2 × 6 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Power and data header · OUTPUT0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=936b9e&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2361](../functional_block_connector_header/example/example_2361/README.md)<br>OUTPUT0 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | OUTPUT0 M06SMD (unmatched) |
+| [B5 · Power and data header · INPUT0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=936b9e&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2362](../functional_block_connector_header/example/example_2362/README.md)<br>INPUT0 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | INPUT0 M06SMD-FEMALE-V2 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

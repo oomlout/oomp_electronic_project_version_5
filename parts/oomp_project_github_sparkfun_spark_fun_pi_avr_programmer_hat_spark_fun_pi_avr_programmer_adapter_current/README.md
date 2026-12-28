@@ -29,7 +29,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **0 of 2 eligible references (0.0%)**. Those matches cover 0 distinct catalogue entries. The matcher excluded 14 other references. The PCB contains 16 footprints. The last render placed 0 component models.
+OOMP matched **0 of 2 eligible references (0.0%)**. Those matches cover 0 distinct catalogue entries. The matcher excluded 14 other references. The PCB contains 16 footprints. The last render placed 0 component models. Check model coverage for J2, J1.
 
 ### Matched parts
 
@@ -58,18 +58,29 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=74750a) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_pi_avr_programmer_hat_spark_fun_pi_avr_programmer_adapter_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [isp](../../navigation/board_pattern/passive_adapter/isp/README.md) / [sparkfun](../../navigation/board_pattern/passive_adapter/isp/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [isp](../../navigation/board_pattern/passive_adapter/isp/README.md) / [example_0001](../board_pattern_passive_adapter_isp/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Pi AVR Programmer ADAPTER modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Pi AVR Programmer ADAPTER modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [SPI](../interface_digital_spi/example/example_0208/README.md) |
 
-### Connector blocks
+[ISP header](#circuit-1) | [ISP header](#circuit-2)
+
+<a name="circuit-1"></a>
+### ISP header · J1 · 2 × 3 · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · AVR target](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=74750a&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2105](../functional_block_connector_header/example/example_2105/README.md) | J1 AVR 3X2 TARGET (unmatched) |
-| [B2 · ISP cable](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=74750a&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2106](../functional_block_connector_header/example/example_2106/README.md) | J2 CABLE (unmatched) |
+| [B1 · ISP header · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=74750a&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2105](../functional_block_connector_header/example/example_2105/README.md)<br>J1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [isp](../../navigation/functional_block/connector/isp/README.md) / [header](../../navigation/functional_block/connector/isp/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/isp/header/2_54_mm/README.md) / [dual_row](../../navigation/functional_block/connector/isp/header/2_54_mm/dual_row/README.md) | J1 AVR 3X2 TARGET (unmatched) |
+
+<a name="circuit-2"></a>
+### ISP header · J2 · 6 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · ISP header · J2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=74750a&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2106](../functional_block_connector_header/example/example_2106/README.md)<br>J2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [isp](../../navigation/functional_block/connector/isp/README.md) / [header](../../navigation/functional_block/connector/isp/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/isp/header/2_54_mm/README.md) | J2 CABLE (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

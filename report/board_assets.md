@@ -11,11 +11,11 @@
 | Missing CAD | 0 |
 | Verification errors | 0 |
 | CAD records using saved match results | 1,883 |
-| Component rows | 44,610 |
-| Connector pad rows | 68,108 |
-| Outlined PCBs with no inferred connector pads | 51 |
+| Component rows | 44,883 |
+| Connector pad rows | 67,309 |
+| Outlined PCBs with no inferred connector pads | 44 |
 | Published reference files | 35,806 |
-| Reference files, MiB | 1,963.0 |
+| Reference files, MiB | 1,950.1 |
 
 A complete package includes a printable overview, dimension sheet, connector guide, CSV data, previews and combined PDF. Counts cover the generated reference package. Existing renders, interactive pages and optional KiCad exports have separate coverage.
 
@@ -29,15 +29,12 @@ The audit compares input and output hashes, CSV rows, A4 page counts and README 
 - [oomp_project_github_adafruit_mcume_mcume3_current](../parts/oomp_project_github_adafruit_mcume_mcume3_current/README.md) · No supported Edge.Cuts graphics in PCB
 
 <details>
-<summary>Review 51 boards without detected connectors</summary>
+<summary>Review 44 boards without detected connectors</summary>
 
 This includes designs that may have no connectors. Check edge contacts, solder pads and custom footprints before assigning pin functions. See the [override example](../config/part_details/README.md#review-a-connector).
 
-- [oomp_project_github_adafruit_adafruit_128x64_oled_bonnet_for_raspberry_pi_pcb_adafruit_128x64_oled_bonnet_current](../parts/oomp_project_github_adafruit_adafruit_128x64_oled_bonnet_for_raspberry_pi_pcb_adafruit_128x64_oled_bonnet_current/README.md)
 - [oomp_project_github_adafruit_adafruit_2_8_tft_shield_v2_pcb_adafruit_tftcaptouchshield_current](../parts/oomp_project_github_adafruit_adafruit_2_8_tft_shield_v2_pcb_adafruit_tftcaptouchshield_current/README.md)
 - [oomp_project_github_adafruit_adafruit_2_8_tft_shield_v2_pcb_adafruit_tfttouchshield_current](../parts/oomp_project_github_adafruit_adafruit_2_8_tft_shield_v2_pcb_adafruit_tfttouchshield_current/README.md)
-- [oomp_project_github_adafruit_adafruit_charlie_plex_bonnet_pcbs_adafruit_charlie_plex_bonnet_current](../parts/oomp_project_github_adafruit_adafruit_charlie_plex_bonnet_pcbs_adafruit_charlie_plex_bonnet_current/README.md)
-- [oomp_project_github_adafruit_adafruit_flora_tcs34725_color_sensor_pcb_adafruit_flora_tcs34725_current](../parts/oomp_project_github_adafruit_adafruit_flora_tcs34725_color_sensor_pcb_adafruit_flora_tcs34725_current/README.md)
 - [oomp_project_github_adafruit_adafruit_fruit_jam_pcb_adafruit_fruit_jam_front_plate_current](../parts/oomp_project_github_adafruit_adafruit_fruit_jam_pcb_adafruit_fruit_jam_front_plate_current/README.md)
 - [oomp_project_github_adafruit_adafruit_i_cufflinks_icufflinks_current](../parts/oomp_project_github_adafruit_adafruit_i_cufflinks_icufflinks_current/README.md)
 - [oomp_project_github_adafruit_adafruit_learning_system_guides_525floppy_current](../parts/oomp_project_github_adafruit_adafruit_learning_system_guides_525floppy_current/README.md)
@@ -48,12 +45,9 @@ This includes designs that may have no connectors. Check edge contacts, solder p
 - [oomp_project_github_adafruit_adafruit_memento_pcb_adafruit_memento_backplate_current](../parts/oomp_project_github_adafruit_adafruit_memento_pcb_adafruit_memento_backplate_current/README.md)
 - [oomp_project_github_adafruit_adafruit_neo_pixel_ring_adafruit_neo_pixel_ring_60_quarter_current](../parts/oomp_project_github_adafruit_adafruit_neo_pixel_ring_adafruit_neo_pixel_ring_60_quarter_current/README.md)
 - [oomp_project_github_adafruit_adafruit_perma_proto_pcb_adafruit_minty_permaproto_current](../parts/oomp_project_github_adafruit_adafruit_perma_proto_pcb_adafruit_minty_permaproto_current/README.md)
-- [oomp_project_github_adafruit_adafruit_pi_oled_128x32_pcb_adafruit_128x32_pi_oled_current](../parts/oomp_project_github_adafruit_adafruit_pi_oled_128x32_pcb_adafruit_128x32_pi_oled_current/README.md)
-- [oomp_project_github_adafruit_adafruit_pi_rtc_rtc_for_raspberry_pi_pcb_adafruit_pi_rtc_pcf8523_current](../parts/oomp_project_github_adafruit_adafruit_pi_rtc_rtc_for_raspberry_pi_pcb_adafruit_pi_rtc_pcf8523_current/README.md)
 - [oomp_project_github_adafruit_adafruit_rgb_lcd_shield_pcb_rgb_lcd_shield_current](../parts/oomp_project_github_adafruit_adafruit_rgb_lcd_shield_pcb_rgb_lcd_shield_current/README.md)
 - [oomp_project_github_adafruit_adafruit_rgb_lcd_shield_pcb_rgb_lcd_shield_rev_b_current](../parts/oomp_project_github_adafruit_adafruit_rgb_lcd_shield_pcb_rgb_lcd_shield_rev_b_current/README.md)
 - [oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_20_pin_soic_tssop_current](../parts/oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_20_pin_soic_tssop_current/README.md)
-- [oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_soic_tssop_8_300mil_dip_current](../parts/oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_soic_tssop_8_300mil_dip_current/README.md)
 - [oomp_project_github_adafruit_adafruit_swirly_grid_pcb_10x10_current](../parts/oomp_project_github_adafruit_adafruit_swirly_grid_pcb_10x10_current/README.md)
 - [oomp_project_github_adafruit_adafruit_swirly_grid_pcb_13x16_current](../parts/oomp_project_github_adafruit_adafruit_swirly_grid_pcb_13x16_current/README.md)
 - [oomp_project_github_adafruit_adafruit_swirly_grid_pcb_2x10_current](../parts/oomp_project_github_adafruit_adafruit_swirly_grid_pcb_2x10_current/README.md)
@@ -74,7 +68,6 @@ This includes designs that may have no connectors. Check edge contacts, solder p
 - [oomp_project_github_adafruit_mcume_mcumevall_current](../parts/oomp_project_github_adafruit_mcume_mcumevall_current/README.md)
 - [oomp_project_github_adafruit_mcume_pcb_wrover_mcume_current](../parts/oomp_project_github_adafruit_mcume_pcb_wrover_mcume_current/README.md)
 - [oomp_project_github_adafruit_mcume_teensyextenderv2_current](../parts/oomp_project_github_adafruit_mcume_teensyextenderv2_current/README.md)
-- [oomp_project_github_adafruit_pixie_3_w_smart_led_pcb_pixie_current](../parts/oomp_project_github_adafruit_pixie_3_w_smart_led_pcb_pixie_current/README.md)
 - [oomp_project_github_sparkfun_blackberry_trackballer_breakout_spark_fun_blackberry_trackballer_mounting_pcb_current](../parts/oomp_project_github_sparkfun_blackberry_trackballer_breakout_spark_fun_blackberry_trackballer_mounting_pcb_current/README.md)
 - [oomp_project_github_sparkfun_decade_resistance_box_spark_fun_decade_resistance_box_current](../parts/oomp_project_github_sparkfun_decade_resistance_box_spark_fun_decade_resistance_box_current/README.md)
 - [oomp_project_github_sparkfun_proto_board_wombat_pth_spark_fun_protoboard_pth_current](../parts/oomp_project_github_sparkfun_proto_board_wombat_pth_spark_fun_protoboard_pth_current/README.md)
