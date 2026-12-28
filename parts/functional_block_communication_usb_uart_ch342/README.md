@@ -1,25 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ch342
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [usb_uart](../functional_block_communication_usb_uart/README.md) / [ch342](../functional_block_communication_usb_uart_ch342/README.md)
 
-[functional_block_communication_usb_uart_ch342](README.md)
+**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from d81fcc](../oomp_project_github_sparkfun_spark_fun_gnss_lg580_p_spark_fun_gnss_lg580_p_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_gnss_lg580_p_spark_fun_gnss_lg580_p_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/usb_uart/README.md)
+- [example_0001](example/example_0001/README.md) · GNSS Flex Breakout · B28
+- [example_0002](example/example_0002/README.md) · SparkFun 9DoF IMU Breakout - IM19 · B17
+- [example_0003](example/example_0003/README.md) · SparkFun Quadband GNSS RTK with Heading Breakout - LG580P (Qwiic) · B28
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/communication/usb_uart/ch342/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Quadband GNSS RTK with Heading Breakout - LG580P (Qwiic) · d81fcc](../oomp_project_github_sparkfun_spark_fun_gnss_lg580_p_spark_fun_gnss_lg580_p_current/README.md) | [B28](../oomp_project_github_sparkfun_spark_fun_gnss_lg580_p_spark_fun_gnss_lg580_p_current/oomp_normalized/presentation/functional_blocks.html#B28) | layout_001 | proposed |
-| [SparkFun 9DoF IMU Breakout - IM19 · d213b9](../oomp_project_github_sparkfun_spark_fun_im19_imu_breakout_spark_fun_im19_imu_breakout_current/README.md) | [B17](../oomp_project_github_sparkfun_spark_fun_im19_imu_breakout_spark_fun_im19_imu_breakout_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | proposed |
-| [GNSS Flex Breakout · 440156](../oomp_project_github_sparkfun_spark_fun_gnss_flex_breakout_gnss_flex_breakout_current/README.md) | [B28](../oomp_project_github_sparkfun_spark_fun_gnss_flex_breakout_gnss_flex_breakout_current/oomp_normalized/presentation/functional_blocks.html#B28) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

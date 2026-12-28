@@ -1,25 +1,12 @@
+<!-- block-examples:start -->
+# USB fifo
 
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [usb_fifo](../functional_block_communication_usb_fifo/README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb fifo
+## More specific functions
 
-**2 boards** · 2 examples · No ideal selected
+- [Ft245](../functional_block_communication_usb_fifo_ft245/README.md)
+- [Ft245rl](../functional_block_communication_usb_fifo_ft245rl/README.md)
 
-[functional_block_communication_usb_fifo](README.md)
-
-[![Example from c38e76](../oomp_project_github_sparkfun_ft245_rl_breakout_spark_fun_ft245_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_ft245_rl_breakout_spark_fun_ft245_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../../navigation/functional_block/communication/README.md)
-
-### Subcategories
-
-- [ft245](../../navigation/functional_block/communication/usb_fifo/ft245/README.md)
-- [ft245rl](../../navigation/functional_block/communication/usb_fifo/ft245rl/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun FT245 Breakout · c38e76](../oomp_project_github_sparkfun_ft245_rl_breakout_spark_fun_ft245_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_ft245_rl_breakout_spark_fun_ft245_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [SPIShortcut · 530b6d](../oomp_project_github_sparkfun_spi_shortcut_spishortcut_current/README.md) | [B5](../oomp_project_github_sparkfun_spi_shortcut_spishortcut_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

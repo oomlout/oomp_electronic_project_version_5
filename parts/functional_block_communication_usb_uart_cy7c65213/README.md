@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Cy7c65213
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [usb_uart](../functional_block_communication_usb_uart/README.md) / [cy7c65213](../functional_block_communication_usb_uart_cy7c65213/README.md)
 
-[functional_block_communication_usb_uart_cy7c65213](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from c0bf4b](../oomp_project_github_sparkfun_usb_uart_serial_breakout_cy7_c65213_spark_fun_cypress_usbuart_bob_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_usb_uart_serial_breakout_cy7_c65213_spark_fun_cypress_usbuart_bob_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/usb_uart/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun Cypress USBUART BOB · B10
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/communication/usb_uart/cy7c65213/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Cypress USBUART BOB · c0bf4b](../oomp_project_github_sparkfun_usb_uart_serial_breakout_cy7_c65213_spark_fun_cypress_usbuart_bob_current/README.md) | [B10](../oomp_project_github_sparkfun_usb_uart_serial_breakout_cy7_c65213_spark_fun_cypress_usbuart_bob_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

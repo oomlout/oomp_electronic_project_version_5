@@ -1,23 +1,11 @@
+<!-- block-examples:start -->
+# USB isolator
 
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [usb_isolator](../functional_block_communication_usb_isolator/README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb isolator
+## More specific functions
 
-**1 boards** · 1 examples · No ideal selected
+- [Adum4160](../functional_block_communication_usb_isolator_adum4160/README.md)
 
-[functional_block_communication_usb_isolator](README.md)
-
-[![Example from 5b8893](../oomp_project_github_adafruit_adafruit_usb_isolator_pcb_adafruit_usb_isolator_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_usb_isolator_pcb_adafruit_usb_isolator_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../../navigation/functional_block/communication/README.md)
-
-### Subcategories
-
-- [adum4160](../../navigation/functional_block/communication/usb_isolator/adum4160/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit USB Isolator · 5b8893](../oomp_project_github_adafruit_adafruit_usb_isolator_pcb_adafruit_usb_isolator_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_usb_isolator_pcb_adafruit_usb_isolator_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

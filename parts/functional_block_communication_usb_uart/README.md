@@ -1,26 +1,40 @@
-<!-- functional-block:start -->
-# Communication usb uart
+<!-- block-examples:start -->
+# USB uart
 
-Topology · 4 boards · 4 occurrences
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [usb_uart](../functional_block_communication_usb_uart/README.md)
 
-**Digital** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[communication](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/communication)\_[usb_uart](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/communication/usb_uart)
+**6 designs** · 6 block occurrences · [Browse numbered examples](example/README.md)
 
-[Parent module](../functional_block_communication/README.md) · [All functional blocks](../functional_block/README.md)
+## More specific functions
 
-**Example** · [Serial Basic CH340G · CH340G · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_communication_usb_uart_ch340g_sparkfun_serial_basic_spar_14050/index.html#dac161/B2)
+- [Ch340](../functional_block_communication_usb_uart_ch340/README.md)
+- [Ch340c](../functional_block_communication_usb_uart_ch340c/README.md)
+- [Ch340g](../functional_block_communication_usb_uart_ch340g/README.md)
+- [Ch342](../functional_block_communication_usb_uart_ch342/README.md)
+- [Ch343](../functional_block_communication_usb_uart_ch343/README.md)
+- [Cp2102](../functional_block_communication_usb_uart_cp2102/README.md)
+- [Cp2102n](../functional_block_communication_usb_uart_cp2102n/README.md)
+- [Cp2103](../functional_block_communication_usb_uart_cp2103/README.md)
+- [Cp2104](../functional_block_communication_usb_uart_cp2104/README.md)
+- [Cp2105](../functional_block_communication_usb_uart_cp2105/README.md)
+- [Cp210x](../functional_block_communication_usb_uart_cp210x/README.md)
+- [Cy7c65213](../functional_block_communication_usb_uart_cy7c65213/README.md)
+- [Ft230](../functional_block_communication_usb_uart_ft230/README.md)
+- [Ft231](../functional_block_communication_usb_uart_ft231/README.md)
+- [Ft231x](../functional_block_communication_usb_uart_ft231x/README.md)
+- [Ft231xs](../functional_block_communication_usb_uart_ft231xs/README.md)
+- [Ft231xs unresolved](../functional_block_communication_usb_uart_ft231xs_unresolved/README.md)
+- [Ft232](../functional_block_communication_usb_uart_ft232/README.md)
 
-[<img src="../functional_block_communication_usb_uart_ch340g_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" width="520" alt="Serial Basic CH340G · CH340G · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_communication_usb_uart_ch340g_sparkfun_serial_basic_spar_14050/index.html#dac161/B2)
+## Examples
 
-## Explore
+- [example_0001](example/example_0001/README.md) · Adafruit Itsy Bitsy ESP32 · B11
+- [example_0002](example/example_0002/README.md) · Adafruit CH9102 F · B8
+- [example_0003](example/example_0003/README.md) · Red Board Edge · B57
+- [example_0004](example/example_0004/README.md) · ESP8266 Thing Dev · B27
+- [example_0005](example/example_0005/README.md) · ESP8266 Thing Dev 4 H · B27
 
-| [Ch340c](../functional_block_communication_usb_uart_ch340c/README.md) · Digital · 1 | [Ch340g](../functional_block_communication_usb_uart_ch340g/README.md) · Digital · 1 | [Ft231xs](../functional_block_communication_usb_uart_ft231xs/README.md) · Digital · 1 |
-| :---: | :---: | :---: |
-| [<img width="245" src="../functional_block_communication_usb_uart_ch340c_sparkfun_serial_basic_spar_d44969/oomp_normalized/presentation/layout_001_d44969.webp" alt="Serial Basic CH340C">](../functional_block_communication_usb_uart_ch340c/README.md) | [<img width="245" src="../functional_block_communication_usb_uart_ch340g_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" alt="Serial Basic CH340G">](../functional_block_communication_usb_uart_ch340g/README.md) | [<img width="245" src="../functional_block_communication_usb_uart_ft231xs_sparkfun_xbee_explorer_spar_11812/oomp_normalized/presentation/layout_001_ab2406.webp" alt="XBee Explorer USB">](../functional_block_communication_usb_uart_ft231xs/README.md) |
+[All 6 examples](example/README.md)
 
-| [Ft231xs unresolved](../functional_block_communication_usb_uart_ft231xs_unresolved/README.md) · Digital · 1 |
-| :---: |
-| [<img width="245" src="../functional_block_communication_usb_uart_ft231xs_unresolved_sparkfun_xbee_explorer_spar_11697/oomp_normalized/presentation/layout_001_cd881f.webp" alt="XBee Explorer Dongle">](../functional_block_communication_usb_uart_ft231xs_unresolved/README.md) |
-
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

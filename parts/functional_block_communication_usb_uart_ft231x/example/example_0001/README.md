@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# FT231XS-U console · Example 1
+
+[functional_block_communication_usb_uart_ft231x](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · sparkfun / spar_82a277
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [Console Block · 82a277](../../../oomp_project_github_sparkfun_edison_console_block_console_block_current/README.md#inside-the-board) | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=82a277&block=B4) | layout_001 | U2, R1, R2, C3, C4, R6, R7, C1, C2 | proposed |
+
+## Components
+
+FT231XS-U, [electronic_resistor_0603_27_ohm](https://oom.lt/electronic_resistor_0603_27_ohm), [electronic_resistor_0603_27_ohm](https://oom.lt/electronic_resistor_0603_27_ohm), [electronic_capacitor_0603_47_pico_farad](https://oom.lt/electronic_capacitor_0603_47_pico_farad), [electronic_capacitor_0603_47_pico_farad](https://oom.lt/electronic_capacitor_0603_47_pico_farad), [electronic_resistor_0603_100_ohm](https://oom.lt/electronic_resistor_0603_100_ohm), [electronic_resistor_0603_100_ohm](https://oom.lt/electronic_resistor_0603_100_ohm), [electronic_capacitor_0603_100_nano_farad](https://oom.lt/electronic_capacitor_0603_100_nano_farad), [electronic_capacitor_0603_100_nano_farad](https://oom.lt/electronic_capacitor_0603_100_nano_farad)
+
+First listed board · [82a277 analysis](../../../../parts/oomp_project_github_sparkfun_edison_console_block_console_block_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_communication_usb_uart_ft231x_sparkfun_spar_82a277`
+<!-- block-examples:end -->

@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Imp002
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [wifi](../functional_block_communication_wifi/README.md) / [imp002](../functional_block_communication_wifi_imp002/README.md)
 
-[functional_block_communication_wifi_imp002](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from b0afee](../oomp_project_github_sparkfun_electric_imp_imp002_breakout_electric_imp_imp002_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_electric_imp_imp002_breakout_electric_imp_imp002_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/wifi/README.md)
+- [example_0001](example/example_0001/README.md) · Electric Imp imp002 Breakout · B7
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/communication/wifi/imp002/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Electric Imp imp002 Breakout · b0afee](../oomp_project_github_sparkfun_electric_imp_imp002_breakout_electric_imp_imp002_breakout_current/README.md) | [B7](../oomp_project_github_sparkfun_electric_imp_imp002_breakout_electric_imp_imp002_breakout_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,28 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Series
 
-**5 boards** · 12 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [usb](../functional_block_communication_usb/README.md) / [series](../functional_block_communication_usb_series/README.md)
 
-[functional_block_communication_usb_series](README.md)
+**12 designs** · 12 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 5b8893](../oomp_project_github_adafruit_adafruit_usb_isolator_pcb_adafruit_usb_isolator_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_usb_isolator_pcb_adafruit_usb_isolator_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/usb/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit USB Isolator · B2
+- [example_0002](example/example_0002/README.md) · Adafruit USB Isolator · B3
+- [example_0003](example/example_0003/README.md) · Adafruit USB Isolator · B4
+- [example_0004](example/example_0004/README.md) · Adafruit USB Isolator · B5
+- [example_0005](example/example_0005/README.md) · Spark Fun GPS NEO M9 N ANT · B17
 
-### Subcategories
+[All 12 examples](example/README.md)
 
-- [adafruit](../../navigation/functional_block/communication/usb/series/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/communication/usb/series/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit USB Isolator · 5b8893](../oomp_project_github_adafruit_adafruit_usb_isolator_pcb_adafruit_usb_isolator_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_usb_isolator_pcb_adafruit_usb_isolator_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Spark Fun GPS NEO M9 N ANT · 12e84b](../oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_ant_current/README.md) | [B17](../oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_ant_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | proposed |
-| [Spark Fun NEO M8 U · c6254f](../oomp_project_github_sparkfun_spark_fun_u_blox_neo_m8_u_spark_fun_neo_m8_u_current/README.md) | [B16](../oomp_project_github_sparkfun_spark_fun_u_blox_neo_m8_u_spark_fun_neo_m8_u_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | proposed |
-| [Spark Fun Transceiver Breakout NRF24 LU1 · df1f47](../oomp_project_github_sparkfun_transceiver_breakout_n_rf24_lu1_rp_sma_spark_fun_transceiver_breakout_nrf24_lu1_current/README.md) | [B10](../oomp_project_github_sparkfun_transceiver_breakout_n_rf24_lu1_rp_sma_spark_fun_transceiver_breakout_nrf24_lu1_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [Spark Fun AVR Stick · a7d846](../oomp_project_github_sparkfun_avr_stick_spark_fun_avr_stick_current/README.md) | [B2](../oomp_project_github_sparkfun_avr_stick_spark_fun_avr_stick_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ft245
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [usb_fifo](../functional_block_communication_usb_fifo/README.md) / [ft245](../functional_block_communication_usb_fifo_ft245/README.md)
 
-[functional_block_communication_usb_fifo_ft245](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 530b6d](../oomp_project_github_sparkfun_spi_shortcut_spishortcut_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spi_shortcut_spishortcut_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/usb_fifo/README.md)
+- [example_0001](example/example_0001/README.md) · SPIShortcut · B5
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/communication/usb_fifo/ft245/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SPIShortcut · 530b6d](../oomp_project_github_sparkfun_spi_shortcut_spishortcut_current/README.md) | [B5](../oomp_project_github_sparkfun_spi_shortcut_spishortcut_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

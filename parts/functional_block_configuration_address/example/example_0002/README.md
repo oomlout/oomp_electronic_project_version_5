@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# Address · Example 2
+
+[functional_block_configuration_address](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · adafruit / adaf_088152_b6
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [Adafruit 24 LC32 I2 C EEPROM · 088152](../../../oomp_project_github_adafruit_adafruit_24_lc32_pcb_adafruit_24_lc32_i2_c_eeprom_current/README.md#inside-the-board) | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=088152&block=B6) | layout_001 | SJ2 | proposed |
+
+## Components
+
+SOLDERJUMPER
+
+First listed board · [088152 analysis](../../../../parts/oomp_project_github_adafruit_adafruit_24_lc32_pcb_adafruit_24_lc32_i2_c_eeprom_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_configuration_address_adafruit_adaf_088152_b6`
+<!-- block-examples:end -->

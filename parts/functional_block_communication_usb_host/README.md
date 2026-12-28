@@ -1,26 +1,12 @@
+<!-- block-examples:start -->
+# USB host
 
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [usb_host](../functional_block_communication_usb_host/README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb host
+## More specific functions
 
-**3 boards** · 3 examples · No ideal selected
+- [Max3421](../functional_block_communication_usb_host_max3421/README.md)
+- [Max3421e](../functional_block_communication_usb_host_max3421e/README.md)
 
-[functional_block_communication_usb_host](README.md)
-
-[![Example from bb6eef](../oomp_project_github_adafruit_adafruit_usb_host_bff_pcb_adafruit_usb_host_bff_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_usb_host_bff_pcb_adafruit_usb_host_bff_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../../navigation/functional_block/communication/README.md)
-
-### Subcategories
-
-- [max3421](../../navigation/functional_block/communication/usb_host/max3421/README.md)
-- [max3421e](../../navigation/functional_block/communication/usb_host/max3421e/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit USB Host BFF · bb6eef](../oomp_project_github_adafruit_adafruit_usb_host_bff_pcb_adafruit_usb_host_bff_current/README.md) | [B10](../oomp_project_github_adafruit_adafruit_usb_host_bff_pcb_adafruit_usb_host_bff_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [USB C Host Shield · b037fb](../oomp_project_github_sparkfun_spark_fun_usb_c_host_shield_usb_c_host_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_usb_c_host_shield_usb_c_host_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit USB Host Feather Wing · fa5936](../oomp_project_github_adafruit_adafruit_usb_host_feather_wing_pcb_adafruit_usb_host_feather_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_usb_host_feather_wing_pcb_adafruit_usb_host_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# Strap · Example 175
+
+[functional_block_configuration_strap](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · adafruit / adaf_772258_b12
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [Adafruit CAN Bus Feather Wing · 772258](../../../oomp_project_github_adafruit_adafruit_can_bus_feather_wing_pcb_adafruit_can_bus_feather_wing_current/README.md#inside-the-board) | [B12](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=772258&block=B12) | layout_001 | SJ6 | proposed |
+
+## Components
+
+SOLDERJUMPER_CLOSED
+
+First listed board · [772258 analysis](../../../../parts/oomp_project_github_adafruit_adafruit_can_bus_feather_wing_pcb_adafruit_can_bus_feather_wing_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_configuration_strap_adafruit_adaf_772258_b12`
+<!-- block-examples:end -->

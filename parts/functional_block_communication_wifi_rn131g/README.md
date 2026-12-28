@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Rn131g
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [wifi](../functional_block_communication_wifi/README.md) / [rn131g](../functional_block_communication_wifi_rn131g/README.md)
 
-[functional_block_communication_wifi_rn131g](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 94386e](../oomp_project_github_sparkfun_wi_fly_gsx_breakout_spark_fun_wi_fly_gsx_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_wi_fly_gsx_breakout_spark_fun_wi_fly_gsx_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/wifi/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun Wi Fly GSX Breakout · B3
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/communication/wifi/rn131g/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Wi Fly GSX Breakout · 94386e](../oomp_project_github_sparkfun_wi_fly_gsx_breakout_spark_fun_wi_fly_gsx_breakout_current/README.md) | [B3](../oomp_project_github_sparkfun_wi_fly_gsx_breakout_spark_fun_wi_fly_gsx_breakout_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

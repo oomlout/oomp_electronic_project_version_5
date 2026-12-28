@@ -1,22 +1,13 @@
-<!-- functional-block:start -->
-# Communication usb uart ch340g
+<!-- block-examples:start -->
+# Ch340g
 
-Specification · 1 boards · 1 occurrences
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [usb_uart](../functional_block_communication_usb_uart/README.md) / [ch340g](../functional_block_communication_usb_uart_ch340g/README.md)
 
-**Digital** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[communication](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/communication)\_[usb_uart](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/communication/usb_uart)\_[ch340g](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/communication/usb_uart/ch340g)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[Parent module](../functional_block_communication_usb_uart/README.md) · [All functional blocks](../functional_block/README.md)
+## Examples
 
-**Example** · [Serial Basic CH340G · CH340G · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_communication_usb_uart_ch340g_sparkfun_serial_basic_spar_14050/index.html#dac161/B2)
+- [example_0001](example/example_0001/README.md) · Serial Basic CH340G · B2
 
-[<img src="../functional_block_communication_usb_uart_ch340g_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" width="520" alt="Serial Basic CH340G · CH340G · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_communication_usb_uart_ch340g_sparkfun_serial_basic_spar_14050/index.html#dac161/B2)
-
-## Explore
-
-| [Sparkfun](../functional_block_communication_usb_uart_ch340g_sparkfun/README.md) · Digital · 1 |
-| :---: |
-| [<img width="245" src="../functional_block_communication_usb_uart_ch340g_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" alt="Serial Basic CH340G">](../functional_block_communication_usb_uart_ch340g_sparkfun/README.md) |
-
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

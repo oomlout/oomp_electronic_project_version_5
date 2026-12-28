@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# Address · Example 141
+
+[functional_block_configuration_address](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · sparkfun / spar_059954_b11
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [SparkFun CO2 Sensor - STC31 (Qwiic) · 059954](../../../oomp_project_github_sparkfun_spark_fun_co2_sensor_stc31_spark_fun_stc31_current/README.md#inside-the-board) | [B11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=059954&block=B11) | layout_001 | JP5 | proposed |
+
+## Components
+
+0x2C
+
+First listed board · [059954 analysis](../../../../parts/oomp_project_github_sparkfun_spark_fun_co2_sensor_stc31_spark_fun_stc31_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_configuration_address_sparkfun_spar_059954_b11`
+<!-- block-examples:end -->

@@ -1,26 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Enable pulldown
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [configuration](../functional_block_configuration/README.md) / [enable_pulldown](../functional_block_configuration_enable_pulldown/README.md)
 
-[functional_block_configuration_enable_pulldown](README.md)
+**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from ee0387](../oomp_project_github_sparkfun_8_channel_level_shifter_txs0108_e_txs0108_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_8_channel_level_shifter_txs0108_e_txs0108_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/configuration/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit PCA9685 · B26
+- [example_0002](example/example_0002/README.md) · Sat Uplink · B10
+- [example_0003](example/example_0003/README.md) · TXS0108 Breakout · B1
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/configuration/enable_pulldown/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/configuration/enable_pulldown/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [TXS0108 Breakout · ee0387](../oomp_project_github_sparkfun_8_channel_level_shifter_txs0108_e_txs0108_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_8_channel_level_shifter_txs0108_e_txs0108_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Sat Uplink · 501c71](../oomp_project_github_sparkfun_run_spot_run_sat_uplink_current/README.md) | [B10](../oomp_project_github_sparkfun_run_spot_run_sat_uplink_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [Adafruit PCA9685 · 741595](../oomp_project_github_adafruit_adafruit_16_channel_pwm_servo_driver_pcb_adafruit_pca9685_current/README.md) | [B26](../oomp_project_github_adafruit_adafruit_16_channel_pwm_servo_driver_pcb_adafruit_pca9685_current/oomp_normalized/presentation/functional_blocks.html#B26) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

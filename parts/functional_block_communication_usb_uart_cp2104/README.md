@@ -1,33 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Cp2104
 
-**11 boards** · 11 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [usb_uart](../functional_block_communication_usb_uart/README.md) / [cp2104](../functional_block_communication_usb_uart_cp2104/README.md)
 
-[functional_block_communication_usb_uart_cp2104](README.md)
+**11 designs** · 11 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 0d8397](../oomp_project_github_adafruit_adafruit_pi_uart_pcb_adafruit_pi_uart_usb_c_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_pi_uart_pcb_adafruit_pi_uart_usb_c_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/usb_uart/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Pi UART USB C · B8
+- [example_0002](example/example_0002/README.md) · Adafruit Ultimate GPS USB Micro B · B9
+- [example_0003](example/example_0003/README.md) · Adafruit Feather 328 P · B4
+- [example_0004](example/example_0004/README.md) · Metro THM+LDO CP2104 · B27
+- [example_0005](example/example_0005/README.md) · Adafruit n RF52 Bluefruit Feather · B24
 
-### Subcategories
+[All 11 examples](example/README.md)
 
-- [adafruit](../../navigation/functional_block/communication/usb_uart/cp2104/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Pi UART USB C · 0d8397](../oomp_project_github_adafruit_adafruit_pi_uart_pcb_adafruit_pi_uart_usb_c_current/README.md) | [B8](../oomp_project_github_adafruit_adafruit_pi_uart_pcb_adafruit_pi_uart_usb_c_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-| [Adafruit Pi UART USB Micro · 8be6d6](../oomp_project_github_adafruit_adafruit_pi_uart_pcb_adafruit_pi_uart_usb_micro_current/README.md) | [B7](../oomp_project_github_adafruit_adafruit_pi_uart_pcb_adafruit_pi_uart_usb_micro_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [Adafruit CP2104 Friend · aa615d](../oomp_project_github_adafruit_adafruit_cp2104_friend_pcb_adafruit_cp2104_friend_current/README.md) | [B4](../oomp_project_github_adafruit_adafruit_cp2104_friend_pcb_adafruit_cp2104_friend_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Adafruit Ultimate GPS USB Micro B · 300ec9](../oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_usb_micro_b_current/README.md) | [B9](../oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_usb_micro_b_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-| [Adafruit ESP8266 Feather · a3a917](../oomp_project_github_adafruit_adafruit_feather_esp8266_huzzah_pcb_adafruit_esp8266_feather_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_feather_esp8266_huzzah_pcb_adafruit_esp8266_feather_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit Feather 328 P · 44504f](../oomp_project_github_adafruit_adafruit_feather_328_p_pcb_adafruit_feather_328_p_current/README.md) | [B4](../oomp_project_github_adafruit_adafruit_feather_328_p_pcb_adafruit_feather_328_p_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Adafruit HUZZAH32 ESP32 Feather · e2d1f7](../oomp_project_github_adafruit_adafruit_huzzah32_esp32_feather_pcb_adafruit_huzzah32_esp32_feather_current/README.md) | [B10](../oomp_project_github_adafruit_adafruit_huzzah32_esp32_feather_pcb_adafruit_huzzah32_esp32_feather_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [Metro Mini · ab207e](../oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_mini_current/README.md) | [B11](../oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_mini_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-| [Metro Mini 328 STEMMA QT · c07e74](../oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_mini_328_stemma_qt_current/README.md) | [B14](../oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_mini_328_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | proposed |
-| [Adafruit n RF52 Bluefruit Feather · 7a1676](../oomp_project_github_adafruit_adafruit_n_rf52_bluefruit_feather_pcb_adafruit_n_rf52_bluefruit_feather_current/README.md) | [B24](../oomp_project_github_adafruit_adafruit_n_rf52_bluefruit_feather_pcb_adafruit_n_rf52_bluefruit_feather_current/oomp_normalized/presentation/functional_blocks.html#B24) | layout_001 | proposed |
-| [Metro THM+LDO CP2104 · 472399](../oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_thm_ldo_cp2104_current/README.md) | [B27](../oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_thm_ldo_cp2104_current/oomp_normalized/presentation/functional_blocks.html#B27) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

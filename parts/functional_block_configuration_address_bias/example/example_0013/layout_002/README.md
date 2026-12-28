@@ -1,0 +1,9 @@
+<!-- block-examples:start -->
+# layout_002
+
+[Back to example](../README.md)
+
+Placement signature · a97f6b8c76930cd3
+
+- [382387 · B6](../../../../../parts/oomp_project_github_adafruit_adafruit_bmp3xx_pcb_adafruit_bmp388_current/oomp_normalized/analysis/functional_blocks.yaml) · R4
+<!-- block-examples:end -->
