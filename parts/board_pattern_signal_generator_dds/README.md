@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Dds
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [signal_generator](../../navigation/board_pattern/signal_generator/README.md) / [dds](../../navigation/board_pattern/signal_generator/dds/README.md)
 
-[board_pattern_signal_generator_dds](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/signal_generator/dds/README.md) · [AI notes](README_AI.md)
 
-[![Example from 76a106](../oomp_project_github_sparkfun_mini_gen_spark_fun_mini_gen_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_mini_gen_spark_fun_mini_gen_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Dds observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_mini_gen_spark_fun_mini_gen_current/oomp_normalized/presentation/module_square.svg" width="390" alt="76a106 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/signal_generator/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [sparkfun](../../navigation/board_pattern/signal_generator/dds/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Mini Gen · 76a106](../oomp_project_github_sparkfun_mini_gen_spark_fun_mini_gen_current/README.md) | [B1](../oomp_project_github_sparkfun_mini_gen_spark_fun_mini_gen_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Spark Fun Mini Gen · 76a106
+<!-- pattern-examples:end -->

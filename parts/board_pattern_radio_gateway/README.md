@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Radio gateway
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [radio_gateway](../../navigation/board_pattern/radio_gateway/README.md)
 
-[board_pattern_radio_gateway](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/radio_gateway/README.md) · [AI notes](README_AI.md)
 
-[![Example from 7c83a9](../oomp_project_github_sparkfun_esp32_lo_ra_1_ch_gateway_esp32_lo_ra_1_channel_gateway_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_esp32_lo_ra_1_ch_gateway_esp32_lo_ra_1_channel_gateway_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Radio gateway observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_esp32_lo_ra_1_ch_gateway_esp32_lo_ra_1_channel_gateway_current/oomp_normalized/presentation/module_square.svg" width="390" alt="7c83a9 board example">](../board_pattern_radio_gateway_lora/example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/README.md)
+<!-- square:end -->
 
-### Subcategories
+## More specific patterns
 
-- [lora](../../navigation/board_pattern/radio_gateway/lora/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ESP32 Lo Ra 1 Channel Gateway · 7c83a9](../oomp_project_github_sparkfun_esp32_lo_ra_1_ch_gateway_esp32_lo_ra_1_channel_gateway_current/README.md) | [B1](../oomp_project_github_sparkfun_esp32_lo_ra_1_ch_gateway_esp32_lo_ra_1_channel_gateway_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [Lora](../../navigation/board_pattern/radio_gateway/lora/README.md) · 1
+<!-- pattern-examples:end -->

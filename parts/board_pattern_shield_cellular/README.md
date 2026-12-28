@@ -1,26 +1,31 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Cellular
 
-**3 boards** · 3 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [shield](../../navigation/board_pattern/shield/README.md) / [cellular](../../navigation/board_pattern/shield/cellular/README.md)
 
-[board_pattern_shield_cellular](README.md)
+<!-- square:start -->
+[3 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/shield/cellular/README.md) · [AI notes](README_AI.md)
 
-[![Example from a8b1af](../oomp_project_github_adafruit_adafruit_fona_800_shield_pcb_adafruit_fona_800_shield_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_fona_800_shield_pcb_adafruit_fona_800_shield_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Cellular observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_mg2639_cellular_shield_mg2639_cellular_shield_current/oomp_normalized/presentation/module_square.svg" width="390" alt="f40de6 board example">](example/example_0003/README.md)
 
-[Parent category](../../navigation/board_pattern/shield/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](../../navigation/board_pattern/shield/cellular/adafruit/README.md)
-- [sparkfun](../../navigation/board_pattern/shield/cellular/sparkfun/README.md)
+Most frequent functions across 3 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../navigation/functional_block/analog/README.md) | 3 | 100% |
+| [Battery](../../navigation/functional_block/battery/README.md) | 3 | 100% |
+| [Communication](../../navigation/functional_block/communication/README.md) | 3 | 100% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 3 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 3 | 100% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 3 | 100% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit FONA 800 Shield · a8b1af](../oomp_project_github_adafruit_adafruit_fona_800_shield_pcb_adafruit_fona_800_shield_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_fona_800_shield_pcb_adafruit_fona_800_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit SIM808 Shield · 10b229](../oomp_project_github_adafruit_adafruit_fona808_shield_pcb_adafruit_sim808_shield_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_fona808_shield_pcb_adafruit_sim808_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [MG2639 Cellular Shield · f40de6](../oomp_project_github_sparkfun_mg2639_cellular_shield_mg2639_cellular_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_mg2639_cellular_shield_mg2639_cellular_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 3](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · Adafruit SIM808 Shield · 10b229
+- [example_0002](example/example_0002/README.md) · Adafruit FONA 800 Shield · a8b1af
+- [example_0003](example/example_0003/README.md) · MG2639 Cellular Shield · f40de6
+<!-- pattern-examples:end -->

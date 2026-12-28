@@ -1,32 +1,34 @@
+<!-- pattern-examples:start -->
+# SPI
 
+[board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [spi](../../navigation/board_pattern/radio/spi/README.md)
 
-<!-- catalogue-blocks:start -->
-# Spi
+<!-- square:start -->
+[9 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/radio/spi/README.md) · [AI notes](README_AI.md)
 
-**9 boards** · 9 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="SPI observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_bluefruit_le_n_rf8001_pcb_adafruit_bluefruit_le_n_rf8001_current/oomp_normalized/presentation/module_square.svg" width="390" alt="1d1e1d board example">](example/example_0001/README.md)
 
-[board_pattern_radio_spi](README.md)
+<!-- square:end -->
 
-[![Example from f450a1](../oomp_project_github_sparkfun_rfm69_hcw_breakout_rfm69_hcw_bob_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_rfm69_hcw_breakout_rfm69_hcw_bob_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../../navigation/board_pattern/radio/README.md)
+Most frequent functions across 9 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Communication](../../navigation/functional_block/communication/README.md) | 9 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 9 | 100% |
+| [Power circuits](../../navigation/functional_block/power_supply/README.md) | 7 | 78% |
+| [Analog](../../navigation/functional_block/analog/README.md) | 6 | 67% |
+| [Rail bypass](../../navigation/functional_block/power_supply/bypass/README.md) | 6 | 67% |
+| [Clock](../../navigation/functional_block/clock/README.md) | 4 | 44% |
 
-- [adafruit](../../navigation/board_pattern/radio/spi/adafruit/README.md)
-- [sparkfun](../../navigation/board_pattern/radio/spi/sparkfun/README.md)
+## [Examples · 9](example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [RFM69 HCW BOB · f450a1](../oomp_project_github_sparkfun_rfm69_hcw_breakout_rfm69_hcw_bob_current/README.md) | [B1](../oomp_project_github_sparkfun_rfm69_hcw_breakout_rfm69_hcw_bob_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun RF Transceiver RFM22 B · 241808](../oomp_project_github_sparkfun_rf_transceiver_breakout_rfm22_b_spark_fun_rf_transceiver_rfm22_b_current/README.md) | [B1](../oomp_project_github_sparkfun_rf_transceiver_breakout_rfm22_b_spark_fun_rf_transceiver_rfm22_b_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit RFM+Lo Ra Breakout · 8702d6](../oomp_project_github_adafruit_adafruit_rfm_lo_ra_radio_breakout_pcb_adafruit_rfm_lo_ra_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_rfm_lo_ra_radio_breakout_pcb_adafruit_rfm_lo_ra_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Micro Mod Lo Ra 1 W Function Board · f350ea](../oomp_project_github_sparkfun_micro_mod_function_lo_ra_1_w_micro_mod_lo_ra_1_w_function_board_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_mod_function_lo_ra_1_w_micro_mod_lo_ra_1_w_function_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Tranceiver Breakout n RF24 L01 · 40cc16](../oomp_project_github_sparkfun_transceiver_breakout_n_rf24_l01_spark_fun_tranceiver_breakout_n_rf24_l01_current/README.md) | [B1](../oomp_project_github_sparkfun_transceiver_breakout_n_rf24_l01_spark_fun_tranceiver_breakout_n_rf24_l01_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Transceiver Breakout RPSMA · 81b635](../oomp_project_github_sparkfun_transceiver_breakout_n_rf24_l01_rp_sma_spark_fun_transceiver_breakout_rpsma_current/README.md) | [B1](../oomp_project_github_sparkfun_transceiver_breakout_n_rf24_l01_rp_sma_spark_fun_transceiver_breakout_rpsma_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Air Lift Breakout · f923a1](../oomp_project_github_adafruit_adafruit_air_lift_breakout_pcb_adafruit_air_lift_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_air_lift_breakout_pcb_adafruit_air_lift_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Bluefruit LE SPI Friend · c0379f](../oomp_project_github_adafruit_adafruit_bluefruit_le_spi_friend_pcb_adafruit_bluefruit_le_spi_friend_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_bluefruit_le_spi_friend_pcb_adafruit_bluefruit_le_spi_friend_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Bluefruit LE n RF8001 · 1d1e1d](../oomp_project_github_adafruit_adafruit_bluefruit_le_n_rf8001_pcb_adafruit_bluefruit_le_n_rf8001_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_bluefruit_le_n_rf8001_pcb_adafruit_bluefruit_le_n_rf8001_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Adafruit Bluefruit LE n RF8001 · 1d1e1d
+- [example_0002](example/example_0002/README.md) · Spark Fun RF Transceiver RFM22 B · 241808
+- [example_0003](example/example_0003/README.md) · Spark Fun Tranceiver Breakout n RF24 L01 · 40cc16
+- [example_0004](example/example_0004/README.md) · Spark Fun Transceiver Breakout RPSMA · 81b635
+- [example_0005](example/example_0005/README.md) · Adafruit RFM+Lo Ra Breakout · 8702d6
+- [example_0006](example/example_0006/README.md) · Adafruit Bluefruit LE SPI Friend · c0379f
+<!-- pattern-examples:end -->

@@ -1,0 +1,21 @@
+<!-- atlas-category:start -->
+# USB receptacle · Red Board Turbo
+
+[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Connector circuitry](../../../component_role_connector/README.md) / [USB connection](../../../component_role_connector_usb/README.md) / [USB receptacle](../../README.md)
+
+component_role_connector_usb_receptacle · example_0111 · 639bac
+
+Provides the physical USB connection.
+
+[Board overview](../../../oomp_project_github_sparkfun_red_board_turbo_red_board_turbo_current/README.md) · [Board pattern](../../../board_pattern_mcu_breakout_arduino/example/example_0008/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_red_board_turbo_red_board_turbo_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+
+The sketch illustrates the general role. The table records this particular circuit.
+
+[![USB receptacle principle](summary.svg)](summary.svg)
+
+| Reference | Value or footprint | Pin → net | Evidence | Circuit |
+|---|---|---|---|---|
+| J3 | USB_MICRO-B_HALF_PTH_MILL | D+ → USB_D+, D- → USB_D-, ID → USB_ID, GND → GND, VBUS → Net-(F1-Pad1), SHIELD → GND, SHIELD2 → GND, SHIELD3 → GND, SHIELD4 → GND, SHIELD5 → GND, SHIELD6 → GND, SHIELD7 → GND, SHIELD8 → GND, SHIELD9 → GND, SHIELD10 → GND | USB connector candidate with data pair | [B28](../../../functional_block_connector_usb/example/example_0263/README.md) |
+
+Verify the connector pinout and distinguish data from power-only use. These are CAD observations. Verify compatibility and fitted options separately.
+<!-- atlas-category:end -->

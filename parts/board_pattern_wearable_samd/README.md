@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Samd
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [wearable](../../navigation/board_pattern/wearable/README.md) / [samd](../../navigation/board_pattern/wearable/samd/README.md)
 
-[board_pattern_wearable_samd](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/wearable/samd/README.md) · [AI notes](README_AI.md)
 
-[![Example from e47843](../oomp_project_github_adafruit_adafruit_gemma_m0_pcb_adafruit_gemma_m0_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_gemma_m0_pcb_adafruit_gemma_m0_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Samd observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_gemma_m0_pcb_adafruit_gemma_m0_current/oomp_normalized/presentation/module_square.svg" width="390" alt="e47843 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/wearable/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [adafruit](../../navigation/board_pattern/wearable/samd/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Gemma M0 · e47843](../oomp_project_github_adafruit_adafruit_gemma_m0_pcb_adafruit_gemma_m0_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_gemma_m0_pcb_adafruit_gemma_m0_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Adafruit Gemma M0 · e47843
+<!-- pattern-examples:end -->

@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Floppy
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [storage_shield](../../navigation/board_pattern/storage_shield/README.md) / [floppy](../../navigation/board_pattern/storage_shield/floppy/README.md)
 
-[board_pattern_storage_shield_floppy](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/storage_shield/floppy/README.md) · [AI notes](README_AI.md)
 
-[![Example from 69c5d7](../oomp_project_github_adafruit_adafruit_floppy_feather_wing_pcb_adafruit_floppy_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_floppy_feather_wing_pcb_adafruit_floppy_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Floppy observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_floppy_feather_wing_pcb_adafruit_floppy_feather_wing_current/oomp_normalized/presentation/module_square.svg" width="390" alt="69c5d7 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/storage_shield/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [adafruit](../../navigation/board_pattern/storage_shield/floppy/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Floppy Feather Wing · 69c5d7](../oomp_project_github_adafruit_adafruit_floppy_feather_wing_pcb_adafruit_floppy_feather_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_floppy_feather_wing_pcb_adafruit_floppy_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Adafruit Floppy Feather Wing · 69c5d7
+<!-- pattern-examples:end -->

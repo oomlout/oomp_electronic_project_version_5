@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Encoder
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [encoder](../../navigation/board_pattern/sensor_breakout/encoder/README.md)
 
-[board_pattern_sensor_breakout_encoder](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/sensor_breakout/encoder/README.md) · [AI notes](README_AI.md)
 
-[![Example from 906b14](../oomp_project_github_sparkfun_magician_encoder_magician_encoder_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_magician_encoder_magician_encoder_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Encoder observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_magician_encoder_magician_encoder_current/oomp_normalized/presentation/module_square.svg" width="390" alt="906b14 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/sensor_breakout/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [sparkfun](../../navigation/board_pattern/sensor_breakout/encoder/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Magician encoder · 906b14](../oomp_project_github_sparkfun_magician_encoder_magician_encoder_current/README.md) | [B1](../oomp_project_github_sparkfun_magician_encoder_magician_encoder_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Magician encoder · 906b14
+<!-- pattern-examples:end -->

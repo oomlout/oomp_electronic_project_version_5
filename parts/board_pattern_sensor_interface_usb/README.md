@@ -1,25 +1,30 @@
+<!-- pattern-examples:start -->
+# USB
 
+[board_pattern](../../navigation/board_pattern/README.md) / [sensor_interface](../../navigation/board_pattern/sensor_interface/README.md) / [usb](../../navigation/board_pattern/sensor_interface/usb/README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb
+<!-- square:start -->
+[2 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/sensor_interface/usb/README.md) · [AI notes](README_AI.md)
 
-**2 boards** · 2 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="USB observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_pico_board_pico_board_current/oomp_normalized/presentation/module_square.svg" width="390" alt="05fc76 board example">](example/example_0001/README.md)
 
-[board_pattern_sensor_interface_usb](README.md)
+<!-- square:end -->
 
-[![Example from 05fc76](../oomp_project_github_sparkfun_pico_board_pico_board_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_pico_board_pico_board_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../../navigation/board_pattern/sensor_interface/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Communication](../../navigation/functional_block/communication/README.md) | 2 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 2 | 100% |
+| [Controller](../../navigation/functional_block/controller/README.md) | 2 | 100% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 2 | 100% |
+| [Input](../../navigation/functional_block/input/README.md) | 2 | 100% |
+| [Rail bypass](../../navigation/functional_block/power_supply/bypass/README.md) | 2 | 100% |
 
-- [adafruit](../../navigation/board_pattern/sensor_interface/usb/adafruit/README.md)
-- [sparkfun](../../navigation/board_pattern/sensor_interface/usb/sparkfun/README.md)
+## [Examples · 2](example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Pico Board · 05fc76](../oomp_project_github_sparkfun_pico_board_pico_board_current/README.md) | [B1](../oomp_project_github_sparkfun_pico_board_pico_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Proximity Trinkey · abd199](../oomp_project_github_adafruit_adafruit_proximity_trinkey_pcb_adafruit_proximity_trinkey_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_proximity_trinkey_pcb_adafruit_proximity_trinkey_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Pico Board · 05fc76
+- [example_0002](example/example_0002/README.md) · Adafruit Proximity Trinkey · abd199
+<!-- pattern-examples:end -->

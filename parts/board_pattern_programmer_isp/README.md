@@ -1,23 +1,16 @@
+<!-- pattern-examples:start -->
+# ISP
 
+[board_pattern](../../navigation/board_pattern/README.md) / [programmer](../../navigation/board_pattern/programmer/README.md) / [isp](../../navigation/board_pattern/programmer/isp/README.md)
 
-<!-- catalogue-blocks:start -->
-# Isp
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/programmer/isp/README.md) · [AI notes](README_AI.md)
 
-**1 boards** · 1 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="ISP observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_spark_fun_pi_avr_programmer_hat_spark_fun_pi_avr_programmer_hat_current/oomp_normalized/presentation/module_square.svg" width="390" alt="9abf7d board example">](example/example_0001/README.md)
 
-[board_pattern_programmer_isp](README.md)
+<!-- square:end -->
 
-[![Example from 9abf7d](../oomp_project_github_sparkfun_spark_fun_pi_avr_programmer_hat_spark_fun_pi_avr_programmer_hat_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_pi_avr_programmer_hat_spark_fun_pi_avr_programmer_hat_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](example/README.md)
 
-[Parent category](../../navigation/board_pattern/programmer/README.md)
-
-### Subcategories
-
-- [sparkfun](../../navigation/board_pattern/programmer/isp/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Pi AVR Programmer HAT · 9abf7d](../oomp_project_github_sparkfun_spark_fun_pi_avr_programmer_hat_spark_fun_pi_avr_programmer_hat_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_pi_avr_programmer_hat_spark_fun_pi_avr_programmer_hat_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Spark Fun Pi AVR Programmer HAT · 9abf7d
+<!-- pattern-examples:end -->

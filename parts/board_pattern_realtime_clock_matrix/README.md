@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Matrix
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [realtime_clock](../../navigation/board_pattern/realtime_clock/README.md) / [matrix](../../navigation/board_pattern/realtime_clock/matrix/README.md)
 
-[board_pattern_realtime_clock_matrix](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/realtime_clock/matrix/README.md) · [AI notes](README_AI.md)
 
-[![Example from 573d45](../oomp_project_github_adafruit_timesquare_diy_watch_kit_adafruit_timesquare_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_timesquare_diy_watch_kit_adafruit_timesquare_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Matrix observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_timesquare_diy_watch_kit_adafruit_timesquare_current/oomp_normalized/presentation/module_square.svg" width="390" alt="573d45 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/realtime_clock/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [adafruit](../../navigation/board_pattern/realtime_clock/matrix/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TIMESQUARE · 573d45](../oomp_project_github_adafruit_timesquare_diy_watch_kit_adafruit_timesquare_current/README.md) | [B1](../oomp_project_github_adafruit_timesquare_diy_watch_kit_adafruit_timesquare_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Adafruit TIMESQUARE · 573d45
+<!-- pattern-examples:end -->

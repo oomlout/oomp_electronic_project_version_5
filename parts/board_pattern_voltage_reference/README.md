@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Voltage reference
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [voltage_reference](../../navigation/board_pattern/voltage_reference/README.md)
 
-[board_pattern_voltage_reference](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/voltage_reference/README.md) · [AI notes](README_AI.md)
 
-[![Example from 68b190](../oomp_project_github_adafruit_adafruit_lm4040_voltage_reference_pcb_adafruit_lm4040_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_lm4040_voltage_reference_pcb_adafruit_lm4040_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Voltage reference observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_lm4040_voltage_reference_pcb_adafruit_lm4040_current/oomp_normalized/presentation/module_square.svg" width="390" alt="68b190 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [adafruit](../../navigation/board_pattern/voltage_reference/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit LM4040 · 68b190](../oomp_project_github_adafruit_adafruit_lm4040_voltage_reference_pcb_adafruit_lm4040_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_lm4040_voltage_reference_pcb_adafruit_lm4040_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Adafruit LM4040 · 68b190
+<!-- pattern-examples:end -->

@@ -1,24 +1,30 @@
+<!-- pattern-examples:start -->
+# USB uart
 
+[board_pattern](../../navigation/board_pattern/README.md) / [programmer](../../navigation/board_pattern/programmer/README.md) / [usb_uart](../../navigation/board_pattern/programmer/usb_uart/README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb uart
+<!-- square:start -->
+[2 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/programmer/usb_uart/README.md) · [AI notes](README_AI.md)
 
-**2 boards** · 2 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="USB uart observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_micro_mod_asset_tracker_update_tool_micro_mod_asset_tracker_firmware_update_tool_current/oomp_normalized/presentation/module_square.svg" width="390" alt="5e11f3 board example">](example/example_0001/README.md)
 
-[board_pattern_programmer_usb_uart](README.md)
+<!-- square:end -->
 
-[![Example from 5e11f3](../oomp_project_github_sparkfun_micro_mod_asset_tracker_update_tool_micro_mod_asset_tracker_firmware_update_tool_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_micro_mod_asset_tracker_update_tool_micro_mod_asset_tracker_firmware_update_tool_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../../navigation/board_pattern/programmer/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Communication](../../navigation/functional_block/communication/README.md) | 2 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 2 | 100% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 2 | 100% |
+| [Rail bypass](../../navigation/functional_block/power_supply/bypass/README.md) | 2 | 100% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 1 | 50% |
+| [Programming](../../navigation/functional_block/programming/README.md) | 1 | 50% |
 
-- [sparkfun](../../navigation/board_pattern/programmer/usb_uart/sparkfun/README.md)
+## [Examples · 2](example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Micro Mod Asset Tracker Firmware Update Tool · 5e11f3](../oomp_project_github_sparkfun_micro_mod_asset_tracker_update_tool_micro_mod_asset_tracker_firmware_update_tool_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_mod_asset_tracker_update_tool_micro_mod_asset_tracker_firmware_update_tool_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Micro View USB · 7ffbf1](../oomp_project_github_sparkfun_micro_view_usb_programmer_spark_fun_micro_view_usb_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_view_usb_programmer_spark_fun_micro_view_usb_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Micro Mod Asset Tracker Firmware Update Tool · 5e11f3
+- [example_0002](example/example_0002/README.md) · Spark Fun Micro View USB · 7ffbf1
+<!-- pattern-examples:end -->

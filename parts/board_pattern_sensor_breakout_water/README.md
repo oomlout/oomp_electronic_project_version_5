@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Water
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [water](../../navigation/board_pattern/sensor_breakout/water/README.md)
 
-[board_pattern_sensor_breakout_water](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/sensor_breakout/water/README.md) · [AI notes](README_AI.md)
 
-[![Example from 9c2947](../oomp_project_github_sparkfun_h2_oh_no_h2_oh_no_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_h2_oh_no_h2_oh_no_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Water observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_h2_oh_no_h2_oh_no_current/oomp_normalized/presentation/module_square.svg" width="390" alt="9c2947 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/sensor_breakout/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [sparkfun](../../navigation/board_pattern/sensor_breakout/water/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [H2 Oh No · 9c2947](../oomp_project_github_sparkfun_h2_oh_no_h2_oh_no_current/README.md) | [B1](../oomp_project_github_sparkfun_h2_oh_no_h2_oh_no_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · H2 Oh No · 9c2947
+<!-- pattern-examples:end -->

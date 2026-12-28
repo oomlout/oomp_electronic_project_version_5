@@ -1,25 +1,31 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Receiver
 
-**3 boards** · 3 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [receiver](../../navigation/board_pattern/radio/receiver/README.md)
 
-[board_pattern_radio_receiver](README.md)
+<!-- square:start -->
+[3 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/radio/receiver/README.md) · [AI notes](README_AI.md)
 
-[![Example from b26e97](../oomp_project_github_sparkfun_fm_tuner_basic_breakout_si4703_spark_fun_fm_tuner_basic_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_fm_tuner_basic_breakout_si4703_spark_fun_fm_tuner_basic_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Receiver observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_si4707_breakout_spark_fun_si4707_breakout_current/oomp_normalized/presentation/module_square.svg" width="390" alt="55f248 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/radio/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [sparkfun](../../navigation/board_pattern/radio/receiver/sparkfun/README.md)
+Most frequent functions across 3 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../navigation/functional_block/analog/README.md) | 3 | 100% |
+| [Clock](../../navigation/functional_block/clock/README.md) | 3 | 100% |
+| [Communication](../../navigation/functional_block/communication/README.md) | 3 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 3 | 100% |
+| [Rail bypass](../../navigation/functional_block/power_supply/bypass/README.md) | 3 | 100% |
+| [Audio](../../navigation/functional_block/audio/README.md) | 2 | 67% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun FM Tuner Basic Breakout · b26e97](../oomp_project_github_sparkfun_fm_tuner_basic_breakout_si4703_spark_fun_fm_tuner_basic_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_fm_tuner_basic_breakout_si4703_spark_fun_fm_tuner_basic_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Si4703 Eval · 7e0f2f](../oomp_project_github_sparkfun_si4703_fm_tuner_evaluation_board_spark_fun_si4703_eval_current/README.md) | [B1](../oomp_project_github_sparkfun_si4703_fm_tuner_evaluation_board_spark_fun_si4703_eval_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Si4707 Breakout · 55f248](../oomp_project_github_sparkfun_si4707_breakout_spark_fun_si4707_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_si4707_breakout_spark_fun_si4707_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 3](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · Spark Fun Si4707 Breakout · 55f248
+- [example_0002](example/example_0002/README.md) · Spark Fun Si4703 Eval · 7e0f2f
+- [example_0003](example/example_0003/README.md) · Spark Fun FM Tuner Basic Breakout · b26e97
+<!-- pattern-examples:end -->

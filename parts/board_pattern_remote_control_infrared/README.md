@@ -1,25 +1,30 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Infrared
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [remote_control](../../navigation/board_pattern/remote_control/README.md) / [infrared](../../navigation/board_pattern/remote_control/infrared/README.md)
 
-[board_pattern_remote_control_infrared](README.md)
+<!-- square:start -->
+[2 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/remote_control/infrared/README.md) · [AI notes](README_AI.md)
 
-[![Example from 99532e](../oomp_project_github_adafruit_tv_b_gone_kit_tv_b_gone_3_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_tv_b_gone_kit_tv_b_gone_3_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Infrared observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_esp8266_wi_fi_ir_blaster_esp8266_ir_blaster_current/oomp_normalized/presentation/module_square.svg" width="390" alt="2e3b1e board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/remote_control/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](../../navigation/board_pattern/remote_control/infrared/adafruit/README.md)
-- [sparkfun](../../navigation/board_pattern/remote_control/infrared/sparkfun/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../navigation/functional_block/connector/README.md) | 2 | 100% |
+| [Controller](../../navigation/functional_block/controller/README.md) | 2 | 100% |
+| [Drive](../../navigation/functional_block/drive/README.md) | 2 | 100% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 2 | 100% |
+| [Programming](../../navigation/functional_block/programming/README.md) | 2 | 100% |
+| [Communication](../../navigation/functional_block/communication/README.md) | 1 | 50% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [TV-B-Gone 3 · 99532e](../oomp_project_github_adafruit_tv_b_gone_kit_tv_b_gone_3_current/README.md) | [B1](../oomp_project_github_adafruit_tv_b_gone_kit_tv_b_gone_3_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [esp8266 ir blaster · 2e3b1e](../oomp_project_github_sparkfun_esp8266_wi_fi_ir_blaster_esp8266_ir_blaster_current/README.md) | [B1](../oomp_project_github_sparkfun_esp8266_wi_fi_ir_blaster_esp8266_ir_blaster_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 2](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · esp8266 ir blaster · 2e3b1e
+- [example_0002](example/example_0002/README.md) · TV-B-Gone 3 · 99532e
+<!-- pattern-examples:end -->

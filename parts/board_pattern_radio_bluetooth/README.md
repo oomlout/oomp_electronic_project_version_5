@@ -1,25 +1,30 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Bluetooth
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [bluetooth](../../navigation/board_pattern/radio/bluetooth/README.md)
 
-[board_pattern_radio_bluetooth](README.md)
+<!-- square:start -->
+[2 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/radio/bluetooth/README.md) · [AI notes](README_AI.md)
 
-[![Example from d4e9a3](../oomp_project_github_adafruit_adafruit_flora_bluefruit_le_pcb_adafruit_flora_ble_friend_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_flora_bluefruit_le_pcb_adafruit_flora_ble_friend_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Bluetooth observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_bluetooth_module_breakout_rn41_current/oomp_normalized/presentation/module_square.svg" width="390" alt="6640e3 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/radio/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](../../navigation/board_pattern/radio/bluetooth/adafruit/README.md)
-- [sparkfun](../../navigation/board_pattern/radio/bluetooth/sparkfun/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Communication](../../navigation/functional_block/communication/README.md) | 2 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 2 | 100% |
+| [Rail bypass](../../navigation/functional_block/power_supply/bypass/README.md) | 1 | 50% |
+| [Clock](../../navigation/functional_block/clock/README.md) | 1 | 50% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 1 | 50% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 1 | 50% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Flora BLE Friend · d4e9a3](../oomp_project_github_adafruit_adafruit_flora_bluefruit_le_pcb_adafruit_flora_ble_friend_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_flora_bluefruit_le_pcb_adafruit_flora_ble_friend_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [RN41 · 6640e3](../oomp_project_github_sparkfun_bluetooth_module_breakout_rn41_current/README.md) | [B1](../oomp_project_github_sparkfun_bluetooth_module_breakout_rn41_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 2](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · RN41 · 6640e3
+- [example_0002](example/example_0002/README.md) · Adafruit Flora BLE Friend · d4e9a3
+<!-- pattern-examples:end -->

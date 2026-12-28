@@ -1,0 +1,21 @@
+<!-- atlas-category:start -->
+# LED current-limiting resistor · Qwiic Proximity Sensor VCNL4040
+
+[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [LED current-limiting resistor](../../README.md)
+
+component_role_indicator_current_limiting_resistor · example_0557 · abdced
+
+Limits current flowing through an LED.
+
+[Board overview](../../../oomp_project_github_sparkfun_qwiic_proximity_sensor_qwiic_proximity_sensor_vcnl4040_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0223/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_qwiic_proximity_sensor_qwiic_proximity_sensor_vcnl4040_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+
+The sketch illustrates the general role. The table records this particular circuit.
+
+[![LED current-limiting resistor principle](summary.svg)](summary.svg)
+
+| Reference | Value or footprint | Pin → net | Evidence | Circuit |
+|---|---|---|---|---|
+| R3 | 1k | 1 → Net-(D1-PadA), 2 → 3.3V | Only D1 and R3 share Net-(D1-PadA) | [B3](../../../functional_block_indicator_status_power/example/example_0300/README.md) |
+
+Show that the LED current flows through this resistor. These are CAD observations. Verify compatibility and fitted options separately.
+<!-- atlas-category:end -->

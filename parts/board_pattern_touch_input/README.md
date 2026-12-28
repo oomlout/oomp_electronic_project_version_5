@@ -1,27 +1,34 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Touch input
 
-**3 boards** · 3 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [touch_input](../../navigation/board_pattern/touch_input/README.md)
 
-[board_pattern_touch_input](README.md)
+<!-- square:start -->
+[3 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/touch_input/README.md) · [AI notes](README_AI.md)
 
-[![Example from 4dc7a7](../oomp_project_github_sparkfun_spark_fun_capacitive_soil_moisture_sensor_cy8_cmbr3102_capacitive_soil_moisture_cy8cmbr3102_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_capacitive_soil_moisture_sensor_cy8_cmbr3102_capacitive_soil_moisture_cy8cmbr3102_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Touch input observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_tsc2046_pcb_adafruit_tsc2046_breakout_current/oomp_normalized/presentation/module_square.svg" width="390" alt="4ca6db board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](../../navigation/board_pattern/touch_input/adafruit/README.md)
-- [i2c](../../navigation/board_pattern/touch_input/i2c/README.md)
-- [sparkfun](../../navigation/board_pattern/touch_input/sparkfun/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../navigation/functional_block/analog/README.md) | 2 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 2 | 100% |
+| [Input](../../navigation/functional_block/input/README.md) | 2 | 100% |
+| [Rail bypass](../../navigation/functional_block/power_supply/bypass/README.md) | 1 | 50% |
+| [Communication](../../navigation/functional_block/communication/README.md) | 1 | 50% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 1 | 50% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Capacitive Soil Moisture Sensor CY8CMBR3102 · 4dc7a7](../oomp_project_github_sparkfun_spark_fun_capacitive_soil_moisture_sensor_cy8_cmbr3102_capacitive_soil_moisture_cy8cmbr3102_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_capacitive_soil_moisture_sensor_cy8_cmbr3102_capacitive_soil_moisture_cy8cmbr3102_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit TSC2046 Breakout · 4ca6db](../oomp_project_github_adafruit_adafruit_tsc2046_pcb_adafruit_tsc2046_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_tsc2046_pcb_adafruit_tsc2046_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [MPR121 Breakout · 967bab](../oomp_project_github_sparkfun_mpr121_capacitive_touch_breakout_mpr121_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_mpr121_capacitive_touch_breakout_mpr121_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 2](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · Adafruit TSC2046 Breakout · 4ca6db
+- [example_0002](example/example_0002/README.md) · MPR121 Breakout · 967bab
+
+## More specific patterns
+
+- [I²C](../../navigation/board_pattern/touch_input/i2c/README.md) · 1
+<!-- pattern-examples:end -->

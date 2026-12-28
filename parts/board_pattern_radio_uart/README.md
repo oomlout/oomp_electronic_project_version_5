@@ -1,25 +1,31 @@
+<!-- pattern-examples:start -->
+# UART
 
+[board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [uart](../../navigation/board_pattern/radio/uart/README.md)
 
-<!-- catalogue-blocks:start -->
-# Uart
+<!-- square:start -->
+[3 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/radio/uart/README.md) · [AI notes](README_AI.md)
 
-**3 boards** · 3 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="UART observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_blue_smi_rf_blue_smi_rf_chip_ant_current/oomp_normalized/presentation/module_square.svg" width="390" alt="4cdfb9 board example">](example/example_0001/README.md)
 
-[board_pattern_radio_uart](README.md)
+<!-- square:end -->
 
-[![Example from 4cdfb9](../oomp_project_github_sparkfun_blue_smi_rf_blue_smi_rf_chip_ant_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_blue_smi_rf_blue_smi_rf_chip_ant_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../../navigation/board_pattern/radio/README.md)
+Most frequent functions across 3 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../navigation/functional_block/analog/README.md) | 3 | 100% |
+| [Communication](../../navigation/functional_block/communication/README.md) | 3 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 3 | 100% |
+| [Level translation](../../navigation/functional_block/level_translation/README.md) | 3 | 100% |
+| [Power circuits](../../navigation/functional_block/power_supply/README.md) | 3 | 100% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 2 | 67% |
 
-- [sparkfun](../../navigation/board_pattern/radio/uart/sparkfun/README.md)
+## [Examples · 3](example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Blue SMi RF Chip Ant · 4cdfb9](../oomp_project_github_sparkfun_blue_smi_rf_blue_smi_rf_chip_ant_current/README.md) | [B1](../oomp_project_github_sparkfun_blue_smi_rf_blue_smi_rf_chip_ant_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [RN41 Rootooth · e63b88](../oomp_project_github_sparkfun_roo_tooth_rn41_rootooth_current/README.md) | [B1](../oomp_project_github_sparkfun_roo_tooth_rn41_rootooth_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun BLEMate2 · eceb99](../oomp_project_github_sparkfun_ble_mate2_spark_fun_blemate2_current/README.md) | [B1](../oomp_project_github_sparkfun_ble_mate2_spark_fun_blemate2_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Blue SMi RF Chip Ant · 4cdfb9
+- [example_0002](example/example_0002/README.md) · RN41 Rootooth · e63b88
+- [example_0003](example/example_0003/README.md) · Spark Fun BLEMate2 · eceb99
+<!-- pattern-examples:end -->

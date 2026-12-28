@@ -1,25 +1,17 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Storage shield
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [storage_shield](../../navigation/board_pattern/storage_shield/README.md)
 
-[board_pattern_storage_shield](README.md)
+<!-- square:start -->
+[2 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/storage_shield/README.md) · [AI notes](README_AI.md)
 
-[![Example from 69c5d7](../oomp_project_github_adafruit_adafruit_floppy_feather_wing_pcb_adafruit_floppy_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_floppy_feather_wing_pcb_adafruit_floppy_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Storage shield observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_floppy_feather_wing_pcb_adafruit_floppy_feather_wing_current/oomp_normalized/presentation/module_square.svg" width="390" alt="69c5d7 board example">](../board_pattern_storage_shield_floppy/example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/README.md)
+<!-- square:end -->
 
-### Subcategories
+## More specific patterns
 
-- [floppy](../../navigation/board_pattern/storage_shield/floppy/README.md)
-- [spi](../../navigation/board_pattern/storage_shield/spi/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Floppy Feather Wing · 69c5d7](../oomp_project_github_adafruit_adafruit_floppy_feather_wing_pcb_adafruit_floppy_feather_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_floppy_feather_wing_pcb_adafruit_floppy_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [micro SD Shield · 85d77b](../oomp_project_github_sparkfun_micro_sd_shield_micro_sd_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_sd_shield_micro_sd_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [Floppy](../../navigation/board_pattern/storage_shield/floppy/README.md) · 1
+- [SPI](../../navigation/board_pattern/storage_shield/spi/README.md) · 1
+<!-- pattern-examples:end -->

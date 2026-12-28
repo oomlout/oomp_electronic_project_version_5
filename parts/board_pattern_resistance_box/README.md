@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Resistance box
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [resistance_box](../../navigation/board_pattern/resistance_box/README.md)
 
-[board_pattern_resistance_box](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/resistance_box/README.md) · [AI notes](README_AI.md)
 
-[![Example from 14b36f](../oomp_project_github_sparkfun_decade_resistance_box_spark_fun_decade_resistance_box_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_decade_resistance_box_spark_fun_decade_resistance_box_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Resistance box observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_decade_resistance_box_spark_fun_decade_resistance_box_current/oomp_normalized/presentation/module_square.svg" width="390" alt="14b36f board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [sparkfun](../../navigation/board_pattern/resistance_box/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun decade resistance box · 14b36f](../oomp_project_github_sparkfun_decade_resistance_box_spark_fun_decade_resistance_box_current/README.md) | [B1](../oomp_project_github_sparkfun_decade_resistance_box_spark_fun_decade_resistance_box_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Spark Fun decade resistance box · 14b36f
+<!-- pattern-examples:end -->

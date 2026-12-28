@@ -1,31 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Sensor shield
 
-**9 boards** · 9 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [sensor_shield](../../navigation/board_pattern/sensor_shield/README.md)
 
-[board_pattern_sensor_shield](README.md)
+<!-- square:start -->
+[9 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/sensor_shield/README.md) · [AI notes](README_AI.md)
 
-[![Example from 36cce0](../oomp_project_github_adafruit_adafruit_adxl343_adt7410_sensor_feather_wing_pcb_adafruit_adxl343_adt7410_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_adxl343_adt7410_sensor_feather_wing_pcb_adafruit_adxl343_adt7410_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Sensor shield observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_esp32_environment_sensor_shield_sparkfun_esp32_environment_sensor_shield_current/oomp_normalized/presentation/module_square.svg" width="390" alt="0322ac board example">](../board_pattern_sensor_shield_i2c/example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/README.md)
+<!-- square:end -->
 
-### Subcategories
+## More specific patterns
 
-- [i2c](../../navigation/board_pattern/sensor_shield/i2c/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit ADXL343 ADT7410 Feather Wing · 36cce0](../oomp_project_github_adafruit_adafruit_adxl343_adt7410_sensor_feather_wing_pcb_adafruit_adxl343_adt7410_feather_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_adxl343_adt7410_sensor_feather_wing_pcb_adafruit_adxl343_adt7410_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit ISM330 DHCX + LIS3 MDL Feather Wing · 7bcdbe](../oomp_project_github_adafruit_adafruit_ism330_dhcx_lis3_mdl_feather_wing_pcb_adafruit_ism330_dhcx_lis3_mdl_feather_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_ism330_dhcx_lis3_mdl_feather_wing_pcb_adafruit_ism330_dhcx_lis3_mdl_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit LIS3 MDL + LSM6 DSOX Feather Wing · d163ec](../oomp_project_github_adafruit_adafruit_lsm6_dsox_lis3_mdl_pcb_adafruit_lis3_mdl_lsm6_dsox_feather_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_lsm6_dsox_lis3_mdl_pcb_adafruit_lis3_mdl_lsm6_dsox_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [INA219 Feather Wing · 10983b](../oomp_project_github_adafruit_adafruit_ina219_current_sensor_pcb_ina219_feather_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_ina219_current_sensor_pcb_ina219_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [ESP32 GPS Motion Shield · 713a8d](../oomp_project_github_sparkfun_esp32_motion_shield_esp32_gps_motion_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_esp32_motion_shield_esp32_gps_motion_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Photon IMU Shield · 04c8a8](../oomp_project_github_sparkfun_photon_imu_shield_photon_imu_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_photon_imu_shield_photon_imu_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [sparkfun esp32 environment sensor shield · 0322ac](../oomp_project_github_sparkfun_esp32_environment_sensor_shield_sparkfun_esp32_environment_sensor_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_esp32_environment_sensor_shield_sparkfun_esp32_environment_sensor_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_007 | proposed |
-| [Spark Fun Photon Weather Shield · 6d244f](../oomp_project_github_sparkfun_photon_weather_shield_spark_fun_photon_weather_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_photon_weather_shield_spark_fun_photon_weather_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Weather Shield · 59aae8](../oomp_project_github_sparkfun_weather_shield_weather_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_weather_shield_weather_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [I²C](../../navigation/board_pattern/sensor_shield/i2c/README.md) · 9
+<!-- pattern-examples:end -->

@@ -1,7 +1,7 @@
-<!-- board-pattern:start -->
-# I²C sensor breakout
+<!-- pattern-examples:start -->
+# board_pattern_sensor_breakout_i2c
 
-[board_pattern_sensor_breakout_i2c](working.yaml) inherits its parent’s roles. The examples include descendants. Verify the listed nets and component values against the source schematic before reuse. An empty blocks list means the board has no published partition.
+[Technical pattern](README.md) · [Record](working.yaml)
 
-Edit [board_patterns.yaml](../../config/functional_blocks/board_patterns.yaml) and run `python -m boards.functional_blocks.patterns.working`. Keep the reviewed ideal empty until approval.
-<!-- board-pattern:end -->
+Count source boards once. Use the example address for a specific board. Vendor and the original pattern ID are provenance. A branch count includes descendants. An example is evidence of one implementation. No ideal has been selected.
+<!-- pattern-examples:end -->

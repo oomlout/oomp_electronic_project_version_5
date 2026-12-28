@@ -1,26 +1,31 @@
+<!-- pattern-examples:start -->
+# SPI
 
+[board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [spi](../../navigation/board_pattern/sensor_breakout/spi/README.md)
 
-<!-- catalogue-blocks:start -->
-# Spi
+<!-- square:start -->
+[3 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/sensor_breakout/spi/README.md) · [AI notes](README_AI.md)
 
-**3 boards** · 3 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="SPI observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_spark_fun_pulsed_radar_breakout_a111_a111_pulsed_radar_breakout_current/oomp_normalized/presentation/module_square.svg" width="390" alt="259aa0 board example">](example/example_0001/README.md)
 
-[board_pattern_sensor_breakout_spi](README.md)
+<!-- square:end -->
 
-[![Example from 90b439](../oomp_project_github_adafruit_adafruit_max31856_pcb_adafruit_max31856_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_max31856_pcb_adafruit_max31856_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../../navigation/board_pattern/sensor_breakout/README.md)
+Most frequent functions across 3 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../navigation/functional_block/connector/README.md) | 3 | 100% |
+| [Level translation](../../navigation/functional_block/level_translation/README.md) | 3 | 100% |
+| [Power circuits](../../navigation/functional_block/power_supply/README.md) | 3 | 100% |
+| [Sensor](../../navigation/functional_block/sensor/README.md) | 3 | 100% |
+| [Analog](../../navigation/functional_block/analog/README.md) | 2 | 67% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 2 | 67% |
 
-- [adafruit](../../navigation/board_pattern/sensor_breakout/spi/adafruit/README.md)
-- [sparkfun](../../navigation/board_pattern/sensor_breakout/spi/sparkfun/README.md)
+## [Examples · 3](example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MAX31856 · 90b439](../oomp_project_github_adafruit_adafruit_max31856_pcb_adafruit_max31856_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_max31856_pcb_adafruit_max31856_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit MAX31865 · dda2cc](../oomp_project_github_adafruit_adafruit_max31865_pcb_adafruit_max31865_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_max31865_pcb_adafruit_max31865_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [A111 Pulsed Radar Breakout · 259aa0](../oomp_project_github_sparkfun_spark_fun_pulsed_radar_breakout_a111_a111_pulsed_radar_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_pulsed_radar_breakout_a111_a111_pulsed_radar_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · A111 Pulsed Radar Breakout · 259aa0
+- [example_0002](example/example_0002/README.md) · Adafruit MAX31856 · 90b439
+- [example_0003](example/example_0003/README.md) · Adafruit MAX31865 · dda2cc
+<!-- pattern-examples:end -->

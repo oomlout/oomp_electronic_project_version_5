@@ -1,28 +1,33 @@
+<!-- pattern-examples:start -->
+# I²C
 
+[board_pattern](../../navigation/board_pattern/README.md) / [realtime_clock](../../navigation/board_pattern/realtime_clock/README.md) / [i2c](../../navigation/board_pattern/realtime_clock/i2c/README.md)
 
-<!-- catalogue-blocks:start -->
-# I2c
+<!-- square:start -->
+[5 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/realtime_clock/i2c/README.md) · [AI notes](README_AI.md)
 
-**5 boards** · 5 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="I²C observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_qwiic_rtc_module_rtc_module_current/oomp_normalized/presentation/module_square.svg" width="390" alt="041ec4 board example">](example/example_0001/README.md)
 
-[board_pattern_realtime_clock_i2c](README.md)
+<!-- square:end -->
 
-[![Example from 4afe56](../oomp_project_github_adafruit_adafruit_ds3231_precision_rtc_breakout_pcb_adafruit_ds3231_stemma_qt_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_ds3231_precision_rtc_breakout_pcb_adafruit_ds3231_stemma_qt_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../../navigation/board_pattern/realtime_clock/README.md)
+Most frequent functions across 5 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Clock](../../navigation/functional_block/clock/README.md) | 5 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 5 | 100% |
+| [Analog](../../navigation/functional_block/analog/README.md) | 4 | 80% |
+| [Battery](../../navigation/functional_block/battery/README.md) | 4 | 80% |
+| [Communication](../../navigation/functional_block/communication/README.md) | 4 | 80% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 3 | 60% |
 
-- [adafruit](../../navigation/board_pattern/realtime_clock/i2c/adafruit/README.md)
-- [sparkfun](../../navigation/board_pattern/realtime_clock/i2c/sparkfun/README.md)
+## [Examples · 5](example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit DS3231 STEMMA QT · 4afe56](../oomp_project_github_adafruit_adafruit_ds3231_precision_rtc_breakout_pcb_adafruit_ds3231_stemma_qt_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_ds3231_precision_rtc_breakout_pcb_adafruit_ds3231_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafrruit PCF8523 QT · 9af218](../oomp_project_github_adafruit_adafruit_pcf8523_rtc_breakout_pcb_adafrruit_pcf8523_qt_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_pcf8523_rtc_breakout_pcb_adafrruit_pcf8523_qt_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Gator rtc · eb1a4c](../oomp_project_github_sparkfun_gator_rtc_gator_rtc_current/README.md) | [B1](../oomp_project_github_sparkfun_gator_rtc_gator_rtc_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic RTC RV8803 · ae8db1](../oomp_project_github_sparkfun_spark_fun_real_time_clock_module_rv_8803_qwiic_rtc_rv8803_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_real_time_clock_module_rv_8803_qwiic_rtc_rv8803_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [RTC Module · 041ec4](../oomp_project_github_sparkfun_qwiic_rtc_module_rtc_module_current/README.md) | [B1](../oomp_project_github_sparkfun_qwiic_rtc_module_rtc_module_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · RTC Module · 041ec4
+- [example_0002](example/example_0002/README.md) · Adafruit DS3231 STEMMA QT · 4afe56
+- [example_0003](example/example_0003/README.md) · Adafrruit PCF8523 QT · 9af218
+- [example_0004](example/example_0004/README.md) · Qwiic RTC RV8803 · ae8db1
+- [example_0005](example/example_0005/README.md) · Gator rtc · eb1a4c
+<!-- pattern-examples:end -->

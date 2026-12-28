@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Sensor array
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [sensor_array](../../navigation/board_pattern/sensor_array/README.md)
 
-[board_pattern_sensor_array](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/sensor_array/README.md) · [AI notes](README_AI.md)
 
-[![Example from 6e8748](../oomp_project_github_sparkfun_spark_fun_magnetic_imaging_tile_magnetic_imaging_tile_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_magnetic_imaging_tile_magnetic_imaging_tile_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Sensor array observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_spark_fun_magnetic_imaging_tile_magnetic_imaging_tile_current/oomp_normalized/presentation/module_square.svg" width="390" alt="6e8748 board example">](../board_pattern_sensor_array_magnetic/example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/README.md)
+<!-- square:end -->
 
-### Subcategories
+## More specific patterns
 
-- [magnetic](../../navigation/board_pattern/sensor_array/magnetic/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Magnetic Imaging Tile - 8x8 · 6e8748](../oomp_project_github_sparkfun_spark_fun_magnetic_imaging_tile_magnetic_imaging_tile_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_magnetic_imaging_tile_magnetic_imaging_tile_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [Magnetic](../../navigation/board_pattern/sensor_array/magnetic/README.md) · 1
+<!-- pattern-examples:end -->

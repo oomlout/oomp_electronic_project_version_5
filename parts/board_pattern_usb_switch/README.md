@@ -1,23 +1,16 @@
+<!-- pattern-examples:start -->
+# USB switch
 
+[board_pattern](../../navigation/board_pattern/README.md) / [usb_switch](../../navigation/board_pattern/usb_switch/README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb switch
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/usb_switch/README.md) · [AI notes](README_AI.md)
 
-**1 boards** · 1 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="USB switch observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_ts3_usb30_pcb_adafruit_ts3_usb30_usb_1_to_2_switch_current/oomp_normalized/presentation/module_square.svg" width="390" alt="7c4382 board example">](example/example_0001/README.md)
 
-[board_pattern_usb_switch](README.md)
+<!-- square:end -->
 
-[![Example from 7c4382](../oomp_project_github_adafruit_adafruit_ts3_usb30_pcb_adafruit_ts3_usb30_usb_1_to_2_switch_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_ts3_usb30_pcb_adafruit_ts3_usb30_usb_1_to_2_switch_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](example/README.md)
 
-[Parent category](../../navigation/board_pattern/README.md)
-
-### Subcategories
-
-- [adafruit](../../navigation/board_pattern/usb_switch/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TS3 USB30 USB 1 to 2 Switch · 7c4382](../oomp_project_github_adafruit_adafruit_ts3_usb30_pcb_adafruit_ts3_usb30_usb_1_to_2_switch_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_ts3_usb30_pcb_adafruit_ts3_usb30_usb_1_to_2_switch_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Adafruit TS3 USB30 USB 1 to 2 Switch · 7c4382
+<!-- pattern-examples:end -->

@@ -1,23 +1,16 @@
+<!-- pattern-examples:start -->
+# UART
 
+[board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [uart](../../navigation/board_pattern/sensor_breakout/uart/README.md)
 
-<!-- catalogue-blocks:start -->
-# Uart
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/sensor_breakout/uart/README.md) · [AI notes](README_AI.md)
 
-**1 boards** · 1 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="UART observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_polar_heart_rate_monitor_interface_spark_fun_polar_heart_rate_current/oomp_normalized/presentation/module_square.svg" width="390" alt="4ed183 board example">](example/example_0001/README.md)
 
-[board_pattern_sensor_breakout_uart](README.md)
+<!-- square:end -->
 
-[![Example from 4ed183](../oomp_project_github_sparkfun_polar_heart_rate_monitor_interface_spark_fun_polar_heart_rate_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_polar_heart_rate_monitor_interface_spark_fun_polar_heart_rate_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](example/README.md)
 
-[Parent category](../../navigation/board_pattern/sensor_breakout/README.md)
-
-### Subcategories
-
-- [sparkfun](../../navigation/board_pattern/sensor_breakout/uart/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Polar Heart Rate · 4ed183](../oomp_project_github_sparkfun_polar_heart_rate_monitor_interface_spark_fun_polar_heart_rate_current/README.md) | [B1](../oomp_project_github_sparkfun_polar_heart_rate_monitor_interface_spark_fun_polar_heart_rate_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Spark Fun Polar Heart Rate · 4ed183
+<!-- pattern-examples:end -->

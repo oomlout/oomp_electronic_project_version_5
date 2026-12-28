@@ -1,23 +1,16 @@
+<!-- pattern-examples:start -->
+# USB host
 
+[board_pattern](../../navigation/board_pattern/README.md) / [usb_host](../../navigation/board_pattern/usb_host/README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb host
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/usb_host/README.md) · [AI notes](README_AI.md)
 
-**1 boards** · 1 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="USB host observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_usb_host_bff_pcb_adafruit_usb_host_bff_current/oomp_normalized/presentation/module_square.svg" width="390" alt="bb6eef board example">](../board_pattern_usb_host_spi/example/example_0001/README.md)
 
-[board_pattern_usb_host](README.md)
+<!-- square:end -->
 
-[![Example from bb6eef](../oomp_project_github_adafruit_adafruit_usb_host_bff_pcb_adafruit_usb_host_bff_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_usb_host_bff_pcb_adafruit_usb_host_bff_current/oomp_normalized/presentation/functional_blocks.png)
+## More specific patterns
 
-[Parent category](../../navigation/board_pattern/README.md)
-
-### Subcategories
-
-- [spi](../../navigation/board_pattern/usb_host/spi/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit USB Host BFF · bb6eef](../oomp_project_github_adafruit_adafruit_usb_host_bff_pcb_adafruit_usb_host_bff_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_usb_host_bff_pcb_adafruit_usb_host_bff_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [SPI](../../navigation/board_pattern/usb_host/spi/README.md) · 1
+<!-- pattern-examples:end -->

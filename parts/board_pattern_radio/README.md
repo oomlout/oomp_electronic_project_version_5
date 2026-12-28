@@ -1,91 +1,52 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Radio
 
-**50 boards** · 50 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md)
 
-[board_pattern_radio](README.md)
+<!-- square:start -->
+[52 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/radio/README.md) · [AI notes](README_AI.md)
 
-[![Example from bb6998](../oomp_project_github_sparkfun_copernicus_ii_dip_module_copernicus_dip_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_copernicus_ii_dip_module_copernicus_dip_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Radio observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_gp_2106_breakout_spark_fun_gp_2106_breakout_current/oomp_normalized/presentation/module_square.svg" width="390" alt="9d5c3b board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [beacon](../../navigation/board_pattern/radio/beacon/README.md)
-- [bluetooth](../../navigation/board_pattern/radio/bluetooth/README.md)
-- [bluetooth_uart](../../navigation/board_pattern/radio/bluetooth_uart/README.md)
-- [bluetooth_usb](../../navigation/board_pattern/radio/bluetooth_usb/README.md)
-- [cellular](../../navigation/board_pattern/radio/cellular/README.md)
-- [fm](../../navigation/board_pattern/radio/fm/README.md)
-- [fm_transmitter](../../navigation/board_pattern/radio/fm_transmitter/README.md)
-- [gps](../../navigation/board_pattern/radio/gps/README.md)
-- [keyboard](../../navigation/board_pattern/radio/keyboard/README.md)
-- [nfc](../../navigation/board_pattern/radio/nfc/README.md)
-- [receiver](../../navigation/board_pattern/radio/receiver/README.md)
-- [rs232](../../navigation/board_pattern/radio/rs232/README.md)
-- [serial](../../navigation/board_pattern/radio/serial/README.md)
-- [sparkfun](../../navigation/board_pattern/radio/sparkfun/README.md)
-- [spi](../../navigation/board_pattern/radio/spi/README.md)
-- [synchronous](../../navigation/board_pattern/radio/synchronous/README.md)
-- [uart](../../navigation/board_pattern/radio/uart/README.md)
-- [usb](../../navigation/board_pattern/radio/usb/README.md)
-- [wifi](../../navigation/board_pattern/radio/wifi/README.md)
-- [xbee](../../navigation/board_pattern/radio/xbee/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Communication](../../navigation/functional_block/communication/README.md) | 2 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 2 | 100% |
+| [Rail bypass](../../navigation/functional_block/power_supply/bypass/README.md) | 1 | 50% |
+| [Analog](../../navigation/functional_block/analog/README.md) | 1 | 50% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 1 | 50% |
+| [Radio](../../navigation/functional_block/radio/README.md) | 1 | 50% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Copernicus DIP Breakout · bb6998](../oomp_project_github_sparkfun_copernicus_ii_dip_module_copernicus_dip_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_copernicus_ii_dip_module_copernicus_dip_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_003 | proposed |
-| [Spark Fun GP 2106 Breakout · 9d5c3b](../oomp_project_github_sparkfun_gp_2106_breakout_spark_fun_gp_2106_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_gp_2106_breakout_spark_fun_gp_2106_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Flora BLE Friend · d4e9a3](../oomp_project_github_adafruit_adafruit_flora_bluefruit_le_pcb_adafruit_flora_ble_friend_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_flora_bluefruit_le_pcb_adafruit_flora_ble_friend_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit Flora GPS · d7258c](../oomp_project_github_adafruit_adafruit_flora_ultimate_gps_adafruit_flora_gps_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_flora_ultimate_gps_adafruit_flora_gps_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit ST25 DV16 · 1a6b8b](../oomp_project_github_adafruit_adafruit_st25_dv16_pcb_adafruit_st25_dv16_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_st25_dv16_pcb_adafruit_st25_dv16_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Ultimate GPS Flora · f06207](../oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_flora_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_flora_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Lily Pad XBee · ba2df0](../oomp_project_github_sparkfun_lily_pad_xbee_lily_pad_xbee_current/README.md) | [B1](../oomp_project_github_sparkfun_lily_pad_xbee_lily_pad_xbee_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic RFID Tag · 292f56](../oomp_project_github_sparkfun_spark_fun_qwiic_rfid_tag_st25_dv64_kc_qwiic_rfid_tag_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_qwiic_rfid_tag_st25_dv64_kc_qwiic_rfid_tag_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [RFM69 HCW BOB · f450a1](../oomp_project_github_sparkfun_rfm69_hcw_breakout_rfm69_hcw_bob_current/README.md) | [B1](../oomp_project_github_sparkfun_rfm69_hcw_breakout_rfm69_hcw_bob_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [RN41 · 6640e3](../oomp_project_github_sparkfun_bluetooth_module_breakout_rn41_current/README.md) | [B1](../oomp_project_github_sparkfun_bluetooth_module_breakout_rn41_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun LS20126 Breakout · 2ddc54](../oomp_project_github_sparkfun_ls20126_gps_breakout_spark_fun_ls20126_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_ls20126_gps_breakout_spark_fun_ls20126_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Nano Beacon Board IN100 · 4fd133](../oomp_project_github_sparkfun_spark_fun_nano_beacon_board_in100_spark_fun_nano_beacon_board_in100_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_nano_beacon_board_in100_spark_fun_nano_beacon_board_in100_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun RF Transceiver RFM22 B · 241808](../oomp_project_github_sparkfun_rf_transceiver_breakout_rfm22_b_spark_fun_rf_transceiver_rfm22_b_current/README.md) | [B1](../oomp_project_github_sparkfun_rf_transceiver_breakout_rfm22_b_spark_fun_rf_transceiver_rfm22_b_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafrruit Bluefruit LE USB Friend CP2102 N · 3b9910](../oomp_project_github_adafruit_adafruit_bluefruit_le_usb_friend_and_sniffer_pcb_adafrruit_bluefruit_le_usb_friend_cp2102_n_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_bluefruit_le_usb_friend_and_sniffer_pcb_adafrruit_bluefruit_le_usb_friend_cp2102_n_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit Bluefruit LE UART Friend · 27a5af](../oomp_project_github_adafruit_adafruit_bluefruit_le_uart_friend_pcb_adafruit_bluefruit_le_uart_friend_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_bluefruit_le_uart_friend_pcb_adafruit_bluefruit_le_uart_friend_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Bluefruit LE USB Friend · 764437](../oomp_project_github_adafruit_adafruit_bluefruit_le_usb_friend_and_sniffer_pcb_adafruit_bluefruit_le_usb_friend_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_bluefruit_le_usb_friend_and_sniffer_pcb_adafruit_bluefruit_le_usb_friend_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic FM Transceiver Si4721 · 01fa45](../oomp_project_github_sparkfun_qwiic_fm_transceiver_si4721_qwiic_fm_transceiver_si4721_current/README.md) | [B1](../oomp_project_github_sparkfun_qwiic_fm_transceiver_si4721_qwiic_fm_transceiver_si4721_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Micro Mod DA16200 Function · 1c50ce](../oomp_project_github_sparkfun_micro_mod_da16200_function_spark_fun_micro_mod_da16200_function_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_mod_da16200_function_spark_fun_micro_mod_da16200_function_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit RFM+Lo Ra Breakout · 8702d6](../oomp_project_github_adafruit_adafruit_rfm_lo_ra_radio_breakout_pcb_adafruit_rfm_lo_ra_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_rfm_lo_ra_radio_breakout_pcb_adafruit_rfm_lo_ra_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Si471x PCB · e15d81](../oomp_project_github_adafruit_adafruit_si4713_pcb_adafruit_si471x_pcb_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_si4713_pcb_adafruit_si471x_pcb_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Bluetooth Mate · 426b34](../oomp_project_github_sparkfun_bluetooth_mate_bluetooth_mate_current/README.md) | [B1](../oomp_project_github_sparkfun_bluetooth_mate_bluetooth_mate_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Micro Mod Lo Ra 1 W Function Board · f350ea](../oomp_project_github_sparkfun_micro_mod_function_lo_ra_1_w_micro_mod_lo_ra_1_w_function_board_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_mod_function_lo_ra_1_w_micro_mod_lo_ra_1_w_function_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Digi XBee Regulated Qwiic · 814b21](../oomp_project_github_sparkfun_spark_fun_digi_xbee_regulated_qwiic_spark_fun_digi_xbee_regulated_qwiic_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_digi_xbee_regulated_qwiic_spark_fun_digi_xbee_regulated_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun FM Tuner Basic Breakout · b26e97](../oomp_project_github_sparkfun_fm_tuner_basic_breakout_si4703_spark_fun_fm_tuner_basic_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_fm_tuner_basic_breakout_si4703_spark_fun_fm_tuner_basic_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Nano Beacon Lite Board IN100 · 208fec](../oomp_project_github_sparkfun_spark_fun_nano_beacon_board_in100_spark_fun_nano_beacon_lite_board_in100_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_nano_beacon_board_in100_spark_fun_nano_beacon_lite_board_in100_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Si4703 Eval · 7e0f2f](../oomp_project_github_sparkfun_si4703_fm_tuner_evaluation_board_spark_fun_si4703_eval_current/README.md) | [B1](../oomp_project_github_sparkfun_si4703_fm_tuner_evaluation_board_spark_fun_si4703_eval_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Si4707 Breakout · 55f248](../oomp_project_github_sparkfun_si4707_breakout_spark_fun_si4707_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_si4707_breakout_spark_fun_si4707_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Tranceiver Breakout n RF24 L01 · 40cc16](../oomp_project_github_sparkfun_transceiver_breakout_n_rf24_l01_spark_fun_tranceiver_breakout_n_rf24_l01_current/README.md) | [B1](../oomp_project_github_sparkfun_transceiver_breakout_n_rf24_l01_spark_fun_tranceiver_breakout_n_rf24_l01_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Transceiver Breakout NRF24 LU1 · df1f47](../oomp_project_github_sparkfun_transceiver_breakout_n_rf24_lu1_rp_sma_spark_fun_transceiver_breakout_nrf24_lu1_current/README.md) | [B1](../oomp_project_github_sparkfun_transceiver_breakout_n_rf24_lu1_rp_sma_spark_fun_transceiver_breakout_nrf24_lu1_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Transceiver Breakout RPSMA · 81b635](../oomp_project_github_sparkfun_transceiver_breakout_n_rf24_l01_rp_sma_spark_fun_transceiver_breakout_rpsma_current/README.md) | [B1](../oomp_project_github_sparkfun_transceiver_breakout_n_rf24_l01_rp_sma_spark_fun_transceiver_breakout_rpsma_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun XBee Serial Explorer · e73d07](../oomp_project_github_sparkfun_xbee_explorer_serial_spark_fun_xbee_serial_explorer_current/README.md) | [B1](../oomp_project_github_sparkfun_xbee_explorer_serial_spark_fun_xbee_serial_explorer_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [SparkFun nRF2401A Transceiver with Trace Antenna · 64b767](../oomp_project_github_sparkfun_n_rf2401_a_transceiver_trace_antenna_n_rf2401_a_trace_current/README.md) | [B1](../oomp_project_github_sparkfun_n_rf2401_a_transceiver_trace_antenna_n_rf2401_a_trace_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [XBee Regulated · 15f983](../oomp_project_github_sparkfun_xbee_explorer_regulated_xbee_regulated_current/README.md) | [B1](../oomp_project_github_sparkfun_xbee_explorer_regulated_xbee_regulated_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [n RF2401 A Chip · d4c7f6](../oomp_project_github_sparkfun_n_rf2401_a_transceiver_chip_antenna_n_rf2401_a_chip_current/README.md) | [B1](../oomp_project_github_sparkfun_n_rf2401_a_transceiver_chip_antenna_n_rf2401_a_chip_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [fabfm · b5deec](../oomp_project_github_sparkfun_fab_fm_kit_fabfm_current/README.md) | [B1](../oomp_project_github_sparkfun_fab_fm_kit_fabfm_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Air Lift Breakout · f923a1](../oomp_project_github_adafruit_adafruit_air_lift_breakout_pcb_adafruit_air_lift_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_air_lift_breakout_pcb_adafruit_air_lift_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Bluefruit EZ Key · 021764](../oomp_project_github_adafruit_adafruit_bluefruit_ez_key_pcb_adafruit_bluefruit_ez_key_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_bluefruit_ez_key_pcb_adafruit_bluefruit_ez_key_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Bluefruit LE SPI Friend · c0379f](../oomp_project_github_adafruit_adafruit_bluefruit_le_spi_friend_pcb_adafruit_bluefruit_le_spi_friend_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_bluefruit_le_spi_friend_pcb_adafruit_bluefruit_le_spi_friend_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Bluefruit LE n RF8001 · 1d1e1d](../oomp_project_github_adafruit_adafruit_bluefruit_le_n_rf8001_pcb_adafruit_bluefruit_le_n_rf8001_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_bluefruit_le_n_rf8001_pcb_adafruit_bluefruit_le_n_rf8001_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Blue SMi RF Chip Ant · 4cdfb9](../oomp_project_github_sparkfun_blue_smi_rf_blue_smi_rf_chip_ant_current/README.md) | [B1](../oomp_project_github_sparkfun_blue_smi_rf_blue_smi_rf_chip_ant_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [RN41 Rootooth · e63b88](../oomp_project_github_sparkfun_roo_tooth_rn41_rootooth_current/README.md) | [B1](../oomp_project_github_sparkfun_roo_tooth_rn41_rootooth_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun BLEMate2 · eceb99](../oomp_project_github_sparkfun_ble_mate2_spark_fun_blemate2_current/README.md) | [B1](../oomp_project_github_sparkfun_ble_mate2_spark_fun_blemate2_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Lo Ra Serial 433 MHz 1 W · da55cc](../oomp_project_github_sparkfun_spark_fun_lo_ra_serial_spark_fun_lo_ra_serial_433_mhz_1_w_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_lo_ra_serial_spark_fun_lo_ra_serial_433_mhz_1_w_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Spark Fun Lo Ra Serial 868 MHz 1 W · 81c270](../oomp_project_github_sparkfun_spark_fun_lo_ra_serial_spark_fun_lo_ra_serial_868_mhz_1_w_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_lo_ra_serial_spark_fun_lo_ra_serial_868_mhz_1_w_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Spark Fun Lo Ra Serial 915 MHz 1 W · afe258](../oomp_project_github_sparkfun_spark_fun_lo_ra_serial_spark_fun_lo_ra_serial_915_mhz_1_w_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_lo_ra_serial_spark_fun_lo_ra_serial_915_mhz_1_w_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Micro Mod Function SARA R5 · 336550](../oomp_project_github_sparkfun_spark_fun_micro_mod_lte_gnss_function_board_u_blox_sara_r5_spark_fun_micro_mod_function_sara_r5_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_micro_mod_lte_gnss_function_board_u_blox_sara_r5_spark_fun_micro_mod_function_sara_r5_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun LTE GNSS Breakout SARA R510 M8 S · 3c01c2](../oomp_project_github_sparkfun_spark_fun_lte_gnss_breakout_sara_r510_m8_s_spark_fun_lte_gnss_breakout_sara_r510_m8_s_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_lte_gnss_breakout_sara_r510_m8_s_spark_fun_lte_gnss_breakout_sara_r510_m8_s_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [lte cat m1 shield sara r4 · e20525](../oomp_project_github_sparkfun_lte_cat_m1_shield_lte_cat_m1_shield_sara_r4_current/README.md) | [B1](../oomp_project_github_sparkfun_lte_cat_m1_shield_lte_cat_m1_shield_sara_r4_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Micro Mod Asset Tracker · f72512](../oomp_project_github_sparkfun_micro_mod_asset_tracker_micro_mod_asset_tracker_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_mod_asset_tracker_micro_mod_asset_tracker_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [n RF9160 Thing Plus · c3fda1](../oomp_project_github_sparkfun_n_rf9160_thing_plus_n_rf9160_thing_plus_current/README.md) | [B1](../oomp_project_github_sparkfun_n_rf9160_thing_plus_n_rf9160_thing_plus_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 2](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · Spark Fun GP 2106 Breakout · 9d5c3b
+- [example_0002](example/example_0002/README.md) · Copernicus DIP Breakout · bb6998
+
+## More specific patterns
+
+- [Beacon](../../navigation/board_pattern/radio/beacon/README.md) · 2
+- [Bluetooth](../../navigation/board_pattern/radio/bluetooth/README.md) · 2
+- [Bluetooth uart](../../navigation/board_pattern/radio/bluetooth_uart/README.md) · 2
+- [Bluetooth usb](../../navigation/board_pattern/radio/bluetooth_usb/README.md) · 2
+- [Cellular](../../navigation/board_pattern/radio/cellular/README.md) · 5
+- [Fm](../../navigation/board_pattern/radio/fm/README.md) · 2
+- [Fm transmitter](../../navigation/board_pattern/radio/fm_transmitter/README.md) · 1
+- [Gps](../../navigation/board_pattern/radio/gps/README.md) · 3
+- [Keyboard](../../navigation/board_pattern/radio/keyboard/README.md) · 1
+- [Nfc](../../navigation/board_pattern/radio/nfc/README.md) · 2
+- [Receiver](../../navigation/board_pattern/radio/receiver/README.md) · 3
+- [Rs232](../../navigation/board_pattern/radio/rs232/README.md) · 1
+- [Serial](../../navigation/board_pattern/radio/serial/README.md) · 3
+- [SPI](../../navigation/board_pattern/radio/spi/README.md) · 9
+- [Synchronous](../../navigation/board_pattern/radio/synchronous/README.md) · 2
+- [UART](../../navigation/board_pattern/radio/uart/README.md) · 3
+- [USB](../../navigation/board_pattern/radio/usb/README.md) · 1
+- [Wifi](../../navigation/board_pattern/radio/wifi/README.md) · 1
+- [Xbee](../../navigation/board_pattern/radio/xbee/README.md) · 5
+<!-- pattern-examples:end -->

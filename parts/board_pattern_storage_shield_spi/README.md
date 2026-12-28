@@ -1,23 +1,16 @@
+<!-- pattern-examples:start -->
+# SPI
 
+[board_pattern](../../navigation/board_pattern/README.md) / [storage_shield](../../navigation/board_pattern/storage_shield/README.md) / [spi](../../navigation/board_pattern/storage_shield/spi/README.md)
 
-<!-- catalogue-blocks:start -->
-# Spi
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/storage_shield/spi/README.md) · [AI notes](README_AI.md)
 
-**1 boards** · 1 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="SPI observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_micro_sd_shield_micro_sd_shield_current/oomp_normalized/presentation/module_square.svg" width="390" alt="85d77b board example">](example/example_0001/README.md)
 
-[board_pattern_storage_shield_spi](README.md)
+<!-- square:end -->
 
-[![Example from 85d77b](../oomp_project_github_sparkfun_micro_sd_shield_micro_sd_shield_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_micro_sd_shield_micro_sd_shield_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](example/README.md)
 
-[Parent category](../../navigation/board_pattern/storage_shield/README.md)
-
-### Subcategories
-
-- [sparkfun](../../navigation/board_pattern/storage_shield/spi/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [micro SD Shield · 85d77b](../oomp_project_github_sparkfun_micro_sd_shield_micro_sd_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_sd_shield_micro_sd_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · micro SD Shield · 85d77b
+<!-- pattern-examples:end -->

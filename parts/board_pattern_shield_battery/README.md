@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Battery
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [shield](../../navigation/board_pattern/shield/README.md) / [battery](../../navigation/board_pattern/shield/battery/README.md)
 
-[board_pattern_shield_battery](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/shield/battery/README.md) · [AI notes](README_AI.md)
 
-[![Example from 319c6a](../oomp_project_github_sparkfun_li_power_shield_spark_fun_li_power_shield_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_li_power_shield_spark_fun_li_power_shield_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Battery observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_li_power_shield_spark_fun_li_power_shield_current/oomp_normalized/presentation/module_square.svg" width="390" alt="319c6a board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/shield/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [sparkfun](../../navigation/board_pattern/shield/battery/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Li Power Shield · 319c6a](../oomp_project_github_sparkfun_li_power_shield_spark_fun_li_power_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_li_power_shield_spark_fun_li_power_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Spark Fun Li Power Shield · 319c6a
+<!-- pattern-examples:end -->

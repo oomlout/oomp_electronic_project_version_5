@@ -1,23 +1,16 @@
+<!-- pattern-examples:start -->
+# USB
 
+[board_pattern](../../navigation/board_pattern/README.md) / [rfid](../../navigation/board_pattern/rfid/README.md) / [usb](../../navigation/board_pattern/rfid/usb/README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/rfid/usb/README.md) · [AI notes](README_AI.md)
 
-**1 boards** · 1 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="USB observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_rfid_usb_reader_rfid_usb_reader_current/oomp_normalized/presentation/module_square.svg" width="390" alt="449334 board example">](example/example_0001/README.md)
 
-[board_pattern_rfid_usb](README.md)
+<!-- square:end -->
 
-[![Example from 449334](../oomp_project_github_sparkfun_rfid_usb_reader_rfid_usb_reader_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_rfid_usb_reader_rfid_usb_reader_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](example/README.md)
 
-[Parent category](../../navigation/board_pattern/rfid/README.md)
-
-### Subcategories
-
-- [sparkfun](../../navigation/board_pattern/rfid/usb/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [RFID USB Reader · 449334](../oomp_project_github_sparkfun_rfid_usb_reader_rfid_usb_reader_current/README.md) | [B1](../oomp_project_github_sparkfun_rfid_usb_reader_rfid_usb_reader_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · RFID USB Reader · 449334
+<!-- pattern-examples:end -->

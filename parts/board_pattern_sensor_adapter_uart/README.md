@@ -1,23 +1,16 @@
+<!-- pattern-examples:start -->
+# UART
 
+[board_pattern](../../navigation/board_pattern/README.md) / [sensor_adapter](../../navigation/board_pattern/sensor_adapter/README.md) / [uart](../../navigation/board_pattern/sensor_adapter/uart/README.md)
 
-<!-- catalogue-blocks:start -->
-# Uart
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/sensor_adapter/uart/README.md) · [AI notes](README_AI.md)
 
-**1 boards** · 1 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="UART observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_soldered_electronics_pms7003_sensor_adapter_hardware_design_sensor_pms7003_adapter_current/oomp_normalized/presentation/module_square.svg" width="390" alt="2e25e9 board example">](example/example_0001/README.md)
 
-[board_pattern_sensor_adapter_uart](README.md)
+<!-- square:end -->
 
-[![Example from 2e25e9](../oomp_project_github_soldered_electronics_pms7003_sensor_adapter_hardware_design_sensor_pms7003_adapter_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_soldered_electronics_pms7003_sensor_adapter_hardware_design_sensor_pms7003_adapter_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](example/README.md)
 
-[Parent category](../../navigation/board_pattern/sensor_adapter/README.md)
-
-### Subcategories
-
-- [soldered_electronics](../../navigation/board_pattern/sensor_adapter/uart/soldered_electronics/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [PMS7003 Adapter · 2e25e9](../oomp_project_github_soldered_electronics_pms7003_sensor_adapter_hardware_design_sensor_pms7003_adapter_current/README.md) | [B1](../oomp_project_github_soldered_electronics_pms7003_sensor_adapter_hardware_design_sensor_pms7003_adapter_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · PMS7003 Adapter · 2e25e9
+<!-- pattern-examples:end -->

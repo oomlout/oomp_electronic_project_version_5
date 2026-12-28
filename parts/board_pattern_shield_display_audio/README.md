@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Display audio
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [shield](../../navigation/board_pattern/shield/README.md) / [display_audio](../../navigation/board_pattern/shield/display_audio/README.md)
 
-[board_pattern_shield_display_audio](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/shield/display_audio/README.md) · [AI notes](README_AI.md)
 
-[![Example from 8a289e](../oomp_project_github_sparkfun_top_p_hat_top_p_hat_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_top_p_hat_top_p_hat_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Display audio observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_top_p_hat_top_p_hat_current/oomp_normalized/presentation/module_square.svg" width="390" alt="8a289e board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/shield/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [sparkfun](../../navigation/board_pattern/shield/display_audio/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Top p HAT · 8a289e](../oomp_project_github_sparkfun_top_p_hat_top_p_hat_current/README.md) | [B1](../oomp_project_github_sparkfun_top_p_hat_top_p_hat_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Top p HAT · 8a289e
+<!-- pattern-examples:end -->

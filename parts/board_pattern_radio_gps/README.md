@@ -1,26 +1,30 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Gps
 
-**3 boards** · 3 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [gps](../../navigation/board_pattern/radio/gps/README.md)
 
-[board_pattern_radio_gps](README.md)
+<!-- square:start -->
+[3 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/radio/gps/README.md) · [AI notes](README_AI.md)
 
-[![Example from d7258c](../oomp_project_github_adafruit_adafruit_flora_ultimate_gps_adafruit_flora_gps_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_flora_ultimate_gps_adafruit_flora_gps_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Gps observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_ls20126_gps_breakout_spark_fun_ls20126_breakout_current/oomp_normalized/presentation/module_square.svg" width="390" alt="2ddc54 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/radio/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](../../navigation/board_pattern/radio/gps/adafruit/README.md)
-- [sparkfun](../../navigation/board_pattern/radio/gps/sparkfun/README.md)
+Most frequent functions across 3 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Communication](../../navigation/functional_block/communication/README.md) | 3 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 3 | 100% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 2 | 67% |
+| [Power circuits](../../navigation/functional_block/power_supply/README.md) | 2 | 67% |
+| [Rail bypass](../../navigation/functional_block/power_supply/bypass/README.md) | 2 | 67% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Flora GPS · d7258c](../oomp_project_github_adafruit_adafruit_flora_ultimate_gps_adafruit_flora_gps_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_flora_ultimate_gps_adafruit_flora_gps_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Ultimate GPS Flora · f06207](../oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_flora_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_flora_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun LS20126 Breakout · 2ddc54](../oomp_project_github_sparkfun_ls20126_gps_breakout_spark_fun_ls20126_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_ls20126_gps_breakout_spark_fun_ls20126_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 3](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · Spark Fun LS20126 Breakout · 2ddc54
+- [example_0002](example/example_0002/README.md) · Adafruit Flora GPS · d7258c
+- [example_0003](example/example_0003/README.md) · Adafruit Ultimate GPS Flora · f06207
+<!-- pattern-examples:end -->

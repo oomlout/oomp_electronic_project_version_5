@@ -1,27 +1,33 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Cellular
 
-**5 boards** · 5 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [cellular](../../navigation/board_pattern/radio/cellular/README.md)
 
-[board_pattern_radio_cellular](README.md)
+<!-- square:start -->
+[5 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/radio/cellular/README.md) · [AI notes](README_AI.md)
 
-[![Example from 336550](../oomp_project_github_sparkfun_spark_fun_micro_mod_lte_gnss_function_board_u_blox_sara_r5_spark_fun_micro_mod_function_sara_r5_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_micro_mod_lte_gnss_function_board_u_blox_sara_r5_spark_fun_micro_mod_function_sara_r5_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Cellular observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_spark_fun_micro_mod_lte_gnss_function_board_u_blox_sara_r5_spark_fun_micro_mod_function_sara_r5_current/oomp_normalized/presentation/module_square.svg" width="390" alt="336550 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/radio/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [sparkfun](../../navigation/board_pattern/radio/cellular/sparkfun/README.md)
+Most frequent functions across 5 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../navigation/functional_block/analog/README.md) | 5 | 100% |
+| [Communication](../../navigation/functional_block/communication/README.md) | 5 | 100% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 5 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 5 | 100% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 5 | 100% |
+| [Input](../../navigation/functional_block/input/README.md) | 5 | 100% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Micro Mod Function SARA R5 · 336550](../oomp_project_github_sparkfun_spark_fun_micro_mod_lte_gnss_function_board_u_blox_sara_r5_spark_fun_micro_mod_function_sara_r5_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_micro_mod_lte_gnss_function_board_u_blox_sara_r5_spark_fun_micro_mod_function_sara_r5_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun LTE GNSS Breakout SARA R510 M8 S · 3c01c2](../oomp_project_github_sparkfun_spark_fun_lte_gnss_breakout_sara_r510_m8_s_spark_fun_lte_gnss_breakout_sara_r510_m8_s_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_lte_gnss_breakout_sara_r510_m8_s_spark_fun_lte_gnss_breakout_sara_r510_m8_s_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [lte cat m1 shield sara r4 · e20525](../oomp_project_github_sparkfun_lte_cat_m1_shield_lte_cat_m1_shield_sara_r4_current/README.md) | [B1](../oomp_project_github_sparkfun_lte_cat_m1_shield_lte_cat_m1_shield_sara_r4_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Micro Mod Asset Tracker · f72512](../oomp_project_github_sparkfun_micro_mod_asset_tracker_micro_mod_asset_tracker_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_mod_asset_tracker_micro_mod_asset_tracker_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [n RF9160 Thing Plus · c3fda1](../oomp_project_github_sparkfun_n_rf9160_thing_plus_n_rf9160_thing_plus_current/README.md) | [B1](../oomp_project_github_sparkfun_n_rf9160_thing_plus_n_rf9160_thing_plus_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 5](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · Spark Fun Micro Mod Function SARA R5 · 336550
+- [example_0002](example/example_0002/README.md) · Spark Fun LTE GNSS Breakout SARA R510 M8 S · 3c01c2
+- [example_0003](example/example_0003/README.md) · n RF9160 Thing Plus · c3fda1
+- [example_0004](example/example_0004/README.md) · lte cat m1 shield sara r4 · e20525
+- [example_0005](example/example_0005/README.md) · Micro Mod Asset Tracker · f72512
+<!-- pattern-examples:end -->
