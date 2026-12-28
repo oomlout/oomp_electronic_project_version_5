@@ -1,24 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Al8860
 
-**2 boards** · 4 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [lighting](../functional_block_lighting/README.md) / [led_driver](../functional_block_lighting_led_driver/README.md) / [buck](../functional_block_lighting_led_driver_buck/README.md) / [al8860](../functional_block_lighting_led_driver_buck_al8860/README.md)
 
-[functional_block_lighting_led_driver_buck_al8860](README.md)
+**4 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 8a377d](../oomp_project_github_sparkfun_femto_buck_femtobuck_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_femto_buck_femtobuck_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/lighting/led_driver/buck/README.md)
+- [example_0001](example/example_0001/README.md) · pico Buck · B1
+- [example_0002](example/example_0002/README.md) · pico Buck · B3
+- [example_0003](example/example_0003/README.md) · pico Buck · B5
+- [example_0004](example/example_0004/README.md) · femtobuck · B1
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/lighting/led_driver/buck/al8860/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [femtobuck · 8a377d](../oomp_project_github_sparkfun_femto_buck_femtobuck_current/README.md) | [B1](../oomp_project_github_sparkfun_femto_buck_femtobuck_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [pico Buck · 60a77e](../oomp_project_github_sparkfun_pico_buck_pico_buck_current/README.md) | [B1](../oomp_project_github_sparkfun_pico_buck_pico_buck_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

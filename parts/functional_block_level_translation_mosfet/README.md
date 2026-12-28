@@ -1,22 +1,28 @@
-<!-- functional-block:start -->
-# Level translation mosfet
+<!-- block-examples:start -->
+# Mosfet
 
-Topology · 2 boards · 2 occurrences
+[functional_block](../functional_block/README.md) / [level_translation](../functional_block_level_translation/README.md) / [mosfet](../functional_block_level_translation_mosfet/README.md)
 
-**Digital** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[level_translation](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/level_translation)\_[mosfet](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/level_translation/mosfet)
+**6 designs** · 6 block occurrences · [Browse numbered examples](example/README.md)
 
-[Parent module](../functional_block_level_translation/README.md) · [All functional blocks](../functional_block/README.md)
+## More specific functions
 
-**Example** · [ADXL345 STEMMA QT · Level shift · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_level_translation_mosfet_dual_i2c_adafruit_stemma_qt_adaf_1231/index.html#6afc22/B2)
+- [Bus channel](../functional_block_level_translation_mosfet_bus_channel/README.md)
+- [Dual channel](../functional_block_level_translation_mosfet_dual_channel/README.md)
+- [Dual i2c](../functional_block_level_translation_mosfet_dual_i2c/README.md)
+- [Gnss](../functional_block_level_translation_mosfet_gnss/README.md)
+- [Reset](../functional_block_level_translation_mosfet_reset/README.md)
+- [Uart](../functional_block_level_translation_mosfet_uart/README.md)
 
-[<img src="../functional_block_level_translation_mosfet_dual_i2c_adafruit_stemma_qt_adaf_1231/oomp_normalized/presentation/layout_001_6afc22.webp" width="520" alt="ADXL345 STEMMA QT · Level shift · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_level_translation_mosfet_dual_i2c_adafruit_stemma_qt_adaf_1231/index.html#6afc22/B2)
+## Examples
 
-## Explore
+- [example_0001](example/example_0001/README.md) · pico dev · B30
+- [example_0002](example/example_0002/README.md) · Audio Player Breakout MY1690X-16S · B2
+- [example_0003](example/example_0003/README.md) · Red Board Edge · B44
+- [example_0004](example/example_0004/README.md) · Red Board Edge · B45
+- [example_0005](example/example_0005/README.md) · Spark Fun Red Stick · B3
 
-| [Dual i2c](../functional_block_level_translation_mosfet_dual_i2c/README.md) · Digital · 2 |
-| :---: |
-| [<img width="245" src="../functional_block_level_translation_mosfet_dual_i2c_adafruit_stemma_qt_adaf_1231/oomp_normalized/presentation/layout_001_6afc22.webp" alt="ADXL345 STEMMA QT">](../functional_block_level_translation_mosfet_dual_i2c/README.md) |
+[All 6 examples](example/README.md)
 
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

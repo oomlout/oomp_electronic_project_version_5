@@ -1,24 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Apa102
 
-**2 boards** · 17 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [lighting](../functional_block_lighting/README.md) / [addressable](../functional_block_lighting_addressable/README.md) / [apa102](../functional_block_lighting_addressable_apa102/README.md)
 
-[functional_block_lighting_addressable_apa102](README.md)
+**17 designs** · 17 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 656b0b](../oomp_project_github_adafruit_dot_star_2020_8x8_matrix_pcb_adafruit_dot_star_2020_8x8_matrix_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_dot_star_2020_8x8_matrix_pcb_adafruit_dot_star_2020_8x8_matrix_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/lighting/addressable/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Dot Star 2020 8x8 Matrix · B1
+- [example_0002](example/example_0002/README.md) · Adafruit Dot Star 2020 8x8 Matrix · B2
+- [example_0003](example/example_0003/README.md) · Adafruit Dot Star 2020 8x8 Matrix · B3
+- [example_0004](example/example_0004/README.md) · Adafruit Dot Star 2020 8x8 Matrix · B4
+- [example_0005](example/example_0005/README.md) · Adafruit Dot Star 2020 8x8 Matrix · B5
 
-### Subcategories
+[All 17 examples](example/README.md)
 
-- [adafruit](../../navigation/functional_block/lighting/addressable/apa102/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Dot Star 2020 8x8 Matrix · 656b0b](../oomp_project_github_adafruit_dot_star_2020_8x8_matrix_pcb_adafruit_dot_star_2020_8x8_matrix_current/README.md) | [B1](../oomp_project_github_adafruit_dot_star_2020_8x8_matrix_pcb_adafruit_dot_star_2020_8x8_matrix_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Dot Star Wing · aa1677](../oomp_project_github_adafruit_adafruit_dot_star_feather_wing_pcb_adafruit_dot_star_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_dot_star_feather_wing_pcb_adafruit_dot_star_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

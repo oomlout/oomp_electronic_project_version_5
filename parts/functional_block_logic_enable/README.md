@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Enable
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [logic](../functional_block_logic/README.md) / [enable](../functional_block_logic_enable/README.md)
 
-[functional_block_logic_enable](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from fad230](../oomp_project_github_electrolama_pt1_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_electrolama_pt1_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/logic/README.md)
+- [example_0001](example/example_0001/README.md) · pt1 · B1
 
-### Subcategories
-
-- [electrolama](../../navigation/functional_block/logic/enable/electrolama/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [pt1 · fad230](../oomp_project_github_electrolama_pt1_current/README.md) | [B1](../oomp_project_github_electrolama_pt1_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

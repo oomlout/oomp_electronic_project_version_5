@@ -1,24 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Sk6812
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [lighting](../functional_block_lighting/README.md) / [addressable_led](../functional_block_lighting_addressable_led/README.md) / [sk6812](../functional_block_lighting_addressable_led_sk6812/README.md)
 
-[functional_block_lighting_addressable_led_sk6812](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from a452a8](../oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/lighting/addressable_led/README.md)
+- [example_0001](example/example_0001/README.md) · buspirate5_hardware · B2
+- [example_0002](example/example_0002/README.md) · buspirate5_hardware · B2
 
-### Subcategories
-
-- [dangerousprototypes](../../navigation/functional_block/lighting/addressable_led/sk6812/dangerousprototypes/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [buspirate5_hardware · a452a8](../oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/README.md) | [B2](../oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | partial |
-| [buspirate5_hardware · ac0d97](../oomp_project_github_dangerousprototypes_buspirate5_hardware_current/README.md) | [B2](../oomp_project_github_dangerousprototypes_buspirate5_hardware_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

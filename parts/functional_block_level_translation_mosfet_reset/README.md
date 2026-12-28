@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Reset
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [level_translation](../functional_block_level_translation/README.md) / [mosfet](../functional_block_level_translation_mosfet/README.md) / [reset](../functional_block_level_translation_mosfet_reset/README.md)
 
-[functional_block_level_translation_mosfet_reset](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 597d60](../oomp_project_github_sparkfun_ft231_x_breakout_ft231x_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_ft231_x_breakout_ft231x_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/level_translation/mosfet/README.md)
+- [example_0001](example/example_0001/README.md) · ft231x breakout · B3
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/level_translation/mosfet/reset/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ft231x breakout · 597d60](../oomp_project_github_sparkfun_ft231_x_breakout_ft231x_breakout_current/README.md) | [B3](../oomp_project_github_sparkfun_ft231_x_breakout_ft231x_breakout_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

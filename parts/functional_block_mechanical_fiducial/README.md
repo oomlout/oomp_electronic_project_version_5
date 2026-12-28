@@ -1,25 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Fiducial
 
-**3 boards** · 8 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [mechanical](../functional_block_mechanical/README.md) / [fiducial](../functional_block_mechanical_fiducial/README.md)
 
-[functional_block_mechanical_fiducial](README.md)
+**8 designs** · 8 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 365ef9](../oomp_project_github_sparkfun_apds_9960_rgb_and_gesture_sensor_spark_fun_apds_9960_rgb_and_gesture_sensor_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_apds_9960_rgb_and_gesture_sensor_spark_fun_apds_9960_rgb_and_gesture_sensor_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/mechanical/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun APDS 9960 RGB and Gesture Sensor · B3
+- [example_0002](example/example_0002/README.md) · Spark Fun APDS 9960 RGB and Gesture Sensor · B4
+- [example_0003](example/example_0003/README.md) · Spark Fun APDS 9960 RGB and Gesture Sensor 2 · B3
+- [example_0004](example/example_0004/README.md) · Spark Fun APDS 9960 RGB and Gesture Sensor 2 · B4
+- [example_0005](example/example_0005/README.md) · Red Board Edge · B25
 
-### Subcategories
+[All 8 examples](example/README.md)
 
-- [sparkfun](../../navigation/functional_block/mechanical/fiducial/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun APDS 9960 RGB and Gesture Sensor · 365ef9](../oomp_project_github_sparkfun_apds_9960_rgb_and_gesture_sensor_spark_fun_apds_9960_rgb_and_gesture_sensor_current/README.md) | [B3](../oomp_project_github_sparkfun_apds_9960_rgb_and_gesture_sensor_spark_fun_apds_9960_rgb_and_gesture_sensor_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | partial |
-| [Spark Fun APDS 9960 RGB and Gesture Sensor 2 · 7ca623](../oomp_project_github_sparkfun_apds_9960_rgb_and_gesture_sensor_spark_fun_apds_9960_rgb_and_gesture_sensor_2_current/README.md) | [B3](../oomp_project_github_sparkfun_apds_9960_rgb_and_gesture_sensor_spark_fun_apds_9960_rgb_and_gesture_sensor_2_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | partial |
-| [Red Board Edge · 80114c](../oomp_project_github_sparkfun_red_board_edge_red_board_edge_current/README.md) | [B25](../oomp_project_github_sparkfun_red_board_edge_red_board_edge_current/oomp_normalized/presentation/functional_blocks.html#B25) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

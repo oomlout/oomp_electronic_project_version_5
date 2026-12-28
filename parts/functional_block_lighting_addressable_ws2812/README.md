@@ -1,24 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ws2812
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [lighting](../functional_block_lighting/README.md) / [addressable](../functional_block_lighting_addressable/README.md) / [ws2812](../functional_block_lighting_addressable_ws2812/README.md)
 
-[functional_block_lighting_addressable_ws2812](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from a476ca](../oomp_project_github_sparkfun_rp2040_mikro_bus_dev_board_rp2040_mikro_bus_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_rp2040_mikro_bus_dev_board_rp2040_mikro_bus_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/lighting/addressable/README.md)
+- [example_0001](example/example_0001/README.md) · RP2040 Thing Plus · B36
+- [example_0002](example/example_0002/README.md) · RP2040 Mikro BUS · B37
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/lighting/addressable/ws2812/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [RP2040 Mikro BUS · a476ca](../oomp_project_github_sparkfun_rp2040_mikro_bus_dev_board_rp2040_mikro_bus_current/README.md) | [B37](../oomp_project_github_sparkfun_rp2040_mikro_bus_dev_board_rp2040_mikro_bus_current/oomp_normalized/presentation/functional_blocks.html#B37) | layout_001 | proposed |
-| [RP2040 Thing Plus · 27c9b5](../oomp_project_github_sparkfun_spark_fun_thing_plus_rp2040_rp2040_thing_plus_current/README.md) | [B36](../oomp_project_github_sparkfun_spark_fun_thing_plus_rp2040_rp2040_thing_plus_current/oomp_normalized/presentation/functional_blocks.html#B36) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# Pixels 17 to 24 · Example 3
+
+[functional_block_lighting_addressable_ws2812b](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · adafruit / adaf_276bef_b3
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [Adafruit Neo Matrix 8x8 SK6812 · 276bef](../../../oomp_project_github_adafruit_adafruit_neo_pixel_8x8_matrix_adafruit_neo_matrix_8x8_sk6812_current/README.md#inside-the-board) | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=276bef&block=B3) | layout_001 | LED17, LED18, LED19, LED20, LED21, LED22, LED23, LED24 | partial |
+
+## Components
+
+WS2812B5050, WS2812B5050, WS2812B5050, WS2812B5050, WS2812B5050, WS2812B5050, WS2812B5050, WS2812B5050
+
+First listed board · [276bef analysis](../../../../parts/oomp_project_github_adafruit_adafruit_neo_pixel_8x8_matrix_adafruit_neo_matrix_8x8_sk6812_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_lighting_addressable_ws2812b_adafruit_adaf_276bef_b3`
+<!-- block-examples:end -->

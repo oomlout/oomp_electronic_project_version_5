@@ -1,25 +1,17 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Flip flop
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [logic](../functional_block_logic/README.md) / [flip_flop](../functional_block_logic_flip_flop/README.md)
 
-[functional_block_logic_flip_flop](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 135f0c](../oomp_project_github_sparkfun_sparkpunk_sparkpunk_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_sparkpunk_sparkpunk_current/oomp_normalized/presentation/functional_blocks.png)
+## More specific functions
 
-[Parent category](../../navigation/functional_block/logic/README.md)
+- [Cd4013](../functional_block_logic_flip_flop_cd4013/README.md)
 
-### Subcategories
+## Examples
 
-- [cd4013](../../navigation/functional_block/logic/flip_flop/cd4013/README.md)
-- [sparkfun](../../navigation/functional_block/logic/flip_flop/sparkfun/README.md)
+- [example_0001](example/example_0001/README.md) · sparkpunk sequencer · B2
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [sparkpunk · 135f0c](../oomp_project_github_sparkfun_sparkpunk_sparkpunk_current/README.md) | [B29](../oomp_project_github_sparkfun_sparkpunk_sparkpunk_current/oomp_normalized/presentation/functional_blocks.html#B29) | layout_001 | proposed |
-| [sparkpunk sequencer · 75cf1d](../oomp_project_github_sparkfun_sparkpunk_sequencer_sparkpunk_sequencer_current/README.md) | [B2](../oomp_project_github_sparkfun_sparkpunk_sequencer_sparkpunk_sequencer_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

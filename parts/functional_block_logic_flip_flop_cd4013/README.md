@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Cd4013
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [logic](../functional_block_logic/README.md) / [flip_flop](../functional_block_logic_flip_flop/README.md) / [cd4013](../functional_block_logic_flip_flop_cd4013/README.md)
 
-[functional_block_logic_flip_flop_cd4013](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 135f0c](../oomp_project_github_sparkfun_sparkpunk_sparkpunk_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_sparkpunk_sparkpunk_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/logic/flip_flop/README.md)
+- [example_0001](example/example_0001/README.md) · sparkpunk · B29
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/logic/flip_flop/cd4013/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [sparkpunk · 135f0c](../oomp_project_github_sparkfun_sparkpunk_sparkpunk_current/README.md) | [B29](../oomp_project_github_sparkfun_sparkpunk_sparkpunk_current/oomp_normalized/presentation/functional_blocks.html#B29) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

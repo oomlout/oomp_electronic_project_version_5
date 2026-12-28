@@ -1,14 +1,24 @@
-<!-- functional-block:start -->
-# Memory flash
+<!-- block-examples:start -->
+# Flash
 
-Topology · 0 boards · 0 occurrences
+[functional_block](../functional_block/README.md) / [memory](../functional_block_memory/README.md) / [flash](../functional_block_memory_flash/README.md)
 
-**Digital** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[memory](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/memory)\_[flash](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/memory/flash)
+**66 designs** · 80 block occurrences · [Browse numbered examples](example/README.md)
 
-[Parent module](../functional_block_memory/README.md) · [All functional blocks](../functional_block/README.md)
+## More specific functions
 
-No examples assigned yet.
+- [Qspi](../functional_block_memory_flash_qspi/README.md)
+- [Spi](../functional_block_memory_flash_spi/README.md)
 
+## Examples
 
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+- [example_0001](example/example_0001/README.md) · picodvi · B39
+- [example_0002](example/example_0002/README.md) · Minimal P4 · B27
+- [example_0003](example/example_0003/README.md) · Adafruit Feather M0 Express · B16
+- [example_0004](example/example_0004/README.md) · Adafruit Macro Pad 2040 · B4
+- [example_0005](example/example_0005/README.md) · Adafruit QT Py · B2
+
+[All 66 examples](example/README.md)
+
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# Bypass · Example 1179
+
+[functional_block_power_supply_bypass](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · sparkfun / spar_7eda92_b60
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [Spark Fun Micro Mod Function ADIN1110 · 7eda92](../../../oomp_project_github_sparkfun_spark_fun_micro_mod_single_pair_ethernet_function_board_adin1110_spark_fun_micro_mod_function_adin1110_current/README.md#inside-the-board) | [B60](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7eda92&block=B60) | layout_001 | C11 | proposed |
+
+## Components
+
+0.68uF
+
+First listed board · [7eda92 analysis](../../../../parts/oomp_project_github_sparkfun_spark_fun_micro_mod_single_pair_ethernet_function_board_adin1110_spark_fun_micro_mod_function_adin1110_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_power_supply_bypass_sparkfun_spar_7eda92_b60`
+<!-- block-examples:end -->

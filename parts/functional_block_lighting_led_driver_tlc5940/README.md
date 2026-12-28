@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tlc5940
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [lighting](../functional_block_lighting/README.md) / [led_driver](../functional_block_lighting_led_driver/README.md) / [tlc5940](../functional_block_lighting_led_driver_tlc5940/README.md)
 
-[functional_block_lighting_led_driver_tlc5940](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 8abfba](../oomp_project_github_sparkfun_led_driver_breakout_tlc5940_spark_fun_tlc5940_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_led_driver_breakout_tlc5940_spark_fun_tlc5940_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/lighting/led_driver/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun TLC5940 Breakout · B1
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/lighting/led_driver/tlc5940/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun TLC5940 Breakout · 8abfba](../oomp_project_github_sparkfun_led_driver_breakout_tlc5940_spark_fun_tlc5940_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_led_driver_breakout_tlc5940_spark_fun_tlc5940_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

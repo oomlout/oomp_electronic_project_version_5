@@ -1,25 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # 74hc595
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [logic](../functional_block_logic/README.md) / [shift_register](../functional_block_logic_shift_register/README.md) / [74hc595](../functional_block_logic_shift_register_74hc595/README.md)
 
-[functional_block_logic_shift_register_74hc595](README.md)
+**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 9ffbca](../oomp_project_github_adafruit_adafruit_i2_c_spi_lcd_backpack_pcb_i2c_spi_lcd_stemma_backpack_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_i2_c_spi_lcd_backpack_pcb_i2c_spi_lcd_stemma_backpack_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/logic/shift_register/README.md)
+- [example_0001](example/example_0001/README.md) · Motor Shield v1.2 · B22
+- [example_0002](example/example_0002/README.md) · Motor Shield v1.1 · B31
+- [example_0003](example/example_0003/README.md) · I2C SPI LCD STEMMA Backpack · B17
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/logic/shift_register/74hc595/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [I2C SPI LCD STEMMA Backpack · 9ffbca](../oomp_project_github_adafruit_adafruit_i2_c_spi_lcd_backpack_pcb_i2c_spi_lcd_stemma_backpack_current/README.md) | [B17](../oomp_project_github_adafruit_adafruit_i2_c_spi_lcd_backpack_pcb_i2c_spi_lcd_stemma_backpack_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | proposed |
-| [Motor Shield v1.1 · 2f7a11](../oomp_project_github_adafruit_adafruit_motor_shield_v1_motor_shield_v11_current/README.md) | [B31](../oomp_project_github_adafruit_adafruit_motor_shield_v1_motor_shield_v11_current/oomp_normalized/presentation/functional_blocks.html#B31) | layout_001 | partial |
-| [Motor Shield v1.2 · 07361c](../oomp_project_github_adafruit_adafruit_motor_shield_v1_motor_shield_v12_current/README.md) | [B22](../oomp_project_github_adafruit_adafruit_motor_shield_v1_motor_shield_v12_current/oomp_normalized/presentation/functional_blocks.html#B22) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,14 +1,23 @@
-<!-- functional-block:start -->
-# Memory removable
+<!-- block-examples:start -->
+# Removable
 
-Topology · 0 boards · 0 occurrences
+[functional_block](../functional_block/README.md) / [memory](../functional_block_memory/README.md) / [removable](../functional_block_memory_removable/README.md)
 
-**Digital** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[memory](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/memory)\_[removable](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/memory/removable)
+**116 designs** · 143 block occurrences · [Browse numbered examples](example/README.md)
 
-[Parent module](../functional_block_memory/README.md) · [All functional blocks](../functional_block/README.md)
+## More specific functions
 
-No examples assigned yet.
+- [Microsd](../functional_block_memory_removable_microsd/README.md)
 
+## Examples
 
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+- [example_0001](example/example_0001/README.md) · Adafruit Metro RP2350 · B49
+- [example_0002](example/example_0002/README.md) · Adafruit 1.54in e Ink Breakout · B10
+- [example_0003](example/example_0003/README.md) · Adafruit 1.54in 240x240 TFT EYESPI · B10
+- [example_0004](example/example_0004/README.md) · mcumev4minkeys9341 · B1
+- [example_0005](example/example_0005/README.md) · Adafruit 1.27 128x96 RGB OLED · B7
+
+[All 116 examples](example/README.md)
+
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # 74lvc1g04
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [logic](../functional_block_logic/README.md) / [inverter](../functional_block_logic_inverter/README.md) / [74lvc1g04](../functional_block_logic_inverter_74lvc1g04/README.md)
 
-[functional_block_logic_inverter_74lvc1g04](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from f8ff1a](../oomp_project_github_adafruit_adafruit_pixel_shifter_pcb_adafruit_pixel_shifter_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_pixel_shifter_pcb_adafruit_pixel_shifter_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/logic/inverter/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Pixel Shifter · B3
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/logic/inverter/74lvc1g04/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Pixel Shifter · f8ff1a](../oomp_project_github_adafruit_adafruit_pixel_shifter_pcb_adafruit_pixel_shifter_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_pixel_shifter_pcb_adafruit_pixel_shifter_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

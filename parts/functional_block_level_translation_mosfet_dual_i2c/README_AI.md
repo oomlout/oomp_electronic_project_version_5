@@ -1,12 +1,5 @@
-<!-- functional-block:start -->
-# Level translation mosfet dual i2c
+<!-- block-examples:start -->
+# functional_block_level_translation_mosfet_dual_i2c
 
-`functional_block_level_translation_mosfet_dual_i2c`
-
-[Library record](../../functional_block_parts/functional_block_level_translation_mosfet_dual_i2c/working.yaml) · [Guide](../../boards/functional_blocks/AGENTS.md)
-
-Generated from the local functional block library. Edit the membership packet and rerun `python -m boards.functional_blocks.working`. Component groupings are inferred. Inspect assigned units and terminal membership in the source analysis before reusing them.
-
-- [6afc22 B2](../oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/analysis/functional_blocks.yaml) · level_translation/mosfet/dual_i2c
-- [d42e21 B2](../oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current/oomp_normalized/analysis/functional_blocks.yaml) · level_translation/mosfet/dual_i2c
-<!-- functional-block:end -->
+Read [working.yaml](working.yaml) for child functions. Example numbers are local to their parent and permanent. Each example record lists its source identity, layout signatures, board IDs, block references and analysis paths. Count a board once per query. A reviewed circuit does not imply tested hardware.
+<!-- block-examples:end -->

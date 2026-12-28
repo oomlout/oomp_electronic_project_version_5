@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Txs0108
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [level_translation](../functional_block_level_translation/README.md) / [integrated](../functional_block_level_translation_integrated/README.md) / [txs0108](../functional_block_level_translation_integrated_txs0108/README.md)
 
-[functional_block_level_translation_integrated_txs0108](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from ee0387](../oomp_project_github_sparkfun_8_channel_level_shifter_txs0108_e_txs0108_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_8_channel_level_shifter_txs0108_e_txs0108_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/level_translation/integrated/README.md)
+- [example_0001](example/example_0001/README.md) · TXS0108 Breakout · B4
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/level_translation/integrated/txs0108/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [TXS0108 Breakout · ee0387](../oomp_project_github_sparkfun_8_channel_level_shifter_txs0108_e_txs0108_breakout_current/README.md) | [B4](../oomp_project_github_sparkfun_8_channel_level_shifter_txs0108_e_txs0108_breakout_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

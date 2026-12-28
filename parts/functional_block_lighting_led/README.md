@@ -1,26 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Led
 
-**4 boards** · 378 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [lighting](../functional_block_lighting/README.md) / [led](../functional_block_lighting_led/README.md)
 
-[functional_block_lighting_led](README.md)
+**145 designs** · 378 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from bf6679](../oomp_project_github_adafruit_adafruit_as7341_pcb_adafruit_as7341_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_as7341_pcb_adafruit_as7341_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/lighting/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit AS7341 · B8
+- [example_0002](example/example_0002/README.md) · Adafruit IS31 FL3731 Charlie Plex Grid · B3
+- [example_0003](example/example_0003/README.md) · Adafruit IS31 FL3731 Charlie Plex Grid · B10
+- [example_0004](example/example_0004/README.md) · Adafruit IS31 FL3731 Charlie Plex Grid · B100
+- [example_0005](example/example_0005/README.md) · Adafruit IS31 FL3731 Charlie Plex Grid · B101
 
-### Subcategories
+[All 145 examples](example/README.md)
 
-- [adafruit](../../navigation/functional_block/lighting/led/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit AS7341 · bf6679](../oomp_project_github_adafruit_adafruit_as7341_pcb_adafruit_as7341_current/README.md) | [B8](../oomp_project_github_adafruit_adafruit_as7341_pcb_adafruit_as7341_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-| [Adafruit IS31 FL3731 Charlie Plex Grid · f9d8db](../oomp_project_github_adafruit_adafruit_is31_fl3731_charlie_plex_led_breakout_pcb_adafruit_is31_fl3731_charlie_plex_grid_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_is31_fl3731_charlie_plex_led_breakout_pcb_adafruit_is31_fl3731_charlie_plex_grid_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit Charlie Plex Bonnet · 457be5](../oomp_project_github_adafruit_adafruit_charlie_plex_bonnet_pcbs_adafruit_charlie_plex_bonnet_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_charlie_plex_bonnet_pcbs_adafruit_charlie_plex_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_002 | proposed |
-| [Adafruit Charlie Wing · 297563](../oomp_project_github_adafruit_adafruit_7x15_charlie_plex_led_feather_wing_adafruit_charlie_wing_current/README.md) | [B5](../oomp_project_github_adafruit_adafruit_7x15_charlie_plex_led_feather_wing_adafruit_charlie_wing_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

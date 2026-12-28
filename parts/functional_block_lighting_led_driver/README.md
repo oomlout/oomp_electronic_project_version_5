@@ -1,34 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Led driver
 
-**7 boards** · 9 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [lighting](../functional_block_lighting/README.md) / [led_driver](../functional_block_lighting_led_driver/README.md)
 
-[functional_block_lighting_led_driver](README.md)
+## More specific functions
 
-[![Example from 8a377d](../oomp_project_github_sparkfun_femto_buck_femtobuck_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_femto_buck_femtobuck_current/oomp_normalized/presentation/functional_blocks.png)
+- [Buck](../functional_block_lighting_led_driver_buck/README.md)
+- [Lp55231](../functional_block_lighting_led_driver_lp55231/README.md)
+- [Tlc5940](../functional_block_lighting_led_driver_tlc5940/README.md)
+- [Tlc5947](../functional_block_lighting_led_driver_tlc5947/README.md)
+- [Tlc59711](../functional_block_lighting_led_driver_tlc59711/README.md)
+- [Ws2811](../functional_block_lighting_led_driver_ws2811/README.md)
 
-[Parent category](../../navigation/functional_block/lighting/README.md)
-
-### Subcategories
-
-- [buck](../../navigation/functional_block/lighting/led_driver/buck/README.md)
-- [lp55231](../../navigation/functional_block/lighting/led_driver/lp55231/README.md)
-- [tlc5940](../../navigation/functional_block/lighting/led_driver/tlc5940/README.md)
-- [tlc5947](../../navigation/functional_block/lighting/led_driver/tlc5947/README.md)
-- [tlc59711](../../navigation/functional_block/lighting/led_driver/tlc59711/README.md)
-- [ws2811](../../navigation/functional_block/lighting/led_driver/ws2811/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [femtobuck · 8a377d](../oomp_project_github_sparkfun_femto_buck_femtobuck_current/README.md) | [B1](../oomp_project_github_sparkfun_femto_buck_femtobuck_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [pico Buck · 60a77e](../oomp_project_github_sparkfun_pico_buck_pico_buck_current/README.md) | [B1](../oomp_project_github_sparkfun_pico_buck_pico_buck_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit TLC5947 · a14eab](../oomp_project_github_adafruit_adafruit_tlc5947_pcb_adafruit_tlc5947_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_tlc5947_pcb_adafruit_tlc5947_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun TLC5940 Breakout · 8abfba](../oomp_project_github_sparkfun_led_driver_breakout_tlc5940_spark_fun_tlc5940_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_led_driver_breakout_tlc5940_spark_fun_tlc5940_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Neo RGB Stemma · d56100](../oomp_project_github_adafruit_adafruit_neo_rgb_stemma_pcb_adafruit_neo_rgb_stemma_current/README.md) | [B12](../oomp_project_github_adafruit_adafruit_neo_rgb_stemma_pcb_adafruit_neo_rgb_stemma_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-| [adafruit tlc59711 · fd5afe](../oomp_project_github_adafruit_adafruit_tlc59711_breakout_pcb_adafruit_tlc59711_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_tlc59711_breakout_pcb_adafruit_tlc59711_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [LP55231 breakout · 40c0ec](../oomp_project_github_sparkfun_lp55231_breakout_lp55231_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_lp55231_breakout_lp55231_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

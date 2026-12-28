@@ -1,27 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # 24lc02
 
-**5 boards** · 5 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [memory](../functional_block_memory/README.md) / [eeprom](../functional_block_memory_eeprom/README.md) / [24lc02](../functional_block_memory_eeprom_24lc02/README.md)
 
-[functional_block_memory_eeprom_24lc02](README.md)
+**2 designs** · 5 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 6f4016](../oomp_project_github_adafruit_adafruit_dvi_breakout_board_pcb_adafruit_dvi_breakout_board_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_dvi_breakout_board_pcb_adafruit_dvi_breakout_board_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/memory/eeprom/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit TFP401 to 40pin TFT · B46
+- [example_0002](example/example_0002/README.md) · Adafruit DVI Breakout Board · B5
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/memory/eeprom/24lc02/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit DVI Breakout Board · 6f4016](../oomp_project_github_adafruit_adafruit_dvi_breakout_board_pcb_adafruit_dvi_breakout_board_current/README.md) | [B5](../oomp_project_github_adafruit_adafruit_dvi_breakout_board_pcb_adafruit_dvi_breakout_board_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [DVI · 4e1154](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_dvi_current/README.md) | [B5](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_dvi_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Adafruit TFP401 to 40pin TFT · 4f78bc](../oomp_project_github_adafruit_adafruit_tfp401_hdmi_to_40_pin_tft_pcb_adafruit_tfp401_to_40pin_tft_current/README.md) | [B46](../oomp_project_github_adafruit_adafruit_tfp401_hdmi_to_40_pin_tft_pcb_adafruit_tfp401_to_40pin_tft_current/oomp_normalized/presentation/functional_blocks.html#B46) | layout_001 | partial |
-| [Adafruit 5in HDMI Backpack · 84953d](../oomp_project_github_adafruit_adafruit_5_hdmi_backpack_pcb_adafruit_5in_hdmi_backpack_current/README.md) | [B45](../oomp_project_github_adafruit_adafruit_5_hdmi_backpack_pcb_adafruit_5in_hdmi_backpack_current/oomp_normalized/presentation/functional_blocks.html#B45) | layout_002 | proposed |
-| [Adafruit 7in HDMI Backpack · fb127e](../oomp_project_github_adafruit_adafruit_7_hdmi_backpack_pcb_adafruit_7in_hdmi_backpack_current/README.md) | [B49](../oomp_project_github_adafruit_adafruit_7_hdmi_backpack_pcb_adafruit_7in_hdmi_backpack_current/oomp_normalized/presentation/functional_blocks.html#B49) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # 74hc165
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [logic](../functional_block_logic/README.md) / [shift_register](../functional_block_logic_shift_register/README.md) / [74hc165](../functional_block_logic_shift_register_74hc165/README.md)
 
-[functional_block_logic_shift_register_74hc165](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from a42882](../oomp_project_github_sparkfun_sn74_hc165_shift_in_breakout_sn74_hc165_shift_in_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_sn74_hc165_shift_in_breakout_sn74_hc165_shift_in_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/logic/shift_register/README.md)
+- [example_0001](example/example_0001/README.md) · SN74 HC165 Shift In Breakout · B5
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/logic/shift_register/74hc165/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SN74 HC165 Shift In Breakout · a42882](../oomp_project_github_sparkfun_sn74_hc165_shift_in_breakout_sn74_hc165_shift_in_breakout_current/README.md) | [B5](../oomp_project_github_sparkfun_sn74_hc165_shift_in_breakout_sn74_hc165_shift_in_breakout_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

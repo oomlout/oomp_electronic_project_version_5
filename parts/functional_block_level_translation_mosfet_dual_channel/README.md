@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Dual channel
 
-**1 boards** · 4 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [level_translation](../functional_block_level_translation/README.md) / [mosfet](../functional_block_level_translation_mosfet/README.md) / [dual_channel](../functional_block_level_translation_mosfet_dual_channel/README.md)
 
-[functional_block_level_translation_mosfet_dual_channel](README.md)
+**4 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 97405e](../oomp_project_github_sparkfun_spark_fun_qwiic_9_do_f_imu_breakout_spark_fun_imu_breakout_icm_20948_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_qwiic_9_do_f_imu_breakout_spark_fun_imu_breakout_icm_20948_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/level_translation/mosfet/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun IMU Breakout ICM 20948 · B3
+- [example_0002](example/example_0002/README.md) · Spark Fun IMU Breakout ICM 20948 · B4
+- [example_0003](example/example_0003/README.md) · Spark Fun IMU Breakout ICM 20948 · B5
+- [example_0004](example/example_0004/README.md) · Spark Fun IMU Breakout ICM 20948 · B6
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/level_translation/mosfet/dual_channel/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun IMU Breakout ICM 20948 · 97405e](../oomp_project_github_sparkfun_spark_fun_qwiic_9_do_f_imu_breakout_spark_fun_imu_breakout_icm_20948_current/README.md) | [B3](../oomp_project_github_sparkfun_spark_fun_qwiic_9_do_f_imu_breakout_spark_fun_imu_breakout_icm_20948_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

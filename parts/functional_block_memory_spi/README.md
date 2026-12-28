@@ -1,23 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Spi
 
-**1 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [memory](../functional_block_memory/README.md) / [spi](../functional_block_memory_spi/README.md)
 
-[functional_block_memory_spi](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 287d72](../oomp_project_github_adafruit_adafruit_fram_breakout_pcb_spi_fram_2_and_4_mbit_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_fram_breakout_pcb_spi_fram_2_and_4_mbit_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/memory/README.md)
+- [example_0001](example/example_0001/README.md) · SPI FRAM 2 and 4 Mbit · B5
+- [example_0002](example/example_0002/README.md) · SPI FRAM 2 and 4 Mbit · B6
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/memory/spi/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SPI FRAM 2 and 4 Mbit · 287d72](../oomp_project_github_adafruit_adafruit_fram_breakout_pcb_spi_fram_2_and_4_mbit_current/README.md) | [B5](../oomp_project_github_adafruit_adafruit_fram_breakout_pcb_spi_fram_2_and_4_mbit_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

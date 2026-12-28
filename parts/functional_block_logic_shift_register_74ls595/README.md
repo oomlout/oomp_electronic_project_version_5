@@ -1,24 +1,17 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # 74ls595
 
-**2 boards** · 5 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [logic](../functional_block_logic/README.md) / [shift_register](../functional_block_logic_shift_register/README.md) / [74ls595](../functional_block_logic_shift_register_74ls595/README.md)
 
-[functional_block_logic_shift_register_74ls595](README.md)
+**5 designs** · 5 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 9831a2](../oomp_project_github_sparkfun_danger_shield_danger_shield_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_danger_shield_danger_shield_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/logic/shift_register/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun Bar Graph Breakout · B1
+- [example_0002](example/example_0002/README.md) · Spark Fun Bar Graph Breakout · B2
+- [example_0003](example/example_0003/README.md) · Spark Fun Bar Graph Breakout · B3
+- [example_0004](example/example_0004/README.md) · Spark Fun Bar Graph Breakout · B4
+- [example_0005](example/example_0005/README.md) · Danger Shield · B17
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/logic/shift_register/74ls595/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Danger Shield · 9831a2](../oomp_project_github_sparkfun_danger_shield_danger_shield_current/README.md) | [B17](../oomp_project_github_sparkfun_danger_shield_danger_shield_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | proposed |
-| [Spark Fun Bar Graph Breakout · 29d15f](../oomp_project_github_sparkfun_bar_graph_breakout_kit_spark_fun_bar_graph_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_bar_graph_breakout_kit_spark_fun_bar_graph_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

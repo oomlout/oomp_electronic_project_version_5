@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# Bypass · Example 1355
+
+[functional_block_power_supply_bypass](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · sparkfun / spar_d4c7f6
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [n RF2401 A Chip · d4c7f6](../../../oomp_project_github_sparkfun_n_rf2401_a_transceiver_chip_antenna_n_rf2401_a_chip_current/README.md#inside-the-board) | [B8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d4c7f6&block=B8) | layout_001 | C8 | proposed |
+
+## Components
+
+[electronic_capacitor_0402_10_nano_farad](https://oom.lt/electronic_capacitor_0402_10_nano_farad)
+
+First listed board · [d4c7f6 analysis](../../../../parts/oomp_project_github_sparkfun_n_rf2401_a_transceiver_chip_antenna_n_rf2401_a_chip_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_power_supply_bypass_sparkfun_spar_d4c7f6`
+<!-- block-examples:end -->

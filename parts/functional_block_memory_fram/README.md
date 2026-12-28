@@ -1,24 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Fram
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [memory](../functional_block_memory/README.md) / [fram](../functional_block_memory_fram/README.md)
 
-[functional_block_memory_fram](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from fe2b06](../oomp_project_github_adafruit_adafruit_fram_breakout_pcb_adafruit_i2_c_fram_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_fram_breakout_pcb_adafruit_i2_c_fram_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/memory/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit SPI FRAM · B3
+- [example_0002](example/example_0002/README.md) · Adafruit I2 C FRAM · B3
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/memory/fram/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit I2 C FRAM · fe2b06](../oomp_project_github_adafruit_adafruit_fram_breakout_pcb_adafruit_i2_c_fram_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_fram_breakout_pcb_adafruit_i2_c_fram_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit SPI FRAM · b16ac0](../oomp_project_github_adafruit_adafruit_fram_breakout_pcb_adafruit_spi_fram_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_fram_breakout_pcb_adafruit_spi_fram_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

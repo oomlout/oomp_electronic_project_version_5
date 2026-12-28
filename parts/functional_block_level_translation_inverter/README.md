@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Inverter
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [level_translation](../functional_block_level_translation/README.md) / [inverter](../functional_block_level_translation_inverter/README.md)
 
-[functional_block_level_translation_inverter](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from b32588](../oomp_project_github_adafruit_adafruit_max9744_amplifier_pcb_adafruit_max9744_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_max9744_amplifier_pcb_adafruit_max9744_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/level_translation/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit MAX9744 · B10
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/level_translation/inverter/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MAX9744 · b32588](../oomp_project_github_adafruit_adafruit_max9744_amplifier_pcb_adafruit_max9744_current/README.md) | [B10](../oomp_project_github_adafruit_adafruit_max9744_amplifier_pcb_adafruit_max9744_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

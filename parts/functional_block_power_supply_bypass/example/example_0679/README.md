@@ -1,0 +1,39 @@
+<!-- block-examples:start -->
+# Bypass · Example 679
+
+[functional_block_power_supply_bypass](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · adafruit / adaf_bcd36b
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [Adafruit SHT31 D STEMMA QT Breakout · bcd36b](../../../oomp_project_github_adafruit_adafruit_sht31_sensor_breakout_pcb_adafruit_sht31_d_stemma_qt_breakout_current/README.md#inside-the-board) | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bcd36b&block=B6) | [layout_001](layout_001/README.md) | C6 | proposed |
+| [Adafruit VCNL4200 Long Distance IR Sensor Breakout · abc78d](../../../oomp_project_github_adafruit_adafruit_vcnl4200_breakout_pcb_adafruit_vcnl4200_long_distance_ir_sensor_breakout_current/README.md#inside-the-board) | [B11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abc78d&block=B11) | [layout_001](layout_001/README.md) | C5 | proposed |
+| [Adafruit LTC4311 I2 C Extender · 6f33b2](../../../oomp_project_github_adafruit_adafruit_ltc4311_pcb_adafruit_ltc4311_i2_c_extender_current/README.md#inside-the-board) | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6f33b2&block=B5) | [layout_001](layout_001/README.md) | C1 | proposed |
+| [Adafruit ST25 DV16 · 1a6b8b](../../../oomp_project_github_adafruit_adafruit_st25_dv16_pcb_adafruit_st25_dv16_current/README.md#inside-the-board) | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1a6b8b&block=B6) | [layout_001](layout_001/README.md) | C1 | proposed |
+| [Adafruit FT232 H · b60507](../../../oomp_project_github_adafruit_adafruit_ft232_h_breakout_pcb_adafruit_ft232_h_current/README.md#inside-the-board) | [B20](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b60507&block=B20) | [layout_001](layout_001/README.md) | C6 | proposed |
+| [Adafruit FT232 H · b60507](../../../oomp_project_github_adafruit_adafruit_ft232_h_breakout_pcb_adafruit_ft232_h_current/README.md#inside-the-board) | [B21](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b60507&block=B21) | [layout_001](layout_001/README.md) | C7 | proposed |
+| [Adafruit I2 C Quad Rotary Encoder Breakout · 209126](../../../oomp_project_github_adafruit_adafruit_i2_c_quad_rotary_encoder_breakout_pcb_adafruit_i2_c_quad_rotary_encoder_breakout_current/README.md#inside-the-board) | [B15](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=209126&block=B15) | [layout_001](layout_001/README.md) | C4 | proposed |
+| [Adafruit Neo Slider · c12373](../../../oomp_project_github_adafruit_adafruit_neo_slider_pcb_adafruit_neo_slider_current/README.md#inside-the-board) | [B9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c12373&block=B9) | [layout_001](layout_001/README.md) | C4 | proposed |
+| [Adafruit ADS122 C04 24 Bit ADC · 993167](../../../oomp_project_github_adafruit_adafruit_ads122_c04_24_bit_adc_pcb_adafruit_ads122_c04_24_bit_adc_current/README.md#inside-the-board) | [B9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=993167&block=B9) | [layout_001](layout_001/README.md) | C1 | proposed |
+| [Adafruit AW9523 · 98872c](../../../oomp_project_github_adafruit_adafruit_aw9523_pcb_adafruit_aw9523_current/README.md#inside-the-board) | [B11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=98872c&block=B11) | [layout_001](layout_001/README.md) | C1 | proposed |
+| [Adafruit MCP23017 GPIO Expander · aef311](../../../oomp_project_github_adafruit_adafruit_mcp23017_pcb_adafruit_mcp23017_gpio_expander_current/README.md#inside-the-board) | [B14](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aef311&block=B14) | [layout_001](layout_001/README.md) | C1 | proposed |
+| [Adafruit DS2484 I2 C to 1 Wire Breakout · a5277a](../../../oomp_project_github_adafruit_adafruit_ds2484_i2_c_to_1_wire_bus_adapter_breakout_pcb_adafruit_ds2484_i2_c_to_1_wire_breakout_current/README.md#inside-the-board) | [B9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a5277a&block=B9) | [layout_002](layout_002/README.md) | C1 | proposed |
+| [Adafruit PCF8574 QT · aedf2a](../../../oomp_project_github_adafruit_adafruit_pcf8574_pcb_adafruit_pcf8574_qt_current/README.md#inside-the-board) | [B11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aedf2a&block=B11) | [layout_002](layout_002/README.md) | C1 | proposed |
+| [Adafruit PCF8591 · ede1f3](../../../oomp_project_github_adafruit_adafruit_pcf8591_pcb_adafruit_pcf8591_current/README.md#inside-the-board) | [B12](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ede1f3&block=B12) | [layout_002](layout_002/README.md) | C1 | proposed |
+| [Adafruit TCA4307 · 87fa78](../../../oomp_project_github_adafruit_adafruit_tca4307_pcb_adafruit_tca4307_current/README.md#inside-the-board) | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=87fa78&block=B7) | [layout_002](layout_002/README.md) | C2 | proposed |
+| [Adafruit IS31 FL3731 STEMMA QT · 08e81e](../../../oomp_project_github_adafruit_adafruit_is31_fl3731_charlie_plex_led_breakout_pcb_adafruit_is31_fl3731_stemma_qt_current/README.md#inside-the-board) | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=08e81e&block=B6) | [layout_002](layout_002/README.md) | C5 | proposed |
+| [Adafruit LTC4316 · c66af0](../../../oomp_project_github_adafruit_adafruit_ltc4316_pcb_adafruit_ltc4316_current/README.md#inside-the-board) | [B9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c66af0&block=B9) | [layout_002](layout_002/README.md) | C1 | proposed |
+| [Adafruit DS3231 STEMMA QT · 4afe56](../../../oomp_project_github_adafruit_adafruit_ds3231_precision_rtc_breakout_pcb_adafruit_ds3231_stemma_qt_current/README.md#inside-the-board) | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4afe56&block=B6) | [layout_003](layout_003/README.md) | C5 | proposed |
+| [Adafruit DS2482 S 800 Breakout · 1d2135](../../../oomp_project_github_adafruit_adafruit_ds2482_s_800_breakout_pcb_adafruit_ds2482_s_800_breakout_current/README.md#inside-the-board) | [B12](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1d2135&block=B12) | [layout_003](layout_003/README.md) | C1 | proposed |
+| [Adafruit PCF8575 · 1c4eea](../../../oomp_project_github_adafruit_adafruit_pcf8575_pcb_adafruit_pcf8575_current/README.md#inside-the-board) | [B15](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1c4eea&block=B15) | [layout_003](layout_003/README.md) | C1 | proposed |
+| [Adafruit NAU7802 Breakout · 8afcd2](../../../oomp_project_github_adafruit_adafruit_nau7802_pcb_adafruit_nau7802_breakout_current/README.md#inside-the-board) | [B8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8afcd2&block=B8) | [layout_003](layout_003/README.md) | C1 | proposed |
+
+## Components
+
+[electronic_capacitor_0603_100_nano_farad](https://oom.lt/electronic_capacitor_0603_100_nano_farad)
+
+First listed board · [4afe56 analysis](../../../../parts/oomp_project_github_adafruit_adafruit_ds3231_precision_rtc_breakout_pcb_adafruit_ds3231_stemma_qt_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_power_supply_bypass_adafruit_adaf_bcd36b`
+<!-- block-examples:end -->

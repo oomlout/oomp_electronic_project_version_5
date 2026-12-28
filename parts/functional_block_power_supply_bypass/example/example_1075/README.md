@@ -1,0 +1,36 @@
+<!-- block-examples:start -->
+# Bypass · Example 1075
+
+[functional_block_power_supply_bypass](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · sparkfun / spar_4dc7a7_b10
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [Capacitive Soil Moisture Sensor CY8CMBR3102 · 4dc7a7](../../../oomp_project_github_sparkfun_spark_fun_capacitive_soil_moisture_sensor_cy8_cmbr3102_capacitive_soil_moisture_cy8cmbr3102_current/README.md#inside-the-board) | [B8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4dc7a7&block=B8) | [layout_001](layout_001/README.md) | C2 | proposed |
+| [SparkFun Quadband GNSS RTK with Heading Breakout - LG580P (Qwiic) · d81fcc](../../../oomp_project_github_sparkfun_spark_fun_gnss_lg580_p_spark_fun_gnss_lg580_p_current/README.md#inside-the-board) | [B38](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d81fcc&block=B38) | [layout_001](layout_001/README.md) | C13 | proposed |
+| [SparkFun 9DoF IMU Breakout - IM19 · d213b9](../../../oomp_project_github_sparkfun_spark_fun_im19_imu_breakout_spark_fun_im19_imu_breakout_current/README.md#inside-the-board) | [B24](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d213b9&block=B24) | [layout_001](layout_001/README.md) | C13 | proposed |
+| [SparkFun Ammonia Gas Sensor - GM-802B (Qwiic) · 14c3cb](../../../oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_802_b_current/README.md#inside-the-board) | [B15](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=14c3cb&block=B15) | [layout_002](layout_002/README.md) | C3 | proposed |
+| [SparkFun Bad Breath Gas Sensor - GM-512B (Qwiic) · d94306](../../../oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_512_b_current/README.md#inside-the-board) | [B15](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d94306&block=B15) | [layout_002](layout_002/README.md) | C3 | proposed |
+| [SparkFun Carbon Monoxide Gas Sensor - GM-702B (Qwiic) · bad6d2](../../../oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_702_b_current/README.md#inside-the-board) | [B15](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bad6d2&block=B15) | [layout_002](layout_002/README.md) | C3 | proposed |
+| [SparkFun Combustible Gas Sensor - GM-402B (Qwiic) · 949362](../../../oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_402_b_current/README.md#inside-the-board) | [B15](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=949362&block=B15) | [layout_002](layout_002/README.md) | C3 | proposed |
+| [SparkFun Nitrogen Dioxide Gas Sensor - GM-102B (Qwiic) · 37de09](../../../oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_102_b_current/README.md#inside-the-board) | [B15](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=37de09&block=B15) | [layout_002](layout_002/README.md) | C3 | proposed |
+| [SparkFun VOC Gas Sensor - GM-502B (Qwiic) · 697fc3](../../../oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_502_b_current/README.md#inside-the-board) | [B15](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=697fc3&block=B15) | [layout_002](layout_002/README.md) | C3 | proposed |
+| [SparkFun OpenScale - IoT · b49130](../../../oomp_project_github_sparkfun_spark_fun_open_scale_io_t_spark_fun_open_scale_bt_current/README.md#inside-the-board) | [B56](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b49130&block=B56) | [layout_002](layout_002/README.md) | C19 | proposed |
+| [GNSS Flex Breakout · 440156](../../../oomp_project_github_sparkfun_spark_fun_gnss_flex_breakout_gnss_flex_breakout_current/README.md#inside-the-board) | [B49](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=440156&block=B49) | [layout_002](layout_002/README.md) | C13 | proposed |
+| [GNSS Flex Breakout · 440156](../../../oomp_project_github_sparkfun_spark_fun_gnss_flex_breakout_gnss_flex_breakout_current/README.md#inside-the-board) | [B50](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=440156&block=B50) | [layout_002](layout_002/README.md) | C14 | proposed |
+| [SparkFun Qwiic OLED Display (1.5 in., 128x128) · e95960](../../../oomp_project_github_sparkfun_spark_fun_qwiic_oled_1_5in_spark_fun_qwiic_oled_1_5in_current/README.md#inside-the-board) | [B12](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e95960&block=B12) | [layout_005](layout_005/README.md) | C1 | proposed |
+| [SparkFun 9DoF IMU Breakout - IM19 · d213b9](../../../oomp_project_github_sparkfun_spark_fun_im19_imu_breakout_spark_fun_im19_imu_breakout_current/README.md#inside-the-board) | [B26](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d213b9&block=B26) | [layout_005](layout_005/README.md) | C6 | proposed |
+| [SparkFun Timing GNSS Breakout - mosaic-T · fbd999](../../../oomp_project_github_sparkfun_spark_fun_gnss_mosaic_t_spark_fun_gnss_mosaic_t_current/README.md#inside-the-board) | [B40](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fbd999&block=B40) | [layout_005](layout_005/README.md) | C9 | proposed |
+| [GNSS Flex Breakout · 440156](../../../oomp_project_github_sparkfun_spark_fun_gnss_flex_breakout_gnss_flex_breakout_current/README.md#inside-the-board) | [B48](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=440156&block=B48) | [layout_005](layout_005/README.md) | C10 | proposed |
+| [GNSS Flex Breakout · 440156](../../../oomp_project_github_sparkfun_spark_fun_gnss_flex_breakout_gnss_flex_breakout_current/README.md#inside-the-board) | [B51](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=440156&block=B51) | [layout_005](layout_005/README.md) | C9 | proposed |
+| [SparkFun Timing GNSS Breakout - mosaic-T · fbd999](../../../oomp_project_github_sparkfun_spark_fun_gnss_mosaic_t_spark_fun_gnss_mosaic_t_current/README.md#inside-the-board) | [B39](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fbd999&block=B39) | [layout_006](layout_006/README.md) | C5 | proposed |
+
+## Components
+
+[electronic_capacitor_0603_1_micro_farad](https://oom.lt/electronic_capacitor_0603_1_micro_farad)
+
+First listed board · [4dc7a7 analysis](../../../../parts/oomp_project_github_sparkfun_spark_fun_capacitive_soil_moisture_sensor_cy8_cmbr3102_capacitive_soil_moisture_cy8cmbr3102_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_power_supply_bypass_sparkfun_spar_4dc7a7_b10`
+<!-- block-examples:end -->

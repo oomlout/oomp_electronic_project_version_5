@@ -1,22 +1,19 @@
-<!-- functional-block:start -->
-# Level translation mosfet dual i2c
+<!-- block-examples:start -->
+# Dual i2c
 
-Specification · 2 boards · 2 occurrences
+[functional_block](../functional_block/README.md) / [level_translation](../functional_block_level_translation/README.md) / [mosfet](../functional_block_level_translation_mosfet/README.md) / [dual_i2c](../functional_block_level_translation_mosfet_dual_i2c/README.md)
 
-**Digital** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[level_translation](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/level_translation)\_[mosfet](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/level_translation/mosfet)\_[dual_i2c](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/level_translation/mosfet/dual_i2c)
+**58 designs** · 169 block occurrences · [Browse numbered examples](example/README.md)
 
-[Parent module](../functional_block_level_translation_mosfet/README.md) · [All functional blocks](../functional_block/README.md)
+## Examples
 
-**Example** · [ADXL345 STEMMA QT · Level shift · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_level_translation_mosfet_dual_i2c_adafruit_stemma_qt_adaf_1231/index.html#6afc22/B2)
+- [example_0001](example/example_0001/README.md) · Adafruit BME680 Original · B2
+- [example_0002](example/example_0002/README.md) · Adafruit MSA311 · B5
+- [example_0003](example/example_0003/README.md) · Adafruit LIS331 · B4
+- [example_0004](example/example_0004/README.md) · Adafruit Hallowing M4 · B7
+- [example_0005](example/example_0005/README.md) · Adafruit VL530 X STEMMA QT · B4
 
-[<img src="../functional_block_level_translation_mosfet_dual_i2c_adafruit_stemma_qt_adaf_1231/oomp_normalized/presentation/layout_001_6afc22.webp" width="520" alt="ADXL345 STEMMA QT · Level shift · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_level_translation_mosfet_dual_i2c_adafruit_stemma_qt_adaf_1231/index.html#6afc22/B2)
+[All 58 examples](example/README.md)
 
-## Explore
-
-| [Adafruit](../functional_block_level_translation_mosfet_dual_i2c_adafruit/README.md) · Digital · 2 |
-| :---: |
-| [<img width="245" src="../functional_block_level_translation_mosfet_dual_i2c_adafruit_stemma_qt_adaf_1231/oomp_normalized/presentation/layout_001_6afc22.webp" alt="ADXL345 STEMMA QT">](../functional_block_level_translation_mosfet_dual_i2c_adafruit/README.md) |
-
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,26 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # 4050
 
-**4 boards** · 4 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [level_translation](../functional_block_level_translation/README.md) / [integrated](../functional_block_level_translation_integrated/README.md) / [4050](../functional_block_level_translation_integrated_4050/README.md)
 
-[functional_block_level_translation_integrated_4050](README.md)
+**3 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from cf81ae](../oomp_project_github_adafruit_micro_sd_breakout_board_microsd_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_micro_sd_breakout_board_microsd_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/level_translation/integrated/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit 1.8 TFTshield · B13
+- [example_0002](example/example_0002/README.md) · MicroSD Breakout · B5
+- [example_0003](example/example_0003/README.md) · 1.8 Inch TFT Breakout · B5
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/level_translation/integrated/4050/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [MicroSD Breakout · cf81ae](../oomp_project_github_adafruit_micro_sd_breakout_board_microsd_current/README.md) | [B5](../oomp_project_github_adafruit_micro_sd_breakout_board_microsd_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [1.8 Inch TFT Breakout · f23141](../oomp_project_github_adafruit_adafruit_1_8_inch_tft_breakout_pcb_1_8_inch_tft_breakout_current/README.md) | [B5](../oomp_project_github_adafruit_adafruit_1_8_inch_tft_breakout_pcb_1_8_inch_tft_breakout_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Adafruit TFT144 Breakout · 5a5393](../oomp_project_github_adafruit_adafruit_1_44_tft_breakout_pcb_adafruit_tft144_breakout_current/README.md) | [B5](../oomp_project_github_adafruit_adafruit_1_44_tft_breakout_pcb_adafruit_tft144_breakout_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Adafruit 1.8 TFTshield · c4e37d](../oomp_project_github_adafruit_adafruit_1_8_tft_shield_pcb_adafruit_1_8_tftshield_current/README.md) | [B13](../oomp_project_github_adafruit_adafruit_1_8_tft_shield_pcb_adafruit_1_8_tftshield_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

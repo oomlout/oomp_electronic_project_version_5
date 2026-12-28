@@ -1,25 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Multiplexer
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [logic](../functional_block_logic/README.md) / [multiplexer](../functional_block_logic_multiplexer/README.md)
 
-[functional_block_logic_multiplexer](README.md)
+**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 2ba73a](../oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_double_spark_fun_main_board_double_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_double_spark_fun_main_board_double_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/logic/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun Main Board Double · B48
+- [example_0002](example/example_0002/README.md) · Spark Fun Main Board Single · B44
+- [example_0003](example/example_0003/README.md) · mp3 trigger · B2
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/logic/multiplexer/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Main Board Double · 2ba73a](../oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_double_spark_fun_main_board_double_current/README.md) | [B48](../oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_double_spark_fun_main_board_double_current/oomp_normalized/presentation/functional_blocks.html#B48) | layout_001 | proposed |
-| [Spark Fun Main Board Single · 6fc0aa](../oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_single_spark_fun_main_board_single_current/README.md) | [B44](../oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_single_spark_fun_main_board_single_current/oomp_normalized/presentation/functional_blocks.html#B44) | layout_001 | proposed |
-| [mp3 trigger · 92e5f0](../oomp_project_github_sparkfun_mp3_trigger_mp3_trigger_current/README.md) | [B2](../oomp_project_github_sparkfun_mp3_trigger_mp3_trigger_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

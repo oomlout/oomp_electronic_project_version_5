@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# Bypass · Example 741
+
+[functional_block_power_supply_bypass](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · adafruit / adaf_e4bd50
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [Adafruit VL53 L0 X · e4bd50](../../../oomp_project_github_adafruit_adafruit_vl53_l0_x_to_f_distance_sensor_pcb_adafruit_vl53_l0_x_current/README.md#inside-the-board) | [B9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e4bd50&block=B9) | layout_001 | C3 | proposed |
+
+## Components
+
+[electronic_capacitor_0805_100_nano_farad](https://oom.lt/electronic_capacitor_0805_100_nano_farad)
+
+First listed board · [e4bd50 analysis](../../../../parts/oomp_project_github_adafruit_adafruit_vl53_l0_x_to_f_distance_sensor_pcb_adafruit_vl53_l0_x_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_power_supply_bypass_adafruit_adaf_e4bd50`
+<!-- block-examples:end -->

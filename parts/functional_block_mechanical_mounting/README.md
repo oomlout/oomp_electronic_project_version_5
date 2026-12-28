@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Mounting
 
-**1 boards** · 4 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [mechanical](../functional_block_mechanical/README.md) / [mounting](../functional_block_mechanical_mounting/README.md)
 
-[functional_block_mechanical_mounting](README.md)
+**4 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 16958c](../oomp_project_github_adafruit_adafruit_macro_pad_rp2040_pcb_adafruit_macro_pad_2040_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_macro_pad_rp2040_pcb_adafruit_macro_pad_2040_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/mechanical/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Macro Pad 2040 · B31
+- [example_0002](example/example_0002/README.md) · Adafruit Macro Pad 2040 · B32
+- [example_0003](example/example_0003/README.md) · Adafruit Macro Pad 2040 · B33
+- [example_0004](example/example_0004/README.md) · Adafruit Macro Pad 2040 · B34
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/mechanical/mounting/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Macro Pad 2040 · 16958c](../oomp_project_github_adafruit_adafruit_macro_pad_rp2040_pcb_adafruit_macro_pad_2040_current/README.md) | [B31](../oomp_project_github_adafruit_adafruit_macro_pad_rp2040_pcb_adafruit_macro_pad_2040_current/oomp_normalized/presentation/functional_blocks.html#B31) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

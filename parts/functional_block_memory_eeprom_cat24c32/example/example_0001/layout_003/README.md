@@ -1,0 +1,9 @@
+<!-- block-examples:start -->
+# layout_003
+
+[Back to example](../README.md)
+
+Placement signature · 9e5a810284a3d782
+
+- [b9348e · B1](../../../../../parts/oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_hat_current/oomp_normalized/analysis/functional_blocks.yaml) · U1, R1, R2, R3, SJ1
+<!-- block-examples:end -->

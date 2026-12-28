@@ -1,36 +1,55 @@
-<!-- functional-block:start -->
+<!-- block-examples:start -->
 # Power supply
 
-<!-- square:start -->
-[Browse by function](../../docs/functional_blocks/power_supply/README.md) · [functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md)
+[functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md)
 
-[<img width="360" src="../oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/oomp_normalized/presentation/module_square.svg" alt="5fe10d modules">](../oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board)
+## More specific functions
 
-[Adafruit CH552 QT Py · 5fe10d](../oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board) · [Open B11 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5fe10d&block=B11)
-<!-- square:end -->
+- [Boost](../functional_block_power_supply_boost/README.md)
+- [Buck](../functional_block_power_supply_buck/README.md)
+- [Bulk](../functional_block_power_supply_bulk/README.md)
+- [Bulk capacitor](../functional_block_power_supply_bulk_capacitor/README.md)
+- [Bypass](../functional_block_power_supply_bypass/README.md)
+- [Charge pump](../functional_block_power_supply_charge_pump/README.md)
+- [Current monitor](../functional_block_power_supply_current_monitor/README.md)
+- [Dc dc](../functional_block_power_supply_dc_dc/README.md)
+- [Diode](../functional_block_power_supply_diode/README.md)
+- [Diode or](../functional_block_power_supply_diode_or/README.md)
+- [Discharge](../functional_block_power_supply_discharge/README.md)
+- [Display bias](../functional_block_power_supply_display_bias/README.md)
+- [Enable](../functional_block_power_supply_enable/README.md)
+- [Energy harvester](../functional_block_power_supply_energy_harvester/README.md)
+- [Feedback](../functional_block_power_supply_feedback/README.md)
+- [Ferrite](../functional_block_power_supply_ferrite/README.md)
+- [Filter](../functional_block_power_supply_filter/README.md)
+- [Flying capacitor](../functional_block_power_supply_flying_capacitor/README.md)
+- [Hot swap](../functional_block_power_supply_hot_swap/README.md)
+- [Ideal diode](../functional_block_power_supply_ideal_diode/README.md)
+- [Inductor](../functional_block_power_supply_inductor/README.md)
+- [Input](../functional_block_power_supply_input/README.md)
+- [Input switch](../functional_block_power_supply_input_switch/README.md)
+- [Isolated converter](../functional_block_power_supply_isolated_converter/README.md)
+- [Linear regulator](../functional_block_power_supply_linear_regulator/README.md)
+- [Load switch](../functional_block_power_supply_load_switch/README.md)
+- [Mosfet](../functional_block_power_supply_mosfet/README.md)
+- [Net tie](../functional_block_power_supply_net_tie/README.md)
+- [Poe](../functional_block_power_supply_poe/README.md)
+- [Polarity](../functional_block_power_supply_polarity/README.md)
+- [Rail isolation](../functional_block_power_supply_rail_isolation/README.md)
+- [Rail selector](../functional_block_power_supply_rail_selector/README.md)
+- [Rc filter](../functional_block_power_supply_rc_filter/README.md)
+- [Reverse polarity](../functional_block_power_supply_reverse_polarity/README.md)
+- [Series resistor](../functional_block_power_supply_series_resistor/README.md)
+- [Shutdown](../functional_block_power_supply_shutdown/README.md)
+- [Slew control](../functional_block_power_supply_slew_control/README.md)
+- [Source selection](../functional_block_power_supply_source_selection/README.md)
+- [Supervisor](../functional_block_power_supply_supervisor/README.md)
+- [Switch](../functional_block_power_supply_switch/README.md)
+- [Switch latch](../functional_block_power_supply_switch_latch/README.md)
+- [Switching converter](../functional_block_power_supply_switching_converter/README.md)
+- [Undervoltage](../functional_block_power_supply_undervoltage/README.md)
+- [Voltage divider](../functional_block_power_supply_voltage_divider/README.md)
+- [Voltage sense](../functional_block_power_supply_voltage_sense/README.md)
 
-
-
-Function · 6 boards · 8 occurrences
-
-**Power** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[power_supply](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply)
-
-[Parent module](../functional_block/README.md) · [All functional blocks](../functional_block/README.md)
-
-**Example** · [Serial Basic CH340G · AP2112K · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_sparkfun_serial_basic_spar_14050/index.html#dac161/B4)
-
-[<img src="../functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" width="520" alt="Serial Basic CH340G · AP2112K · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_sparkfun_serial_basic_spar_14050/index.html#dac161/B4)
-
-## Explore
-
-| [Linear regulator](../functional_block_power_supply_linear_regulator/README.md) · Power · 6 | [Rail selector](../functional_block_power_supply_rail_selector/README.md) · Power · 2 |
-| :---: | :---: |
-| [<img width="245" src="../functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" alt="Serial Basic CH340G">](../functional_block_power_supply_linear_regulator/README.md) | [<img width="245" src="../functional_block_power_supply_rail_selector_three_pad_paste_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" alt="Serial Basic CH340G">](../functional_block_power_supply_rail_selector/README.md) |
-
-### Awaiting examples
-
-[Bypass](../functional_block_power_supply_bypass/README.md) · [Switching converter](../functional_block_power_supply_switching_converter/README.md)
-
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

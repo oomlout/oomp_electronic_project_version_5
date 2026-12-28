@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ataes132
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [memory](../functional_block_memory/README.md) / [eeprom](../functional_block_memory_eeprom/README.md) / [ataes132](../functional_block_memory_eeprom_ataes132/README.md)
 
-[functional_block_memory_eeprom_ataes132](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 7a87b0](../oomp_project_github_sparkfun_crypto_shield_cryptoshield_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_crypto_shield_cryptoshield_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/memory/eeprom/README.md)
+- [example_0001](example/example_0001/README.md) · cryptoshield · B22
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/memory/eeprom/ataes132/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [cryptoshield · 7a87b0](../oomp_project_github_sparkfun_crypto_shield_cryptoshield_current/README.md) | [B22](../oomp_project_github_sparkfun_crypto_shield_cryptoshield_current/oomp_normalized/presentation/functional_blocks.html#B22) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

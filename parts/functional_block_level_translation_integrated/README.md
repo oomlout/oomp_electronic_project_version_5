@@ -1,14 +1,37 @@
-<!-- functional-block:start -->
-# Level translation integrated
+<!-- block-examples:start -->
+# Integrated
 
-Topology · 0 boards · 0 occurrences
+[functional_block](../functional_block/README.md) / [level_translation](../functional_block_level_translation/README.md) / [integrated](../functional_block_level_translation_integrated/README.md)
 
-**Digital** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[level_translation](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/level_translation)\_[integrated](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/level_translation/integrated)
+**12 designs** · 13 block occurrences · [Browse numbered examples](example/README.md)
 
-[Parent module](../functional_block_level_translation/README.md) · [All functional blocks](../functional_block/README.md)
+## More specific functions
 
-No examples assigned yet.
+- [4050](../functional_block_level_translation_integrated_4050/README.md)
+- [74ahc4050](../functional_block_level_translation_integrated_74ahc4050/README.md)
+- [74ahct245](../functional_block_level_translation_integrated_74ahct245/README.md)
+- [74hc4050](../functional_block_level_translation_integrated_74hc4050/README.md)
+- [74hct2g34](../functional_block_level_translation_integrated_74hct2g34/README.md)
+- [74lvc1](../functional_block_level_translation_integrated_74lvc1/README.md)
+- [74lvc2](../functional_block_level_translation_integrated_74lvc2/README.md)
+- [74lvc245](../functional_block_level_translation_integrated_74lvc245/README.md)
+- [74lvc2g34](../functional_block_level_translation_integrated_74lvc2g34/README.md)
+- [74lvc4066](../functional_block_level_translation_integrated_74lvc4066/README.md)
+- [74vhct125](../functional_block_level_translation_integrated_74vhct125/README.md)
+- [Pca9306](../functional_block_level_translation_integrated_pca9306/README.md)
+- [Txb0104](../functional_block_level_translation_integrated_txb0104/README.md)
+- [Txb0108](../functional_block_level_translation_integrated_txb0108/README.md)
+- [Txs0108](../functional_block_level_translation_integrated_txs0108/README.md)
 
+## Examples
 
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+- [example_0001](example/example_0001/README.md) · Adafruit Matrix Portal S3 · B29
+- [example_0002](example/example_0002/README.md) · Adafruit Matrix Portal S3 · B30
+- [example_0003](example/example_0003/README.md) · Adafruit Matrix Portal M4 · B30
+- [example_0004](example/example_0004/README.md) · Adafruit Matrix Portal M4 · B31
+- [example_0005](example/example_0005/README.md) · Spark Fun RTK EVK · B161
+
+[All 12 examples](example/README.md)
+
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# Mounting · Example 3
+
+[functional_block_mechanical_mounting](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · adafruit / adaf_16958c_b33
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [Adafruit Macro Pad 2040 · 16958c](../../../oomp_project_github_adafruit_adafruit_macro_pad_rp2040_pcb_adafruit_macro_pad_2040_current/README.md#inside-the-board) | [B33](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16958c&block=B33) | layout_001 | TP3 | partial |
+
+## Components
+
+SEWTAP_SMTNUTM3
+
+First listed board · [16958c analysis](../../../../parts/oomp_project_github_adafruit_adafruit_macro_pad_rp2040_pcb_adafruit_macro_pad_2040_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_mechanical_mounting_adafruit_adaf_16958c_b33`
+<!-- block-examples:end -->

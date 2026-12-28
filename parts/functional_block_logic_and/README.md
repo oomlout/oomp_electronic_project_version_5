@@ -1,25 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # And
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [logic](../functional_block_logic/README.md) / [and](../functional_block_logic_and/README.md)
 
-[functional_block_logic_and](README.md)
+**2 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 9d4c8a](../oomp_project_github_sparkfun_logic_blocks_logic_blocks_and_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_logic_blocks_logic_blocks_and_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/logic/README.md)
+- [example_0001](example/example_0001/README.md) · Red Bot · B45
+- [example_0002](example/example_0002/README.md) · logic Blocks AND · B1
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/logic/and/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [logic Blocks AND · 9d4c8a](../oomp_project_github_sparkfun_logic_blocks_logic_blocks_and_current/README.md) | [B1](../oomp_project_github_sparkfun_logic_blocks_logic_blocks_and_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Red Bot · 6b5ee6](../oomp_project_github_sparkfun_red_bot_with_optical_encoder_red_bot_current/README.md) | [B45](../oomp_project_github_sparkfun_red_bot_with_optical_encoder_red_bot_current/oomp_normalized/presentation/functional_blocks.html#B45) | layout_001 | proposed |
-| [Red Bot · bef3a8](../oomp_project_github_sparkfun_red_bot_red_bot_current/README.md) | [B46](../oomp_project_github_sparkfun_red_bot_red_bot_current/oomp_normalized/presentation/functional_blocks.html#B46) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

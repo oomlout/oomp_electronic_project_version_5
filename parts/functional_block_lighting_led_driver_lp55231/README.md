@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Lp55231
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [lighting](../functional_block_lighting/README.md) / [led_driver](../functional_block_lighting_led_driver/README.md) / [lp55231](../functional_block_lighting_led_driver_lp55231/README.md)
 
-[functional_block_lighting_led_driver_lp55231](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 40c0ec](../oomp_project_github_sparkfun_lp55231_breakout_lp55231_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_lp55231_breakout_lp55231_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/lighting/led_driver/README.md)
+- [example_0001](example/example_0001/README.md) · LP55231 breakout · B1
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/lighting/led_driver/lp55231/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [LP55231 breakout · 40c0ec](../oomp_project_github_sparkfun_lp55231_breakout_lp55231_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_lp55231_breakout_lp55231_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

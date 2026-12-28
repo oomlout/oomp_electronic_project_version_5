@@ -1,32 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Spi
 
-**10 boards** · 10 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [memory](../functional_block_memory/README.md) / [sram](../functional_block_memory_sram/README.md) / [spi](../functional_block_memory_sram_spi/README.md)
 
-[functional_block_memory_sram_spi](README.md)
+**4 designs** · 10 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 0ab7f0](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_1_54in_e_ink_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_1_54in_e_ink_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/memory/sram/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit 1.54in e Ink Breakout · B11
+- [example_0002](example/example_0002/README.md) · Adafruit 2.9in e Ink Feather Wing · B17
+- [example_0003](example/example_0003/README.md) · Adafruit 2.13in Tri Color e Ink Feather Wing · B14
+- [example_0004](example/example_0004/README.md) · Adafruit 2.7in Tri Color e Ink Display · B11
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/memory/sram/spi/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit 1.54in e Ink Breakout · 0ab7f0](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_1_54in_e_ink_breakout_current/README.md) | [B11](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_1_54in_e_ink_breakout_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-| [Adafruit 1.54in e Ink Breakout with EYESPI · 4b0ba4](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_1_54in_e_ink_breakout_with_eyespi_current/README.md) | [B12](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_1_54in_e_ink_breakout_with_eyespi_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_002 | proposed |
-| [Adafruit 2.13in Tri Color e Ink Display · 184dd4](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_2_13in_tri_color_e_ink_display_current/README.md) | [B11](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_2_13in_tri_color_e_ink_display_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_003 | proposed |
-| [Adafruit 2.13in Tri Color e Ink with EYESPI · 6e5095](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_2_13in_tri_color_e_ink_with_eyespi_current/README.md) | [B12](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_2_13in_tri_color_e_ink_with_eyespi_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_003 | proposed |
-| [Adafruit 2.7in Tri Color e Ink Display · 5c5bfd](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_2_7in_tri_color_e_ink_display_current/README.md) | [B11](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_2_7in_tri_color_e_ink_display_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-| [Adafruit 2.7in Tri Color e Ink Display with EYESPI · 2b5c6e](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_2_7in_tri_color_e_ink_display_with_eyespi_current/README.md) | [B12](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_2_7in_tri_color_e_ink_display_with_eyespi_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-| [Adafruit 2.9in e Ink Display · 2cd28a](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_2_9in_e_ink_display_current/README.md) | [B11](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_2_9in_e_ink_display_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-| [Adafruit e Ink Breakout Friend · b95aa8](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_e_ink_breakout_friend_current/README.md) | [B9](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_e_ink_breakout_friend_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_002 | proposed |
-| [Adafruit 2.13in Tri Color e Ink Feather Wing · 322084](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_2_13in_tri_color_e_ink_feather_wing_current/README.md) | [B14](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_2_13in_tri_color_e_ink_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | proposed |
-| [Adafruit 2.9in e Ink Feather Wing · 301115](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_2_9in_e_ink_feather_wing_current/README.md) | [B17](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_2_9in_e_ink_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

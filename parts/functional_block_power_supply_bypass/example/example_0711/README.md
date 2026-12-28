@@ -1,0 +1,36 @@
+<!-- block-examples:start -->
+# Bypass · Example 711
+
+[functional_block_power_supply_bypass](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · adafruit / adaf_cfb632_b19
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [Adafruit Feather 32u4 Bluefruit LE · cfb632](../../../oomp_project_github_adafruit_adafruit_feather_32u4_bluefruit_le_pcb_adafruit_feather_32u4_bluefruit_le_current/README.md#inside-the-board) | [B19](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cfb632&block=B19) | [layout_001](layout_001/README.md) | C2 | proposed |
+| [Adafruit Feather Teensy3 Adapter · 44a005](../../../oomp_project_github_adafruit_adafruit_teensy_3_x_feather_adapter_pcb_adafruit_feather_teensy3_adapter_current/README.md#inside-the-board) | [B11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=44a005&block=B11) | [layout_002](layout_002/README.md) | C7 | proposed |
+| [Adafruit Feather Teensy3 Adapter Original · 5c9f01](../../../oomp_project_github_adafruit_adafruit_teensy_3_x_feather_adapter_pcb_adafruit_feather_teensy3_adapter_original_current/README.md#inside-the-board) | [B11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5c9f01&block=B11) | [layout_002](layout_002/README.md) | C7 | proposed |
+| [Adafruit Feather M4 Express · 82375b](../../../oomp_project_github_adafruit_adafruit_feather_m4_express_pcb_adafruit_feather_m4_express_current/README.md#inside-the-board) | [B30](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=82375b&block=B30) | [layout_003](layout_003/README.md) | C10 | proposed |
+| [Adafruit Feather M4 Express CAN · abf90f](../../../oomp_project_github_adafruit_adafruit_feather_m4_can_pcb_adafruit_feather_m4_express_can_current/README.md#inside-the-board) | [B38](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abf90f&block=B38) | [layout_003](layout_003/README.md) | C10 | proposed |
+| [Adafruit Feather RP2040 Scorpio · 040a10](../../../oomp_project_github_adafruit_adafruit_feather_rp2040_scorpio_pcb_adafruit_feather_rp2040_scorpio_current/README.md#inside-the-board) | [B40](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=040a10&block=B40) | [layout_003](layout_003/README.md) | C17 | proposed |
+| [Adafruit Feather M4 Express · 82375b](../../../oomp_project_github_adafruit_adafruit_feather_m4_express_pcb_adafruit_feather_m4_express_current/README.md#inside-the-board) | [B31](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=82375b&block=B31) | [layout_004](layout_004/README.md) | C11 | proposed |
+| [Adafruit Feather M4 Express · 82375b](../../../oomp_project_github_adafruit_adafruit_feather_m4_express_pcb_adafruit_feather_m4_express_current/README.md#inside-the-board) | [B32](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=82375b&block=B32) | [layout_004](layout_004/README.md) | C7 | proposed |
+| [Adafruit Feather M4 Express CAN · abf90f](../../../oomp_project_github_adafruit_adafruit_feather_m4_can_pcb_adafruit_feather_m4_express_can_current/README.md#inside-the-board) | [B39](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abf90f&block=B39) | [layout_004](layout_004/README.md) | C7 | proposed |
+| [Adafruit Feather STM32 F405 Express · 8c696e](../../../oomp_project_github_adafruit_adafruit_feather_stm32_f405_express_pcb_adafruit_feather_stm32_f405_express_current/README.md#inside-the-board) | [B36](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8c696e&block=B36) | [layout_004](layout_004/README.md) | C10 | proposed |
+| [Adafruit Feather STM32 F405 Express · 8c696e](../../../oomp_project_github_adafruit_adafruit_feather_stm32_f405_express_pcb_adafruit_feather_stm32_f405_express_current/README.md#inside-the-board) | [B41](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8c696e&block=B41) | [layout_004](layout_004/README.md) | C7 | proposed |
+| [Adafruit QT Py RP2040 · 68dfdc](../../../oomp_project_github_adafruit_adafruit_qt_py_rp2040_pcb_adafruit_qt_py_rp2040_current/README.md#inside-the-board) | [B19](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68dfdc&block=B19) | [layout_005](layout_005/README.md) | C2 | proposed |
+| [Adafruit Feather RP2040 Scorpio · 040a10](../../../oomp_project_github_adafruit_adafruit_feather_rp2040_scorpio_pcb_adafruit_feather_rp2040_scorpio_current/README.md#inside-the-board) | [B38](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=040a10&block=B38) | [layout_006](layout_006/README.md) | C10 | proposed |
+| [Adafruit Feather STM32 F405 Express · 8c696e](../../../oomp_project_github_adafruit_adafruit_feather_stm32_f405_express_pcb_adafruit_feather_stm32_f405_express_current/README.md#inside-the-board) | [B38](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8c696e&block=B38) | [layout_006](layout_006/README.md) | C14 | proposed |
+| [Adafruit Feather STM32 F405 Express · 8c696e](../../../oomp_project_github_adafruit_adafruit_feather_stm32_f405_express_pcb_adafruit_feather_stm32_f405_express_current/README.md#inside-the-board) | [B39](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8c696e&block=B39) | [layout_006](layout_006/README.md) | C16 | proposed |
+| [Adafruit Feather STM32 F405 Express · 8c696e](../../../oomp_project_github_adafruit_adafruit_feather_stm32_f405_express_pcb_adafruit_feather_stm32_f405_express_current/README.md#inside-the-board) | [B40](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8c696e&block=B40) | [layout_006](layout_006/README.md) | C4 | proposed |
+| [Adafruit Feather RP2040 Scorpio · 040a10](../../../oomp_project_github_adafruit_adafruit_feather_rp2040_scorpio_pcb_adafruit_feather_rp2040_scorpio_current/README.md#inside-the-board) | [B39](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=040a10&block=B39) | [layout_007](layout_007/README.md) | C15 | proposed |
+| [Adafruit Feather STM32 F405 Express · 8c696e](../../../oomp_project_github_adafruit_adafruit_feather_stm32_f405_express_pcb_adafruit_feather_stm32_f405_express_current/README.md#inside-the-board) | [B37](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8c696e&block=B37) | [layout_007](layout_007/README.md) | C11 | proposed |
+
+## Components
+
+[electronic_capacitor_0603_1_micro_farad](https://oom.lt/electronic_capacitor_0603_1_micro_farad)
+
+First listed board · [cfb632 analysis](../../../../parts/oomp_project_github_adafruit_adafruit_feather_32u4_bluefruit_le_pcb_adafruit_feather_32u4_bluefruit_le_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_power_supply_bypass_adafruit_adaf_cfb632_b19`
+<!-- block-examples:end -->

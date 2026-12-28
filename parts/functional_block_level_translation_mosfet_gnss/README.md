@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Gnss
 
-**1 boards** · 4 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [level_translation](../functional_block_level_translation/README.md) / [mosfet](../functional_block_level_translation_mosfet/README.md) / [gnss](../functional_block_level_translation_mosfet_gnss/README.md)
 
-[functional_block_level_translation_mosfet_gnss](README.md)
+**4 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 55b93e](../oomp_project_github_sparkfun_gps_evaluation_board_gp_2106_spark_fun_gps_evaluation_board_gp_2106_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_gps_evaluation_board_gp_2106_spark_fun_gps_evaluation_board_gp_2106_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/level_translation/mosfet/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun GPS Evaluation Board GP 2106 · B1
+- [example_0002](example/example_0002/README.md) · Spark Fun GPS Evaluation Board GP 2106 · B2
+- [example_0003](example/example_0003/README.md) · Spark Fun GPS Evaluation Board GP 2106 · B3
+- [example_0004](example/example_0004/README.md) · Spark Fun GPS Evaluation Board GP 2106 · B4
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/level_translation/mosfet/gnss/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun GPS Evaluation Board GP 2106 · 55b93e](../oomp_project_github_sparkfun_gps_evaluation_board_gp_2106_spark_fun_gps_evaluation_board_gp_2106_current/README.md) | [B1](../oomp_project_github_sparkfun_gps_evaluation_board_gp_2106_spark_fun_gps_evaluation_board_gp_2106_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->
