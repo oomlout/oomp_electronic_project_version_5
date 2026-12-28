@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Htu31
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [environmental](../functional_block_sensor_environmental/README.md) / [htu31](../functional_block_sensor_environmental_htu31/README.md)
 
-[functional_block_sensor_environmental_htu31](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from f0f01d](../oomp_project_github_adafruit_adafruit_htu31_pcb_adafruit_htu31_d_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_htu31_pcb_adafruit_htu31_d_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/environmental/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit HTU31 D · B3
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/sensor/environmental/htu31/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit HTU31 D · f0f01d](../oomp_project_github_adafruit_adafruit_htu31_pcb_adafruit_htu31_d_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_htu31_pcb_adafruit_htu31_d_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

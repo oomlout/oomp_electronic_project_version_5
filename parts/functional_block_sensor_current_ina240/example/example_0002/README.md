@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# Phase V · Example 2
+
+[functional_block_sensor_current_ina240](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · sparkfun / spar_2ae693_b2
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [ESP32 BLDC Motor Driver · 2ae693](../../../oomp_project_github_sparkfun_spark_fun_io_t_brushless_motor_driver_esp32_bldc_motor_driver_current/README.md#inside-the-board) | [B2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2ae693&block=B2) | layout_001 | U11, R33 | proposed |
+
+## Components
+
+INA240A1, 0.012ohm
+
+First listed board · [2ae693 analysis](../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_brushless_motor_driver_esp32_bldc_motor_driver_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_sensor_current_ina240_sparkfun_spar_2ae693_b2`
+<!-- block-examples:end -->

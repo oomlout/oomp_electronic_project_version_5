@@ -1,12 +1,5 @@
-<!-- functional-block:start -->
-# Sensor environmental bmp384
+<!-- block-examples:start -->
+# functional_block_sensor_environmental_bmp384
 
-`functional_block_sensor_environmental_bmp384`
-
-[Library record](../../functional_block_parts/functional_block_sensor_environmental_bmp384/working.yaml) · [Guide](../../boards/functional_blocks/AGENTS.md)
-
-Generated from the local functional block library. Edit the membership packet and rerun `python -m boards.functional_blocks.working`. Component groupings are inferred. Inspect assigned units and terminal membership in the source analysis before reusing them.
-
-- [0c4fe4 B2](../oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current/oomp_normalized/analysis/functional_blocks.yaml) · sensor/environmental/bmp384
-- [fc6419 B2](../oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_qwiic_micro_bmp384_breakout_current/oomp_normalized/analysis/functional_blocks.yaml) · sensor/environmental/bmp384
-<!-- functional-block:end -->
+Read [working.yaml](working.yaml) for child functions. Example numbers are local to their parent and permanent. Each example record lists its source identity, layout signatures, board IDs, block references and analysis paths. Count a board once per query. A reviewed circuit does not imply tested hardware.
+<!-- block-examples:end -->

@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# TPS62065 buck · Example 3
+
+[functional_block_power_supply_switching_converter_buck_tps62065](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · sparkfun / spar_754d32
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [UART Block · 754d32](../../../oomp_project_github_sparkfun_edison_uart_block_uart_block_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=754d32&block=B1) | layout_001 | U4, L1, R13, R14, C9, C8, C10 | proposed |
+
+## Components
+
+TPS62065, INDUCTOR, [electronic_resistor_0603_680000_ohm](https://oom.lt/electronic_resistor_0603_680000_ohm), [electronic_resistor_0603_120000_ohm](https://oom.lt/electronic_resistor_0603_120000_ohm), [electronic_capacitor_0603_47_pico_farad](https://oom.lt/electronic_capacitor_0603_47_pico_farad), [electronic_capacitor_1206_10_micro_farad](https://oom.lt/electronic_capacitor_1206_10_micro_farad), [electronic_capacitor_0603_4_7_micro_farad](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad)
+
+First listed board · [754d32 analysis](../../../../parts/oomp_project_github_sparkfun_edison_uart_block_uart_block_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_power_supply_switching_converter_buck_tps62065_sparkfun_spar_754d32`
+<!-- block-examples:end -->

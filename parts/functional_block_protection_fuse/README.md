@@ -1,46 +1,23 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Fuse
 
-**22 boards** · 25 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [protection](../functional_block_protection/README.md) / [fuse](../functional_block_protection_fuse/README.md)
 
-[functional_block_protection_fuse](README.md)
+**19 designs** · 21 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 41e253](../oomp_project_github_sparkfun_spark_fun_fuse_breakout_board_spark_fun_fuse_breakout_board_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_fuse_breakout_board_spark_fun_fuse_breakout_board_current/oomp_normalized/presentation/functional_blocks.png)
+## More specific functions
 
-[Parent category](../../navigation/functional_block/protection/README.md)
+- [Output](../functional_block_protection_fuse_output/README.md)
 
-### Subcategories
+## Examples
 
-- [adafruit](../../navigation/functional_block/protection/fuse/adafruit/README.md)
-- [output](../../navigation/functional_block/protection/fuse/output/README.md)
-- [sparkfun](../../navigation/functional_block/protection/fuse/sparkfun/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Metro RP2350 · B79
+- [example_0002](example/example_0002/README.md) · Adafruit Fruit Jam · B119
+- [example_0003](example/example_0003/README.md) · Metro THM+LDO CP2104 · B49
+- [example_0004](example/example_0004/README.md) · Adafruit Py Portal Titano · B71
+- [example_0005](example/example_0005/README.md) · Adafruit Neo Trellis M4 · B115
 
-### Compare boards
+[All 19 examples](example/README.md)
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Fuse Breakout Board · 41e253](../oomp_project_github_sparkfun_spark_fun_fuse_breakout_board_spark_fun_fuse_breakout_board_current/README.md) | [B4](../oomp_project_github_sparkfun_spark_fun_fuse_breakout_board_spark_fun_fuse_breakout_board_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Adafruit CH334 F Mini 2 Port USB Hub Breakout · 7b2916](../oomp_project_github_adafruit_adafruit_ch334_f_breakout_pcb_adafruit_ch334_f_mini_2_port_usb_hub_breakout_current/README.md) | [B16](../oomp_project_github_adafruit_adafruit_ch334_f_breakout_pcb_adafruit_ch334_f_mini_2_port_usb_hub_breakout_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | proposed |
-| [Adafruit CH334 F Mini 4 Port USB Hub Breakout · 635d73](../oomp_project_github_adafruit_adafruit_ch334_f_breakout_pcb_adafruit_ch334_f_mini_4_port_usb_hub_breakout_current/README.md) | [B20](../oomp_project_github_adafruit_adafruit_ch334_f_breakout_pcb_adafruit_ch334_f_mini_4_port_usb_hub_breakout_current/oomp_normalized/presentation/functional_blocks.html#B20) | layout_001 | proposed |
-| [Adafruit USB Host BFF · bb6eef](../oomp_project_github_adafruit_adafruit_usb_host_bff_pcb_adafruit_usb_host_bff_current/README.md) | [B22](../oomp_project_github_adafruit_adafruit_usb_host_bff_pcb_adafruit_usb_host_bff_current/oomp_normalized/presentation/functional_blocks.html#B22) | layout_001 | proposed |
-| [Benchtop Power Supply · 8a645f](../oomp_project_github_sparkfun_benchtop_power_board_kit_benchtop_power_supply_current/README.md) | [B1](../oomp_project_github_sparkfun_benchtop_power_board_kit_benchtop_power_supply_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Breadboard Power Supply 5 3.3 V · 2c11ac](../oomp_project_github_sparkfun_breadboard_power_supply_5_v_3_3_v_spark_fun_breadboard_power_supply_5_3_3_v_current/README.md) | [B11](../oomp_project_github_sparkfun_breadboard_power_supply_5_v_3_3_v_spark_fun_breadboard_power_supply_5_3_3_v_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-| [Adafruit USB Serial Char LCD · ae0438](../oomp_project_github_adafruit_adafruit_usb_serial_rgb_character_backpack_pcb_adafruit_usb_serial_char_lcd_current/README.md) | [B13](../oomp_project_github_adafruit_adafruit_usb_serial_rgb_character_backpack_pcb_adafruit_usb_serial_char_lcd_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | partial |
-| [Adafruit Sparkle Motion WLED Friend · a893dc](../oomp_project_github_adafruit_adafruit_sparkle_motion_pcb_adafruit_sparkle_motion_wled_friend_current/README.md) | [B47](../oomp_project_github_adafruit_adafruit_sparkle_motion_pcb_adafruit_sparkle_motion_wled_friend_current/oomp_normalized/presentation/functional_blocks.html#B47) | layout_001 | partial |
-| [Adafruit Circuit Playground Express · c074e0](../oomp_project_github_adafruit_adafruit_circuit_playground_express_pcb_adafruit_circuit_playground_express_current/README.md) | [B46](../oomp_project_github_adafruit_adafruit_circuit_playground_express_pcb_adafruit_circuit_playground_express_current/oomp_normalized/presentation/functional_blocks.html#B46) | layout_001 | proposed |
-| [Adafruit Metro ESP32 S2 · aa550e](../oomp_project_github_adafruit_adafruit_metro_esp32_s2_pcb_adafruit_metro_esp32_s2_current/README.md) | [B49](../oomp_project_github_adafruit_adafruit_metro_esp32_s2_pcb_adafruit_metro_esp32_s2_current/oomp_normalized/presentation/functional_blocks.html#B49) | layout_001 | proposed |
-| [Adafruit Metro ESP32 S3 · cd4e92](../oomp_project_github_adafruit_adafruit_metro_esp32_s3_pcb_adafruit_metro_esp32_s3_current/README.md) | [B51](../oomp_project_github_adafruit_adafruit_metro_esp32_s3_pcb_adafruit_metro_esp32_s3_current/oomp_normalized/presentation/functional_blocks.html#B51) | layout_001 | proposed |
-| [Adafruit Metro RP2350 · 001761](../oomp_project_github_adafruit_adafruit_metro_rp2350_pcb_adafruit_metro_rp2350_current/README.md) | [B79](../oomp_project_github_adafruit_adafruit_metro_rp2350_pcb_adafruit_metro_rp2350_current/oomp_normalized/presentation/functional_blocks.html#B79) | layout_001 | proposed |
-| [Ice Tube Clock · c3db2e](../oomp_project_github_adafruit_ice_tube_clock_ice_tube_clock_current/README.md) | [B35](../oomp_project_github_adafruit_ice_tube_clock_ice_tube_clock_current/oomp_normalized/presentation/functional_blocks.html#B35) | layout_001 | partial |
-| [Metro THM+LDO CP2104 · 472399](../oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_thm_ldo_cp2104_current/README.md) | [B49](../oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_thm_ldo_cp2104_current/oomp_normalized/presentation/functional_blocks.html#B49) | layout_001 | proposed |
-| [Adafruit Neo Trellis M4 · 726526](../oomp_project_github_adafruit_adafruit_neo_trellis_m4_pcb_and_enclosure_adafruit_neo_trellis_m4_current/README.md) | [B115](../oomp_project_github_adafruit_adafruit_neo_trellis_m4_pcb_and_enclosure_adafruit_neo_trellis_m4_current/oomp_normalized/presentation/functional_blocks.html#B115) | layout_001 | partial |
-| [Adafruit Fruit Jam · 1eab69](../oomp_project_github_adafruit_adafruit_fruit_jam_pcb_adafruit_fruit_jam_current/README.md) | [B119](../oomp_project_github_adafruit_adafruit_fruit_jam_pcb_adafruit_fruit_jam_current/oomp_normalized/presentation/functional_blocks.html#B119) | layout_001 | partial |
-| [Adafruit Circuit Playground Bluefruit · 8d11ce](../oomp_project_github_adafruit_adafruit_circuit_playground_bluefruit_pcb_adafruit_circuit_playground_bluefruit_current/README.md) | [B61](../oomp_project_github_adafruit_adafruit_circuit_playground_bluefruit_pcb_adafruit_circuit_playground_bluefruit_current/oomp_normalized/presentation/functional_blocks.html#B61) | layout_001 | proposed |
-| [Adafruit Py Portal · b20408](../oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_current/README.md) | [B66](../oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_current/oomp_normalized/presentation/functional_blocks.html#B66) | layout_001 | partial |
-| [Adafruit Py Portal Pynt · 9c8c5a](../oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_pynt_current/README.md) | [B57](../oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_pynt_current/oomp_normalized/presentation/functional_blocks.html#B57) | layout_001 | partial |
-| [Adafruit Py Portal Titano · 48d350](../oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_titano_current/README.md) | [B71](../oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_titano_current/oomp_normalized/presentation/functional_blocks.html#B71) | layout_001 | partial |
-| [SparkFun IoT RedBoard - RP2350 · 933e6f](../oomp_project_github_sparkfun_spark_fun_io_t_red_board_rp2350_spark_fun_io_t_red_board_rp2350_current/README.md) | [B94](../oomp_project_github_sparkfun_spark_fun_io_t_red_board_rp2350_spark_fun_io_t_red_board_rp2350_current/oomp_normalized/presentation/functional_blocks.html#B94) | layout_001 | proposed |
-| [Spark Fun XRP Controller · f97338](../oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/README.md) | [B127](../oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/oomp_normalized/presentation/functional_blocks.html#B127) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Lps28
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [environmental](../functional_block_sensor_environmental/README.md) / [lps28](../functional_block_sensor_environmental_lps28/README.md)
 
-[functional_block_sensor_environmental_lps28](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from fe1d7b](../oomp_project_github_adafruit_adafruit_lps28_pressure_sensor_pcb_adafruit_lps28_pressure_sensor_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_lps28_pressure_sensor_pcb_adafruit_lps28_pressure_sensor_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/environmental/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit LPS28 Pressure Sensor · B6
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/sensor/environmental/lps28/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit LPS28 Pressure Sensor · fe1d7b](../oomp_project_github_adafruit_adafruit_lps28_pressure_sensor_pcb_adafruit_lps28_pressure_sensor_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_lps28_pressure_sensor_pcb_adafruit_lps28_pressure_sensor_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

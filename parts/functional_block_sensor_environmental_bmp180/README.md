@@ -1,26 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Bmp180
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [environmental](../functional_block_sensor_environmental/README.md) / [bmp180](../functional_block_sensor_environmental_bmp180/README.md)
 
-[functional_block_sensor_environmental_bmp180](README.md)
+**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from c88f3e](../oomp_project_github_adafruit_adafruit_bmp180_pcb_adafruit_bmp180_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_bmp180_pcb_adafruit_bmp180_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/environmental/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit BMP180 · B4
+- [example_0002](example/example_0002/README.md) · Adafuit 10 DOF · B4
+- [example_0003](example/example_0003/README.md) · Spark Fun BMP180 Breakout · B1
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/sensor/environmental/bmp180/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/sensor/environmental/bmp180/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit BMP180 · c88f3e](../oomp_project_github_adafruit_adafruit_bmp180_pcb_adafruit_bmp180_current/README.md) | [B4](../oomp_project_github_adafruit_adafruit_bmp180_pcb_adafruit_bmp180_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Spark Fun BMP180 Breakout · 522cc1](../oomp_project_github_sparkfun_bmp180_breakout_spark_fun_bmp180_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_bmp180_breakout_spark_fun_bmp180_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafuit 10 DOF · cc8a6e](../oomp_project_github_adafruit_adafruit_9_dof_and_10_dof_pcbs_adafuit_10_dof_current/README.md) | [B4](../oomp_project_github_adafruit_adafruit_9_dof_and_10_dof_pcbs_adafuit_10_dof_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

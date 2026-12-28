@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Supervisor
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [programming](../functional_block_programming/README.md) / [reset](../functional_block_programming_reset/README.md) / [supervisor](../functional_block_programming_reset_supervisor/README.md)
 
-[functional_block_programming_reset_supervisor](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 4cad27](../oomp_project_github_adafruit_adafruit_0_96_160x80_tft_display_breakout_pcb_adafruit_0_96in_160x80_tft_display_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_0_96_160x80_tft_display_breakout_pcb_adafruit_0_96in_160x80_tft_display_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/programming/reset/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit 160x80 TFT · B5
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/programming/reset/supervisor/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit 160x80 TFT · 4cad27](../oomp_project_github_adafruit_adafruit_0_96_160x80_tft_display_breakout_pcb_adafruit_0_96in_160x80_tft_display_current/README.md) | [B5](../oomp_project_github_adafruit_adafruit_0_96_160x80_tft_display_breakout_pcb_adafruit_0_96in_160x80_tft_display_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

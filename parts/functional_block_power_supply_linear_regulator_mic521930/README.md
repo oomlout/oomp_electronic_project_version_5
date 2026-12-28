@@ -1,23 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Mic521930
 
-**1 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [linear_regulator](../functional_block_power_supply_linear_regulator/README.md) / [mic521930](../functional_block_power_supply_linear_regulator_mic521930/README.md)
 
-[functional_block_power_supply_linear_regulator_mic521930](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 501c71](../oomp_project_github_sparkfun_run_spot_run_sat_uplink_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_run_spot_run_sat_uplink_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/power_supply/linear_regulator/README.md)
+- [example_0001](example/example_0001/README.md) · Sat Uplink · B1
+- [example_0002](example/example_0002/README.md) · Sat Uplink · B2
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/power_supply/linear_regulator/mic521930/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Sat Uplink · 501c71](../oomp_project_github_sparkfun_run_spot_run_sat_uplink_current/README.md) | [B1](../oomp_project_github_sparkfun_run_spot_run_sat_uplink_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

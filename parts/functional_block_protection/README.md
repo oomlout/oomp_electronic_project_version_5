@@ -1,28 +1,27 @@
-<!-- functional-block:start -->
+<!-- block-examples:start -->
 # Protection
 
-<!-- square:start -->
-[Browse by function](../../docs/functional_blocks/protection/README.md) · [functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md)
+[functional_block](../functional_block/README.md) / [protection](../functional_block_protection/README.md)
 
-[<img width="360" src="../oomp_project_github_sparkfun_spectacle_accelerometer_input_board_spectacle_accelerometer_input_board_current/oomp_normalized/presentation/module_square.svg" alt="65bfe5 modules">](../oomp_project_github_sparkfun_spectacle_accelerometer_input_board_spectacle_accelerometer_input_board_current/README.md#inside-the-board)
+## More specific functions
 
-[Spectacle Accelerometer Input Board · 65bfe5](../oomp_project_github_sparkfun_spectacle_accelerometer_input_board_spectacle_accelerometer_input_board_current/README.md#inside-the-board) · [Open B24 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65bfe5&block=B24)
-<!-- square:end -->
+- [Can](../functional_block_protection_can/README.md)
+- [Clamp](../functional_block_protection_clamp/README.md)
+- [Diode](../functional_block_protection_diode/README.md)
+- [Efuse](../functional_block_protection_efuse/README.md)
+- [Esd](../functional_block_protection_esd/README.md)
+- [Flyback](../functional_block_protection_flyback/README.md)
+- [Flyback diode](../functional_block_protection_flyback_diode/README.md)
+- [Fuse](../functional_block_protection_fuse/README.md)
+- [Input](../functional_block_protection_input/README.md)
+- [Overcurrent](../functional_block_protection_overcurrent/README.md)
+- [Polarity](../functional_block_protection_polarity/README.md)
+- [Power input](../functional_block_protection_power_input/README.md)
+- [Series diode](../functional_block_protection_series_diode/README.md)
+- [Shunt diode](../functional_block_protection_shunt_diode/README.md)
+- [Transient suppression](../functional_block_protection_transient_suppression/README.md)
+- [USB](../functional_block_protection_usb/README.md)
+- [Zener](../functional_block_protection_zener/README.md)
 
-
-
-Function · 0 boards · 0 occurrences
-
-**Power** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[protection](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/protection)
-
-[Parent module](../functional_block/README.md) · [All functional blocks](../functional_block/README.md)
-
-### Awaiting examples
-
-[Overcurrent](../functional_block_protection_overcurrent/README.md) · [Polarity](../functional_block_protection_polarity/README.md) · [Transient suppression](../functional_block_protection_transient_suppression/README.md)
-
-No examples assigned yet.
-
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

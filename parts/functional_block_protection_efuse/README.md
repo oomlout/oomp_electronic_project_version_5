@@ -1,26 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Efuse
 
-**4 boards** · 4 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [protection](../functional_block_protection/README.md) / [efuse](../functional_block_protection_efuse/README.md)
 
-[functional_block_protection_efuse](README.md)
+**2 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from af2ccb](../oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_for_circuit_playground_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_for_circuit_playground_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/protection/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Crickit Feather Wing · B67
+- [example_0002](example/example_0002/README.md) · Adafruit Crickit for Circuit Playground · B65
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/protection/efuse/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Crickit for Circuit Playground · af2ccb](../oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_for_circuit_playground_current/README.md) | [B65](../oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_for_circuit_playground_current/oomp_normalized/presentation/functional_blocks.html#B65) | layout_001 | proposed |
-| [Adafruit Crickit Feather Wing · 398290](../oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_feather_wing_current/README.md) | [B67](../oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B67) | layout_001 | proposed |
-| [Adafruit Crickit HAT · 5fda2a](../oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_hat_current/README.md) | [B63](../oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_hat_current/oomp_normalized/presentation/functional_blocks.html#B63) | layout_002 | proposed |
-| [Adafruit Crickit for microbit · c74f2b](../oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_for_microbit_current/README.md) | [B68](../oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_for_microbit_current/oomp_normalized/presentation/functional_blocks.html#B68) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

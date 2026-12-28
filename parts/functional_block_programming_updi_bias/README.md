@@ -1,29 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Updi bias
 
-**7 boards** · 7 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [programming](../functional_block_programming/README.md) / [updi_bias](../functional_block_programming_updi_bias/README.md)
 
-[functional_block_programming_updi_bias](README.md)
+**2 designs** · 7 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from b4b4d2](../oomp_project_github_adafruit_adafruit_ano_rotary_navigation_encoder_to_i2_c_adafruit_ano_rotary_encoder_to_i2_c_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_ano_rotary_navigation_encoder_to_i2_c_adafruit_ano_rotary_encoder_to_i2_c_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/programming/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit ANO Rotary Encoder to I2 C · B10
+- [example_0002](example/example_0002/README.md) · Adafruit ATtiny8x7 Breakout · B9
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/programming/updi_bias/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit ANO Rotary Encoder to I2 C · b4b4d2](../oomp_project_github_adafruit_adafruit_ano_rotary_navigation_encoder_to_i2_c_adafruit_ano_rotary_encoder_to_i2_c_current/README.md) | [B10](../oomp_project_github_adafruit_adafruit_ano_rotary_navigation_encoder_to_i2_c_adafruit_ano_rotary_encoder_to_i2_c_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [Adafruit I2 C Quad Rotary Encoder Breakout · 209126](../oomp_project_github_adafruit_adafruit_i2_c_quad_rotary_encoder_breakout_pcb_adafruit_i2_c_quad_rotary_encoder_breakout_current/README.md) | [B22](../oomp_project_github_adafruit_adafruit_i2_c_quad_rotary_encoder_breakout_pcb_adafruit_i2_c_quad_rotary_encoder_breakout_current/oomp_normalized/presentation/functional_blocks.html#B22) | layout_002 | proposed |
-| [Adafruit LED Arcade Button 1x4 · 0f0c32](../oomp_project_github_adafruit_adafruit_led_arcade_button_1x4_pcb_adafruit_led_arcade_button_1x4_current/README.md) | [B14](../oomp_project_github_adafruit_adafruit_led_arcade_button_1x4_pcb_adafruit_led_arcade_button_1x4_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | proposed |
-| [Adafruit ATtiny1616 Breakout · f98347](../oomp_project_github_adafruit_adafruit_attinyx16_breakouts_pcb_adafruit_attiny1616_breakout_current/README.md) | [B9](../oomp_project_github_adafruit_adafruit_attinyx16_breakouts_pcb_adafruit_attiny1616_breakout_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-| [Adafruit ATtiny816 Breakout · 0d9e63](../oomp_project_github_adafruit_adafruit_attinyx16_breakouts_pcb_adafruit_attiny816_breakout_current/README.md) | [B9](../oomp_project_github_adafruit_adafruit_attinyx16_breakouts_pcb_adafruit_attiny816_breakout_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-| [Adafruit ATtiny8x7 Breakout · ee2afd](../oomp_project_github_adafruit_adafruit_attiny8x7_breakout_pcb_adafruit_attiny8x7_breakout_current/README.md) | [B9](../oomp_project_github_adafruit_adafruit_attiny8x7_breakout_pcb_adafruit_attiny8x7_breakout_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-| [Adafruit Neo Slider · c12373](../oomp_project_github_adafruit_adafruit_neo_slider_pcb_adafruit_neo_slider_current/README.md) | [B16](../oomp_project_github_adafruit_adafruit_neo_slider_pcb_adafruit_neo_slider_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_003 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

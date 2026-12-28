@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Antenna bias
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [rf](../functional_block_rf/README.md) / [antenna_bias](../functional_block_rf_antenna_bias/README.md)
 
-[functional_block_rf_antenna_bias](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 3053ef](../oomp_project_github_sparkfun_spark_fun_u_blox_neo_f10_n_ublox_neo_f10n_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_u_blox_neo_f10_n_ublox_neo_f10n_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/rf/README.md)
+- [example_0001](example/example_0001/README.md) · u-blox NEO-F10N · B1
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/rf/antenna_bias/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [u-blox NEO-F10N · 3053ef](../oomp_project_github_sparkfun_spark_fun_u_blox_neo_f10_n_ublox_neo_f10n_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_u_blox_neo_f10_n_ublox_neo_f10n_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

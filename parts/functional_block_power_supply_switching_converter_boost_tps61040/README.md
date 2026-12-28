@@ -1,24 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tps61040
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [switching_converter](../functional_block_power_supply_switching_converter/README.md) / [boost](../functional_block_power_supply_switching_converter_boost/README.md) / [tps61040](../functional_block_power_supply_switching_converter_boost_tps61040/README.md)
 
-[functional_block_power_supply_switching_converter_boost_tps61040](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from d053c9](../oomp_project_github_adafruit_adafruit_tps61040_pcb_adafruit_tps61040_boost_converter_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_tps61040_pcb_adafruit_tps61040_boost_converter_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/power_supply/switching_converter/boost/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit GP8403 Breakout Board · B2
+- [example_0002](example/example_0002/README.md) · Adafruit TPS61040 Boost Converter · B1
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/power_supply/switching_converter/boost/tps61040/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TPS61040 Boost Converter · d053c9](../oomp_project_github_adafruit_adafruit_tps61040_pcb_adafruit_tps61040_boost_converter_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_tps61040_pcb_adafruit_tps61040_boost_converter_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit GP8403 Breakout Board · 7f8f78](../oomp_project_github_adafruit_adafruit_gp8403_breakout_board_pcb_adafruit_gp8403_breakout_board_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_gp8403_breakout_board_pcb_adafruit_gp8403_breakout_board_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

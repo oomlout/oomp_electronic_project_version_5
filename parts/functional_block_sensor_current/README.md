@@ -1,14 +1,22 @@
-<!-- functional-block:start -->
-# Sensor current
+<!-- block-examples:start -->
+# Current
 
-Topology · 0 boards · 0 occurrences
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [current](../functional_block_sensor_current/README.md)
 
-**Analog** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[sensor](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/sensor)\_[current](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/sensor/current)
+## More specific functions
 
-[Parent module](../functional_block_sensor/README.md) · [All functional blocks](../functional_block/README.md)
+- [Acs37800](../functional_block_sensor_current_acs37800/README.md)
+- [Acs712](../functional_block_sensor_current_acs712/README.md)
+- [Acs723](../functional_block_sensor_current_acs723/README.md)
+- [Ade7953](../functional_block_sensor_current_ade7953/README.md)
+- [Ina169](../functional_block_sensor_current_ina169/README.md)
+- [Ina219](../functional_block_sensor_current_ina219/README.md)
+- [Ina228](../functional_block_sensor_current_ina228/README.md)
+- [Ina237](../functional_block_sensor_current_ina237/README.md)
+- [Ina240](../functional_block_sensor_current_ina240/README.md)
+- [Ina260](../functional_block_sensor_current_ina260/README.md)
+- [Ina3221](../functional_block_sensor_current_ina3221/README.md)
+- [Shunt](../functional_block_sensor_current_shunt/README.md)
 
-No examples assigned yet.
-
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

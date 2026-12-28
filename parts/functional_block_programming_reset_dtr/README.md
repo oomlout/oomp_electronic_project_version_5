@@ -1,26 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Dtr
 
-**4 boards** · 4 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [programming](../functional_block_programming/README.md) / [reset](../functional_block_programming_reset/README.md) / [dtr](../functional_block_programming_reset_dtr/README.md)
 
-[functional_block_programming_reset_dtr](README.md)
+**4 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 59779d](../oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/programming/reset/README.md)
+- [example_0001](example/example_0001/README.md) · Lily Pad Simblee · B4
+- [example_0002](example/example_0002/README.md) · Spark Fun Simblee Breakout · B2
+- [example_0003](example/example_0003/README.md) · SparkFun Arduino Pro Mini 328 · B4
+- [example_0004](example/example_0004/README.md) · Simon Says PTH · B3
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/programming/reset/dtr/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Arduino Pro Mini 328 · 59779d](../oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/README.md) | [B4](../oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Lily Pad Simblee · 00c071](../oomp_project_github_sparkfun_spark_fun_lily_pad_simblee_lily_pad_simblee_current/README.md) | [B4](../oomp_project_github_sparkfun_spark_fun_lily_pad_simblee_lily_pad_simblee_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Simon Says PTH · 7658cb](../oomp_project_github_sparkfun_simon_says_simon_says_pth_current/README.md) | [B3](../oomp_project_github_sparkfun_simon_says_simon_says_pth_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | partial |
-| [Spark Fun Simblee Breakout · 261146](../oomp_project_github_sparkfun_spark_fun_simblee_breakout_board_spark_fun_simblee_breakout_current/README.md) | [B2](../oomp_project_github_sparkfun_spark_fun_simblee_breakout_board_spark_fun_simblee_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

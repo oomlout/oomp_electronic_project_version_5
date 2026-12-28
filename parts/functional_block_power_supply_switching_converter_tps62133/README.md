@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tps62133
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [switching_converter](../functional_block_power_supply_switching_converter/README.md) / [tps62133](../functional_block_power_supply_switching_converter_tps62133/README.md)
 
-[functional_block_power_supply_switching_converter_tps62133](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 149812](../oomp_project_github_sparkfun_ioio_otg_ioio_otg_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_ioio_otg_ioio_otg_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/power_supply/switching_converter/README.md)
+- [example_0001](example/example_0001/README.md) · IOIO OTG · B42
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/power_supply/switching_converter/tps62133/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [IOIO OTG · 149812](../oomp_project_github_sparkfun_ioio_otg_ioio_otg_current/README.md) | [B42](../oomp_project_github_sparkfun_ioio_otg_ioio_otg_current/oomp_normalized/presentation/functional_blocks.html#B42) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

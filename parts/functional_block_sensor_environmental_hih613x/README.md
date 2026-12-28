@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Hih613x
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [environmental](../functional_block_sensor_environmental/README.md) / [hih613x](../functional_block_sensor_environmental_hih613x/README.md)
 
-[functional_block_sensor_environmental_hih613x](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 2db3b8](../oomp_project_github_sparkfun_hih6130_breakout_hih6130_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_hih6130_breakout_hih6130_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/environmental/README.md)
+- [example_0001](example/example_0001/README.md) · HIH6130 Breakout · B2
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/sensor/environmental/hih613x/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [HIH6130 Breakout · 2db3b8](../oomp_project_github_sparkfun_hih6130_breakout_hih6130_breakout_current/README.md) | [B2](../oomp_project_github_sparkfun_hih6130_breakout_hih6130_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,22 +1,14 @@
-<!-- functional-block:start -->
-# Sensor environmental bmp384
+<!-- block-examples:start -->
+# Bmp384
 
-Specification · 2 boards · 2 occurrences
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [environmental](../functional_block_sensor_environmental/README.md) / [bmp384](../functional_block_sensor_environmental_bmp384/README.md)
 
-**Analog** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[sensor](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/sensor)\_[environmental](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/sensor/environmental)\_[bmp384](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/sensor/environmental/bmp384)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[Parent module](../functional_block_sensor_environmental/README.md) · [All functional blocks](../functional_block/README.md)
+## Examples
 
-**Example** · [SparkFun BMP384 · BMP384 · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_sensor_environmental_bmp384_sparkfun_qwiic_spar_19662/index.html#0c4fe4/B2)
+- [example_0001](example/example_0001/README.md) · SparkFun BMP384 · B2
+- [example_0002](example/example_0002/README.md) · SparkFun Micro BMP384 · B2
 
-[<img src="../functional_block_sensor_environmental_bmp384_sparkfun_qwiic_spar_19662/oomp_normalized/presentation/layout_001_0c4fe4.webp" width="520" alt="SparkFun BMP384 · BMP384 · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_sensor_environmental_bmp384_sparkfun_qwiic_spar_19662/index.html#0c4fe4/B2)
-
-## Explore
-
-| [Sparkfun](../functional_block_sensor_environmental_bmp384_sparkfun/README.md) · Analog · 2 |
-| :---: |
-| [<img width="245" src="../functional_block_sensor_environmental_bmp384_sparkfun_qwiic_spar_19662/oomp_normalized/presentation/layout_001_0c4fe4.webp" alt="SparkFun BMP384">](../functional_block_sensor_environmental_bmp384_sparkfun/README.md) |
-
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

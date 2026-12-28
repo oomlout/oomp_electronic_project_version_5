@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tps63031
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [switching_converter](../functional_block_power_supply_switching_converter/README.md) / [tps63031](../functional_block_power_supply_switching_converter_tps63031/README.md)
 
-[functional_block_power_supply_switching_converter_tps63031](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from c3fda1](../oomp_project_github_sparkfun_n_rf9160_thing_plus_n_rf9160_thing_plus_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_n_rf9160_thing_plus_n_rf9160_thing_plus_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/power_supply/switching_converter/README.md)
+- [example_0001](example/example_0001/README.md) · n RF9160 Thing Plus · B64
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/power_supply/switching_converter/tps63031/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [n RF9160 Thing Plus · c3fda1](../oomp_project_github_sparkfun_n_rf9160_thing_plus_n_rf9160_thing_plus_current/README.md) | [B64](../oomp_project_github_sparkfun_n_rf9160_thing_plus_n_rf9160_thing_plus_current/oomp_normalized/presentation/functional_blocks.html#B64) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

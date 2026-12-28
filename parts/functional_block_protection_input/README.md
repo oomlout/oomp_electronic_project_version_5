@@ -1,23 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Input
 
-**1 boards** · 7 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [protection](../functional_block_protection/README.md) / [input](../functional_block_protection_input/README.md)
 
-[functional_block_protection_input](README.md)
+**7 designs** · 7 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 5d778d](../oomp_project_github_sparkfun_gator_bit_gator_bit_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_gator_bit_gator_bit_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/protection/README.md)
+- [example_0001](example/example_0001/README.md) · gator bit · B5
+- [example_0002](example/example_0002/README.md) · gator bit · B10
+- [example_0003](example/example_0003/README.md) · gator bit · B11
+- [example_0004](example/example_0004/README.md) · gator bit · B6
+- [example_0005](example/example_0005/README.md) · gator bit · B7
 
-### Subcategories
+[All 7 examples](example/README.md)
 
-- [sparkfun](../../navigation/functional_block/protection/input/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [gator bit · 5d778d](../oomp_project_github_sparkfun_gator_bit_gator_bit_current/README.md) | [B5](../oomp_project_github_sparkfun_gator_bit_gator_bit_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Balun
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [rf](../functional_block_rf/README.md) / [balun](../functional_block_rf_balun/README.md)
 
-[functional_block_rf_balun](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 1832cb](../oomp_project_github_sparkfun_atmega128_rfa1_dev_atmega128_rfa1_dev_board_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_atmega128_rfa1_dev_atmega128_rfa1_dev_board_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/rf/README.md)
+- [example_0001](example/example_0001/README.md) · ATmega128 RFA1 Dev Board · B42
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/rf/balun/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ATmega128 RFA1 Dev Board · 1832cb](../oomp_project_github_sparkfun_atmega128_rfa1_dev_atmega128_rfa1_dev_board_current/README.md) | [B42](../oomp_project_github_sparkfun_atmega128_rfa1_dev_atmega128_rfa1_dev_board_current/oomp_normalized/presentation/functional_blocks.html#B42) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

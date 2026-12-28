@@ -1,27 +1,17 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tps61023
 
-**5 boards** · 5 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [switching_converter](../functional_block_power_supply_switching_converter/README.md) / [boost](../functional_block_power_supply_switching_converter_boost/README.md) / [tps61023](../functional_block_power_supply_switching_converter_boost_tps61023/README.md)
 
-[functional_block_power_supply_switching_converter_boost_tps61023](README.md)
+**5 designs** · 5 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from ce0a69](../oomp_project_github_adafruit_adafruit_tps61023_pcb_adafruit_tps61023_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_tps61023_pcb_adafruit_tps61023_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/power_supply/switching_converter/boost/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Feather RP2040 USB Host · B6
+- [example_0002](example/example_0002/README.md) · Adafruit bq25185 with 5 V Boost Breakout · B2
+- [example_0003](example/example_0003/README.md) · Adafruit TPS61023 · B1
+- [example_0004](example/example_0004/README.md) · BLM Badge · B2
+- [example_0005](example/example_0005/README.md) · Adafruit USB Host Feather Wing · B3
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/power_supply/switching_converter/boost/tps61023/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TPS61023 · ce0a69](../oomp_project_github_adafruit_adafruit_tps61023_pcb_adafruit_tps61023_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_tps61023_pcb_adafruit_tps61023_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [BLM Badge · e2dc2f](../oomp_project_github_adafruit_blm_badge_pcb_blm_badge_current/README.md) | [B2](../oomp_project_github_adafruit_blm_badge_pcb_blm_badge_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Adafruit bq25185 with 5 V Boost Breakout · 6839c7](../oomp_project_github_adafruit_adafruit_bq25185_with_5_v_boost_pcb_adafruit_bq25185_with_5_v_boost_breakout_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_bq25185_with_5_v_boost_pcb_adafruit_bq25185_with_5_v_boost_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Adafruit USB Host Feather Wing · fa5936](../oomp_project_github_adafruit_adafruit_usb_host_feather_wing_pcb_adafruit_usb_host_feather_wing_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_usb_host_feather_wing_pcb_adafruit_usb_host_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit Feather RP2040 USB Host · 358d68](../oomp_project_github_adafruit_adafruit_feather_rp2040_usb_host_pcb_adafruit_feather_rp2040_usb_host_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_feather_rp2040_usb_host_pcb_adafruit_feather_rp2040_usb_host_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

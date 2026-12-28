@@ -1,28 +1,23 @@
-<!-- functional-block:start -->
+<!-- block-examples:start -->
 # Programming
 
-<!-- square:start -->
-[Browse by function](../../docs/functional_blocks/programming/README.md) · [functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md)
+[functional_block](../functional_block/README.md) / [programming](../functional_block_programming/README.md)
 
-[<img width="360" src="../oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/oomp_normalized/presentation/module_square.svg" alt="5fe10d modules">](../oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board)
+## More specific functions
 
-[Adafruit CH552 QT Py · 5fe10d](../oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board) · [Open B2 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5fe10d&block=B2)
-<!-- square:end -->
+- [Auto reset](../functional_block_programming_auto_reset/README.md)
+- [Boot](../functional_block_programming_boot/README.md)
+- [Boot control](../functional_block_programming_boot_control/README.md)
+- [Debug bias](../functional_block_programming_debug_bias/README.md)
+- [Debug controller](../functional_block_programming_debug_controller/README.md)
+- [Debug port](../functional_block_programming_debug_port/README.md)
+- [Isp](../functional_block_programming_isp/README.md)
+- [Reset](../functional_block_programming_reset/README.md)
+- [Reset bias](../functional_block_programming_reset_bias/README.md)
+- [Reset series](../functional_block_programming_reset_series/README.md)
+- [Test points](../functional_block_programming_test_points/README.md)
+- [Updi](../functional_block_programming_updi/README.md)
+- [Updi bias](../functional_block_programming_updi_bias/README.md)
 
-
-
-Function · 0 boards · 0 occurrences
-
-**Digital** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[programming](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/programming)
-
-[Parent module](../functional_block/README.md) · [All functional blocks](../functional_block/README.md)
-
-### Awaiting examples
-
-[Debug port](../functional_block_programming_debug_port/README.md) · [Reset](../functional_block_programming_reset/README.md)
-
-No examples assigned yet.
-
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

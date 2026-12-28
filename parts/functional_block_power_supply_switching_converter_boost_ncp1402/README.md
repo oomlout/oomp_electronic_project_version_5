@@ -1,24 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ncp1402
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [switching_converter](../functional_block_power_supply_switching_converter/README.md) / [boost](../functional_block_power_supply_switching_converter_boost/README.md) / [ncp1402](../functional_block_power_supply_switching_converter_boost_ncp1402/README.md)
 
-[functional_block_power_supply_switching_converter_boost_ncp1402](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from f4f58b](../oomp_project_github_sparkfun_lily_pad_power_supply_lilypad_power_supply_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_lily_pad_power_supply_lilypad_power_supply_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/power_supply/switching_converter/boost/README.md)
+- [example_0001](example/example_0001/README.md) · Mr Roboto · B1
+- [example_0002](example/example_0002/README.md) · Lilypad Power Supply · B1
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/power_supply/switching_converter/boost/ncp1402/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Lilypad Power Supply · f4f58b](../oomp_project_github_sparkfun_lily_pad_power_supply_lilypad_power_supply_current/README.md) | [B1](../oomp_project_github_sparkfun_lily_pad_power_supply_lilypad_power_supply_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Mr Roboto · bda88a](../oomp_project_github_sparkfun_mr_roboto_mr_roboto_current/README.md) | [B1](../oomp_project_github_sparkfun_mr_roboto_mr_roboto_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

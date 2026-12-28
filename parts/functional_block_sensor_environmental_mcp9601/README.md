@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Mcp9601
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [environmental](../functional_block_sensor_environmental/README.md) / [mcp9601](../functional_block_sensor_environmental_mcp9601/README.md)
 
-[functional_block_sensor_environmental_mcp9601](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 5e5245](../oomp_project_github_adafruit_adafruit_mcp9601_pcb_adafruit_mcp9601_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_mcp9601_pcb_adafruit_mcp9601_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/environmental/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit MCP9601 · B3
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/sensor/environmental/mcp9601/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MCP9601 · 5e5245](../oomp_project_github_adafruit_adafruit_mcp9601_pcb_adafruit_mcp9601_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_mcp9601_pcb_adafruit_mcp9601_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

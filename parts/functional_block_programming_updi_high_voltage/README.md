@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # High voltage
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [programming](../functional_block_programming/README.md) / [updi](../functional_block_programming_updi/README.md) / [high_voltage](../functional_block_programming_updi_high_voltage/README.md)
 
-[functional_block_programming_updi_high_voltage](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from b4da2b](../oomp_project_github_adafruit_adafruit_high_voltage_updi_friend_pcb_adafruit_high_voltage_updi_friend_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_high_voltage_updi_friend_pcb_adafruit_high_voltage_updi_friend_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/programming/updi/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit High Voltage UPDI Friend · B3
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/programming/updi/high_voltage/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit High Voltage UPDI Friend · b4da2b](../oomp_project_github_adafruit_adafruit_high_voltage_updi_friend_pcb_adafruit_high_voltage_updi_friend_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_high_voltage_updi_friend_pcb_adafruit_high_voltage_updi_friend_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

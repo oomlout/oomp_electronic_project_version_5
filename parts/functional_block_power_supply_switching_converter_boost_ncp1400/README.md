@@ -1,24 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ncp1400
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [switching_converter](../functional_block_power_supply_switching_converter/README.md) / [boost](../functional_block_power_supply_switching_converter_boost/README.md) / [ncp1400](../functional_block_power_supply_switching_converter_boost_ncp1400/README.md)
 
-[functional_block_power_supply_switching_converter_boost_ncp1400](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from cdf6ac](../oomp_project_github_sparkfun_red_stick_spark_fun_red_stick_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_red_stick_spark_fun_red_stick_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/power_supply/switching_converter/boost/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun Red Stick · B1
+- [example_0002](example/example_0002/README.md) · Lily Pad Li Power · B1
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/power_supply/switching_converter/boost/ncp1400/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Red Stick · cdf6ac](../oomp_project_github_sparkfun_red_stick_spark_fun_red_stick_current/README.md) | [B1](../oomp_project_github_sparkfun_red_stick_spark_fun_red_stick_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Lily Pad Li Power · eefb8e](../oomp_project_github_sparkfun_lily_pad_li_power_lily_pad_li_power_current/README.md) | [B1](../oomp_project_github_sparkfun_lily_pad_li_power_lily_pad_li_power_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

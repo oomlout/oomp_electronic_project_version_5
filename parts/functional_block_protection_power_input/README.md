@@ -1,24 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Power input
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [protection](../functional_block_protection/README.md) / [power_input](../functional_block_protection_power_input/README.md)
 
-[functional_block_protection_power_input](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from cdefc3](../oomp_project_github_adafruit_adafruit_rgb_matrix_bonnet_pcb_adafruit_rgb_matrix_bonnet_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_rgb_matrix_bonnet_pcb_adafruit_rgb_matrix_bonnet_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/protection/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit RGB Matrix HAT · B1
+- [example_0002](example/example_0002/README.md) · Adafruit RGB Matrix Bonnet · B1
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/protection/power_input/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit RGB Matrix Bonnet · cdefc3](../oomp_project_github_adafruit_adafruit_rgb_matrix_bonnet_pcb_adafruit_rgb_matrix_bonnet_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_rgb_matrix_bonnet_pcb_adafruit_rgb_matrix_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit RGB Matrix HAT · b7d1fe](../oomp_project_github_adafruit_adafruit_rgb_matrix_hat_pcb_adafruit_rgb_matrix_hat_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_rgb_matrix_hat_pcb_adafruit_rgb_matrix_hat_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

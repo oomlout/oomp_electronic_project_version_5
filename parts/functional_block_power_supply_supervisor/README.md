@@ -1,26 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Supervisor
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [supervisor](../functional_block_power_supply_supervisor/README.md)
 
-[functional_block_power_supply_supervisor](README.md)
+**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 3b0b72](../oomp_project_github_sparkfun_open_log_artemis_spark_fun_artemis_open_log_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_open_log_artemis_spark_fun_artemis_open_log_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/power_supply/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Brain Craft HAT · B80
+- [example_0002](example/example_0002/README.md) · Spark Fun Artemis Open Log · B65
+- [example_0003](example/example_0003/README.md) · Spark Fun Artemis Global Tracker · B107
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/power_supply/supervisor/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/power_supply/supervisor/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Artemis Open Log · 3b0b72](../oomp_project_github_sparkfun_open_log_artemis_spark_fun_artemis_open_log_current/README.md) | [B65](../oomp_project_github_sparkfun_open_log_artemis_spark_fun_artemis_open_log_current/oomp_normalized/presentation/functional_blocks.html#B65) | layout_001 | proposed |
-| [Spark Fun Artemis Global Tracker · 88f851](../oomp_project_github_sparkfun_spark_fun_artemis_global_tracker_spark_fun_artemis_global_tracker_current/README.md) | [B107](../oomp_project_github_sparkfun_spark_fun_artemis_global_tracker_spark_fun_artemis_global_tracker_current/oomp_normalized/presentation/functional_blocks.html#B107) | layout_001 | proposed |
-| [Adafruit Brain Craft HAT · 8bab97](../oomp_project_github_adafruit_adafruit_brain_craft_hat_pcb_adafruit_brain_craft_hat_current/README.md) | [B80](../oomp_project_github_adafruit_adafruit_brain_craft_hat_pcb_adafruit_brain_craft_hat_current/oomp_normalized/presentation/functional_blocks.html#B80) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

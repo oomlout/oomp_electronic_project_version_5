@@ -1,26 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Poe
 
-**4 boards** · 4 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [poe](../functional_block_power_supply_poe/README.md)
 
-[functional_block_power_supply_poe](README.md)
+**3 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from fa03be](../oomp_project_github_sparkfun_micro_mod_function_ethernet_w5500_micro_mod_ethernet_function_board_w5500_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_micro_mod_function_ethernet_w5500_micro_mod_ethernet_function_board_w5500_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/power_supply/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun RTK EVK · B211
+- [example_0002](example/example_0002/README.md) · SparkFun IoT RedBoard - ESP32-P4 (PoE) · B117
+- [example_0003](example/example_0003/README.md) · Micro Mod Ethernet Function Board W5500 · B60
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/power_supply/poe/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Micro Mod Ethernet Function Board W5500 · fa03be](../oomp_project_github_sparkfun_micro_mod_function_ethernet_w5500_micro_mod_ethernet_function_board_w5500_current/README.md) | [B60](../oomp_project_github_sparkfun_micro_mod_function_ethernet_w5500_micro_mod_ethernet_function_board_w5500_current/oomp_normalized/presentation/functional_blocks.html#B60) | layout_001 | proposed |
-| [Reference Station · b441a6](../oomp_project_github_sparkfun_spark_fun_rtk_reference_station_reference_station_current/README.md) | [B160](../oomp_project_github_sparkfun_spark_fun_rtk_reference_station_reference_station_current/oomp_normalized/presentation/functional_blocks.html#B160) | layout_002 | proposed |
-| [Spark Fun RTK EVK · 01de2e](../oomp_project_github_sparkfun_spark_fun_rtk_evk_spark_fun_rtk_evk_current/README.md) | [B211](../oomp_project_github_sparkfun_spark_fun_rtk_evk_spark_fun_rtk_evk_current/oomp_normalized/presentation/functional_blocks.html#B211) | layout_001 | partial |
-| [SparkFun IoT RedBoard - ESP32-P4 (PoE) · 61f093](../oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_p4_spark_fun_io_t_red_board_esp32_p4_po_e_current/README.md) | [B117](../oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_p4_spark_fun_io_t_red_board_esp32_p4_po_e_current/oomp_normalized/presentation/functional_blocks.html#B117) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

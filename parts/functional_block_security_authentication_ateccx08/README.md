@@ -1,24 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ateccx08
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [security](../functional_block_security/README.md) / [authentication](../functional_block_security_authentication/README.md) / [ateccx08](../functional_block_security_authentication_ateccx08/README.md)
 
-[functional_block_security_authentication_ateccx08](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from efe82f](../oomp_project_github_adafruit_adafruit_airlift_bitsy_add_on_pcb_adafruit_airlift_bitsy_add_on_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_airlift_bitsy_add_on_pcb_adafruit_airlift_bitsy_add_on_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/security/authentication/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Air Lift Feather Wing · B20
+- [example_0002](example/example_0002/README.md) · Adafruit Airlift Bitsy Add On · B17
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/security/authentication/ateccx08/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Airlift Bitsy Add On · efe82f](../oomp_project_github_adafruit_adafruit_airlift_bitsy_add_on_pcb_adafruit_airlift_bitsy_add_on_current/README.md) | [B17](../oomp_project_github_adafruit_adafruit_airlift_bitsy_add_on_pcb_adafruit_airlift_bitsy_add_on_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | proposed |
-| [Adafruit Air Lift Feather Wing · 160f09](../oomp_project_github_adafruit_adafruit_air_lift_feather_wing_pcb_adafruit_air_lift_feather_wing_current/README.md) | [B20](../oomp_project_github_adafruit_adafruit_air_lift_feather_wing_pcb_adafruit_air_lift_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B20) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

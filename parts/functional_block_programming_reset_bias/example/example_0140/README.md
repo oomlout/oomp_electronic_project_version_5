@@ -1,0 +1,20 @@
+<!-- block-examples:start -->
+# Reset bias · Example 140
+
+[functional_block_programming_reset_bias](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · sparkfun / spar_9c99c2
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [Spark Fun Servo Trigger · 9c99c2](../../../oomp_project_github_sparkfun_servo_trigger_spark_fun_servo_trigger_current/README.md#inside-the-board) | [B14](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9c99c2&block=B14) | [layout_001](layout_001/README.md) | R4 | proposed |
+| [The Flying Jalapeno · d8718e](../../../oomp_project_github_sparkfun_the_flying_jalapeno_the_flying_jalapeno_current/README.md#inside-the-board) | [B78](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d8718e&block=B78) | [layout_002](layout_002/README.md) | R2 | proposed |
+
+## Components
+
+[electronic_resistor_0603_10000_ohm](https://oom.lt/electronic_resistor_0603_10000_ohm)
+
+First listed board · [9c99c2 analysis](../../../../parts/oomp_project_github_sparkfun_servo_trigger_spark_fun_servo_trigger_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_programming_reset_bias_sparkfun_spar_9c99c2`
+<!-- block-examples:end -->

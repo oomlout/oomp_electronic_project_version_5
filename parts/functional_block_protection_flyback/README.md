@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Flyback
 
-**1 boards** · 4 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [protection](../functional_block_protection/README.md) / [flyback](../functional_block_protection_flyback/README.md)
 
-[functional_block_protection_flyback](README.md)
+**4 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 6efdcc](../oomp_project_github_sparkfun_ardumoto_motor_driver_shield_spark_fun_ardumoto_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_ardumoto_motor_driver_shield_spark_fun_ardumoto_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/protection/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun Ardumoto · B3
+- [example_0002](example/example_0002/README.md) · Spark Fun Ardumoto · B4
+- [example_0003](example/example_0003/README.md) · Spark Fun Ardumoto · B5
+- [example_0004](example/example_0004/README.md) · Spark Fun Ardumoto · B6
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/protection/flyback/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Ardumoto · 6efdcc](../oomp_project_github_sparkfun_ardumoto_motor_driver_shield_spark_fun_ardumoto_current/README.md) | [B3](../oomp_project_github_sparkfun_ardumoto_motor_driver_shield_spark_fun_ardumoto_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

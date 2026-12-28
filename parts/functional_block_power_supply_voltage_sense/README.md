@@ -1,31 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Voltage sense
 
-**8 boards** · 8 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [voltage_sense](../functional_block_power_supply_voltage_sense/README.md)
 
-[functional_block_power_supply_voltage_sense](README.md)
+**8 designs** · 8 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 33555c](../oomp_project_github_adafruit_adafruit_mcp2222_breakout_pcb_adafruit_mcp2222_breakout_rev_a_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_mcp2222_breakout_pcb_adafruit_mcp2222_breakout_rev_a_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/power_supply/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit MCP2222 Breakout - General Purpose USB to GPIO/SPI/I2C - Stemma QT / Qwiic · B1
+- [example_0002](example/example_0002/README.md) · Adafruit Itsy Bitsy ESP32 · B2
+- [example_0003](example/example_0003/README.md) · Adafruit Pixel Trinkey · B2
+- [example_0004](example/example_0004/README.md) · Adafruit QT Py ESP32 Pico · B3
+- [example_0005](example/example_0005/README.md) · Metro Mini 328 STEMMA QT · B3
 
-### Subcategories
+[All 8 examples](example/README.md)
 
-- [adafruit](../../navigation/functional_block/power_supply/voltage_sense/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/power_supply/voltage_sense/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MCP2222 Breakout - General Purpose USB to GPIO/SPI/I2C - Stemma QT / Qwiic · 33555c](../oomp_project_github_adafruit_adafruit_mcp2222_breakout_pcb_adafruit_mcp2222_breakout_rev_a_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_mcp2222_breakout_pcb_adafruit_mcp2222_breakout_rev_a_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Itsy Bitsy ESP32 · 35afdc](../oomp_project_github_adafruit_adafruit_itsy_bitsy_esp32_pcb_adafruit_itsy_bitsy_esp32_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_itsy_bitsy_esp32_pcb_adafruit_itsy_bitsy_esp32_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | partial |
-| [Adafruit Pixel Trinkey · 400ede](../oomp_project_github_adafruit_adafruit_pixel_trinkey_pcb_adafruit_pixel_trinkey_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_pixel_trinkey_pcb_adafruit_pixel_trinkey_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | partial |
-| [Adafruit QT Py ESP32 Pico · 4edbf9](../oomp_project_github_adafruit_adafruit_qt_py_esp32_pico_pcb_adafruit_qt_py_esp32_pico_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_qt_py_esp32_pico_pcb_adafruit_qt_py_esp32_pico_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | partial |
-| [Metro Mini 328 STEMMA QT · c07e74](../oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_mini_328_stemma_qt_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_mini_328_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [ESP32 Function · 49ad4d](../oomp_project_github_sparkfun_spark_fun_wi_fi_function_board_esp32_esp32_function_current/README.md) | [B3](../oomp_project_github_sparkfun_spark_fun_wi_fi_function_board_esp32_esp32_function_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [adafruit flora mainboard · c3475d](../oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [adafruit flora mainboard 2 · f05299](../oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_2_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_2_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

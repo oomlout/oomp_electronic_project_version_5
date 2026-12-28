@@ -1,31 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Xc6222
 
-**9 boards** · 11 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [linear_regulator](../functional_block_power_supply_linear_regulator/README.md) / [xc6222](../functional_block_power_supply_linear_regulator_xc6222/README.md)
 
-[functional_block_power_supply_linear_regulator_xc6222](README.md)
+**10 designs** · 11 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 1e04fb](../oomp_project_github_sparkfun_spark_fun_audio_codec_breakout_wm8960_stereo_audio_codec_breakout_wm8960_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_audio_codec_breakout_wm8960_stereo_audio_codec_breakout_wm8960_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/power_supply/linear_regulator/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun RTK EVK · B12
+- [example_0002](example/example_0002/README.md) · Spark Fun RTK EVK · B13
+- [example_0003](example/example_0003/README.md) · Spark Fun Azure Wave Module Thing Plus AW CU488 · B6
+- [example_0004](example/example_0004/README.md) · Stereo Audio Codec Breakout WM8960 · B11
+- [example_0005](example/example_0005/README.md) · Spark Fun Thing Plus NINA B306 · B9
 
-### Subcategories
+[All 10 examples](example/README.md)
 
-- [sparkfun](../../navigation/functional_block/power_supply/linear_regulator/xc6222/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Stereo Audio Codec Breakout WM8960 · 1e04fb](../oomp_project_github_sparkfun_spark_fun_audio_codec_breakout_wm8960_stereo_audio_codec_breakout_wm8960_current/README.md) | [B11](../oomp_project_github_sparkfun_spark_fun_audio_codec_breakout_wm8960_stereo_audio_codec_breakout_wm8960_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-| [DA16200 Thing Plus · d1a3bf](../oomp_project_github_sparkfun_spark_fun_thing_plus_da16200_da16200_thing_plus_current/README.md) | [B7](../oomp_project_github_sparkfun_spark_fun_thing_plus_da16200_da16200_thing_plus_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [Spark Fun Azure Wave Module Thing Plus AW CU488 · 113898](../oomp_project_github_sparkfun_spark_fun_thing_plus_aw_cu488_spark_fun_azure_wave_module_thing_plus_aw_cu488_current/README.md) | [B6](../oomp_project_github_sparkfun_spark_fun_thing_plus_aw_cu488_spark_fun_azure_wave_module_thing_plus_aw_cu488_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Spark Fun Thing Plus NINA B306 · 39c3ab](../oomp_project_github_sparkfun_spark_fun_thing_plus_nina_b306_spark_fun_thing_plus_nina_b306_current/README.md) | [B9](../oomp_project_github_sparkfun_spark_fun_thing_plus_nina_b306_spark_fun_thing_plus_nina_b306_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-| [Spark Fun Thing Plus NORA W306 · fc9a1c](../oomp_project_github_sparkfun_spark_fun_thing_plus_nora_w306_spark_fun_thing_plus_nora_w306_current/README.md) | [B9](../oomp_project_github_sparkfun_spark_fun_thing_plus_nora_w306_spark_fun_thing_plus_nora_w306_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_002 | proposed |
-| [Thing Plus MGM240 P · c84430](../oomp_project_github_sparkfun_spark_fun_thing_plus_mgm240_p_thing_plus_mgm240_p_current/README.md) | [B10](../oomp_project_github_sparkfun_spark_fun_thing_plus_mgm240_p_thing_plus_mgm240_p_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [Spark Fun Io T Red Board ESP32 · 3ccaa4](../oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_spark_fun_io_t_red_board_esp32_current/README.md) | [B13](../oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_spark_fun_io_t_red_board_esp32_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | proposed |
-| [Reference Station · b441a6](../oomp_project_github_sparkfun_spark_fun_rtk_reference_station_reference_station_current/README.md) | [B9](../oomp_project_github_sparkfun_spark_fun_rtk_reference_station_reference_station_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-| [Spark Fun RTK EVK · 01de2e](../oomp_project_github_sparkfun_spark_fun_rtk_evk_spark_fun_rtk_evk_current/README.md) | [B12](../oomp_project_github_sparkfun_spark_fun_rtk_evk_spark_fun_rtk_evk_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

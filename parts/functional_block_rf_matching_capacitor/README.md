@@ -1,26 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Matching capacitor
 
-**4 boards** · 4 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [rf](../functional_block_rf/README.md) / [matching_capacitor](../functional_block_rf_matching_capacitor/README.md)
 
-[functional_block_rf_matching_capacitor](README.md)
+**4 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from bb6a49](../oomp_project_github_adafruit_adafruit_qt_py_esp32_c3_pcb_adafruit_qt_py_esp32_c3_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_qt_py_esp32_c3_pcb_adafruit_qt_py_esp32_c3_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/rf/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit QT Py ESP32 S2 u FL · B38
+- [example_0002](example/example_0002/README.md) · Adafruit QT Py ESP32 S3 · B35
+- [example_0003](example/example_0003/README.md) · Adafruit QT Py ESP32 S2 · B38
+- [example_0004](example/example_0004/README.md) · Adafruit QT Py ESP32 C3 · B33
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/rf/matching_capacitor/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit QT Py ESP32 C3 · bb6a49](../oomp_project_github_adafruit_adafruit_qt_py_esp32_c3_pcb_adafruit_qt_py_esp32_c3_current/README.md) | [B33](../oomp_project_github_adafruit_adafruit_qt_py_esp32_c3_pcb_adafruit_qt_py_esp32_c3_current/oomp_normalized/presentation/functional_blocks.html#B33) | layout_001 | proposed |
-| [Adafruit QT Py ESP32 S2 · 6a76ad](../oomp_project_github_adafruit_adafruit_qt_py_esp32_s2_pcb_adafruit_qt_py_esp32_s2_current/README.md) | [B38](../oomp_project_github_adafruit_adafruit_qt_py_esp32_s2_pcb_adafruit_qt_py_esp32_s2_current/oomp_normalized/presentation/functional_blocks.html#B38) | layout_001 | proposed |
-| [Adafruit QT Py ESP32 S2 u FL · 14743f](../oomp_project_github_adafruit_adafruit_qt_py_esp32_s2_pcb_adafruit_qt_py_esp32_s2_u_fl_current/README.md) | [B38](../oomp_project_github_adafruit_adafruit_qt_py_esp32_s2_pcb_adafruit_qt_py_esp32_s2_u_fl_current/oomp_normalized/presentation/functional_blocks.html#B38) | layout_001 | proposed |
-| [Adafruit QT Py ESP32 S3 · 3a8b43](../oomp_project_github_adafruit_adafruit_qt_py_esp32_s3_pcb_adafruit_qt_py_esp32_s3_current/README.md) | [B35](../oomp_project_github_adafruit_adafruit_qt_py_esp32_s3_pcb_adafruit_qt_py_esp32_s3_current/oomp_normalized/presentation/functional_blocks.html#B35) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

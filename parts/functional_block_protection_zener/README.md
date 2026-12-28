@@ -1,27 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Zener
 
-**4 boards** · 7 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [protection](../functional_block_protection/README.md) / [zener](../functional_block_protection_zener/README.md)
 
-[functional_block_protection_zener](README.md)
+**7 designs** · 7 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 2ed476](../oomp_project_github_adafruit_adafruit_fona_808_breakout_pcb_adafruit_sim808_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_fona_808_breakout_pcb_adafruit_sim808_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/protection/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit SIM808 Breakout · B32
+- [example_0002](example/example_0002/README.md) · Circuit Playground Tri color E Ink Gizmo · B14
+- [example_0003](example/example_0003/README.md) · Circuit Playground Tri color E Ink Gizmo · B15
+- [example_0004](example/example_0004/README.md) · Gator Log · B15
+- [example_0005](example/example_0005/README.md) · Gator Log · B16
 
-### Subcategories
+[All 7 examples](example/README.md)
 
-- [adafruit](../../navigation/functional_block/protection/zener/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/protection/zener/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit SIM808 Breakout · 2ed476](../oomp_project_github_adafruit_adafruit_fona_808_breakout_pcb_adafruit_sim808_breakout_current/README.md) | [B32](../oomp_project_github_adafruit_adafruit_fona_808_breakout_pcb_adafruit_sim808_breakout_current/oomp_normalized/presentation/functional_blocks.html#B32) | layout_001 | partial |
-| [Circuit Playground Tri color E Ink Gizmo · e11881](../oomp_project_github_adafruit_adafruit_circuit_playground_tri_color_e_ink_gizmo_pcb_circuit_playground_tri_color_e_ink_gizmo_current/README.md) | [B14](../oomp_project_github_adafruit_adafruit_circuit_playground_tri_color_e_ink_gizmo_pcb_circuit_playground_tri_color_e_ink_gizmo_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | partial |
-| [Gator Log · 5f6f15](../oomp_project_github_sparkfun_gator_log_gator_log_current/README.md) | [B15](../oomp_project_github_sparkfun_gator_log_gator_log_current/oomp_normalized/presentation/functional_blocks.html#B15) | layout_001 | proposed |
-| [Spark Fun Soil Moisture Sensor · b855dc](../oomp_project_github_sparkfun_gator_soil_spark_fun_soil_moisture_sensor_current/README.md) | [B5](../oomp_project_github_sparkfun_gator_soil_spark_fun_soil_moisture_sensor_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,22 +1,23 @@
-<!-- functional-block:start -->
-# Power supply rail selector
+<!-- block-examples:start -->
+# Rail selector
 
-Topology · 2 boards · 2 occurrences
+[functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [rail_selector](../functional_block_power_supply_rail_selector/README.md)
 
-**Power** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[power_supply](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply)\_[rail_selector](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/rail_selector)
+**12 designs** · 16 block occurrences · [Browse numbered examples](example/README.md)
 
-[Parent module](../functional_block_power_supply/README.md) · [All functional blocks](../functional_block/README.md)
+## More specific functions
 
-**Example** · [Serial Basic CH340G · VCC select · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_power_supply_rail_selector_three_pad_paste_sparkfun_serial_basic_spar_14050/index.html#dac161/B5)
+- [Three pad](../functional_block_power_supply_rail_selector_three_pad/README.md)
 
-[<img src="../functional_block_power_supply_rail_selector_three_pad_paste_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" width="520" alt="Serial Basic CH340G · VCC select · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_power_supply_rail_selector_three_pad_paste_sparkfun_serial_basic_spar_14050/index.html#dac161/B5)
+## Examples
 
-## Explore
+- [example_0001](example/example_0001/README.md) · Adafruit MAX17048 STEMMA · B11
+- [example_0002](example/example_0002/README.md) · Menta · B21
+- [example_0003](example/example_0003/README.md) · Metro Mini · B22
+- [example_0004](example/example_0004/README.md) · Adafruit High Voltage UPDI Friend · B14
+- [example_0005](example/example_0005/README.md) · Adafruit ATtiny1616 Breakout · B8
 
-| [Three pad](../functional_block_power_supply_rail_selector_three_pad/README.md) · Power · 2 |
-| :---: |
-| [<img width="245" src="../functional_block_power_supply_rail_selector_three_pad_paste_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" alt="Serial Basic CH340G">](../functional_block_power_supply_rail_selector_three_pad/README.md) |
+[All 12 examples](example/README.md)
 
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

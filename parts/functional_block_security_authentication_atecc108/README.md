@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Atecc108
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [security](../functional_block_security/README.md) / [authentication](../functional_block_security_authentication/README.md) / [atecc108](../functional_block_security_authentication_atecc108/README.md)
 
-[functional_block_security_authentication_atecc108](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 7a87b0](../oomp_project_github_sparkfun_crypto_shield_cryptoshield_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_crypto_shield_cryptoshield_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/security/authentication/README.md)
+- [example_0001](example/example_0001/README.md) · cryptoshield · B35
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/security/authentication/atecc108/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [cryptoshield · 7a87b0](../oomp_project_github_sparkfun_crypto_shield_cryptoshield_current/README.md) | [B35](../oomp_project_github_sparkfun_crypto_shield_cryptoshield_current/oomp_normalized/presentation/functional_blocks.html#B35) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

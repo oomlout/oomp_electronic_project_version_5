@@ -1,22 +1,17 @@
-<!-- functional-block:start -->
-# Sensor environmental bme680
+<!-- block-examples:start -->
+# Bme680
 
-Specification · 2 boards · 2 occurrences
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [environmental](../functional_block_sensor_environmental/README.md) / [bme680](../functional_block_sensor_environmental_bme680/README.md)
 
-**Analog** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[sensor](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/sensor)\_[environmental](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/sensor/environmental)\_[bme680](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/sensor/environmental/bme680)
+**5 designs** · 5 block occurrences · [Browse numbered examples](example/README.md)
 
-[Parent module](../functional_block_sensor_environmental/README.md) · [All functional blocks](../functional_block/README.md)
+## Examples
 
-**Example** · [Adafruit BME680 · BME680 · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_sensor_environmental_bme680_adafruit_stemma_qt_adaf_bme680/index.html#d42e21/B3)
+- [example_0001](example/example_0001/README.md) · Adafruit ESP32 S2 TFT Feather · B12
+- [example_0002](example/example_0002/README.md) · Adafruit ESP32 S3 TFT Feather · B12
+- [example_0003](example/example_0003/README.md) · Adafruit BME680 · B3
+- [example_0004](example/example_0004/README.md) · SparkFun BME680 · B2
+- [example_0005](example/example_0005/README.md) · Spark Fun Watershed Monitor · B12
 
-[<img src="../functional_block_sensor_environmental_bme680_adafruit_stemma_qt_adaf_bme680/oomp_normalized/presentation/layout_001_d42e21.webp" width="520" alt="Adafruit BME680 · BME680 · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_sensor_environmental_bme680_adafruit_stemma_qt_adaf_bme680/index.html#d42e21/B3)
-
-## Explore
-
-| [Adafruit](../functional_block_sensor_environmental_bme680_adafruit/README.md) · Analog · 1 | [Sparkfun](../functional_block_sensor_environmental_bme680_sparkfun/README.md) · Analog · 1 |
-| :---: | :---: |
-| [<img width="245" src="../functional_block_sensor_environmental_bme680_adafruit_stemma_qt_adaf_bme680/oomp_normalized/presentation/layout_001_d42e21.webp" alt="Adafruit BME680">](../functional_block_sensor_environmental_bme680_adafruit/README.md) | [<img width="245" src="../functional_block_sensor_environmental_bme680_sparkfun_qwiic_spar_16466/oomp_normalized/presentation/layout_001_a1aca7.webp" alt="SparkFun BME680">](../functional_block_sensor_environmental_bme680_sparkfun/README.md) |
-
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

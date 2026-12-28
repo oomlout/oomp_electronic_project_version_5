@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Rf choke
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [radio](../functional_block_radio/README.md) / [rf_choke](../functional_block_radio_rf_choke/README.md)
 
-[functional_block_radio_rf_choke](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from bb6998](../oomp_project_github_sparkfun_copernicus_ii_dip_module_copernicus_dip_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_copernicus_ii_dip_module_copernicus_dip_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/radio/README.md)
+- [example_0001](example/example_0001/README.md) · Copernicus DIP Breakout · B8
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/radio/rf_choke/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Copernicus DIP Breakout · bb6998](../oomp_project_github_sparkfun_copernicus_ii_dip_module_copernicus_dip_breakout_current/README.md) | [B8](../oomp_project_github_sparkfun_copernicus_ii_dip_module_copernicus_dip_breakout_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,30 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Antenna
 
-**7 boards** · 7 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [rf](../functional_block_rf/README.md) / [antenna](../functional_block_rf_antenna/README.md)
 
-[functional_block_rf_antenna](README.md)
+**7 designs** · 7 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from bb6a49](../oomp_project_github_adafruit_adafruit_qt_py_esp32_c3_pcb_adafruit_qt_py_esp32_c3_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_qt_py_esp32_c3_pcb_adafruit_qt_py_esp32_c3_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/rf/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit QT Py ESP32 S3 · B34
+- [example_0002](example/example_0002/README.md) · Adafruit QT Py ESP32 S2 · B37
+- [example_0003](example/example_0003/README.md) · Adafruit QT Py ESP32 C3 · B32
+- [example_0004](example/example_0004/README.md) · ATmega128 RFA1 Dev Board · B41
+- [example_0005](example/example_0005/README.md) · Spark Fun Blynk Board ESP8266 · B70
 
-### Subcategories
+[All 7 examples](example/README.md)
 
-- [adafruit](../../navigation/functional_block/rf/antenna/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/rf/antenna/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit QT Py ESP32 C3 · bb6a49](../oomp_project_github_adafruit_adafruit_qt_py_esp32_c3_pcb_adafruit_qt_py_esp32_c3_current/README.md) | [B32](../oomp_project_github_adafruit_adafruit_qt_py_esp32_c3_pcb_adafruit_qt_py_esp32_c3_current/oomp_normalized/presentation/functional_blocks.html#B32) | layout_001 | proposed |
-| [Adafruit QT Py ESP32 S2 · 6a76ad](../oomp_project_github_adafruit_adafruit_qt_py_esp32_s2_pcb_adafruit_qt_py_esp32_s2_current/README.md) | [B37](../oomp_project_github_adafruit_adafruit_qt_py_esp32_s2_pcb_adafruit_qt_py_esp32_s2_current/oomp_normalized/presentation/functional_blocks.html#B37) | layout_001 | proposed |
-| [Adafruit QT Py ESP32 S3 · 3a8b43](../oomp_project_github_adafruit_adafruit_qt_py_esp32_s3_pcb_adafruit_qt_py_esp32_s3_current/README.md) | [B34](../oomp_project_github_adafruit_adafruit_qt_py_esp32_s3_pcb_adafruit_qt_py_esp32_s3_current/oomp_normalized/presentation/functional_blocks.html#B34) | layout_001 | proposed |
-| [ATmega128 RFA1 Dev Board · 1832cb](../oomp_project_github_sparkfun_atmega128_rfa1_dev_atmega128_rfa1_dev_board_current/README.md) | [B41](../oomp_project_github_sparkfun_atmega128_rfa1_dev_atmega128_rfa1_dev_board_current/oomp_normalized/presentation/functional_blocks.html#B41) | layout_001 | proposed |
-| [ESP8266 Thing Dev · c48b8c](../oomp_project_github_sparkfun_esp8266_thing_dev_esp8266_thing_dev_current/README.md) | [B48](../oomp_project_github_sparkfun_esp8266_thing_dev_esp8266_thing_dev_current/oomp_normalized/presentation/functional_blocks.html#B48) | layout_001 | partial |
-| [ESP8266 Thing Dev 4 H · f32cdc](../oomp_project_github_sparkfun_esp8266_thing_dev_4_h_esp8266_thing_dev_4_h_current/README.md) | [B48](../oomp_project_github_sparkfun_esp8266_thing_dev_4_h_esp8266_thing_dev_4_h_current/oomp_normalized/presentation/functional_blocks.html#B48) | layout_001 | partial |
-| [Spark Fun Blynk Board ESP8266 · 73e883](../oomp_project_github_sparkfun_blynk_board_esp8266_spark_fun_blynk_board_esp8266_current/README.md) | [B70](../oomp_project_github_sparkfun_blynk_board_esp8266_spark_fun_blynk_board_esp8266_current/oomp_normalized/presentation/functional_blocks.html#B70) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

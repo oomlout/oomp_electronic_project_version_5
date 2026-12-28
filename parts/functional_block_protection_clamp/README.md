@@ -1,28 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Clamp
 
-**5 boards** · 9 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [protection](../functional_block_protection/README.md) / [clamp](../functional_block_protection_clamp/README.md)
 
-[functional_block_protection_clamp](README.md)
+**7 designs** · 9 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from eb1a4c](../oomp_project_github_sparkfun_gator_rtc_gator_rtc_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_gator_rtc_gator_rtc_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/protection/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Cyber Deck Bonnet · B1
+- [example_0002](example/example_0002/README.md) · Adafruit Cyber Deck Bonnet · B2
+- [example_0003](example/example_0003/README.md) · Adafruit Circuit Playground TFT Gizmo · B4
+- [example_0004](example/example_0004/README.md) · Adafruit Circuit Playground TFT Gizmo · B5
+- [example_0005](example/example_0005/README.md) · Spark Fun Cypress USBUART BOB · B1
 
-### Subcategories
+[All 7 examples](example/README.md)
 
-- [adafruit](../../navigation/functional_block/protection/clamp/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/protection/clamp/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Gator rtc · eb1a4c](../oomp_project_github_sparkfun_gator_rtc_gator_rtc_current/README.md) | [B16](../oomp_project_github_sparkfun_gator_rtc_gator_rtc_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | proposed |
-| [Spark Fun Cypress USBUART BOB · c0bf4b](../oomp_project_github_sparkfun_usb_uart_serial_breakout_cy7_c65213_spark_fun_cypress_usbuart_bob_current/README.md) | [B1](../oomp_project_github_sparkfun_usb_uart_serial_breakout_cy7_c65213_spark_fun_cypress_usbuart_bob_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Circuit Playground TFT Gizmo · b2ad74](../oomp_project_github_adafruit_adafruit_tft_gizmo_pcb_adafruit_circuit_playground_tft_gizmo_current/README.md) | [B4](../oomp_project_github_adafruit_adafruit_tft_gizmo_pcb_adafruit_circuit_playground_tft_gizmo_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | partial |
-| [Adafruit Cyber Deck Bonnet · 669ace](../oomp_project_github_adafruit_adafruit_cyberdeck_pcb_adafruit_cyber_deck_bonnet_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_cyberdeck_pcb_adafruit_cyber_deck_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Cyber Deck HAT · f94001](../oomp_project_github_adafruit_adafruit_cyberdeck_pcb_adafruit_cyber_deck_hat_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_cyberdeck_pcb_adafruit_cyber_deck_hat_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

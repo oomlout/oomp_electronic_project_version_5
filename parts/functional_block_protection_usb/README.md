@@ -1,25 +1,14 @@
+<!-- block-examples:start -->
+# USB
 
+[functional_block](../functional_block/README.md) / [protection](../functional_block_protection/README.md) / [usb](../functional_block_protection_usb/README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-**2 boards** · 2 examples · No ideal selected
+## Examples
 
-[functional_block_protection_usb](README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit USB Host BFF · B3
+- [example_0002](example/example_0002/README.md) · Audio Player Breakout MY1690X-16S · B25
 
-[![Example from bb6eef](../oomp_project_github_adafruit_adafruit_usb_host_bff_pcb_adafruit_usb_host_bff_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_usb_host_bff_pcb_adafruit_usb_host_bff_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../../navigation/functional_block/protection/README.md)
-
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/protection/usb/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/protection/usb/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit USB Host BFF · bb6eef](../oomp_project_github_adafruit_adafruit_usb_host_bff_pcb_adafruit_usb_host_bff_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_usb_host_bff_pcb_adafruit_usb_host_bff_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Audio Player Breakout MY1690X-16S · 382cdb](../oomp_project_github_sparkfun_spark_fun_audio_player_breakout_my1690_x_16_s_audio_player_breakout_my1690x_16s_current/README.md) | [B25](../oomp_project_github_sparkfun_spark_fun_audio_player_breakout_my1690_x_16_s_audio_player_breakout_my1690x_16s_current/oomp_normalized/presentation/functional_blocks.html#B25) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

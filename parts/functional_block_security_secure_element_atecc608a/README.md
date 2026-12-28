@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Atecc608a
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [security](../functional_block_security/README.md) / [secure_element](../functional_block_security_secure_element/README.md) / [atecc608a](../functional_block_security_secure_element_atecc608a/README.md)
 
-[functional_block_security_secure_element_atecc608a](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from d2f3f0](../oomp_project_github_sparkfun_spark_fun_cryptographic_co_processor_breakout_atecc608_a_qwiic_spark_fun_cryptographic_co_processor_atecc608_a_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_cryptographic_co_processor_breakout_atecc608_a_qwiic_spark_fun_cryptographic_co_processor_atecc608_a_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/security/secure_element/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun Cryptographic Co processor ATECC608 A · B5
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/security/secure_element/atecc608a/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Cryptographic Co processor ATECC608 A · d2f3f0](../oomp_project_github_sparkfun_spark_fun_cryptographic_co_processor_breakout_atecc608_a_qwiic_spark_fun_cryptographic_co_processor_atecc608_a_current/README.md) | [B5](../oomp_project_github_sparkfun_spark_fun_cryptographic_co_processor_breakout_atecc608_a_qwiic_spark_fun_cryptographic_co_processor_atecc608_a_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

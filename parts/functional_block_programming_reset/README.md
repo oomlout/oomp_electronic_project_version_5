@@ -1,24 +1,24 @@
-<!-- functional-block:start -->
-# Programming reset
+<!-- block-examples:start -->
+# Reset
 
-<!-- square:start -->
-[Browse by function](../../docs/functional_blocks/programming/README.md) · [functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md)
+[functional_block](../functional_block/README.md) / [programming](../functional_block_programming/README.md) / [reset](../functional_block_programming_reset/README.md)
 
-[<img width="360" src="../oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/oomp_normalized/presentation/module_square.svg" alt="5fe10d modules">](../oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board)
+**227 designs** · 307 block occurrences · [Browse numbered examples](example/README.md)
 
-[Adafruit CH552 QT Py · 5fe10d](../oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board) · [Open B2 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5fe10d&block=B2)
-<!-- square:end -->
+## More specific functions
 
+- [Dtr](../functional_block_programming_reset_dtr/README.md)
+- [Supervisor](../functional_block_programming_reset_supervisor/README.md)
 
+## Examples
 
-Topology · 0 boards · 0 occurrences
+- [example_0001](example/example_0001/README.md) · Adafruit Mini TFT Wing · B17
+- [example_0002](example/example_0002/README.md) · Motor Shield v1.2 · B29
+- [example_0003](example/example_0003/README.md) · Adafruit DS3231 RTC Feather Wing · B10
+- [example_0004](example/example_0004/README.md) · Adafruit Pi TFT 2.4in HAT · B2
+- [example_0005](example/example_0005/README.md) · USB Boarduino 2.0 · B1
 
-**Digital** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[programming](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/programming)\_[reset](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/programming/reset)
+[All 227 examples](example/README.md)
 
-[Parent module](../functional_block_programming/README.md) · [All functional blocks](../functional_block/README.md)
-
-No examples assigned yet.
-
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

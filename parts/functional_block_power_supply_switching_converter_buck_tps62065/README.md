@@ -1,27 +1,17 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tps62065
 
-**5 boards** · 5 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [switching_converter](../functional_block_power_supply_switching_converter/README.md) / [buck](../functional_block_power_supply_switching_converter_buck/README.md) / [tps62065](../functional_block_power_supply_switching_converter_buck_tps62065/README.md)
 
-[functional_block_power_supply_switching_converter_buck_tps62065](README.md)
+**5 designs** · 5 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 754d32](../oomp_project_github_sparkfun_edison_uart_block_uart_block_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_edison_uart_block_uart_block_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/power_supply/switching_converter/buck/README.md)
+- [example_0001](example/example_0001/README.md) · Pioneer Kit Shield · B2
+- [example_0002](example/example_0002/README.md) · Pi Block · B1
+- [example_0003](example/example_0003/README.md) · UART Block · B1
+- [example_0004](example/example_0004/README.md) · Console Block · B1
+- [example_0005](example/example_0005/README.md) · Base Block · B3
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/power_supply/switching_converter/buck/tps62065/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [UART Block · 754d32](../oomp_project_github_sparkfun_edison_uart_block_uart_block_current/README.md) | [B1](../oomp_project_github_sparkfun_edison_uart_block_uart_block_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Console Block · 82a277](../oomp_project_github_sparkfun_edison_console_block_console_block_current/README.md) | [B1](../oomp_project_github_sparkfun_edison_console_block_console_block_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Pioneer Kit Shield · 0cf8dd](../oomp_project_github_sparkfun_pioneer_io_t_kit_shield_pioneer_kit_shield_current/README.md) | [B2](../oomp_project_github_sparkfun_pioneer_io_t_kit_shield_pioneer_kit_shield_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Base Block · ff5855](../oomp_project_github_sparkfun_edison_base_block_base_block_current/README.md) | [B3](../oomp_project_github_sparkfun_edison_base_block_base_block_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | partial |
-| [Pi Block · 63581b](../oomp_project_github_sparkfun_edison_pi_block_pi_block_current/README.md) | [B1](../oomp_project_github_sparkfun_edison_pi_block_pi_block_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

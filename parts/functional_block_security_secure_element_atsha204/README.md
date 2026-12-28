@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Atsha204
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [security](../functional_block_security/README.md) / [secure_element](../functional_block_security_secure_element/README.md) / [atsha204](../functional_block_security_secure_element_atsha204/README.md)
 
-[functional_block_security_secure_element_atsha204](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 424502](../oomp_project_github_sparkfun_electric_imp_breakout_electric_imp_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_electric_imp_breakout_electric_imp_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/security/secure_element/README.md)
+- [example_0001](example/example_0001/README.md) · electric imp breakout · B3
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/security/secure_element/atsha204/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [electric imp breakout · 424502](../oomp_project_github_sparkfun_electric_imp_breakout_electric_imp_breakout_current/README.md) | [B3](../oomp_project_github_sparkfun_electric_imp_breakout_electric_imp_breakout_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

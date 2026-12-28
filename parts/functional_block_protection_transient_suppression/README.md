@@ -1,14 +1,19 @@
-<!-- functional-block:start -->
-# Protection transient suppression
+<!-- block-examples:start -->
+# Transient suppression
 
-Topology · 0 boards · 0 occurrences
+[functional_block](../functional_block/README.md) / [protection](../functional_block_protection/README.md) / [transient_suppression](../functional_block_protection_transient_suppression/README.md)
 
-**Power** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[protection](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/protection)\_[transient_suppression](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/protection/transient_suppression)
+**118 designs** · 141 block occurrences · [Browse numbered examples](example/README.md)
 
-[Parent module](../functional_block_protection/README.md) · [All functional blocks](../functional_block/README.md)
+## Examples
 
-No examples assigned yet.
+- [example_0001](example/example_0001/README.md) · Adafruit RP2040 CAN Bus Feather · B60
+- [example_0002](example/example_0002/README.md) · Adafruit SIM808 Breakout · B31
+- [example_0003](example/example_0003/README.md) · Adafruit CAN Bus Feather Wing · B27
+- [example_0004](example/example_0004/README.md) · Adafruit GP8403 Breakout Board · B13
+- [example_0005](example/example_0005/README.md) · Adafruit GP8403 Breakout Board · B14
 
+[All 118 examples](example/README.md)
 
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

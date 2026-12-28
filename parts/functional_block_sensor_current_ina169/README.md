@@ -1,26 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ina169
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [current](../functional_block_sensor_current/README.md) / [ina169](../functional_block_sensor_current_ina169/README.md)
 
-[functional_block_sensor_current_ina169](README.md)
+**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 1d317c](../oomp_project_github_adafruit_adafruit_ina169_breakout_pcb_adafruit_ina169_cur_power_monitor_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_ina169_breakout_pcb_adafruit_ina169_cur_power_monitor_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/current/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit INA169 Cur Power Monitor · B1
+- [example_0002](example/example_0002/README.md) · Adafruit USB Power Gauge · B1
+- [example_0003](example/example_0003/README.md) · INA169 Breakout · B3
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/sensor/current/ina169/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/sensor/current/ina169/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit INA169 Cur Power Monitor · 1d317c](../oomp_project_github_adafruit_adafruit_ina169_breakout_pcb_adafruit_ina169_cur_power_monitor_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_ina169_breakout_pcb_adafruit_ina169_cur_power_monitor_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [INA169 Breakout · 13a568](../oomp_project_github_sparkfun_ina169_breakout_ina169_breakout_current/README.md) | [B3](../oomp_project_github_sparkfun_ina169_breakout_ina169_breakout_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit USB Power Gauge · c29c2f](../oomp_project_github_adafruit_adafruit_usb_power_gauge_pcb_adafruit_usb_power_gauge_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_usb_power_gauge_pcb_adafruit_usb_power_gauge_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

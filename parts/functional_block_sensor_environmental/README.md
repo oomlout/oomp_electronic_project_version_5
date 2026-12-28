@@ -1,22 +1,104 @@
-<!-- functional-block:start -->
-# Sensor environmental
+<!-- block-examples:start -->
+# Environmental
 
-Topology · 5 boards · 5 occurrences
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [environmental](../functional_block_sensor_environmental/README.md)
 
-**Analog** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[sensor](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/sensor)\_[environmental](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/sensor/environmental)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[Parent module](../functional_block_sensor/README.md) · [All functional blocks](../functional_block/README.md)
+## More specific functions
 
-**Example** · [Adafruit BME680 · BME680 · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_sensor_environmental_bme680_adafruit_stemma_qt_adaf_bme680/index.html#d42e21/B3)
+- [Adt7410](../functional_block_sensor_environmental_adt7410/README.md)
+- [Aht20](../functional_block_sensor_environmental_aht20/README.md)
+- [As3935](../functional_block_sensor_environmental_as3935/README.md)
+- [As6212](../functional_block_sensor_environmental_as6212/README.md)
+- [Bme280](../functional_block_sensor_environmental_bme280/README.md)
+- [Bme680](../functional_block_sensor_environmental_bme680/README.md)
+- [Bme688](../functional_block_sensor_environmental_bme688/README.md)
+- [Bmp085](../functional_block_sensor_environmental_bmp085/README.md)
+- [Bmp180](../functional_block_sensor_environmental_bmp180/README.md)
+- [Bmp183](../functional_block_sensor_environmental_bmp183/README.md)
+- [Bmp280](../functional_block_sensor_environmental_bmp280/README.md)
+- [Bmp384](../functional_block_sensor_environmental_bmp384/README.md)
+- [Bmp388](../functional_block_sensor_environmental_bmp388/README.md)
+- [Bmp580](../functional_block_sensor_environmental_bmp580/README.md)
+- [Bmp581](../functional_block_sensor_environmental_bmp581/README.md)
+- [Bmp585](../functional_block_sensor_environmental_bmp585/README.md)
+- [Bmv080](../functional_block_sensor_environmental_bmv080/README.md)
+- [Ccs811](../functional_block_sensor_environmental_ccs811/README.md)
+- [Ens160](../functional_block_sensor_environmental_ens160/README.md)
+- [Ens161](../functional_block_sensor_environmental_ens161/README.md)
+- [Fs3000](../functional_block_sensor_environmental_fs3000/README.md)
+- [Gm102b](../functional_block_sensor_environmental_gm102b/README.md)
+- [Gm202b](../functional_block_sensor_environmental_gm202b/README.md)
+- [Gm302b](../functional_block_sensor_environmental_gm302b/README.md)
+- [Gm402b](../functional_block_sensor_environmental_gm402b/README.md)
+- [Gm502b](../functional_block_sensor_environmental_gm502b/README.md)
+- [Gm512b](../functional_block_sensor_environmental_gm512b/README.md)
+- [Gm602](../functional_block_sensor_environmental_gm602/README.md)
+- [Gm702b](../functional_block_sensor_environmental_gm702b/README.md)
+- [Gm802b](../functional_block_sensor_environmental_gm802b/README.md)
+- [Hdc1008](../functional_block_sensor_environmental_hdc1008/README.md)
+- [Hdc302](../functional_block_sensor_environmental_hdc302/README.md)
+- [Hih4030](../functional_block_sensor_environmental_hih4030/README.md)
+- [Hih613x](../functional_block_sensor_environmental_hih613x/README.md)
+- [Hts221](../functional_block_sensor_environmental_hts221/README.md)
+- [Htu21](../functional_block_sensor_environmental_htu21/README.md)
+- [Htu21d](../functional_block_sensor_environmental_htu21d/README.md)
+- [Htu31](../functional_block_sensor_environmental_htu31/README.md)
+- [Lps22](../functional_block_sensor_environmental_lps22/README.md)
+- [Lps25](../functional_block_sensor_environmental_lps25/README.md)
+- [Lps28](../functional_block_sensor_environmental_lps28/README.md)
+- [Lps28dfw](../functional_block_sensor_environmental_lps28dfw/README.md)
+- [Lps33w](../functional_block_sensor_environmental_lps33w/README.md)
+- [Lps35hw](../functional_block_sensor_environmental_lps35hw/README.md)
+- [Mcp9600](../functional_block_sensor_environmental_mcp9600/README.md)
+- [Mcp9601](../functional_block_sensor_environmental_mcp9601/README.md)
+- [Mcp9700](../functional_block_sensor_environmental_mcp9700/README.md)
+- [Mcp9808](../functional_block_sensor_environmental_mcp9808/README.md)
+- [Mpl115a1](../functional_block_sensor_environmental_mpl115a1/README.md)
+- [Mpl115a2](../functional_block_sensor_environmental_mpl115a2/README.md)
+- [Mpl3115a2](../functional_block_sensor_environmental_mpl3115a2/README.md)
+- [Mprseriesi2cpressure](../functional_block_sensor_environmental_mprseriesi2cpressure/README.md)
+- [Mprseriespressurei2c](../functional_block_sensor_environmental_mprseriespressurei2c/README.md)
+- [Ms580314](../functional_block_sensor_environmental_ms580314/README.md)
+- [Ms8607](../functional_block_sensor_environmental_ms8607/README.md)
+- [Pasco2](../functional_block_sensor_environmental_pasco2/README.md)
+- [Pct2075](../functional_block_sensor_environmental_pct2075/README.md)
+- [Scd30](../functional_block_sensor_environmental_scd30/README.md)
+- [Scd41](../functional_block_sensor_environmental_scd41/README.md)
+- [Scd43](../functional_block_sensor_environmental_scd43/README.md)
+- [Scd4x](../functional_block_sensor_environmental_scd4x/README.md)
+- [Sfa40](../functional_block_sensor_environmental_sfa40/README.md)
+- [Sgp30](../functional_block_sensor_environmental_sgp30/README.md)
+- [Sgp40](../functional_block_sensor_environmental_sgp40/README.md)
+- [Sgp41](../functional_block_sensor_environmental_sgp41/README.md)
+- [Sht1](../functional_block_sensor_environmental_sht1/README.md)
+- [Sht3](../functional_block_sensor_environmental_sht3/README.md)
+- [Sht30](../functional_block_sensor_environmental_sht30/README.md)
+- [Sht31](../functional_block_sensor_environmental_sht31/README.md)
+- [Sht4](../functional_block_sensor_environmental_sht4/README.md)
+- [Sht40](../functional_block_sensor_environmental_sht40/README.md)
+- [Sht41](../functional_block_sensor_environmental_sht41/README.md)
+- [Shtc3](../functional_block_sensor_environmental_shtc3/README.md)
+- [Si7021](../functional_block_sensor_environmental_si7021/README.md)
+- [Soil moisture](../functional_block_sensor_environmental_soil_moisture/README.md)
+- [Spa06003](../functional_block_sensor_environmental_spa06003/README.md)
+- [Stc31](../functional_block_sensor_environmental_stc31/README.md)
+- [Stcc4](../functional_block_sensor_environmental_stcc4/README.md)
+- [Stts22h](../functional_block_sensor_environmental_stts22h/README.md)
+- [Tmp006](../functional_block_sensor_environmental_tmp006/README.md)
+- [Tmp102](../functional_block_sensor_environmental_tmp102/README.md)
+- [Tmp1021](../functional_block_sensor_environmental_tmp1021/README.md)
+- [Tmp117](../functional_block_sensor_environmental_tmp117/README.md)
+- [Tmp119](../functional_block_sensor_environmental_tmp119/README.md)
+- [Tmp235](../functional_block_sensor_environmental_tmp235/README.md)
+- [Tmp36](../functional_block_sensor_environmental_tmp36/README.md)
+- [Zmod4450](../functional_block_sensor_environmental_zmod4450/README.md)
 
-[<img src="../functional_block_sensor_environmental_bme680_adafruit_stemma_qt_adaf_bme680/oomp_normalized/presentation/layout_001_d42e21.webp" width="520" alt="Adafruit BME680 · BME680 · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_sensor_environmental_bme680_adafruit_stemma_qt_adaf_bme680/index.html#d42e21/B3)
+## Examples
 
-## Explore
+- [example_0001](example/example_0001/README.md) · Adafruit Fun House · B10
+- [example_0002](example/example_0002/README.md) · Spark Fun Artemis Global Tracker · B13
 
-| [Bme280](../functional_block_sensor_environmental_bme280/README.md) · Analog · 1 | [Bme680](../functional_block_sensor_environmental_bme680/README.md) · Analog · 2 | [Bmp384](../functional_block_sensor_environmental_bmp384/README.md) · Analog · 2 |
-| :---: | :---: | :---: |
-| [<img width="245" src="../functional_block_sensor_environmental_bme280_sparkfun_qwiic_spar_15440/oomp_normalized/presentation/layout_001_655b72.webp" alt="SparkFun Qwiic BME280">](../functional_block_sensor_environmental_bme280/README.md) | [<img width="245" src="../functional_block_sensor_environmental_bme680_adafruit_stemma_qt_adaf_bme680/oomp_normalized/presentation/layout_001_d42e21.webp" alt="Adafruit BME680">](../functional_block_sensor_environmental_bme680/README.md) | [<img width="245" src="../functional_block_sensor_environmental_bmp384_sparkfun_qwiic_spar_19662/oomp_normalized/presentation/layout_001_0c4fe4.webp" alt="SparkFun BMP384">](../functional_block_sensor_environmental_bmp384/README.md) |
-
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# MIC5219 · Example 3
+
+[functional_block_power_supply_linear_regulator_mic5219](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · sparkfun / spar_3b730e
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [Lilypad Arduino USB · 3b730e](../../../oomp_project_github_sparkfun_lily_pad_arduino_usb_lilypad_arduino_usb_current/README.md#inside-the-board) | [B9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3b730e&block=B9) | layout_001 | U2, C1 | proposed |
+
+## Components
+
+MIC5219, [electronic_capacitor_0603_470_pico_farad](https://oom.lt/electronic_capacitor_0603_470_pico_farad)
+
+First listed board · [3b730e analysis](../../../../parts/oomp_project_github_sparkfun_lily_pad_arduino_usb_lilypad_arduino_usb_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_power_supply_linear_regulator_mic5219_sparkfun_spar_3b730e`
+<!-- block-examples:end -->

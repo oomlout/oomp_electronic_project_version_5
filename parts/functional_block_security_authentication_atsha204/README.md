@@ -1,24 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Atsha204
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [security](../functional_block_security/README.md) / [authentication](../functional_block_security_authentication/README.md) / [atsha204](../functional_block_security_authentication_atsha204/README.md)
 
-[functional_block_security_authentication_atsha204](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 7a87b0](../oomp_project_github_sparkfun_crypto_shield_cryptoshield_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_crypto_shield_cryptoshield_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/security/authentication/README.md)
+- [example_0001](example/example_0001/README.md) · cryptoshield · B36
+- [example_0002](example/example_0002/README.md) · electric imp shield · B22
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/security/authentication/atsha204/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [cryptoshield · 7a87b0](../oomp_project_github_sparkfun_crypto_shield_cryptoshield_current/README.md) | [B36](../oomp_project_github_sparkfun_crypto_shield_cryptoshield_current/oomp_normalized/presentation/functional_blocks.html#B36) | layout_001 | proposed |
-| [electric imp shield · ba2ca5](../oomp_project_github_sparkfun_electric_imp_shield_electric_imp_shield_current/README.md) | [B22](../oomp_project_github_sparkfun_electric_imp_shield_electric_imp_shield_current/oomp_normalized/presentation/functional_blocks.html#B22) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

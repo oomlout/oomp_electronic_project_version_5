@@ -1,27 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Bmp388
 
-**4 boards** · 4 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [environmental](../functional_block_sensor_environmental/README.md) / [bmp388](../functional_block_sensor_environmental_bmp388/README.md)
 
-[functional_block_sensor_environmental_bmp388](README.md)
+**3 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 382387](../oomp_project_github_adafruit_adafruit_bmp3xx_pcb_adafruit_bmp388_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_bmp3xx_pcb_adafruit_bmp388_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/environmental/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit BMP388 · B1
+- [example_0002](example/example_0002/README.md) · Adafruit BMP388 QT · B8
+- [example_0003](example/example_0003/README.md) · BMP388 Breakout · B6
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/sensor/environmental/bmp388/adafruit/README.md)
-- [soldered_electronics](../../navigation/functional_block/sensor/environmental/bmp388/soldered_electronics/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit BMP388 · 382387](../oomp_project_github_adafruit_adafruit_bmp3xx_pcb_adafruit_bmp388_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_bmp3xx_pcb_adafruit_bmp388_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit BMP388 QT · ebe5b9](../oomp_project_github_adafruit_adafruit_bmp3xx_pcb_adafruit_bmp388_qt_current/README.md) | [B8](../oomp_project_github_adafruit_adafruit_bmp3xx_pcb_adafruit_bmp388_qt_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-| [Adafruit BMP390 · 78ac17](../oomp_project_github_adafruit_adafruit_bmp3xx_pcb_adafruit_bmp390_current/README.md) | [B8](../oomp_project_github_adafruit_adafruit_bmp3xx_pcb_adafruit_bmp390_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-| [BMP388 Breakout · 4b1a72](../oomp_project_github_soldered_electronics_pressure_temperature_sensor_bmp388_breakout_hardware_design_sensor_pressure_temp_bmp388_current/README.md) | [B6](../oomp_project_github_soldered_electronics_pressure_temperature_sensor_bmp388_breakout_hardware_design_sensor_pressure_temp_bmp388_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->
