@@ -57,13 +57,13 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Ambient light](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=761310&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [alspt19](../../navigation/functional_block/sensor/optical/alspt19/README.md) / [adafruit](../../navigation/functional_block/sensor/optical/alspt19/adafruit/README.md) / [adaf_761310](../../navigation/functional_block/sensor/optical/alspt19/adafruit/adaf_761310/README.md) | U1 ALS-PT19-315C (unmatched) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B1 · Ambient light](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=761310&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [alspt19](../../navigation/functional_block/sensor/optical/alspt19/README.md) / [example_0001](../functional_block_sensor_optical_alspt19/example/example_0001/README.md) | U1 ALS-PT19-315C (unmatched) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
 
 ### Connector blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Ambient light output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=761310&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_761310](../../navigation/functional_block/connector/header/adafruit/adaf_761310/README.md) | [JP2 HEADER-1X3ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B2 · Ambient light output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=761310&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0577](../functional_block_connector_header/example/example_0577/README.md) | [JP2 HEADER-1X3ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

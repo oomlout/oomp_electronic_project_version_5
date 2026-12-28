@@ -1,0 +1,161 @@
+reference:
+  oomp_id: electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
+  order: AYZ0202AGRL
+  form: DPDT
+  footprints:
+  - AYZ0202
+  - SWITCH_DPDT_SMD_AYZ0202
+  span:
+  - 5.0
+  - 5.65
+  pad:
+  - 1
+  - 1.15
+  page: 2
+  datasheet_sha256: b7cf60c09b63a444cf024e75400206732767f6a3841e7cc8bfab3b320e9386ea
+  source: C&K J-47
+  hole_pitch: 3.0
+  hole_diameter: 0.85
+placements:
+- board: oomp_project_github_sparkfun_spark_fun_rtk_surveyor_spark_fun_gps_rtk_surveyor_current
+  reference: ZED_CONTROL0
+  family: AYZ0202
+  sources:
+    working.brd: 59ee2aac1509bc16777030346d9ab4e58ed70da9e05df9a6507bcd0e01d63ed3
+    working.sch: 846f2e43f371a5ff9f78fa40eac25429b9c73fab55b922a19e89b832702f1cec
+  pcb_sha256: 1698d8b9cb93944f0b09f654df3ffb07eafc7aa4d9f4ffd3b385b21c7b4120c1
+  analysis_sha256: 6ccd96246d08e36970bad7eee43a8e90a2eca64d9953e8e7f61596cfe528eb15
+  decision: review
+  geometry: 6124db29ce01
+  wiring: f7d1e5219a1e
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: missing schematic pins
+  order_confirmed: false
+  reason: missing schematic pins; verify mirrored pin numbering
+  oomp_id: electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
+  footprint_name: SWITCH_DPDT_SMD_AYZ0202
+  value: ''
+  symbol: ''
+  side: back
+  pads:
+  - pin: '4'
+    x: -2.5
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: ESP_27/ZED_~{RESET}
+  - pin: '5'
+    x: 0
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: EXTERNAL_SERIAL1_RXI/ZED_~{RESET}
+  - pin: '6'
+    x: 2.5
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: EXTERNAL_SERIAL1_RXI
+  - pin: ''
+    x: -1.5
+    y: 0
+    w: 1.2056
+    h: 1.2056
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 0.85
+    net: null
+  - pin: ''
+    x: 1.5
+    y: 0
+    w: 1.2056
+    h: 1.2056
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 0.85
+    net: null
+  - pin: '1'
+    x: -2.5
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: ZED_PPS_STAT
+  - pin: '2'
+    x: 0
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: EXTERNAL_SERIAL1_TXO/PPS
+  - pin: '3'
+    x: 2.5
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: EXTERNAL_SERIAL1_TXO
+  pins: {}
+  comparison:
+  - pin_or_pad_number: ''
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '1'
+    schematic_nets: []
+    pcb_nets:
+    - ZED_PPS_STAT
+    status: incomplete
+  - pin_or_pad_number: '2'
+    schematic_nets: []
+    pcb_nets:
+    - EXTERNAL_SERIAL1_TXO/PPS
+    status: incomplete
+  - pin_or_pad_number: '3'
+    schematic_nets: []
+    pcb_nets:
+    - EXTERNAL_SERIAL1_TXO
+    status: incomplete
+  - pin_or_pad_number: '4'
+    schematic_nets: []
+    pcb_nets:
+    - ESP_27/ZED_~{RESET}
+    status: incomplete
+  - pin_or_pad_number: '5'
+    schematic_nets: []
+    pcb_nets:
+    - EXTERNAL_SERIAL1_RXI/ZED_~{RESET}
+    status: incomplete
+  - pin_or_pad_number: '6'
+    schematic_nets: []
+    pcb_nets:
+    - EXTERNAL_SERIAL1_RXI
+    status: incomplete

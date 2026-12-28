@@ -114,6 +114,8 @@ Open a folder under [`parts/`](parts/) to find its README and `oomp_normalized/`
 
 ## Circuit catalogue
 
+[Browse the functional block library](parts/functional_block/README.md) by technical function. Each family lists its more specific variants and numbered examples. Open an example to find its boards, layouts and evidence.
+
 [Browse board patterns](navigation/board_pattern/CATALOGUE.md) · [Compare circuit blocks](navigation/functional_block/CATALOGUE.md) · [Check review status](report/functional_blocks/harvest/catalogue/dashboard.md)
 
 Choose a function to find boards that use it. Each board’s **Inside the board** section links its circuits, component IDs and original design taxonomy. The catalogue includes provisional examples. Review status covers CAD evidence only.

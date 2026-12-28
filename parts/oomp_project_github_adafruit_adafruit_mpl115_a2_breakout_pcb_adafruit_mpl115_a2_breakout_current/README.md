@@ -58,32 +58,32 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=60a096&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [adafruit](../../navigation/functional_block/communication/i2c/pullups/adafruit/README.md) / [adaf_60a096](../../navigation/functional_block/communication/i2c/pullups/adafruit/adaf_60a096/README.md) | [R1 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B1 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=60a096&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0033](../functional_block_communication_i2c_pullups/example/example_0033/README.md) | [R1 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
 
 ### Sensor blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · MPL115A2T1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=60a096&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [mpl115a2](../../navigation/functional_block/sensor/environmental/mpl115a2/README.md) / [adafruit](../../navigation/functional_block/sensor/environmental/mpl115a2/adafruit/README.md) / [adaf_60a096](../../navigation/functional_block/sensor/environmental/mpl115a2/adafruit/adaf_60a096/README.md) | U1 MPL115A2T1 (unmatched) · [C2 1µF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
+| [B2 · MPL115A2T1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=60a096&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [mpl115a2](../../navigation/functional_block/sensor/environmental/mpl115a2/README.md) / [example_0001](../functional_block_sensor_environmental_mpl115a2/example/example_0001/README.md) | U1 MPL115A2T1 (unmatched) · [C2 1µF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
 
 ### Analog blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=60a096&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [adafruit](../../navigation/functional_block/analog/capacitor/adafruit/README.md) / [adaf_60a096](../../navigation/functional_block/analog/capacitor/adafruit/adaf_60a096/README.md) | [C1 1µF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
-| [B4 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=60a096&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [adafruit](../../navigation/functional_block/analog/rail_bias/adafruit/README.md) / [adaf_60a096](../../navigation/functional_block/analog/rail_bias/adafruit/adaf_60a096/README.md) | [R4 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B3 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=60a096&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0187](../functional_block_analog_capacitor/example/example_0187/README.md) | [C1 1µF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
+| [B4 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=60a096&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0278](../functional_block_analog_rail_bias/example/example_0278/README.md) | [R4 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
 
 ### Connector blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=60a096&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_60a096](../../navigation/functional_block/connector/header/adafruit/adaf_60a096/README.md) | [JP1 HEADER-1X670MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B5 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=60a096&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0497](../functional_block_connector_header/example/example_0497/README.md) | [JP1 HEADER-1X670MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
 
 ### Programming blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Reset bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=60a096&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset_bias](../../navigation/functional_block/programming/reset_bias/README.md) / [adafruit](../../navigation/functional_block/programming/reset_bias/adafruit/README.md) / [adaf_60a096](../../navigation/functional_block/programming/reset_bias/adafruit/adaf_60a096/README.md) | [R3 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B6 · Reset bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=60a096&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset_bias](../../navigation/functional_block/programming/reset_bias/README.md) / [example_0029](../functional_block_programming_reset_bias/example/example_0029/README.md) | [R3 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

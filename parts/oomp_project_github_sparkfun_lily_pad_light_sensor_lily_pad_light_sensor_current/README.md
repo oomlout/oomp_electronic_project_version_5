@@ -56,13 +56,13 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Ambient light](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=be8523&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [temt6000](../../navigation/functional_block/sensor/optical/temt6000/README.md) / [sparkfun](../../navigation/functional_block/sensor/optical/temt6000/sparkfun/README.md) / [spar_be8523](../../navigation/functional_block/sensor/optical/temt6000/sparkfun/spar_be8523/README.md) | U1 TEMT6000 (unmatched) · [R1 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) |
+| [B1 · Ambient light](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=be8523&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [temt6000](../../navigation/functional_block/sensor/optical/temt6000/README.md) / [example_0004](../functional_block_sensor_optical_temt6000/example/example_0004/README.md) | U1 TEMT6000 (unmatched) · [R1 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) |
 
 ### Connector blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Sew tabs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=be8523&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [sparkfun](../../navigation/functional_block/connector/sew_tab/sparkfun/README.md) / [spar_be8523](../../navigation/functional_block/connector/sew_tab/sparkfun/spar_be8523/README.md) | LIGHT+0 SEWTAP6 (unmatched) · LIGHT-0 SEWTAP6 (unmatched) · LIGHTS0 SEWTAP6 (unmatched) |
+| [B2 · Sew tabs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=be8523&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0048](../functional_block_connector_sew_tab/example/example_0048/README.md) | LIGHT+0 SEWTAP6 (unmatched) · LIGHT-0 SEWTAP6 (unmatched) · LIGHTS0 SEWTAP6 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

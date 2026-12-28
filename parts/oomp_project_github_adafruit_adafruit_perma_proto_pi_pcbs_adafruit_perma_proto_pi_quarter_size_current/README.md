@@ -55,7 +55,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Raspberry pi](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dc5b34&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [raspberry_pi](../../navigation/functional_block/connector/raspberry_pi/README.md) / [adafruit](../../navigation/functional_block/connector/raspberry_pi/adafruit/README.md) / [adaf_dc5b34](../../navigation/functional_block/connector/raspberry_pi/adafruit/adaf_dc5b34/README.md) | JP1 RASBERRYPI_IDC (unmatched) |
+| [B1 · Raspberry pi](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dc5b34&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [raspberry_pi](../../navigation/functional_block/connector/raspberry_pi/README.md) / [example_0008](../functional_block_connector_raspberry_pi/example/example_0008/README.md) | JP1 RASBERRYPI_IDC (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

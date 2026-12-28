@@ -57,14 +57,14 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Shield link](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6980f6&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [shield_link](../../navigation/functional_block/configuration/shield_link/README.md) / [sparkfun](../../navigation/functional_block/configuration/shield_link/sparkfun/README.md) / [spar_6980f6](../../navigation/functional_block/configuration/shield_link/sparkfun/spar_6980f6/README.md) | [R1 0](https://oom.lt/electronic_resistor_0603_0_ohm) |
+| [B1 · Shield link](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6980f6&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [shield_link](../../navigation/functional_block/configuration/shield_link/README.md) / [example_0002](../functional_block_configuration_shield_link/example/example_0002/README.md) | [R1 0](https://oom.lt/electronic_resistor_0603_0_ohm) |
 
 ### Connector blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6980f6&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_6980f6](../../navigation/functional_block/connector/header/sparkfun/spar_6980f6/README.md) | [JP2 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
-| [B3 · Usb](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6980f6&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [sparkfun](../../navigation/functional_block/connector/usb/sparkfun/README.md) / [spar_6980f6](../../navigation/functional_block/connector/usb/sparkfun/spar_6980f6/README.md) | JP1 USB+SHIELDUSB-A-S-NOSILK-FEMALE (unmatched) |
+| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6980f6&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2021](../functional_block_connector_header/example/example_2021/README.md) | [JP2 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B3 · Usb](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6980f6&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0268](../functional_block_connector_usb/example/example_0268/README.md) | JP1 USB+SHIELDUSB-A-S-NOSILK-FEMALE (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

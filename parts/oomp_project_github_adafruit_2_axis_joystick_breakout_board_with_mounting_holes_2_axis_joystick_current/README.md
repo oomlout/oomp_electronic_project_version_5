@@ -79,13 +79,13 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca582c&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_ca582c](../../navigation/functional_block/connector/header/adafruit/adaf_ca582c/README.md) | [JP1 PINHD-1X5](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+| [B1 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca582c&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1034](../functional_block_connector_header/example/example_1034/README.md) | [JP1 PINHD-1X5](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
 
 ### Input blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Joystick](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca582c&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [joystick](../../navigation/functional_block/input/joystick/README.md) / [adafruit](../../navigation/functional_block/input/joystick/adafruit/README.md) / [adaf_ca582c](../../navigation/functional_block/input/joystick/adafruit/adaf_ca582c/README.md) | U1 JOYSTICKPTH (unmatched) |
+| [B2 · Joystick](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca582c&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [joystick](../../navigation/functional_block/input/joystick/README.md) / [example_0008](../functional_block_input_joystick/example/example_0008/README.md) | U1 JOYSTICKPTH (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

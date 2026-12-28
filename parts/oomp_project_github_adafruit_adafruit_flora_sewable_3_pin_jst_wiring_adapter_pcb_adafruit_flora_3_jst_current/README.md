@@ -75,7 +75,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Jst](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=901b1b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [adafruit](../../navigation/functional_block/connector/jst/adafruit/README.md) / [adaf_901b1b](../../navigation/functional_block/connector/jst/adafruit/adaf_901b1b/README.md) | CN2 JST_3PIN (unmatched) |
+| [B1 · Jst](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=901b1b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0040](../functional_block_connector_jst/example/example_0040/README.md) | CN2 JST_3PIN (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

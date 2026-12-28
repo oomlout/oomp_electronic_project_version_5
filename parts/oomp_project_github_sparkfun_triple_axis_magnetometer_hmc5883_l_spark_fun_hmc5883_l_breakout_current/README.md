@@ -59,26 +59,26 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ffc22d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [sparkfun](../../navigation/functional_block/communication/i2c/pullups/sparkfun/README.md) / [spar_ffc22d](../../navigation/functional_block/communication/i2c/pullups/sparkfun/spar_ffc22d/README.md) | R1 DNP (unmatched) · R2 DNP (unmatched) |
+| [B1 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ffc22d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0347](../functional_block_communication_i2c_pullups/example/example_0347/README.md) | R1 DNP (unmatched) · R2 DNP (unmatched) |
 
 ### Sensor blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · HMC5883LSMD](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ffc22d&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [magnetic](../../navigation/functional_block/sensor/magnetic/README.md) / [hmc5883](../../navigation/functional_block/sensor/magnetic/hmc5883/README.md) / [sparkfun](../../navigation/functional_block/sensor/magnetic/hmc5883/sparkfun/README.md) / [spar_ffc22d](../../navigation/functional_block/sensor/magnetic/hmc5883/sparkfun/spar_ffc22d/README.md) | U1 HMC5883LSMD (unmatched) · [C1 .1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
+| [B2 · HMC5883LSMD](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ffc22d&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [magnetic](../../navigation/functional_block/sensor/magnetic/README.md) / [hmc5883](../../navigation/functional_block/sensor/magnetic/hmc5883/README.md) / [example_0002](../functional_block_sensor_magnetic_hmc5883/example/example_0002/README.md) | U1 HMC5883LSMD (unmatched) · [C1 .1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
 
 ### Analog blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ffc22d&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [sparkfun](../../navigation/functional_block/analog/capacitor/sparkfun/README.md) / [spar_ffc22d](../../navigation/functional_block/analog/capacitor/sparkfun/spar_ffc22d/README.md) | [C2 .22uF](https://oom.lt/electronic_capacitor_0402_220_nano_farad) |
-| [B4 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ffc22d&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [sparkfun](../../navigation/functional_block/analog/capacitor/sparkfun/README.md) / [spar_ffc22d_b4](../../navigation/functional_block/analog/capacitor/sparkfun/spar_ffc22d_b4/README.md) | [C3 4.7uF](https://oom.lt/electronic_capacitor_0402_4_7_micro_farad) |
+| [B3 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ffc22d&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_1852](../functional_block_analog_capacitor/example/example_1852/README.md) | [C2 .22uF](https://oom.lt/electronic_capacitor_0402_220_nano_farad) |
+| [B4 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ffc22d&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_1853](../functional_block_analog_capacitor/example/example_1853/README.md) | [C3 4.7uF](https://oom.lt/electronic_capacitor_0402_4_7_micro_farad) |
 
 ### Connector blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ffc22d&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_ffc22d](../../navigation/functional_block/connector/header/sparkfun/spar_ffc22d/README.md) | [JP1 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B5 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ffc22d&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_3048](../functional_block_connector_header/example/example_3048/README.md) | [JP1 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

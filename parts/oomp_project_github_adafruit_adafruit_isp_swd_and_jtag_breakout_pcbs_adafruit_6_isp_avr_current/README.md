@@ -55,14 +55,14 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ede7ba&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_ede7ba](../../navigation/functional_block/connector/header/adafruit/adaf_ede7ba/README.md) | [JP1 PINHD-1X3CB](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
-| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ede7ba&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_ede7ba_b2](../../navigation/functional_block/connector/header/adafruit/adaf_ede7ba_b2/README.md) | [JP2 PINHD-1X3CB](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B1 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ede7ba&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1184](../functional_block_connector_header/example/example_1184/README.md) | [JP1 PINHD-1X3CB](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ede7ba&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1185](../functional_block_connector_header/example/example_1185/README.md) | [JP2 PINHD-1X3CB](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
 
 ### Programming blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Isp](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ede7ba&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [isp](../../navigation/functional_block/programming/isp/README.md) / [adafruit](../../navigation/functional_block/programming/isp/adafruit/README.md) / [adaf_ede7ba](../../navigation/functional_block/programming/isp/adafruit/adaf_ede7ba/README.md) | ISP1 AVRISP-BOX (unmatched) |
+| [B3 · Isp](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ede7ba&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [isp](../../navigation/functional_block/programming/isp/README.md) / [example_0007](../functional_block_programming_isp/example/example_0007/README.md) | ISP1 AVRISP-BOX (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

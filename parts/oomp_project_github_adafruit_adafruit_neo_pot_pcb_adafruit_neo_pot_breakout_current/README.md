@@ -58,33 +58,33 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=49c7e7&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [adafruit](../../navigation/functional_block/configuration/strap/adafruit/README.md) / [adaf_49c7e7](../../navigation/functional_block/configuration/strap/adafruit/adaf_49c7e7/README.md) | GNDJMP0 SOLDERJUMPER (unmatched) |
-| [B2 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=49c7e7&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [adafruit](../../navigation/functional_block/configuration/strap/adafruit/README.md) / [adaf_49c7e7_b2](../../navigation/functional_block/configuration/strap/adafruit/adaf_49c7e7_b2/README.md) | VCCJMP0 SOLDERJUMPER (unmatched) |
+| [B1 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=49c7e7&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0116](../functional_block_configuration_strap/example/example_0116/README.md) | GNDJMP0 SOLDERJUMPER (unmatched) |
+| [B2 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=49c7e7&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0117](../functional_block_configuration_strap/example/example_0117/README.md) | VCCJMP0 SOLDERJUMPER (unmatched) |
 
 ### Connector blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=49c7e7&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_49c7e7](../../navigation/functional_block/connector/header/adafruit/adaf_49c7e7/README.md) | [JP1 HEADER-1X676MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
-| [B4 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=49c7e7&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_49c7e7_b4](../../navigation/functional_block/connector/header/adafruit/adaf_49c7e7_b4/README.md) | [JP2 HEADER-1X676MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B3 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=49c7e7&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0409](../functional_block_connector_header/example/example_0409/README.md) | [JP1 HEADER-1X676MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B4 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=49c7e7&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0410](../functional_block_connector_header/example/example_0410/README.md) | [JP2 HEADER-1X676MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
 
 ### Indicator blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Addressable led](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=49c7e7&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [addressable_led](../../navigation/functional_block/indicator/addressable_led/README.md) / [adafruit](../../navigation/functional_block/indicator/addressable_led/adafruit/README.md) / [adaf_49c7e7](../../navigation/functional_block/indicator/addressable_led/adafruit/adaf_49c7e7/README.md) | LED1 SK6812-3535 (unmatched) |
+| [B5 · Addressable led](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=49c7e7&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [addressable_led](../../navigation/functional_block/indicator/addressable_led/README.md) / [example_0015](../functional_block_indicator_addressable_led/example/example_0015/README.md) | LED1 SK6812-3535 (unmatched) |
 
 ### Input blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Potentiometer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=49c7e7&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [potentiometer](../../navigation/functional_block/input/potentiometer/README.md) / [adafruit](../../navigation/functional_block/input/potentiometer/adafruit/README.md) / [adaf_49c7e7](../../navigation/functional_block/input/potentiometer/adafruit/adaf_49c7e7/README.md) | R1 RK09K1130D62 (unmatched) |
+| [B6 · Potentiometer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=49c7e7&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [potentiometer](../../navigation/functional_block/input/potentiometer/README.md) / [example_0001](../functional_block_input_potentiometer/example/example_0001/README.md) | R1 RK09K1130D62 (unmatched) |
 
 ### Power supply blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=49c7e7&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [adafruit](../../navigation/functional_block/power_supply/bypass/adafruit/README.md) / [adaf_49c7e7](../../navigation/functional_block/power_supply/bypass/adafruit/adaf_49c7e7/README.md) | [C1 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B7 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=49c7e7&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0373](../functional_block_power_supply_bypass/example/example_0373/README.md) | [C1 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

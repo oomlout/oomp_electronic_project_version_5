@@ -58,25 +58,25 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b16ac0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [adafruit](../../navigation/functional_block/analog/rail_bias/adafruit/README.md) / [adaf_b16ac0](../../navigation/functional_block/analog/rail_bias/adafruit/adaf_b16ac0/README.md) | [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B1 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b16ac0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0517](../functional_block_analog_rail_bias/example/example_0517/README.md) | [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
 
 ### Connector blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b16ac0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_b16ac0](../../navigation/functional_block/connector/header/adafruit/adaf_b16ac0/README.md) | [JP1 HEADER-1X870MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b16ac0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0911](../functional_block_connector_header/example/example_0911/README.md) | [JP1 HEADER-1X870MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
 
 ### Memory blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Fram](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b16ac0&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [fram](../../navigation/functional_block/memory/fram/README.md) / [adafruit](../../navigation/functional_block/memory/fram/adafruit/README.md) / [adaf_b16ac0](../../navigation/functional_block/memory/fram/adafruit/adaf_b16ac0/README.md) | U1 MB85RS64VPNF-G-JNERE1 (unmatched) |
+| [B3 · Fram](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b16ac0&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [fram](../../navigation/functional_block/memory/fram/README.md) / [example_0001](../functional_block_memory_fram/example/example_0001/README.md) | U1 MB85RS64VPNF-G-JNERE1 (unmatched) |
 
 ### Power supply blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b16ac0&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [adafruit](../../navigation/functional_block/power_supply/bypass/adafruit/README.md) / [adaf_fe2b06](../../navigation/functional_block/power_supply/bypass/adafruit/adaf_fe2b06/README.md) | [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B4 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b16ac0&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0802](../functional_block_power_supply_bypass/example/example_0802/README.md) | [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

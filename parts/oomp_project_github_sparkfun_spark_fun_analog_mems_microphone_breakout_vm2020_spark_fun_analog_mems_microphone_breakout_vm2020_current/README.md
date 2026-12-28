@@ -56,13 +56,13 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · VM2020 microphone](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca5d96&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [microphone](../../navigation/functional_block/audio/microphone/README.md) / [sparkfun](../../navigation/functional_block/audio/microphone/sparkfun/README.md) / [spar_ca5d96](../../navigation/functional_block/audio/microphone/sparkfun/spar_ca5d96/README.md) | U1 VM2020 (unmatched) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B1 · VM2020 microphone](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca5d96&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [microphone](../../navigation/functional_block/audio/microphone/README.md) / [example_0034](../functional_block_audio_microphone/example/example_0034/README.md) | U1 VM2020 (unmatched) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 ### Connector blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Differential mic output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca5d96&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_ca5d96](../../navigation/functional_block/connector/header/sparkfun/spar_ca5d96/README.md) | [J1 CONN_041X04_NO_SILK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B2 · Differential mic output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca5d96&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2684](../functional_block_connector_header/example/example_2684/README.md) | [J1 CONN_041X04_NO_SILK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

@@ -59,19 +59,19 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Gas sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9cd6a6&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [gas](../../navigation/functional_block/sensor/gas/README.md) / [mics5524](../../navigation/functional_block/sensor/gas/mics5524/README.md) / [adafruit](../../navigation/functional_block/sensor/gas/mics5524/adafruit/README.md) / [adaf_9cd6a6](../../navigation/functional_block/sensor/gas/mics5524/adafruit/adaf_9cd6a6/README.md) | U1 MiCS-5524 (unmatched) · [R1 82Ω 1%](https://oom.lt/electronic_resistor_0805_82_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B1 · Gas sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9cd6a6&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [gas](../../navigation/functional_block/sensor/gas/README.md) / [mics5524](../../navigation/functional_block/sensor/gas/mics5524/README.md) / [example_0001](../functional_block_sensor_gas_mics5524/example/example_0001/README.md) | U1 MiCS-5524 (unmatched) · [R1 82Ω 1%](https://oom.lt/electronic_resistor_0805_82_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
 
 ### Power supply blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Sensor supply](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9cd6a6&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [load_switch](../../navigation/functional_block/power_supply/load_switch/README.md) / [adafruit](../../navigation/functional_block/power_supply/load_switch/adafruit/README.md) / [adaf_9cd6a6](../../navigation/functional_block/power_supply/load_switch/adafruit/adaf_9cd6a6/README.md) | Q1 DMG3415U (unmatched) · [R3 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B2 · Sensor supply](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9cd6a6&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [load_switch](../../navigation/functional_block/power_supply/load_switch/README.md) / [example_0011](../functional_block_power_supply_load_switch/example/example_0011/README.md) | Q1 DMG3415U (unmatched) · [R3 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
 
 ### Connector blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Gas signal and enable](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9cd6a6&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_9cd6a6](../../navigation/functional_block/connector/header/adafruit/adaf_9cd6a6/README.md) | [JP2 HEADER-1X476MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B3 · Gas signal and enable](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9cd6a6&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0762](../functional_block_connector_header/example/example_0762/README.md) | [JP2 HEADER-1X476MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

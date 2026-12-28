@@ -71,13 +71,13 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6244e9&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_6244e9](../../navigation/functional_block/connector/header/sparkfun/spar_6244e9/README.md) | [J1 Conn_01x04](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B1 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6244e9&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1982](../functional_block_connector_header/example/example_1982/README.md) | [J1 Conn_01x04](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
 
 ### Input blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Rotary encoder](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6244e9&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [rotary_encoder](../../navigation/functional_block/input/rotary_encoder/README.md) / [sparkfun](../../navigation/functional_block/input/rotary_encoder/sparkfun/README.md) / [spar_6244e9](../../navigation/functional_block/input/rotary_encoder/sparkfun/spar_6244e9/README.md) | [SW1 Roller_Encoder_Switch](https://oom.lt/electronic_switch_roller_encoder_through_hole_roller_encoder_switch) |
+| [B2 · Rotary encoder](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6244e9&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [rotary_encoder](../../navigation/functional_block/input/rotary_encoder/README.md) / [example_0011](../functional_block_input_rotary_encoder/example/example_0011/README.md) | [SW1 Roller_Encoder_Switch](https://oom.lt/electronic_switch_roller_encoder_through_hole_roller_encoder_switch) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

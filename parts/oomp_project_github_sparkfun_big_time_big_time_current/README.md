@@ -75,49 +75,49 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Reset](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e7ebc1&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [sparkfun](../../navigation/functional_block/programming/reset/sparkfun/README.md) / [spar_e7ebc1](../../navigation/functional_block/programming/reset/sparkfun/spar_e7ebc1/README.md) | R1 100k (unmatched) · C1 100nF (unmatched) |
+| [B1 · Reset](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e7ebc1&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0212](../functional_block_programming_reset/example/example_0212/README.md) | R1 100k (unmatched) · C1 100nF (unmatched) |
 
 ### Controller blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · ATMEGA328P_PDIP_EZ](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e7ebc1&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [atmega328](../../navigation/functional_block/controller/microcontroller/atmega328/README.md) / [sparkfun](../../navigation/functional_block/controller/microcontroller/atmega328/sparkfun/README.md) / [spar_e7ebc1](../../navigation/functional_block/controller/microcontroller/atmega328/sparkfun/spar_e7ebc1/README.md) | U1 ATMEGA328P_PDIP_EZ (unmatched) |
+| [B2 · ATMEGA328P_PDIP_EZ](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e7ebc1&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [atmega328](../../navigation/functional_block/controller/microcontroller/atmega328/README.md) / [example_0042](../functional_block_controller_microcontroller_atmega328/example/example_0042/README.md) | U1 ATMEGA328P_PDIP_EZ (unmatched) |
 
 ### Display blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · 7-SEGMENT-4DIGIT-YOUNGSUNKIT](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e7ebc1&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [segment](../../navigation/functional_block/display/segment/README.md) / [sparkfun](../../navigation/functional_block/display/segment/sparkfun/README.md) / [spar_e7ebc1](../../navigation/functional_block/display/segment/sparkfun/spar_e7ebc1/README.md) | LED1 7-SEGMENT-4DIGIT-YOUNGSUNKIT (unmatched) |
+| [B3 · 7-SEGMENT-4DIGIT-YOUNGSUNKIT](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e7ebc1&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [segment](../../navigation/functional_block/display/segment/README.md) / [example_0014](../functional_block_display_segment/example/example_0014/README.md) | LED1 7-SEGMENT-4DIGIT-YOUNGSUNKIT (unmatched) |
 
 ### Battery blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Coin cell](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e7ebc1&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [sparkfun](../../navigation/functional_block/battery/coin_cell/sparkfun/README.md) / [spar_e7ebc1](../../navigation/functional_block/battery/coin_cell/sparkfun/spar_e7ebc1/README.md) | BAT0 BATTERYFOB (unmatched) |
+| [B4 · Coin cell](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e7ebc1&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [example_0039](../functional_block_battery_coin_cell/example/example_0039/README.md) | BAT0 BATTERYFOB (unmatched) |
 
 ### Clock blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Crystal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e7ebc1&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [crystal](../../navigation/functional_block/clock/crystal/README.md) / [sparkfun](../../navigation/functional_block/clock/crystal/sparkfun/README.md) / [spar_e7ebc1](../../navigation/functional_block/clock/crystal/sparkfun/spar_e7ebc1/README.md) | Y1 32.768kHz (unmatched) |
+| [B5 · Crystal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e7ebc1&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [crystal](../../navigation/functional_block/clock/crystal/README.md) / [example_0188](../functional_block_clock_crystal/example/example_0188/README.md) | Y1 32.768kHz (unmatched) |
 
 ### Connector blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Uart](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e7ebc1&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [uart](../../navigation/functional_block/connector/uart/README.md) / [sparkfun](../../navigation/functional_block/connector/uart/sparkfun/README.md) / [spar_e7ebc1](../../navigation/functional_block/connector/uart/sparkfun/spar_e7ebc1/README.md) | JP1 FTDI_BASICPTH (unmatched) |
+| [B6 · Uart](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e7ebc1&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [uart](../../navigation/functional_block/connector/uart/README.md) / [example_0040](../functional_block_connector_uart/example/example_0040/README.md) | JP1 FTDI_BASICPTH (unmatched) |
 
 ### Input blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e7ebc1&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [sparkfun](../../navigation/functional_block/input/switch/sparkfun/README.md) / [spar_e7ebc1](../../navigation/functional_block/input/switch/sparkfun/spar_e7ebc1/README.md) | S1 BUTTON (unmatched) |
+| [B7 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e7ebc1&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0708](../functional_block_input_switch/example/example_0708/README.md) | S1 BUTTON (unmatched) |
 
 ### Power supply blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B8 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e7ebc1&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [sparkfun](../../navigation/functional_block/power_supply/bypass/sparkfun/README.md) / [spar_e7ebc1](../../navigation/functional_block/power_supply/bypass/sparkfun/spar_e7ebc1/README.md) | C2 100nF (unmatched) |
+| [B8 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e7ebc1&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1383](../functional_block_power_supply_bypass/example/example_1383/README.md) | C2 100nF (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

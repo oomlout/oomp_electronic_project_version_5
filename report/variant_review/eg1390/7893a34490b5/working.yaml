@@ -1,0 +1,354 @@
+reference:
+  oomp_id: electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b
+  order: EG1390B
+  form: DPDT
+  footprints:
+  - EG1390
+  symbols:
+  - SWITCH_DPDTEG1390
+  - DPDT-EG1390
+  terminals:
+  - O1
+  - P1
+  - S1
+  - O2
+  - P2
+  - S2
+  span:
+  - 5.0
+  - 5.6
+  pad:
+  - 1.0
+  - 1.5
+  hole_pitch: 3.0
+  hole_diameter: 0.9
+  hole_tolerance: 0.1
+  source: E-Switch EG1390
+  page: 1
+  datasheet_sha256: 3c51535c35f38183062f5fbb3773ddbce766b337725774044aeb0645878c4fc9
+placements:
+- board: oomp_project_github_adafruit_adafruit_charger_bff_pcb_adafruit_lipoly_charger_bff_current
+  reference: SW2
+  family: EG1390
+  sources:
+    working.brd: 3b350a8fb32bad97acbd70e6f86fd7dccdd2b8da9a56eb50cabdb765807d3bf8
+    working.sch: e605034a458fc2c77e408a3ba803d7b2876f22d1c4c72a69a75fa95bae73206d
+  pcb_sha256: e155a519ca1ba8208467279a89654996750e4a7d1558372ed3c84f1f6c53055d
+  analysis_sha256: 71db7a21575f6c942c7c7d4b2291385546355bcad53021eec97d1dd3aecb3e46
+  decision: family
+  geometry: 7893a34490b5
+  wiring: a00ecfa6be76
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: consistent
+  order_confirmed: false
+  reason: EG1390 contact map consistent, nominal geometry. Representative family only.
+  oomp_id: electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b
+  footprint_name: EG1390
+  value: SWITCH_DPDTEG1390
+  symbol: working-eagle-import:SWITCH_DPDTEG1390
+  side: front
+  pads:
+  - pin: O1
+    x: -2.5
+    y: -2.8
+    w: 1.0
+    h: 1.5
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: null
+  - pin: P1
+    x: 0
+    y: -2.8
+    w: 1.0
+    h: 1.5
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: N$7
+  - pin: S1
+    x: 2.5
+    y: -2.8
+    w: 1.0
+    h: 1.5
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: VBAT
+  - pin: ''
+    x: -1.5
+    y: 0
+    w: 1.3556
+    h: 1.3556
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 1.0
+    net: null
+  - pin: ''
+    x: 1.5
+    y: 0
+    w: 1.3556
+    h: 1.3556
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 1.0
+    net: null
+  - pin: O2
+    x: -2.5
+    y: 2.8
+    w: 1.0
+    h: 1.5
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: null
+  - pin: P2
+    x: 0
+    y: 2.8
+    w: 1.0
+    h: 1.5
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: N$7
+  - pin: S2
+    x: 2.5
+    y: 2.8
+    w: 1.0
+    h: 1.5
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: VBAT
+  pins:
+    O1:
+      name: O1
+      net: null
+    O2:
+      name: O2
+      net: null
+    P1:
+      name: P1
+      net: null
+    P2:
+      name: P2
+      net: null
+    S1:
+      name: S1
+      net: VBAT
+    S2:
+      name: S2
+      net: VBAT
+  comparison:
+  - pin_or_pad_number: ''
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: O1
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: O2
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: P1
+    schematic_nets: []
+    pcb_nets:
+    - N$7
+    status: incomplete
+  - pin_or_pad_number: P2
+    schematic_nets: []
+    pcb_nets:
+    - N$7
+    status: incomplete
+  - pin_or_pad_number: S1
+    schematic_nets:
+    - VBAT
+    pcb_nets:
+    - VBAT
+    status: agree
+  - pin_or_pad_number: S2
+    schematic_nets:
+    - VBAT
+    pcb_nets:
+    - VBAT
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_pi_uart_pcb_adafruit_pi_uart_usb_c_current
+  reference: ON/OFF0
+  family: EG1390
+  sources:
+    working.brd: 638fa5c4e5600652aa98fa30bbb3069522db9c2f6d756c9ea51c47d027ce8f15
+    working.sch: d224af3e0e8660379b450a3798da1e2b595133ef42dfd796826dba945c3fdc48
+    README.upstream.md: e1d34ca0e06b3b759e91dd94a046cd4b96c4f8dc409dc9d849038850b9e5d1a4
+    license.txt: 1f63e1f4676a433423b2c2ff1ccd9e80093f341f10b81f0ac0106342bc7bbe89
+  pcb_sha256: 00963ed48f10ca17313689fdf68e13e519d6046a86a902029a3516c223fe51a0
+  analysis_sha256: 70f03df639fce712f8d347b9671d7ef39b5e81463aa40c04aba3f2fcaab7f38f
+  decision: family
+  geometry: 7893a34490b5
+  wiring: c53900ec606d
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: consistent
+  order_confirmed: false
+  reason: EG1390 contact map consistent, nominal geometry. Representative family only.
+  oomp_id: electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b
+  footprint_name: EG1390
+  value: EG1390
+  symbol: working-eagle-import:DPDT-EG1390
+  side: front
+  pads:
+  - pin: O1
+    x: -2.5
+    y: -2.8
+    w: 1.0
+    h: 1.5
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: P1
+    x: 0
+    y: -2.8
+    w: 1.0
+    h: 1.5
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: S1
+    x: 2.5
+    y: -2.8
+    w: 1.0
+    h: 1.5
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: ''
+    x: -1.5
+    y: 0
+    w: 1.3556
+    h: 1.3556
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 1.0
+    net: null
+  - pin: ''
+    x: 1.5
+    y: 0
+    w: 1.3556
+    h: 1.3556
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 1.0
+    net: null
+  - pin: O2
+    x: -2.5
+    y: 2.8
+    w: 1.0
+    h: 1.5
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: N$13
+  - pin: P2
+    x: 0
+    y: 2.8
+    w: 1.0
+    h: 1.5
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: S2
+    x: 2.5
+    y: 2.8
+    w: 1.0
+    h: 1.5
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: null
+  pins:
+    O1:
+      name: O
+      net: GND
+    P1:
+      name: P
+      net: GND
+    S1:
+      name: S
+      net: GND
+    O2:
+      name: O
+      net: null
+    P2:
+      name: P
+      net: GND
+    S2:
+      name: S
+      net: null
+  comparison:
+  - pin_or_pad_number: ''
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: O1
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: O2
+    schematic_nets: []
+    pcb_nets:
+    - N$13
+    status: incomplete
+  - pin_or_pad_number: P1
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: P2
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: S1
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: S2
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net

@@ -1,0 +1,188 @@
+reference:
+  oomp_id: electronic_switch_tactile_surface_mount_ck_kmr221nglfs
+  order: KMR221NGLFS
+  form: SPST-NO
+  footprints:
+  - BTN_KMR2_4.6X2.8
+  - KMR2
+  - SW_SPST_KMR2
+  probable_footprints:
+  - BTN_KMR2_SLIM
+  span:
+  - 4.1
+  - 1.6
+  pad:
+  - 0.9
+  - 1.0
+  page: 2
+  datasheet_sha256: 3c24b6f4cf737280f6668492955bfa694cb41865b7ef1d411b3ba681aa8a29a4
+  source: C&K B-12
+  module_sha256: 2cc4459bc6607fe6357299b7eb0ed5e1dbbfc946bf91ae2d65349ac01e0fa707
+  symbols:
+  - SWITCH_TACT_SMT4.6X2.8
+  - SPST_TACT-KMR2
+  - SWITCH_TACT_SMT_KMR2SLIM
+placements:
+- board: oomp_project_github_adafruit_feather_ice40_pcb_feather_ice40_current
+  reference: SW1
+  family: KMR2
+  sources:
+    working.kicad_pcb: 40994505a0a5daa8034593cc3dc1f24785a674ab516030b0bba5be5bf8c35f1a
+    legacy_kicad/feather_ice40.pro: ed9fdb70bb0441e30b92db8af06d5668581ef4769acb47ac0e7737abce15bec4
+    legacy_kicad/feather_ice40.sch: c2fab8126c5fb035ce52d2ab553cff50b3809b5cae8bd96150c35e8df663df88
+    legacy_kicad/fpga.sch: 2221ea326e3d7ac2179ac8e1a43e284393df46f8aaa288479c789c1541aa19e6
+    LICENSE: 7e7170e3cebf88a9f60c7b8421418323c09304da1af4d5e90f4da1dc1c8a2661
+    README.upstream.md: c9f6d1be9681228516ef2f1f30aa2907654f2953861416fc5beb5cbe7b1e18db
+  pcb_sha256: 40994505a0a5daa8034593cc3dc1f24785a674ab516030b0bba5be5bf8c35f1a
+  analysis_sha256: fae38fb2c27f04e4589c379a6374a9437d6013d9d9fc84b4590a98335a20b2b3
+  decision: review
+  geometry: 77346f4b93e5
+  wiring: da5f3b995932
+  footprint: probable
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 11.11111111
+    h_percent: 10.0
+  contacts: missing schematic pins
+  order_confirmed: false
+  reason: missing schematic pins
+  oomp_id: electronic_switch_tactile_surface_mount_ck_kmr221nglfs
+  footprint_name: Buttons_Switches_SMD:SW_SPST_KMR2
+  value: SW_SPST
+  symbol: ''
+  side: front
+  pads:
+  - pin: '1'
+    x: -2.05
+    y: -0.8
+    w: 1.0
+    h: 0.9
+    shape: rect
+    mount: smd
+    angle: 0
+    drill: null
+    net: GND
+  - pin: '1'
+    x: 2.05
+    y: -0.8
+    w: 1.0
+    h: 0.9
+    shape: rect
+    mount: smd
+    angle: 0
+    drill: null
+    net: GND
+  - pin: '2'
+    x: -2.05
+    y: 0.8
+    w: 1.0
+    h: 0.9
+    shape: rect
+    mount: smd
+    angle: 0
+    drill: null
+    net: /iceReset
+  - pin: '2'
+    x: 2.05
+    y: 0.8
+    w: 1.0
+    h: 0.9
+    shape: rect
+    mount: smd
+    angle: 0
+    drill: null
+    net: /iceReset
+  pins: {}
+  comparison:
+  - pin_or_pad_number: '1'
+    schematic_nets: []
+    pcb_nets:
+    - GND
+    status: incomplete
+  - pin_or_pad_number: '2'
+    schematic_nets: []
+    pcb_nets:
+    - /iceReset
+    status: incomplete
+- board: oomp_project_github_adafruit_feather_risc_v_pcb_feather_five_current
+  reference: SW1
+  family: KMR2
+  sources:
+    working.kicad_pcb: 0e9d0000d125a552bd7377a001198e6002829b5854dfae3842c191f01686372f
+    legacy_kicad/feather_five.pro: 27e48c20cdec1262182e6b8c8e9d1c1d6b55e390f66aa25e0369a5eb95820677
+    legacy_kicad/feather_five.sch: f83f98e8a2d8bb95b5396e956130e35a5bbd8b3887576a97e10ce710ff76d514
+    LICENSE: 7e7170e3cebf88a9f60c7b8421418323c09304da1af4d5e90f4da1dc1c8a2661
+    README.upstream.md: 2936417c8b8c977bbd63be182bfefc33441a2e5cd722d64c6711863c243d8f16
+  pcb_sha256: 0e9d0000d125a552bd7377a001198e6002829b5854dfae3842c191f01686372f
+  analysis_sha256: 45e63d35bb6de3ffd0246736b8fb54fcfe93487f7ed8dc5c139141161b46c1f1
+  decision: review
+  geometry: 77346f4b93e5
+  wiring: da5f3b995932
+  footprint: probable
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 11.11111111
+    h_percent: 10.0
+  contacts: missing schematic pins
+  order_confirmed: false
+  reason: missing schematic pins
+  oomp_id: electronic_switch_tactile_surface_mount_ck_kmr221nglfs
+  footprint_name: Buttons_Switches_SMD:SW_SPST_KMR2
+  value: SW_Push
+  symbol: ''
+  side: front
+  pads:
+  - pin: '1'
+    x: -2.05
+    y: -0.8
+    w: 1.0
+    h: 0.9
+    shape: rect
+    mount: smd
+    angle: 0
+    drill: null
+    net: GND
+  - pin: '1'
+    x: 2.05
+    y: -0.8
+    w: 1.0
+    h: 0.9
+    shape: rect
+    mount: smd
+    angle: 0
+    drill: null
+    net: GND
+  - pin: '2'
+    x: -2.05
+    y: 0.8
+    w: 1.0
+    h: 0.9
+    shape: rect
+    mount: smd
+    angle: 0
+    drill: null
+    net: /riscReset
+  - pin: '2'
+    x: 2.05
+    y: 0.8
+    w: 1.0
+    h: 0.9
+    shape: rect
+    mount: smd
+    angle: 0
+    drill: null
+    net: /riscReset
+  pins: {}
+  comparison:
+  - pin_or_pad_number: '1'
+    schematic_nets: []
+    pcb_nets:
+    - GND
+    status: incomplete
+  - pin_or_pad_number: '2'
+    schematic_nets: []
+    pcb_nets:
+    - /riscReset
+    status: incomplete

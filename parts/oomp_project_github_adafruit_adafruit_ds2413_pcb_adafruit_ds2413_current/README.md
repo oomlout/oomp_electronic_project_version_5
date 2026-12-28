@@ -56,13 +56,13 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Ds2413](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7f2605&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [io_expander](../../navigation/functional_block/communication/io_expander/README.md) / [ds2413](../../navigation/functional_block/communication/io_expander/ds2413/README.md) / [adafruit](../../navigation/functional_block/communication/io_expander/ds2413/adafruit/README.md) / [adaf_7f2605](../../navigation/functional_block/communication/io_expander/ds2413/adafruit/adaf_7f2605/README.md) | U1 DS2413 (unmatched) |
+| [B1 · Ds2413](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7f2605&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [io_expander](../../navigation/functional_block/communication/io_expander/README.md) / [ds2413](../../navigation/functional_block/communication/io_expander/ds2413/README.md) / [example_0001](../functional_block_communication_io_expander_ds2413/example/example_0001/README.md) | U1 DS2413 (unmatched) |
 
 ### Connector blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7f2605&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_7f2605](../../navigation/functional_block/connector/header/adafruit/adaf_7f2605/README.md) | [CN1 1X4-CLEANBIG](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7f2605&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0632](../functional_block_connector_header/example/example_0632/README.md) | [CN1 1X4-CLEANBIG](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

@@ -56,19 +56,19 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Ds1077](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9f963b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [oscillator](../../navigation/functional_block/clock/oscillator/README.md) / [ds1077](../../navigation/functional_block/clock/oscillator/ds1077/README.md) / [sparkfun](../../navigation/functional_block/clock/oscillator/ds1077/sparkfun/README.md) / [spar_9f963b](../../navigation/functional_block/clock/oscillator/ds1077/sparkfun/spar_9f963b/README.md) | U$1 DS1077 (unmatched) |
+| [B1 · Ds1077](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9f963b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [oscillator](../../navigation/functional_block/clock/oscillator/README.md) / [ds1077](../../navigation/functional_block/clock/oscillator/ds1077/README.md) / [example_0001](../functional_block_clock_oscillator_ds1077/example/example_0001/README.md) | U$1 DS1077 (unmatched) |
 
 ### Connector blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9f963b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_9f963b](../../navigation/functional_block/connector/header/sparkfun/spar_9f963b/README.md) | [JP1 M081X08](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9f963b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2441](../functional_block_connector_header/example/example_2441/README.md) | [JP1 M081X08](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
 
 ### Power supply blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9f963b&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [sparkfun](../../navigation/functional_block/power_supply/bypass/sparkfun/README.md) / [spar_9f963b](../../navigation/functional_block/power_supply/bypass/sparkfun/spar_9f963b/README.md) | [C1 .1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B3 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9f963b&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1240](../functional_block_power_supply_bypass/example/example_1240/README.md) | [C1 .1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

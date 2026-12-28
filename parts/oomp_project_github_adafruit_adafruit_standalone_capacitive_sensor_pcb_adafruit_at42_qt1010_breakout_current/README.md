@@ -85,25 +85,25 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Touch sensing](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d22f82&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [touch](../../navigation/functional_block/input/touch/README.md) / [at42qt1010](../../navigation/functional_block/input/touch/at42qt1010/README.md) / [adafruit](../../navigation/functional_block/input/touch/at42qt1010/adafruit/README.md) / [adaf_d22f82](../../navigation/functional_block/input/touch/at42qt1010/adafruit/adaf_d22f82/README.md) | U1 AT42QT1010 (unmatched) · SW1 Cap pad (unmatched) · [R1 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [C1 22nF](https://oom.lt/electronic_capacitor_0805_22_nano_farad) · [C3 0.1µF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
+| [B1 · Touch sensing](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d22f82&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [touch](../../navigation/functional_block/input/touch/README.md) / [at42qt1010](../../navigation/functional_block/input/touch/at42qt1010/README.md) / [example_0001](../functional_block_input_touch_at42qt1010/example/example_0001/README.md) | U1 AT42QT1010 (unmatched) · SW1 Cap pad (unmatched) · [R1 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [C1 22nF](https://oom.lt/electronic_capacitor_0805_22_nano_farad) · [C3 0.1µF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
 
 ### Indicator blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Touch LED](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d22f82&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [adafruit](../../navigation/functional_block/indicator/activity/adafruit/README.md) / [adaf_d22f82](../../navigation/functional_block/indicator/activity/adafruit/adaf_d22f82/README.md) | LED1 LS T77K-J1L2-1-0-2-R18-Z (unmatched) · [R2 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) · SJ1 LED (unmatched) |
+| [B2 · Touch LED](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d22f82&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0292](../functional_block_indicator_activity/example/example_0292/README.md) | LED1 LS T77K-J1L2-1-0-2-R18-Z (unmatched) · [R2 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) · SJ1 LED (unmatched) |
 
 ### Configuration blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Mode](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d22f82&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode](../../navigation/functional_block/configuration/mode/README.md) / [adafruit](../../navigation/functional_block/configuration/mode/adafruit/README.md) / [adaf_d22f82](../../navigation/functional_block/configuration/mode/adafruit/adaf_d22f82/README.md) | SJ2 MODE (unmatched) |
+| [B3 · Mode](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d22f82&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode](../../navigation/functional_block/configuration/mode/README.md) / [example_0033](../functional_block_configuration_mode/example/example_0033/README.md) | SJ2 MODE (unmatched) |
 
 ### Connector blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Touch output and LED](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d22f82&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_d22f82](../../navigation/functional_block/connector/header/adafruit/adaf_d22f82/README.md) | [JP1 HEADER-1X476MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B4 · Touch output and LED](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d22f82&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1072](../functional_block_connector_header/example/example_1072/README.md) | [JP1 HEADER-1X476MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

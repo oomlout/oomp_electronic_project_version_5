@@ -1,0 +1,129 @@
+reference:
+  oomp_id: electronic_switch_tactile_surface_mount_ck_kmr221nglfs
+  order: KMR221NGLFS
+  form: SPST-NO
+  footprints:
+  - BTN_KMR2_4.6X2.8
+  - KMR2
+  - SW_SPST_KMR2
+  probable_footprints:
+  - BTN_KMR2_SLIM
+  span:
+  - 4.1
+  - 1.6
+  pad:
+  - 0.9
+  - 1.0
+  page: 2
+  datasheet_sha256: 3c24b6f4cf737280f6668492955bfa694cb41865b7ef1d411b3ba681aa8a29a4
+  source: C&K B-12
+  module_sha256: 2cc4459bc6607fe6357299b7eb0ed5e1dbbfc946bf91ae2d65349ac01e0fa707
+  symbols:
+  - SWITCH_TACT_SMT4.6X2.8
+  - SPST_TACT-KMR2
+  - SWITCH_TACT_SMT_KMR2SLIM
+placements:
+- board: oomp_project_github_adafruit_adafruit_qt_py_esp32_c3_pcb_adafruit_qt_py_esp32_c3_current
+  reference: Q2
+  family: KMR2
+  sources:
+    working.brd: d9c5620930ac3b6500380f162366b1ce9b0c7a8be83dd7ec99f57aa68e0df580
+    working.sch: 63abf3c6cfcdb395d58183ce560a01dfced6e0fa0d6fadd27339aaee45e66a95
+  pcb_sha256: 9ed9cd6e2201dd5f3cd2b6f781c97255da7828f5ee939c2c0cce8631f4e44f4f
+  analysis_sha256: 42c67a916def3021fa84815fd5955ff6817270a804a1136479c9163cd7673489
+  decision: family
+  geometry: 11ab8e8a7c3e
+  wiring: c417b19a8d45
+  footprint: probable
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.025
+    w_percent: 0.0
+    h_percent: 15.0
+  contacts: consistent
+  order_confirmed: false
+  reason: KMR2 contact map consistent, probable geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_ck_kmr221nglfs
+  footprint_name: BTN_KMR2_SLIM
+  value: reset
+  symbol: working-eagle-import:SWITCH_TACT_SMT_KMR2SLIM
+  side: front
+  pads:
+  - pin: A'
+    x: -2.05
+    y: -0.825
+    w: 0.9
+    h: 0.85
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: ~{RESET}
+  - pin: A
+    x: 2.05
+    y: -0.825
+    w: 0.9
+    h: 0.85
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: ~{RESET}
+  - pin: B'
+    x: -2.05
+    y: 0.825
+    w: 0.9
+    h: 0.85
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: B
+    x: 2.05
+    y: 0.825
+    w: 0.9
+    h: 0.85
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  pins:
+    A:
+      name: P
+      net: ~{RESET}
+    A':
+      name: P1
+      net: ~{RESET}
+    B:
+      name: S
+      net: GND
+    B':
+      name: S1
+      net: GND
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - ~{RESET}
+    pcb_nets:
+    - ~{RESET}
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - ~{RESET}
+    pcb_nets:
+    - ~{RESET}
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree

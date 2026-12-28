@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Point
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [test](../functional_block_test/README.md) / [point](../functional_block_test_point/README.md)
 
-[functional_block_test_point](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 2c77ef](../oomp_project_github_sparkfun_spark_fun_analog_mems_microphone_breakout_sph8878_lr5_h_1_spark_fun_analog_mems_microphone_breakout_sph8878_lr5_h_1_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_analog_mems_microphone_breakout_sph8878_lr5_h_1_spark_fun_analog_mems_microphone_breakout_sph8878_lr5_h_1_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/test/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun Analog MEMS Microphone Breakout SPH8878 LR5 H 1 · B4
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/test/point/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Analog MEMS Microphone Breakout SPH8878 LR5 H 1 · 2c77ef](../oomp_project_github_sparkfun_spark_fun_analog_mems_microphone_breakout_sph8878_lr5_h_1_spark_fun_analog_mems_microphone_breakout_sph8878_lr5_h_1_current/README.md) | [B4](../oomp_project_github_sparkfun_spark_fun_analog_mems_microphone_breakout_sph8878_lr5_h_1_spark_fun_analog_mems_microphone_breakout_sph8878_lr5_h_1_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -58,19 +58,19 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · I2C header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e59407&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [header](../../navigation/functional_block/connector/i2c/header/README.md) / [sparkfun](../../navigation/functional_block/connector/i2c/header/sparkfun/README.md) / [spar_e59407](../../navigation/functional_block/connector/i2c/header/sparkfun/spar_e59407/README.md) | [JP1 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B1 · I2C header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e59407&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [header](../../navigation/functional_block/connector/i2c/header/README.md) / [example_0003](../functional_block_connector_i2c_header/example/example_0003/README.md) | [JP1 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
 
 ### Sensor blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Si7021](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e59407&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [si7021](../../navigation/functional_block/sensor/environmental/si7021/README.md) / [sparkfun](../../navigation/functional_block/sensor/environmental/si7021/sparkfun/README.md) / [spar_e59407](../../navigation/functional_block/sensor/environmental/si7021/sparkfun/spar_e59407/README.md) | U1 SI7021 (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B2 · Si7021](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e59407&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [si7021](../../navigation/functional_block/sensor/environmental/si7021/README.md) / [example_0005](../functional_block_sensor_environmental_si7021/example/example_0005/README.md) | U1 SI7021 (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 ### Communication blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e59407&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [sparkfun](../../navigation/functional_block/communication/i2c/pullups/sparkfun/README.md) / [spar_e59407](../../navigation/functional_block/communication/i2c/pullups/sparkfun/spar_e59407/README.md) | [R1 4.7K](https://oom.lt/electronic_resistor_0603_4700_ohm) · [R2 4.7K](https://oom.lt/electronic_resistor_0603_4700_ohm) · SJ1 SOLDERJUMPER_2WAYPASTE1&amp;2&amp;3 (unmatched) |
+| [B3 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e59407&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0321](../functional_block_communication_i2c_pullups/example/example_0321/README.md) | [R1 4.7K](https://oom.lt/electronic_resistor_0603_4700_ohm) · [R2 4.7K](https://oom.lt/electronic_resistor_0603_4700_ohm) · SJ1 SOLDERJUMPER_2WAYPASTE1&amp;2&amp;3 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

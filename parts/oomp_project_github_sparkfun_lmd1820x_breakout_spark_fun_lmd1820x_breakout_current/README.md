@@ -56,13 +56,13 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · LMD1820X](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca7233&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [lmd1820x](../../navigation/functional_block/drive/motor/lmd1820x/README.md) / [sparkfun](../../navigation/functional_block/drive/motor/lmd1820x/sparkfun/README.md) / [spar_ca7233](../../navigation/functional_block/drive/motor/lmd1820x/sparkfun/spar_ca7233/README.md) | U$1 LMD1820X (unmatched) |
+| [B1 · LMD1820X](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca7233&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [lmd1820x](../../navigation/functional_block/drive/motor/lmd1820x/README.md) / [example_0001](../functional_block_drive_motor_lmd1820x/example/example_0001/README.md) | U$1 LMD1820X (unmatched) |
 
 ### Connector blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca7233&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_ca7233](../../navigation/functional_block/connector/header/sparkfun/spar_ca7233/README.md) | [JP1 M11PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_11_pin) |
+| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca7233&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2685](../functional_block_connector_header/example/example_2685/README.md) | [JP1 M11PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_11_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

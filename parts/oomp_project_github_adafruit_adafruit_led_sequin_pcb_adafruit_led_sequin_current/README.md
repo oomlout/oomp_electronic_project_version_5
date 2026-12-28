@@ -79,7 +79,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · LED and resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f60678&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [led](../../navigation/functional_block/drive/led/README.md) / [adafruit](../../navigation/functional_block/drive/led/adafruit/README.md) / [adaf_f60678](../../navigation/functional_block/drive/led/adafruit/adaf_f60678/README.md) | [LED1 LEDSMT1206](https://oom.lt/electronic_led_1206) · R1 R-US_R0603 (unmatched) |
+| [B1 · LED and resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f60678&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [led](../../navigation/functional_block/drive/led/README.md) / [example_0002](../functional_block_drive_led/example/example_0002/README.md) | [LED1 LEDSMT1206](https://oom.lt/electronic_led_1206) · R1 R-US_R0603 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

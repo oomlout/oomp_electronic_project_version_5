@@ -1,0 +1,1997 @@
+reference:
+  oomp_id: electronic_switch_tactile_surface_mount_ck_kmr221nglfs
+  order: KMR221NGLFS
+  form: SPST-NO
+  footprints:
+  - BTN_KMR2_4.6X2.8
+  - KMR2
+  - SW_SPST_KMR2
+  probable_footprints:
+  - BTN_KMR2_SLIM
+  span:
+  - 4.1
+  - 1.6
+  pad:
+  - 0.9
+  - 1.0
+  page: 2
+  datasheet_sha256: 3c24b6f4cf737280f6668492955bfa694cb41865b7ef1d411b3ba681aa8a29a4
+  source: C&K B-12
+  module_sha256: 2cc4459bc6607fe6357299b7eb0ed5e1dbbfc946bf91ae2d65349ac01e0fa707
+  symbols:
+  - SWITCH_TACT_SMT4.6X2.8
+  - SPST_TACT-KMR2
+  - SWITCH_TACT_SMT_KMR2SLIM
+placements:
+- board: oomp_project_github_adafruit_adafruit_amg8833_breakout_pcb_adafruit_amg8833_feather_wing_current
+  reference: SW1
+  family: KMR2
+  sources:
+    working.brd: 0b0215431ed88ce1ce408ea99e4b2bf9109f467690b4fd00f8d7b6ede3fd5c06
+    working.sch: 1d32209c4173ec7002987cd1ff1e472630a0e9815094804dac9234a7146b2d41
+    README.upstream.md: d2739b737165d79491c1d9141ab13096bf672838a37f1da88b9309f218ea6da5
+    license.txt: 1f63e1f4676a433423b2c2ff1ccd9e80093f341f10b81f0ac0106342bc7bbe89
+  pcb_sha256: df3095ba57735241f4801265eee927546961ae48a1264d83cf7ae963f3eff266
+  analysis_sha256: 741b1f74e280afd28b37754383aa2845f4114e7f0859608a08b590d21713b9a9
+  decision: family
+  geometry: 922ecb4146a2
+  wiring: 9c95c710e279
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: consistent
+  order_confirmed: false
+  reason: KMR2 contact map consistent, nominal geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_ck_kmr221nglfs
+  footprint_name: BTN_KMR2_4.6X2.8
+  value: SWITCH_TACT_SMT4.6X2.8
+  symbol: working-eagle-import:SWITCH_TACT_SMT4.6X2.8
+  side: front
+  pads:
+  - pin: A'
+    x: -2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A
+    x: 2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: B'
+    x: -2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET
+  - pin: B
+    x: 2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: GND
+    B:
+      name: S
+      net: RESET
+    B':
+      name: S1
+      net: RESET
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - RESET
+    pcb_nets:
+    - RESET
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - RESET
+    pcb_nets:
+    - RESET
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_bluefruit_le_shield_pcb_adafruit_bluefruit_le_shield_current
+  reference: SW1
+  family: KMR2
+  sources:
+    working.brd: 2e279ad0a320e45d85c59d3ebdcc6b26e1b4f0f82eadad6e4d082c574408312b
+    working.sch: 8cfd68e10bb322ac68083cba386ed6ae333208535f0c917fa2e6d39cb044a047
+    README.upstream.md: 35d368d360066f6ebd41ad8b3387913df327e65356fa46f4339cf376432f18d0
+    license.txt: 1f63e1f4676a433423b2c2ff1ccd9e80093f341f10b81f0ac0106342bc7bbe89
+  pcb_sha256: df55d7dbd4cea06eec76c251ac9a9d027ce38ed4413de19e7766708b2c11522f
+  analysis_sha256: 14b527f7299af5480fcf33c63e3b29be7d640851c0605cc5217d570c37cefb74
+  decision: family
+  geometry: 922ecb4146a2
+  wiring: 9c95c710e279
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: consistent
+  order_confirmed: false
+  reason: KMR2 contact map consistent, nominal geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_ck_kmr221nglfs
+  footprint_name: BTN_KMR2_4.6X2.8
+  value: KMR2
+  symbol: working-eagle-import:SWITCH_TACT_SMT4.6X2.8
+  side: front
+  pads:
+  - pin: A'
+    x: -2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: DFU
+  - pin: A
+    x: 2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: DFU
+  - pin: B'
+    x: -2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: B
+    x: 2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  pins:
+    A:
+      name: P
+      net: DFU
+    A':
+      name: P1
+      net: DFU
+    B:
+      name: S
+      net: GND
+    B':
+      name: S1
+      net: GND
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - DFU
+    pcb_nets:
+    - DFU
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - DFU
+    pcb_nets:
+    - DFU
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_bluefruit_le_usb_friend_and_sniffer_pcb_adafruit_bluefruit_le_usb_friend_current
+  reference: SW1
+  family: KMR2
+  sources:
+    working.brd: c96d0e515d4ce620e225149a763a52dc4464020acf25ad5f64519acdd30bd699
+    working.sch: ec0a80693f8ee89861b72e2ef1ce40d43751396542187a3684f6ded6dbedf2d9
+  pcb_sha256: 21a578bafba6e7ad6271957b20c32249d161a405cda6bf7d2edcc0b1fbb9febf
+  analysis_sha256: 7afc2eb3d424796b17d662e981ea170dcb1d8247f363d8488193223b36f8fa4a
+  decision: family
+  geometry: 922ecb4146a2
+  wiring: 9c95c710e279
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: consistent
+  order_confirmed: false
+  reason: KMR2 contact map consistent, nominal geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_ck_kmr221nglfs
+  footprint_name: BTN_KMR2_4.6X2.8
+  value: KMR2
+  symbol: working-eagle-import:SWITCH_TACT_SMT4.6X2.8
+  side: front
+  pads:
+  - pin: A'
+    x: -2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: BOOTLOADER
+  - pin: A
+    x: 2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: BOOTLOADER
+  - pin: B'
+    x: -2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: B
+    x: 2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  pins:
+    A:
+      name: P
+      net: BOOTLOADER
+    A':
+      name: P1
+      net: BOOTLOADER
+    B:
+      name: S
+      net: GND
+    B':
+      name: S1
+      net: GND
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - BOOTLOADER
+    pcb_nets:
+    - BOOTLOADER
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - BOOTLOADER
+    pcb_nets:
+    - BOOTLOADER
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_dc_stepper_motor_feather_wing_pcb_adafruit_dc_stepper_wing_current
+  reference: SW1
+  family: KMR2
+  sources:
+    working.brd: 5d4a5ff73240128a695bb3920afe95e8bed847b5fa546b0e3cff9abfc9974a25
+    working.sch: e9e6c441b93369bf65b8b0f1760ab8688b50c1267c1448a146bb8623121d1b38
+  pcb_sha256: 3baaea817749a5899e83f46af9096a5dc6d607286e2388fe1d74700650d9d4e9
+  analysis_sha256: e7f57df265043e5782baf15cd1b60b2805cf6d1ffc28bdf634171a2460883907
+  decision: family
+  geometry: 922ecb4146a2
+  wiring: 9c95c710e279
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: consistent
+  order_confirmed: false
+  reason: KMR2 contact map consistent, nominal geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_ck_kmr221nglfs
+  footprint_name: BTN_KMR2_4.6X2.8
+  value: SWITCH_TACT_SMT4.6X2.8
+  symbol: working-eagle-import:SWITCH_TACT_SMT4.6X2.8
+  side: front
+  pads:
+  - pin: A'
+    x: -2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A
+    x: 2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: B'
+    x: -2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: N$32
+  - pin: B
+    x: 2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: N$32
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: GND
+    B:
+      name: S
+      net: null
+    B':
+      name: S1
+      net: null
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets: []
+    pcb_nets:
+    - N$32
+    status: incomplete
+  - pin_or_pad_number: B'
+    schematic_nets: []
+    pcb_nets:
+    - N$32
+    status: incomplete
+- board: oomp_project_github_adafruit_adafruit_flora_bluefruit_le_pcb_adafruit_flora_ble_friend_current
+  reference: DFU0
+  family: KMR2
+  sources:
+    working.brd: 3b1f21469ea9db0af9966a16f749075802b80298ccb49999649c9b1b1baed37d
+    working.sch: 4ea7bb32acd0c2e810b715bbd813d568eb956032e064e37f855bc3a9aa57ad3c
+    README.upstream.md: 1ac5f9c98ddee1702528164f488fd3f518e29c0d597fef50ffd47cc1a8432cb6
+    license.txt: 1f63e1f4676a433423b2c2ff1ccd9e80093f341f10b81f0ac0106342bc7bbe89
+  pcb_sha256: 4a4cd12033a6284c387d3507b1f4f0c61ee645ab24fd78ba95b4e34640061f6f
+  analysis_sha256: 50fd60ff847f6b1484a4e2133fbcb24a651f5f520be37ba2b688fb9e6f56ad17
+  decision: family
+  geometry: 922ecb4146a2
+  wiring: 9c95c710e279
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: consistent
+  order_confirmed: false
+  reason: KMR2 contact map consistent, nominal geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_ck_kmr221nglfs
+  footprint_name: BTN_KMR2_4.6X2.8
+  value: KMR2
+  symbol: working-eagle-import:SWITCH_TACT_SMT4.6X2.8
+  side: front
+  pads:
+  - pin: A'
+    x: -2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: DFU
+  - pin: A
+    x: 2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: DFU
+  - pin: B'
+    x: -2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: B
+    x: 2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  pins:
+    A:
+      name: P
+      net: DFU
+    A':
+      name: P1
+      net: DFU
+    B:
+      name: S
+      net: GND
+    B':
+      name: S1
+      net: GND
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - DFU
+    pcb_nets:
+    - DFU
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - DFU
+    pcb_nets:
+    - DFU
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_fona_800_gsm_breakout_pcb_adafruit_fona_800_gsm_breakout_current
+  reference: SW1
+  family: KMR2
+  sources:
+    working.brd: 89525e10a96d0da896c4f44498c02de10fd969e122f6bb058979dfb44203a2a5
+    working.sch: 118959bb891c7cc518890ad3aa94361fc211766d05d2ac9f4bf4aee52611e9b1
+  pcb_sha256: c08983e5175e3f14daf2c968bdbb9ca89d1d7e42b21f45713bd5d6d148b82d57
+  analysis_sha256: bf9a13197986d0144a6464cbdb8d8830f7e22841244a4c6a608650b9929d8c88
+  decision: family
+  geometry: 922ecb4146a2
+  wiring: 9c95c710e279
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: consistent
+  order_confirmed: false
+  reason: KMR2 contact map consistent, nominal geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_ck_kmr221nglfs
+  footprint_name: BTN_KMR2_4.6X2.8
+  value: KMR2
+  symbol: working-eagle-import:SWITCH_TACT_SMT4.6X2.8
+  side: front
+  pads:
+  - pin: A'
+    x: -2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A
+    x: 2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: B'
+    x: -2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: PWRKEY
+  - pin: B
+    x: 2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: PWRKEY
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: GND
+    B:
+      name: S
+      net: PWRKEY
+    B':
+      name: S1
+      net: PWRKEY
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - PWRKEY
+    pcb_nets:
+    - PWRKEY
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - PWRKEY
+    pcb_nets:
+    - PWRKEY
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_fona_808_breakout_pcb_adafruit_sim808_breakout_current
+  reference: SW1
+  family: KMR2
+  sources:
+    working.brd: fcff91468d4bc25636443715d843deeac5c6b68b7737db6c27f76db1482e7e44
+    working.sch: b0fe002cb787032aa8f21c20161a0e73e7937c20dc125ff6f8f255188c6e8d3f
+    README.upstream.md: fe742c750631c6240360068c35cd4b575609224f839e324eee4788ca61e4e702
+    license.txt: 1f63e1f4676a433423b2c2ff1ccd9e80093f341f10b81f0ac0106342bc7bbe89
+  pcb_sha256: e0cec28485d8885a7b1d63e6dc8f1aa31d3091e00a1423b7a8d4a7c3486c1772
+  analysis_sha256: b1e7983c9428edbc0c0e940db641ad19d3e4034c59ab302a8a6ee2bb0da902d7
+  decision: family
+  geometry: 922ecb4146a2
+  wiring: 9c95c710e279
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: consistent
+  order_confirmed: false
+  reason: KMR2 contact map consistent, nominal geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_ck_kmr221nglfs
+  footprint_name: BTN_KMR2_4.6X2.8
+  value: KMR2
+  symbol: working-eagle-import:SWITCH_TACT_SMT4.6X2.8
+  side: front
+  pads:
+  - pin: A'
+    x: -2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A
+    x: 2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: B'
+    x: -2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: PWRKEY
+  - pin: B
+    x: 2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: PWRKEY
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: GND
+    B:
+      name: S
+      net: PWRKEY
+    B':
+      name: S1
+      net: PWRKEY
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - PWRKEY
+    pcb_nets:
+    - PWRKEY
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - PWRKEY
+    pcb_nets:
+    - PWRKEY
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_fona_simcom_3_g_breakout_pcb_adafruit_fona_sim5320_3_g_breakout_current
+  reference: SW1
+  family: KMR2
+  sources:
+    working.brd: 5ddbc4efd7972cf8418b54ef2cf5fb09a17a9b18701e453dc612cda82be9b7cc
+    working.sch: c74400abb83b81355c8add0d3402cfdb489612ac27dd181998f1bac6b3fee853
+    README.upstream.md: e80f73a3be78f23463a43064de25378b04fdf0e14368ac7a5ca60f25ba6b1f8c
+    license.txt: 1f63e1f4676a433423b2c2ff1ccd9e80093f341f10b81f0ac0106342bc7bbe89
+  pcb_sha256: 2334ac356a1001759dda114909b369a10674d348b2b18631181411491e00dd81
+  analysis_sha256: 3a20d54f7ba854d5ccb77324fdfac97a815624a911f4c20649b6e4dfd0c366d1
+  decision: family
+  geometry: 922ecb4146a2
+  wiring: 9c95c710e279
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: consistent
+  order_confirmed: false
+  reason: KMR2 contact map consistent, nominal geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_ck_kmr221nglfs
+  footprint_name: BTN_KMR2_4.6X2.8
+  value: KMR2
+  symbol: working-eagle-import:SWITCH_TACT_SMT4.6X2.8
+  side: front
+  pads:
+  - pin: A'
+    x: -2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A
+    x: 2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: B'
+    x: -2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: PWRKEY
+  - pin: B
+    x: 2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: PWRKEY
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: GND
+    B:
+      name: S
+      net: PWRKEY
+    B':
+      name: S1
+      net: PWRKEY
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - PWRKEY
+    pcb_nets:
+    - PWRKEY
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - PWRKEY
+    pcb_nets:
+    - PWRKEY
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_gemma_pcb_adafruit_gemma_current
+  reference: Q1
+  family: KMR2
+  sources:
+    working.brd: 0956bd858ba17418f4336ada1eccbd5dd6bf34e9ae29d8f1131c1e03efa3a263
+    working.sch: 910586b96a8d41033df8287ea82f0193ffdc00d800b21325914b7ec9e897aa5a
+  pcb_sha256: 70221ba3af431c1beba62667d2f6349f6795f0d7dce9ca8186ae84025db8601f
+  analysis_sha256: e92575174e29ec558969c10fda9034d0d5720e44355ad0b987b05b833817b005
+  decision: review
+  geometry: 922ecb4146a2
+  wiring: 9c95c710e279
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: missing net corroboration
+  order_confirmed: false
+  reason: missing net corroboration
+  oomp_id: electronic_switch_tactile_surface_mount_ck_kmr221nglfs
+  footprint_name: BTN_KMR2_4.6X2.8
+  value: reset
+  symbol: working-eagle-import:SWITCH_TACT_SMT4.6X2.8
+  side: front
+  pads:
+  - pin: A'
+    x: -2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: N$1
+  - pin: A
+    x: 2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: N$1
+  - pin: B'
+    x: -2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: B
+    x: 2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  pins:
+    A:
+      name: P
+      net: null
+    A':
+      name: P1
+      net: null
+    B:
+      name: S
+      net: null
+    B':
+      name: S1
+      net: null
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets: []
+    pcb_nets:
+    - N$1
+    status: incomplete
+  - pin_or_pad_number: A'
+    schematic_nets: []
+    pcb_nets:
+    - N$1
+    status: incomplete
+  - pin_or_pad_number: B
+    schematic_nets: []
+    pcb_nets:
+    - GND
+    status: incomplete
+  - pin_or_pad_number: B'
+    schematic_nets: []
+    pcb_nets:
+    - GND
+    status: incomplete
+- board: oomp_project_github_adafruit_adafruit_huzzah_esp8266_basic_breakout_pcb_adafruit_huzzah_esp8266_basic_breakout_current
+  reference: SW1
+  family: KMR2
+  sources: &id001
+    working.brd: 30a6c1d6b62715a4249f0da8ddace19663c9ba22662ebe5df11258240a4519ad
+    working.sch: 3e74c15dfd6894622c74b0b09ba75799ebda84f43aca6c342c7b07c5d5115c65
+    README.upstream.md: d125a3dc44edf9e817b7e70bc3b2d1cb836ea08481ab954cfd5161287b4488c7
+    license.txt: 1f63e1f4676a433423b2c2ff1ccd9e80093f341f10b81f0ac0106342bc7bbe89
+  pcb_sha256: 756c8557f42f825b7dbfb48eb9ef6c6c38ad03a78077f5621f790d7ab0c59220
+  analysis_sha256: c2c57acf19bf4c7caef9235d09243672999dfabc44ba4edefed5267d477b87b5
+  decision: family
+  geometry: 922ecb4146a2
+  wiring: 9c95c710e279
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: consistent
+  order_confirmed: false
+  reason: KMR2 contact map consistent, nominal geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_ck_kmr221nglfs
+  footprint_name: BTN_KMR2_4.6X2.8
+  value: KMR2
+  symbol: working-eagle-import:SWITCH_TACT_SMT4.6X2.8
+  side: front
+  pads:
+  - pin: A'
+    x: -2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A
+    x: 2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: B'
+    x: -2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET
+  - pin: B
+    x: 2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: GND
+    B:
+      name: S
+      net: RESET
+    B':
+      name: S1
+      net: RESET
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - RESET
+    pcb_nets:
+    - RESET
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - RESET
+    pcb_nets:
+    - RESET
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_huzzah_esp8266_basic_breakout_pcb_adafruit_huzzah_esp8266_basic_breakout_current
+  reference: SW2
+  family: KMR2
+  sources: *id001
+  pcb_sha256: 756c8557f42f825b7dbfb48eb9ef6c6c38ad03a78077f5621f790d7ab0c59220
+  analysis_sha256: c2c57acf19bf4c7caef9235d09243672999dfabc44ba4edefed5267d477b87b5
+  decision: family
+  geometry: 922ecb4146a2
+  wiring: 9c95c710e279
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: consistent
+  order_confirmed: false
+  reason: KMR2 contact map consistent, nominal geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_ck_kmr221nglfs
+  footprint_name: BTN_KMR2_4.6X2.8
+  value: KMR2
+  symbol: working-eagle-import:SWITCH_TACT_SMT4.6X2.8
+  side: front
+  pads:
+  - pin: A'
+    x: -2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A
+    x: 2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: B'
+    x: -2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GPIO0
+  - pin: B
+    x: 2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GPIO0
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: GND
+    B:
+      name: S
+      net: GPIO0
+    B':
+      name: S1
+      net: GPIO0
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - GPIO0
+    pcb_nets:
+    - GPIO0
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - GPIO0
+    pcb_nets:
+    - GPIO0
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_mini_current
+  reference: RESET0
+  family: KMR2
+  sources:
+    working.brd: 2655d844ee008e311990b0786293608b46478387bd541d455f2da9101ee2a39a
+    working.sch: e7db73acc7f044e49aa6d7197f3c33bc5826612444aa6861911eb515124f5282
+  pcb_sha256: 4574d1009f2096aaed656a151036ff47e3077c95c3ed20b305635adb6156c3e9
+  analysis_sha256: a6c81b8a278e2568175624311a08cd2ebd0229d1654b4ac45657456aa0903043
+  decision: family
+  geometry: 922ecb4146a2
+  wiring: 9c95c710e279
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: consistent
+  order_confirmed: false
+  reason: KMR2 contact map consistent, nominal geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_ck_kmr221nglfs
+  footprint_name: BTN_KMR2_4.6X2.8
+  value: KMR2
+  symbol: working-eagle-import:SWITCH_TACT_SMT4.6X2.8
+  side: front
+  pads:
+  - pin: A'
+    x: -2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A
+    x: 2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: B'
+    x: -2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET
+  - pin: B
+    x: 2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: GND
+    B:
+      name: S
+      net: RESET
+    B':
+      name: S1
+      net: RESET
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - RESET
+    pcb_nets:
+    - RESET
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - RESET
+    pcb_nets:
+    - RESET
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_pro_trinket_pcbs_adafruit_pro_trinket_3v3_current
+  reference: Q1
+  family: KMR2
+  sources:
+    working.brd: d048477a81cd08ee6971012802683f6f78a79e5850ecf7d324aafe03eeac9ddd
+    working.sch: a480c6603e00640b22a920ab17db6621fe9c089e13397ccf727baa8da5bd0e46
+    README.upstream.md: 4ff0affa56034b0ffb36b712beffba4e1439d808ecc976880f0ef6da055c212c
+    license.txt: 1f63e1f4676a433423b2c2ff1ccd9e80093f341f10b81f0ac0106342bc7bbe89
+  pcb_sha256: 4c6ca1fa7effea3a05905d2705c3412c3ae3a393f888a2818f1eab1a1f1412c2
+  analysis_sha256: 742cf422f49a50583414c528f3a0eeec46b518f62ab46aa849ca49eff5053573
+  decision: family
+  geometry: 922ecb4146a2
+  wiring: 9c95c710e279
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: consistent
+  order_confirmed: false
+  reason: KMR2 contact map consistent, nominal geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_ck_kmr221nglfs
+  footprint_name: BTN_KMR2_4.6X2.8
+  value: reset
+  symbol: working-eagle-import:SWITCH_TACT_SMT4.6X2.8
+  side: front
+  pads:
+  - pin: A'
+    x: -2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET
+  - pin: A
+    x: 2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET
+  - pin: B'
+    x: -2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: B
+    x: 2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  pins:
+    A:
+      name: P
+      net: RESET
+    A':
+      name: P1
+      net: RESET
+    B:
+      name: S
+      net: null
+    B':
+      name: S1
+      net: null
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - RESET
+    pcb_nets:
+    - RESET
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - RESET
+    pcb_nets:
+    - RESET
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets: []
+    pcb_nets:
+    - GND
+    status: incomplete
+  - pin_or_pad_number: B'
+    schematic_nets: []
+    pcb_nets:
+    - GND
+    status: incomplete
+- board: oomp_project_github_adafruit_adafruit_pro_trinket_pcbs_adafruit_pro_trinket_5v0_current
+  reference: Q1
+  family: KMR2
+  sources:
+    working.brd: 94508718c904a62b34be5a734519ea1a3ef4ce1ddfdbf54a2f0ed9e62d513cef
+    working.sch: a17e043959f0483a34e2095bc6d811e85c98214d47b6f7ae2705b080ef4bdce2
+    README.upstream.md: 4ff0affa56034b0ffb36b712beffba4e1439d808ecc976880f0ef6da055c212c
+    license.txt: 1f63e1f4676a433423b2c2ff1ccd9e80093f341f10b81f0ac0106342bc7bbe89
+  pcb_sha256: b6c97ca5ca691d41da858196777cda02e42409b167688280a168bdda94e21230
+  analysis_sha256: 74989a11a436a002c36f24700a600dcdd8aeaafeb8325ac7af4e517facab732d
+  decision: family
+  geometry: 922ecb4146a2
+  wiring: 9c95c710e279
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: consistent
+  order_confirmed: false
+  reason: KMR2 contact map consistent, nominal geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_ck_kmr221nglfs
+  footprint_name: BTN_KMR2_4.6X2.8
+  value: reset
+  symbol: working-eagle-import:SWITCH_TACT_SMT4.6X2.8
+  side: front
+  pads:
+  - pin: A'
+    x: -2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET
+  - pin: A
+    x: 2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET
+  - pin: B'
+    x: -2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: B
+    x: 2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  pins:
+    A:
+      name: P
+      net: RESET
+    A':
+      name: P1
+      net: RESET
+    B:
+      name: S
+      net: null
+    B':
+      name: S1
+      net: null
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - RESET
+    pcb_nets:
+    - RESET
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - RESET
+    pcb_nets:
+    - RESET
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets: []
+    pcb_nets:
+    - GND
+    status: incomplete
+  - pin_or_pad_number: B'
+    schematic_nets: []
+    pcb_nets:
+    - GND
+    status: incomplete
+- board: oomp_project_github_adafruit_adafruit_pwm_servo_feather_wing_pcb_pwmservo_featherwing_current
+  reference: SW1
+  family: KMR2
+  sources:
+    working.brd: 82a3ba32ba34d7b0ec53b80754e3c157f4628186704cf7a3c0475dc1780926ef
+    working.sch: e1994ae676b6674c31f28163dd72b4ef4af8ab612868549310a5221f6f60842d
+    README.upstream.md: 3561ae4425e02b0e44f3b7c75daf61c3d8a4c03276b9c3664042379e0698ba50
+    license.txt: 1f63e1f4676a433423b2c2ff1ccd9e80093f341f10b81f0ac0106342bc7bbe89
+  pcb_sha256: ab36d3b2672dd17c35275de925108af51c7d7597d161fd5b8de088aa9be1e8c7
+  analysis_sha256: 85365e79b5d7f3fa08eb85b6fe74eaaa694cc429096036625eb862b603403806
+  decision: family
+  geometry: 922ecb4146a2
+  wiring: 9c95c710e279
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: consistent
+  order_confirmed: false
+  reason: KMR2 contact map consistent, nominal geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_ck_kmr221nglfs
+  footprint_name: BTN_KMR2_4.6X2.8
+  value: SWITCH_TACT_SMT4.6X2.8
+  symbol: working-eagle-import:SWITCH_TACT_SMT4.6X2.8
+  side: front
+  pads:
+  - pin: A'
+    x: -2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A
+    x: 2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: B'
+    x: -2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: N$32
+  - pin: B
+    x: 2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: N$32
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: GND
+    B:
+      name: S
+      net: null
+    B':
+      name: S1
+      net: null
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets: []
+    pcb_nets:
+    - N$32
+    status: incomplete
+  - pin_or_pad_number: B'
+    schematic_nets: []
+    pcb_nets:
+    - N$32
+    status: incomplete
+- board: oomp_project_github_adafruit_adafruit_trinket_pcb_adafruit_trinket_3_3_v_current
+  reference: Q1
+  family: KMR2
+  sources:
+    working.brd: db7ccece4c834fc60ba2de70e28f02e840218ac10e72419056762ab83e623f5d
+    working.sch: f4df6e24d8184a366493e35983bea52ecfc862d5de8c3de1a0f3f83e1c8702c3
+  pcb_sha256: 06b6dbbf422fd11980cf58b44b4b4a0001da8f6084034070312a997b88859691
+  analysis_sha256: 6aa613dfa6226d3a0f31d3116a4dfc083db29345a8e5624a1b25cafb08b0457f
+  decision: family
+  geometry: 922ecb4146a2
+  wiring: 9c95c710e279
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: consistent
+  order_confirmed: false
+  reason: KMR2 contact map consistent, nominal geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_ck_kmr221nglfs
+  footprint_name: BTN_KMR2_4.6X2.8
+  value: reset
+  symbol: working-eagle-import:SWITCH_TACT_SMT4.6X2.8
+  side: front
+  pads:
+  - pin: A'
+    x: -2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET
+  - pin: A
+    x: 2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET
+  - pin: B'
+    x: -2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: B
+    x: 2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  pins:
+    A:
+      name: P
+      net: RESET
+    A':
+      name: P1
+      net: RESET
+    B:
+      name: S
+      net: null
+    B':
+      name: S1
+      net: null
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - RESET
+    pcb_nets:
+    - RESET
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - RESET
+    pcb_nets:
+    - RESET
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets: []
+    pcb_nets:
+    - GND
+    status: incomplete
+  - pin_or_pad_number: B'
+    schematic_nets: []
+    pcb_nets:
+    - GND
+    status: incomplete
+- board: oomp_project_github_adafruit_adafruit_trinket_pcb_adafruit_trinket_3_v_micro_usb_current
+  reference: Q1
+  family: KMR2
+  sources:
+    working.brd: e221898e574058f46a0d9250fec6e9f5aa246fb794e1d50700edb843a45393f7
+    working.sch: 5cabb5eee2e3c875eda37d70d6b6ba2370f63b219d0c4f90b1d6228b286bb59a
+  pcb_sha256: c648b753763739dc2626fcaacf95fe451caaebc19bd0b07f687d3a38a3991cc4
+  analysis_sha256: 5677ac4204ecb6e2dce668b7147179b8d8b1dd4f34fd123e5ceb0bf5cb910a66
+  decision: family
+  geometry: 922ecb4146a2
+  wiring: 9c95c710e279
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: consistent
+  order_confirmed: false
+  reason: KMR2 contact map consistent, nominal geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_ck_kmr221nglfs
+  footprint_name: BTN_KMR2_4.6X2.8
+  value: reset
+  symbol: working-eagle-import:SWITCH_TACT_SMT4.6X2.8
+  side: front
+  pads:
+  - pin: A'
+    x: -2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET
+  - pin: A
+    x: 2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET
+  - pin: B'
+    x: -2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: B
+    x: 2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  pins:
+    A:
+      name: P
+      net: RESET
+    A':
+      name: P1
+      net: RESET
+    B:
+      name: S
+      net: null
+    B':
+      name: S1
+      net: null
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - RESET
+    pcb_nets:
+    - RESET
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - RESET
+    pcb_nets:
+    - RESET
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets: []
+    pcb_nets:
+    - GND
+    status: incomplete
+  - pin_or_pad_number: B'
+    schematic_nets: []
+    pcb_nets:
+    - GND
+    status: incomplete
+- board: oomp_project_github_adafruit_adafruit_trinket_pcb_adafruit_trinket_5_v_current
+  reference: Q1
+  family: KMR2
+  sources:
+    working.brd: fff107ed41c974a45c402e759c11379c9bd246e0b3d69be4b017f31692bd4c16
+    working.sch: 23dfd1e2a6e5458b9b22f53eadcb6d3ec83b6b90b4853026d18674860c95b92a
+  pcb_sha256: 5b67b8dddeda9095795999a29a369435c0fd5ae7d2b3c3db2525fcbf7e23329e
+  analysis_sha256: f5e9c53f3c83e3c7eb9f1dd03569c4bdd9452d8ec36490bedf28ce69a8adbb52
+  decision: family
+  geometry: 922ecb4146a2
+  wiring: 9c95c710e279
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: consistent
+  order_confirmed: false
+  reason: KMR2 contact map consistent, nominal geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_ck_kmr221nglfs
+  footprint_name: BTN_KMR2_4.6X2.8
+  value: reset
+  symbol: working-eagle-import:SWITCH_TACT_SMT4.6X2.8
+  side: front
+  pads:
+  - pin: A'
+    x: -2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET
+  - pin: A
+    x: 2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET
+  - pin: B'
+    x: -2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: B
+    x: 2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  pins:
+    A:
+      name: P
+      net: RESET
+    A':
+      name: P1
+      net: RESET
+    B:
+      name: S
+      net: null
+    B':
+      name: S1
+      net: null
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - RESET
+    pcb_nets:
+    - RESET
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - RESET
+    pcb_nets:
+    - RESET
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets: []
+    pcb_nets:
+    - GND
+    status: incomplete
+  - pin_or_pad_number: B'
+    schematic_nets: []
+    pcb_nets:
+    - GND
+    status: incomplete
+- board: oomp_project_github_adafruit_adafruit_trinket_pcb_adafruit_trinket_5_v_micro_usb_current
+  reference: Q1
+  family: KMR2
+  sources:
+    working.brd: 691f503b5ef1d4c0041da5963683920fd2df14d7542baffe9672bffdf4c93da8
+    working.sch: 94d88f39df87b14cf64898db78b72a386573ee410c1967a2960d9c1e4dd6ff39
+  pcb_sha256: 0da953332caf85a37e779a422196e6ab038a25c259324b49ba3f70eced2bdd71
+  analysis_sha256: a262dd530fe9ebcd802467597028fb66c8a64235520266f8b610eee441729a2a
+  decision: family
+  geometry: 922ecb4146a2
+  wiring: 9c95c710e279
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: consistent
+  order_confirmed: false
+  reason: KMR2 contact map consistent, nominal geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_ck_kmr221nglfs
+  footprint_name: BTN_KMR2_4.6X2.8
+  value: reset
+  symbol: working-eagle-import:SWITCH_TACT_SMT4.6X2.8
+  side: front
+  pads:
+  - pin: A'
+    x: -2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET
+  - pin: A
+    x: 2.05
+    y: -0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET
+  - pin: B'
+    x: -2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: B
+    x: 2.05
+    y: 0.8
+    w: 0.9
+    h: 1.0
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  pins:
+    A:
+      name: P
+      net: RESET
+    A':
+      name: P1
+      net: RESET
+    B:
+      name: S
+      net: null
+    B':
+      name: S1
+      net: null
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - RESET
+    pcb_nets:
+    - RESET
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - RESET
+    pcb_nets:
+    - RESET
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets: []
+    pcb_nets:
+    - GND
+    status: incomplete
+  - pin_or_pad_number: B'
+    schematic_nets: []
+    pcb_nets:
+    - GND
+    status: incomplete

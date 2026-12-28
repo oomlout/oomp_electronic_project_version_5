@@ -84,26 +84,26 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · RTC_PCF8523T](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d99f8e&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [realtime](../../navigation/functional_block/clock/realtime/README.md) / [pcf8523](../../navigation/functional_block/clock/realtime/pcf8523/README.md) / [adafruit](../../navigation/functional_block/clock/realtime/pcf8523/adafruit/README.md) / [adaf_d99f8e](../../navigation/functional_block/clock/realtime/pcf8523/adafruit/adaf_d99f8e/README.md) | IC1 RTC_PCF8523T (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
-| [B3 · Crystal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d99f8e&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [crystal](../../navigation/functional_block/clock/crystal/README.md) / [adafruit](../../navigation/functional_block/clock/crystal/adafruit/README.md) / [adaf_2400cf](../../navigation/functional_block/clock/crystal/adafruit/adaf_2400cf/README.md) | Q1 32.768 (unmatched) |
+| [B1 · RTC_PCF8523T](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d99f8e&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [realtime](../../navigation/functional_block/clock/realtime/README.md) / [pcf8523](../../navigation/functional_block/clock/realtime/pcf8523/README.md) / [example_0009](../functional_block_clock_realtime_pcf8523/example/example_0009/README.md) | IC1 RTC_PCF8523T (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B3 · Crystal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d99f8e&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [crystal](../../navigation/functional_block/clock/crystal/README.md) / [example_0016](../functional_block_clock_crystal/example/example_0016/README.md) | Q1 32.768 (unmatched) |
 
 ### Battery blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Coin cell](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d99f8e&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [adafruit](../../navigation/functional_block/battery/coin_cell/adafruit/README.md) / [adaf_4afe56_b5](../../navigation/functional_block/battery/coin_cell/adafruit/adaf_4afe56_b5/README.md) | B1 CR1220 (unmatched) |
+| [B2 · Coin cell](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d99f8e&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [example_0007](../functional_block_battery_coin_cell/example/example_0007/README.md) | B1 CR1220 (unmatched) |
 
 ### Connector blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Raspberry pi](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d99f8e&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [host](../../navigation/functional_block/connector/host/README.md) / [raspberry_pi](../../navigation/functional_block/connector/host/raspberry_pi/README.md) / [adafruit](../../navigation/functional_block/connector/host/raspberry_pi/adafruit/README.md) / [adaf_fc2ba5](../../navigation/functional_block/connector/host/raspberry_pi/adafruit/adaf_fc2ba5/README.md) | RPI1 RASPBERRYPI_2X3 (unmatched) |
+| [B4 · Raspberry pi](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d99f8e&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [host](../../navigation/functional_block/connector/host/README.md) / [raspberry_pi](../../navigation/functional_block/connector/host/raspberry_pi/README.md) / [example_0023](../functional_block_connector_host_raspberry_pi/example/example_0023/README.md) | RPI1 RASPBERRYPI_2X3 (unmatched) |
 
 ### Power supply blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Series resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d99f8e&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [series_resistor](../../navigation/functional_block/power_supply/series_resistor/README.md) / [adafruit](../../navigation/functional_block/power_supply/series_resistor/adafruit/README.md) / [adaf_d99f8e](../../navigation/functional_block/power_supply/series_resistor/adafruit/adaf_d99f8e/README.md) | [R1 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) |
+| [B5 · Series resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d99f8e&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [series_resistor](../../navigation/functional_block/power_supply/series_resistor/README.md) / [example_0001](../functional_block_power_supply_series_resistor/example/example_0001/README.md) | [R1 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

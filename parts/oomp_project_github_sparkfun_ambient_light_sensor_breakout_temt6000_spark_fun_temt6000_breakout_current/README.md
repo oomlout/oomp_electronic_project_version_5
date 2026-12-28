@@ -56,13 +56,13 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Ambient light](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=78439c&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [temt6000](../../navigation/functional_block/sensor/optical/temt6000/README.md) / [sparkfun](../../navigation/functional_block/sensor/optical/temt6000/sparkfun/README.md) / [spar_78439c](../../navigation/functional_block/sensor/optical/temt6000/sparkfun/spar_78439c/README.md) | U1 TEMT6000 (unmatched) · [R1 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) |
+| [B1 · Ambient light](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=78439c&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [temt6000](../../navigation/functional_block/sensor/optical/temt6000/README.md) / [example_0002](../functional_block_sensor_optical_temt6000/example/example_0002/README.md) | U1 TEMT6000 (unmatched) · [R1 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) |
 
 ### Connector blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Light sensor output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=78439c&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_78439c](../../navigation/functional_block/connector/header/sparkfun/spar_78439c/README.md) | [JP4 M03PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B2 · Light sensor output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=78439c&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2143](../functional_block_connector_header/example/example_2143/README.md) | [JP4 M03PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

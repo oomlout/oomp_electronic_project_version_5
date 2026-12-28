@@ -59,26 +59,26 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8fa362&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [sparkfun](../../navigation/functional_block/indicator/activity/sparkfun/README.md) / [spar_8fa362](../../navigation/functional_block/indicator/activity/sparkfun/spar_8fa362/README.md) | [LED1 GREEN](https://oom.lt/electronic_led_1206_green) · [R2 200](https://oom.lt/electronic_resistor_0402_200_ohm) |
+| [B1 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8fa362&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0701](../functional_block_indicator_activity/example/example_0701/README.md) | [LED1 GREEN](https://oom.lt/electronic_led_1206_green) · [R2 200](https://oom.lt/electronic_resistor_0402_200_ohm) |
 
 ### Analog blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8fa362&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [sparkfun](../../navigation/functional_block/analog/capacitor/sparkfun/README.md) / [spar_8fa362](../../navigation/functional_block/analog/capacitor/sparkfun/spar_8fa362/README.md) | [C2 1uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) |
-| [B3 · Resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8fa362&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [sparkfun](../../navigation/functional_block/analog/resistor/sparkfun/README.md) / [spar_8fa362](../../navigation/functional_block/analog/resistor/sparkfun/spar_8fa362/README.md) | [R1 499k](https://oom.lt/electronic_resistor_0402_499000_ohm) |
+| [B2 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8fa362&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_1370](../functional_block_analog_capacitor/example/example_1370/README.md) | [C2 1uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) |
+| [B3 · Resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8fa362&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0966](../functional_block_analog_resistor/example/example_0966/README.md) | [R1 499k](https://oom.lt/electronic_resistor_0402_499000_ohm) |
 
 ### Connector blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8fa362&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [sparkfun](../../navigation/functional_block/connector/contact/sparkfun/README.md) / [spar_8fa362](../../navigation/functional_block/connector/contact/sparkfun/spar_8fa362/README.md) | JP7 M03SMD_RA_MALE_POST (unmatched) |
+| [B4 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8fa362&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0345](../functional_block_connector_contact/example/example_0345/README.md) | JP7 M03SMD_RA_MALE_POST (unmatched) |
 
 ### Input blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8fa362&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [sparkfun](../../navigation/functional_block/input/switch/sparkfun/README.md) / [spar_8fa362](../../navigation/functional_block/input/switch/sparkfun/spar_8fa362/README.md) | S1 SWITCH-SPSTSMD (unmatched) |
+| [B5 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8fa362&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0604](../functional_block_input_switch/example/example_0604/README.md) | S1 SWITCH-SPSTSMD (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

@@ -53,7 +53,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Sew tabs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b9cbac&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [sparkfun](../../navigation/functional_block/connector/sew_tab/sparkfun/README.md) / [spar_b9cbac](../../navigation/functional_block/connector/sew_tab/sparkfun/spar_b9cbac/README.md) | U$10 SEWTAP6 (unmatched) · U$3 SEWTAP6 (unmatched) · U$4 SEWTAP6 (unmatched) · U$5 SEWTAP6 (unmatched) · U$8 SEWTAP6 (unmatched) · U$9 SEWTAP6 (unmatched) |
+| [B1 · Sew tabs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b9cbac&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0046](../functional_block_connector_sew_tab/example/example_0046/README.md) | U$10 SEWTAP6 (unmatched) · U$3 SEWTAP6 (unmatched) · U$4 SEWTAP6 (unmatched) · U$5 SEWTAP6 (unmatched) · U$8 SEWTAP6 (unmatched) · U$9 SEWTAP6 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

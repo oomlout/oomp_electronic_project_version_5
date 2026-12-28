@@ -1,0 +1,70 @@
+# Proposed starting vocabulary. These are review hints, not approved component assignments.
+schema: 1
+status: proposed
+# Necessity and quantity belong to the consuming block. Store board, block,
+# reference, pins, nets, direction and evidence separately for every use.
+roles:
+  - id: component_role_programming_reset_switch
+    name: Reset switch
+    purpose: Lets the user drive a reset input to its asserted level.
+    check: Trace the switch to the reset pin and establish the other contact's rail.
+    exclude: Boot-select switches and general-purpose buttons.
+  - id: component_role_programming_reset_bias_resistor
+    name: Reset bias resistor
+    purpose: Sets the reset line's resting voltage.
+    check: Verify a direct path from the reset pin through the resistor to supply or ground.
+    attributes: [pull_direction, reference_rail]
+    exclude: A resistor in series with a boot switch.
+  - id: component_role_power_supply_regulating_element
+    name: Regulating element
+    purpose: Maintains the output rail as the load changes.
+    check: Identify input, output, control or reference connections and verify the device function.
+    exclude: A series diode that merely drops voltage.
+  - id: component_role_power_supply_input_bypass_capacitor
+    name: Input bypass capacitor
+    purpose: Provides local charge at the supply input.
+    check: Confirm the input rail, return, placement and circuit context.
+    exclude: A remote capacitor that merely shares the rail.
+  - id: component_role_power_supply_output_bypass_capacitor
+    name: Output bypass capacitor
+    purpose: Supplies short load transients on the output side.
+    check: Confirm the regulator output, return and local intent before assigning the role.
+    exclude: A downstream load bypass with no evidence of regulator association.
+  - id: component_role_indicator_led
+    name: Indicator LED
+    purpose: Shows power, activity or state.
+    check: Trace the current path to the circuit whose state it displays.
+    exclude: Primary illumination loads.
+  - id: component_role_indicator_current_limiting_resistor
+    name: LED current-limiting resistor
+    purpose: Limits current flowing through an LED.
+    check: Show that the LED current flows through this resistor.
+    exclude: A bias resistor on the driver input.
+  - id: component_role_communication_i2c_bus_pull_up_resistor
+    name: I²C bus pull-up resistor
+    purpose: Returns an open-drain bus line to its high state.
+    check: Verify SDA or SCL and trace any enable jumper to the correct rail.
+    attributes: [signal, reference_rail, jumper_state]
+    exclude: Address straps and unrelated pull-ups.
+  - id: component_role_communication_i2c_address_strap
+    name: Address strap
+    purpose: Selects a hardware bus address.
+    check: Trace the configuration link to a documented address input and its available logic levels.
+    exclude: Interface selection links with no address effect.
+  - id: component_role_connector_usb_receptacle
+    name: USB receptacle
+    purpose: Provides the physical USB connection.
+    check: Verify the connector pinout and distinguish data from power-only use.
+    attributes: [connector_type, data_capability]
+    exclude: Unverified footprints or host-side plugs.
+  - id: component_role_connector_usb_cc_termination_resistor
+    name: USB-C CC termination resistor
+    purpose: Biases a configuration channel for connection detection.
+    check: Trace the individual CC pin and resistor to the appropriate rail.
+    attributes: [cc_pin, pull_direction]
+    exclude: A resistor identified only by its resistance.
+  - id: component_role_connector_usb_data_line_protection
+    name: USB data-line protection device
+    purpose: Diverts transient energy away from the data interface.
+    check: Verify the protected lines, clamp path and device function.
+    exclude: Series resistors and common-mode filters alone.

@@ -1,0 +1,3542 @@
+reference:
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  order: EVQ-Q2K02W
+  form: SPST-NO
+  footprints:
+  - EVQ-Q2
+  probable_footprints:
+  - EVQ-Q2_SMALLER
+  span:
+  - 6.8
+  - 4.0
+  pad:
+  - 3.2
+  - 1.0
+  page: 3
+  datasheet_sha256: e52225d0f27ee446fdf789efd0ebd7ce6c8488bfdbe8d7e05bfe7596b36de361
+  source: Panasonic No. 3
+  module_sha256: 10b69f1b34f8126f5e2e406919b4bb9869ffb0181c2f0c070d7a8b810e1b8681
+  symbols:
+  - SWITCH_TACT_SMT
+  - SPST_TACT-EVQQ2
+  - EVQQ2
+  - SWITCH_TACT_SMT_EVQQ2_SMALL
+placements:
+- board: oomp_project_github_adafruit_adafruit_16_channel_pwm_servo_shield_adafruit_pwm_servo_shield_current
+  reference: SW1
+  family: EVQ-Q2
+  sources:
+    working.brd: b2c1eff187ccad00a2ae81a73607a2bfac460a120a1a96bedc729f15a2c8232b
+    working.sch: d6f9b41e4c9e61a9a058abe46bee149af1bcc43a0b95e3044b80b6d69a053ad9
+  pcb_sha256: 9ac979c2565a2bd8ae4bbb1542bd3d5ac3cb04d3c6f7c098513d9300d4cddc8e
+  analysis_sha256: e120c4d5e2b17243bfb064a86008f8ae2698ec2b3f4be4c1ada5664261717e74
+  decision: family
+  geometry: 8a3e0e205083
+  wiring: 2070682db960
+  footprint: minimum met
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 20.0
+  contacts: consistent
+  order_confirmed: false
+  reason: EVQ-Q2 contact map consistent, minimum met geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  footprint_name: EVQ-Q2
+  value: SPST_TACT-EVQQ2
+  symbol: working-eagle-import:SPST_TACT-EVQQ2
+  side: front
+  pads:
+  - pin: B
+    x: -3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: N$139
+  - pin: B'
+    x: 3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: N$139
+  - pin: A
+    x: -3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A'
+    x: 3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: GND
+    B:
+      name: S
+      net: null
+    B':
+      name: S1
+      net: null
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets: []
+    pcb_nets:
+    - N$139
+    status: incomplete
+  - pin_or_pad_number: B'
+    schematic_nets: []
+    pcb_nets:
+    - N$139
+    status: incomplete
+- board: oomp_project_github_adafruit_adafruit_1_8_tft_shield_pcb_adafruit_1_8_tftshield_current
+  reference: U$4
+  family: EVQ-Q2
+  sources:
+    working.brd: 6c41836634021ba84eefdff0b896b95db277ec29bdb30b89071760905d51c4ae
+    working.sch: a81c2b1a4221e6b9eb49eca170bc2aaf2e9cc7231253b3aa1cb27f5a8e162003
+  pcb_sha256: c45fd43e6d503c6a6228ffa5c2d87a2a14fd5360705193e9899581e60651fe93
+  analysis_sha256: 1af3a734eb082293f20855e1e678cf70db762f7978d7404f593c0f83cddf9087
+  decision: family
+  geometry: 8a3e0e205083
+  wiring: 2070682db960
+  footprint: minimum met
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 20.0
+  contacts: consistent
+  order_confirmed: false
+  reason: EVQ-Q2 contact map consistent, minimum met geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  footprint_name: EVQ-Q2
+  value: EVQQ2
+  symbol: working-eagle-import:EVQQ2
+  side: front
+  pads:
+  - pin: B
+    x: -3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET_5V
+  - pin: B'
+    x: 3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET_5V
+  - pin: A
+    x: -3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A'
+    x: 3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: GND
+    B:
+      name: S
+      net: RESET_5V
+    B':
+      name: S1
+      net: RESET_5V
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - RESET_5V
+    pcb_nets:
+    - RESET_5V
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - RESET_5V
+    pcb_nets:
+    - RESET_5V
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_2_8_tft_shield_v2_pcb_adafruit_tftcaptouchshield_current
+  reference: SW1
+  family: EVQ-Q2
+  sources:
+    working.brd: 9a6b02324d94ae1cf94b6eb5e05c24dfb311d33bf1365960e4e35619f643fcc6
+    working.sch: 7cdddbdac46ffe2e72a609432a0e45c1e4e965426b7e309d8a46802974ce3ed4
+  pcb_sha256: d7cf1a04a077f792c385f9f34b5579ccfec87e21743e1cc555281742a542080c
+  analysis_sha256: 3ca214fc628a91760e30365766f8999dc42cf3abe9733312ef3cac2d92e73887
+  decision: family
+  geometry: 8a3e0e205083
+  wiring: 2070682db960
+  footprint: minimum met
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 20.0
+  contacts: consistent
+  order_confirmed: false
+  reason: EVQ-Q2 contact map consistent, minimum met geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  footprint_name: EVQ-Q2
+  value: SPST_TACT-EVQQ2
+  symbol: working-eagle-import:SPST_TACT-EVQQ2
+  side: front
+  pads:
+  - pin: B
+    x: -3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: ~{RESET}
+  - pin: B'
+    x: 3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: ~{RESET}
+  - pin: A
+    x: -3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A'
+    x: 3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: GND
+    B:
+      name: S
+      net: ~{RESET}
+    B':
+      name: S1
+      net: ~{RESET}
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - ~{RESET}
+    pcb_nets:
+    - ~{RESET}
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - ~{RESET}
+    pcb_nets:
+    - ~{RESET}
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_2_8_tft_shield_v2_pcb_adafruit_tfttouchshield_current
+  reference: SW1
+  family: EVQ-Q2
+  sources:
+    working.brd: cf15d413b50183abbfc9fc2695223f10a527b3bc97590af3f756e75c046a8fb1
+    working.sch: f625c663c80c7f19de03d6c5ba59014e42b1d16827f2ef790bc5d196aeced517
+  pcb_sha256: ca88f73c50bec297955f1da6782161011623571167dc8e402517b078a1338474
+  analysis_sha256: f10d8e0e93648bdee9efa5cc55a1c6d186d870b78e6bff011fa9eba647b7d507
+  decision: family
+  geometry: 8a3e0e205083
+  wiring: 2070682db960
+  footprint: minimum met
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 20.0
+  contacts: consistent
+  order_confirmed: false
+  reason: EVQ-Q2 contact map consistent, minimum met geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  footprint_name: EVQ-Q2
+  value: SPST_TACT-EVQQ2
+  symbol: working-eagle-import:SPST_TACT-EVQQ2
+  side: front
+  pads:
+  - pin: B
+    x: -3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: N$8
+  - pin: B'
+    x: 3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: N$8
+  - pin: A
+    x: -3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A'
+    x: 3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: GND
+    B:
+      name: S
+      net: null
+    B':
+      name: S1
+      net: null
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets: []
+    pcb_nets:
+    - N$8
+    status: incomplete
+  - pin_or_pad_number: B'
+    schematic_nets: []
+    pcb_nets:
+    - N$8
+    status: incomplete
+- board: oomp_project_github_adafruit_adafruit_atmega32u4_breakout_board_atmega32u4_breakout_current
+  reference: BOOT0
+  family: EVQ-Q2
+  sources:
+    working.brd: d7f76e026f082dcf50a89c55bd4be96be25bb059b928d991a92f5a3af4ac207a
+    working.sch: ac845f78ff8a403c52de5a85ac59f26ccf291841582f59de6fd0d0f1cb2e9eef
+  pcb_sha256: eedd6353d1af26e6059645cfff7bd349ef63d7cd858c36b282eadb0f71aed472
+  analysis_sha256: c3ac8d56a1bc0135e22a38b70019447d558f6b7f1f67d3fe61a6c3e75db92e16
+  decision: family
+  geometry: 8a3e0e205083
+  wiring: 2070682db960
+  footprint: minimum met
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 20.0
+  contacts: consistent
+  order_confirmed: false
+  reason: EVQ-Q2 contact map consistent, minimum met geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  footprint_name: EVQ-Q2
+  value: EVQQ2
+  symbol: working-eagle-import:EVQQ2
+  side: front
+  pads:
+  - pin: B
+    x: -3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: B'
+    x: 3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A
+    x: -3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RST
+  - pin: A'
+    x: 3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RST
+  pins:
+    A:
+      name: P
+      net: RST
+    A':
+      name: P1
+      net: RST
+    B:
+      name: S
+      net: GND
+    B':
+      name: S1
+      net: GND
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - RST
+    pcb_nets:
+    - RST
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - RST
+    pcb_nets:
+    - RST
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_bluefruit_ez_link_shield_pcb_adafruit_ez_link_shield_current
+  reference: SW3
+  family: EVQ-Q2
+  sources:
+    working.brd: d6329c97ce8c55dc8dfdcc41912f34d75c7a1f54be5a6347349bd20e3aa34f20
+    working.sch: ee0e24a763c1fa59fb26ad599c10d9c01784eeaf398f0a5eb381a9ec6f8cef9f
+    README.upstream.md: 0d8f4202405ccaa9406835d09d156fa04b72c10488133a31dbc110d3415af2a1
+    license.txt: 1f63e1f4676a433423b2c2ff1ccd9e80093f341f10b81f0ac0106342bc7bbe89
+  pcb_sha256: 534e6e4531adc9a7635aa09258dd75cf48027273a0b050de1bdc1b918d0bbbfb
+  analysis_sha256: d99dba8fcece561b4e2ac1fe4ee51944366eed4d87b9382fdfe54a83137b2528
+  decision: family
+  geometry: 8a3e0e205083
+  wiring: 2070682db960
+  footprint: minimum met
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 20.0
+  contacts: consistent
+  order_confirmed: false
+  reason: EVQ-Q2 contact map consistent, minimum met geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  footprint_name: EVQ-Q2
+  value: SPST_TACT-EVQQ2
+  symbol: working-eagle-import:SPST_TACT-EVQQ2
+  side: front
+  pads:
+  - pin: B
+    x: -3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: /RESET
+  - pin: B'
+    x: 3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: /RESET
+  - pin: A
+    x: -3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A'
+    x: 3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: GND
+    B:
+      name: S
+      net: /RESET
+    B':
+      name: S1
+      net: /RESET
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - /RESET
+    pcb_nets:
+    - /RESET
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - /RESET
+    pcb_nets:
+    - /RESET
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_bluefruit_le_shield_pcb_adafruit_bluefruit_le_shield_current
+  reference: SW2
+  family: EVQ-Q2
+  sources:
+    working.brd: 2e279ad0a320e45d85c59d3ebdcc6b26e1b4f0f82eadad6e4d082c574408312b
+    working.sch: 8cfd68e10bb322ac68083cba386ed6ae333208535f0c917fa2e6d39cb044a047
+    README.upstream.md: 35d368d360066f6ebd41ad8b3387913df327e65356fa46f4339cf376432f18d0
+    license.txt: 1f63e1f4676a433423b2c2ff1ccd9e80093f341f10b81f0ac0106342bc7bbe89
+  pcb_sha256: df55d7dbd4cea06eec76c251ac9a9d027ce38ed4413de19e7766708b2c11522f
+  analysis_sha256: 14b527f7299af5480fcf33c63e3b29be7d640851c0605cc5217d570c37cefb74
+  decision: family
+  geometry: 8a3e0e205083
+  wiring: 2070682db960
+  footprint: minimum met
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 20.0
+  contacts: consistent
+  order_confirmed: false
+  reason: EVQ-Q2 contact map consistent, minimum met geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  footprint_name: EVQ-Q2
+  value: Tactile
+  symbol: working-eagle-import:SWITCH_TACT_SMT
+  side: front
+  pads:
+  - pin: B
+    x: -3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET
+  - pin: B'
+    x: 3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET
+  - pin: A
+    x: -3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A'
+    x: 3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: GND
+    B:
+      name: S
+      net: RESET
+    B':
+      name: S1
+      net: RESET
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - RESET
+    pcb_nets:
+    - RESET
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - RESET
+    pcb_nets:
+    - RESET
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_cc3000_shield_pcb_adafruit_cc3000_shield_current
+  reference: SW1
+  family: EVQ-Q2
+  sources:
+    working.brd: c7fc96fc427e0c3b8d4683105e4f0eed9d639371bfd0d2a377d62f752e64b68f
+    working.sch: c9f3532bf04326cad05c2a95f25417f3a65629ecf79273db31bce6526bdd8d3f
+    README.upstream.md: b5d558c65f7072ca1f3ca27070c737db6873434ec308b3c5a2f750e75ca39338
+    license.txt: 1f63e1f4676a433423b2c2ff1ccd9e80093f341f10b81f0ac0106342bc7bbe89
+  pcb_sha256: b3a9b2d57e8ed20b80ee429bc58c9bcd58d2ba0633acbfa851d9d2807296b964
+  analysis_sha256: e6fefd1955e7a044fff72b9066c37da31b03f21c68210258dddc4dd225e0020b
+  decision: family
+  geometry: 8a3e0e205083
+  wiring: 2070682db960
+  footprint: minimum met
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 20.0
+  contacts: consistent
+  order_confirmed: false
+  reason: EVQ-Q2 contact map consistent, minimum met geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  footprint_name: EVQ-Q2
+  value: SPST_TACT-EVQQ2
+  symbol: working-eagle-import:SPST_TACT-EVQQ2
+  side: front
+  pads:
+  - pin: B
+    x: -3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: N$11
+  - pin: B'
+    x: 3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: N$11
+  - pin: A
+    x: -3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A'
+    x: 3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: GND
+    B:
+      name: S
+      net: null
+    B':
+      name: S1
+      net: null
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets: []
+    pcb_nets:
+    - N$11
+    status: incomplete
+  - pin_or_pad_number: B'
+    schematic_nets: []
+    pcb_nets:
+    - N$11
+    status: incomplete
+- board: oomp_project_github_adafruit_adafruit_fona808_shield_pcb_adafruit_sim808_shield_current
+  reference: SW1
+  family: EVQ-Q2
+  sources:
+    working.brd: 29405bd73714c8589caa385dadb00ea87d3c5094999386e1d6e7c04f5e683c02
+    working.sch: f799e39a395ac4b0b4a4554efe038dd11f39292ce51559977eb9f93638ac71ae
+    README.upstream.md: 90b7dfb3584a4282218c25fdc3c450ee0fbd0257012383b3aac5c6b707628b1a
+    license.txt: 1f63e1f4676a433423b2c2ff1ccd9e80093f341f10b81f0ac0106342bc7bbe89
+  pcb_sha256: 818b1ab733629ba63a2a2492216d5762e516c9cbdad8b9772bd9fa47fcd19b5b
+  analysis_sha256: a44ee64480f9e756971609a78c76e38a9f9e264a4b9b995e07f7db24dac316f2
+  decision: family
+  geometry: 8a3e0e205083
+  wiring: 2070682db960
+  footprint: minimum met
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 20.0
+  contacts: consistent
+  order_confirmed: false
+  reason: EVQ-Q2 contact map consistent, minimum met geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  footprint_name: EVQ-Q2
+  value: EVQQ2
+  symbol: working-eagle-import:SWITCH_TACT_SMT
+  side: front
+  pads:
+  - pin: B
+    x: -3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RST
+  - pin: B'
+    x: 3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RST
+  - pin: A
+    x: -3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A'
+    x: 3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: GND
+    B:
+      name: S
+      net: RST
+    B':
+      name: S1
+      net: RST
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - RST
+    pcb_nets:
+    - RST
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - RST
+    pcb_nets:
+    - RST
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_fruit_jam_pcb_adafruit_fruit_jam_current
+  reference: BTN0
+  family: EVQ-Q2
+  sources: &id001
+    working.brd: 8a1a3516c733ada622ffdd433316ae133ecd4fcafa833b56a7019159a7dfec08
+    working.sch: ee1307b16e89ca980e2cf746a568c92f39f9f43d09678f2293b28b72a34c0e6d
+  pcb_sha256: 39675b61bcc60b43cfb2bae9522e9b23d453adee82fdd4f7fc4e74e84133a2d7
+  analysis_sha256: 2b66624fb867dea61adcec3259f691231c27638fb4bf3f87126767ad000775f9
+  decision: family
+  geometry: 8a3e0e205083
+  wiring: 2070682db960
+  footprint: minimum met
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 20.0
+  contacts: consistent
+  order_confirmed: false
+  reason: EVQ-Q2 contact map consistent, minimum met geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  footprint_name: EVQ-Q2
+  value: 6MM_TACT
+  symbol: working-eagle-import:SWITCH_TACT_SMT
+  side: front
+  pads:
+  - pin: B
+    x: -3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: USBBOOT/BUTTON1
+  - pin: B'
+    x: 3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: USBBOOT/BUTTON1
+  - pin: A
+    x: -3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A'
+    x: 3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: GND
+    B:
+      name: S
+      net: USBBOOT/BUTTON1
+    B':
+      name: S1
+      net: USBBOOT/BUTTON1
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - USBBOOT/BUTTON1
+    pcb_nets:
+    - USBBOOT/BUTTON1
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - USBBOOT/BUTTON1
+    pcb_nets:
+    - USBBOOT/BUTTON1
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_fruit_jam_pcb_adafruit_fruit_jam_current
+  reference: BTN2
+  family: EVQ-Q2
+  sources: *id001
+  pcb_sha256: 39675b61bcc60b43cfb2bae9522e9b23d453adee82fdd4f7fc4e74e84133a2d7
+  analysis_sha256: 2b66624fb867dea61adcec3259f691231c27638fb4bf3f87126767ad000775f9
+  decision: family
+  geometry: 8a3e0e205083
+  wiring: 2070682db960
+  footprint: minimum met
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 20.0
+  contacts: consistent
+  order_confirmed: false
+  reason: EVQ-Q2 contact map consistent, minimum met geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  footprint_name: EVQ-Q2
+  value: 6MM_TACT
+  symbol: working-eagle-import:SWITCH_TACT_SMT
+  side: front
+  pads:
+  - pin: B
+    x: -3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: B'
+    x: 3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A
+    x: -3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: BUTTON3
+  - pin: A'
+    x: 3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: BUTTON3
+  pins:
+    A:
+      name: P
+      net: BUTTON3
+    A':
+      name: P1
+      net: BUTTON3
+    B:
+      name: S
+      net: GND
+    B':
+      name: S1
+      net: GND
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - BUTTON3
+    pcb_nets:
+    - BUTTON3
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - BUTTON3
+    pcb_nets:
+    - BUTTON3
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_fruit_jam_pcb_adafruit_fruit_jam_current
+  reference: BTN3
+  family: EVQ-Q2
+  sources: *id001
+  pcb_sha256: 39675b61bcc60b43cfb2bae9522e9b23d453adee82fdd4f7fc4e74e84133a2d7
+  analysis_sha256: 2b66624fb867dea61adcec3259f691231c27638fb4bf3f87126767ad000775f9
+  decision: family
+  geometry: 8a3e0e205083
+  wiring: 2070682db960
+  footprint: minimum met
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 20.0
+  contacts: consistent
+  order_confirmed: false
+  reason: EVQ-Q2 contact map consistent, minimum met geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  footprint_name: EVQ-Q2
+  value: 6MM_TACT
+  symbol: working-eagle-import:SWITCH_TACT_SMT
+  side: front
+  pads:
+  - pin: B
+    x: -3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: B'
+    x: 3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A
+    x: -3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: BUTTON2
+  - pin: A'
+    x: 3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: BUTTON2
+  pins:
+    A:
+      name: P
+      net: BUTTON2
+    A':
+      name: P1
+      net: BUTTON2
+    B:
+      name: S
+      net: GND
+    B':
+      name: S1
+      net: GND
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - BUTTON2
+    pcb_nets:
+    - BUTTON2
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - BUTTON2
+    pcb_nets:
+    - BUTTON2
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_fruit_jam_pcb_adafruit_fruit_jam_current
+  reference: SW1
+  family: EVQ-Q2
+  sources: *id001
+  pcb_sha256: 39675b61bcc60b43cfb2bae9522e9b23d453adee82fdd4f7fc4e74e84133a2d7
+  analysis_sha256: 2b66624fb867dea61adcec3259f691231c27638fb4bf3f87126767ad000775f9
+  decision: family
+  geometry: 8a3e0e205083
+  wiring: 2070682db960
+  footprint: minimum met
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 20.0
+  contacts: consistent
+  order_confirmed: false
+  reason: EVQ-Q2 contact map consistent, minimum met geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  footprint_name: EVQ-Q2
+  value: 6MM_TACT
+  symbol: working-eagle-import:SWITCH_TACT_SMT
+  side: front
+  pads:
+  - pin: B
+    x: -3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: ~{RESET}
+  - pin: B'
+    x: 3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: ~{RESET}
+  - pin: A
+    x: -3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A'
+    x: 3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: GND
+    B:
+      name: S
+      net: ~{RESET}
+    B':
+      name: S1
+      net: ~{RESET}
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - ~{RESET}
+    pcb_nets:
+    - ~{RESET}
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - ~{RESET}
+    pcb_nets:
+    - ~{RESET}
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_gps_logger_shield_pcb_adafruit_gps_logger_shield_current
+  reference: RESET0
+  family: EVQ-Q2
+  sources:
+    working.brd: d03572a244e1990c79640a443da1b88cc86bc8511df0354890ee17637bfe686e
+    working.sch: 75d5da244d9253d337e6b10e0d1674258af42b07c2117b9c121707ecdb0a5922
+    README.upstream.md: 6596a763e9f372ef016d71a58fdc4de71d0e3e7ae6db132420056de9a86c9f9e
+    license.txt: 1f63e1f4676a433423b2c2ff1ccd9e80093f341f10b81f0ac0106342bc7bbe89
+  pcb_sha256: 6a6e54febd22ac772c35878c56177529ce6d026e97d0df0fe3d8b3b4d55245ea
+  analysis_sha256: 1250e9ede2c82a2392c459b50c2e8eb1aefbd805c7ffb589454c6f09be3e20eb
+  decision: family
+  geometry: 8a3e0e205083
+  wiring: 2070682db960
+  footprint: minimum met
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 20.0
+  contacts: consistent
+  order_confirmed: false
+  reason: EVQ-Q2 contact map consistent, minimum met geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  footprint_name: EVQ-Q2
+  value: Reset
+  symbol: working-eagle-import:SPST_TACT-EVQQ2
+  side: front
+  pads:
+  - pin: B
+    x: -3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: B'
+    x: 3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A
+    x: -3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET
+  - pin: A'
+    x: 3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET
+  pins:
+    A:
+      name: P
+      net: RESET
+    A':
+      name: P1
+      net: RESET
+    B:
+      name: S
+      net: GND
+    B':
+      name: S1
+      net: GND
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - RESET
+    pcb_nets:
+    - RESET
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - RESET
+    pcb_nets:
+    - RESET
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_thm_ldo_cp2104_current
+  reference: RESET0
+  family: EVQ-Q2
+  sources:
+    working.brd: 6b29b0953a1e45768b2c5962afea831257aa617929366b8a68a31f70dfa06e11
+    working.sch: 4158603f264dd5df2faadcb0590657869e0ddc1e0758e0e072b5ba42e7c8f915
+  pcb_sha256: d3527dc34de2b1d48bfe785dacc078d8c65b2bb23db1e3d62085f3387846f392
+  analysis_sha256: c48b4f734cfe09ee37706ddd19cd41e955897773ebe8eb3389157580731f3e07
+  decision: family
+  geometry: 8a3e0e205083
+  wiring: 2070682db960
+  footprint: minimum met
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 20.0
+  contacts: consistent
+  order_confirmed: false
+  reason: EVQ-Q2 contact map consistent, minimum met geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  footprint_name: EVQ-Q2
+  value: 6mm
+  symbol: working-eagle-import:SWITCH_TACT_SMT
+  side: front
+  pads:
+  - pin: B
+    x: -3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET
+  - pin: B'
+    x: 3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET
+  - pin: A
+    x: -3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A'
+    x: 3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: GND
+    B:
+      name: S
+      net: RESET
+    B':
+      name: S1
+      net: RESET
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - RESET
+    pcb_nets:
+    - RESET
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - RESET
+    pcb_nets:
+    - RESET
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_thm_ldo_current
+  reference: RESET0
+  family: EVQ-Q2
+  sources:
+    working.brd: 5a164696bf0856920f7d81ef5a4c55a630fc9f80e39a6f8144c1ea97111825ab
+    working.sch: fd4017b8d065dec007c2f14188bec2a7a15c98b22c911a6e0885800bbdc9a5c9
+  pcb_sha256: 7d293fddf2f5cba0850a4298e18e0bdc2ba17427b6fa9751df8738877af5b711
+  analysis_sha256: c01cdc993d05960e5a22f94cef43db8a6cae88941051611fe439bd5e1f1388ef
+  decision: family
+  geometry: 8a3e0e205083
+  wiring: 2070682db960
+  footprint: minimum met
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 20.0
+  contacts: consistent
+  order_confirmed: false
+  reason: EVQ-Q2 contact map consistent, minimum met geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  footprint_name: EVQ-Q2
+  value: SWITCH_TACT_SMT
+  symbol: working-eagle-import:SWITCH_TACT_SMT
+  side: front
+  pads:
+  - pin: B
+    x: -3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET
+  - pin: B'
+    x: 3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET
+  - pin: A
+    x: -3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A'
+    x: 3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: GND
+    B:
+      name: S
+      net: RESET
+    B':
+      name: S1
+      net: RESET
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - RESET
+    pcb_nets:
+    - RESET
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - RESET
+    pcb_nets:
+    - RESET
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_metro_m0_express_pcb_adafruit_metro_m0_express_current
+  reference: RESET0
+  family: EVQ-Q2
+  sources:
+    working.brd: 5746b29051b8457f92396a12c4287c504589c502bf65d92afb5e98a6ab181736
+    working.sch: dd411473ce843f8d6bd7b28ba6fb17e1616e59b301f57fbd13fb0a43ee5b62e5
+    README.upstream.md: 4c6836b3c64bf57e299405b66de15cf91a3f845835331a283fb68b08680d56c2
+    license.txt: 075dad5e5fc96c27014fabc269f4f5732909cffd178a486f546d982b6cf86b74
+  pcb_sha256: 9729d90795fe6b1490df7ad52a5701a3c46eb5594920996199ecf7941d55a54f
+  analysis_sha256: 3ea4003262391fc8af7094ad3f465a9563525dcf533839c8880e4a7959d2e3f1
+  decision: family
+  geometry: 8a3e0e205083
+  wiring: 2070682db960
+  footprint: minimum met
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 20.0
+  contacts: consistent
+  order_confirmed: false
+  reason: EVQ-Q2 contact map consistent, minimum met geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  footprint_name: EVQ-Q2
+  value: EVQQ 6mm
+  symbol: working-eagle-import:SWITCH_TACT_SMT
+  side: front
+  pads:
+  - pin: B
+    x: -3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: ~{RESET}
+  - pin: B'
+    x: 3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: ~{RESET}
+  - pin: A
+    x: -3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A'
+    x: 3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: GND
+    B:
+      name: S
+      net: ~{RESET}
+    B':
+      name: S1
+      net: ~{RESET}
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - ~{RESET}
+    pcb_nets:
+    - ~{RESET}
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - ~{RESET}
+    pcb_nets:
+    - ~{RESET}
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_metro_m4_express_pcb_adafruit_metro_m4_express_current
+  reference: RESET0
+  family: EVQ-Q2
+  sources:
+    working.brd: e25e2ece2b07b3a97d9f04ab1ecfb8a2522d5ed01d02eacc330d00470a85025b
+    working.sch: 24c5eb86948f7257f3ea1f92a2e8429037612df73c60cd5a1311ac0fdc866c83
+    README.upstream.md: 66232ad2ef468ae39f5fa82d4b1e48a994edb91b232cfdf0eb39a64ad847da0f
+    license.txt: 1f63e1f4676a433423b2c2ff1ccd9e80093f341f10b81f0ac0106342bc7bbe89
+  pcb_sha256: 533d480948e03aa0192ce748637b7a0b32ab7d4cfd41936e5b641f598ab27c40
+  analysis_sha256: 450364d93d4f285843d8b337388e7e500ea29232d7217500a9bf3781f5125bb0
+  decision: family
+  geometry: 8a3e0e205083
+  wiring: 2070682db960
+  footprint: minimum met
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 20.0
+  contacts: consistent
+  order_confirmed: false
+  reason: EVQ-Q2 contact map consistent, minimum met geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  footprint_name: EVQ-Q2
+  value: EVQQ 6mm
+  symbol: working-eagle-import:SWITCH_TACT_SMT
+  side: front
+  pads:
+  - pin: B
+    x: -3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: ~{RESET}
+  - pin: B'
+    x: 3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: ~{RESET}
+  - pin: A
+    x: -3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A'
+    x: 3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: GND
+    B:
+      name: S
+      net: ~{RESET}
+    B':
+      name: S1
+      net: ~{RESET}
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - ~{RESET}
+    pcb_nets:
+    - ~{RESET}
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - ~{RESET}
+    pcb_nets:
+    - ~{RESET}
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_microtouch_microtouch_current
+  reference: RESET/BOOT0
+  family: EVQ-Q2
+  sources:
+    working.brd: 255e6dc8919972a1fe4aaea82050fe48fb97767c619d4b0e0f5d0873e7a6d38b
+    working.sch: 5976b4c481a57d5c8039957c8e1fb152fe7d0b702d94094da99b86578d6b86d9
+  pcb_sha256: a9b2c3c3ca03745f9f0ccadc0612c1058482d635ca3fb135af9c2ca46ea56364
+  analysis_sha256: f7d0470cf23b093b69dbd21f81681af5a8f879469fd8da8f1fb44fbaae6ce473
+  decision: review
+  geometry: 8a3e0e205083
+  wiring: 0cd887e24952
+  footprint: minimum met
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 20.0
+  contacts: open contact
+  order_confirmed: false
+  reason: open contact
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  footprint_name: EVQ-Q2
+  value: EVQQ2
+  symbol: working-eagle-import:EVQQ2
+  side: front
+  pads:
+  - pin: B
+    x: -3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: null
+  - pin: B'
+    x: 3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET
+  - pin: A
+    x: -3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: null
+  - pin: A'
+    x: 3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  pins:
+    A:
+      name: P
+      net: null
+    A':
+      name: P1
+      net: GND
+    B:
+      name: S
+      net: null
+    B':
+      name: S1
+      net: RESET
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - RESET
+    pcb_nets:
+    - RESET
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_motor_shield_v2_pcb_adafruit_motor_shield_current
+  reference: SW1
+  family: EVQ-Q2
+  sources:
+    working.brd: b78c3a629fa26d4d6b623a62e70a7cc7de6a9a61145567a35743a1fa86343784
+    working.sch: 9b3dec492e7d78988f00fd981ecc3bec4488939eff0f64e98b60194cbd73b09e
+  pcb_sha256: fbd580f4e009e17c62e3178de6c3472a68a1acb429f261ece4614ffdea92f5aa
+  analysis_sha256: 11101d1ce8d37e92a5532ff060c2e6d94454a72b4ec93c819a666c1d012d1c80
+  decision: family
+  geometry: 8a3e0e205083
+  wiring: 2070682db960
+  footprint: minimum met
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 20.0
+  contacts: consistent
+  order_confirmed: false
+  reason: EVQ-Q2 contact map consistent, minimum met geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  footprint_name: EVQ-Q2
+  value: SPST_TACT-EVQQ2
+  symbol: working-eagle-import:SPST_TACT-EVQQ2
+  side: front
+  pads:
+  - pin: B
+    x: -3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: /RST
+  - pin: B'
+    x: 3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: /RST
+  - pin: A
+    x: -3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A'
+    x: 3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: GND
+    B:
+      name: S
+      net: /RST
+    B':
+      name: S1
+      net: /RST
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - /RST
+    pcb_nets:
+    - /RST
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - /RST
+    pcb_nets:
+    - /RST
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_mpr121_capacitive_touch_shield_pcb_adafruit_mpr121_capacitive_touch_shield_original_current
+  reference: SW2
+  family: EVQ-Q2
+  sources:
+    working.brd: 08c7d82bcdb8b69166959d3104b2026b8dd1b5097c6f52afcdd5cbc4ca07ecdc
+    working.sch: 75a876a775296c3cd330faaa501dab3bf568f7c94ad8fb1cfcc8adc394b30f16
+    README.upstream.md: 3c3ee99d45ae2731f133a28509b8d0a848dd2afb469436e122d1dabc847eb3ac
+    license.txt: 1f63e1f4676a433423b2c2ff1ccd9e80093f341f10b81f0ac0106342bc7bbe89
+  pcb_sha256: 41f7fb8d8a6b1e3eac9197b0935205f6af8470ba28db79ac53350d93970df808
+  analysis_sha256: af369ba46b8a5a998419291936ee41e9edeba8a18c4f786780feba1416925f64
+  decision: conflict
+  geometry: 8a3e0e205083
+  wiring: 2070682db960
+  footprint: minimum met
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 20.0
+  contacts: net conflict
+  order_confirmed: false
+  reason: net conflict
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  footprint_name: EVQ-Q2
+  value: SPST_TACT-EVQQ2
+  symbol: working-eagle-import:SPST_TACT-EVQQ2
+  side: front
+  pads:
+  - pin: B
+    x: -3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: B'
+    x: 3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A
+    x: -3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: ~{RESET}
+  - pin: A'
+    x: 3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: ~{RESET}
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: null
+    B:
+      name: S
+      net: ~{RESET}
+    B':
+      name: S1
+      net: null
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - ~{RESET}
+    status: disagree
+  - pin_or_pad_number: A'
+    schematic_nets: []
+    pcb_nets:
+    - ~{RESET}
+    status: incomplete
+  - pin_or_pad_number: B
+    schematic_nets:
+    - ~{RESET}
+    pcb_nets:
+    - GND
+    status: disagree
+  - pin_or_pad_number: B'
+    schematic_nets: []
+    pcb_nets:
+    - GND
+    status: incomplete
+- board: oomp_project_github_adafruit_adafruit_music_maker_mp3_shield_pcb_adafruit_music_maker_mp3_shield_current
+  reference: SW2
+  family: EVQ-Q2
+  sources:
+    working.brd: 61dedea559040c5bc45de77e880bfd4c9f826f2160d43357c712569c59cc7dcd
+    working.sch: 7785a57802a1aafb2f85d49a701aa3c7a01d517c91b9a346180bcaf187ff0d21
+    README.upstream.md: 9c2975779b277a32950d5e3b4e02996e77ec1e000f4051f6805195ee90027bff
+    license.txt: 1f63e1f4676a433423b2c2ff1ccd9e80093f341f10b81f0ac0106342bc7bbe89
+  pcb_sha256: 9586af854ff8c0192bf4c78c44069ba4f96e2563ddc8661d69e863b6dcbb6fdb
+  analysis_sha256: 4c8f9f04db321c5413dd1014fe9a0bea3367dd73762836780af951b9a35a4a8c
+  decision: conflict
+  geometry: 8a3e0e205083
+  wiring: 2070682db960
+  footprint: minimum met
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 20.0
+  contacts: net conflict
+  order_confirmed: false
+  reason: net conflict
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  footprint_name: EVQ-Q2
+  value: SPST_TACT-EVQQ2
+  symbol: working-eagle-import:SPST_TACT-EVQQ2
+  side: front
+  pads:
+  - pin: B
+    x: -3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: B'
+    x: 3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A
+    x: -3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: ~{RESET}
+  - pin: A'
+    x: 3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: ~{RESET}
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: null
+    B:
+      name: S
+      net: ~{RESET}
+    B':
+      name: S1
+      net: null
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - ~{RESET}
+    status: disagree
+  - pin_or_pad_number: A'
+    schematic_nets: []
+    pcb_nets:
+    - ~{RESET}
+    status: incomplete
+  - pin_or_pad_number: B
+    schematic_nets:
+    - ~{RESET}
+    pcb_nets:
+    - GND
+    status: disagree
+  - pin_or_pad_number: B'
+    schematic_nets: []
+    pcb_nets:
+    - GND
+    status: incomplete
+- board: oomp_project_github_adafruit_adafruit_neo_pixel_shield_pcb_adafruit_neo_pixel_shield_current
+  reference: SW1
+  family: EVQ-Q2
+  sources:
+    working.brd: 90cd0ba88a3ea7c4b0772b0ed6cc0b0c47ad24338158383097d41be2ca8a12f5
+    working.sch: 32ccc621f88d4e3f4e7ff35810defa5d5ce1b043f8e6cb0f404289f5fa448d2b
+    README.upstream.md: 204bf6379a0991ca698db7ef6ed26cc2a5155b371bfcbbecd4d3601e57441e3e
+    license.txt: 075dad5e5fc96c27014fabc269f4f5732909cffd178a486f546d982b6cf86b74
+  pcb_sha256: 5a77dcc65894079d1c9a937758decc5f661e39ef846261b9efc09bfa7de452d3
+  analysis_sha256: 7bfccac1ed52e3e9d4ab609cfb4ca4a11155eac31caa438be7a8e3cac893ae15
+  decision: family
+  geometry: 8a3e0e205083
+  wiring: 2070682db960
+  footprint: minimum met
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 20.0
+  contacts: consistent
+  order_confirmed: false
+  reason: EVQ-Q2 contact map consistent, minimum met geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  footprint_name: EVQ-Q2
+  value: SPST_TACT-EVQQ2
+  symbol: working-eagle-import:SPST_TACT-EVQQ2
+  side: front
+  pads:
+  - pin: B
+    x: -3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: N$40
+  - pin: B'
+    x: 3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: N$40
+  - pin: A
+    x: -3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A'
+    x: 3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: GND
+    B:
+      name: S
+      net: null
+    B':
+      name: S1
+      net: null
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets: []
+    pcb_nets:
+    - N$40
+    status: incomplete
+  - pin_or_pad_number: B'
+    schematic_nets: []
+    pcb_nets:
+    - N$40
+    status: incomplete
+- board: oomp_project_github_adafruit_adafruit_pi_tft_2_2_inch_hat_pcb_adafruit_2_2in_tft_hat_current
+  reference: SW1
+  family: EVQ-Q2
+  sources: &id002
+    working.brd: f8bb1f8fbb527768113d10b388dcfaa10ed6cb963f170e30d05e1ef7f59f73cf
+    working.sch: 796e8fa8d78046cbc116e0c48d75a04f7989f5a002987feb3ddca9459a59a2c1
+  pcb_sha256: 0099fc4b778ffffacbd90f944cbdcb384aa92f55212b4930aff65d16792429f9
+  analysis_sha256: cfbc0b0be42c0be3291433528e21808901758ba44c23f77df78c284b770c70e4
+  decision: family
+  geometry: 8a3e0e205083
+  wiring: 2070682db960
+  footprint: minimum met
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 20.0
+  contacts: consistent
+  order_confirmed: false
+  reason: EVQ-Q2 contact map consistent, minimum met geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  footprint_name: EVQ-Q2
+  value: 6mm Tact
+  symbol: working-eagle-import:SWITCH_TACT_SMT
+  side: front
+  pads:
+  - pin: B
+    x: -3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GPIO27
+  - pin: B'
+    x: 3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GPIO27
+  - pin: A
+    x: -3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A'
+    x: 3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: GND
+    B:
+      name: S
+      net: GPIO27
+    B':
+      name: S1
+      net: GPIO27
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - GPIO27
+    pcb_nets:
+    - GPIO27
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - GPIO27
+    pcb_nets:
+    - GPIO27
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_pi_tft_2_2_inch_hat_pcb_adafruit_2_2in_tft_hat_current
+  reference: SW2
+  family: EVQ-Q2
+  sources: *id002
+  pcb_sha256: 0099fc4b778ffffacbd90f944cbdcb384aa92f55212b4930aff65d16792429f9
+  analysis_sha256: cfbc0b0be42c0be3291433528e21808901758ba44c23f77df78c284b770c70e4
+  decision: family
+  geometry: 8a3e0e205083
+  wiring: 2070682db960
+  footprint: minimum met
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 20.0
+  contacts: consistent
+  order_confirmed: false
+  reason: EVQ-Q2 contact map consistent, minimum met geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  footprint_name: EVQ-Q2
+  value: 6mm Tact
+  symbol: working-eagle-import:SWITCH_TACT_SMT
+  side: front
+  pads:
+  - pin: B
+    x: -3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GPIO23
+  - pin: B'
+    x: 3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GPIO23
+  - pin: A
+    x: -3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A'
+    x: 3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: GND
+    B:
+      name: S
+      net: GPIO23
+    B':
+      name: S1
+      net: GPIO23
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - GPIO23
+    pcb_nets:
+    - GPIO23
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - GPIO23
+    pcb_nets:
+    - GPIO23
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_pi_tft_2_2_inch_hat_pcb_adafruit_2_2in_tft_hat_current
+  reference: SW3
+  family: EVQ-Q2
+  sources: *id002
+  pcb_sha256: 0099fc4b778ffffacbd90f944cbdcb384aa92f55212b4930aff65d16792429f9
+  analysis_sha256: cfbc0b0be42c0be3291433528e21808901758ba44c23f77df78c284b770c70e4
+  decision: family
+  geometry: 8a3e0e205083
+  wiring: 2070682db960
+  footprint: minimum met
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 20.0
+  contacts: consistent
+  order_confirmed: false
+  reason: EVQ-Q2 contact map consistent, minimum met geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  footprint_name: EVQ-Q2
+  value: 6mm Tact
+  symbol: working-eagle-import:SWITCH_TACT_SMT
+  side: front
+  pads:
+  - pin: B
+    x: -3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GPIO22
+  - pin: B'
+    x: 3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GPIO22
+  - pin: A
+    x: -3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A'
+    x: 3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: GND
+    B:
+      name: S
+      net: GPIO22
+    B':
+      name: S1
+      net: GPIO22
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - GPIO22
+    pcb_nets:
+    - GPIO22
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - GPIO22
+    pcb_nets:
+    - GPIO22
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_pi_tft_2_2_inch_hat_pcb_adafruit_2_2in_tft_hat_current
+  reference: SW4
+  family: EVQ-Q2
+  sources: *id002
+  pcb_sha256: 0099fc4b778ffffacbd90f944cbdcb384aa92f55212b4930aff65d16792429f9
+  analysis_sha256: cfbc0b0be42c0be3291433528e21808901758ba44c23f77df78c284b770c70e4
+  decision: family
+  geometry: 8a3e0e205083
+  wiring: 2070682db960
+  footprint: minimum met
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 20.0
+  contacts: consistent
+  order_confirmed: false
+  reason: EVQ-Q2 contact map consistent, minimum met geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  footprint_name: EVQ-Q2
+  value: 6mm Tact
+  symbol: working-eagle-import:SWITCH_TACT_SMT
+  side: front
+  pads:
+  - pin: B
+    x: -3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GPIO17
+  - pin: B'
+    x: 3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GPIO17
+  - pin: A
+    x: -3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A'
+    x: 3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: GND
+    B:
+      name: S
+      net: GPIO17
+    B':
+      name: S1
+      net: GPIO17
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - GPIO17
+    pcb_nets:
+    - GPIO17
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - GPIO17
+    pcb_nets:
+    - GPIO17
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_qualia_driver_pcb_adafruit_qualia_driver_current
+  reference: SW1
+  family: EVQ-Q2
+  sources: &id003
+    working.brd: 7eae79e6887959a9bab14c139267816f6bea2607e035ed7d6aef2299b32af127
+    working.sch: b7b0472f2980ec7d27ed7e912ab96eb560ea3cb0b6656a3463c0d25d3fc5c5d4
+  pcb_sha256: c1d5c15b04075b331c9c96f488955d619b3806a300854f6f360f2b916aa74818
+  analysis_sha256: b036aa113224efda508ea84425f52495d8e026be15c4af2374baf1834d90676c
+  decision: family
+  geometry: 8a3e0e205083
+  wiring: 2070682db960
+  footprint: minimum met
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 20.0
+  contacts: consistent
+  order_confirmed: false
+  reason: EVQ-Q2 contact map consistent, minimum met geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  footprint_name: EVQ-Q2
+  value: SPST_TACT-EVQQ2
+  symbol: working-eagle-import:SPST_TACT-EVQQ2
+  side: front
+  pads:
+  - pin: B
+    x: -3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: BUP
+  - pin: B'
+    x: 3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: BUP
+  - pin: A
+    x: -3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A'
+    x: 3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: GND
+    B:
+      name: S
+      net: BUP
+    B':
+      name: S1
+      net: BUP
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - BUP
+    pcb_nets:
+    - BUP
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - BUP
+    pcb_nets:
+    - BUP
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_qualia_driver_pcb_adafruit_qualia_driver_current
+  reference: SW2
+  family: EVQ-Q2
+  sources: *id003
+  pcb_sha256: c1d5c15b04075b331c9c96f488955d619b3806a300854f6f360f2b916aa74818
+  analysis_sha256: b036aa113224efda508ea84425f52495d8e026be15c4af2374baf1834d90676c
+  decision: family
+  geometry: 8a3e0e205083
+  wiring: 2070682db960
+  footprint: minimum met
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 20.0
+  contacts: consistent
+  order_confirmed: false
+  reason: EVQ-Q2 contact map consistent, minimum met geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  footprint_name: EVQ-Q2
+  value: SPST_TACT-EVQQ2
+  symbol: working-eagle-import:SPST_TACT-EVQQ2
+  side: front
+  pads:
+  - pin: B
+    x: -3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: BDOWN
+  - pin: B'
+    x: 3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: BDOWN
+  - pin: A
+    x: -3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A'
+    x: 3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: GND
+    B:
+      name: S
+      net: BDOWN
+    B':
+      name: S1
+      net: BDOWN
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - BDOWN
+    pcb_nets:
+    - BDOWN
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - BDOWN
+    pcb_nets:
+    - BDOWN
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_qualia_driver_pcb_adafruit_qualia_driver_current
+  reference: SW3
+  family: EVQ-Q2
+  sources: *id003
+  pcb_sha256: c1d5c15b04075b331c9c96f488955d619b3806a300854f6f360f2b916aa74818
+  analysis_sha256: b036aa113224efda508ea84425f52495d8e026be15c4af2374baf1834d90676c
+  decision: review
+  geometry: 8a3e0e205083
+  wiring: c422a7aa5864
+  footprint: minimum met
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 20.0
+  contacts: open contact
+  order_confirmed: false
+  reason: open contact
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  footprint_name: EVQ-Q2
+  value: SPST_TACT-EVQQ2
+  symbol: working-eagle-import:SPST_TACT-EVQQ2
+  side: front
+  pads:
+  - pin: B
+    x: -3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: MOSI
+  - pin: B'
+    x: 3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: null
+  - pin: A
+    x: -3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A'
+    x: 3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: null
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: null
+    B:
+      name: S
+      net: MOSI
+    B':
+      name: S1
+      net: null
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: B
+    schematic_nets:
+    - MOSI
+    pcb_nets:
+    - MOSI
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+- board: oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_shield_current
+  reference: RESET0
+  family: EVQ-Q2
+  sources:
+    working.brd: ffab841660363ad42951d3a9662e0dac914c92df3683e1ecdb3d7a74dc91748c
+    working.sch: 865ab2e178d22b3705257836a4f8449ebed2dcd4b2162def04fa8dc49eaa1a89
+  pcb_sha256: 24e6c97d7e6dccdc9b906fb9a06fbbc33505d54ea5152018df9b81a60c82698d
+  analysis_sha256: 4bc5411bb0acf81d5ccc3f42cd6838ef031aa62ee492748325b7cd418e6730aa
+  decision: family
+  geometry: 8a3e0e205083
+  wiring: 2070682db960
+  footprint: minimum met
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 20.0
+  contacts: consistent
+  order_confirmed: false
+  reason: EVQ-Q2 contact map consistent, minimum met geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  footprint_name: EVQ-Q2
+  value: Reset
+  symbol: working-eagle-import:SWITCH_TACT_SMT
+  side: front
+  pads:
+  - pin: B
+    x: -3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: B'
+    x: 3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A
+    x: -3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET
+  - pin: A'
+    x: 3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET
+  pins:
+    A:
+      name: P
+      net: RESET
+    A':
+      name: P1
+      net: RESET
+    B:
+      name: S
+      net: GND
+    B':
+      name: S1
+      net: GND
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - RESET
+    pcb_nets:
+    - RESET
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - RESET
+    pcb_nets:
+    - RESET
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+- board: oomp_project_github_adafruit_adafruit_usb_boarduino_pcb_usb_boarduino_20_current
+  reference: S1
+  family: EVQ-Q2
+  sources:
+    working.brd: 8ccf54cd081c88218bfa6471bc06b89f1d33b090cdd6a8df7c737f5deadbc7bf
+    working.sch: 48436ba5c1a4a3760cc041a5a6673e06ba32d1d22f2ddc45f07f045da39da1a4
+  pcb_sha256: 4ab6a0ebb82b78e198b90ce67e5c7c0130ef303c345c6e062fa2b5638b209eef
+  analysis_sha256: 481d6212858132310e77a09f5ac13f30319d13eabada36db5ce56a26d3bcb725
+  decision: family
+  geometry: 8a3e0e205083
+  wiring: 2070682db960
+  footprint: minimum met
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 20.0
+  contacts: consistent
+  order_confirmed: false
+  reason: EVQ-Q2 contact map consistent, minimum met geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  footprint_name: EVQ-Q2
+  value: EVQQ2
+  symbol: working-eagle-import:EVQQ2
+  side: front
+  pads:
+  - pin: B
+    x: -3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: B'
+    x: 3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A
+    x: -3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RST
+  - pin: A'
+    x: 3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RST
+  pins:
+    A:
+      name: P
+      net: RST
+    A':
+      name: P1
+      net: RST
+    B:
+      name: S
+      net: GND
+    B':
+      name: S1
+      net: GND
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - RST
+    pcb_nets:
+    - RST
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - RST
+    pcb_nets:
+    - RST
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+- board: oomp_project_github_adafruit_data_logger_shield_smt_datalogger_shield_current
+  reference: RESET0
+  family: EVQ-Q2
+  sources:
+    working.brd: c563515a6421faa4237c23396c39e2c66913726f87b49567138d3bd353cfa1d6
+    working.sch: 7cdafc1725903edd96c2d741e791d840c82fae05e863a5b9050397be34a9f4e1
+  pcb_sha256: a581ffe650af90958e09736b3e00487ade83a69e46938570e42656461b352280
+  analysis_sha256: dfa93f033a632c180e66ce7f41a22470d6762c7eab7d0125fc26a972ce9899a6
+  decision: family
+  geometry: 8a3e0e205083
+  wiring: 2070682db960
+  footprint: minimum met
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 20.0
+  contacts: consistent
+  order_confirmed: false
+  reason: EVQ-Q2 contact map consistent, minimum met geometry. Representative family only.
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  footprint_name: EVQ-Q2
+  value: Reset
+  symbol: working-eagle-import:SPST_TACT-EVQQ2
+  side: front
+  pads:
+  - pin: B
+    x: -3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: B'
+    x: 3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A
+    x: -3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET
+  - pin: A'
+    x: 3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET
+  pins:
+    A:
+      name: P
+      net: RESET
+    A':
+      name: P1
+      net: RESET
+    B:
+      name: S
+      net: GND
+    B':
+      name: S1
+      net: GND
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - RESET
+    pcb_nets:
+    - RESET
+    status: agree
+  - pin_or_pad_number: A'
+    schematic_nets:
+    - RESET
+    pcb_nets:
+    - RESET
+    status: agree
+  - pin_or_pad_number: B
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: B'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+- board: oomp_project_github_adafruit_data_logger_shield_smt_datalogger_shield_rev_b_current
+  reference: RESET0
+  family: EVQ-Q2
+  sources:
+    working.brd: f7edb38f3ef9e3b6abd02c6892a1261e8ce6d7d6ed20ab4d67e07045f2eb466b
+    working.sch: a613efc8693cf9526ce5cf57d6ff90507d5d42a74f8c93623de506f4de695d10
+  pcb_sha256: daec99442b69b6f306f8346cb50d7acfe65d161f23214993a57156a355ea9002
+  analysis_sha256: 232b11ee238a8213166ba8ecda8b518e81a7e940d60aec136e7427002e6bd58b
+  decision: conflict
+  geometry: 8a3e0e205083
+  wiring: 2070682db960
+  footprint: minimum met
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 20.0
+  contacts: net conflict
+  order_confirmed: false
+  reason: net conflict
+  oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+  footprint_name: EVQ-Q2
+  value: Reset
+  symbol: working-eagle-import:SWITCH_TACT_SMT
+  side: front
+  pads:
+  - pin: B
+    x: -3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: B'
+    x: 3.4
+    y: -2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: A
+    x: -3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET
+  - pin: A'
+    x: 3.4
+    y: 2.0
+    w: 3.2
+    h: 1.2
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RESET
+  pins:
+    A:
+      name: P
+      net: GND
+    A':
+      name: P1
+      net: null
+    B:
+      name: S
+      net: RESET
+    B':
+      name: S1
+      net: null
+  comparison:
+  - pin_or_pad_number: A
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - RESET
+    status: disagree
+  - pin_or_pad_number: A'
+    schematic_nets: []
+    pcb_nets:
+    - RESET
+    status: incomplete
+  - pin_or_pad_number: B
+    schematic_nets:
+    - RESET
+    pcb_nets:
+    - GND
+    status: disagree
+  - pin_or_pad_number: B'
+    schematic_nets: []
+    pcb_nets:
+    - GND
+    status: incomplete

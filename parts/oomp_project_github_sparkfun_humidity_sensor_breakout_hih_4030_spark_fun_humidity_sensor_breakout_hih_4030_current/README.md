@@ -55,13 +55,13 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · HIH-4030SMD](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=94b584&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [hih4030](../../navigation/functional_block/sensor/environmental/hih4030/README.md) / [sparkfun](../../navigation/functional_block/sensor/environmental/hih4030/sparkfun/README.md) / [spar_94b584](../../navigation/functional_block/sensor/environmental/hih4030/sparkfun/spar_94b584/README.md) | U1 HIH-4030SMD (unmatched) |
+| [B1 · HIH-4030SMD](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=94b584&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [hih4030](../../navigation/functional_block/sensor/environmental/hih4030/README.md) / [example_0001](../functional_block_sensor_environmental_hih4030/example/example_0001/README.md) | U1 HIH-4030SMD (unmatched) |
 
 ### Connector blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Humidity output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=94b584&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_b0cdff](../../navigation/functional_block/connector/header/sparkfun/spar_b0cdff/README.md) | [JP1 M03PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B2 · Humidity output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=94b584&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2499](../functional_block_connector_header/example/example_2499/README.md) | [JP1 M03PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

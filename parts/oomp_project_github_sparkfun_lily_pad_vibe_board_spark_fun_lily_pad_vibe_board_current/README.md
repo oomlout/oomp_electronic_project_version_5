@@ -57,20 +57,20 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Sew tabs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e05a59&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [sparkfun](../../navigation/functional_block/connector/sew_tab/sparkfun/README.md) / [spar_e05a59](../../navigation/functional_block/connector/sew_tab/sparkfun/spar_e05a59/README.md) | VIBE+0 SEWTAP6 (unmatched) · VIBE-0 SEWTAP6 (unmatched) |
+| [B1 · Sew tabs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e05a59&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0052](../functional_block_connector_sew_tab/example/example_0052/README.md) | VIBE+0 SEWTAP6 (unmatched) · VIBE-0 SEWTAP6 (unmatched) |
 
 ### Drive blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · MOTORSMD](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e05a59&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [sparkfun](../../navigation/functional_block/drive/motor/sparkfun/README.md) / [spar_e05a59](../../navigation/functional_block/drive/motor/sparkfun/spar_e05a59/README.md) | M1 MOTORSMD (unmatched) |
+| [B2 · MOTORSMD](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e05a59&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [example_0002](../functional_block_drive_motor/example/example_0002/README.md) | M1 MOTORSMD (unmatched) |
 
 ### Analog blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Diode](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e05a59&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [sparkfun](../../navigation/functional_block/analog/diode/sparkfun/README.md) / [spar_e05a59](../../navigation/functional_block/analog/diode/sparkfun/spar_e05a59/README.md) | [D1 DIODESOD](https://oom.lt/electronic_diode_schottky_sod_323) (candidate) |
-| [B4 · Series resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e05a59&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [series_resistor](../../navigation/functional_block/analog/series_resistor/README.md) / [sparkfun](../../navigation/functional_block/analog/series_resistor/sparkfun/README.md) / [spar_e05a59](../../navigation/functional_block/analog/series_resistor/sparkfun/spar_e05a59/README.md) | [R1 33](https://oom.lt/electronic_resistor_0603_33_ohm) (candidate) |
+| [B3 · Diode](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e05a59&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0583](../functional_block_analog_diode/example/example_0583/README.md) | [D1 DIODESOD](https://oom.lt/electronic_diode_schottky_sod_323) (candidate) |
+| [B4 · Series resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e05a59&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [series_resistor](../../navigation/functional_block/analog/series_resistor/README.md) / [example_0049](../functional_block_analog_series_resistor/example/example_0049/README.md) | [R1 33](https://oom.lt/electronic_resistor_0603_33_ohm) (candidate) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

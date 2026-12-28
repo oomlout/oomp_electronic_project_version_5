@@ -58,19 +58,19 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · SHT1x sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4e669e&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [sht1](../../navigation/functional_block/sensor/environmental/sht1/README.md) / [sparkfun](../../navigation/functional_block/sensor/environmental/sht1/sparkfun/README.md) / [spar_4e669e](../../navigation/functional_block/sensor/environmental/sht1/sparkfun/spar_4e669e/README.md) | U1 SHT1XSMD (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B1 · SHT1x sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4e669e&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [sht1](../../navigation/functional_block/sensor/environmental/sht1/README.md) / [example_0001](../functional_block_sensor_environmental_sht1/example/example_0001/README.md) | U1 SHT1XSMD (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 ### Configuration blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Data pull-up](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4e669e&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [pullup](../../navigation/functional_block/configuration/pullup/README.md) / [sparkfun](../../navigation/functional_block/configuration/pullup/sparkfun/README.md) / [spar_4e669e](../../navigation/functional_block/configuration/pullup/sparkfun/spar_4e669e/README.md) | [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · SJ1 JUMPER (unmatched) |
+| [B2 · Data pull-up](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4e669e&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [pullup](../../navigation/functional_block/configuration/pullup/README.md) / [example_0031](../functional_block_configuration_pullup/example/example_0031/README.md) | [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · SJ1 JUMPER (unmatched) |
 
 ### Connector blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · SHT1x serial interface](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4e669e&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_4e669e](../../navigation/functional_block/connector/header/sparkfun/spar_4e669e/README.md) | [JP1 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B3 · SHT1x serial interface](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4e669e&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1817](../functional_block_connector_header/example/example_1817/README.md) | [JP1 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

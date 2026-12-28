@@ -61,6 +61,14 @@ def package(destination):
         files[Path('functional_blocks/index.html')]=explorer
     for page in sorted((ROOT/'parts').glob('functional_block*/index.html')):
         files[page.relative_to(ROOT)]=page
+    # Preserve the published pilot URLs after relocating their viewers.
+    registry=ROOT/'config/functional_blocks/example_numbers.json'
+    if registry.exists():
+        import json
+        aliases={path:name for name,path in json.loads(registry.read_bytes()).items()}
+        for page in (ROOT/'parts').glob('functional_block*/example/example_*/index.html'):
+            name=aliases[page.parent.relative_to(ROOT/'parts').as_posix()]
+            files[Path('parts')/name/'index.html']=page
     for source in files.values():
         if source.is_symlink() or not source.resolve().is_relative_to(ROOT):
             raise ValueError('Unexpected linked file: '+str(source))

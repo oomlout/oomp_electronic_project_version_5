@@ -58,19 +58,19 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7e9199&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [sparkfun](../../navigation/functional_block/communication/i2c/pullups/sparkfun/README.md) / [spar_7e9199](../../navigation/functional_block/communication/i2c/pullups/sparkfun/spar_7e9199/README.md) | [R1 4.7k](https://oom.lt/electronic_resistor_0402_4700_ohm) · [R2 4.7k](https://oom.lt/electronic_resistor_0402_4700_ohm) · SJ1 SOLDERJUMPER_2WAYPASTE1&amp;2&amp;3 (unmatched) |
+| [B1 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7e9199&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0228](../functional_block_communication_i2c_pullups/example/example_0228/README.md) | [R1 4.7k](https://oom.lt/electronic_resistor_0402_4700_ohm) · [R2 4.7k](https://oom.lt/electronic_resistor_0402_4700_ohm) · SJ1 SOLDERJUMPER_2WAYPASTE1&amp;2&amp;3 (unmatched) |
 
 ### Sensor blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · BMP085](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7e9199&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [bmp085](../../navigation/functional_block/sensor/environmental/bmp085/README.md) / [sparkfun](../../navigation/functional_block/sensor/environmental/bmp085/sparkfun/README.md) / [spar_7e9199](../../navigation/functional_block/sensor/environmental/bmp085/sparkfun/spar_7e9199/README.md) | U1 BMP085 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
+| [B2 · BMP085](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7e9199&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [bmp085](../../navigation/functional_block/sensor/environmental/bmp085/README.md) / [example_0002](../functional_block_sensor_environmental_bmp085/example/example_0002/README.md) | U1 BMP085 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
 
 ### Connector blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7e9199&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_7e9199](../../navigation/functional_block/connector/header/sparkfun/spar_7e9199/README.md) | [JP1 M06SIP](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B3 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7e9199&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2177](../functional_block_connector_header/example/example_2177/README.md) | [JP1 M06SIP](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

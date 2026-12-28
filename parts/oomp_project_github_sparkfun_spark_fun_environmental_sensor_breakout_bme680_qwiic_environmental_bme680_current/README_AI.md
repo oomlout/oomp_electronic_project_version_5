@@ -26,10 +26,10 @@ Connector detection uses footprint names and references. Net descriptions are in
 
 Use the schematic-to-PCB mapping in routing.routes. Track lengths omit zone fills and via barrels. Inspect jumpers on hardware.
 
-- B1 [functional_block_connector_i2c_qwiic_sparkfun_qwiic_spar_16466](../functional_block_connector_i2c_qwiic_sparkfun_qwiic_spar_16466/README.md) · layout_001
-- B2 [functional_block_sensor_environmental_bme680_sparkfun_qwiic_spar_16466](../functional_block_sensor_environmental_bme680_sparkfun_qwiic_spar_16466/README.md) · layout_001
-- B3 [functional_block_communication_handshake_cs_address_sparkfun_qwiic_spar_16466](../functional_block_communication_handshake_cs_address_sparkfun_qwiic_spar_16466/README.md) · layout_001
-- B4 [functional_block_communication_i2c_pullups_sparkfun_qwiic_spar_16466](../functional_block_communication_i2c_pullups_sparkfun_qwiic_spar_16466/README.md) · layout_001
-- B5 [functional_block_indicator_status_power_sparkfun_qwiic_spar_16466](../functional_block_indicator_status_power_sparkfun_qwiic_spar_16466/README.md) · layout_001
-- B6 [functional_block_connector_header_auxiliary_sparkfun_qwiic_spar_16466](../functional_block_connector_header_auxiliary_sparkfun_qwiic_spar_16466/README.md) · layout_001
+- B1 [functional_block_connector_i2c_qwiic_sparkfun_qwiic_spar_16466](../functional_block_connector_i2c_qwiic/example/example_0001/README.md) · layout_001
+- B2 [functional_block_sensor_environmental_bme680_sparkfun_qwiic_spar_16466](../functional_block_sensor_environmental_bme680/example/example_0004/README.md) · layout_001
+- B3 [functional_block_communication_handshake_cs_address_sparkfun_qwiic_spar_16466](../functional_block_communication_handshake_cs_address/example/example_0005/README.md) · layout_001
+- B4 [functional_block_communication_i2c_pullups_sparkfun_qwiic_spar_16466](../functional_block_communication_i2c_pullups/example/example_0094/README.md) · layout_001
+- B5 [functional_block_indicator_status_power_sparkfun_qwiic_spar_16466](../functional_block_indicator_status_power/example/example_0150/README.md) · layout_001
+- B6 [functional_block_connector_header_auxiliary_sparkfun_qwiic_spar_16466](../functional_block_connector_header_auxiliary/example/example_0002/README.md) · layout_001
 <!-- oomp:blocks:end -->

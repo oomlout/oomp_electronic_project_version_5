@@ -75,7 +75,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Removable](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=88761c&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [removable](../../navigation/functional_block/memory/removable/README.md) / [adafruit](../../navigation/functional_block/memory/removable/adafruit/README.md) / [adaf_88761c](../../navigation/functional_block/memory/removable/adafruit/adaf_88761c/README.md) | REF** microSD_HC_Hirose_DM3D-SF (unmatched) |
+| [B1 · Removable](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=88761c&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [removable](../../navigation/functional_block/memory/removable/README.md) / [example_0030](../functional_block_memory_removable/example/example_0030/README.md) | REF** microSD_HC_Hirose_DM3D-SF (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

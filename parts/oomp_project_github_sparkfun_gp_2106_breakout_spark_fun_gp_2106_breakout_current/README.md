@@ -58,20 +58,20 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Gp2106](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9d5c3b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [gnss](../../navigation/functional_block/communication/gnss/README.md) / [gp2106](../../navigation/functional_block/communication/gnss/gp2106/README.md) / [sparkfun](../../navigation/functional_block/communication/gnss/gp2106/sparkfun/README.md) / [spar_9d5c3b](../../navigation/functional_block/communication/gnss/gp2106/sparkfun/spar_9d5c3b/README.md) | U1 GP-2106 (unmatched) |
+| [B1 · Gp2106](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9d5c3b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [gnss](../../navigation/functional_block/communication/gnss/README.md) / [gp2106](../../navigation/functional_block/communication/gnss/gp2106/README.md) / [example_0002](../functional_block_communication_gnss_gp2106/example/example_0002/README.md) | U1 GP-2106 (unmatched) |
 
 ### Connector blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9d5c3b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_9d5c3b](../../navigation/functional_block/connector/header/sparkfun/spar_9d5c3b/README.md) | [JP1 M06SIP](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9d5c3b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2433](../functional_block_connector_header/example/example_2433/README.md) | [JP1 M06SIP](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
 
 ### Power supply blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9d5c3b&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [sparkfun](../../navigation/functional_block/power_supply/bypass/sparkfun/README.md) / [spar_66f9ca](../../navigation/functional_block/power_supply/bypass/sparkfun/spar_66f9ca/README.md) | [C2 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) |
-| [B4 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9d5c3b&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [sparkfun](../../navigation/functional_block/power_supply/bypass/sparkfun/README.md) / [spar_9d5c3b](../../navigation/functional_block/power_supply/bypass/sparkfun/spar_9d5c3b/README.md) | [C1 1uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) |
+| [B3 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9d5c3b&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1123](../functional_block_power_supply_bypass/example/example_1123/README.md) | [C2 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) |
+| [B4 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9d5c3b&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1239](../functional_block_power_supply_bypass/example/example_1239/README.md) | [C1 1uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

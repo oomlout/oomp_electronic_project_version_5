@@ -1,0 +1,16 @@
+generated: true
+policy: config/component_matching/switch/working.yaml
+decisions:
+- board: oomp_project_github_sparkfun_spark_fun_rtk_surveyor_spark_fun_gps_rtk_surveyor_current
+  reference: ZED_CONTROL0
+  wiring: f7d1e5219a1e
+  decision: review
+  contacts: missing schematic pins
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  order_confirmed: false
+  reason: missing schematic pins; verify mirrored pin numbering

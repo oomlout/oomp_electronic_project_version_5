@@ -62,43 +62,43 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · TINY85-20-DIP](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9c2947&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny85](../../navigation/functional_block/controller/microcontroller/attiny85/README.md) / [sparkfun](../../navigation/functional_block/controller/microcontroller/attiny85/sparkfun/README.md) / [spar_9c2947](../../navigation/functional_block/controller/microcontroller/attiny85/sparkfun/spar_9c2947/README.md) | U2 TINY85-20-DIP (unmatched) · C6 0.1uF (unmatched) |
+| [B1 · TINY85-20-DIP](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9c2947&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny85](../../navigation/functional_block/controller/microcontroller/attiny85/README.md) / [example_0009](../functional_block_controller_microcontroller_attiny85/example/example_0009/README.md) | U2 TINY85-20-DIP (unmatched) · C6 0.1uF (unmatched) |
 
 ### Audio blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Buzzer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9c2947&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [buzzer](../../navigation/functional_block/audio/buzzer/README.md) / [sparkfun](../../navigation/functional_block/audio/buzzer/sparkfun/README.md) / [spar_9c2947](../../navigation/functional_block/audio/buzzer/sparkfun/spar_9c2947/README.md) | SG1 Buzzer (unmatched) |
+| [B2 · Buzzer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9c2947&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [buzzer](../../navigation/functional_block/audio/buzzer/README.md) / [example_0018](../functional_block_audio_buzzer/example/example_0018/README.md) | SG1 Buzzer (unmatched) |
 
 ### Battery blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Coin cell](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9c2947&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [sparkfun](../../navigation/functional_block/battery/coin_cell/sparkfun/README.md) / [spar_9c2947](../../navigation/functional_block/battery/coin_cell/sparkfun/spar_9c2947/README.md) | BAT1 BATTERY20PTH (unmatched) |
+| [B3 · Coin cell](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9c2947&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [example_0033](../functional_block_battery_coin_cell/example/example_0033/README.md) | BAT1 BATTERY20PTH (unmatched) |
 
 ### Connector blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9c2947&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sensor](../../navigation/functional_block/connector/sensor/README.md) / [sparkfun](../../navigation/functional_block/connector/sensor/sparkfun/README.md) / [spar_9c2947](../../navigation/functional_block/connector/sensor/sparkfun/spar_9c2947/README.md) | [JP3 Water Sensor](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+| [B4 · Sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9c2947&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sensor](../../navigation/functional_block/connector/sensor/README.md) / [example_0003](../functional_block_connector_sensor/example/example_0003/README.md) | [JP3 Water Sensor](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
 
 ### Indicator blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Status](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9c2947&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [sparkfun](../../navigation/functional_block/indicator/status/sparkfun/README.md) / [spar_9c2947](../../navigation/functional_block/indicator/status/sparkfun/spar_9c2947/README.md) | LED1 LED5MM (unmatched) |
+| [B5 · Status](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9c2947&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [example_0408](../functional_block_indicator_status/example/example_0408/README.md) | LED1 LED5MM (unmatched) |
 
 ### Power supply blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Input switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9c2947&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [input_switch](../../navigation/functional_block/power_supply/input_switch/README.md) / [sparkfun](../../navigation/functional_block/power_supply/input_switch/sparkfun/README.md) / [spar_9c2947](../../navigation/functional_block/power_supply/input_switch/sparkfun/spar_9c2947/README.md) | S1 Power (unmatched) |
+| [B6 · Input switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9c2947&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [input_switch](../../navigation/functional_block/power_supply/input_switch/README.md) / [example_0034](../functional_block_power_supply_input_switch/example/example_0034/README.md) | S1 Power (unmatched) |
 
 ### Programming blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · Debug port](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9c2947&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [debug_port](../../navigation/functional_block/programming/debug_port/README.md) / [sparkfun](../../navigation/functional_block/programming/debug_port/sparkfun/README.md) / [spar_9c2947](../../navigation/functional_block/programming/debug_port/sparkfun/spar_9c2947/README.md) | [JP4 ISP](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B7 · Debug port](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9c2947&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [debug_port](../../navigation/functional_block/programming/debug_port/README.md) / [example_0039](../functional_block_programming_debug_port/example/example_0039/README.md) | [JP4 ISP](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

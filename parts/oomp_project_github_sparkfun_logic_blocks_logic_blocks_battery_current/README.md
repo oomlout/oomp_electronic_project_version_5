@@ -56,13 +56,13 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Coin cell](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fc64a&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [sparkfun](../../navigation/functional_block/battery/coin_cell/sparkfun/README.md) / [spar_0fc64a](../../navigation/functional_block/battery/coin_cell/sparkfun/spar_0fc64a/README.md) | GND0 BATTERY20MM_4LEGS (unmatched) |
+| [B1 · Coin cell](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fc64a&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [example_0019](../functional_block_battery_coin_cell/example/example_0019/README.md) | GND0 BATTERY20MM_4LEGS (unmatched) |
 
 ### Connector blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Socket](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fc64a&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [socket](../../navigation/functional_block/connector/socket/README.md) / [sparkfun](../../navigation/functional_block/connector/socket/sparkfun/README.md) / [spar_0fc64a](../../navigation/functional_block/connector/socket/sparkfun/spar_0fc64a/README.md) | JP1 INPUT (unmatched) |
+| [B2 · Socket](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fc64a&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [socket](../../navigation/functional_block/connector/socket/README.md) / [example_0002](../functional_block_connector_socket/example/example_0002/README.md) | JP1 INPUT (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

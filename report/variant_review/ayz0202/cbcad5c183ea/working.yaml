@@ -1,0 +1,185 @@
+reference:
+  oomp_id: electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
+  order: AYZ0202AGRL
+  form: DPDT
+  footprints:
+  - AYZ0202
+  - SWITCH_DPDT_SMD_AYZ0202
+  span:
+  - 5.0
+  - 5.65
+  pad:
+  - 1
+  - 1.15
+  page: 2
+  datasheet_sha256: b7cf60c09b63a444cf024e75400206732767f6a3841e7cc8bfab3b320e9386ea
+  source: C&K J-47
+  hole_pitch: 3.0
+  hole_diameter: 0.85
+placements:
+- board: oomp_project_github_sparkfun_el_sequencer_el_sequencer_current
+  reference: S1
+  family: AYZ0202
+  sources:
+    working.brd: 6ae2d9ee32cfd2dea8207415366f9e46516466e83e49ff0ff7a25ec0f8826bed
+    working.sch: 2d0e457fccbb8db968bc6ad3f1b08d8608bd9d6d955a24ea6e1c000498c89dc1
+  pcb_sha256: eda3fab70baf8f3d847baedc79d8a0dbb6317d70e0906d1e166b2c33bae74503
+  analysis_sha256: 674bd99155c6a6e87ef932db4f13100afa69c675e18ac3d398b213acf07697f7
+  decision: family
+  geometry: cbcad5c183ea
+  wiring: 6519d98172c0
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: consistent
+  order_confirmed: false
+  reason: AYZ0202 contact map consistent, nominal geometry. Representative family only.
+  oomp_id: electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
+  footprint_name: AYZ0202
+  value: POWER
+  symbol: working-eagle-import:SWITCH-DPDTSMD
+  side: front
+  pads:
+  - pin: '1'
+    x: -2.5
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: VBATT
+  - pin: '2'
+    x: 0
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RAW
+  - pin: '3'
+    x: 2.5
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: 5VUSB
+  - pin: ''
+    x: -1.5
+    y: 0
+    w: 1.2564
+    h: 1.2564
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 0.85
+    net: null
+  - pin: ''
+    x: 1.5
+    y: 0
+    w: 1.2564
+    h: 1.2564
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 0.85
+    net: null
+  - pin: '4'
+    x: -2.5
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: VBATT
+  - pin: '5'
+    x: 0
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RAW
+  - pin: '6'
+    x: 2.5
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: 5VUSB
+  pins:
+    '1':
+      name: '1'
+      net: VBATT
+    '2':
+      name: '2'
+      net: RAW
+    '3':
+      name: '3'
+      net: 5VUSB
+    '4':
+      name: '4'
+      net: VBATT
+    '5':
+      name: '5'
+      net: RAW
+    '6':
+      name: '6'
+      net: 5VUSB
+  comparison:
+  - pin_or_pad_number: ''
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '1'
+    schematic_nets:
+    - VBATT
+    pcb_nets:
+    - VBATT
+    status: agree
+  - pin_or_pad_number: '2'
+    schematic_nets:
+    - RAW
+    pcb_nets:
+    - RAW
+    status: agree
+  - pin_or_pad_number: '3'
+    schematic_nets:
+    - 5VUSB
+    pcb_nets:
+    - 5VUSB
+    status: agree
+  - pin_or_pad_number: '4'
+    schematic_nets:
+    - VBATT
+    pcb_nets:
+    - VBATT
+    status: agree
+  - pin_or_pad_number: '5'
+    schematic_nets:
+    - RAW
+    pcb_nets:
+    - RAW
+    status: agree
+  - pin_or_pad_number: '6'
+    schematic_nets:
+    - 5VUSB
+    pcb_nets:
+    - 5VUSB
+    status: agree

@@ -6,6 +6,7 @@ from pathlib import Path
 
 from boards.functional_blocks.common.working import ROOT, LIB, REPORT, read
 from tools import package_pages
+from boards.functional_blocks.examples.working import folder as block_folder,lookup
 
 
 def contents(path):
@@ -25,16 +26,16 @@ def test_interactive_designs():
     assert len(records['instances'])==len(assigned)
     assert not any('_layout_' in k for k in records['parts'])
     for b in assigned:
-        folder=parts/b['part']
+        folder=block_folder(b['part'])
         entry=read(folder/'working.yaml')
-        assert b['layout'] in {v['name'] for v in entry['layouts']}
-        assert entry['kind']=='design'
+        assert any((b['board'],b['id'],b['layout'])==(o['board'],o['block'],o['layout']) for v in entry['layouts'] for o in v['occurrences'])
+        assert entry['kind']=='example' and entry['legacy_id']==b['part']
         html=contents(folder/'index.html')
         assert any(bb['key']==b['key'] for bb in html['blocks'])
         assert any(bb['board']!=b['board'] and bb['group']==b['group'] for bb in html['blocks'])
         assert all(bb['group']==b['group'] for bb in html['blocks'])
         assert 'github.io' in (folder/'README.md').read_text(encoding='utf8')
-        assert (folder/'README_AI.md').exists()
+        assert (folder.parent.parent/'README_AI.md').exists()
     serial=[b for b in assigned if b['key'] in ('dac161/B4','d44969/B4')]
     assert len(set(b['part'] for b in serial))==1
     assert serial[0]['part'].endswith('spar_14050')
@@ -115,11 +116,24 @@ def test_current_module_folders_and_patterns():
     assert not set(retired).intersection(catalogue)
     for key,row in retired.items():
         assert row['status']=='superseded' and not row['examples']
-        assert read(ROOT/'parts'/key/'working.yaml')==row
+        if key.startswith('functional_block'):
+            assert not (ROOT/'parts'/key).exists()
+        else:
+            assert read(ROOT/'parts'/key/'working.yaml')==row
     from concurrent.futures import ThreadPoolExecutor
     def compare(item):
         key,row=item
         assert key=='_'.join(taxonomy(row)) and row['examples']
+        if key.startswith('functional_block'):
+            if row['kind']=='design':
+                address=lookup()[key]
+                example=json.loads((ROOT/'parts'/address/'working.yaml').read_bytes())
+                assert example['kind']=='example' and example['legacy_id']==key
+                bindings={(v['board'],v['block'],v['layout']) for layout in example['layouts'] for v in layout['occurrences']}
+                assert {(x['board'],x['block'],x['layout']) for x in row['examples']}<=bindings
+            else:
+                assert (block_folder(key)/'working.yaml').is_file()
+            return
         filename='catalogue.yaml' if key in current or key in table else 'working.yaml'
         assert json.loads((ROOT/'parts'/key/filename).read_bytes())==row
     # Independent read-only checks. Propagate the first exception in inventory order.
@@ -127,6 +141,8 @@ def test_current_module_folders_and_patterns():
         list(workers.map(compare,catalogue.items()))
     for prefix,expected in [('functional_block',current),('board_pattern',set(table))]:
         expected=expected|{k for k in catalogue.keys()|retired.keys() if k.startswith(prefix)}
+        if prefix=='functional_block':
+            expected={block_folder(k).name for k in expected if k not in retired and k not in lookup()}
         assert {p.name for p in (ROOT/'parts').glob(prefix+'*') if p.is_dir()}==expected
     assert set(table['board_pattern']['children'])=={'board_pattern_sensor_breakout','board_pattern_mcu_breakout'}
     for key,row in table.items():
@@ -136,7 +152,7 @@ def test_current_module_folders_and_patterns():
             body=file.read_text(encoding='utf8')
             for link in re.findall(r'\]\(([^)]+)\)',body):
                 if not link.startswith('https://'):
-                    assert (file.parent/link).exists(),link
+                    assert (file.parent/link.split('#',1)[0]).exists(),link
         if row['parent_id']:
             parent=table[row['parent_id']]
             assert set(parent['required'])<=set(row['required'])

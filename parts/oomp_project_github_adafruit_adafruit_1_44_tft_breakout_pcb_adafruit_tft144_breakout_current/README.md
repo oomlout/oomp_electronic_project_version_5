@@ -63,38 +63,38 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Backlight drive](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5a5393&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [backlight](../../navigation/functional_block/drive/backlight/README.md) / [adafruit](../../navigation/functional_block/drive/backlight/adafruit/README.md) / [adaf_5a5393](../../navigation/functional_block/drive/backlight/adafruit/adaf_5a5393/README.md) | [Q3 BSS138](https://oom.lt/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138) · R3 ~2.2K (unmatched) |
+| [B1 · Backlight drive](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5a5393&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [backlight](../../navigation/functional_block/drive/backlight/README.md) / [example_0017](../functional_block_drive_backlight/example/example_0017/README.md) | [Q3 BSS138](https://oom.lt/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138) · R3 ~2.2K (unmatched) |
 
 ### Display blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · DISP_LCD_FPC1441609](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5a5393&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [panel](../../navigation/functional_block/display/panel/README.md) / [adafruit](../../navigation/functional_block/display/panel/adafruit/README.md) / [adaf_5a5393](../../navigation/functional_block/display/panel/adafruit/adaf_5a5393/README.md) | TFT2 DISP_LCD_FPC1441609 (unmatched) |
+| [B2 · DISP_LCD_FPC1441609](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5a5393&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [panel](../../navigation/functional_block/display/panel/README.md) / [example_0018](../functional_block_display_panel/example/example_0018/README.md) | TFT2 DISP_LCD_FPC1441609 (unmatched) |
 
 ### Power supply blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · mic5225-3.3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5a5393&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic522533](../../navigation/functional_block/power_supply/linear_regulator/mic522533/README.md) / [adafruit](../../navigation/functional_block/power_supply/linear_regulator/mic522533/adafruit/README.md) / [adaf_5a5393](../../navigation/functional_block/power_supply/linear_regulator/mic522533/adafruit/adaf_5a5393/README.md) | IC2 mic5225-3.3 (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
-| [B7 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5a5393&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [adafruit](../../navigation/functional_block/power_supply/bypass/adafruit/README.md) / [adaf_3fe99a_b15](../../navigation/functional_block/power_supply/bypass/adafruit/adaf_3fe99a_b15/README.md) | [C4 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
+| [B3 · mic5225-3.3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5a5393&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic522533](../../navigation/functional_block/power_supply/linear_regulator/mic522533/README.md) / [example_0011](../functional_block_power_supply_linear_regulator_mic522533/example/example_0011/README.md) | IC2 mic5225-3.3 (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B7 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5a5393&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0307](../functional_block_power_supply_bypass/example/example_0307/README.md) | [C4 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
 
 ### Connector blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · TFT and card SPI](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5a5393&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_5a5393](../../navigation/functional_block/connector/header/adafruit/adaf_5a5393/README.md) | [JP1 HEADER-1X1176MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_11_pin) |
+| [B4 · TFT and card SPI](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5a5393&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0464](../functional_block_connector_header/example/example_0464/README.md) | [JP1 HEADER-1X1176MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_11_pin) |
 
 ### Level translation blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · 4050](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5a5393&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [4050](../../navigation/functional_block/level_translation/integrated/4050/README.md) / [adafruit](../../navigation/functional_block/level_translation/integrated/4050/adafruit/README.md) / [adaf_f23141](../../navigation/functional_block/level_translation/integrated/4050/adafruit/adaf_f23141/README.md) | IC1 4050D (unmatched) |
+| [B5 · 4050](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5a5393&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [4050](../../navigation/functional_block/level_translation/integrated/4050/README.md) / [example_0003](../functional_block_level_translation_integrated_4050/example/example_0003/README.md) | IC1 4050D (unmatched) |
 
 ### Memory blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Removable](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5a5393&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [removable](../../navigation/functional_block/memory/removable/README.md) / [adafruit](../../navigation/functional_block/memory/removable/adafruit/README.md) / [adaf_f23141](../../navigation/functional_block/memory/removable/adafruit/adaf_f23141/README.md) | Q2 MICROSD (unmatched) |
+| [B6 · Removable](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5a5393&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [removable](../../navigation/functional_block/memory/removable/README.md) / [example_0054](../functional_block_memory_removable/example/example_0054/README.md) | Q2 MICROSD (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

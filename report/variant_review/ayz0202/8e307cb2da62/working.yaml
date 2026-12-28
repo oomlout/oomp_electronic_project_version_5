@@ -1,0 +1,184 @@
+reference:
+  oomp_id: electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
+  order: AYZ0202AGRL
+  form: DPDT
+  footprints:
+  - AYZ0202
+  - SWITCH_DPDT_SMD_AYZ0202
+  span:
+  - 5.0
+  - 5.65
+  pad:
+  - 1
+  - 1.15
+  page: 2
+  datasheet_sha256: b7cf60c09b63a444cf024e75400206732767f6a3841e7cc8bfab3b320e9386ea
+  source: C&K J-47
+  hole_pitch: 3.0
+  hole_diameter: 0.85
+placements:
+- board: oomp_project_github_sparkfun_ubw32_ubw32_mx460_current
+  reference: PWR_SEL0
+  family: AYZ0202
+  sources:
+    working.kicad_pcb: 65fc307fc72aa6fe08add232a035b21814a0f8f568d4f9d41c76165b5f65617f
+    working.kicad_sch: 3ff624c41291da052bec1ef6b6c9d6d82ab1a158f4753cb9bed002aba4785bc7
+    working.kicad_pro: 7f59f7deebfcd21828ea568bb7c9cc3932350b19e5bdd4c61f45febccff8844c
+  pcb_sha256: 65fc307fc72aa6fe08add232a035b21814a0f8f568d4f9d41c76165b5f65617f
+  analysis_sha256: a52c673784b9d8628eab90a83cd8d1f580bfe111cd6018578376755aafc71208
+  decision: family
+  geometry: 8e307cb2da62
+  wiring: 88aa958b8486
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: consistent
+  order_confirmed: false
+  reason: AYZ0202 contact map consistent, nominal geometry. Representative family only.
+  oomp_id: electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
+  footprint_name: UBW32_MX460_v262:AYZ0202
+  value: AYZ0202
+  symbol: UBW32_MX460_v262-eagle-import:AYZ0202
+  side: front
+  pads:
+  - pin: '1'
+    x: -2.5
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: 5V_ALT
+  - pin: '2'
+    x: 0
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: N$2
+  - pin: '3'
+    x: 2.5
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: VBUS
+  - pin: ''
+    x: -1.5
+    y: 0
+    w: 0.85
+    h: 0.85
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 0.85
+    net: null
+  - pin: ''
+    x: 1.5
+    y: 0
+    w: 0.85
+    h: 0.85
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 0.85
+    net: null
+  - pin: '4'
+    x: -2.5
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: 5V_ALT
+  - pin: '5'
+    x: 0
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: N$2
+  - pin: '6'
+    x: 2.5
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: VBUS
+  pins:
+    '1':
+      name: '3'
+      net: 5V_ALT
+    '2':
+      name: '2'
+      net: null
+    '3':
+      name: '1'
+      net: VBUS
+    '4':
+      name: '6'
+      net: 5V_ALT
+    '5':
+      name: '5'
+      net: null
+    '6':
+      name: '4'
+      net: VBUS
+  comparison:
+  - pin_or_pad_number: ''
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '1'
+    schematic_nets:
+    - 5V_ALT
+    pcb_nets:
+    - 5V_ALT
+    status: agree
+  - pin_or_pad_number: '2'
+    schematic_nets: []
+    pcb_nets:
+    - N$2
+    status: incomplete
+  - pin_or_pad_number: '3'
+    schematic_nets:
+    - VBUS
+    pcb_nets:
+    - VBUS
+    status: agree
+  - pin_or_pad_number: '4'
+    schematic_nets:
+    - 5V_ALT
+    pcb_nets:
+    - 5V_ALT
+    status: agree
+  - pin_or_pad_number: '5'
+    schematic_nets: []
+    pcb_nets:
+    - N$2
+    status: incomplete
+  - pin_or_pad_number: '6'
+    schematic_nets:
+    - VBUS
+    pcb_nets:
+    - VBUS
+    status: agree

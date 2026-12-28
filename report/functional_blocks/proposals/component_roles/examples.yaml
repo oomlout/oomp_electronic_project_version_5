@@ -1,0 +1,54 @@
+# Proposed records for review. The catalogue does not read this file.
+# Store definitions once and link each use to the existing block partition.
+role:
+  id: component_role_programming_reset_bias_resistor
+  path: [component_role, programming, reset, bias_resistor]
+  name: Reset bias resistor
+  purpose: Sets the resting level of the controller reset input.
+  component_family: electronic_resistor
+  connections: [controller_reset_input, reference_rail]
+  directions:
+    pull_down: ground
+    pull_up: supply
+  exclude: [series_only, boot_select, unrelated_signal]
+
+block_requirement:
+  block: functional_block_programming_reset
+  role: component_role_programming_reset_bias_resistor
+  necessity: conditional
+  condition: The reset input uses external resistive bias.
+  minimum_when_applicable: 1
+
+# Board IDs resolve to the full IDs in the catalogue reconciliation table.
+# Keep component match status separate from the role interpretation.
+examples:
+  - board: 5fe10d
+    block: B2
+    design: functional_block_programming_reset_adafruit_adaf_5fe10d
+    reference: R1
+    direction: pull_down
+    evidence:
+      signal: {net: "~{RESET}", pins: [R1.2, IC1.7]}
+      reference_rail: {net: GND, pins: [R1.1]}
+    match: electronic_resistor_0402_10000_ohm
+    role_status: proposed
+  - board: 6cb89c
+    block: B3
+    design: functional_block_programming_reset_adafruit_adaf_6cb89c
+    reference: R1
+    direction: pull_up
+    evidence:
+      signal: {net: "!RESET", pins: [R1.2, IC2.4]}
+      reference_rail: {net: 3.3V, pins: [R1.1]}
+    match: electronic_resistor_0402_10000_ohm
+    role_status: proposed
+
+counterexample:
+  board: 5fe10d
+  block: B3
+  reference: R2
+  evidence:
+    switch: {net: "Net-(B2-S)", pins: [R2.1, B2.B]}
+    data: {net: "D+", pins: [R2.2, IC1.14]}
+  match: electronic_resistor_0402_10000_ohm
+  exclusion: boot_select

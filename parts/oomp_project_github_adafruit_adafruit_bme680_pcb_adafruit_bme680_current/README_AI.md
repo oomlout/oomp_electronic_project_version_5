@@ -26,10 +26,10 @@ Connector detection uses footprint names and references. Net descriptions are in
 
 Use the schematic-to-PCB mapping in routing.routes. Track lengths omit zone fills and via barrels. Inspect jumpers on hardware.
 
-- B1 [functional_block_connector_i2c_stemma_qt_adafruit_stemma_qt_adaf_bme680](../functional_block_connector_i2c_stemma_qt_adafruit_stemma_qt_adaf_bme680/README.md) · layout_001
-- B2 [functional_block_level_translation_mosfet_dual_i2c_adafruit_stemma_qt_adaf_1231](../functional_block_level_translation_mosfet_dual_i2c_adafruit_stemma_qt_adaf_1231/README.md) · layout_002
-- B3 [functional_block_sensor_environmental_bme680_adafruit_stemma_qt_adaf_bme680](../functional_block_sensor_environmental_bme680_adafruit_stemma_qt_adaf_bme680/README.md) · layout_001
-- B4 [functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_adafruit_stemma_qt_adaf_1231](../functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_adafruit_stemma_qt_adaf_1231/README.md) · layout_002
-- B5 [functional_block_indicator_status_power_adafruit_stemma_qt_adaf_bme680](../functional_block_indicator_status_power_adafruit_stemma_qt_adaf_bme680/README.md) · layout_001
-- B6 [functional_block_communication_handshake_cs_address_adafruit_stemma_qt_adaf_bme680](../functional_block_communication_handshake_cs_address_adafruit_stemma_qt_adaf_bme680/README.md) · layout_001
+- B1 [functional_block_connector_i2c_stemma_qt_adafruit_stemma_qt_adaf_bme680](../functional_block_connector_i2c_stemma_qt/example/example_0206/README.md) · layout_001
+- B2 [functional_block_level_translation_mosfet_dual_i2c_adafruit_stemma_qt_adaf_1231](../functional_block_level_translation_mosfet_dual_i2c/example/example_0052/README.md) · layout_002
+- B3 [functional_block_sensor_environmental_bme680_adafruit_stemma_qt_adaf_bme680](../functional_block_sensor_environmental_bme680/example/example_0003/README.md) · layout_001
+- B4 [functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_adafruit_stemma_qt_adaf_1231](../functional_block_power_supply_linear_regulator_3_3_volt_ap2112k/example/example_0002/README.md) · layout_002
+- B5 [functional_block_indicator_status_power_adafruit_stemma_qt_adaf_bme680](../functional_block_indicator_status_power/example/example_0139/README.md) · layout_001
+- B6 [functional_block_communication_handshake_cs_address_adafruit_stemma_qt_adaf_bme680](../functional_block_communication_handshake_cs_address/example/example_0002/README.md) · layout_001
 <!-- oomp:blocks:end -->

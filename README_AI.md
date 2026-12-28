@@ -2,6 +2,10 @@
 
 Start with [the human overview](README.md), [the board schema](config/part_details/README.md) and [asset coverage](report/board_assets.md). This is an AI-assisted reference collection. Keep original evidence, generated facts, inferred descriptions and human review decisions distinguishable.
 
+## Refresh all board matches
+
+Run `make.bat all` for the local catalogue. It checks the live electronics index once and processes each configured project through conversion, matching and the reference build. A changed catalogue or matcher invalidates saved matches. An unchanged run can reuse them. Use the default mode for this task. The assets-only mode deliberately reuses previous matches. See the [intake rules and replay](boards/matching/README.md) for evidence levels and tests.
+
 ## Rebuild one board
 
 For queue ingestion see [Terra's runbook](boards/ingestion/README.md). The [source worker](boards/ingestion/sources/working.py) consumes completed import packets and preserves the inspected Git commit alongside each source hash.
@@ -28,6 +32,8 @@ $id = 'oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_curre
 The first command populates, converts, matches and publishes. The second just redraws changed references from existing results. The third updates the generated CAD block alone. None of these commands publish to Git. For a missing upstream source set add `--fetch` to the first command. Use `--full` for the established normalized production and Blender workflow. Add `--cad-exports` when STEP and KiCad checks are needed. Some older batch launchers include Git checkpoints.
 
 ## Functional block research
+
+Use the [example registry guide](boards/functional_blocks/examples/README.md) to resolve an original design ID. A functional part owns its numbered examples and their layouts. Keep the historic source IDs in the harvest evidence.
 
 See the [pattern guide](boards/functional_blocks/PATTERN_GUIDE.md) and [square viewer build instructions](boards/functional_blocks/squares/README.md). The browser reads saved catalogue data. Three examples have proposed rule bindings. Preserve recorded review status and public IDs.
 

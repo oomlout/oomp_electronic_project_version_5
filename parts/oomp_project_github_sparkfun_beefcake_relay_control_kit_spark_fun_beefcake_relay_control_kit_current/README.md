@@ -63,20 +63,20 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Relay driver](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d41792&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [relay](../../navigation/functional_block/drive/relay/README.md) / [sparkfun](../../navigation/functional_block/drive/relay/sparkfun/README.md) / [spar_d41792](../../navigation/functional_block/drive/relay/sparkfun/spar_d41792/README.md) | K1 JQX-15F (unmatched) · Q1 2N3904 (unmatched) · R2 1K (unmatched) · D1 1N4148 (unmatched) · D2 Zener (unmatched) · JP1 JUMPER-PAD-2-NOYES_SILK (unmatched) |
+| [B1 · Relay driver](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d41792&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [relay](../../navigation/functional_block/drive/relay/README.md) / [example_0007](../functional_block_drive_relay/example/example_0007/README.md) | K1 JQX-15F (unmatched) · Q1 2N3904 (unmatched) · R2 1K (unmatched) · D1 1N4148 (unmatched) · D2 Zener (unmatched) · JP1 JUMPER-PAD-2-NOYES_SILK (unmatched) |
 
 ### Indicator blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d41792&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [sparkfun](../../navigation/functional_block/indicator/activity/sparkfun/README.md) / [spar_d41792](../../navigation/functional_block/indicator/activity/sparkfun/spar_d41792/README.md) | LED1 LED5MM-KIT (unmatched) · R1 1K (unmatched) |
+| [B2 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d41792&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0869](../functional_block_indicator_activity/example/example_0869/README.md) | LED1 LED5MM-KIT (unmatched) · R1 1K (unmatched) |
 
 ### Connector blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d41792&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [sparkfun](../../navigation/functional_block/connector/terminal/sparkfun/README.md) / [spar_d41792](../../navigation/functional_block/connector/terminal/sparkfun/spar_d41792/README.md) | J1 M03-SCREW-5MM (unmatched) |
-| [B4 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d41792&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [sparkfun](../../navigation/functional_block/connector/terminal/sparkfun/README.md) / [spar_d41792_b4](../../navigation/functional_block/connector/terminal/sparkfun/spar_d41792_b4/README.md) | J2 M03SCREW (unmatched) |
+| [B3 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d41792&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0234](../functional_block_connector_terminal/example/example_0234/README.md) | J1 M03-SCREW-5MM (unmatched) |
+| [B4 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d41792&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0235](../functional_block_connector_terminal/example/example_0235/README.md) | J2 M03SCREW (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

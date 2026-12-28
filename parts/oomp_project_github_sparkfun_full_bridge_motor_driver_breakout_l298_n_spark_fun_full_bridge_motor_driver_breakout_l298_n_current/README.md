@@ -56,13 +56,13 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · L298HEATSINK](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e9a12b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [l298](../../navigation/functional_block/drive/motor/l298/README.md) / [sparkfun](../../navigation/functional_block/drive/motor/l298/sparkfun/README.md) / [spar_e9a12b](../../navigation/functional_block/drive/motor/l298/sparkfun/spar_e9a12b/README.md) | L298N0 L298HEATSINK (unmatched) |
+| [B1 · L298HEATSINK](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e9a12b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [l298](../../navigation/functional_block/drive/motor/l298/README.md) / [example_0002](../functional_block_drive_motor_l298/example/example_0002/README.md) | L298N0 L298HEATSINK (unmatched) |
 
 ### Connector blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Dual bridge breakout](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e9a12b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_e9a12b](../../navigation/functional_block/connector/header/sparkfun/spar_e9a12b/README.md) | [JP1 M15](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_15_pin) |
+| [B2 · Dual bridge breakout](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e9a12b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2850](../functional_block_connector_header/example/example_2850/README.md) | [JP1 M15](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_15_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

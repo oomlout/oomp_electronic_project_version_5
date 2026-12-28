@@ -58,19 +58,19 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8aeb4f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [sparkfun](../../navigation/functional_block/indicator/activity/sparkfun/README.md) / [spar_8aeb4f](../../navigation/functional_block/indicator/activity/sparkfun/spar_8aeb4f/README.md) | D1 LED-5MM-KIT-NO-SILK (unmatched) · R1 10 (unmatched) |
+| [B1 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8aeb4f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0690](../functional_block_indicator_activity/example/example_0690/README.md) | D1 LED-5MM-KIT-NO-SILK (unmatched) · R1 10 (unmatched) |
 
 ### Battery blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Coin cell](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8aeb4f&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [sparkfun](../../navigation/functional_block/battery/coin_cell/sparkfun/README.md) / [spar_8aeb4f](../../navigation/functional_block/battery/coin_cell/sparkfun/spar_8aeb4f/README.md) | BT2 BATTERY-20MM_PTH_KIT (unmatched) |
+| [B2 · Coin cell](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8aeb4f&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [example_0030](../functional_block_battery_coin_cell/example/example_0030/README.md) | BT2 BATTERY-20MM_PTH_KIT (unmatched) |
 
 ### Input blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8aeb4f&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [sparkfun](../../navigation/functional_block/input/switch/sparkfun/README.md) / [spar_8aeb4f](../../navigation/functional_block/input/switch/sparkfun/spar_8aeb4f/README.md) | S2 SWITCH-SPDT-PTH-11.6X4.0MM-KIT (unmatched) |
+| [B3 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8aeb4f&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0596](../functional_block_input_switch/example/example_0596/README.md) | S2 SWITCH-SPDT-PTH-11.6X4.0MM-KIT (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

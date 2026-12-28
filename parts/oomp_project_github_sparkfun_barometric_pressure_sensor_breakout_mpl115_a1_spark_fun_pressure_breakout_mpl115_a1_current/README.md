@@ -72,13 +72,13 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · SPI pressure](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dd98c7&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [mpl115a1](../../navigation/functional_block/sensor/environmental/mpl115a1/README.md) / [sparkfun](../../navigation/functional_block/sensor/environmental/mpl115a1/sparkfun/README.md) / [spar_dd98c7](../../navigation/functional_block/sensor/environmental/mpl115a1/sparkfun/spar_dd98c7/README.md) | U1 MPL115A (unmatched) · [C1 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C2 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B1 · SPI pressure](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dd98c7&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [mpl115a1](../../navigation/functional_block/sensor/environmental/mpl115a1/README.md) / [example_0001](../functional_block_sensor_environmental_mpl115a1/example/example_0001/README.md) | U1 MPL115A (unmatched) · [C1 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C2 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
 ### Connector blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Pressure SPI and shutdown](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dd98c7&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_dd98c7](../../navigation/functional_block/connector/header/sparkfun/spar_dd98c7/README.md) | [JP1 M07](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+| [B2 · Pressure SPI and shutdown](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dd98c7&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2798](../functional_block_connector_header/example/example_2798/README.md) | [JP1 M07](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

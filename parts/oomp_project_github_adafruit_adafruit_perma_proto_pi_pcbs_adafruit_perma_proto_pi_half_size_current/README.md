@@ -55,7 +55,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ab1685&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [adafruit](../../navigation/functional_block/connector/contact/adafruit/README.md) / [adaf_ab1685](../../navigation/functional_block/connector/contact/adafruit/adaf_ab1685/README.md) | JP1 RASBERRYPI_IDC (unmatched) |
+| [B1 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ab1685&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0059](../functional_block_connector_contact/example/example_0059/README.md) | JP1 RASBERRYPI_IDC (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

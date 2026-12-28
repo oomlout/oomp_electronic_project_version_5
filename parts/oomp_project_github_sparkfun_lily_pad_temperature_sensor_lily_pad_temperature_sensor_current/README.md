@@ -56,13 +56,13 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Temperature](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=10c6e0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [mcp9700](../../navigation/functional_block/sensor/environmental/mcp9700/README.md) / [sparkfun](../../navigation/functional_block/sensor/environmental/mcp9700/sparkfun/README.md) / [spar_10c6e0](../../navigation/functional_block/sensor/environmental/mcp9700/sparkfun/spar_10c6e0/README.md) | U1 MCP9700 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B1 · Temperature](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=10c6e0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [mcp9700](../../navigation/functional_block/sensor/environmental/mcp9700/README.md) / [example_0001](../functional_block_sensor_environmental_mcp9700/example/example_0001/README.md) | U1 MCP9700 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 ### Connector blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Sew tabs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=10c6e0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [sparkfun](../../navigation/functional_block/connector/sew_tab/sparkfun/README.md) / [spar_10c6e0](../../navigation/functional_block/connector/sew_tab/sparkfun/spar_10c6e0/README.md) | TEMP+0 SEWTAP6 (unmatched) · TEMP-0 SEWTAP6 (unmatched) · TEMPS0 SEWTAP6 (unmatched) |
+| [B2 · Sew tabs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=10c6e0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0028](../functional_block_connector_sew_tab/example/example_0028/README.md) | TEMP+0 SEWTAP6 (unmatched) · TEMP-0 SEWTAP6 (unmatched) · TEMPS0 SEWTAP6 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

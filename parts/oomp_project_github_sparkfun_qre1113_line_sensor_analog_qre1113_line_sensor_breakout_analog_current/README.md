@@ -74,13 +74,13 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Analog header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8309b6&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_8309b6](../../navigation/functional_block/connector/header/sparkfun/spar_8309b6/README.md) | [JP1 M03PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B1 · Analog header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8309b6&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2207](../functional_block_connector_header/example/example_2207/README.md) | [JP1 M03PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
 
 ### Sensor blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · QRE1113](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8309b6&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [reflective](../../navigation/functional_block/sensor/optical/reflective/README.md) / [qre1113](../../navigation/functional_block/sensor/optical/reflective/qre1113/README.md) / [sparkfun](../../navigation/functional_block/sensor/optical/reflective/qre1113/sparkfun/README.md) / [spar_8309b6](../../navigation/functional_block/sensor/optical/reflective/qre1113/sparkfun/spar_8309b6/README.md) | U1 QRE11131:1 (unmatched) · [R1 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B2 · QRE1113](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8309b6&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [reflective](../../navigation/functional_block/sensor/optical/reflective/README.md) / [qre1113](../../navigation/functional_block/sensor/optical/reflective/qre1113/README.md) / [example_0003](../functional_block_sensor_optical_reflective_qre1113/example/example_0003/README.md) | U1 QRE11131:1 (unmatched) · [R1 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

@@ -1,0 +1,187 @@
+reference:
+  oomp_id: electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
+  order: AYZ0202AGRL
+  form: DPDT
+  footprints:
+  - AYZ0202
+  - SWITCH_DPDT_SMD_AYZ0202
+  span:
+  - 5.0
+  - 5.65
+  pad:
+  - 1
+  - 1.15
+  page: 2
+  datasheet_sha256: b7cf60c09b63a444cf024e75400206732767f6a3841e7cc8bfab3b320e9386ea
+  source: C&K J-47
+  hole_pitch: 3.0
+  hole_diameter: 0.85
+placements:
+- board: oomp_project_github_sparkfun_wi_fi_shield_da16200_spark_fun_wi_fi_shield_da16200_current
+  reference: S1
+  family: AYZ0202
+  sources:
+    working.brd: b56964a401e4d824929ab729544158b034ddd8d6efc93ad3b085bac2bba34b0a
+    working.sch: 07584aabb21cd027abbbd4acf1b79bd9631308e0c7671d382377764f30eef07d
+    LICENSE.md: 6532771f09b24eadc3e75b9c2ecb035c38ebea295542833e892fab9018c678da
+    README.upstream.md: 6a82791a157a5b7af20f8d425d4a3f5b9bb6ffa649d563186c9c1f9166e5eea1
+  pcb_sha256: f1e38c376cc7a7afaed1e11f6552bfe0c219c2a9dde1c0a1290984f3e21bf672
+  analysis_sha256: 2670eba552671e2033a27f655d01dcbad0b7b3f58551817c8a56d1e3c942524c
+  decision: family
+  geometry: 19a2d80ce215
+  wiring: 698e0feb36f7
+  footprint: probable
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: consistent
+  order_confirmed: false
+  reason: AYZ0202 contact map consistent, probable geometry. Representative family only.
+  oomp_id: electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
+  footprint_name: SWITCH_DPDT_SMD_AYZ0202
+  value: DPDT
+  symbol: working-eagle-import:SWITCH-DPDT-SMD-AYZ0202
+  side: front
+  pads:
+  - pin: '1'
+    x: -2.5
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: roundrect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: ARD_HW_RX
+  - pin: '2'
+    x: 0
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: roundrect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: U1TXO
+  - pin: '3'
+    x: 2.5
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: roundrect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: ARD_SW_RX
+  - pin: ''
+    x: -1.5
+    y: 0
+    w: 1.2056
+    h: 1.2056
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 0.85
+    net: null
+  - pin: ''
+    x: 1.5
+    y: 0
+    w: 1.2056
+    h: 1.2056
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 0.85
+    net: null
+  - pin: '4'
+    x: -2.5
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: roundrect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: ARD_HW_TX
+  - pin: '5'
+    x: 0
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: roundrect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: U1RXI
+  - pin: '6'
+    x: 2.5
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: roundrect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: ARD_SW_TX
+  pins:
+    '1':
+      name: '1'
+      net: ARD_HW_RX
+    '2':
+      name: '2'
+      net: U1TXO
+    '3':
+      name: '3'
+      net: ARD_SW_RX
+    '4':
+      name: '4'
+      net: ARD_HW_TX
+    '5':
+      name: '5'
+      net: U1RXI
+    '6':
+      name: '6'
+      net: ARD_SW_TX
+  comparison:
+  - pin_or_pad_number: ''
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '1'
+    schematic_nets:
+    - ARD_HW_RX
+    pcb_nets:
+    - ARD_HW_RX
+    status: agree
+  - pin_or_pad_number: '2'
+    schematic_nets:
+    - U1TXO
+    pcb_nets:
+    - U1TXO
+    status: agree
+  - pin_or_pad_number: '3'
+    schematic_nets:
+    - ARD_SW_RX
+    pcb_nets:
+    - ARD_SW_RX
+    status: agree
+  - pin_or_pad_number: '4'
+    schematic_nets:
+    - ARD_HW_TX
+    pcb_nets:
+    - ARD_HW_TX
+    status: agree
+  - pin_or_pad_number: '5'
+    schematic_nets:
+    - U1RXI
+    pcb_nets:
+    - U1RXI
+    status: agree
+  - pin_or_pad_number: '6'
+    schematic_nets:
+    - ARD_SW_TX
+    pcb_nets:
+    - ARD_SW_TX
+    status: agree

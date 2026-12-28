@@ -76,13 +76,13 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · I2S microphone](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2a57cf&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [microphone](../../navigation/functional_block/audio/microphone/README.md) / [adafruit](../../navigation/functional_block/audio/microphone/adafruit/README.md) / [adaf_2a57cf](../../navigation/functional_block/audio/microphone/adafruit/adaf_2a57cf/README.md) | IC1 ICS-43434 (unmatched) · [R1 68](https://oom.lt/electronic_resistor_0603_68_ohm) · [R2 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) · [R3 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C4 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B1 · I2S microphone](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2a57cf&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [microphone](../../navigation/functional_block/audio/microphone/README.md) / [example_0002](../functional_block_audio_microphone/example/example_0002/README.md) | IC1 ICS-43434 (unmatched) · [R1 68](https://oom.lt/electronic_resistor_0603_68_ohm) · [R2 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) · [R3 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C4 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
 ### Connector blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · I²S microphone](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2a57cf&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_2a57cf](../../navigation/functional_block/connector/header/adafruit/adaf_2a57cf/README.md) | [JP2 HEADER-1X6ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B2 · I²S microphone](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2a57cf&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0216](../functional_block_connector_header/example/example_0216/README.md) | [JP2 HEADER-1X6ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

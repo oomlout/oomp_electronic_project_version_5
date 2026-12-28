@@ -1,0 +1,69 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inside a linear regulator · OOMP</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:25px 22px;max-width:1080px;background:#faf9f5;font:16px/1.45 Arial,sans-serif;color:#101125}a{color:#193dc1;text-underline-offset:3px}#path{font:14px/1.6 Consolas,monospace;overflow-wrap:anywhere}#path a{color:inherit}h1{letter-spacing:-1.8px;font-size:clamp(35px,5vw,54px);line-height:1;margin:18px 0 10px}h2{font-size:24px;letter-spacing:-.6px;line-height:1.15;margin:0 0 8px}p{margin:6px 0 14px}nav{display:flex;gap:6px;flex-wrap:wrap;margin:15px 0}button{cursor:pointer;border:0;border-radius:4px;background:#e8e8ea;font:inherit;color:inherit;padding:8px 14px}button:hover,button[aria-pressed=true]{background:#101125;color:white}main{display:grid;grid-template-columns:minmax(0,1.32fr) minmax(0,1fr);gap:26px}svg{display:block;width:100%;height:auto}.row{width:100%;text-align:left;background:none;border-radius:0;display:block;border-top:1px solid #bdbfc6;padding:13px 5px}.row strong{display:block;font-size:18px}.row:hover{background:#ffed9f;color:#101125}small{font-size:14px;color:#49495b}#desc{font-size:19px}details{border-top:1px solid #ccc;padding:8px 0;overflow-wrap:anywhere}summary{cursor:pointer}#boards button{flex:1;min-width:165px;font-weight:600;text-align:left;padding:12px 14px}#boards span{display:block;font:14px/1.6 Arial,sans-serif}#boards button[aria-pressed=true]{background:#ffda24;color:#101125}#diagram{min-width:0}aside{align-self:center}#diagram g[role=button]{cursor:pointer}#diagram g[role=button]:is(:hover,:focus) rect{stroke:#214aff;stroke-width:5}#section{margin-top:20px;border-top:2px solid #101125;padding-top:15px}#info{min-height:45px}#levels button{flex:1;white-space:nowrap}@media(max-width:730px){body{padding:15px}main{display:block}aside{margin-top:18px}button{padding:7px;font-size:15px}#boards button{min-width:150px}}
+</style>
+<div id="path"></div>
+<h1>Linear regulator</h1><p id="desc">Takes a higher DC voltage and holds the output at a lower voltage. The regulator dissipates the difference as heat.</p>
+<main><div id="diagram"><nav id="levels"></nav><div id="drawing"></div></div><aside id="notes"></aside></main>
+<div id="section"><h2>Compare implementations</h2><nav id="boards"></nav><p id="info"></p><div id="more"></div></div>
+<script>
+const examples=[{"k": "5fe10d", "bid": "B6", "name": "Adafruit CH552 QT Py", "path": ["functional_block", "power_supply", "linear_regulator", "ap2112k", "adafruit", "adaf_5fe10d"], "layout": "layout_001", "parts": {"U1": {"ref": "U1", "value": "AP2112K-3.3", "id": "electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3", "block": "B6"}, "C1": {"ref": "C1", "value": "10uF", "id": "electronic_capacitor_0805_10_micro_farad", "block": "B6"}, "C3": {"ref": "C3", "value": "1uF", "id": "electronic_capacitor_0402_1_micro_farad", "block": "B6"}, "C8": {"ref": "C8", "value": "10uF", "id": "electronic_capacitor_0805_10_micro_farad", "block": "B11"}}, "host": "https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/functional_blocks.html#B6"}, {"k": "6cb89c", "bid": "B6", "name": "Adafruit QT Py CH32 V203", "path": ["functional_block", "power_supply", "linear_regulator", "ap2112k", "adafruit", "adaf_5fe10d"], "layout": "layout_002", "parts": {"U1": {"ref": "U1", "value": "AP2112K-3.3", "id": "electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3", "block": "B6"}, "C1": {"ref": "C1", "value": "10uF", "id": "electronic_capacitor_0805_10_micro_farad", "block": "B6"}, "C3": {"ref": "C3", "value": "1uF", "id": "electronic_capacitor_0402_1_micro_farad", "block": "B6"}, "C8": {"ref": "C8", "value": "10uF", "id": "electronic_capacitor_0805_10_micro_farad", "block": "B11"}}, "host": "https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_qt_py_ch32_v203_pcb_adafruit_qt_py_ch32_v203_current/functional_blocks.html#B6"}, {"k": "dac161", "bid": "B4", "name": "SparkFun Serial Basic", "path": ["functional_block", "power_supply", "linear_regulator", "3_3_volt", "ap2112k", "sparkfun", "serial_basic", "spar_14050"], "layout": "layout_001", "parts": {"U1": {"ref": "U1", "value": "AP2112-3.3V", "id": "electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3", "block": "B4"}, "C1": {"ref": "C1", "value": "1.0uF", "id": "electronic_capacitor_0603_1_micro_farad", "block": "B4"}, "C2": {"ref": "C2", "value": "1.0uF", "id": "electronic_capacitor_0603_1_micro_farad", "block": "B4"}}, "host": "https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_serial_basic_breakout_ch340_g_serial_basic_current/functional_blocks.html#dac161/B4"}];
+const $=id=>document.getElementById(id),nav='https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/';
+const url='https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/';
+let i=0,level=1;
+const labels=['Purpose','Circuit roles','Board example'];
+const txt=(x,y,t,size=20,color='#101125',weight=700)=>'<text text-anchor="middle" x="'+x+'" y="'+y+'" fill="'+color+'" font-weight="'+weight+'" font-size="'+size+'">'+t+'</text>';
+function node(x,y,w,h,name,detail,j){
+ return '<g tabindex="0" role="button" data-role="'+j+'" aria-label="'+name+'"><rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="5" fill="'+(j===0?'#ffda24':'#fff')+'"/>'+txt(x+w/2,y+h/2-6,name,j===0?26:20)+txt(x+w/2,y+h/2+24,detail,17,'#282839',500)+'</g>';
+}
+function render(){
+ const d=examples[i],actual=level===2,spark=i===2;
+ const hierarchy=actual?d.path:d.path.slice(0,3);
+ $('path').innerHTML=hierarchy.map((v,n)=>'<a href="'+nav+hierarchy.slice(0,n+1).join('/')+'">'+v+'</a>').join('_<wbr>');
+ $('levels').innerHTML=labels.map((v,n)=>'<button aria-pressed="'+(n===level)+'" data-level="'+n+'">'+v+'</button>').join('');
+ $('boards').innerHTML=examples.map((v,n)=>'<button data-board="'+n+'" aria-pressed="'+(n===i)+'">'+v.name+'<span>'+v.bid+' · '+v.layout.replace('layout_00','Placement ')+'</span></button>').join('');
+ let s='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 414" font-family="Arial,sans-serif"><rect width="600" height="414" rx="7" fill="#101125"/>';
+ const white='#fff',mint='#16dfb3';
+ s+=txt(88,69,actual?'5 V':'DC input',21,white)+txt(512,69,actual?'3.3 V':'DC output',21,white);
+ s+='<path d="M38 105H562 M300 168V360 M80 360H520" fill="none" stroke="'+white+'" stroke-width="4"/><path fill="'+white+'" d="M155 96l15 9-15 9Z M554 96l15 9-15 9Z"/>';
+ s+=node(172,42,256,126,actual?'AP2112K-3.3':'Linear regulator',actual?'U1 · enabled by 5 V':'Holds the output steady',0);
+ if(level>0){
+  s+='<path d="M107 105V360 M493 105V360" stroke="white" stroke-width="4"/>';
+  for(const x of [107,493,300])s+='<circle cx="'+x+'" cy="360" r="6" fill="white"/>';
+  for(const x of [107,493])s+='<circle cx="'+x+'" cy="105" r="6" fill="white"/>';
+  s+=node(14,215,186,103,'Input bypass',actual?spark?'C1 · 1 µF':'C1 + C3 · 10 + 1 µF':'Capacitance',1);
+  s+=node(400,215,186,103,'Output bypass',actual?spark?'C2 · 1 µF':'C8 · 10 µF':'Capacitance',2);
+  if(actual&&!spark)s+=txt(493,343,'B11 · separate block',16,mint);
+ }
+ s+=txt(300,394,'Ground',19,mint)+'</svg>';
+ $('drawing').innerHTML=s;
+ let info=level===0?'<h2>What makes it a linear regulator?</h2><p>A control circuit adjusts a series pass element to hold a target voltage. Input, output and a reference are the key connections.</p><p>Look for a steady lower supply feeding a load. A diode alone can drop voltage but cannot perform this regulation.</p><button data-level="1">Show supporting roles →</button>':
+ '<h2>'+(actual?d.name:'What does each piece do?')+'</h2>'+
+ (actual?'<p>'+d.bid+' · '+d.layout+'</p>':'<small>Typical LDO arrangement. Capacitor requirements depend on the device.</small>');
+ if(level!==0){
+  const copy=['Controls current from the input to keep the output near its set voltage.','Supplies brief changes in input current locally and limits disturbances on the incoming rail.','Supplies rapid changes in load current and can help the regulator stay stable.'];
+  const headings=['Regulating element','Input bypass capacitor','Output bypass capacitor'];
+  const roles=[['U1'],spark?['C1']:['C1','C3'],spark?['C2']:['C8']];
+  headings.forEach((v,n)=>{
+   const parts=roles[n].map(ref=>d.parts[ref]);
+   info+='<details id="role'+n+'"><summary><strong>'+v+'</strong><div style="font-size:15px;padding:5px 0 2px">'+copy[n]+'</div></summary>'+parts.map(p=>'<div>'+p.block+' · '+p.ref+' · '+p.value+'<br><a href="https://oom.lt/'+p.id+'"><code>'+p.id+'</code></a></div>').join('')+'</details>';
+  });
+  info+='<p><small>Open a role to see the parts used on '+d.name+'.</small></p>';
+ }
+ $('notes').innerHTML=info;
+ $('info').textContent=spark?'SparkFun groups both bypass capacitors with U1 in B4. C1 is on the input and C2 is on the output.':'The two Adafruit boards share one design with different placements. Both capacitors in B6 are on the input. C8 spans the output rail in B11. Its specific role in regulator stability remains unverified.';
+ $('more').innerHTML='<a href="'+url+'?board='+d.k+'&block='+d.bid+'">Open '+d.bid+' on the board</a> · <a href="'+d.host+'">Check the schematic and PCB</a>';
+}
+document.addEventListener('click',e=>{
+ const t=e.target.closest('[data-level],[data-role],[data-board]');if(!t)return;
+ if(t.dataset.board!==undefined){i=+t.dataset.board;level=2}
+ else if(t.dataset.role!==undefined){
+  if(level===0){level=1;render();return}
+  const target=$('role'+t.dataset.role);target.open=!target.open;return
+ }else level=+t.dataset.level;
+ render();
+});
+document.addEventListener('keydown',e=>{if(e.target.hasAttribute('data-role')&&['Enter',' '].includes(e.key)){e.preventDefault();e.target.dispatchEvent(new MouseEvent('click',{bubbles:true}))}});
+render();
+</script></html>

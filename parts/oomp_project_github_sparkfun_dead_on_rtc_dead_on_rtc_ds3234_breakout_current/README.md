@@ -58,25 +58,25 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · DS3234](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=246972&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [realtime](../../navigation/functional_block/clock/realtime/README.md) / [ds3234](../../navigation/functional_block/clock/realtime/ds3234/README.md) / [sparkfun](../../navigation/functional_block/clock/realtime/ds3234/sparkfun/README.md) / [spar_246972](../../navigation/functional_block/clock/realtime/ds3234/sparkfun/spar_246972/README.md) | U1 DS3234 (unmatched) · [C1 22pF](https://oom.lt/electronic_capacitor_0402_22_pico_farad) |
+| [B1 · DS3234](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=246972&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [realtime](../../navigation/functional_block/clock/realtime/README.md) / [ds3234](../../navigation/functional_block/clock/realtime/ds3234/README.md) / [example_0001](../functional_block_clock_realtime_ds3234/example/example_0001/README.md) | U1 DS3234 (unmatched) · [C1 22pF](https://oom.lt/electronic_capacitor_0402_22_pico_farad) |
 
 ### Analog blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=246972&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [sparkfun](../../navigation/functional_block/analog/rail_bias/sparkfun/README.md) / [spar_246972](../../navigation/functional_block/analog/rail_bias/sparkfun/spar_246972/README.md) | [R1 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) |
+| [B2 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=246972&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1017](../functional_block_analog_rail_bias/example/example_1017/README.md) | [R1 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) |
 
 ### Battery blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Backup](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=246972&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [backup](../../navigation/functional_block/battery/backup/README.md) / [sparkfun](../../navigation/functional_block/battery/backup/sparkfun/README.md) / [spar_246972](../../navigation/functional_block/battery/backup/sparkfun/spar_246972/README.md) | BAT1 3V (unmatched) |
+| [B3 · Backup](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=246972&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [backup](../../navigation/functional_block/battery/backup/README.md) / [example_0008](../functional_block_battery_backup/example/example_0008/README.md) | BAT1 3V (unmatched) |
 
 ### Connector blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=246972&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_246972](../../navigation/functional_block/connector/header/sparkfun/spar_246972/README.md) | [JP1 M07](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+| [B4 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=246972&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1570](../functional_block_connector_header/example/example_1570/README.md) | [JP1 M07](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

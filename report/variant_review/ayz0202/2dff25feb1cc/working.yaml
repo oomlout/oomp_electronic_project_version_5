@@ -1,0 +1,517 @@
+reference:
+  oomp_id: electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
+  order: AYZ0202AGRL
+  form: DPDT
+  footprints:
+  - AYZ0202
+  - SWITCH_DPDT_SMD_AYZ0202
+  span:
+  - 5.0
+  - 5.65
+  pad:
+  - 1
+  - 1.15
+  page: 2
+  datasheet_sha256: b7cf60c09b63a444cf024e75400206732767f6a3841e7cc8bfab3b320e9386ea
+  source: C&K J-47
+  hole_pitch: 3.0
+  hole_diameter: 0.85
+placements:
+- board: oomp_project_github_sparkfun_black_board_black_board_current
+  reference: S2
+  family: AYZ0202
+  sources:
+    working.brd: b092cda6338ff740c86cae7ae058683e3b9d3e347fce96431345aeeeae2504f4
+    working.sch: 31cc4da652895040ed29c38d9008c7f916f429844b7311cdcf3446bf2324f7c4
+    LICENSE.md: 85ea78f46cbbb4a911d4e7aefe4928e442affe56da20cc2ed2ef09a9d05b3ca8
+    README.upstream.md: 7be31f177442b2633e58c50ce2ec9d55761b3657f2cbb9337485d86c197695d2
+  pcb_sha256: 5b525d8f75f42d979b78a803726f13c268dd4e0729bc4a49094c716282ca588f
+  analysis_sha256: d2a51df3673ebb2163b71a1eb4d1bde9eb40790f99c0ccc7fd5cb49cc34f7d13
+  decision: family
+  geometry: 2dff25feb1cc
+  wiring: bb4f71dea11f
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: consistent
+  order_confirmed: false
+  reason: AYZ0202 contact map consistent, nominal geometry. Representative family only.
+  oomp_id: electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
+  footprint_name: SWITCH_DPDT_SMD_AYZ0202
+  value: SWITCH-DPDT-SMD-AYZ0202
+  symbol: working-eagle-import:SWITCH-DPDT-SMD-AYZ0202
+  side: front
+  pads:
+  - pin: '1'
+    x: -2.5
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: 3.3V
+  - pin: '2'
+    x: 0
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: VCC
+  - pin: '3'
+    x: 2.5
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: 5V
+  - pin: ''
+    x: -1.5
+    y: 0
+    w: 1.1548
+    h: 1.1548
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 0.85
+    net: null
+  - pin: ''
+    x: 1.5
+    y: 0
+    w: 1.1548
+    h: 1.1548
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 0.85
+    net: null
+  - pin: '4'
+    x: -2.5
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: 3.3V
+  - pin: '5'
+    x: 0
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: VCC
+  - pin: '6'
+    x: 2.5
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: 5V
+  pins:
+    '1':
+      name: '1'
+      net: 3.3V
+    '2':
+      name: '2'
+      net: VCC
+    '3':
+      name: '3'
+      net: 5V
+    '4':
+      name: '4'
+      net: 3.3V
+    '5':
+      name: '5'
+      net: VCC
+    '6':
+      name: '6'
+      net: 5V
+  comparison:
+  - pin_or_pad_number: ''
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '1'
+    schematic_nets:
+    - 3.3V
+    pcb_nets:
+    - 3.3V
+    status: agree
+  - pin_or_pad_number: '2'
+    schematic_nets:
+    - VCC
+    pcb_nets:
+    - VCC
+    status: agree
+  - pin_or_pad_number: '3'
+    schematic_nets:
+    - 5V
+    pcb_nets:
+    - 5V
+    status: agree
+  - pin_or_pad_number: '4'
+    schematic_nets:
+    - 3.3V
+    pcb_nets:
+    - 3.3V
+    status: agree
+  - pin_or_pad_number: '5'
+    schematic_nets:
+    - VCC
+    pcb_nets:
+    - VCC
+    status: agree
+  - pin_or_pad_number: '6'
+    schematic_nets:
+    - 5V
+    pcb_nets:
+    - 5V
+    status: agree
+- board: oomp_project_github_sparkfun_lte_cat_m1_shield_lte_cat_m1_shield_sara_r4_current
+  reference: S1
+  family: AYZ0202
+  sources: &id001
+    working.brd: 4c2da519cce6390f386cea59305664a5f095d5eae48636eb592b94efc2d79b8b
+    working.sch: 27e8841140151d12251a856ec0f3f484527357ff9575ae541f145ad29285d3f2
+  pcb_sha256: f27ea540472ea78eff9b8337a9a70e7321a02fab6f724661de128e5ba79ce851
+  analysis_sha256: efac07e72a0d8f1b165f9695937bd408522758df036805ffc4f73664eac06a03
+  decision: family
+  geometry: 2dff25feb1cc
+  wiring: eac6dd4faa71
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: consistent
+  order_confirmed: false
+  reason: AYZ0202 contact map consistent, nominal geometry. Representative family only.
+  oomp_id: electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
+  footprint_name: SWITCH_DPDT_SMD_AYZ0202
+  value: SWITCH-DPDT-SMD-AYZ0202
+  symbol: working-eagle-import:SWITCH-DPDT-SMD-AYZ0202
+  side: front
+  pads:
+  - pin: '1'
+    x: -2.5
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: HARDRX-ARDUINO
+  - pin: '2'
+    x: 0
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RX-ARDUINO
+  - pin: '3'
+    x: 2.5
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: SOFTRX-ARDUINO
+  - pin: ''
+    x: -1.5
+    y: 0
+    w: 1.1548
+    h: 1.1548
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 0.85
+    net: null
+  - pin: ''
+    x: 1.5
+    y: 0
+    w: 1.1548
+    h: 1.1548
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 0.85
+    net: null
+  - pin: '4'
+    x: -2.5
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: HARDTX-ARDUINO
+  - pin: '5'
+    x: 0
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: TX-ARDUINO
+  - pin: '6'
+    x: 2.5
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: SOFTTX-ARDUINO
+  pins:
+    '1':
+      name: '1'
+      net: HARDRX-ARDUINO
+    '2':
+      name: '2'
+      net: RX-ARDUINO
+    '3':
+      name: '3'
+      net: SOFTRX-ARDUINO
+    '4':
+      name: '4'
+      net: HARDTX-ARDUINO
+    '5':
+      name: '5'
+      net: TX-ARDUINO
+    '6':
+      name: '6'
+      net: SOFTTX-ARDUINO
+  comparison:
+  - pin_or_pad_number: ''
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '1'
+    schematic_nets:
+    - HARDRX-ARDUINO
+    pcb_nets:
+    - HARDRX-ARDUINO
+    status: agree
+  - pin_or_pad_number: '2'
+    schematic_nets:
+    - RX-ARDUINO
+    pcb_nets:
+    - RX-ARDUINO
+    status: agree
+  - pin_or_pad_number: '3'
+    schematic_nets:
+    - SOFTRX-ARDUINO
+    pcb_nets:
+    - SOFTRX-ARDUINO
+    status: agree
+  - pin_or_pad_number: '4'
+    schematic_nets:
+    - HARDTX-ARDUINO
+    pcb_nets:
+    - HARDTX-ARDUINO
+    status: agree
+  - pin_or_pad_number: '5'
+    schematic_nets:
+    - TX-ARDUINO
+    pcb_nets:
+    - TX-ARDUINO
+    status: agree
+  - pin_or_pad_number: '6'
+    schematic_nets:
+    - SOFTTX-ARDUINO
+    pcb_nets:
+    - SOFTTX-ARDUINO
+    status: agree
+- board: oomp_project_github_sparkfun_lte_cat_m1_shield_lte_cat_m1_shield_sara_r4_current
+  reference: S2
+  family: AYZ0202
+  sources: *id001
+  pcb_sha256: f27ea540472ea78eff9b8337a9a70e7321a02fab6f724661de128e5ba79ce851
+  analysis_sha256: efac07e72a0d8f1b165f9695937bd408522758df036805ffc4f73664eac06a03
+  decision: family
+  geometry: 2dff25feb1cc
+  wiring: bb4f71dea11f
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: consistent
+  order_confirmed: false
+  reason: AYZ0202 contact map consistent, nominal geometry. Representative family only.
+  oomp_id: electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
+  footprint_name: SWITCH_DPDT_SMD_AYZ0202
+  value: SWITCH-DPDT-SMD-AYZ0202
+  symbol: working-eagle-import:SWITCH-DPDT-SMD-AYZ0202
+  side: front
+  pads:
+  - pin: '1'
+    x: -2.5
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: VIN
+  - pin: '2'
+    x: 0
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: ARDUINO-5V
+  - pin: '3'
+    x: 2.5
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: V_USB
+  - pin: ''
+    x: -1.5
+    y: 0
+    w: 1.1548
+    h: 1.1548
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 0.85
+    net: null
+  - pin: ''
+    x: 1.5
+    y: 0
+    w: 1.1548
+    h: 1.1548
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 0.85
+    net: null
+  - pin: '4'
+    x: -2.5
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: VIN
+  - pin: '5'
+    x: 0
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: ARDUINO-5V
+  - pin: '6'
+    x: 2.5
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: V_USB
+  pins:
+    '1':
+      name: '1'
+      net: VIN
+    '2':
+      name: '2'
+      net: ARDUINO-5V
+    '3':
+      name: '3'
+      net: V_USB
+    '4':
+      name: '4'
+      net: VIN
+    '5':
+      name: '5'
+      net: ARDUINO-5V
+    '6':
+      name: '6'
+      net: V_USB
+  comparison:
+  - pin_or_pad_number: ''
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '1'
+    schematic_nets:
+    - VIN
+    pcb_nets:
+    - VIN
+    status: agree
+  - pin_or_pad_number: '2'
+    schematic_nets:
+    - ARDUINO-5V
+    pcb_nets:
+    - ARDUINO-5V
+    status: agree
+  - pin_or_pad_number: '3'
+    schematic_nets:
+    - V_USB
+    pcb_nets:
+    - V_USB
+    status: agree
+  - pin_or_pad_number: '4'
+    schematic_nets:
+    - VIN
+    pcb_nets:
+    - VIN
+    status: agree
+  - pin_or_pad_number: '5'
+    schematic_nets:
+    - ARDUINO-5V
+    pcb_nets:
+    - ARDUINO-5V
+    status: agree
+  - pin_or_pad_number: '6'
+    schematic_nets:
+    - V_USB
+    pcb_nets:
+    - V_USB
+    status: agree

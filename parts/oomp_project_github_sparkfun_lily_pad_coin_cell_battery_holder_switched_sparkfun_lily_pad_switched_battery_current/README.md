@@ -56,19 +56,19 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Sew tabs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2f085c&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [sparkfun](../../navigation/functional_block/connector/sew_tab/sparkfun/README.md) / [spar_4d845a](../../navigation/functional_block/connector/sew_tab/sparkfun/spar_4d845a/README.md) | BATB-0 SEWTAP6 (unmatched) · BATB-2 SEWTAP6 (unmatched) · BATT+0 SEWTAP6 (unmatched) · BATT+2 SEWTAP6 (unmatched) |
+| [B1 · Sew tabs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2f085c&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0036](../functional_block_connector_sew_tab/example/example_0036/README.md) | BATB-0 SEWTAP6 (unmatched) · BATB-2 SEWTAP6 (unmatched) · BATT+0 SEWTAP6 (unmatched) · BATT+2 SEWTAP6 (unmatched) |
 
 ### Battery blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Coin cell](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2f085c&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [sparkfun](../../navigation/functional_block/battery/coin_cell/sparkfun/README.md) / [spar_4d845a](../../navigation/functional_block/battery/coin_cell/sparkfun/spar_4d845a/README.md) | BAT1 20mm coincell (unmatched) |
+| [B2 · Coin cell](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2f085c&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [example_0023](../functional_block_battery_coin_cell/example/example_0023/README.md) | BAT1 20mm coincell (unmatched) |
 
 ### Power supply blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Load switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2f085c&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [load_switch](../../navigation/functional_block/power_supply/load_switch/README.md) / [sparkfun](../../navigation/functional_block/power_supply/load_switch/sparkfun/README.md) / [spar_4d845a](../../navigation/functional_block/power_supply/load_switch/sparkfun/spar_4d845a/README.md) | S1 SWITCH-SPDTSMD (unmatched) |
+| [B3 · Load switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2f085c&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [load_switch](../../navigation/functional_block/power_supply/load_switch/README.md) / [example_0017](../functional_block_power_supply_load_switch/example/example_0017/README.md) | S1 SWITCH-SPDTSMD (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

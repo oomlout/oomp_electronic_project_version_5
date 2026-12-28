@@ -81,20 +81,20 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · MAX6675](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa2d6b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [thermocouple](../../navigation/functional_block/sensor/thermocouple/README.md) / [max6675](../../navigation/functional_block/sensor/thermocouple/max6675/README.md) / [adafruit](../../navigation/functional_block/sensor/thermocouple/max6675/adafruit/README.md) / [adaf_aa2d6b](../../navigation/functional_block/sensor/thermocouple/max6675/adafruit/adaf_aa2d6b/README.md) | IC1 MAX6675 (unmatched) |
+| [B1 · MAX6675](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa2d6b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [thermocouple](../../navigation/functional_block/sensor/thermocouple/README.md) / [max6675](../../navigation/functional_block/sensor/thermocouple/max6675/README.md) / [example_0001](../functional_block_sensor_thermocouple_max6675/example/example_0001/README.md) | IC1 MAX6675 (unmatched) |
 
 ### Analog blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa2d6b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [adafruit](../../navigation/functional_block/analog/capacitor/adafruit/README.md) / [adaf_aa2d6b](../../navigation/functional_block/analog/capacitor/adafruit/adaf_aa2d6b/README.md) | C2 C-USC0805K (unmatched) |
+| [B2 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa2d6b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0388](../functional_block_analog_capacitor/example/example_0388/README.md) | C2 C-USC0805K (unmatched) |
 
 ### Connector blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa2d6b&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [adafruit](../../navigation/functional_block/connector/header/adafruit/README.md) / [adaf_aa2d6b](../../navigation/functional_block/connector/header/adafruit/adaf_aa2d6b/README.md) | [JP2 PINHD-1X5](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
-| [B4 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa2d6b&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [adafruit](../../navigation/functional_block/connector/terminal/adafruit/README.md) / [adaf_aa2d6b](../../navigation/functional_block/connector/terminal/adafruit/adaf_aa2d6b/README.md) | J1 1X2-3.5MM (unmatched) |
+| [B3 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa2d6b&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0848](../functional_block_connector_header/example/example_0848/README.md) | [JP2 PINHD-1X5](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+| [B4 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa2d6b&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0100](../functional_block_connector_terminal/example/example_0100/README.md) | J1 1X2-3.5MM (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

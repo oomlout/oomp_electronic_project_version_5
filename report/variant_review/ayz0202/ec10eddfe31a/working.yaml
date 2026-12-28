@@ -1,0 +1,1556 @@
+reference:
+  oomp_id: electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
+  order: AYZ0202AGRL
+  form: DPDT
+  footprints:
+  - AYZ0202
+  - SWITCH_DPDT_SMD_AYZ0202
+  span:
+  - 5.0
+  - 5.65
+  pad:
+  - 1
+  - 1.15
+  page: 2
+  datasheet_sha256: b7cf60c09b63a444cf024e75400206732767f6a3841e7cc8bfab3b320e9386ea
+  source: C&K J-47
+  hole_pitch: 3.0
+  hole_diameter: 0.85
+placements:
+- board: oomp_project_github_sparkfun_adxl345_eval_adxl345_eval_board_v11_current
+  reference: S3
+  family: AYZ0202
+  sources:
+    working.brd: 96f3726f3993c2a9f84ba441973f59d321418349bfbdbf680bf18eebe70c9d61
+    working.sch: c76cc251d5c308e09727734656e1000de4681a8bbedc331f48f050566d820233
+  pcb_sha256: 06bd5d219e4128a48eb353e80c293b9dd76c50cf41f5b0123e3cc87d04fbd5c3
+  analysis_sha256: 98d51128652b8a8f49d2b813d44318a8ba4ee294a4db787fbd319a7e6cec8f1a
+  decision: review
+  geometry: ec10eddfe31a
+  wiring: 6d9cd5d393f3
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: check pole mapping
+  order_confirmed: false
+  reason: check pole mapping
+  oomp_id: electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
+  footprint_name: AYZ0202
+  value: Power Switch
+  symbol: working-eagle-import:SWITCH-SPSTSMD
+  side: front
+  pads:
+  - pin: '1'
+    x: -2.5
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: VCC
+  - pin: '2'
+    x: 0
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RAW
+  - pin: '3'
+    x: 2.5
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: null
+  - pin: ''
+    x: -1.5
+    y: 0
+    w: 1.358
+    h: 1.358
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 0.85
+    net: null
+  - pin: ''
+    x: 1.5
+    y: 0
+    w: 1.358
+    h: 1.358
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 0.85
+    net: null
+  - pin: '4'
+    x: -2.5
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: null
+  - pin: '5'
+    x: 0
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: null
+  - pin: '6'
+    x: 2.5
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: null
+  pins:
+    '1':
+      name: O
+      net: VCC
+    '2':
+      name: P
+      net: RAW
+    '3':
+      name: S
+      net: null
+  comparison:
+  - pin_or_pad_number: ''
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '1'
+    schematic_nets:
+    - VCC
+    pcb_nets:
+    - VCC
+    status: agree
+  - pin_or_pad_number: '2'
+    schematic_nets:
+    - RAW
+    pcb_nets:
+    - RAW
+    status: agree
+  - pin_or_pad_number: '3'
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '4'
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '5'
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '6'
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+- board: oomp_project_github_sparkfun_lily_pad_coin_cell_battery_holder_switched_spark_fun_lily_pad_switched_battery_current
+  reference: S1
+  family: AYZ0202
+  sources:
+    working.brd: 3905168192efc05b7428dc2ee9e961608429a39c94ab7d9cdfdfdc950d36a8ee
+    working.sch: f37a4be3d585e589e04ba75b14ae43e370da11ebd73af48abd3b4ef29e048675
+    README.upstream.md: 23a2cd248a6baafdb36e578f60d520890cdf112033ec14272dca794ca97132e4
+  pcb_sha256: acd2c53ab998072e1adf21ec25d0108c167aa6a1b393b2c24ddddcc7aad2b92d
+  analysis_sha256: a5f7d36d41dbb2235eddec78312aafdc56427459b3f1163e09dc5b8b3f410722
+  decision: review
+  geometry: ec10eddfe31a
+  wiring: 6d9cd5d393f3
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: check pole mapping
+  order_confirmed: false
+  reason: check pole mapping
+  oomp_id: electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
+  footprint_name: AYZ0202
+  value: SWITCH-SPDTSMD
+  symbol: working-eagle-import:SWITCH-SPDTSMD
+  side: front
+  pads:
+  - pin: '1'
+    x: -2.5
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: N$2
+  - pin: '2'
+    x: 0
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: N$1
+  - pin: '3'
+    x: 2.5
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: null
+  - pin: ''
+    x: -1.5
+    y: 0
+    w: 1.358
+    h: 1.358
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 0.85
+    net: null
+  - pin: ''
+    x: 1.5
+    y: 0
+    w: 1.358
+    h: 1.358
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 0.85
+    net: null
+  - pin: '4'
+    x: -2.5
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: null
+  - pin: '5'
+    x: 0
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: null
+  - pin: '6'
+    x: 2.5
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: null
+  pins:
+    '1':
+      name: O
+      net: null
+    '2':
+      name: P
+      net: null
+    '3':
+      name: S
+      net: null
+  comparison:
+  - pin_or_pad_number: ''
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '1'
+    schematic_nets: []
+    pcb_nets:
+    - N$2
+    status: incomplete
+  - pin_or_pad_number: '2'
+    schematic_nets: []
+    pcb_nets:
+    - N$1
+    status: incomplete
+  - pin_or_pad_number: '3'
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '4'
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '5'
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '6'
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+- board: oomp_project_github_sparkfun_lily_pad_coin_cell_battery_holder_switched_sparkfun_lily_pad_switched_battery_current
+  reference: S1
+  family: AYZ0202
+  sources:
+    working.brd: 3905168192efc05b7428dc2ee9e961608429a39c94ab7d9cdfdfdc950d36a8ee
+    working.sch: f37a4be3d585e589e04ba75b14ae43e370da11ebd73af48abd3b4ef29e048675
+    README.upstream.md: 23a2cd248a6baafdb36e578f60d520890cdf112033ec14272dca794ca97132e4
+  pcb_sha256: 8add124a07c3ff10704a0064d66a002b1f103b32a20ec33c654d29ed9d8b98c2
+  analysis_sha256: f1103a3bdf4d4daa24b17b15b5724c849e79683c06be8460e588aee6180f5173
+  decision: review
+  geometry: ec10eddfe31a
+  wiring: 6d9cd5d393f3
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: check pole mapping
+  order_confirmed: false
+  reason: check pole mapping
+  oomp_id: electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
+  footprint_name: AYZ0202
+  value: SWITCH-SPDTSMD
+  symbol: working-eagle-import:SWITCH-SPDTSMD
+  side: front
+  pads:
+  - pin: '1'
+    x: -2.5
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: N$2
+  - pin: '2'
+    x: 0
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: N$1
+  - pin: '3'
+    x: 2.5
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: null
+  - pin: ''
+    x: -1.5
+    y: 0
+    w: 1.358
+    h: 1.358
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 0.85
+    net: null
+  - pin: ''
+    x: 1.5
+    y: 0
+    w: 1.358
+    h: 1.358
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 0.85
+    net: null
+  - pin: '4'
+    x: -2.5
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: null
+  - pin: '5'
+    x: 0
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: null
+  - pin: '6'
+    x: 2.5
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: null
+  pins:
+    '1':
+      name: O
+      net: null
+    '2':
+      name: P
+      net: null
+    '3':
+      name: S
+      net: null
+  comparison:
+  - pin_or_pad_number: ''
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '1'
+    schematic_nets: []
+    pcb_nets:
+    - N$2
+    status: incomplete
+  - pin_or_pad_number: '2'
+    schematic_nets: []
+    pcb_nets:
+    - N$1
+    status: incomplete
+  - pin_or_pad_number: '3'
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '4'
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '5'
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '6'
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+- board: oomp_project_github_sparkfun_lily_pad_e_sewing_kit_lily_pad_e_sewing_kit_current
+  reference: S1
+  family: AYZ0202
+  sources: &id001
+    working.brd: 1b14572ef98d84e0135d355c0fc122129ba0df68dbaaa993afdd78e78a17e301
+    working.sch: 06acd2eb046eb7ec4e7616b286be73d3cccf043a05725f3ab75a1121e05b72dd
+    README.upstream.md: b0e66aee6546c13758248ce93cd2963c262d204a5e4913b218c1b0b40400d798
+  pcb_sha256: 5cb77ae626962b5ca85f415be3d342cc10a816d7cea5da5e96cb02c015540ce0
+  analysis_sha256: b7b46aee33c1c67be9c65ce1216daf1bfa989abebe87cdf5131b05a98b7015d3
+  decision: review
+  geometry: ec10eddfe31a
+  wiring: 6d9cd5d393f3
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: check pole mapping
+  order_confirmed: false
+  reason: check pole mapping
+  oomp_id: electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
+  footprint_name: AYZ0202
+  value: S1
+  symbol: working-eagle-import:SWITCH-SPDTSMD
+  side: front
+  pads:
+  - pin: '1'
+    x: -2.5
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: VCC
+  - pin: '2'
+    x: 0
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: N$1
+  - pin: '3'
+    x: 2.5
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: null
+  - pin: ''
+    x: -1.5
+    y: 0
+    w: 1.358
+    h: 1.358
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 0.85
+    net: null
+  - pin: ''
+    x: 1.5
+    y: 0
+    w: 1.358
+    h: 1.358
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 0.85
+    net: null
+  - pin: '4'
+    x: -2.5
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: null
+  - pin: '5'
+    x: 0
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: null
+  - pin: '6'
+    x: 2.5
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: null
+  pins:
+    '1':
+      name: O
+      net: VCC
+    '2':
+      name: P
+      net: null
+    '3':
+      name: S
+      net: null
+  comparison:
+  - pin_or_pad_number: ''
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '1'
+    schematic_nets:
+    - VCC
+    pcb_nets:
+    - VCC
+    status: agree
+  - pin_or_pad_number: '2'
+    schematic_nets: []
+    pcb_nets:
+    - N$1
+    status: incomplete
+  - pin_or_pad_number: '3'
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '4'
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '5'
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '6'
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+- board: oomp_project_github_sparkfun_lily_pad_e_sewing_kit_lily_pad_e_sewing_kit_current
+  reference: S3
+  family: AYZ0202
+  sources: *id001
+  pcb_sha256: 5cb77ae626962b5ca85f415be3d342cc10a816d7cea5da5e96cb02c015540ce0
+  analysis_sha256: b7b46aee33c1c67be9c65ce1216daf1bfa989abebe87cdf5131b05a98b7015d3
+  decision: review
+  geometry: ec10eddfe31a
+  wiring: edad6e8b0ec8
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: check pole mapping
+  order_confirmed: false
+  reason: check pole mapping
+  oomp_id: electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
+  footprint_name: AYZ0202
+  value: S3
+  symbol: working-eagle-import:SWITCH-SPDTSMD
+  side: front
+  pads:
+  - pin: '1'
+    x: -2.5
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: null
+  - pin: '2'
+    x: 0
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: SWITCH
+  - pin: '3'
+    x: 2.5
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: VCC
+  - pin: ''
+    x: -1.5
+    y: 0
+    w: 1.358
+    h: 1.358
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 0.85
+    net: null
+  - pin: ''
+    x: 1.5
+    y: 0
+    w: 1.358
+    h: 1.358
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 0.85
+    net: null
+  - pin: '4'
+    x: -2.5
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: null
+  - pin: '5'
+    x: 0
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: null
+  - pin: '6'
+    x: 2.5
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: null
+  pins:
+    '1':
+      name: O
+      net: null
+    '2':
+      name: P
+      net: SWITCH
+    '3':
+      name: S
+      net: VCC
+  comparison:
+  - pin_or_pad_number: ''
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '1'
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '2'
+    schematic_nets:
+    - SWITCH
+    pcb_nets:
+    - SWITCH
+    status: agree
+  - pin_or_pad_number: '3'
+    schematic_nets:
+    - VCC
+    pcb_nets:
+    - VCC
+    status: agree
+  - pin_or_pad_number: '4'
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '5'
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '6'
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+- board: oomp_project_github_sparkfun_logomatic_logomatic_current
+  reference: S1
+  family: AYZ0202
+  sources:
+    working.brd: 1cfc991b32f078cbabe3fb77e0e533121d00ca001e69606f40e339969035ab25
+    working.sch: 2ea3ec234d3e4458a102aa93212a3e0b99e73c0934f18e76943663c54d216611
+  pcb_sha256: 35eeb1180248fb908768ff261575890a6ad450e5dbe291c23164864d4a49e1cf
+  analysis_sha256: f4c06d8e9435aead54642df7d1890e0d9628fd33f616244040a43bfb9fb1f3cb
+  decision: review
+  geometry: ec10eddfe31a
+  wiring: 6d9cd5d393f3
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: missing schematic pins
+  order_confirmed: false
+  reason: missing schematic pins
+  oomp_id: electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
+  footprint_name: AYZ0202
+  value: ''
+  symbol: ''
+  side: front
+  pads:
+  - pin: '1'
+    x: -2.5
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RAW
+  - pin: '2'
+    x: 0
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: VLIPO
+  - pin: '3'
+    x: 2.5
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: null
+  - pin: ''
+    x: -1.5
+    y: 0
+    w: 1.358
+    h: 1.358
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 0.85
+    net: null
+  - pin: ''
+    x: 1.5
+    y: 0
+    w: 1.358
+    h: 1.358
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 0.85
+    net: null
+  - pin: '4'
+    x: -2.5
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: null
+  - pin: '5'
+    x: 0
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: null
+  - pin: '6'
+    x: 2.5
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: null
+  pins: {}
+  comparison:
+  - pin_or_pad_number: ''
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '1'
+    schematic_nets: []
+    pcb_nets:
+    - RAW
+    status: incomplete
+  - pin_or_pad_number: '2'
+    schematic_nets: []
+    pcb_nets:
+    - VLIPO
+    status: incomplete
+  - pin_or_pad_number: '3'
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '4'
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '5'
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '6'
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+- board: oomp_project_github_sparkfun_weather_shield_weather_shield_current
+  reference: S2
+  family: AYZ0202
+  sources:
+    working.brd: c61d5082450cba689a6b897abf48da0105b34c68c08a0b894abfc130fe403c27
+    working.sch: 7fa12915e1ba929cf4e8720e3c307f8ec9a9bf3b02ddd1412a6db8ff45c69b74
+    LICENSE.md: 32be66f17cc5425240b047346773f8559b1018ee00a0a06f1e2ec0221d6f4972
+    README.upstream.md: 06ebe68b867e2975d7b70734343466f761ae5a7ddeac169c929a1609563572de
+  pcb_sha256: 7ad7c456ca1bc1c8f21dbb5961199eba8e58ebc0adb8680f06386a87096f702c
+  analysis_sha256: eeff4d394dac52a59a7038ae92f6cfafaa328ea25a3b5c4e5a1856801dd67ea3
+  decision: family
+  geometry: ec10eddfe31a
+  wiring: 0852cf51cfe2
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: consistent
+  order_confirmed: false
+  reason: AYZ0202 contact map consistent, nominal geometry. Representative family only.
+  oomp_id: electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
+  footprint_name: AYZ0202
+  value: DPDT
+  symbol: working-eagle-import:SWITCH-DPDTAYZ0202
+  side: front
+  pads:
+  - pin: '1'
+    x: -2.5
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: TXO
+  - pin: '2'
+    x: 0
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GPS-RX
+  - pin: '3'
+    x: 2.5
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GTXO
+  - pin: ''
+    x: -1.5
+    y: 0
+    w: 1.358
+    h: 1.358
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 0.85
+    net: null
+  - pin: ''
+    x: 1.5
+    y: 0
+    w: 1.358
+    h: 1.358
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 0.85
+    net: null
+  - pin: '4'
+    x: -2.5
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: RXI
+  - pin: '5'
+    x: 0
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GPS-TX
+  - pin: '6'
+    x: 2.5
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GRXI
+  pins:
+    '1':
+      name: '1'
+      net: TXO
+    '2':
+      name: '2'
+      net: GPS-RX
+    '3':
+      name: '3'
+      net: GTXO
+    '4':
+      name: '4'
+      net: RXI
+    '5':
+      name: '5'
+      net: GPS-TX
+    '6':
+      name: '6'
+      net: GRXI
+  comparison:
+  - pin_or_pad_number: ''
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '1'
+    schematic_nets:
+    - TXO
+    pcb_nets:
+    - TXO
+    status: agree
+  - pin_or_pad_number: '2'
+    schematic_nets:
+    - GPS-RX
+    pcb_nets:
+    - GPS-RX
+    status: agree
+  - pin_or_pad_number: '3'
+    schematic_nets:
+    - GTXO
+    pcb_nets:
+    - GTXO
+    status: agree
+  - pin_or_pad_number: '4'
+    schematic_nets:
+    - RXI
+    pcb_nets:
+    - RXI
+    status: agree
+  - pin_or_pad_number: '5'
+    schematic_nets:
+    - GPS-TX
+    pcb_nets:
+    - GPS-TX
+    status: agree
+  - pin_or_pad_number: '6'
+    schematic_nets:
+    - GRXI
+    pcb_nets:
+    - GRXI
+    status: agree
+- board: oomp_project_github_sparkfun_wireless_motor_driver_shield_wireless_motor_driver_shield_current
+  reference: S1
+  family: AYZ0202
+  sources: &id002
+    working.brd: 60db4f395073de3a51cbdf9bd37a9449ebcb1d6a700bf889d5e6608a15f35e94
+    working.sch: e08b4dfbdd6af811551dbe0a924e028a7cbae602dede8cfb90409caab116d179
+    LICENSE.md: 32be66f17cc5425240b047346773f8559b1018ee00a0a06f1e2ec0221d6f4972
+    README.upstream.md: c686403eebed414a8adac0a02d6982098bfd79ac16f29f840d10bf9c44acbf5b
+  pcb_sha256: 23757abeef865770d6f02e60dba030b661c9c2651787cf2fcd8fae1a8cbf2056
+  analysis_sha256: d2e9e675f6a1e61d461b3388a3a541b1d8cdc36a9cc8af5d0734108c3d61b5f0
+  decision: family
+  geometry: ec10eddfe31a
+  wiring: 605e86700c2b
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: consistent
+  order_confirmed: false
+  reason: AYZ0202 contact map consistent, nominal geometry. Representative family only.
+  oomp_id: electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
+  footprint_name: AYZ0202
+  value: SWITCH-DPDTAYZ0202
+  symbol: working-eagle-import:SWITCH-DPDTAYZ0202
+  side: front
+  pads:
+  - pin: '1'
+    x: -2.5
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: N$13
+  - pin: '2'
+    x: 0
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: FUSED_IOREF
+  - pin: '3'
+    x: 2.5
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: PWR_RAIL
+  - pin: ''
+    x: -1.5
+    y: 0
+    w: 1.358
+    h: 1.358
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 0.85
+    net: null
+  - pin: ''
+    x: 1.5
+    y: 0
+    w: 1.358
+    h: 1.358
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 0.85
+    net: null
+  - pin: '4'
+    x: -2.5
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: N$13
+  - pin: '5'
+    x: 0
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: FUSED_IOREF
+  - pin: '6'
+    x: 2.5
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: PWR_RAIL
+  pins:
+    '1':
+      name: '1'
+      net: null
+    '2':
+      name: '2'
+      net: FUSED_IOREF
+    '3':
+      name: '3'
+      net: PWR_RAIL
+    '4':
+      name: '4'
+      net: null
+    '5':
+      name: '5'
+      net: FUSED_IOREF
+    '6':
+      name: '6'
+      net: PWR_RAIL
+  comparison:
+  - pin_or_pad_number: ''
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '1'
+    schematic_nets: []
+    pcb_nets:
+    - N$13
+    status: incomplete
+  - pin_or_pad_number: '2'
+    schematic_nets:
+    - FUSED_IOREF
+    pcb_nets:
+    - FUSED_IOREF
+    status: agree
+  - pin_or_pad_number: '3'
+    schematic_nets:
+    - PWR_RAIL
+    pcb_nets:
+    - PWR_RAIL
+    status: agree
+  - pin_or_pad_number: '4'
+    schematic_nets: []
+    pcb_nets:
+    - N$13
+    status: incomplete
+  - pin_or_pad_number: '5'
+    schematic_nets:
+    - FUSED_IOREF
+    pcb_nets:
+    - FUSED_IOREF
+    status: agree
+  - pin_or_pad_number: '6'
+    schematic_nets:
+    - PWR_RAIL
+    pcb_nets:
+    - PWR_RAIL
+    status: agree
+- board: oomp_project_github_sparkfun_wireless_motor_driver_shield_wireless_motor_driver_shield_current
+  reference: S2
+  family: AYZ0202
+  sources: *id002
+  pcb_sha256: 23757abeef865770d6f02e60dba030b661c9c2651787cf2fcd8fae1a8cbf2056
+  analysis_sha256: d2e9e675f6a1e61d461b3388a3a541b1d8cdc36a9cc8af5d0734108c3d61b5f0
+  decision: family
+  geometry: ec10eddfe31a
+  wiring: 0852cf51cfe2
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: consistent
+  order_confirmed: false
+  reason: AYZ0202 contact map consistent, nominal geometry. Representative family only.
+  oomp_id: electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
+  footprint_name: AYZ0202
+  value: DPDT
+  symbol: working-eagle-import:SWITCH-DPDTAYZ0202
+  side: front
+  pads:
+  - pin: '1'
+    x: -2.5
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: D0/RXI
+  - pin: '2'
+    x: 0
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: XBEE_RXI
+  - pin: '3'
+    x: 2.5
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: A0/SW_RXI
+  - pin: ''
+    x: -1.5
+    y: 0
+    w: 1.358
+    h: 1.358
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 0.85
+    net: null
+  - pin: ''
+    x: 1.5
+    y: 0
+    w: 1.358
+    h: 1.358
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 0.85
+    net: null
+  - pin: '4'
+    x: -2.5
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: D1/TXO
+  - pin: '5'
+    x: 0
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: XBEE_TXO
+  - pin: '6'
+    x: 2.5
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: A1/SW_TXO
+  pins:
+    '1':
+      name: '1'
+      net: D0/RXI
+    '2':
+      name: '2'
+      net: XBEE_RXI
+    '3':
+      name: '3'
+      net: A0/SW_RXI
+    '4':
+      name: '4'
+      net: D1/TXO
+    '5':
+      name: '5'
+      net: XBEE_TXO
+    '6':
+      name: '6'
+      net: A1/SW_TXO
+  comparison:
+  - pin_or_pad_number: ''
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '1'
+    schematic_nets:
+    - D0/RXI
+    pcb_nets:
+    - D0/RXI
+    status: agree
+  - pin_or_pad_number: '2'
+    schematic_nets:
+    - XBEE_RXI
+    pcb_nets:
+    - XBEE_RXI
+    status: agree
+  - pin_or_pad_number: '3'
+    schematic_nets:
+    - A0/SW_RXI
+    pcb_nets:
+    - A0/SW_RXI
+    status: agree
+  - pin_or_pad_number: '4'
+    schematic_nets:
+    - D1/TXO
+    pcb_nets:
+    - D1/TXO
+    status: agree
+  - pin_or_pad_number: '5'
+    schematic_nets:
+    - XBEE_TXO
+    pcb_nets:
+    - XBEE_TXO
+    status: agree
+  - pin_or_pad_number: '6'
+    schematic_nets:
+    - A1/SW_TXO
+    pcb_nets:
+    - A1/SW_TXO
+    status: agree
+- board: oomp_project_github_sparkfun_wireless_motor_driver_shield_wireless_motor_driver_shield_current
+  reference: S3
+  family: AYZ0202
+  sources: *id002
+  pcb_sha256: 23757abeef865770d6f02e60dba030b661c9c2651787cf2fcd8fae1a8cbf2056
+  analysis_sha256: d2e9e675f6a1e61d461b3388a3a541b1d8cdc36a9cc8af5d0734108c3d61b5f0
+  decision: family
+  geometry: ec10eddfe31a
+  wiring: 605e86700c2b
+  footprint: nominal
+  deviations:
+    x_mm: 0.0
+    y_mm: 0.0
+    w_percent: 0.0
+    h_percent: 0.0
+  contacts: consistent
+  order_confirmed: false
+  reason: AYZ0202 contact map consistent, nominal geometry. Representative family only.
+  oomp_id: electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
+  footprint_name: AYZ0202
+  value: SWITCH-DPDTAYZ0202
+  symbol: working-eagle-import:SWITCH-DPDTAYZ0202
+  side: front
+  pads:
+  - pin: '1'
+    x: -2.5
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: N$12
+  - pin: '2'
+    x: 0
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: '3'
+    x: 2.5
+    y: -2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: N$4
+  - pin: ''
+    x: -1.5
+    y: 0
+    w: 1.358
+    h: 1.358
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 0.85
+    net: null
+  - pin: ''
+    x: 1.5
+    y: 0
+    w: 1.358
+    h: 1.358
+    shape: circle
+    mount: np_thru_hole
+    angle: 0.0
+    drill: 0.85
+    net: null
+  - pin: '4'
+    x: -2.5
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: N$12
+  - pin: '5'
+    x: 0
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: GND
+  - pin: '6'
+    x: 2.5
+    y: 2.825
+    w: 1.0
+    h: 1.15
+    shape: rect
+    mount: smd
+    angle: 0.0
+    drill: null
+    net: N$4
+  pins:
+    '1':
+      name: '1'
+      net: null
+    '2':
+      name: '2'
+      net: GND
+    '3':
+      name: '3'
+      net: null
+    '4':
+      name: '4'
+      net: null
+    '5':
+      name: '5'
+      net: GND
+    '6':
+      name: '6'
+      net: null
+  comparison:
+  - pin_or_pad_number: ''
+    schematic_nets: []
+    pcb_nets: []
+    status: no_named_net
+  - pin_or_pad_number: '1'
+    schematic_nets: []
+    pcb_nets:
+    - N$12
+    status: incomplete
+  - pin_or_pad_number: '2'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: '3'
+    schematic_nets: []
+    pcb_nets:
+    - N$4
+    status: incomplete
+  - pin_or_pad_number: '4'
+    schematic_nets: []
+    pcb_nets:
+    - N$12
+    status: incomplete
+  - pin_or_pad_number: '5'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: '6'
+    schematic_nets: []
+    pcb_nets:
+    - N$4
+    status: incomplete

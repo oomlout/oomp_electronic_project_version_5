@@ -58,13 +58,13 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · LIS331](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e5d0f9&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [lis331](../../navigation/functional_block/sensor/motion/lis331/README.md) / [sparkfun](../../navigation/functional_block/sensor/motion/lis331/sparkfun/README.md) / [spar_e5d0f9](../../navigation/functional_block/sensor/motion/lis331/sparkfun/spar_e5d0f9/README.md) | U1 LIS331 (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C1 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) |
+| [B1 · LIS331](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e5d0f9&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [lis331](../../navigation/functional_block/sensor/motion/lis331/README.md) / [example_0001](../functional_block_sensor_motion_lis331/example/example_0001/README.md) | U1 LIS331 (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C1 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) |
 
 ### Connector blocks
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e5d0f9&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [sparkfun](../../navigation/functional_block/connector/header/sparkfun/README.md) / [spar_e5d0f9](../../navigation/functional_block/connector/header/sparkfun/spar_e5d0f9/README.md) | [JP1 M08](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e5d0f9&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2832](../functional_block_connector_header/example/example_2832/README.md) | [JP1 M08](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->
