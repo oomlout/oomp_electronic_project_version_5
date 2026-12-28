@@ -1,51 +1,23 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Fpc
 
-**27 boards** · 35 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [fpc](../functional_block_connector_fpc/README.md)
 
-[functional_block_connector_fpc](README.md)
+**21 designs** · 22 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 64fa9f](../oomp_project_github_adafruit_adafruit_fpc_smt_adapter_pcbs_1_0mm_0_5mm_fpc_stick_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_fpc_smt_adapter_pcbs_1_0mm_0_5mm_fpc_stick_current/oomp_normalized/presentation/functional_blocks.png)
+## More specific functions
 
-[Parent category](../../navigation/functional_block/connector/README.md)
+- [Eyespi](../functional_block_connector_fpc_eyespi/README.md)
 
-### Subcategories
+## Examples
 
-- [adafruit](../../navigation/functional_block/connector/fpc/adafruit/README.md)
-- [eyespi](../../navigation/functional_block/connector/fpc/eyespi/README.md)
-- [sparkfun](../../navigation/functional_block/connector/fpc/sparkfun/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit DPI Kippah · B23
+- [example_0002](example/example_0002/README.md) · 50 pin 0.5mm FPC · B1
+- [example_0003](example/example_0003/README.md) · Adafruit Proto Tripler Pi Cowbell · B12
+- [example_0004](example/example_0004/README.md) · Super Lucky Multi FPC · B1
+- [example_0005](example/example_0005/README.md) · Super Lucky Multi FPC · B2
 
-### Compare boards
+[All 21 examples](example/README.md)
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [1.0mm + 0.5mm FPC stick · 64fa9f](../oomp_project_github_adafruit_adafruit_fpc_smt_adapter_pcbs_1_0mm_0_5mm_fpc_stick_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_fpc_smt_adapter_pcbs_1_0mm_0_5mm_fpc_stick_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [50 pin 0.5mm FPC · 132808](../oomp_project_github_adafruit_adafruit_fpc_smt_adapter_pcbs_50_pin_0_5mm_fpc_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_fpc_smt_adapter_pcbs_50_pin_0_5mm_fpc_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit CSI or DSI Cable Adapter Thingy · 83930e](../oomp_project_github_adafruit_adafruit_csi_or_dsi_cable_adapter_thingy_pcb_adafruit_csi_or_dsi_cable_adapter_thingy_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_csi_or_dsi_cable_adapter_thingy_pcb_adafruit_csi_or_dsi_cable_adapter_thingy_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [DSI CSI Extender · a9ec2f](../oomp_project_github_adafruit_adafruit_csi_or_dsi_cable_extender_thingy_for_raspberry_pi_dsi_csi_extender_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_csi_or_dsi_cable_extender_thingy_for_raspberry_pi_dsi_csi_extender_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [0.5mm 4 pin · 2d02c5](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_0_5mm_4_pin_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_0_5mm_4_pin_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit EYESPI Breakout Board · 3ab93e](../oomp_project_github_adafruit_adafruit_eyespi_pcb_adafruit_eyespi_breakout_board_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_eyespi_pcb_adafruit_eyespi_breakout_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit TSC2046 Breakout · 4ca6db](../oomp_project_github_adafruit_adafruit_tsc2046_pcb_adafruit_tsc2046_breakout_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_tsc2046_pcb_adafruit_tsc2046_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Super Lucky Multi FPC · 1c57ab](../oomp_project_github_adafruit_adafruit_fpc_smt_adapter_pcbs_super_lucky_multi_fpc_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_fpc_smt_adapter_pcbs_super_lucky_multi_fpc_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit 1.28 240x240 Round Display · 990f15](../oomp_project_github_adafruit_adafruit_1_28_240x240_round_display_pcb_adafruit_1_28_240x240_round_display_current/README.md) | [B7](../oomp_project_github_adafruit_adafruit_1_28_240x240_round_display_pcb_adafruit_1_28_240x240_round_display_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [Adafruit 1.3in 240x240 IPS TFT EYESPI · 4fae52](../oomp_project_github_adafruit_adafruit_1_3_inch_240x240_tft_pcb_adafruit_1_3in_240x240_ips_tft_eyespi_current/README.md) | [B5](../oomp_project_github_adafruit_adafruit_1_3_inch_240x240_tft_pcb_adafruit_1_3in_240x240_ips_tft_eyespi_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Adafruit 1.47in 320x172 Round Rectangle TFT · b8ff7a](../oomp_project_github_adafruit_adafruit_1_47in_320x172_round_rectangle_tft_pcb_adafruit_1_47in_320x172_round_rectangle_tft_current/README.md) | [B7](../oomp_project_github_adafruit_adafruit_1_47in_320x172_round_rectangle_tft_pcb_adafruit_1_47in_320x172_round_rectangle_tft_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_002 | proposed |
-| [Adafruit 1.54in 240x240 TFT EYESPI · 0b79b4](../oomp_project_github_adafruit_adafruit_1_54_inch_240x240_tft_pcb_adafruit_1_54in_240x240_tft_eyespi_current/README.md) | [B7](../oomp_project_github_adafruit_adafruit_1_54_inch_240x240_tft_pcb_adafruit_1_54in_240x240_tft_eyespi_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [Adafruit 1.54in e Ink Breakout with EYESPI · 4b0ba4](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_1_54in_e_ink_breakout_with_eyespi_current/README.md) | [B8](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_1_54in_e_ink_breakout_with_eyespi_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-| [Adafruit 1.69in 280x240 Round Rectangle TFT · e01f0b](../oomp_project_github_adafruit_adafruit_1_69in_280x240_round_rectangle_tft_pcb_adafruit_1_69in_280x240_round_rectangle_tft_current/README.md) | [B7](../oomp_project_github_adafruit_adafruit_1_69in_280x240_round_rectangle_tft_pcb_adafruit_1_69in_280x240_round_rectangle_tft_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [Adafruit 1.9in 320x170 Color IPS TFT · c5c867](../oomp_project_github_adafruit_adafruit_1_9in_320x170_color_ips_tft_pcb_adafruit_1_9in_320x170_color_ips_tft_current/README.md) | [B5](../oomp_project_github_adafruit_adafruit_1_9in_320x170_color_ips_tft_pcb_adafruit_1_9in_320x170_color_ips_tft_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Adafruit 2.13in Tri Color e Ink with EYESPI · 6e5095](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_2_13in_tri_color_e_ink_with_eyespi_current/README.md) | [B8](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_2_13in_tri_color_e_ink_with_eyespi_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_002 | proposed |
-| [Adafruit 2.7in Tri Color e Ink Display with EYESPI · 2b5c6e](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_2_7in_tri_color_e_ink_display_with_eyespi_current/README.md) | [B8](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_2_7in_tri_color_e_ink_display_with_eyespi_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_002 | proposed |
-| [Adafruit 50pin to 40pin TFT with AR1100 Adapter · 9d2db0](../oomp_project_github_adafruit_adafruit_50pin_to_40pin_tft_with_ar1100_adapter_pcb_adafruit_50pin_to_40pin_tft_with_ar1100_adapter_current/README.md) | [B5](../oomp_project_github_adafruit_adafruit_50pin_to_40pin_tft_with_ar1100_adapter_pcb_adafruit_50pin_to_40pin_tft_with_ar1100_adapter_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Adafruit EYESPI 1.44 inch TFT Breakout · 00b3fe](../oomp_project_github_adafruit_adafruit_1_44_tft_breakout_pcb_adafruit_eyespi_1_44_inch_tft_breakout_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_1_44_tft_breakout_pcb_adafruit_eyespi_1_44_inch_tft_breakout_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Adafruit EYESPI 2.0 Inch 240x320 IPS TFT · 179d29](../oomp_project_github_adafruit_adafruit_2_0_inch_240x320_tft_pcb_adafruit_eyespi_2_0_inch_240x320_ips_tft_current/README.md) | [B7](../oomp_project_github_adafruit_adafruit_2_0_inch_240x320_tft_pcb_adafruit_eyespi_2_0_inch_240x320_ips_tft_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [Spark Fun RTK Facet Display SD · 53c1be](../oomp_project_github_sparkfun_spark_fun_rtk_facet_display_spark_fun_rtk_facet_display_sd_current/README.md) | [B9](../oomp_project_github_sparkfun_spark_fun_rtk_facet_display_spark_fun_rtk_facet_display_sd_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-| [Adafruit EYESPI BFF PCB · 2bf1b3](../oomp_project_github_adafruit_adafruit_eyespi_bff_pcb_adafruit_eyespi_bff_pcb_current/README.md) | [B9](../oomp_project_github_adafruit_adafruit_eyespi_bff_pcb_adafruit_eyespi_bff_pcb_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-| [Adafruit EYESPI Pi Beret · 4e059b](../oomp_project_github_adafruit_adafruit_eyespi_pi_beret_pcb_adafruit_eyespi_pi_beret_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_eyespi_pi_beret_pcb_adafruit_eyespi_pi_beret_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [floppy IDC to SMT · c5824e](../oomp_project_github_adafruit_adafruit_floppy_pcb_floppy_idc_to_smt_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_floppy_pcb_floppy_idc_to_smt_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit DPI Kippah · 129b85](../oomp_project_github_adafruit_adafruit_dpi_kippah_pcb_adafruit_dpi_kippah_current/README.md) | [B23](../oomp_project_github_adafruit_adafruit_dpi_kippah_pcb_adafruit_dpi_kippah_current/oomp_normalized/presentation/functional_blocks.html#B23) | layout_001 | partial |
-| [Adafruit Proto Tripler Pi Cowbell · 14819a](../oomp_project_github_adafruit_adafruit_proto_tripler_pi_cowbell_pcb_adafruit_proto_tripler_pi_cowbell_current/README.md) | [B12](../oomp_project_github_adafruit_adafruit_proto_tripler_pi_cowbell_pcb_adafruit_proto_tripler_pi_cowbell_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-| [Artemis Dev Kit · a081ce](../oomp_project_github_sparkfun_artemis_dev_kit_artemis_dev_kit_current/README.md) | [B28](../oomp_project_github_sparkfun_artemis_dev_kit_artemis_dev_kit_current/oomp_normalized/presentation/functional_blocks.html#B28) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

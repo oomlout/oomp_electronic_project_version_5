@@ -1,23 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Breakaway
 
-**1 boards** · 25 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [breakaway](../functional_block_connector_breakaway/README.md)
 
-[functional_block_connector_breakaway](README.md)
+**25 designs** · 25 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from d5a61f](../oomp_project_github_sparkfun_proto_snap_lily_pad_development_board_lily_pad_dev_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_proto_snap_lily_pad_development_board_lily_pad_dev_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/connector/README.md)
+- [example_0001](example/example_0001/README.md) · Lily Pad Dev · B23
+- [example_0002](example/example_0002/README.md) · Lily Pad Dev · B24
+- [example_0003](example/example_0003/README.md) · Lily Pad Dev · B25
+- [example_0004](example/example_0004/README.md) · Lily Pad Dev · B26
+- [example_0005](example/example_0005/README.md) · Lily Pad Dev · B27
 
-### Subcategories
+[All 25 examples](example/README.md)
 
-- [sparkfun](../../navigation/functional_block/connector/breakaway/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Lily Pad Dev · d5a61f](../oomp_project_github_sparkfun_proto_snap_lily_pad_development_board_lily_pad_dev_current/README.md) | [B23](../oomp_project_github_sparkfun_proto_snap_lily_pad_development_board_lily_pad_dev_current/oomp_normalized/presentation/functional_blocks.html#B23) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

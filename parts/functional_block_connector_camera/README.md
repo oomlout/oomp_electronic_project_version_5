@@ -1,30 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Camera
 
-**7 boards** · 7 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [camera](../functional_block_connector_camera/README.md)
 
-[functional_block_connector_camera](README.md)
+**6 designs** · 7 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from db9d54](../oomp_project_github_adafruit_adafruit_pi_cowbell_camera_breakout_pcb_adafruit_pi_cowbell_camera_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_pi_cowbell_camera_breakout_pcb_adafruit_pi_cowbell_camera_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/connector/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit OV5640 Breakout · B12
+- [example_0002](example/example_0002/README.md) · Adafruit MEMENTO Camera Board · B65
+- [example_0003](example/example_0003/README.md) · Adafruit Pi Cowbell Camera Breakout · B12
+- [example_0004](example/example_0004/README.md) · SparkFun IoT RedBoard - ESP32-P4 &amp; ESP32-C5 (WiFi/BLE) · B1
+- [example_0005](example/example_0005/README.md) · Spark Fun Tensor Flow Ambiq Apollo3 · B25
 
-### Subcategories
+[All 6 examples](example/README.md)
 
-- [adafruit](../../navigation/functional_block/connector/camera/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/connector/camera/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Pi Cowbell Camera Breakout · db9d54](../oomp_project_github_adafruit_adafruit_pi_cowbell_camera_breakout_pcb_adafruit_pi_cowbell_camera_breakout_current/README.md) | [B12](../oomp_project_github_adafruit_adafruit_pi_cowbell_camera_breakout_pcb_adafruit_pi_cowbell_camera_breakout_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-| [Adafruit OV5640 Breakout · 5b44ab](../oomp_project_github_adafruit_adafruit_ov5640_camera_breakout_pcb_adafruit_ov5640_breakout_current/README.md) | [B12](../oomp_project_github_adafruit_adafruit_ov5640_camera_breakout_pcb_adafruit_ov5640_breakout_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | partial |
-| [Machine Learning MM Carrier · c7b93c](../oomp_project_github_sparkfun_micro_mod_machine_learning_carrier_machine_learning_mm_carrier_current/README.md) | [B24](../oomp_project_github_sparkfun_micro_mod_machine_learning_carrier_machine_learning_mm_carrier_current/oomp_normalized/presentation/functional_blocks.html#B24) | layout_001 | proposed |
-| [Adafruit MEMENTO Camera Board · 85c8a3](../oomp_project_github_adafruit_adafruit_memento_pcb_adafruit_memento_camera_board_current/README.md) | [B65](../oomp_project_github_adafruit_adafruit_memento_pcb_adafruit_memento_camera_board_current/oomp_normalized/presentation/functional_blocks.html#B65) | layout_001 | proposed |
-| [Spark Fun Tensor Flow Ambiq Apollo3 · ab76dc](../oomp_project_github_sparkfun_spark_fun_edge_spark_fun_tensor_flow_ambiq_apollo3_current/README.md) | [B25](../oomp_project_github_sparkfun_spark_fun_edge_spark_fun_tensor_flow_ambiq_apollo3_current/oomp_normalized/presentation/functional_blocks.html#B25) | layout_001 | proposed |
-| [SparkFun IoT RedBoard - ESP32-P4 & ESP32-C5 (WiFi/BLE) · 087d07](../oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_p4_spark_fun_io_t_red_board_esp32_p4_wi_fi_ble_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_p4_spark_fun_io_t_red_board_esp32_p4_wi_fi_ble_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [SparkFun IoT RedBoard - ESP32-P4 (PoE) · 61f093](../oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_p4_spark_fun_io_t_red_board_esp32_p4_po_e_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_p4_spark_fun_io_t_red_board_esp32_p4_po_e_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

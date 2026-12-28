@@ -1,27 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Display
 
-**4 boards** · 5 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [display](../functional_block_connector_display/README.md)
 
-[functional_block_connector_display](README.md)
+**4 designs** · 5 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 9e331d](../oomp_project_github_sparkfun_graphic_lcd_serial_backpack_graphic_lcd_backpack_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_graphic_lcd_serial_backpack_graphic_lcd_backpack_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/connector/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit RP2040 Tester Brains · B5
+- [example_0002](example/example_0002/README.md) · SparkFun IoT RedBoard - ESP32-P4 &amp; ESP32-C5 (WiFi/BLE) · B66
+- [example_0003](example/example_0003/README.md) · Graphic LCD Backpack · B6
+- [example_0004](example/example_0004/README.md) · Graphic LCD Backpack · B7
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/connector/display/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/connector/display/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Graphic LCD Backpack · 9e331d](../oomp_project_github_sparkfun_graphic_lcd_serial_backpack_graphic_lcd_backpack_current/README.md) | [B6](../oomp_project_github_sparkfun_graphic_lcd_serial_backpack_graphic_lcd_backpack_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Adafruit RP2040 Tester Brains · 2b4cf7](../oomp_project_github_adafruit_rp2040_based_tester_brains_pcb_adafruit_rp2040_tester_brains_current/README.md) | [B5](../oomp_project_github_adafruit_rp2040_based_tester_brains_pcb_adafruit_rp2040_tester_brains_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [SparkFun IoT RedBoard - ESP32-P4 & ESP32-C5 (WiFi/BLE) · 087d07](../oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_p4_spark_fun_io_t_red_board_esp32_p4_wi_fi_ble_current/README.md) | [B66](../oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_p4_spark_fun_io_t_red_board_esp32_p4_wi_fi_ble_current/oomp_normalized/presentation/functional_blocks.html#B66) | layout_001 | proposed |
-| [SparkFun IoT RedBoard - ESP32-P4 (PoE) · 61f093](../oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_p4_spark_fun_io_t_red_board_esp32_p4_po_e_current/README.md) | [B73](../oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_p4_spark_fun_io_t_red_board_esp32_p4_po_e_current/oomp_normalized/presentation/functional_blocks.html#B73) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

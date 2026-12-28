@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Binding post
 
-**1 boards** · 4 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [binding_post](../functional_block_connector_binding_post/README.md)
 
-[functional_block_connector_binding_post](README.md)
+**1 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 8a645f](../oomp_project_github_sparkfun_benchtop_power_board_kit_benchtop_power_supply_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_benchtop_power_board_kit_benchtop_power_supply_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/connector/README.md)
+- [example_0001](example/example_0001/README.md) · Benchtop Power Supply · B6
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/connector/binding_post/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Benchtop Power Supply · 8a645f](../oomp_project_github_sparkfun_benchtop_power_board_kit_benchtop_power_supply_current/README.md) | [B6](../oomp_project_github_sparkfun_benchtop_power_board_kit_benchtop_power_supply_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

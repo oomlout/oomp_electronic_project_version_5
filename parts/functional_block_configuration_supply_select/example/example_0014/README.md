@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# Supply select · Example 14
+
+[functional_block_configuration_supply_select](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · sparkfun / spar_259aa0
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [A111 Pulsed Radar Breakout · 259aa0](../../../oomp_project_github_sparkfun_spark_fun_pulsed_radar_breakout_a111_a111_pulsed_radar_breakout_current/README.md#inside-the-board) | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=259aa0&block=B5) | layout_001 | BYP0 | proposed |
+
+## Components
+
+JUMPER-SMT_2_NO_SILK
+
+First listed board · [259aa0 analysis](../../../../parts/oomp_project_github_sparkfun_spark_fun_pulsed_radar_breakout_a111_a111_pulsed_radar_breakout_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_configuration_supply_select_sparkfun_spar_259aa0`
+<!-- block-examples:end -->

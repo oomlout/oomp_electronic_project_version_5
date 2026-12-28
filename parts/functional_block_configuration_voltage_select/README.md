@@ -1,27 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Voltage select
 
-**5 boards** · 5 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [configuration](../functional_block_configuration/README.md) / [voltage_select](../functional_block_configuration_voltage_select/README.md)
 
-[functional_block_configuration_voltage_select](README.md)
+**4 designs** · 5 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 5be84f](../oomp_project_github_adafruit_adafruit_usb_type_c_pd_switchable_pcb_adafruit_usb_type_c_pd_switchable_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_usb_type_c_pd_switchable_pcb_adafruit_usb_type_c_pd_switchable_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/configuration/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit bq25185 Breakout · B4
+- [example_0002](example/example_0002/README.md) · Adafruit USB Type C PD Switchable · B1
+- [example_0003](example/example_0003/README.md) · Adafruit bq25185 with 3.3 V Output · B12
+- [example_0004](example/example_0004/README.md) · Adafruit HUSB238 USB C PD Breakout · B1
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/configuration/voltage_select/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit USB Type C PD Switchable · 5be84f](../oomp_project_github_adafruit_adafruit_usb_type_c_pd_switchable_pcb_adafruit_usb_type_c_pd_switchable_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_usb_type_c_pd_switchable_pcb_adafruit_usb_type_c_pd_switchable_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit HUSB238 USB C PD Breakout · fa3245](../oomp_project_github_adafruit_adafruit_usb_type_c_power_delivery_dummy_breakout_pcb_adafruit_husb238_usb_c_pd_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_usb_type_c_power_delivery_dummy_breakout_pcb_adafruit_husb238_usb_c_pd_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit bq25185 Breakout · 3246a5](../oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout_current/README.md) | [B4](../oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Adafruit bq25185 Breakout1 · 917c75](../oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout1_current/README.md) | [B4](../oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout1_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Adafruit bq25185 with 3.3 V Output · 9b8a20](../oomp_project_github_adafruit_adafruit_bq25185_with_3_3_v_buck_pcb_adafruit_bq25185_with_3_3_v_output_current/README.md) | [B12](../oomp_project_github_adafruit_adafruit_bq25185_with_3_3_v_buck_pcb_adafruit_bq25185_with_3_3_v_output_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

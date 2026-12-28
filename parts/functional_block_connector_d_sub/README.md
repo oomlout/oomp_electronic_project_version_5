@@ -1,28 +1,17 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # D sub
 
-**6 boards** · 6 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [d_sub](../functional_block_connector_d_sub/README.md)
 
-[functional_block_connector_d_sub](README.md)
+**5 designs** · 6 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 4c593d](../oomp_project_github_sparkfun_serial_db9_breakout_spark_fun_serial_db9_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_serial_db9_breakout_spark_fun_serial_db9_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/connector/README.md)
+- [example_0001](example/example_0001/README.md) · Sparkfun RS232 · B4
+- [example_0002](example/example_0002/README.md) · Spark Fun Serial DB9 Breakout · B1
+- [example_0003](example/example_0003/README.md) · Papilio VGA Wing · B6
+- [example_0004](example/example_0004/README.md) · OBD II UART · B57
+- [example_0005](example/example_0005/README.md) · Spark Fun CAN Bus Shield · B16
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/connector/d_sub/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Serial DB9 Breakout · 4c593d](../oomp_project_github_sparkfun_serial_db9_breakout_spark_fun_serial_db9_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_serial_db9_breakout_spark_fun_serial_db9_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Sparkfun RS232 · 0582d0](../oomp_project_github_sparkfun_rs232_shifter_sparkfun_rs232_current/README.md) | [B4](../oomp_project_github_sparkfun_rs232_shifter_sparkfun_rs232_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Sparkfun RS232 · ef25de](../oomp_project_github_sparkfun_rs232_shifter_smd_sparkfun_rs232_current/README.md) | [B4](../oomp_project_github_sparkfun_rs232_shifter_smd_sparkfun_rs232_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Papilio VGA Wing · 8a2c27](../oomp_project_github_sparkfun_papilio_vga_wing_papilio_vga_wing_current/README.md) | [B6](../oomp_project_github_sparkfun_papilio_vga_wing_papilio_vga_wing_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Spark Fun CAN Bus Shield · fbb75d](../oomp_project_github_sparkfun_can_bus_shield_spark_fun_can_bus_shield_current/README.md) | [B16](../oomp_project_github_sparkfun_can_bus_shield_spark_fun_can_bus_shield_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | proposed |
-| [OBD II UART · f478e0](../oomp_project_github_sparkfun_obd_ii_uart_obd_ii_uart_current/README.md) | [B57](../oomp_project_github_sparkfun_obd_ii_uart_obd_ii_uart_current/oomp_normalized/presentation/functional_blocks.html#B57) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,32 +1,87 @@
-<!-- functional-block:start -->
+<!-- block-examples:start -->
 # Connector
 
-<!-- square:start -->
-[Browse by function](../../docs/functional_blocks/connector/README.md) · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md)
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md)
 
-[<img width="360" src="../oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/oomp_normalized/presentation/module_square.svg" alt="5fe10d modules">](../oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board)
+## More specific functions
 
-[Adafruit CH552 QT Py · 5fe10d](../oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board) · [Open B1 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5fe10d&block=B1)
-<!-- square:end -->
+- [Alligator](../functional_block_connector_alligator/README.md)
+- [Antenna](../functional_block_connector_antenna/README.md)
+- [Arduino](../functional_block_connector_arduino/README.md)
+- [Audio](../functional_block_connector_audio/README.md)
+- [Barrel](../functional_block_connector_barrel/README.md)
+- [Battery](../functional_block_connector_battery/README.md)
+- [Beaglebone](../functional_block_connector_beaglebone/README.md)
+- [Binding post](../functional_block_connector_binding_post/README.md)
+- [Breakaway](../functional_block_connector_breakaway/README.md)
+- [Breakout](../functional_block_connector_breakout/README.md)
+- [Camera](../functional_block_connector_camera/README.md)
+- [Can](../functional_block_connector_can/README.md)
+- [Card edge](../functional_block_connector_card_edge/README.md)
+- [Castellated](../functional_block_connector_castellated/README.md)
+- [Coax](../functional_block_connector_coax/README.md)
+- [Coaxial](../functional_block_connector_coaxial/README.md)
+- [Contact](../functional_block_connector_contact/README.md)
+- [D sub](../functional_block_connector_d_sub/README.md)
+- [De9](../functional_block_connector_de9/README.md)
+- [Display](../functional_block_connector_display/README.md)
+- [Displayport](../functional_block_connector_displayport/README.md)
+- [Electric imp](../functional_block_connector_electric_imp/README.md)
+- [Electrical standoff](../functional_block_connector_electrical_standoff/README.md)
+- [Ethernet](../functional_block_connector_ethernet/README.md)
+- [Fan](../functional_block_connector_fan/README.md)
+- [Feather](../functional_block_connector_feather/README.md)
+- [Flex](../functional_block_connector_flex/README.md)
+- [Floppy](../functional_block_connector_floppy/README.md)
+- [Fpc](../functional_block_connector_fpc/README.md)
+- [Hdmi](../functional_block_connector_hdmi/README.md)
+- [Header](../functional_block_connector_header/README.md)
+- [Host](../functional_block_connector_host/README.md)
+- [I²C](../functional_block_connector_i2c/README.md)
+- [Infrared](../functional_block_connector_infrared/README.md)
+- [Ipod](../functional_block_connector_ipod/README.md)
+- [Jst](../functional_block_connector_jst/README.md)
+- [Microbit](../functional_block_connector_microbit/README.md)
+- [Micromod](../functional_block_connector_micromod/README.md)
+- [Microsd card edge](../functional_block_connector_microsd_card_edge/README.md)
+- [Microsd socket](../functional_block_connector_microsd_socket/README.md)
+- [Microview](../functional_block_connector_microview/README.md)
+- [Mikrobus](../functional_block_connector_mikrobus/README.md)
+- [Modular](../functional_block_connector_modular/README.md)
+- [Module](../functional_block_connector_module/README.md)
+- [Motor](../functional_block_connector_motor/README.md)
+- [Package adapter](../functional_block_connector_package_adapter/README.md)
+- [Package soic](../functional_block_connector_package_soic/README.md)
+- [Pad row](../functional_block_connector_pad_row/README.md)
+- [Pico](../functional_block_connector_pico/README.md)
+- [Picowbell](../functional_block_connector_picowbell/README.md)
+- [Power](../functional_block_connector_power/README.md)
+- [Prototype strip](../functional_block_connector_prototype_strip/README.md)
+- [Qwiic](../functional_block_connector_qwiic/README.md)
+- [Raspberry pi](../functional_block_connector_raspberry_pi/README.md)
+- [Rf](../functional_block_connector_rf/README.md)
+- [Satellite](../functional_block_connector_satellite/README.md)
+- [Sd card](../functional_block_connector_sd_card/README.md)
+- [Sd card edge](../functional_block_connector_sd_card_edge/README.md)
+- [Sd socket](../functional_block_connector_sd_socket/README.md)
+- [Sensor](../functional_block_connector_sensor/README.md)
+- [Serial](../functional_block_connector_serial/README.md)
+- [Sew tab](../functional_block_connector_sew_tab/README.md)
+- [Sim](../functional_block_connector_sim/README.md)
+- [Socket](../functional_block_connector_socket/README.md)
+- [Solder pad](../functional_block_connector_solder_pad/README.md)
+- [Speaker](../functional_block_connector_speaker/README.md)
+- [Teensy](../functional_block_connector_teensy/README.md)
+- [Terminal](../functional_block_connector_terminal/README.md)
+- [Test fixture](../functional_block_connector_test_fixture/README.md)
+- [Touchscreen](../functional_block_connector_touchscreen/README.md)
+- [Trrs](../functional_block_connector_trrs/README.md)
+- [Uart](../functional_block_connector_uart/README.md)
+- [Updi](../functional_block_connector_updi/README.md)
+- [USB](../functional_block_connector_usb/README.md)
+- [Wiichuck](../functional_block_connector_wiichuck/README.md)
+- [Xbee](../functional_block_connector_xbee/README.md)
+- [Xlr](../functional_block_connector_xlr/README.md)
 
-
-
-Function · 10 boards · 19 occurrences
-
-**Physical** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[connector](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector)
-
-[Parent module](../functional_block/README.md) · [All functional blocks](../functional_block/README.md)
-
-**Example** · [ADXL345 STEMMA QT · Bus access · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_connector_i2c_stemma_qt_adafruit_stemma_qt_adaf_1231/index.html#6afc22/B1)
-
-[<img src="../functional_block_connector_i2c_stemma_qt_adafruit_stemma_qt_adaf_1231/oomp_normalized/presentation/layout_001_6afc22.webp" width="520" alt="ADXL345 STEMMA QT · Bus access · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_connector_i2c_stemma_qt_adafruit_stemma_qt_adaf_1231/index.html#6afc22/B1)
-
-## Explore
-
-| [Header](../functional_block_connector_header/README.md) · Physical · 9 | [I2C](../functional_block_connector_i2c/README.md) · Physical · 6 | [USB](../functional_block_connector_usb/README.md) · Physical · 4 |
-| :---: | :---: | :---: |
-| [<img width="245" src="../functional_block_connector_header_uart_six_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" alt="Serial Basic CH340G">](../functional_block_connector_header/README.md) | [<img width="245" src="../functional_block_connector_i2c_stemma_qt_adafruit_stemma_qt_adaf_1231/oomp_normalized/presentation/layout_001_6afc22.webp" alt="ADXL345 STEMMA QT">](../functional_block_connector_i2c/README.md) | [<img width="245" src="../functional_block_connector_usb_micro_b_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" alt="Serial Basic CH340G">](../functional_block_connector_usb/README.md) |
-
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

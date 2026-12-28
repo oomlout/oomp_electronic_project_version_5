@@ -1,32 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Hdmi
 
-**9 boards** · 9 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [hdmi](../functional_block_connector_hdmi/README.md)
 
-[functional_block_connector_hdmi](README.md)
+**7 designs** · 9 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from b078c7](../oomp_project_github_adafruit_adafruit_pi_cowbell_dvi_output_adafruit_pi_cowbell_dvi_output_for_pico_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_pi_cowbell_dvi_output_adafruit_pi_cowbell_dvi_output_for_pico_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/connector/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Fruit Jam · B56
+- [example_0002](example/example_0002/README.md) · Adafruit Feather RP2040 DVI · B31
+- [example_0003](example/example_0003/README.md) · Adafruit TFP401 to 40pin TFT · B40
+- [example_0004](example/example_0004/README.md) · Adafruit 5in HDMI Backpack · B36
+- [example_0005](example/example_0005/README.md) · Adafruit RP2350 HSTX to DVI Adapter · B9
 
-### Subcategories
+[All 7 examples](example/README.md)
 
-- [adafruit](../../navigation/functional_block/connector/hdmi/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/connector/hdmi/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Pi Cowbell DVI Output for Pico · b078c7](../oomp_project_github_adafruit_adafruit_pi_cowbell_dvi_output_adafruit_pi_cowbell_dvi_output_for_pico_current/README.md) | [B7](../oomp_project_github_adafruit_adafruit_pi_cowbell_dvi_output_adafruit_pi_cowbell_dvi_output_for_pico_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [Adafruit Pi Cowbell HSTX DVI · e1d9e5](../oomp_project_github_adafruit_adafruit_pi_cow_bell_hstx_dvi_output_pcb_adafruit_pi_cowbell_hstx_dvi_current/README.md) | [B7](../oomp_project_github_adafruit_adafruit_pi_cow_bell_hstx_dvi_output_pcb_adafruit_pi_cowbell_hstx_dvi_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [SparkFun HSTX to DVI Breakout · dcd7eb](../oomp_project_github_sparkfun_spark_fun_hstx_to_dvi_breakout_spark_fun_hstx_to_dvi_breakout_current/README.md) | [B9](../oomp_project_github_sparkfun_spark_fun_hstx_to_dvi_breakout_spark_fun_hstx_to_dvi_breakout_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-| [Adafruit RP2350 HSTX to DVI Adapter · 9df1fd](../oomp_project_github_adafruit_adafruit_rp2350_hstx_to_dvi_adapter_pcb_adafruit_rp2350_hstx_to_dvi_adapter_current/README.md) | [B9](../oomp_project_github_adafruit_adafruit_rp2350_hstx_to_dvi_adapter_pcb_adafruit_rp2350_hstx_to_dvi_adapter_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-| [Adafruit TFP401 to 40pin TFT · 4f78bc](../oomp_project_github_adafruit_adafruit_tfp401_hdmi_to_40_pin_tft_pcb_adafruit_tfp401_to_40pin_tft_current/README.md) | [B40](../oomp_project_github_adafruit_adafruit_tfp401_hdmi_to_40_pin_tft_pcb_adafruit_tfp401_to_40pin_tft_current/oomp_normalized/presentation/functional_blocks.html#B40) | layout_001 | partial |
-| [Adafruit 5in HDMI Backpack · 84953d](../oomp_project_github_adafruit_adafruit_5_hdmi_backpack_pcb_adafruit_5in_hdmi_backpack_current/README.md) | [B36](../oomp_project_github_adafruit_adafruit_5_hdmi_backpack_pcb_adafruit_5in_hdmi_backpack_current/oomp_normalized/presentation/functional_blocks.html#B36) | layout_001 | proposed |
-| [Adafruit 7in HDMI Backpack · fb127e](../oomp_project_github_adafruit_adafruit_7_hdmi_backpack_pcb_adafruit_7in_hdmi_backpack_current/README.md) | [B40](../oomp_project_github_adafruit_adafruit_7_hdmi_backpack_pcb_adafruit_7in_hdmi_backpack_current/oomp_normalized/presentation/functional_blocks.html#B40) | layout_001 | proposed |
-| [Adafruit Feather RP2040 DVI · 4cf6f1](../oomp_project_github_adafruit_adafruit_feather_rp2040_dvi_pcb_adafruit_feather_rp2040_dvi_current/README.md) | [B31](../oomp_project_github_adafruit_adafruit_feather_rp2040_dvi_pcb_adafruit_feather_rp2040_dvi_current/oomp_normalized/presentation/functional_blocks.html#B31) | layout_001 | proposed |
-| [Adafruit Fruit Jam · 1eab69](../oomp_project_github_adafruit_adafruit_fruit_jam_pcb_adafruit_fruit_jam_current/README.md) | [B56](../oomp_project_github_adafruit_adafruit_fruit_jam_pcb_adafruit_fruit_jam_current/oomp_normalized/presentation/functional_blocks.html#B56) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

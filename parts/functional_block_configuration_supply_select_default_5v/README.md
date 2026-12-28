@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Default 5v
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [configuration](../functional_block_configuration/README.md) / [supply_select](../functional_block_configuration_supply_select/README.md) / [default_5v](../functional_block_configuration_supply_select_default_5v/README.md)
 
-[functional_block_configuration_supply_select_default_5v](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 950e76](../oomp_project_github_sparkfun_ftdi_basic_breakout_5_v_ftdi_basic_5_v_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_ftdi_basic_breakout_5_v_ftdi_basic_5_v_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/configuration/supply_select/README.md)
+- [example_0001](example/example_0001/README.md) · FTDI Basic 5 V · B4
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/configuration/supply_select/default_5v/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [FTDI Basic 5 V · 950e76](../oomp_project_github_sparkfun_ftdi_basic_breakout_5_v_ftdi_basic_5_v_current/README.md) | [B4](../oomp_project_github_sparkfun_ftdi_basic_breakout_5_v_ftdi_basic_5_v_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

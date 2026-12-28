@@ -1,23 +1,17 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Alligator
 
-**1 boards** · 7 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [alligator](../functional_block_connector_alligator/README.md)
 
-[functional_block_connector_alligator](README.md)
+**5 designs** · 7 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 30d43c](../oomp_project_github_sparkfun_lily_pad_proto_snap_plus_lily_pad_proto_snap_plus_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_lily_pad_proto_snap_plus_lily_pad_proto_snap_plus_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/connector/README.md)
+- [example_0001](example/example_0001/README.md) · Lily Pad Proto Snap Plus · B31
+- [example_0002](example/example_0002/README.md) · Lily Pad Proto Snap Plus · B33
+- [example_0003](example/example_0003/README.md) · Lily Pad Proto Snap Plus · B34
+- [example_0004](example/example_0004/README.md) · Lily Pad Proto Snap Plus · B35
+- [example_0005](example/example_0005/README.md) · Lily Pad Proto Snap Plus · B36
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/connector/alligator/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Lily Pad Proto Snap Plus · 30d43c](../oomp_project_github_sparkfun_lily_pad_proto_snap_plus_lily_pad_proto_snap_plus_current/README.md) | [B31](../oomp_project_github_sparkfun_lily_pad_proto_snap_plus_lily_pad_proto_snap_plus_current/oomp_normalized/presentation/functional_blocks.html#B31) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

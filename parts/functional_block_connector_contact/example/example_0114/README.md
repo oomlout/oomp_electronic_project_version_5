@@ -1,0 +1,22 @@
+<!-- block-examples:start -->
+# Contact · Example 114
+
+[functional_block_connector_contact](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · sparkfun / spar_08649f
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [Lu Mini 8 X8 · 08649f](../../../oomp_project_github_sparkfun_lumini_8x8_lu_mini_8_x8_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=08649f&block=B1) | [layout_001](layout_001/README.md) | J1 | proposed |
+| [Lu Mini 8 X8 · 08649f](../../../oomp_project_github_sparkfun_lumini_8x8_lu_mini_8_x8_current/README.md#inside-the-board) | [B9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=08649f&block=B9) | [layout_002](layout_002/README.md) | J2 | proposed |
+| [Lu Mini 8 X8 · 08649f](../../../oomp_project_github_sparkfun_lumini_8x8_lu_mini_8_x8_current/README.md#inside-the-board) | [B12](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=08649f&block=B12) | [layout_003](layout_003/README.md) | J5 | proposed |
+| [Lu Mini 8 X8 · 08649f](../../../oomp_project_github_sparkfun_lumini_8x8_lu_mini_8_x8_current/README.md#inside-the-board) | [B15](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=08649f&block=B15) | [layout_004](layout_004/README.md) | J8 | proposed |
+
+## Components
+
+LED_PAD
+
+First listed board · [08649f analysis](../../../../parts/oomp_project_github_sparkfun_lumini_8x8_lu_mini_8_x8_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_connector_contact_sparkfun_spar_08649f`
+<!-- block-examples:end -->

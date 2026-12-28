@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# Arduino · Example 11
+
+[functional_block_connector_arduino](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · adafruit / adaf_598fea
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [Adafruit MPR121 Capacitive Touch Shield Original · 598fea](../../../oomp_project_github_adafruit_adafruit_mpr121_capacitive_touch_shield_pcb_adafruit_mpr121_capacitive_touch_shield_original_current/README.md#inside-the-board) | [B8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=598fea&block=B8) | layout_001 | U$41 | proposed |
+
+## Components
+
+ARDUINO_R3_ICSP
+
+First listed board · [598fea analysis](../../../../parts/oomp_project_github_adafruit_adafruit_mpr121_capacitive_touch_shield_pcb_adafruit_mpr121_capacitive_touch_shield_original_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_connector_arduino_adafruit_adaf_598fea`
+<!-- block-examples:end -->

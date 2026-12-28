@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Default 3 3v
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [configuration](../functional_block_configuration/README.md) / [supply_select](../functional_block_configuration_supply_select/README.md) / [default_3_3v](../functional_block_configuration_supply_select_default_3_3v/README.md)
 
-[functional_block_configuration_supply_select_default_3_3v](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 701cca](../oomp_project_github_sparkfun_ftdi_basic_breakout_3_3_v_ftdi_basic_3_3_v_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_ftdi_basic_breakout_3_3_v_ftdi_basic_3_3_v_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/configuration/supply_select/README.md)
+- [example_0001](example/example_0001/README.md) · FTDI Basic 3.3 V · B4
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/configuration/supply_select/default_3_3v/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [FTDI Basic 3.3 V · 701cca](../oomp_project_github_sparkfun_ftdi_basic_breakout_3_3_v_ftdi_basic_3_3_v_current/README.md) | [B4](../oomp_project_github_sparkfun_ftdi_basic_breakout_3_3_v_ftdi_basic_3_3_v_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

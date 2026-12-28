@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# Arduino · Example 1
+
+[functional_block_connector_arduino](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · adafruit / adaf_07361c
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [Motor Shield v1.2 · 07361c](../../../oomp_project_github_adafruit_adafruit_motor_shield_v1_motor_shield_v12_current/README.md#inside-the-board) | [B9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=07361c&block=B9) | layout_001 | U$1 | partial |
+
+## Components
+
+ARDUINO-NOHOLE
+
+First listed board · [07361c analysis](../../../../parts/oomp_project_github_adafruit_adafruit_motor_shield_v1_motor_shield_v12_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_connector_arduino_adafruit_adaf_07361c`
+<!-- block-examples:end -->

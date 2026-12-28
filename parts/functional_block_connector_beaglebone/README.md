@@ -1,25 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Beaglebone
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [beaglebone](../functional_block_connector_beaglebone/README.md)
 
-[functional_block_connector_beaglebone](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 61baf1](../oomp_project_github_adafruit_adafruit_beagle_bone_proto_board_pcb_adafruit_beagle_bone_proto_board_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_beagle_bone_proto_board_pcb_adafruit_beagle_bone_proto_board_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/connector/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Beagle Bone Proto Board · B1
+- [example_0002](example/example_0002/README.md) · BBB Breakout Cape · B11
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/connector/beaglebone/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/connector/beaglebone/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Beagle Bone Proto Board · 61baf1](../oomp_project_github_adafruit_adafruit_beagle_bone_proto_board_pcb_adafruit_beagle_bone_proto_board_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_beagle_bone_proto_board_pcb_adafruit_beagle_bone_proto_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [BBB Breakout Cape · ee108f](../oomp_project_github_sparkfun_beagle_bone_black_proto_cape_bbb_breakout_cape_current/README.md) | [B11](../oomp_project_github_sparkfun_beagle_bone_black_proto_cape_bbb_breakout_cape_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

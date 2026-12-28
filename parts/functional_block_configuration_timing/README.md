@@ -1,28 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Timing
 
-**5 boards** · 6 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [configuration](../functional_block_configuration/README.md) / [timing](../functional_block_configuration_timing/README.md)
 
-[functional_block_configuration_timing](README.md)
+**6 designs** · 6 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 9bd48c](../oomp_project_github_sparkfun_spark_fun_tpl5110_nano_power_timer_spark_fun_tpl5110_nano_power_switch_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_tpl5110_nano_power_timer_spark_fun_tpl5110_nano_power_switch_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/configuration/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit TPL5111 Reset Enable Timer · B2
+- [example_0002](example/example_0002/README.md) · Adafruit STSPIN220 Stepper Motor Driver · B2
+- [example_0003](example/example_0003/README.md) · Adafruit AT42 QT1012 Breakout · B3
+- [example_0004](example/example_0004/README.md) · Easy Driver · B2
+- [example_0005](example/example_0005/README.md) · Easy Driver · B3
 
-### Subcategories
+[All 6 examples](example/README.md)
 
-- [adafruit](../../navigation/functional_block/configuration/timing/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/configuration/timing/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun TPL5110 Nano Power Switch · 9bd48c](../oomp_project_github_sparkfun_spark_fun_tpl5110_nano_power_timer_spark_fun_tpl5110_nano_power_switch_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_tpl5110_nano_power_timer_spark_fun_tpl5110_nano_power_switch_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit AT42 QT1012 Breakout · bd334a](../oomp_project_github_adafruit_adafruit_standalone_capacitive_sensor_pcb_adafruit_at42_qt1012_breakout_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_standalone_capacitive_sensor_pcb_adafruit_at42_qt1012_breakout_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit STSPIN220 Stepper Motor Driver · 6a1dc0](../oomp_project_github_adafruit_adafruit_stspin220_stepper_motor_driver_breakout_board_pcb_adafruit_stspin220_stepper_motor_driver_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_stspin220_stepper_motor_driver_breakout_board_pcb_adafruit_stspin220_stepper_motor_driver_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Easy Driver · 2b196a](../oomp_project_github_sparkfun_easy_driver_easy_driver_current/README.md) | [B2](../oomp_project_github_sparkfun_easy_driver_easy_driver_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Adafruit TPL5111 Reset Enable Timer · 594594](../oomp_project_github_adafruit_adafruit_tpl5111_reset_enable_timer_pcb_adafruit_tpl5111_reset_enable_timer_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_tpl5111_reset_enable_timer_pcb_adafruit_tpl5111_reset_enable_timer_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->
