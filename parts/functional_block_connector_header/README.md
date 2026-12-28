@@ -1,36 +1,66 @@
-<!-- functional-block:start -->
-# Connector header
+<!-- block-examples:start -->
+# Header
 
-<!-- square:start -->
-[Browse by function](../../docs/functional_blocks/connector/README.md) · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md)
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [header](../functional_block_connector_header/README.md)
 
-[<img width="360" src="../oomp_project_github_sparkfun_ws2812_breakout_spark_funws2812b_breakout_current/oomp_normalized/presentation/module_square.svg" alt="9cb623 modules">](../oomp_project_github_sparkfun_ws2812_breakout_spark_funws2812b_breakout_current/README.md#inside-the-board)
+**3,055 designs** · 4,201 block occurrences · [Browse numbered examples](example/README.md)
 
-[Spark Funws2812b Breakout · 9cb623](../oomp_project_github_sparkfun_ws2812_breakout_spark_funws2812b_breakout_current/README.md#inside-the-board) · [Open B1 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9cb623&block=B1)
-<!-- square:end -->
+## More specific functions
 
+- [Arduino](../functional_block_connector_header_arduino/README.md)
+- [Audio](../functional_block_connector_header_audio/README.md)
+- [Auxiliary](../functional_block_connector_header_auxiliary/README.md)
+- [Beaglebone](../functional_block_connector_header_beaglebone/README.md)
+- [Breakout](../functional_block_connector_header_breakout/README.md)
+- [Control](../functional_block_connector_header_control/README.md)
+- [Dual six pin](../functional_block_connector_header_dual_six_pin/README.md)
+- [Edison](../functional_block_connector_header_edison/README.md)
+- [Encoder](../functional_block_connector_header_encoder/README.md)
+- [Esp32](../functional_block_connector_header_esp32/README.md)
+- [Expansion](../functional_block_connector_header_expansion/README.md)
+- [Feather](../functional_block_connector_header_feather/README.md)
+- [Floppy](../functional_block_connector_header_floppy/README.md)
+- [Gnss](../functional_block_connector_header_gnss/README.md)
+- [Gpio](../functional_block_connector_header_gpio/README.md)
+- [I²C spi seven](../functional_block_connector_header_i2c_spi_seven/README.md)
+- [Io](../functional_block_connector_header_io/README.md)
+- [Isp](../functional_block_connector_header_isp/README.md)
+- [Jtag](../functional_block_connector_header_jtag/README.md)
+- [Led](../functional_block_connector_header_led/README.md)
+- [Logic](../functional_block_connector_header_logic/README.md)
+- [Matrix](../functional_block_connector_header_matrix/README.md)
+- [Mode](../functional_block_connector_header_mode/README.md)
+- [Modem control](../functional_block_connector_header_modem_control/README.md)
+- [Motor control](../functional_block_connector_header_motor_control/README.md)
+- [Motor outputs power](../functional_block_connector_header_motor_outputs_power/README.md)
+- [Photon](../functional_block_connector_header_photon/README.md)
+- [Pico](../functional_block_connector_header_pico/README.md)
+- [Picowbell](../functional_block_connector_header_picowbell/README.md)
+- [Pixel](../functional_block_connector_header_pixel/README.md)
+- [Power](../functional_block_connector_header_power/README.md)
+- [Power enable](../functional_block_connector_header_power_enable/README.md)
+- [Qt py](../functional_block_connector_header_qt_py/README.md)
+- [Raspberry pi](../functional_block_connector_header_raspberry_pi/README.md)
+- [Redboard](../functional_block_connector_header_redboard/README.md)
+- [Spi eleven](../functional_block_connector_header_spi_eleven/README.md)
+- [Spi tpm 12](../functional_block_connector_header_spi_tpm_12/README.md)
+- [Swd](../functional_block_connector_header_swd/README.md)
+- [Teensy](../functional_block_connector_header_teensy/README.md)
+- [Thing plus](../functional_block_connector_header_thing_plus/README.md)
+- [Uart](../functional_block_connector_header_uart/README.md)
+- [Uart six](../functional_block_connector_header_uart_six/README.md)
+- [USB](../functional_block_connector_header_usb/README.md)
+- [Xbee](../functional_block_connector_header_xbee/README.md)
 
+## Examples
 
-Topology · 9 boards · 9 occurrences
+- [example_0001](example/example_0001/README.md) · Adafruit Metro RP2350 · B40
+- [example_0002](example/example_0002/README.md) · Adafruit LM3671 Buck · B2
+- [example_0003](example/example_0003/README.md) · Adafruit DVI Sock for Pico · B2
+- [example_0004](example/example_0004/README.md) · Adafruit DVI Sock for Pico · B3
+- [example_0005](example/example_0005/README.md) · Adafruit DVI Sock for Pico · B4
 
-**Physical** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[connector](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector)\_[header](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/header)
+[All 3,055 examples](example/README.md)
 
-[Parent module](../functional_block_connector/README.md) · [All functional blocks](../functional_block/README.md)
-
-**Example** · [Serial Basic CH340G · Serial header · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_connector_header_uart_six_sparkfun_serial_basic_spar_14050/index.html#dac161/B3)
-
-[<img src="../functional_block_connector_header_uart_six_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" width="520" alt="Serial Basic CH340G · Serial header · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_connector_header_uart_six_sparkfun_serial_basic_spar_14050/index.html#dac161/B3)
-
-## Explore
-
-| [Auxiliary](../functional_block_connector_header_auxiliary/README.md) · Physical · 4 | [Mode](../functional_block_connector_header_mode/README.md) · Physical · 1 | [Uart six](../functional_block_connector_header_uart_six/README.md) · Physical · 2 |
-| :---: | :---: | :---: |
-| [<img width="245" src="../functional_block_connector_header_auxiliary_sparkfun_qwiic_spar_16466/oomp_normalized/presentation/layout_001_a1aca7.webp" alt="SparkFun BME680">](../functional_block_connector_header_auxiliary/README.md) | [<img width="245" src="../functional_block_connector_header_mode_adafruit_stemma_qt_adaf_1231/oomp_normalized/presentation/layout_001_6afc22.webp" alt="ADXL345 STEMMA QT">](../functional_block_connector_header_mode/README.md) | [<img width="245" src="../functional_block_connector_header_uart_six_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" alt="Serial Basic CH340G">](../functional_block_connector_header_uart_six/README.md) |
-
-| [Xbee](../functional_block_connector_header_xbee/README.md) · Physical · 2 |
-| :---: |
-| [<img width="245" src="../functional_block_connector_header_xbee_sparkfun_xbee_explorer_spar_11812/oomp_normalized/presentation/layout_001_ab2406.webp" alt="XBee Explorer USB">](../functional_block_connector_header_xbee/README.md) |
-
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

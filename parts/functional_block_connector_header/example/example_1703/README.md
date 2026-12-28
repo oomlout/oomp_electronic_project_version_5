@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# Direction control · Example 1703
+
+[functional_block_connector_header](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · sparkfun / spar_3f9f33
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [Ei Bot Board · 3f9f33](../../../oomp_project_github_sparkfun_ei_bot_board_ei_bot_board_current/README.md#inside-the-board) | [B61](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3f9f33&block=B61) | layout_001 | J4 | proposed |
+
+## Components
+
+[electronic_connector_header_2_54_mm_pitch_through_hole_12_pin](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_12_pin)
+
+First listed board · [3f9f33 analysis](../../../../parts/oomp_project_github_sparkfun_ei_bot_board_ei_bot_board_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_connector_header_sparkfun_spar_3f9f33`
+<!-- block-examples:end -->
