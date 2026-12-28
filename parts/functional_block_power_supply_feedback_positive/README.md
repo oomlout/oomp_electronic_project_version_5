@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Positive
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [feedback](../functional_block_power_supply_feedback/README.md) / [positive](../functional_block_power_supply_feedback_positive/README.md)
 
-[functional_block_power_supply_feedback_positive](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from e3d0a2](../oomp_project_github_adafruit_adafruit_tps65131_split_power_supply_pcb_adafruit_tps65131_split_power_supply_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_tps65131_split_power_supply_pcb_adafruit_tps65131_split_power_supply_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/power_supply/feedback/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit TPS65131 Split Power Supply · B4
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/power_supply/feedback/positive/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TPS65131 Split Power Supply · e3d0a2](../oomp_project_github_adafruit_adafruit_tps65131_split_power_supply_pcb_adafruit_tps65131_split_power_supply_current/README.md) | [B4](../oomp_project_github_adafruit_adafruit_tps65131_split_power_supply_pcb_adafruit_tps65131_split_power_supply_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

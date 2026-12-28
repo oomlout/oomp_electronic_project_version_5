@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# Ferrite · Example 10
+
+[functional_block_power_supply_ferrite](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · adafruit / adaf_252cb3
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [Adafruit PA1010 D Mini GPS · 252cb3](../../../oomp_project_github_adafruit_adafruit_pa1010_d_mini_gps_pcb_adafruit_pa1010_d_mini_gps_current/README.md#inside-the-board) | [B13](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=252cb3&block=B13) | layout_001 | FB1 | proposed |
+
+## Components
+
+FERRITE
+
+First listed board · [252cb3 analysis](../../../../parts/oomp_project_github_adafruit_adafruit_pa1010_d_mini_gps_pcb_adafruit_pa1010_d_mini_gps_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_power_supply_ferrite_adafruit_adaf_252cb3`
+<!-- block-examples:end -->

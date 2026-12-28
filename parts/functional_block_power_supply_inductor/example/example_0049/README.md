@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# Inductor · Example 49
+
+[functional_block_power_supply_inductor](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · sparkfun / spar_3bf145
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [Spark Fun open Scale · 3bf145](../../../oomp_project_github_sparkfun_open_scale_spark_fun_open_scale_current/README.md#inside-the-board) | [B52](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3bf145&block=B52) | layout_001 | L1 | proposed |
+
+## Components
+
+3.3uH
+
+First listed board · [3bf145 analysis](../../../../parts/oomp_project_github_sparkfun_open_scale_spark_fun_open_scale_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_power_supply_inductor_sparkfun_spar_3bf145`
+<!-- block-examples:end -->

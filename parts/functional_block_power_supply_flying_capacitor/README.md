@@ -1,28 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Flying capacitor
 
-**5 boards** · 6 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [flying_capacitor](../functional_block_power_supply_flying_capacitor/README.md)
 
-[functional_block_power_supply_flying_capacitor](README.md)
+**6 designs** · 6 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 409e78](../oomp_project_github_sparkfun_max3232_breakout_spark_fun_max3232_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_max3232_breakout_spark_fun_max3232_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/power_supply/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit SEN5x Adapter Breakout · B13
+- [example_0002](example/example_0002/README.md) · Adafruit AP6302 · B6
+- [example_0003](example/example_0003/README.md) · Adafruit TMC2209 Stepper Motor Driver · B16
+- [example_0004](example/example_0004/README.md) · Spark Fun MAX3232 Breakout · B6
+- [example_0005](example/example_0005/README.md) · Spark Fun MAX3232 Breakout · B7
 
-### Subcategories
+[All 6 examples](example/README.md)
 
-- [adafruit](../../navigation/functional_block/power_supply/flying_capacitor/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/power_supply/flying_capacitor/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun MAX3232 Breakout · 409e78](../oomp_project_github_sparkfun_max3232_breakout_spark_fun_max3232_breakout_current/README.md) | [B6](../oomp_project_github_sparkfun_max3232_breakout_spark_fun_max3232_breakout_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Adafruit AP6302 · 5f36bb](../oomp_project_github_adafruit_adafruit_ap3602_a_pcb_adafruit_ap6302_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_ap3602_a_pcb_adafruit_ap6302_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | partial |
-| [Adafruit SEN5x Adapter Breakout · 2c8761](../oomp_project_github_adafruit_adafruit_sen5x_adapter_breakout_pcb_adafruit_sen5x_adapter_breakout_current/README.md) | [B13](../oomp_project_github_adafruit_adafruit_sen5x_adapter_breakout_pcb_adafruit_sen5x_adapter_breakout_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | proposed |
-| [Adafruit TMC2209 Stepper Motor Driver · 8fbb61](../oomp_project_github_adafruit_adafruit_tmc2209_breakout_pcb_adafruit_tmc2209_stepper_motor_driver_current/README.md) | [B16](../oomp_project_github_adafruit_adafruit_tmc2209_breakout_pcb_adafruit_tmc2209_stepper_motor_driver_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | proposed |
-| [Big Easy Driver · 6aaae5](../oomp_project_github_sparkfun_big_easy_driver_big_easy_driver_current/README.md) | [B38](../oomp_project_github_sparkfun_big_easy_driver_big_easy_driver_current/oomp_normalized/presentation/functional_blocks.html#B38) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

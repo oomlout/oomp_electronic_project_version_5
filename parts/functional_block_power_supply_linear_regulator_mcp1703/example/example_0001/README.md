@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# MCP1703CB · Example 1
+
+[functional_block_power_supply_linear_regulator_mcp1703](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · adafruit / adaf_52a5d4
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [CH552 type C Power Delivery · 52a5d4](../../../oomp_project_github_adafruit_ch55xduino_ch552_type_c_power_delivery_current/README.md#inside-the-board) | [B8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=52a5d4&block=B8) | layout_001 | U1, C3, C4 | proposed |
+
+## Components
+
+MCP1703CB, [electronic_capacitor_0805_100_nano_farad](https://oom.lt/electronic_capacitor_0805_100_nano_farad), [electronic_capacitor_0805_100_nano_farad](https://oom.lt/electronic_capacitor_0805_100_nano_farad)
+
+First listed board · [52a5d4 analysis](../../../../parts/oomp_project_github_adafruit_ch55xduino_ch552_type_c_power_delivery_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_power_supply_linear_regulator_mcp1703_adafruit_adaf_52a5d4`
+<!-- block-examples:end -->

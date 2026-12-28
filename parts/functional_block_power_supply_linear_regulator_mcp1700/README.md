@@ -1,26 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Mcp1700
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [linear_regulator](../functional_block_power_supply_linear_regulator/README.md) / [mcp1700](../functional_block_power_supply_linear_regulator_mcp1700/README.md)
 
-[functional_block_power_supply_linear_regulator_mcp1700](README.md)
+**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from a8a860](../oomp_project_github_adafruit_adafruit_menta_pcb_menta_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_menta_pcb_menta_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/power_supply/linear_regulator/README.md)
+- [example_0001](example/example_0001/README.md) · Datalogger Shield · B5
+- [example_0002](example/example_0002/README.md) · Menta · B6
+- [example_0003](example/example_0003/README.md) · Tiny Reflow Controller · B6
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/power_supply/linear_regulator/mcp1700/adafruit/README.md)
-- [electrolama](../../navigation/functional_block/power_supply/linear_regulator/mcp1700/electrolama/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Menta · a8a860](../oomp_project_github_adafruit_adafruit_menta_pcb_menta_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_menta_pcb_menta_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | partial |
-| [Datalogger Shield · 92bf95](../oomp_project_github_adafruit_data_logger_shield_datalogger_shield_current/README.md) | [B5](../oomp_project_github_adafruit_data_logger_shield_datalogger_shield_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | partial |
-| [Tiny Reflow Controller · 72705e](../oomp_project_github_electrolama_tiny_reflow_controller_tiny_reflow_controller_current/README.md) | [B6](../oomp_project_github_electrolama_tiny_reflow_controller_tiny_reflow_controller_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

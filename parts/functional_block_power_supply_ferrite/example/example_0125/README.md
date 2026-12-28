@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# Ferrite · Example 125
+
+[functional_block_power_supply_ferrite](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · sparkfun / spar_1e04fb_b33
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [Stereo Audio Codec Breakout WM8960 · 1e04fb](../../../oomp_project_github_sparkfun_spark_fun_audio_codec_breakout_wm8960_stereo_audio_codec_breakout_wm8960_current/README.md#inside-the-board) | [B33](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1e04fb&block=B33) | layout_001 | L3 | proposed |
+
+## Components
+
+220Ω
+
+First listed board · [1e04fb analysis](../../../../parts/oomp_project_github_sparkfun_spark_fun_audio_codec_breakout_wm8960_stereo_audio_codec_breakout_wm8960_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_power_supply_ferrite_sparkfun_spar_1e04fb_b33`
+<!-- block-examples:end -->

@@ -1,26 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Selectable
 
-**4 boards** · 4 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [feedback](../functional_block_power_supply_feedback/README.md) / [divider](../functional_block_power_supply_feedback_divider/README.md) / [selectable](../functional_block_power_supply_feedback_divider_selectable/README.md)
 
-[functional_block_power_supply_feedback_divider_selectable](README.md)
+**4 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from a03977](../oomp_project_github_sparkfun_li_po_charger_booster_5_v_1_a_boost_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_li_po_charger_booster_5_v_1_a_boost_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/power_supply/feedback/divider/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun Breadboard Power Supply 3.3 1.8 SMD · B2
+- [example_0002](example/example_0002/README.md) · Li Power Boost Converter · B2
+- [example_0003](example/example_0003/README.md) · Spark Fun Buck Boost · B2
+- [example_0004](example/example_0004/README.md) · Boost · B2
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/power_supply/feedback/divider/selectable/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Boost · a03977](../oomp_project_github_sparkfun_li_po_charger_booster_5_v_1_a_boost_current/README.md) | [B2](../oomp_project_github_sparkfun_li_po_charger_booster_5_v_1_a_boost_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | partial |
-| [Li Power Boost Converter · 69fea7](../oomp_project_github_sparkfun_li_power_boost_converter_li_power_boost_converter_current/README.md) | [B2](../oomp_project_github_sparkfun_li_power_boost_converter_li_power_boost_converter_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Spark Fun Buck Boost · 7b93a2](../oomp_project_github_sparkfun_buck_boost_spark_fun_buck_boost_current/README.md) | [B2](../oomp_project_github_sparkfun_buck_boost_spark_fun_buck_boost_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Spark Fun Breadboard Power Supply 3.3 1.8 SMD · 037203](../oomp_project_github_sparkfun_breadboard_power_supply_stick_3_3_v_1_8_v_spark_fun_breadboard_power_supply_3_3_1_8_smd_current/README.md) | [B2](../oomp_project_github_sparkfun_breadboard_power_supply_stick_3_3_v_1_8_v_spark_fun_breadboard_power_supply_3_3_1_8_smd_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

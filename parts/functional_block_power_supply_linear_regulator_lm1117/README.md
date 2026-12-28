@@ -1,26 +1,17 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Lm1117
 
-**4 boards** · 5 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [linear_regulator](../functional_block_power_supply_linear_regulator/README.md) / [lm1117](../functional_block_power_supply_linear_regulator_lm1117/README.md)
 
-[functional_block_power_supply_linear_regulator_lm1117](README.md)
+**5 designs** · 5 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from ef4e7d](../oomp_project_github_sparkfun_red_board_edge_red_board_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_red_board_edge_red_board_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/power_supply/linear_regulator/README.md)
+- [example_0001](example/example_0001/README.md) · Red Board · B1
+- [example_0002](example/example_0002/README.md) · Tapestry · B3
+- [example_0003](example/example_0003/README.md) · Tapestry · B4
+- [example_0004](example/example_0004/README.md) · Red Five · B4
+- [example_0005](example/example_0005/README.md) · sparkfun photon redboard · B2
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/power_supply/linear_regulator/lm1117/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Red Board · ef4e7d](../oomp_project_github_sparkfun_red_board_edge_red_board_current/README.md) | [B1](../oomp_project_github_sparkfun_red_board_edge_red_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [sparkfun photon redboard · fe0019](../oomp_project_github_sparkfun_photon_red_board_sparkfun_photon_redboard_current/README.md) | [B2](../oomp_project_github_sparkfun_photon_red_board_sparkfun_photon_redboard_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Tapestry · f1cf7e](../oomp_project_github_sparkfun_tsunami_tapestry_current/README.md) | [B3](../oomp_project_github_sparkfun_tsunami_tapestry_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Red Five · f86e88](../oomp_project_github_sparkfun_red_v_red_five_current/README.md) | [B4](../oomp_project_github_sparkfun_red_v_red_five_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

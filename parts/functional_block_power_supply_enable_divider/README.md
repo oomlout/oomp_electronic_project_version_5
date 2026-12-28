@@ -1,24 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Divider
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [enable](../functional_block_power_supply_enable/README.md) / [divider](../functional_block_power_supply_enable_divider/README.md)
 
-[functional_block_power_supply_enable_divider](README.md)
+**1 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 0706d6](../oomp_project_github_sparkfun_buck_regulator_ap63203_spark_fun_baby_buck_regulator_ap63203_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_buck_regulator_ap63203_spark_fun_baby_buck_regulator_ap63203_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/power_supply/enable/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun Baby Buck Regulator AP63203 · B2
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/power_supply/enable/divider/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Baby Buck Regulator AP63203 · 0706d6](../oomp_project_github_sparkfun_buck_regulator_ap63203_spark_fun_baby_buck_regulator_ap63203_current/README.md) | [B2](../oomp_project_github_sparkfun_buck_regulator_ap63203_spark_fun_baby_buck_regulator_ap63203_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Spark Fun Buck Regulator AP63203 · a0ebf4](../oomp_project_github_sparkfun_buck_regulator_ap63203_spark_fun_buck_regulator_ap63203_current/README.md) | [B2](../oomp_project_github_sparkfun_buck_regulator_ap63203_spark_fun_buck_regulator_ap63203_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

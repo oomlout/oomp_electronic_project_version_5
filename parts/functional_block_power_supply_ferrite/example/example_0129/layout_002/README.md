@@ -1,0 +1,9 @@
+<!-- block-examples:start -->
+# layout_002
+
+[Back to example](../README.md)
+
+Placement signature · 959525f256affa73
+
+- [521f34 · B27](../../../../../parts/oomp_project_github_sparkfun_micro_mod_teensy_processor_micro_mod_teensy_lockable_current/oomp_normalized/analysis/functional_blocks.yaml) · FB1
+<!-- block-examples:end -->

@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# Ferrite · Example 57
+
+[functional_block_power_supply_ferrite](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · adafruit / adaf_84953d_b61
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [Adafruit 5in HDMI Backpack · 84953d](../../../oomp_project_github_adafruit_adafruit_5_hdmi_backpack_pcb_adafruit_5in_hdmi_backpack_current/README.md#inside-the-board) | [B61](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=84953d&block=B61) | layout_001 | FB6 | proposed |
+
+## Components
+
+Ferrite
+
+First listed board · [84953d analysis](../../../../parts/oomp_project_github_adafruit_adafruit_5_hdmi_backpack_pcb_adafruit_5in_hdmi_backpack_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_power_supply_ferrite_adafruit_adaf_84953d_b61`
+<!-- block-examples:end -->

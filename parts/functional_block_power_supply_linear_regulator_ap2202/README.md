@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ap2202
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [linear_regulator](../functional_block_power_supply_linear_regulator/README.md) / [ap2202](../functional_block_power_supply_linear_regulator_ap2202/README.md)
 
-[functional_block_power_supply_linear_regulator_ap2202](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from eceb99](../oomp_project_github_sparkfun_ble_mate2_spark_fun_blemate2_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_ble_mate2_spark_fun_blemate2_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/power_supply/linear_regulator/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun BLEMate2 · B1
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/power_supply/linear_regulator/ap2202/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun BLEMate2 · eceb99](../oomp_project_github_sparkfun_ble_mate2_spark_fun_blemate2_current/README.md) | [B1](../oomp_project_github_sparkfun_ble_mate2_spark_fun_blemate2_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

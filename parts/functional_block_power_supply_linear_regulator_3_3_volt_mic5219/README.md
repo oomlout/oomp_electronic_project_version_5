@@ -1,22 +1,13 @@
-<!-- functional-block:start -->
-# Power supply linear regulator 3.3 v mic5219
+<!-- block-examples:start -->
+# Mic5219
 
-Specification · 2 boards · 2 occurrences
+[functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [linear_regulator](../functional_block_power_supply_linear_regulator/README.md) / [3_3_volt](../functional_block_power_supply_linear_regulator_3_3_volt/README.md) / [mic5219](../functional_block_power_supply_linear_regulator_3_3_volt_mic5219/README.md)
 
-**Power** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[power_supply](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply)\_[linear_regulator](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/linear_regulator)\_[3_3_volt](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/linear_regulator/3_3_volt)\_[mic5219](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/linear_regulator/3_3_volt/mic5219)
+**1 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[Parent module](../functional_block_power_supply_linear_regulator_3_3_volt/README.md) · [All functional blocks](../functional_block/README.md)
+## Examples
 
-**Example** · [XBee Explorer USB · MIC5219 · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_power_supply_linear_regulator_3_3_volt_mic5219_sparkfun_xbee_explorer_spar_11812/index.html#ab2406/B5)
+- [example_0001](example/example_0001/README.md) · XBee Explorer USB · B5
 
-[<img src="../functional_block_power_supply_linear_regulator_3_3_volt_mic5219_sparkfun_xbee_explorer_spar_11812/oomp_normalized/presentation/layout_001_ab2406.webp" width="520" alt="XBee Explorer USB · MIC5219 · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_power_supply_linear_regulator_3_3_volt_mic5219_sparkfun_xbee_explorer_spar_11812/index.html#ab2406/B5)
-
-## Explore
-
-| [Sparkfun](../functional_block_power_supply_linear_regulator_3_3_volt_mic5219_sparkfun/README.md) · Power · 2 |
-| :---: |
-| [<img width="245" src="../functional_block_power_supply_linear_regulator_3_3_volt_mic5219_sparkfun_xbee_explorer_spar_11812/oomp_normalized/presentation/layout_001_ab2406.webp" alt="XBee Explorer USB">](../functional_block_power_supply_linear_regulator_3_3_volt_mic5219_sparkfun/README.md) |
-
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,24 +1,25 @@
-<!-- functional-block:start -->
-# Power supply bypass
+<!-- block-examples:start -->
+# Bypass
 
-<!-- square:start -->
-[Browse by function](../../docs/functional_blocks/power_supply/README.md) · [functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md)
+[functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [bypass](../functional_block_power_supply_bypass/README.md)
 
-[<img width="360" src="../oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/oomp_normalized/presentation/module_square.svg" alt="5fe10d modules">](../oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board)
+**1,469 designs** · 3,637 block occurrences · [Browse numbered examples](example/README.md)
 
-[Adafruit CH552 QT Py · 5fe10d](../oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board) · [Open B11 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5fe10d&block=B11)
-<!-- square:end -->
+## More specific functions
 
+- [Logic](../functional_block_power_supply_bypass_logic/README.md)
+- [Motor](../functional_block_power_supply_bypass_motor/README.md)
+- [Parallel](../functional_block_power_supply_bypass_parallel/README.md)
 
+## Examples
 
-Topology · 0 boards · 0 occurrences
+- [example_0001](example/example_0001/README.md) · Adafruit Metro RP2350 · B60
+- [example_0002](example/example_0002/README.md) · Adafruit Metro RP2350 · B68
+- [example_0003](example/example_0003/README.md) · Adafruit DVI Sock for Pico · B7
+- [example_0004](example/example_0004/README.md) · Adafruit Neo Pixel 8 Stick · B5
+- [example_0005](example/example_0005/README.md) · Adafruit RP2040 CAN Bus Feather · B46
 
-**Power** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[power_supply](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply)\_[bypass](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/bypass)
+[All 1,469 examples](example/README.md)
 
-[Parent module](../functional_block_power_supply/README.md) · [All functional blocks](../functional_block/README.md)
-
-No examples assigned yet.
-
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

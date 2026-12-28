@@ -1,25 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ams1117
 
-**3 boards** · 4 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [linear_regulator](../functional_block_power_supply_linear_regulator/README.md) / [ams1117](../functional_block_power_supply_linear_regulator_ams1117/README.md)
 
-[functional_block_power_supply_linear_regulator_ams1117](README.md)
+**4 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 63cfd7](../oomp_project_github_hanqaqa_easyduino_esp32_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_hanqaqa_easyduino_esp32_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/power_supply/linear_regulator/README.md)
+- [example_0001](example/example_0001/README.md) · ESP32 · B4
+- [example_0002](example/example_0002/README.md) · ESP32S3 · B6
+- [example_0003](example/example_0003/README.md) · ATmega328P Arduino Uno · B6
+- [example_0004](example/example_0004/README.md) · ATmega328P Arduino Uno · B7
 
-### Subcategories
-
-- [hanqaqa](../../navigation/functional_block/power_supply/linear_regulator/ams1117/hanqaqa/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ESP32 · 63cfd7](../oomp_project_github_hanqaqa_easyduino_esp32_current/README.md) | [B4](../oomp_project_github_hanqaqa_easyduino_esp32_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [ATmega328P Arduino Uno · c82784](../oomp_project_github_hanqaqa_easyduino_atmega328p_arduino_uno_current/README.md) | [B6](../oomp_project_github_hanqaqa_easyduino_atmega328p_arduino_uno_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [ESP32S3 · b2b6b3](../oomp_project_github_hanqaqa_easyduino_esp32s3_current/README.md) | [B6](../oomp_project_github_hanqaqa_easyduino_esp32s3_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

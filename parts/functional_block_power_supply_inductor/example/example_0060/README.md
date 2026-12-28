@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# Inductor · Example 60
+
+[functional_block_power_supply_inductor](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · sparkfun / spar_6f2213
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [Qwiic GPS RTK2 ublox ZED-F9P · 6f2213](../../../oomp_project_github_sparkfun_qwiic_gps_rtk2_qwiic_gps_rtk2_ublox_zed_f9_p_current/README.md#inside-the-board) | [B36](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6f2213&block=B36) | layout_001 | FB1 | proposed |
+
+## Components
+
+120NH
+
+First listed board · [6f2213 analysis](../../../../parts/oomp_project_github_sparkfun_qwiic_gps_rtk2_qwiic_gps_rtk2_ublox_zed_f9_p_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_power_supply_inductor_sparkfun_spar_6f2213`
+<!-- block-examples:end -->

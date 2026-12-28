@@ -1,24 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Lp298x
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [linear_regulator](../functional_block_power_supply_linear_regulator/README.md) / [3_3_volt](../functional_block_power_supply_linear_regulator_3_3_volt/README.md) / [lp298x](../functional_block_power_supply_linear_regulator_3_3_volt_lp298x/README.md)
 
-[functional_block_power_supply_linear_regulator_3_3_volt_lp298x](README.md)
+**1 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 43ba0d](../oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl326_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl326_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/power_supply/linear_regulator/3_3_volt/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit ADXL326 · B3
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/power_supply/linear_regulator/3_3_volt/lp298x/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit ADXL326 · 43ba0d](../oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl326_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl326_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit ADXL335 · ff6864](../oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl335_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl335_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

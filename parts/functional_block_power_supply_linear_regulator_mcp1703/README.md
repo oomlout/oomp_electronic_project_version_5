@@ -1,24 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Mcp1703
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [linear_regulator](../functional_block_power_supply_linear_regulator/README.md) / [mcp1703](../functional_block_power_supply_linear_regulator_mcp1703/README.md)
 
-[functional_block_power_supply_linear_regulator_mcp1703](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from bd018a](../oomp_project_github_adafruit_ch55xduino_ch549_type_c_power_delivery_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_ch55xduino_ch549_type_c_power_delivery_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/power_supply/linear_regulator/README.md)
+- [example_0001](example/example_0001/README.md) · CH552 type C Power Delivery · B8
+- [example_0002](example/example_0002/README.md) · CH549 type C Power Delivery · B5
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/power_supply/linear_regulator/mcp1703/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [CH549 type C Power Delivery · bd018a](../oomp_project_github_adafruit_ch55xduino_ch549_type_c_power_delivery_current/README.md) | [B5](../oomp_project_github_adafruit_ch55xduino_ch549_type_c_power_delivery_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [CH552 type C Power Delivery · 52a5d4](../oomp_project_github_adafruit_ch55xduino_ch552_type_c_power_delivery_current/README.md) | [B8](../oomp_project_github_adafruit_ch55xduino_ch552_type_c_power_delivery_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

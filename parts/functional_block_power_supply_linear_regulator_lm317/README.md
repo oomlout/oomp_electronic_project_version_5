@@ -1,25 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Lm317
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [linear_regulator](../functional_block_power_supply_linear_regulator/README.md) / [lm317](../functional_block_power_supply_linear_regulator_lm317/README.md)
 
-[functional_block_power_supply_linear_regulator_lm317](README.md)
+**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from d70410](../oomp_project_github_sparkfun_el_escudo_dos_spark_fun_el_escudo_dos_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_el_escudo_dos_spark_fun_el_escudo_dos_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/power_supply/linear_regulator/README.md)
+- [example_0001](example/example_0001/README.md) · EL Sequencer · B1
+- [example_0002](example/example_0002/README.md) · gator bit · B1
+- [example_0003](example/example_0003/README.md) · Spark Fun EL Escudo Dos · B9
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/power_supply/linear_regulator/lm317/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun EL Escudo Dos · d70410](../oomp_project_github_sparkfun_el_escudo_dos_spark_fun_el_escudo_dos_current/README.md) | [B9](../oomp_project_github_sparkfun_el_escudo_dos_spark_fun_el_escudo_dos_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-| [EL Sequencer · 5cf2a6](../oomp_project_github_sparkfun_el_sequencer_el_sequencer_current/README.md) | [B1](../oomp_project_github_sparkfun_el_sequencer_el_sequencer_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [gator bit · 5d778d](../oomp_project_github_sparkfun_gator_bit_gator_bit_current/README.md) | [B1](../oomp_project_github_sparkfun_gator_bit_gator_bit_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

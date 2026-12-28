@@ -1,28 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Adjustable
 
-**6 boards** · 6 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [linear_regulator](../functional_block_power_supply_linear_regulator/README.md) / [adjustable](../functional_block_power_supply_linear_regulator_adjustable/README.md)
 
-[functional_block_power_supply_linear_regulator_adjustable](README.md)
+**6 designs** · 6 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 5c0304](../oomp_project_github_sparkfun_p8_x32_a_breakout_p8_x32_a_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_p8_x32_a_breakout_p8_x32_a_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/power_supply/linear_regulator/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun Breadboard Power Supply 3.3 1.8 SMD · B1
+- [example_0002](example/example_0002/README.md) · Spark Fun Breadboard Power Supply 5v 3 V SMD · B1
+- [example_0003](example/example_0003/README.md) · Spark Fun Breadboard Power Supply 5 3.3 V · B1
+- [example_0004](example/example_0004/README.md) · P8 X32 A Breakout · B1
+- [example_0005](example/example_0005/README.md) · Single Supply Logic Level Converter · B3
 
-### Subcategories
+[All 6 examples](example/README.md)
 
-- [sparkfun](../../navigation/functional_block/power_supply/linear_regulator/adjustable/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [P8 X32 A Breakout · 5c0304](../oomp_project_github_sparkfun_p8_x32_a_breakout_p8_x32_a_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_p8_x32_a_breakout_p8_x32_a_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun XBee Serial Explorer · e73d07](../oomp_project_github_sparkfun_xbee_explorer_serial_spark_fun_xbee_serial_explorer_current/README.md) | [B3](../oomp_project_github_sparkfun_xbee_explorer_serial_spark_fun_xbee_serial_explorer_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | partial |
-| [Spark Fun Breadboard Power Supply 3.3 1.8 SMD · 037203](../oomp_project_github_sparkfun_breadboard_power_supply_stick_3_3_v_1_8_v_spark_fun_breadboard_power_supply_3_3_1_8_smd_current/README.md) | [B1](../oomp_project_github_sparkfun_breadboard_power_supply_stick_3_3_v_1_8_v_spark_fun_breadboard_power_supply_3_3_1_8_smd_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Breadboard Power Supply 5 3.3 V · 2c11ac](../oomp_project_github_sparkfun_breadboard_power_supply_5_v_3_3_v_spark_fun_breadboard_power_supply_5_3_3_v_current/README.md) | [B1](../oomp_project_github_sparkfun_breadboard_power_supply_5_v_3_3_v_spark_fun_breadboard_power_supply_5_3_3_v_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Breadboard Power Supply 5v 3 V SMD · 15c374](../oomp_project_github_sparkfun_breadboard_power_supply_stick_5_v_3_3_v_spark_fun_breadboard_power_supply_5v_3_v_smd_current/README.md) | [B1](../oomp_project_github_sparkfun_breadboard_power_supply_stick_5_v_3_3_v_spark_fun_breadboard_power_supply_5v_3_v_smd_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Single Supply Logic Level Converter · 5c63b8](../oomp_project_github_sparkfun_single_supply_logic_level_converter_single_supply_logic_level_converter_current/README.md) | [B3](../oomp_project_github_sparkfun_single_supply_logic_level_converter_single_supply_logic_level_converter_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

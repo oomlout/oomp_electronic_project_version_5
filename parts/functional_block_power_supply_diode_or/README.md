@@ -1,67 +1,23 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Diode or
 
-**42 boards** · 42 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [diode_or](../functional_block_power_supply_diode_or/README.md)
 
-[functional_block_power_supply_diode_or](README.md)
+**34 designs** · 41 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from ae8db1](../oomp_project_github_sparkfun_spark_fun_real_time_clock_module_rv_8803_qwiic_rtc_rv8803_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_real_time_clock_module_rv_8803_qwiic_rtc_rv8803_current/oomp_normalized/presentation/functional_blocks.png)
+## More specific functions
 
-[Parent category](../../navigation/functional_block/power_supply/README.md)
+- [Lm66200](../functional_block_power_supply_diode_or_lm66200/README.md)
 
-### Subcategories
+## Examples
 
-- [adafruit](../../navigation/functional_block/power_supply/diode_or/adafruit/README.md)
-- [lm66200](../../navigation/functional_block/power_supply/diode_or/lm66200/README.md)
-- [soldered_electronics](../../navigation/functional_block/power_supply/diode_or/soldered_electronics/README.md)
-- [sparkfun](../../navigation/functional_block/power_supply/diode_or/sparkfun/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit BQ24074 · B2
+- [example_0002](example/example_0002/README.md) · Adafruit Itsy Bitsy RP2040 · B1
+- [example_0003](example/example_0003/README.md) · Adafruit Bluefruit LE UART Friend · B1
+- [example_0004](example/example_0004/README.md) · Adafruit bq25185 Breakout · B2
+- [example_0005](example/example_0005/README.md) · Adafruit Itsy Bitsy ESP32 · B1
 
-### Compare boards
+[All 34 examples](example/README.md)
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic RTC RV8803 · ae8db1](../oomp_project_github_sparkfun_spark_fun_real_time_clock_module_rv_8803_qwiic_rtc_rv8803_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_real_time_clock_module_rv_8803_qwiic_rtc_rv8803_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Bluefruit LE UART Friend · 27a5af](../oomp_project_github_adafruit_adafruit_bluefruit_le_uart_friend_pcb_adafruit_bluefruit_le_uart_friend_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_bluefruit_le_uart_friend_pcb_adafruit_bluefruit_le_uart_friend_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Micro Mod DA16200 Function · 1c50ce](../oomp_project_github_sparkfun_micro_mod_da16200_function_spark_fun_micro_mod_da16200_function_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_mod_da16200_function_spark_fun_micro_mod_da16200_function_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [L86-M33 GNSS · f7d9d3](../oomp_project_github_soldered_electronics_gnss_gps_l86_m33_breakout_hardware_design_sensor_gnss_l86m33_current/README.md) | [B3](../oomp_project_github_soldered_electronics_gnss_gps_l86_m33_breakout_hardware_design_sensor_gnss_l86m33_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit LM66200 Ideal Diode Breakout · 89b582](../oomp_project_github_adafruit_adafruit_lm66200_pcb_adafruit_lm66200_ideal_diode_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_lm66200_pcb_adafruit_lm66200_ideal_diode_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun USB Li Poly Charger Single Cell · 959f58](../oomp_project_github_sparkfun_usb_li_poly_charger_single_cell_spark_fun_usb_li_poly_charger_single_cell_current/README.md) | [B2](../oomp_project_github_sparkfun_usb_li_poly_charger_single_cell_spark_fun_usb_li_poly_charger_single_cell_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [MM Qwiic Carrier Double · 336e10](../oomp_project_github_sparkfun_micro_mod_qwiic_carrier_mm_qwiic_carrier_double_current/README.md) | [B3](../oomp_project_github_sparkfun_micro_mod_qwiic_carrier_mm_qwiic_carrier_double_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [MM Qwiic Carrier Single · 1ca519](../oomp_project_github_sparkfun_micro_mod_qwiic_carrier_mm_qwiic_carrier_single_current/README.md) | [B3](../oomp_project_github_sparkfun_micro_mod_qwiic_carrier_mm_qwiic_carrier_single_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit BQ24074 · 0edc6b](../oomp_project_github_adafruit_adafruit_bq24074_pcb_adafruit_bq24074_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_bq24074_pcb_adafruit_bq24074_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Adafruit bq25185 Breakout · 3246a5](../oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Adafruit bq25185 Breakout1 · 917c75](../oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout1_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout1_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Adafruit bq25185 with 3.3 V Output · 9b8a20](../oomp_project_github_adafruit_adafruit_bq25185_with_3_3_v_buck_pcb_adafruit_bq25185_with_3_3_v_output_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_bq25185_with_3_3_v_buck_pcb_adafruit_bq25185_with_3_3_v_output_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | partial |
-| [Adafruit Bluefruit LE Micro · 47254b](../oomp_project_github_adafruit_adafruit_bluefruit_le_micro_pcb_adafruit_bluefruit_le_micro_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_bluefruit_le_micro_pcb_adafruit_bluefruit_le_micro_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Adafruit ESP32 Huzzah Breakout · 9f97d4](../oomp_project_github_adafruit_adafruit_esp32_huzzah_breakout_pcb_adafruit_esp32_huzzah_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_esp32_huzzah_breakout_pcb_adafruit_esp32_huzzah_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Gemma · 41dd64](../oomp_project_github_adafruit_adafruit_gemma_pcb_adafruit_gemma_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_gemma_pcb_adafruit_gemma_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Gemma M0 · e47843](../oomp_project_github_adafruit_adafruit_gemma_m0_pcb_adafruit_gemma_m0_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_gemma_m0_pcb_adafruit_gemma_m0_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit HUZZAH ESP8266 Basic Breakout · b5d738](../oomp_project_github_adafruit_adafruit_huzzah_esp8266_basic_breakout_pcb_adafruit_huzzah_esp8266_basic_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_huzzah_esp8266_basic_breakout_pcb_adafruit_huzzah_esp8266_basic_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Itsy Bitsy ESP32 · 35afdc](../oomp_project_github_adafruit_adafruit_itsy_bitsy_esp32_pcb_adafruit_itsy_bitsy_esp32_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_itsy_bitsy_esp32_pcb_adafruit_itsy_bitsy_esp32_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit Itsy Bitsy M0 · f501be](../oomp_project_github_adafruit_adafruit_itsy_bitsy_m0_pcb_adafruit_itsy_bitsy_m0_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_itsy_bitsy_m0_pcb_adafruit_itsy_bitsy_m0_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit Itsy Bitsy M4 · 4f26bd](../oomp_project_github_adafruit_adafruit_itsy_bitsy_m4_express_pcb_adafruit_itsy_bitsy_m4_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_itsy_bitsy_m4_express_pcb_adafruit_itsy_bitsy_m4_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit Itsy Bitsy RP2040 · 1f2a53](../oomp_project_github_adafruit_adafruit_itsy_bitsy_rp2040_pcb_adafruit_itsy_bitsy_rp2040_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_itsy_bitsy_rp2040_pcb_adafruit_itsy_bitsy_rp2040_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit Itsy Bitsy n RF52840 Express · e5aa26](../oomp_project_github_adafruit_adafruit_itsy_bitsy_n_rf52840_express_pcb_adafruit_itsy_bitsy_n_rf52840_express_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_itsy_bitsy_n_rf52840_express_pcb_adafruit_itsy_bitsy_n_rf52840_express_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit Pro Trinket 3v3 · 80430a](../oomp_project_github_adafruit_adafruit_pro_trinket_pcbs_adafruit_pro_trinket_3v3_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_pro_trinket_pcbs_adafruit_pro_trinket_3v3_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit Py Ruler · 4ccab6](../oomp_project_github_adafruit_adafruit_py_ruler_pcb_adafruit_py_ruler_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_py_ruler_pcb_adafruit_py_ruler_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Adafruit Trinket 3 V micro USB · a4d0c8](../oomp_project_github_adafruit_adafruit_trinket_pcb_adafruit_trinket_3_v_micro_usb_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_trinket_pcb_adafruit_trinket_3_v_micro_usb_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_002 | proposed |
-| [Adafruit Trinket 3.3 V · ca1156](../oomp_project_github_adafruit_adafruit_trinket_pcb_adafruit_trinket_3_3_v_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_trinket_pcb_adafruit_trinket_3_3_v_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_003 | proposed |
-| [Gemma M0 Py Con · ab3b8c](../oomp_project_github_adafruit_circuit_python_badge_readme_gemma_m0_py_con_current/README.md) | [B1](../oomp_project_github_adafruit_circuit_python_badge_readme_gemma_m0_py_con_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Itsy Bitsy 32u4 3 V · e43d58](../oomp_project_github_adafruit_adafruit_itsy_bitsy_32u4_pcb_itsy_bitsy_32u4_3_v_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_itsy_bitsy_32u4_pcb_itsy_bitsy_32u4_3_v_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Trinket M0 · c201c3](../oomp_project_github_adafruit_adafruit_trinket_m0_pcb_trinket_m0_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_trinket_m0_pcb_trinket_m0_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [nrf52840 breakout mdbt50q · 788d4a](../oomp_project_github_sparkfun_n_rf52840_breakout_mdbt50_q_nrf52840_breakout_mdbt50q_current/README.md) | [B4](../oomp_project_github_sparkfun_n_rf52840_breakout_mdbt50_q_nrf52840_breakout_mdbt50q_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Adafruit EZ SFX Mini · ed33ff](../oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_mini_current/README.md) | [B4](../oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_mini_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Adafruit EZ SFX with Headphone · a451b6](../oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_with_headphone_current/README.md) | [B4](../oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_with_headphone_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Audio Player Breakout MY1690X-16S · 382cdb](../oomp_project_github_sparkfun_spark_fun_audio_player_breakout_my1690_x_16_s_audio_player_breakout_my1690x_16s_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_audio_player_breakout_my1690_x_16_s_audio_player_breakout_my1690x_16s_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [BC127 Breakout · d7be83](../oomp_project_github_sparkfun_bc127_breakout_board_bc127_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_bc127_breakout_board_bc127_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit 3.5in 480x320 Feather Wing · a67888](../oomp_project_github_adafruit_adafruit_3_5in_tft_featherwing_pcb_adafruit_3_5in_480x320_feather_wing_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_3_5in_tft_featherwing_pcb_adafruit_3_5in_480x320_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Adafruit 3.5in 480x320 Feather Wing Capacitive · e05817](../oomp_project_github_adafruit_adafruit_3_5in_capacitive_touch_tft_feather_wing_pcb_adafruit_3_5in_480x320_feather_wing_capacitive_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_3_5in_capacitive_touch_tft_feather_wing_pcb_adafruit_3_5in_480x320_feather_wing_capacitive_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Adafruit Neo Pixel Feather Wing · a2b68b](../oomp_project_github_adafruit_adafruit_neo_pixel_feather_wing_pcb_adafruit_neo_pixel_feather_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_pixel_feather_wing_pcb_adafruit_neo_pixel_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit AR1100 · 7f0f0e](../oomp_project_github_adafruit_adafruit_ar1100_resistive_touch_controller_pcb_adafruit_ar1100_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_ar1100_resistive_touch_controller_pcb_adafruit_ar1100_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Photon Battery Shield · 3523b4](../oomp_project_github_sparkfun_photon_battery_shield_photon_battery_shield_current/README.md) | [B2](../oomp_project_github_sparkfun_photon_battery_shield_photon_battery_shield_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Adafruit VS1053 Amp Feather Wing · a88a2d](../oomp_project_github_adafruit_adafruit_music_maker_feather_wing_pcb_adafruit_vs1053_amp_feather_wing_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_music_maker_feather_wing_pcb_adafruit_vs1053_amp_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit bq25185 with 5 V Boost Breakout · 6839c7](../oomp_project_github_adafruit_adafruit_bq25185_with_5_v_boost_pcb_adafruit_bq25185_with_5_v_boost_breakout_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_bq25185_with_5_v_boost_pcb_adafruit_bq25185_with_5_v_boost_breakout_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit USB Host Feather Wing · fa5936](../oomp_project_github_adafruit_adafruit_usb_host_feather_wing_pcb_adafruit_usb_host_feather_wing_current/README.md) | [B4](../oomp_project_github_adafruit_adafruit_usb_host_feather_wing_pcb_adafruit_usb_host_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

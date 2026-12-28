@@ -1,0 +1,9 @@
+<!-- block-examples:start -->
+# layout_002
+
+[Back to example](../README.md)
+
+Placement signature · 879a2d78f89285a5
+
+- [28b546 · B6](../../../../../parts/oomp_project_github_sparkfun_red_board_red_board_current/oomp_normalized/analysis/functional_blocks.yaml) · IC3
+<!-- block-examples:end -->

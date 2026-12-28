@@ -1,22 +1,15 @@
-<!-- functional-block:start -->
-# Power supply linear regulator 3.3 v ap2112k
+<!-- block-examples:start -->
+# AP2112K
 
-Specification · 4 boards · 4 occurrences
+[functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [linear_regulator](../functional_block_power_supply_linear_regulator/README.md) / [3_3_volt](../functional_block_power_supply_linear_regulator_3_3_volt/README.md) / [ap2112k](../functional_block_power_supply_linear_regulator_3_3_volt_ap2112k/README.md)
 
-**Power** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[power_supply](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply)\_[linear_regulator](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/linear_regulator)\_[3_3_volt](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/linear_regulator/3_3_volt)\_[ap2112k](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/linear_regulator/3_3_volt/ap2112k)
+**3 designs** · 7 block occurrences · [Browse numbered examples](example/README.md)
 
-[Parent module](../functional_block_power_supply_linear_regulator_3_3_volt/README.md) · [All functional blocks](../functional_block/README.md)
+## Examples
 
-**Example** · [Serial Basic CH340G · AP2112K · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_sparkfun_serial_basic_spar_14050/index.html#dac161/B4)
+- [example_0001](example/example_0001/README.md) · Adafruit LIS3MDL + LSM6DS33 · B6
+- [example_0002](example/example_0002/README.md) · ADXL345 STEMMA QT · B4
+- [example_0003](example/example_0003/README.md) · Serial Basic CH340G · B4
 
-[<img src="../functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" width="520" alt="Serial Basic CH340G · AP2112K · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_sparkfun_serial_basic_spar_14050/index.html#dac161/B4)
-
-## Explore
-
-| [Adafruit](../functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_adafruit/README.md) · Power · 2 | [Sparkfun](../functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_sparkfun/README.md) · Power · 2 |
-| :---: | :---: |
-| [<img width="245" src="../functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_adafruit_stemma_qt_adaf_1231/oomp_normalized/presentation/layout_001_6afc22.webp" alt="ADXL345 STEMMA QT">](../functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_adafruit/README.md) | [<img width="245" src="../functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" alt="Serial Basic CH340G">](../functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_sparkfun/README.md) |
-
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

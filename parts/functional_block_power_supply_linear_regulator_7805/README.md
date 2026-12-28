@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # 7805
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [linear_regulator](../functional_block_power_supply_linear_regulator/README.md) / [7805](../functional_block_power_supply_linear_regulator_7805/README.md)
 
-[functional_block_power_supply_linear_regulator_7805](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from a8a860](../oomp_project_github_adafruit_adafruit_menta_pcb_menta_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_menta_pcb_menta_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/power_supply/linear_regulator/README.md)
+- [example_0001](example/example_0001/README.md) · Menta · B5
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/power_supply/linear_regulator/7805/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Menta · a8a860](../oomp_project_github_adafruit_adafruit_menta_pcb_menta_current/README.md) | [B5](../oomp_project_github_adafruit_adafruit_menta_pcb_menta_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

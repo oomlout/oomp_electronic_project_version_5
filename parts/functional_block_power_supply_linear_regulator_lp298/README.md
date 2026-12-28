@@ -1,26 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Lp298
 
-**4 boards** · 4 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [linear_regulator](../functional_block_power_supply_linear_regulator/README.md) / [lp298](../functional_block_power_supply_linear_regulator_lp298/README.md)
 
-[functional_block_power_supply_linear_regulator_lp298](README.md)
+**4 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from cf81ae](../oomp_project_github_adafruit_micro_sd_breakout_board_microsd_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_micro_sd_breakout_board_microsd_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/power_supply/linear_regulator/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit tftlcd8bit · B3
+- [example_0002](example/example_0002/README.md) · MicroSD Breakout · B2
+- [example_0003](example/example_0003/README.md) · Microtouch · B6
+- [example_0004](example/example_0004/README.md) · 1.8 Inch TFT Breakout · B3
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/power_supply/linear_regulator/lp298/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [MicroSD Breakout · cf81ae](../oomp_project_github_adafruit_micro_sd_breakout_board_microsd_current/README.md) | [B2](../oomp_project_github_adafruit_micro_sd_breakout_board_microsd_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [1.8 Inch TFT Breakout · f23141](../oomp_project_github_adafruit_adafruit_1_8_inch_tft_breakout_pcb_1_8_inch_tft_breakout_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_1_8_inch_tft_breakout_pcb_1_8_inch_tft_breakout_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit tftlcd8bit · 260c02](../oomp_project_github_adafruit_2_8_tft_breakout_pcb_adafruit_tftlcd8bit_current/README.md) | [B3](../oomp_project_github_adafruit_2_8_tft_breakout_pcb_adafruit_tftlcd8bit_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Microtouch · ea755f](../oomp_project_github_adafruit_adafruit_microtouch_microtouch_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_microtouch_microtouch_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->
