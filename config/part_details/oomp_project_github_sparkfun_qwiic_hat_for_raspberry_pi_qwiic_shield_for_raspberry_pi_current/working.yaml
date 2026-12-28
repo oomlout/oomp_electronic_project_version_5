@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: f85f803dc4635ed405eb772dd3d3a29f94f7002ee38866e1f1262f848b2bfd28
+  input_sha256: fccb278c0f860367f1b643e58d70c8cdc680792e62db22a925e38abe70b2bf95
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 2cf248a70462c7c801bc9dddfe045bb3aee466e2c24fc08e685b62d4b2060b6a
   units: mm
@@ -749,22 +749,6 @@ cad:
     side: front
     x: 23.09
     y: 17.907
-  - reference: J7
-    pin: NC1
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 24.39
-    y: 21.582
-  - reference: J7
-    pin: NC2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 18.79
-    y: 21.582
   - reference: J1
     pin: '1'
     name: GND
@@ -797,22 +781,6 @@ cad:
     side: front
     x: 40.8708
     y: 17.9069
-  - reference: J1
-    pin: NC1
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 42.1708
-    y: 21.5819
-  - reference: J1
-    pin: NC2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 36.5708
-    y: 21.5819
   - reference: J6
     pin: '1'
     name: GND
@@ -845,22 +813,326 @@ cad:
     side: front
     x: 14.2
     y: 17.907
-  - reference: J6
-    pin: NC1
+  - reference: U3
+    pin: '1'
     name: —
     net: ''
     description: No named connection in PCB
     side: front
-    x: 15.5
-    y: 21.582
-  - reference: J6
-    pin: NC2
+    x: 2.02
+    y: 1.352
+  - reference: U3
+    pin: '2'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 2.02
+    y: 7.082
+  - reference: U3
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 4.56
+    y: 1.352
+  - reference: U3
+    pin: '4'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 4.56
+    y: 7.082
+  - reference: U3
+    pin: '5'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 7.1
+    y: 1.352
+  - reference: U3
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.1
+    y: 7.082
+  - reference: U3
+    pin: '7'
+    name: D4
+    net: D4
+    description: PCB net, function unverified
+    side: front
+    x: 9.64
+    y: 1.352
+  - reference: U3
+    pin: '8'
+    name: TX
+    net: TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 9.64
+    y: 7.082
+  - reference: U3
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.18
+    y: 1.352
+  - reference: U3
+    pin: '10'
+    name: RX
+    net: RX
+    description: Serial receive (inferred)
+    side: front
+    x: 12.18
+    y: 7.082
+  - reference: U3
+    pin: '11'
+    name: D17
+    net: D17
+    description: PCB net, function unverified
+    side: front
+    x: 14.72
+    y: 1.352
+  - reference: U3
+    pin: '12'
+    name: D18
+    net: D18
+    description: PCB net, function unverified
+    side: front
+    x: 14.72
+    y: 7.082
+  - reference: U3
+    pin: '13'
+    name: D27
+    net: D27
+    description: PCB net, function unverified
+    side: front
+    x: 17.26
+    y: 1.352
+  - reference: U3
+    pin: '14'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 17.26
+    y: 7.082
+  - reference: U3
+    pin: '15'
+    name: D22
+    net: D22
+    description: PCB net, function unverified
+    side: front
+    x: 19.8
+    y: 1.352
+  - reference: U3
+    pin: '16'
+    name: D23
+    net: D23
+    description: PCB net, function unverified
+    side: front
+    x: 19.8
+    y: 7.082
+  - reference: U3
+    pin: '17'
     name: —
     net: ''
     description: No named connection in PCB
     side: front
-    x: 9.9
-    y: 21.582
+    x: 22.34
+    y: 1.352
+  - reference: U3
+    pin: '18'
+    name: D24
+    net: D24
+    description: PCB net, function unverified
+    side: front
+    x: 22.34
+    y: 7.082
+  - reference: U3
+    pin: '19'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 24.88
+    y: 1.352
+  - reference: U3
+    pin: '20'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 24.88
+    y: 7.082
+  - reference: U3
+    pin: '21'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 27.42
+    y: 1.352
+  - reference: U3
+    pin: '22'
+    name: D25
+    net: D25
+    description: PCB net, function unverified
+    side: front
+    x: 27.42
+    y: 7.082
+  - reference: U3
+    pin: '23'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 29.96
+    y: 1.352
+  - reference: U3
+    pin: '24'
+    name: CS
+    net: CS
+    description: Chip select (inferred)
+    side: front
+    x: 29.96
+    y: 7.082
+  - reference: U3
+    pin: '25'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 32.5
+    y: 1.352
+  - reference: U3
+    pin: '26'
+    name: D7
+    net: D7
+    description: PCB net, function unverified
+    side: front
+    x: 32.5
+    y: 7.082
+  - reference: U3
+    pin: '27'
+    name: ID_SDA
+    net: ID_SDA
+    description: I2C data (inferred)
+    side: front
+    x: 35.04
+    y: 1.352
+  - reference: U3
+    pin: '28'
+    name: ID_SCL
+    net: ID_SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 35.04
+    y: 7.082
+  - reference: U3
+    pin: '29'
+    name: D5
+    net: D5
+    description: PCB net, function unverified
+    side: front
+    x: 37.58
+    y: 1.352
+  - reference: U3
+    pin: '30'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 37.58
+    y: 7.082
+  - reference: U3
+    pin: '31'
+    name: D6
+    net: D6
+    description: PCB net, function unverified
+    side: front
+    x: 40.12
+    y: 1.352
+  - reference: U3
+    pin: '32'
+    name: D12
+    net: D12
+    description: PCB net, function unverified
+    side: front
+    x: 40.12
+    y: 7.082
+  - reference: U3
+    pin: '33'
+    name: D13
+    net: D13
+    description: PCB net, function unverified
+    side: front
+    x: 42.66
+    y: 1.352
+  - reference: U3
+    pin: '34'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 42.66
+    y: 7.082
+  - reference: U3
+    pin: '35'
+    name: D19
+    net: D19
+    description: PCB net, function unverified
+    side: front
+    x: 45.2
+    y: 1.352
+  - reference: U3
+    pin: '36'
+    name: D16
+    net: D16
+    description: PCB net, function unverified
+    side: front
+    x: 45.2
+    y: 7.082
+  - reference: U3
+    pin: '37'
+    name: D26
+    net: D26
+    description: PCB net, function unverified
+    side: front
+    x: 47.74
+    y: 1.352
+  - reference: U3
+    pin: '38'
+    name: D20
+    net: D20
+    description: PCB net, function unverified
+    side: front
+    x: 47.74
+    y: 7.082
+  - reference: U3
+    pin: '39'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 50.28
+    y: 1.352
+  - reference: U3
+    pin: '40'
+    name: D21
+    net: D21
+    description: PCB net, function unverified
+    side: front
+    x: 50.28
+    y: 7.082
   - reference: J12
     pin: '1'
     name: SDA
@@ -909,22 +1181,6 @@ cad:
     side: front
     x: 31.98
     y: 17.907
-  - reference: J8
-    pin: NC1
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 33.28
-    y: 21.582
-  - reference: J8
-    pin: NC2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 27.68
-    y: 21.582
   - reference: J3
     pin: '1'
     name: MOSI

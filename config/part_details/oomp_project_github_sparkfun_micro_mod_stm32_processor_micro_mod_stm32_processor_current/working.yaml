@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 50b547c1a77bdf73ab0baf7c665991ce8fbccd3c5a68d416ce14fe931ca6667b
+  input_sha256: 633ee2d6d5697d344f0966403541e8a4867945e91e78e3af0b6e3ba359858690
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: d9e4468cc48cda08020698d246c0edfbee9af5608381e60783c1a871197b9522
   units: mm
@@ -797,7 +797,7 @@ cad:
     name: 3.3V
     net: 3.3V
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 20.0
     y: 20.475
   - reference: J1
@@ -813,7 +813,7 @@ cad:
     name: —
     net: ''
     description: No named connection in PCB
-    side: front
+    side: back
     x: 19.5
     y: 20.475
   - reference: J1
@@ -829,7 +829,7 @@ cad:
     name: ~{RESET}
     net: ~{RESET}
     description: Reset (inferred)
-    side: front
+    side: back
     x: 19.0
     y: 20.475
   - reference: J1
@@ -845,7 +845,7 @@ cad:
     name: HOST_ID
     net: HOST_ID
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 18.5
     y: 20.475
   - reference: J1
@@ -861,7 +861,7 @@ cad:
     name: D0
     net: D0
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 18.0
     y: 20.475
   - reference: J1
@@ -877,7 +877,7 @@ cad:
     name: SDA
     net: SDA
     description: I2C data (inferred)
-    side: front
+    side: back
     x: 17.5
     y: 20.475
   - reference: J1
@@ -893,7 +893,7 @@ cad:
     name: SCL
     net: SCL
     description: I2C clock (inferred)
-    side: front
+    side: back
     x: 17.0
     y: 20.475
   - reference: J1
@@ -909,7 +909,7 @@ cad:
     name: ~{INT}
     net: ~{INT}
     description: Interrupt (inferred)
-    side: front
+    side: back
     x: 16.5
     y: 20.475
   - reference: J1
@@ -925,7 +925,7 @@ cad:
     name: D1
     net: D1
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 16.0
     y: 20.475
   - reference: J1
@@ -941,7 +941,7 @@ cad:
     name: —
     net: ''
     description: No named connection in PCB
-    side: front
+    side: back
     x: 15.5
     y: 20.475
   - reference: J1
@@ -957,7 +957,7 @@ cad:
     name: —
     net: ''
     description: No named connection in PCB
-    side: front
+    side: back
     x: 15.0
     y: 20.475
   - reference: J1
@@ -973,7 +973,7 @@ cad:
     name: PWM0
     net: PWM0
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 12.5
     y: 20.475
   - reference: J1
@@ -989,7 +989,7 @@ cad:
     name: A0
     net: A0
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 12.0
     y: 20.475
   - reference: J1
@@ -1005,7 +1005,7 @@ cad:
     name: GND
     net: GND
     description: Ground reference
-    side: front
+    side: back
     x: 11.5
     y: 20.475
   - reference: J1
@@ -1021,7 +1021,7 @@ cad:
     name: A1
     net: A1
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 11.0
     y: 20.475
   - reference: J1
@@ -1037,7 +1037,7 @@ cad:
     name: G0
     net: G0
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 10.5
     y: 20.475
   - reference: J1
@@ -1053,7 +1053,7 @@ cad:
     name: G1
     net: G1
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 10.0
     y: 20.475
   - reference: J1
@@ -1069,7 +1069,7 @@ cad:
     name: G2
     net: G2
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 9.5
     y: 20.475
   - reference: J1
@@ -1085,7 +1085,7 @@ cad:
     name: G3
     net: G3
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 9.0
     y: 20.475
   - reference: J1
@@ -1101,7 +1101,7 @@ cad:
     name: G4
     net: G4
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 8.5
     y: 20.475
   - reference: J1
@@ -1117,7 +1117,7 @@ cad:
     name: AUD_BCLK
     net: AUD_BCLK
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 8.0
     y: 20.475
   - reference: J1
@@ -1133,7 +1133,7 @@ cad:
     name: AUD_LRCLK
     net: AUD_LRCLK
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 7.5
     y: 20.475
   - reference: J1
@@ -1149,7 +1149,7 @@ cad:
     name: AUD_IN
     net: AUD_IN
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 7.0
     y: 20.475
   - reference: J1
@@ -1165,7 +1165,7 @@ cad:
     name: AUD_OUT
     net: AUD_OUT
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 6.5
     y: 20.475
   - reference: J1
@@ -1181,7 +1181,7 @@ cad:
     name: —
     net: ''
     description: No named connection in PCB
-    side: front
+    side: back
     x: 6.0
     y: 20.475
   - reference: J1
@@ -1197,7 +1197,7 @@ cad:
     name: —
     net: ''
     description: No named connection in PCB
-    side: front
+    side: back
     x: 5.5
     y: 20.475
   - reference: J1
@@ -1213,7 +1213,7 @@ cad:
     name: —
     net: ''
     description: No named connection in PCB
-    side: front
+    side: back
     x: 5.0
     y: 20.475
   - reference: J1
@@ -1229,7 +1229,7 @@ cad:
     name: —
     net: ''
     description: No named connection in PCB
-    side: front
+    side: back
     x: 4.5
     y: 20.475
   - reference: J1
@@ -1245,7 +1245,7 @@ cad:
     name: —
     net: ''
     description: No named connection in PCB
-    side: front
+    side: back
     x: 4.0
     y: 20.475
   - reference: J1
@@ -1261,7 +1261,7 @@ cad:
     name: —
     net: ''
     description: No named connection in PCB
-    side: front
+    side: back
     x: 3.5
     y: 20.475
   - reference: J1
@@ -1277,7 +1277,7 @@ cad:
     name: —
     net: ''
     description: No named connection in PCB
-    side: front
+    side: back
     x: 3.0
     y: 20.475
   - reference: J1
@@ -1293,7 +1293,7 @@ cad:
     name: —
     net: ''
     description: No named connection in PCB
-    side: front
+    side: back
     x: 2.5
     y: 20.475
   - reference: J1
@@ -1309,7 +1309,7 @@ cad:
     name: 3.3V
     net: 3.3V
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 2.0
     y: 20.475
   - reference: J1

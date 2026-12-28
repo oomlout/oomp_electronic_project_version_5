@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: d85ad73a8d070f97d50c5146dfa40566bb405801d2022a1bb21b2702af4546a3
+  input_sha256: 8077b14fc904348d529cd33b2ff037fbad87d1820957c88643f17215f9121e69
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: ec6831005755d22565c56b192afd09c5ebbdf5b1a0fec9f584990be8f1476e39
   units: mm
@@ -286,84 +286,228 @@ cad:
     drill_y: 3.302
     plating: unplated
   pins:
-  - reference: JP2
-    pin: '1'
-    name: SENS2
-    net: SENS2
+  - reference: U1
+    pin: 3.3V
+    name: '3.3'
+    net: '3.3'
     description: PCB net, function unverified
     side: front
-    x: 50.8
-    y: 38.92
-  - reference: JP2
-    pin: '2'
-    name: GND
-    net: GND
-    description: Ground reference
+    x: 26.67
+    y: 50.8
+  - reference: U1
+    pin: 5V
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
     side: front
-    x: 50.8
-    y: 39.82
-  - reference: JP7
-    pin: '1'
-    name: —
-    net: ''
-    description: No named connection in PCB
+    x: 29.21
+    y: 50.8
+  - reference: U1
+    pin: A0
+    name: A0
+    net: A0
+    description: PCB net, function unverified
     side: front
-    x: 31.75
-    y: 41.91
-  - reference: JP8
-    pin: '1'
-    name: —
-    net: ''
-    description: No named connection in PCB
+    x: 41.91
+    y: 50.8
+  - reference: U1
+    pin: A1
+    name: A1
+    net: A1
+    description: PCB net, function unverified
+    side: front
+    x: 44.45
+    y: 50.8
+  - reference: U1
+    pin: A2
+    name: A2
+    net: A2
+    description: PCB net, function unverified
+    side: front
+    x: 46.99
+    y: 50.8
+  - reference: U1
+    pin: A3
+    name: A3
+    net: A3
+    description: PCB net, function unverified
+    side: front
+    x: 49.53
+    y: 50.8
+  - reference: U1
+    pin: A4
+    name: A4
+    net: A4
+    description: PCB net, function unverified
+    side: front
+    x: 52.07
+    y: 50.8
+  - reference: U1
+    pin: A5
+    name: A5
+    net: A5
+    description: PCB net, function unverified
+    side: front
+    x: 54.61
+    y: 50.8
+  - reference: U1
+    pin: AREF
+    name: AREF
+    net: AREF
+    description: PCB net, function unverified
+    side: front
+    x: 15.24
+    y: 2.54
+  - reference: U1
+    pin: D2
+    name: D2
+    net: D2
+    description: PCB net, function unverified
+    side: front
+    x: 49.53
+    y: 2.54
+  - reference: U1
+    pin: D3
+    name: D3
+    net: D3
+    description: PCB net, function unverified
+    side: front
+    x: 46.99
+    y: 2.54
+  - reference: U1
+    pin: D4
+    name: D4
+    net: D4
+    description: PCB net, function unverified
+    side: front
+    x: 44.45
+    y: 2.54
+  - reference: U1
+    pin: D5
+    name: D5
+    net: D5
+    description: PCB net, function unverified
+    side: front
+    x: 41.91
+    y: 2.54
+  - reference: U1
+    pin: D6
+    name: D6
+    net: D6
+    description: PCB net, function unverified
+    side: front
+    x: 39.37
+    y: 2.54
+  - reference: U1
+    pin: D7
+    name: D7
+    net: D7
+    description: PCB net, function unverified
+    side: front
+    x: 36.83
+    y: 2.54
+  - reference: U1
+    pin: D8
+    name: D8
+    net: D8
+    description: PCB net, function unverified
+    side: front
+    x: 33.02
+    y: 2.54
+  - reference: U1
+    pin: D9
+    name: D9
+    net: D9
+    description: PCB net, function unverified
+    side: front
+    x: 30.48
+    y: 2.54
+  - reference: U1
+    pin: D10
+    name: CS
+    net: CS
+    description: Chip select (inferred)
+    side: front
+    x: 27.94
+    y: 2.54
+  - reference: U1
+    pin: D11
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 25.4
+    y: 2.54
+  - reference: U1
+    pin: D12
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
     side: front
     x: 22.86
-    y: 8.89
-  - reference: JP1
-    pin: '1'
-    name: SENS1
-    net: SENS1
+    y: 2.54
+  - reference: U1
+    pin: D13
+    name: SCLK
+    net: SCLK
     description: PCB net, function unverified
     side: front
-    x: 48.26
-    y: 38.92
-  - reference: JP1
-    pin: '2'
+    x: 20.32
+    y: 2.54
+  - reference: U1
+    pin: GND@0
     name: GND
     net: GND
     description: Ground reference
     side: front
-    x: 48.26
-    y: 39.82
-  - reference: JP3
-    pin: '1'
-    name: SENS3
-    net: SENS3
-    description: PCB net, function unverified
-    side: front
-    x: 53.34
-    y: 38.92
-  - reference: JP3
-    pin: '2'
+    x: 31.75
+    y: 50.8
+  - reference: U1
+    pin: GND@1
     name: GND
     net: GND
     description: Ground reference
     side: front
-    x: 53.34
-    y: 39.82
-  - reference: JP4
-    pin: '1'
-    name: PIO9
-    net: PIO9
+    x: 34.29
+    y: 50.8
+  - reference: U1
+    pin: GND@2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 17.78
+    y: 2.54
+  - reference: U1
+    pin: RES
+    name: RES
+    net: RES
     description: PCB net, function unverified
     side: front
-    x: 45.72
-    y: 38.92
-  - reference: JP4
-    pin: '2'
-    name: N$2
-    net: N$2
-    description: PCB net, function unverified
+    x: 24.13
+    y: 50.8
+  - reference: U1
+    pin: RX
+    name: RX
+    net: RX
+    description: Serial receive (inferred)
     side: front
-    x: 45.72
-    y: 39.82
+    x: 54.61
+    y: 2.54
+  - reference: U1
+    pin: TX
+    name: TX
+    net: TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 52.07
+    y: 2.54
+  - reference: U1
+    pin: VIN
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 36.83
+    y: 50.8
 # END generated CAD

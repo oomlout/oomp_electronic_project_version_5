@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 0cb3fb5cbf9b6189d5df6c1961e25d5f0d454b30b95635526c3697cfbef57f55
+  input_sha256: bfbf12e8fbebfb692d5a452bc1df741b216706dd5a6c4484cb396d3c9b33b4ab
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 5b6d3429c0389c078a8d7c0f94168cdab3ad0ba1e560d7dddb9890c9325f8b23
   units: mm
@@ -370,22 +370,230 @@ cad:
     drill_y: 2.0
     plating: unplated
   pins:
-  - reference: JP5
-    pin: '1'
-    name: —
-    net: ''
-    description: No named connection in PCB
+  - reference: U1
+    pin: 3.3V
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
     side: front
-    x: 6.604
-    y: 55.88
-  - reference: JP4
-    pin: '1'
-    name: —
-    net: ''
-    description: No named connection in PCB
+    x: 50.8
+    y: 33.02
+  - reference: U1
+    pin: 5V
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
     side: front
-    x: 46.482
-    y: 6.604
+    x: 50.8
+    y: 30.48
+  - reference: U1
+    pin: A0
+    name: A0
+    net: A0
+    description: PCB net, function unverified
+    side: front
+    x: 50.8
+    y: 17.78
+  - reference: U1
+    pin: A1
+    name: A1
+    net: A1
+    description: PCB net, function unverified
+    side: front
+    x: 50.8
+    y: 15.24
+  - reference: U1
+    pin: A2
+    name: A2
+    net: A2
+    description: PCB net, function unverified
+    side: front
+    x: 50.8
+    y: 12.7
+  - reference: U1
+    pin: A3
+    name: A3
+    net: A3
+    description: PCB net, function unverified
+    side: front
+    x: 50.8
+    y: 10.16
+  - reference: U1
+    pin: A4
+    name: A4
+    net: A4
+    description: PCB net, function unverified
+    side: front
+    x: 50.8
+    y: 7.62
+  - reference: U1
+    pin: A5
+    name: A5
+    net: A5
+    description: PCB net, function unverified
+    side: front
+    x: 50.8
+    y: 5.08
+  - reference: U1
+    pin: AREF
+    name: AREF
+    net: AREF
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 44.45
+  - reference: U1
+    pin: D2
+    name: D-TX
+    net: D-TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 2.54
+    y: 10.16
+  - reference: U1
+    pin: D3
+    name: RST
+    net: RST
+    description: Reset (inferred)
+    side: front
+    x: 2.54
+    y: 12.7
+  - reference: U1
+    pin: D4
+    name: SPK
+    net: SPK
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 15.24
+  - reference: U1
+    pin: D5
+    name: E0
+    net: E0
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 17.78
+  - reference: U1
+    pin: D6
+    name: E1
+    net: E1
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 20.32
+  - reference: U1
+    pin: D7
+    name: E2
+    net: E2
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 22.86
+  - reference: U1
+    pin: D8
+    name: E3
+    net: E3
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 26.67
+  - reference: U1
+    pin: D9
+    name: E4
+    net: E4
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 29.21
+  - reference: U1
+    pin: D10
+    name: E5
+    net: E5
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 31.75
+  - reference: U1
+    pin: D11
+    name: E6
+    net: E6
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 34.29
+  - reference: U1
+    pin: D12
+    name: E7
+    net: E7
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 36.83
+  - reference: U1
+    pin: D13
+    name: RDY
+    net: RDY
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 39.37
+  - reference: U1
+    pin: GND@0
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 50.8
+    y: 27.94
+  - reference: U1
+    pin: GND@1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 50.8
+    y: 25.4
+  - reference: U1
+    pin: GND@2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.54
+    y: 41.91
+  - reference: U1
+    pin: RES
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: front
+    x: 50.8
+    y: 35.56
+  - reference: U1
+    pin: RX
+    name: RX
+    net: RX
+    description: Serial receive (inferred)
+    side: front
+    x: 2.54
+    y: 5.08
+  - reference: U1
+    pin: TX
+    name: TX
+    net: TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 2.54
+    y: 7.62
+  - reference: U1
+    pin: VIN
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 50.8
+    y: 22.86
   - reference: JP3
     pin: '1'
     name: AUDIO

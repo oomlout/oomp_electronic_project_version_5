@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: b1848c72e8271e66fbb716200d0d71ac85337b05f8a60886d5d85c340e4f43b0
+  input_sha256: e809c3c5a5a9723954e6826114fe8af4d537aa1338fe7e5bff872f7d798fe215
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 83919c9d41167b4137da13154f8a712ad2a8daee3a66a3da8217f3b9afaf87c2
   units: mm
@@ -85,6 +85,13 @@ cad:
     status: unmatched
     oomp_id: null
     candidate: null
+  - reference: RV2
+    value: 10k
+    footprint: working-import-fps:ALPS_POT
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_1_mm_round_plated
+    candidate: null
   - reference: R5
     value: '330'
     footprint: working-import-fps:0603-RES
@@ -105,6 +112,13 @@ cad:
     side: front
     status: matched
     oomp_id: electronic_resistor_0603_220_ohm
+    candidate: null
+  - reference: RV1
+    value: 10k
+    footprint: working-import-fps:ALPS_POT
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_1_mm_round_plated
     candidate: null
   - reference: J2
     value: MIDI OUT
@@ -278,76 +292,6 @@ cad:
     drill_x: 0.85
     drill_y: 0.85
     plating: unplated
-  - reference: RV2
-    role: shield_mount
-    x: 47.61
-    y: 38.14
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: RV2
-    role: shield_mount
-    x: 47.61
-    y: 40.64
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: RV2
-    role: shield_mount
-    x: 47.61
-    y: 43.14
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: RV2
-    role: shield_mount
-    x: 54.61
-    y: 36.24
-    drill_x: 2.0
-    drill_y: 2.0
-    plating: plated
-  - reference: RV2
-    role: shield_mount
-    x: 54.61
-    y: 45.04
-    drill_x: 2.0
-    drill_y: 2.0
-    plating: plated
-  - reference: RV1
-    role: shield_mount
-    x: 47.61
-    y: 19.09
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: RV1
-    role: shield_mount
-    x: 47.61
-    y: 21.59
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: RV1
-    role: shield_mount
-    x: 47.61
-    y: 24.09
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: RV1
-    role: shield_mount
-    x: 54.61
-    y: 17.19
-    drill_x: 2.0
-    drill_y: 2.0
-    plating: plated
-  - reference: RV1
-    role: shield_mount
-    x: 54.61
-    y: 25.99
-    drill_x: 2.0
-    drill_y: 2.0
-    plating: plated
   pins:
   - reference: J1
     pin: '1'

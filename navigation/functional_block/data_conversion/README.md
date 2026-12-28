@@ -7,5 +7,5 @@
 
 ## More specific functions
 
-- [Adc](adc/README.md)
+- [ADC](adc/README.md)
 <!-- block-examples:end -->

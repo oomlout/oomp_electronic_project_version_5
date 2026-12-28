@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: bdf8cfd7d99673c02e367e91fdc13b7303e7aaca84970a417544c7067696ea46
+  input_sha256: f81c2f0091c81380ee95ab8725c96bfa47f703d6603f1e778ecc4664263a80e9
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 7812920877aa19e121d9676785a08945af2d4f092333150d782f2499f68a6aba
   units: mm
@@ -684,14 +684,6 @@ cad:
     drill_y: 2.032
     plating: unplated
   pins:
-  - reference: JP9
-    pin: '1'
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 3.81
-    y: 7.62
   - reference: JP11
     pin: '1'
     name: RXI
@@ -852,22 +844,6 @@ cad:
     side: front
     x: 63.5
     y: 35.33
-  - reference: J4
-    pin: NC1
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 67.175
-    y: 34.03
-  - reference: J4
-    pin: NC2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 67.175
-    y: 39.63
   - reference: J2
     pin: A5
     name: N$17
@@ -969,7 +945,7 @@ cad:
     name: GND
     net: GND
     description: Ground reference
-    side: front
+    side: back
     x: 5.435
     y: 9.65
   - reference: J2
@@ -977,7 +953,7 @@ cad:
     name: GND
     net: GND
     description: Ground reference
-    side: front
+    side: back
     x: 5.435
     y: 18.29
   - reference: J2
@@ -993,7 +969,7 @@ cad:
     name: GND
     net: GND
     description: Ground reference
-    side: front
+    side: back
     x: 1.255
     y: 9.65
   - reference: J2
@@ -1001,7 +977,7 @@ cad:
     name: GND
     net: GND
     description: Ground reference
-    side: front
+    side: back
     x: 1.255
     y: 18.29
   - reference: J2
@@ -1204,14 +1180,6 @@ cad:
     side: front
     x: 49.53
     y: 37.084
-  - reference: JP8
-    pin: '1'
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 66.04
-    y: 41.91
   - reference: JP2
     pin: 1A
     name: SCL
@@ -1532,20 +1500,4 @@ cad:
     side: front
     x: 8.132
     y: 39.004
-  - reference: JP15
-    pin: '1'
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: back
-    x: 3.81
-    y: 7.62
-  - reference: JP16
-    pin: '1'
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: back
-    x: 66.04
-    y: 41.91
 # END generated CAD

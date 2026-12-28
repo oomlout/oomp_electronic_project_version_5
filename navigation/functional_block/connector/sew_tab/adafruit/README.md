@@ -1,7 +1,0 @@
-<!-- block-examples:start -->
-# Connector sew tab
-
-[Parent function](../../../../../parts/functional_block_connector_sew_tab/README.md) · [All examples](../../../../../parts/functional_block_connector_sew_tab/example/README.md)
-
-Former path · `functional_block_connector_sew_tab_adafruit`
-<!-- block-examples:end -->

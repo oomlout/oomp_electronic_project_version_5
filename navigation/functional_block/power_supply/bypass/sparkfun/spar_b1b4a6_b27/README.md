@@ -1,9 +1,0 @@
-<!-- block-examples:start -->
-# Power supply bypass
-
-[Parent function](../../../../../../parts/functional_block_power_supply_bypass/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_bypass/example/README.md)
-
-[example_1268 · ZX Gesture Sensor SMD](../../../../../../parts/functional_block_power_supply_bypass/example/example_1268/README.md)
-
-Former path · `functional_block_power_supply_bypass_sparkfun_spar_b1b4a6_b27`
-<!-- block-examples:end -->

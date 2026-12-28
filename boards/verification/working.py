@@ -48,6 +48,11 @@ def inspect_board(path):
     if digest(checked(normalized,cad["pcb"])) != cad["pcb_sha256"]:
         raise ValueError("PCB changed since extraction")
     package = json.loads((normalized / "generated_reference.json").read_bytes())
+    from boards.presentation.working import fingerprint
+    metadata = board / "working.yaml"
+    words = read(metadata).get("bip_39_3_word_space","") if metadata.is_file() else ""
+    if fingerprint(path, words, media) != package.get("signature"):
+        raise ValueError("Stale board reference. Rerun make.bat all --assets-only")
     files = package["files"]
     required = {"board_reference.pdf", "contact_sheet.pdf", "survey.png", "contact_sheet.png", "bom.csv"}
     expected = 1

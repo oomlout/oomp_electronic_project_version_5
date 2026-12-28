@@ -1,9 +1,0 @@
-<!-- block-examples:start -->
-# Power supply ferrite
-
-[Parent function](../../../../../../parts/functional_block_power_supply_ferrite/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_ferrite/example/README.md)
-
-[example_0057 · Adafruit 5in HDMI Backpack](../../../../../../parts/functional_block_power_supply_ferrite/example/example_0057/README.md)
-
-Former path · `functional_block_power_supply_ferrite_adafruit_adaf_84953d_b61`
-<!-- block-examples:end -->

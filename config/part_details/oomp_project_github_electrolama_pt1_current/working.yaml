@@ -39,7 +39,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 422c201e41cdad156d838ef6305012c631a107ee4d4fb653b5933ab2f53ebd8e
+  input_sha256: 9b399ac553814c46b3372c62ffc79207f05b0a15b8cf5b5ee9467eb70d792052
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 59dbdd662dd48954b2b5de8d978ae53691ec66c14ebd58dc45cc44738de95d5d
   units: mm
@@ -499,20 +499,6 @@ cad:
     drill_x: 0.65
     drill_y: 0.65
     plating: unplated
-  - reference: CON3
-    role: shield_mount
-    x: 2.6
-    y: 1.635
-    drill_x: 0.8
-    drill_y: 0.8
-    plating: plated
-  - reference: CON3
-    role: shield_mount
-    x: 15.4
-    y: 1.635
-    drill_x: 0.8
-    drill_y: 0.8
-    plating: plated
   - reference: UNK_HOLE_1
     role: mounting
     x: 15.75
@@ -650,7 +636,7 @@ cad:
     name: GND
     net: GND
     description: Ground reference
-    side: front
+    side: back
     x: 4.68
     y: 40.66
   - reference: CON1
@@ -658,7 +644,7 @@ cad:
     name: GND
     net: GND
     description: Ground reference
-    side: front
+    side: back
     x: 4.68
     y: 44.84
   - reference: CON1
@@ -666,7 +652,7 @@ cad:
     name: GND
     net: GND
     description: Ground reference
-    side: front
+    side: back
     x: 13.32
     y: 44.84
   - reference: CON1
@@ -674,7 +660,7 @@ cad:
     name: GND
     net: GND
     description: Ground reference
-    side: front
+    side: back
     x: 13.32
     y: 40.66
   - reference: CON1
@@ -733,6 +719,22 @@ cad:
     side: front
     x: 5.5
     y: 9.175
+  - reference: CON3
+    pin: P$5
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.6
+    y: 1.635
+  - reference: CON3
+    pin: P$6
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.4
+    y: 1.635
   - reference: CON3
     pin: VBUS
     name: VUSB_SW_OUT
@@ -890,7 +892,7 @@ cad:
     name: GND
     net: GND
     description: Ground reference
-    side: front
+    side: back
     x: 5.34
     y: 13.68
   - reference: CON2
@@ -898,7 +900,7 @@ cad:
     name: GND
     net: GND
     description: Ground reference
-    side: front
+    side: back
     x: 1.16
     y: 13.68
   - reference: CON2
@@ -906,7 +908,7 @@ cad:
     name: GND
     net: GND
     description: Ground reference
-    side: front
+    side: back
     x: 1.16
     y: 22.32
   - reference: CON2
@@ -914,7 +916,7 @@ cad:
     name: GND
     net: GND
     description: Ground reference
-    side: front
+    side: back
     x: 5.34
     y: 22.32
   - reference: CON2

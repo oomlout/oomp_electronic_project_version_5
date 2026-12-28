@@ -13,5 +13,5 @@
 
 - [Buffered rx](buffered_rx/README.md)
 - [Direct](direct/README.md)
-- [Gpio](gpio/README.md)
+- [GPIO](gpio/README.md)
 <!-- block-examples:end -->

@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Uart
+# UART
 
 [functional_block](../../../README.md) / [level_translation](../../README.md) / [mosfet](../README.md) / [uart](README.md)
 

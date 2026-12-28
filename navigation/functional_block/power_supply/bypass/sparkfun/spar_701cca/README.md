@@ -1,9 +1,0 @@
-<!-- block-examples:start -->
-# Power supply bypass
-
-[Parent function](../../../../../../parts/functional_block_power_supply_bypass/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_bypass/example/README.md)
-
-[example_1144 · FTDI Basic 3.3 V](../../../../../../parts/functional_block_power_supply_bypass/example/example_1144/README.md)
-
-Former path · `functional_block_power_supply_bypass_sparkfun_spar_701cca`
-<!-- block-examples:end -->

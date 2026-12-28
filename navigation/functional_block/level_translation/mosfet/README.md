@@ -21,5 +21,5 @@
 - [Dual i2c](dual_i2c/README.md)
 - [Gnss](gnss/README.md)
 - [Reset](reset/README.md)
-- [Uart](uart/README.md)
+- [UART](uart/README.md)
 <!-- block-examples:end -->

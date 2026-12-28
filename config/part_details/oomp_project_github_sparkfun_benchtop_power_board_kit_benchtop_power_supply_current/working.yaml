@@ -43,13 +43,20 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: ce8cd6f3556ac11ab130b6580fc3a79a0cfd90f23718c0bac97fdb4c18a78939
+  input_sha256: 479ac7fc11ee3a3ad3ad7d43c622683a3008f03c76e1b41412a8079c13e2a0a8
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: e8c42d964dfd3a8aa191d8af1e1d6a5ea8023842082cf61c57d9a8a990f1bdd9
   units: mm
   coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
   match_source: current
   components:
+  - reference: S8
+    value: BINDING_POST
+    footprint: working-import-fps:BINDING_POST
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_1_5_mm_round_plated
+    candidate: null
   - reference: F2
     value: FUSEX20MM
     footprint: working-import-fps:FUSE_5MM
@@ -63,6 +70,13 @@ cad:
     side: front
     status: unmatched
     oomp_id: null
+    candidate: null
+  - reference: S4
+    value: BINDING_POST
+    footprint: working-import-fps:BINDING_POST
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_1_5_mm_round_plated
     candidate: null
   - reference: F3
     value: FUSEX20MM
@@ -78,6 +92,13 @@ cad:
     status: unmatched
     oomp_id: null
     candidate: null
+  - reference: S5
+    value: BINDING_POST
+    footprint: working-import-fps:BINDING_POST
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_1_5_mm_round_plated
+    candidate: null
   - reference: F1
     value: FUSEX20MM
     footprint: working-import-fps:FUSE_5MM
@@ -92,12 +113,54 @@ cad:
     status: unmatched
     oomp_id: null
     candidate: null
+  - reference: S2
+    value: BINDING_POST
+    footprint: working-import-fps:BINDING_POST
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_1_5_mm_round_plated
+    candidate: null
+  - reference: S3
+    value: BINDING_POST
+    footprint: working-import-fps:BINDING_POST
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_1_5_mm_round_plated
+    candidate: null
+  - reference: S1
+    value: BINDING_POST
+    footprint: working-import-fps:BINDING_POST
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_1_5_mm_round_plated
+    candidate: null
+  - reference: R1
+    value: 1K
+    footprint: working-import-fps:AXIAL-0.3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: mechanical_mounting_hole_0_9_mm_round_plated
   - reference: S9
     value: ''
     footprint: working-import-fps:SWITCH-SPDT_KIT
     side: front
     status: unmatched
     oomp_id: null
+    candidate: null
+  - reference: S6
+    value: BINDING_POST
+    footprint: working-import-fps:BINDING_POST
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_1_5_mm_round_plated
+    candidate: null
+  - reference: S7
+    value: BINDING_POST
+    footprint: working-import-fps:BINDING_POST
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_1_5_mm_round_plated
     candidate: null
   status: ready
   width: 132.08
@@ -1709,13 +1772,6 @@ cad:
     drill_x: 3.302
     drill_y: 3.302
     plating: unplated
-  - reference: S8
-    role: shield_mount
-    x: 117.8018
-    y: 15.5482
-    drill_x: 1.5
-    drill_y: 1.5
-    plating: plated
   - reference: JP3
     role: locating
     x: 129.54
@@ -1723,13 +1779,6 @@ cad:
     drill_x: 3.302
     drill_y: 3.302
     plating: unplated
-  - reference: S4
-    role: shield_mount
-    x: 54.3018
-    y: 15.5482
-    drill_x: 1.5
-    drill_y: 1.5
-    plating: plated
   - reference: JP5
     role: locating
     x: 2.54
@@ -1737,13 +1786,6 @@ cad:
     drill_x: 3.302
     drill_y: 3.302
     plating: unplated
-  - reference: S5
-    role: shield_mount
-    x: 77.7782
-    y: 15.5482
-    drill_x: 1.5
-    drill_y: 1.5
-    plating: plated
   - reference: JP4
     role: locating
     x: 2.54
@@ -1765,55 +1807,6 @@ cad:
     drill_x: 3.0
     drill_y: 3.0
     plating: unplated
-  - reference: S2
-    role: shield_mount
-    x: 22.5518
-    y: 15.5482
-    drill_x: 1.5
-    drill_y: 1.5
-    plating: plated
-  - reference: S3
-    role: shield_mount
-    x: 46.0282
-    y: 15.5482
-    drill_x: 1.5
-    drill_y: 1.5
-    plating: plated
-  - reference: S1
-    role: shield_mount
-    x: 14.2782
-    y: 15.5482
-    drill_x: 1.5
-    drill_y: 1.5
-    plating: plated
-  - reference: R1
-    role: shield_mount
-    x: 24.13
-    y: 36.83
-    drill_x: 0.9
-    drill_y: 0.9
-    plating: plated
-  - reference: R1
-    role: shield_mount
-    x: 31.75
-    y: 36.83
-    drill_x: 0.9
-    drill_y: 0.9
-    plating: plated
-  - reference: S6
-    role: shield_mount
-    x: 86.0518
-    y: 15.5482
-    drill_x: 1.5
-    drill_y: 1.5
-    plating: plated
-  - reference: S7
-    role: shield_mount
-    x: 109.5282
-    y: 15.5482
-    drill_x: 1.5
-    drill_y: 1.5
-    plating: plated
   pins:
   - reference: J1
     pin: '1'

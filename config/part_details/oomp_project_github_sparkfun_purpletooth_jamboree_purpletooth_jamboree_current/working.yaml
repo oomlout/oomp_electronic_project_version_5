@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: c4dcd17bfaa5951f19462ecdb5f52ba476d30b22c27fead8eb0f40fedc2f4de2
+  input_sha256: 978b45507b21579da64793c7f19f8643f1c82603958c42954e7b92ba27593605
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 02cf9dd7773ffd24c46ac5d37f8280c4fba0abc6714088c9a3b5e9c5546a5ee0
   units: mm
@@ -427,6 +427,13 @@ cad:
     side: front
     status: matched
     oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: JP19
+    value: FTDI_DEVICE
+    footprint: working-import-fps:FTDI_DEVICE_SIDE
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_1_mm_round_plated
     candidate: null
   - reference: JP15
     value: ''
@@ -946,48 +953,6 @@ cad:
     drill_x: 3.302
     drill_y: 3.302
     plating: unplated
-  - reference: JP19
-    role: shield_mount
-    x: 92.7729
-    y: 2.54
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: JP19
-    role: shield_mount
-    x: 90.2329
-    y: 2.54
-    drill_x: 1.016
-    drill_y: 1.016
-    plating: plated
-  - reference: JP19
-    role: shield_mount
-    x: 87.6929
-    y: 2.54
-    drill_x: 1.016
-    drill_y: 1.016
-    plating: plated
-  - reference: JP19
-    role: shield_mount
-    x: 85.1529
-    y: 2.54
-    drill_x: 1.016
-    drill_y: 1.016
-    plating: plated
-  - reference: JP19
-    role: shield_mount
-    x: 82.6129
-    y: 2.54
-    drill_x: 1.016
-    drill_y: 1.016
-    plating: plated
-  - reference: JP19
-    role: shield_mount
-    x: 80.0729
-    y: 2.54
-    drill_x: 1.016
-    drill_y: 1.016
-    plating: plated
   - reference: STANDOFF2
     role: locating
     x: 99.1229
@@ -1231,22 +1196,6 @@ cad:
     side: front
     x: 94.1529
     y: 28.94
-  - reference: JP6
-    pin: NC1
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 99.3529
-    y: 24.54
-  - reference: JP6
-    pin: NC2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 99.3529
-    y: 31.34
   - reference: JP4
     pin: '1'
     name: 3.3V

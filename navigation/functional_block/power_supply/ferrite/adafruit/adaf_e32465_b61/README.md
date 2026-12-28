@@ -1,9 +1,0 @@
-<!-- block-examples:start -->
-# Power supply ferrite
-
-[Parent function](../../../../../../parts/functional_block_power_supply_ferrite/README.md) · [All examples](../../../../../../parts/functional_block_power_supply_ferrite/example/README.md)
-
-[example_0106 · Adafruit Voice Bonnet](../../../../../../parts/functional_block_power_supply_ferrite/example/example_0106/README.md)
-
-Former path · `functional_block_power_supply_ferrite_adafruit_adaf_e32465_b61`
-<!-- block-examples:end -->

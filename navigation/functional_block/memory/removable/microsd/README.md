@@ -7,5 +7,5 @@
 
 ## More specific functions
 
-- [Spi](spi/README.md)
+- [SPI](spi/README.md)
 <!-- block-examples:end -->

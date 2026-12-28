@@ -57,7 +57,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: d5a0057aa0a850defb68023aed682148a6cb5b0688d1a8fa71f52f18645d4317
+  input_sha256: 6b6c5437e8b050d1cdee78d45438f78f891460cbbd66a478ebd02b1a2bf8dab7
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: eb4f0f9f971cdd8833a545fad3e94a2d13926404a70e362fb0a8f27f4291829b
   units: mm
@@ -413,6 +413,262 @@ cad:
     drill_y: 0.65
     plating: unplated
   pins:
+  - reference: B1
+    pin: 3.3V
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 26.67
+  - reference: B1
+    pin: 5V
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 2.54
+    y: 29.21
+  - reference: B1
+    pin: A0
+    name: unconnected-(B1-PadA0)
+    net: unconnected-(B1-PadA0)
+    description: No named connection in PCB
+    side: front
+    x: 2.54
+    y: 41.91
+  - reference: B1
+    pin: A1
+    name: unconnected-(B1-PadA1)
+    net: unconnected-(B1-PadA1)
+    description: No named connection in PCB
+    side: front
+    x: 2.54
+    y: 44.45
+  - reference: B1
+    pin: A2
+    name: unconnected-(B1-PadA2)
+    net: unconnected-(B1-PadA2)
+    description: No named connection in PCB
+    side: front
+    x: 2.54
+    y: 46.99
+  - reference: B1
+    pin: A3
+    name: unconnected-(B1-PadA3)
+    net: unconnected-(B1-PadA3)
+    description: No named connection in PCB
+    side: front
+    x: 2.54
+    y: 49.53
+  - reference: B1
+    pin: A4/SDA
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 50.8
+    y: 12.7
+  - reference: B1
+    pin: A4/SDA
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 2.54
+    y: 52.07
+  - reference: B1
+    pin: A5/SCL
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 50.8
+    y: 10.16
+  - reference: B1
+    pin: A5/SCL
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 2.54
+    y: 54.61
+  - reference: B1
+    pin: AREF
+    name: unconnected-(B1-PadAREF)
+    net: unconnected-(B1-PadAREF)
+    description: No named connection in PCB
+    side: front
+    x: 50.8
+    y: 15.24
+  - reference: B1
+    pin: D0/TXO
+    name: unconnected-(B1-PadD0{slash}TXO)
+    net: unconnected-(B1-PadD0{slash}TXO)
+    description: No named connection in PCB
+    side: front
+    x: 50.8
+    y: 54.61
+  - reference: B1
+    pin: D1/RXI
+    name: unconnected-(B1-PadD1{slash}RXI)
+    net: unconnected-(B1-PadD1{slash}RXI)
+    description: No named connection in PCB
+    side: front
+    x: 50.8
+    y: 52.07
+  - reference: B1
+    pin: D2
+    name: unconnected-(B1-PadD2)
+    net: unconnected-(B1-PadD2)
+    description: No named connection in PCB
+    side: front
+    x: 50.8
+    y: 49.53
+  - reference: B1
+    pin: D3
+    name: unconnected-(B1-*D3-PadD3)
+    net: unconnected-(B1-*D3-PadD3)
+    description: No named connection in PCB
+    side: front
+    x: 50.8
+    y: 46.99
+  - reference: B1
+    pin: D4
+    name: Net-(JP4-A)
+    net: Net-(JP4-A)
+    description: PCB net, function unverified
+    side: front
+    x: 50.8
+    y: 44.45
+  - reference: B1
+    pin: D5
+    name: Net-(B1-*D5)
+    net: Net-(B1-*D5)
+    description: PCB net, function unverified
+    side: front
+    x: 50.8
+    y: 41.91
+  - reference: B1
+    pin: D6
+    name: unconnected-(B1-*D6-PadD6)
+    net: unconnected-(B1-*D6-PadD6)
+    description: No named connection in PCB
+    side: front
+    x: 50.8
+    y: 39.37
+  - reference: B1
+    pin: D7
+    name: unconnected-(B1-PadD7)
+    net: unconnected-(B1-PadD7)
+    description: No named connection in PCB
+    side: front
+    x: 50.8
+    y: 36.83
+  - reference: B1
+    pin: D8
+    name: Net-(JP5-A)
+    net: Net-(JP5-A)
+    description: PCB net, function unverified
+    side: front
+    x: 50.8
+    y: 33.02
+  - reference: B1
+    pin: D9
+    name: Net-(B1-*D9)
+    net: Net-(B1-*D9)
+    description: PCB net, function unverified
+    side: front
+    x: 50.8
+    y: 30.48
+  - reference: B1
+    pin: D10
+    name: unconnected-(B1-*D10-PadD10)
+    net: unconnected-(B1-*D10-PadD10)
+    description: No named connection in PCB
+    side: front
+    x: 50.8
+    y: 27.94
+  - reference: B1
+    pin: D11
+    name: unconnected-(B1-*D11{slash}PICO-PadD11)
+    net: unconnected-(B1-*D11{slash}PICO-PadD11)
+    description: No named connection in PCB
+    side: front
+    x: 50.8
+    y: 25.4
+  - reference: B1
+    pin: D12
+    name: unconnected-(B1-D12{slash}POCI-PadD12)
+    net: unconnected-(B1-D12{slash}POCI-PadD12)
+    description: No named connection in PCB
+    side: front
+    x: 50.8
+    y: 22.86
+  - reference: B1
+    pin: D13
+    name: unconnected-(B1-D13{slash}SCK-PadD13)
+    net: unconnected-(B1-D13{slash}SCK-PadD13)
+    description: Serial clock (inferred)
+    side: front
+    x: 50.8
+    y: 20.32
+  - reference: B1
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 50.8
+    y: 17.78
+  - reference: B1
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.54
+    y: 34.29
+  - reference: B1
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.54
+    y: 31.75
+  - reference: B1
+    pin: IOREF
+    name: unconnected-(B1-PadIOREF)
+    net: unconnected-(B1-PadIOREF)
+    description: No named connection in PCB
+    side: front
+    x: 2.54
+    y: 21.59
+  - reference: B1
+    pin: NC
+    name: unconnected-(B1-PadNC)
+    net: unconnected-(B1-PadNC)
+    description: No named connection in PCB
+    side: front
+    x: 2.54
+    y: 19.05
+  - reference: B1
+    pin: VIN
+    name: unconnected-(B1-PadVIN)
+    net: unconnected-(B1-PadVIN)
+    description: No named connection in PCB
+    side: front
+    x: 2.54
+    y: 36.83
+  - reference: B1
+    pin: ~{RESET}
+    name: Net-(B1-Pad~{RESET})
+    net: Net-(B1-Pad~{RESET})
+    description: Reset (inferred)
+    side: front
+    x: 2.54
+    y: 24.13
   - reference: J1
     pin: R1
     name: Net-(J2-Pin_3)

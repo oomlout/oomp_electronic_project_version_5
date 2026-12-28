@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: ba4b8ade5547e6958a6061a8fda20e28413d848034c16be5488828cafb5d9dfa
+  input_sha256: 8d63af80552e8b5c5214633e8bd906a9c76b88bb0aa3b5c71f3c91b02b60d807
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 2f8735c0dfd2e29296273befdfc752d84806ae48e351a06b5613c632a86e311d
   units: mm
@@ -57,6 +57,13 @@ cad:
     status: matched
     oomp_id: electronic_capacitor_0402_12_pico_farad
     candidate: null
+  - reference: J7
+    value: ''
+    footprint: working-import-fps:1X01_SMALL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: mechanical_mounting_hole_0_508_mm_round_plated
   - reference: U1
     value: IDT_5P49V60_CLOCK_GENERATOR
     footprint: working-import-fps:VFQFPN-24
@@ -92,6 +99,13 @@ cad:
     status: matched
     oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
     candidate: null
+  - reference: J8
+    value: ''
+    footprint: working-import-fps:1X01_SMALL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: mechanical_mounting_hole_0_508_mm_round_plated
   - reference: Y1
     value: 16MHz
     footprint: working-import-fps:CRYSTAL-SMD-2X2.5MM
@@ -257,13 +271,6 @@ cad:
     drill_x: 3.048
     drill_y: 3.048
     plating: unplated
-  - reference: J7
-    role: shield_mount
-    x: 20.32
-    y: 5.08
-    drill_x: 0.508
-    drill_y: 0.508
-    plating: plated
   - reference: H2
     role: locating
     x: 3.81
@@ -271,14 +278,15 @@ cad:
     drill_x: 3.048
     drill_y: 3.048
     plating: unplated
-  - reference: J8
-    role: shield_mount
-    x: 20.32
-    y: 7.62
-    drill_x: 0.508
-    drill_y: 0.508
-    plating: plated
   pins:
+  - reference: J7
+    pin: P$1
+    name: CLKINB
+    net: CLKINB
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 5.08
   - reference: J3
     pin: '1'
     name: OUT4
@@ -447,6 +455,14 @@ cad:
     side: front
     x: 17.78
     y: 1.27
+  - reference: J8
+    pin: P$1
+    name: CLKIN
+    net: CLKIN
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 7.62
   - reference: J1
     pin: '1'
     name: GND
@@ -479,22 +495,6 @@ cad:
     side: back
     x: 5.08
     y: 11.2
-  - reference: J1
-    pin: NC1
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: back
-    x: 1.405
-    y: 9.9
-  - reference: J1
-    pin: NC2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: back
-    x: 1.405
-    y: 15.5
   - reference: J2
     pin: '1'
     name: GND
@@ -527,20 +527,4 @@ cad:
     side: back
     x: 22.86
     y: 14.2
-  - reference: J2
-    pin: NC1
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: back
-    x: 26.535
-    y: 15.5
-  - reference: J2
-    pin: NC2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: back
-    x: 26.535
-    y: 9.9
 # END generated CAD

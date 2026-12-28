@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 2a53ad62f06ed7b41e52e8fc915b0e744f1e6a1be1358e329c20d60e55310e64
+  input_sha256: 39385809f7831238728531521c0f962f3866431941f37f19947b119a62cb8b7d
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: fb475fa94101f87e4e17165d1679a4d94d2cb810984f775d431da0eee020e834
   units: mm
@@ -134,6 +134,13 @@ cad:
     status: unmatched
     oomp_id: null
     candidate: null
+  - reference: TP1
+    value: SEWTAPPCB_ALLIGATOR
+    footprint: working-import-fps:PCB_ALLI
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+    candidate: null
   - reference: LED3
     value: WS2812B_4020
     footprint: working-import-fps:WS2812B_4020
@@ -197,6 +204,13 @@ cad:
     status: unmatched
     oomp_id: null
     candidate: null
+  - reference: TP4
+    value: SEWTAPPCB_ALLIGATOR
+    footprint: working-import-fps:PCB_ALLI
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+    candidate: null
   - reference: LED7
     value: WS2812B_4020
     footprint: working-import-fps:WS2812B_4020
@@ -217,6 +231,13 @@ cad:
     side: front
     status: unmatched
     oomp_id: null
+    candidate: null
+  - reference: TP3
+    value: SEWTAPPCB_ALLIGATOR
+    footprint: working-import-fps:PCB_ALLI
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
     candidate: null
   - reference: PWR0
     value: green
@@ -252,6 +273,13 @@ cad:
     side: front
     status: unmatched
     oomp_id: null
+    candidate: null
+  - reference: TP2
+    value: SEWTAPPCB_ALLIGATOR
+    footprint: working-import-fps:PCB_ALLI
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
     candidate: null
   - reference: IC2
     value: MIC_PDM
@@ -538,13 +566,6 @@ cad:
     drill_x: 3.048
     drill_y: 3.048
     plating: unplated
-  - reference: TP1
-    role: shield_mount
-    x: 4.9679
-    y: 31.6457
-    drill_x: 3.2
-    drill_y: 3.2
-    plating: plated
   - reference: X6
     role: locating
     x: 45.4088
@@ -559,13 +580,6 @@ cad:
     drill_x: 0.65
     drill_y: 0.65
     plating: unplated
-  - reference: TP4
-    role: shield_mount
-    x: 11.8405
-    y: 23.9164
-    drill_x: 3.2
-    drill_y: 3.2
-    plating: plated
   - reference: U$33
     role: mounting
     x: 32.258
@@ -587,20 +601,6 @@ cad:
     drill_x: 1.0
     drill_y: 1.0
     plating: unplated
-  - reference: TP3
-    role: shield_mount
-    x: 20.4669
-    y: 15.7872
-    drill_x: 3.2
-    drill_y: 3.2
-    plating: plated
-  - reference: TP2
-    role: shield_mount
-    x: 29.262
-    y: 9.0441
-    drill_x: 3.2
-    drill_y: 3.2
-    plating: plated
   - reference: U2
     role: locating
     x: 29.1465
@@ -609,6 +609,14 @@ cad:
     drill_y: 2.4
     plating: unplated
   pins:
+  - reference: TP1
+    pin: P$1
+    name: CT4
+    net: CT4
+    description: PCB net, function unverified
+    side: front
+    x: 4.9679
+    y: 31.6457
   - reference: CONN1
     pin: '1'
     name: GND
@@ -641,22 +649,6 @@ cad:
     side: front
     x: 34.3034
     y: 14.3739
-  - reference: CONN1
-    pin: MT1
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 40.0151
-    y: 15.4111
-  - reference: CONN1
-    pin: MT2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 36.6061
-    y: 10.9684
   - reference: X6
     pin: A1B12
     name: GND
@@ -785,4 +777,28 @@ cad:
     side: front
     x: 44.2878
     y: 22.0889
+  - reference: TP4
+    pin: P$1
+    name: CT3
+    net: CT3
+    description: PCB net, function unverified
+    side: front
+    x: 11.8405
+    y: 23.9164
+  - reference: TP3
+    pin: P$1
+    name: CT2
+    net: CT2
+    description: PCB net, function unverified
+    side: front
+    x: 20.4669
+    y: 15.7872
+  - reference: TP2
+    pin: P$1
+    name: CT1
+    net: CT1
+    description: PCB net, function unverified
+    side: front
+    x: 29.262
+    y: 9.0441
 # END generated CAD

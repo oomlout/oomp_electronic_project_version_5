@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 4950ec744962cfc4c50b6c40c2bd4afd3d903cb97266e543c50b272483cbb831
+  input_sha256: b1a8699d2e8a5a91f92399b421a71de7634b7b9b346d2b4090ab111fedad4bfe
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 8d97265ed2059eb7acd59c8fe3c42e6bbb074e6136537d1f1475331582c1de50
   units: mm
@@ -134,6 +134,13 @@ cad:
     status: unmatched
     oomp_id: null
     candidate: null
+  - reference: R8
+    value: ' '
+    footprint: working-import-fps:AXIAL-0.3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: mechanical_mounting_hole_0_9_mm_round_plated
   - reference: R3
     value: 93.1k
     footprint: working-import-fps:0603
@@ -194,20 +201,6 @@ cad:
     drill_x: 3.048
     drill_y: 3.048
     plating: unplated
-  - reference: R8
-    role: shield_mount
-    x: 14.478
-    y: 14.224
-    drill_x: 0.9
-    drill_y: 0.9
-    plating: plated
-  - reference: R8
-    role: shield_mount
-    x: 14.478
-    y: 6.604
-    drill_x: 0.9
-    drill_y: 0.9
-    plating: plated
   pins:
   - reference: J2
     pin: '1'
@@ -273,20 +266,4 @@ cad:
     side: front
     x: 17.89
     y: 10.906
-  - reference: J1
-    pin: NC1
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 23.09
-    y: 6.506
-  - reference: J1
-    pin: NC2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 23.09
-    y: 13.306
 # END generated CAD

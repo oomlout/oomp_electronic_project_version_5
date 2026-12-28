@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 91a528771bc28e7bfcc41ce82959d15e351c4272a654e6a612275132fc3a7896
+  input_sha256: c02be9b60dd8f503c4930982f409632b9bdd362e6029bf7ed9a28ab2db722540
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 21bfc30ebae11d56598c25ef31c0ce8e8115caa187b8abb596a4b321b6f654d2
   units: mm
@@ -112,6 +112,13 @@ cad:
     side: front
     status: matched
     oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: SP1
+    value: SPEAKER/PS12
+    footprint: working-import-fps:PS12
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_1_mm_round_plated
     candidate: null
   - reference: R5
     value: 10K
@@ -383,22 +390,8 @@ cad:
     drill_x: 1.5
     drill_y: 1.5
     plating: unplated
-  - reference: SP1
-    role: shield_mount
-    x: 64.389
-    y: 22.9
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: SP1
-    role: shield_mount
-    x: 64.389
-    y: 27.9
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
   - reference: TP1
-    role: shield_mount
+    role: mounting
     x: 9.144
     y: 65.659
     drill_x: 4.25
@@ -426,7 +419,7 @@ cad:
     drill_y: 2.0
     plating: unplated
   - reference: TP4
-    role: shield_mount
+    role: mounting
     x: 84.074
     y: 65.532
     drill_x: 4.25
@@ -440,7 +433,7 @@ cad:
     drill_y: 3.0
     plating: plated
   - reference: TP2
-    role: shield_mount
+    role: mounting
     x: 9.144
     y: 34.544
     drill_x: 4.25
@@ -468,7 +461,7 @@ cad:
     drill_y: 3.0
     plating: plated
   - reference: TP3
-    role: shield_mount
+    role: mounting
     x: 84.074
     y: 34.544
     drill_x: 4.25
@@ -1035,22 +1028,6 @@ cad:
     side: front
     x: 93.242
     y: 5.181
-  - reference: CONN1
-    pin: MT1
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 97.542
-    y: 1.281
-  - reference: CONN1
-    pin: MT2
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 91.942
-    y: 1.281
   - reference: JP8
     pin: '1'
     name: SDA

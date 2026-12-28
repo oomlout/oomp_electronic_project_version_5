@@ -1,9 +1,17 @@
 <!-- block-examples:start -->
-# Uart
+# UART
 
 [functional_block](../../README.md) / [connector](../README.md) / [uart](README.md)
 
 [Part record](../../../../parts/functional_block_connector_uart/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
+
+## Connector groups
+
+259 connector references on 216 boards. [Classification guide](../../../../boards/functional_blocks/connectors/README.md)
+
+| Group | Boards | Connectors |
+|---|---:|---:|
+| [Header](header/README.md) | 216 | 259 |
 
 ## [Examples · 42](../../../../parts/functional_block_connector_uart/example/README.md)
 

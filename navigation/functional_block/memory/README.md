@@ -15,7 +15,7 @@
 - [Ram](ram/README.md)
 - [Removable](removable/README.md)
 - [Serial eeprom](serial_eeprom/README.md)
-- [Spi](spi/README.md)
+- [SPI](spi/README.md)
 - [Spi flash](spi_flash/README.md)
 - [Sram](sram/README.md)
 <!-- block-examples:end -->

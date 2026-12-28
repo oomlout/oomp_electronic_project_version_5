@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: bb6730537e697da35f68c3e1ed352815dde273de09cf9b6e998d942493fa5ae5
+  input_sha256: 3e40d4976d94a4e98717e9dd4af3b0b042c53220c0385f4b2fa80ad9c53f78f5
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: eda3fab70baf8f3d847baedc79d8a0dbb6317d70e0906d1e166b2c33bae74503
   units: mm
@@ -141,6 +141,13 @@ cad:
     status: unmatched
     oomp_id: null
     candidate: null
+  - reference: RB0
+    value: B
+    footprint: working-import-fps:AXIAL-0.4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: mechanical_mounting_hole_0_9_mm_round_plated
   - reference: J7
     value: ''
     footprint: working-import-fps:JST-2-SMD
@@ -407,6 +414,13 @@ cad:
     status: matched
     oomp_id: electronic_capacitor_0402_100_nano_farad
     candidate: null
+  - reference: RA0
+    value: A
+    footprint: working-import-fps:AXIAL-0.4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: mechanical_mounting_hole_0_9_mm_round_plated
   - reference: U19
     value: Z0103MN
     footprint: working-import-fps:SOT223
@@ -733,20 +747,6 @@ cad:
     drill_x: 0.85
     drill_y: 0.85
     plating: unplated
-  - reference: RB0
-    role: shield_mount
-    x: 15.875
-    y: 19.05
-    drill_x: 0.9
-    drill_y: 0.9
-    plating: plated
-  - reference: RB0
-    role: shield_mount
-    x: 15.875
-    y: 29.21
-    drill_x: 0.9
-    drill_y: 0.9
-    plating: plated
   - reference: U$6
     role: locating
     x: 2.54
@@ -761,20 +761,6 @@ cad:
     drill_x: 3.302
     drill_y: 3.302
     plating: unplated
-  - reference: RA0
-    role: shield_mount
-    x: 18.415
-    y: 29.21
-    drill_x: 0.9
-    drill_y: 0.9
-    plating: plated
-  - reference: RA0
-    role: shield_mount
-    x: 18.415
-    y: 19.05
-    drill_x: 0.9
-    drill_y: 0.9
-    plating: plated
   - reference: U$7
     role: locating
     x: 2.54
@@ -886,22 +872,6 @@ cad:
     side: front
     x: 49.64
     y: 28.94
-  - reference: J9
-    pin: NC1
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 54.84
-    y: 24.54
-  - reference: J9
-    pin: NC2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 54.84
-    y: 31.34
   - reference: J3
     pin: '1'
     name: HVGND
@@ -918,22 +888,6 @@ cad:
     side: front
     x: 7.51
     y: 9.16
-  - reference: J3
-    pin: NC1
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 2.31
-    y: 13.56
-  - reference: J3
-    pin: NC2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 2.31
-    y: 6.76
   - reference: J7
     pin: '1'
     name: HVGND
@@ -950,22 +904,6 @@ cad:
     side: front
     x: 49.64
     y: 46.72
-  - reference: J7
-    pin: NC1
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 54.84
-    y: 42.32
-  - reference: J7
-    pin: NC2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 54.84
-    y: 49.12
   - reference: JP9
     pin: '1'
     name: HVGND
@@ -1046,22 +984,6 @@ cad:
     side: front
     x: 49.64
     y: 64.5
-  - reference: J5
-    pin: NC1
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 54.84
-    y: 60.1
-  - reference: J5
-    pin: NC2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 54.84
-    y: 66.9
   - reference: JP15
     pin: '1'
     name: HVGND
@@ -1222,22 +1144,6 @@ cad:
     side: front
     x: 7.51
     y: 26.94
-  - reference: J1
-    pin: NC1
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 2.31
-    y: 31.34
-  - reference: J1
-    pin: NC2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 2.31
-    y: 24.54
   - reference: J10
     pin: '1'
     name: HVGND
@@ -1254,22 +1160,6 @@ cad:
     side: front
     x: 49.64
     y: 20.05
-  - reference: J10
-    pin: NC1
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 54.84
-    y: 15.65
-  - reference: J10
-    pin: NC2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 54.84
-    y: 22.45
   - reference: JP7
     pin: '1'
     name: HV
@@ -1302,22 +1192,6 @@ cad:
     side: front
     x: 49.64
     y: 37.83
-  - reference: J8
-    pin: NC1
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 54.84
-    y: 33.43
-  - reference: J8
-    pin: NC2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 54.84
-    y: 40.23
   - reference: J11
     pin: '1'
     name: HVGND
@@ -1334,22 +1208,6 @@ cad:
     side: front
     x: 49.64
     y: 11.16
-  - reference: J11
-    pin: NC1
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 54.84
-    y: 6.76
-  - reference: J11
-    pin: NC2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 54.84
-    y: 13.56
   - reference: J6
     pin: '1'
     name: HVGND
@@ -1366,22 +1224,6 @@ cad:
     side: front
     x: 49.64
     y: 55.61
-  - reference: J6
-    pin: NC1
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 54.84
-    y: 51.21
-  - reference: J6
-    pin: NC2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 54.84
-    y: 58.01
   - reference: JP4
     pin: '1'
     name: GND
@@ -1462,22 +1304,6 @@ cad:
     side: front
     x: 7.51
     y: 18.05
-  - reference: J2
-    pin: NC1
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 2.31
-    y: 22.45
-  - reference: J2
-    pin: NC2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 2.31
-    y: 15.65
   - reference: JP10
     pin: '1'
     name: HVGND
@@ -1686,20 +1512,4 @@ cad:
     side: front
     x: 49.64
     y: 73.39
-  - reference: J4
-    pin: NC1
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 54.84
-    y: 68.99
-  - reference: J4
-    pin: NC2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 54.84
-    y: 75.79
 # END generated CAD

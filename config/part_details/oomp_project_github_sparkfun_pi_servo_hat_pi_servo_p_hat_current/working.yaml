@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 8063b1dd6c251e11b0f2a81f7024561f2304bf1bedda3772324ffb3c3ed4db91
+  input_sha256: 426be662558d7ec182c38fd1767049e45adeff9060d9158580917d668de9c232
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: ea1307598543ca22e2feeb97a05511d2b1e86c8ce4f14b0594e602ecce48e4de
   units: mm
@@ -746,20 +746,6 @@ cad:
     drill_x: 0.9
     drill_y: 0.9
     plating: unplated
-  - reference: TP18
-    role: shield_mount
-    x: 57.15
-    y: 8.41
-    drill_x: 0.381
-    drill_y: 0.381
-    plating: plated
-  - reference: TP19
-    role: shield_mount
-    x: 54.61
-    y: 8.41
-    drill_x: 0.381
-    drill_y: 0.381
-    plating: plated
   - reference: J20
     role: locating
     x: 4.905
@@ -1571,7 +1557,7 @@ cad:
     name: SHLD
     net: SHLD
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 5.435
     y: 10.44
   - reference: J20
@@ -1579,7 +1565,7 @@ cad:
     name: SHLD
     net: SHLD
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 5.435
     y: 19.08
   - reference: J20
@@ -1595,7 +1581,7 @@ cad:
     name: SHLD
     net: SHLD
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 1.255
     y: 10.44
   - reference: J20
@@ -1603,7 +1589,7 @@ cad:
     name: SHLD
     net: SHLD
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 1.255
     y: 19.08
   - reference: J20
@@ -1686,22 +1672,6 @@ cad:
     side: front
     x: 59.69
     y: 9.45
-  - reference: J19
-    pin: NC1
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 63.365
-    y: 8.15
-  - reference: J19
-    pin: NC2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 63.365
-    y: 13.75
   - reference: J11
     pin: '1'
     name: GND

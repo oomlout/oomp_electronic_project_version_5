@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: c0313180270fcaaa4d29a62d8fe55ddd7c4136728e191535f659b908073d79fa
+  input_sha256: 6d82db76bff7a5407f455371b07fc03bb583308bbed3084d84038cfc42e4b3d6
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: cf6849d9899f9dee0857e74d5c43fa532b0507a25f5a31b036d6ce2870db3e70
   units: mm
@@ -994,7 +994,7 @@ cad:
     name: GND
     net: GND
     description: Ground reference
-    side: front
+    side: back
     x: 36.83
     y: 2.286
   - reference: J7
@@ -1002,7 +1002,7 @@ cad:
     name: GND
     net: GND
     description: Ground reference
-    side: front
+    side: back
     x: 41.91
     y: 2.286
   - reference: J7
@@ -1029,22 +1029,6 @@ cad:
     side: front
     x: 31.385
     y: 56.117
-  - reference: J3
-    pin: NC1
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 35.785
-    y: 61.317
-  - reference: J3
-    pin: NC2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 28.985
-    y: 61.317
   - reference: SC2-0
     pin: '1'
     name: GND
@@ -1053,14 +1037,6 @@ cad:
     side: front
     x: 17.8435
     y: 9.906
-  - reference: JP8
-    pin: '1'
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 50.0126
-    y: 62.7126
   - reference: SC2+0
     pin: '1'
     name: N$1
@@ -1069,30 +1045,6 @@ cad:
     side: front
     x: 22.9235
     y: 9.906
-  - reference: JP14
-    pin: '1'
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 0.7874
-    y: 0.7874
-  - reference: X1
-    pin: P$1
-    name: XTALI
-    net: XTALI
-    description: PCB net, function unverified
-    side: front
-    x: 21.483
-    y: 32.893
-  - reference: X1
-    pin: P$2
-    name: XTALO
-    net: XTALO
-    description: PCB net, function unverified
-    side: front
-    x: 23.983
-    y: 32.893
   - reference: I2C0
     pin: '1'
     name: GND
@@ -1141,22 +1093,6 @@ cad:
     side: front
     x: 1.27
     y: 53.34
-  - reference: X2
-    pin: P$1
-    name: N$19
-    net: N$19
-    description: PCB net, function unverified
-    side: front
-    x: 44.597
-    y: 18.288
-  - reference: X2
-    pin: P$2
-    name: N$18
-    net: N$18
-    description: PCB net, function unverified
-    side: front
-    x: 47.097
-    y: 18.288
   - reference: SPI0
     pin: '1'
     name: GND
@@ -1485,22 +1421,6 @@ cad:
     side: front
     x: 21.225
     y: 56.117
-  - reference: J5
-    pin: NC1
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 25.625
-    y: 61.317
-  - reference: J5
-    pin: NC2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 18.825
-    y: 61.317
   - reference: '!RESET0'
     pin: '1'
     name: ARTEMIS_~{RESET}
@@ -1717,36 +1637,4 @@ cad:
     side: front
     x: 42.775
     y: 58.293
-  - reference: QWIIC0
-    pin: NC1
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 44.075
-    y: 61.968
-  - reference: QWIIC0
-    pin: NC2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 38.475
-    y: 61.968
-  - reference: JP13
-    pin: '1'
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: back
-    x: 50.0126
-    y: 62.7126
-  - reference: JP7
-    pin: '1'
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: back
-    x: 0.7874
-    y: 0.7874
 # END generated CAD

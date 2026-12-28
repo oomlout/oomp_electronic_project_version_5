@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 6232a224905e25d8eb6a7ba6dd3b154e2c1536e31fe818ec736e301ead1ccbe3
+  input_sha256: 3da638b816927bfa9de61d44becceb19eddfce913771f8ab6c5785ea76186382
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 444776bf0fcad18037071633b23f8227c15f5336d30b1ff6d2aec72aca355eb1
   units: mm
@@ -1845,152 +1845,12 @@ cad:
     drill_x: 0.7
     drill_y: 0.7
     plating: unplated
-  - reference: X1
-    role: shield_mount
-    x: 8.49
-    y: 11.55
-    drill_x: 0.9
-    drill_y: 0.9
-    plating: plated
-  - reference: X1
-    role: shield_mount
-    x: 8.49
-    y: 26.05
-    drill_x: 0.9
-    drill_y: 0.9
-    plating: plated
-  - reference: X1
-    role: shield_mount
-    x: 2.53
-    y: 26.05
-    drill_x: 0.9
-    drill_y: 0.9
-    plating: plated
-  - reference: X1
-    role: shield_mount
-    x: 2.53
-    y: 11.55
-    drill_x: 0.9
-    drill_y: 0.9
-    plating: plated
   - reference: U$33
     role: mounting
     x: 60.96
     y: 45.72
     drill_x: 3.0
     drill_y: 3.0
-    plating: plated
-  - reference: U1
-    role: shield_mount
-    x: 25.0
-    y: 14.8
-    drill_x: 0.4
-    drill_y: 0.4
-    plating: plated
-  - reference: U1
-    role: shield_mount
-    x: 27.0
-    y: 14.8
-    drill_x: 0.4
-    drill_y: 0.4
-    plating: plated
-  - reference: U1
-    role: shield_mount
-    x: 29.0
-    y: 14.8
-    drill_x: 0.4
-    drill_y: 0.4
-    plating: plated
-  - reference: U1
-    role: shield_mount
-    x: 31.0
-    y: 14.8
-    drill_x: 0.4
-    drill_y: 0.4
-    plating: plated
-  - reference: U1
-    role: shield_mount
-    x: 33.0
-    y: 14.8
-    drill_x: 0.4
-    drill_y: 0.4
-    plating: plated
-  - reference: U1
-    role: shield_mount
-    x: 33.0
-    y: 16.8
-    drill_x: 0.4
-    drill_y: 0.4
-    plating: plated
-  - reference: U1
-    role: shield_mount
-    x: 33.0
-    y: 18.8
-    drill_x: 0.4
-    drill_y: 0.4
-    plating: plated
-  - reference: U1
-    role: shield_mount
-    x: 33.0
-    y: 20.8
-    drill_x: 0.4
-    drill_y: 0.4
-    plating: plated
-  - reference: U1
-    role: shield_mount
-    x: 33.0
-    y: 22.8
-    drill_x: 0.4
-    drill_y: 0.4
-    plating: plated
-  - reference: U1
-    role: shield_mount
-    x: 31.0
-    y: 22.8
-    drill_x: 0.4
-    drill_y: 0.4
-    plating: plated
-  - reference: U1
-    role: shield_mount
-    x: 29.0
-    y: 22.8
-    drill_x: 0.4
-    drill_y: 0.4
-    plating: plated
-  - reference: U1
-    role: shield_mount
-    x: 27.0
-    y: 22.8
-    drill_x: 0.4
-    drill_y: 0.4
-    plating: plated
-  - reference: U1
-    role: shield_mount
-    x: 25.0
-    y: 22.8
-    drill_x: 0.4
-    drill_y: 0.4
-    plating: plated
-  - reference: U1
-    role: shield_mount
-    x: 25.0
-    y: 20.8
-    drill_x: 0.4
-    drill_y: 0.4
-    plating: plated
-  - reference: U1
-    role: shield_mount
-    x: 25.0
-    y: 18.8
-    drill_x: 0.4
-    drill_y: 0.4
-    plating: plated
-  - reference: U1
-    role: shield_mount
-    x: 25.0
-    y: 16.8
-    drill_x: 0.4
-    drill_y: 0.4
     plating: plated
   - reference: U$31
     role: mounting
@@ -2288,6 +2148,38 @@ cad:
     side: front
     x: 9.25
     y: 14.3
+  - reference: X1
+    pin: P$1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.49
+    y: 11.55
+  - reference: X1
+    pin: P$2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.49
+    y: 26.05
+  - reference: X1
+    pin: P$3
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.53
+    y: 26.05
+  - reference: X1
+    pin: P$4
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.53
+    y: 11.55
   - reference: X3
     pin: '1'
     name: LEDK

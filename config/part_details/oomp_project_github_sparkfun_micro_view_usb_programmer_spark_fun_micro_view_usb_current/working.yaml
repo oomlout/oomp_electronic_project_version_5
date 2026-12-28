@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 54ff9a842953f68c5e6dc6f76fa090a653fa1392088dcf530ea7ca2bb54dbe77
+  input_sha256: dff77b8643ea899b396fe0546e8db2c1297d06bbe122257ee77cf9c35109521e
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 38db3836c695dd452863ab737b5022185ed993e3b22f62b15df99627ae117b62
   units: mm
@@ -299,20 +299,6 @@ cad:
     drill_x: 0.8
     drill_y: 0.8
     plating: unplated
-  - reference: JP1
-    role: shield_mount
-    x: 3.05
-    y: 4.31
-    drill_x: 0.8
-    drill_y: 0.8
-    plating: plated
-  - reference: JP1
-    role: shield_mount
-    x: 3.05
-    y: 16.01
-    drill_x: 0.8
-    drill_y: 0.8
-    plating: plated
   pins:
   - reference: JP1
     pin: D+1
@@ -338,6 +324,22 @@ cad:
     side: front
     x: 5.87
     y: 6.6092
+  - reference: JP1
+    pin: P$1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 3.05
+    y: 4.31
+  - reference: JP1
+    pin: P$3
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 3.05
+    y: 16.01
   - reference: JP1
     pin: VBUS1
     name: VUSB

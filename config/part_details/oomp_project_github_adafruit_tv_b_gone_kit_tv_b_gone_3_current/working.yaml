@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 3cc30a5814adeaac4ffcfa409549af28bb0a3ed3f8752ac5101f565f32f5b828
+  input_sha256: 32d0c4bf4cf6dc97c809563015e2698f8d8e91643de8dbb03494727b4f0eaeb1
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 3ae054f8be9cbc2f9cfdb7a19bbd9a85dbd76e7118d3977597dd220aed04072b
   units: mm
@@ -99,6 +99,13 @@ cad:
     status: unmatched
     oomp_id: null
     candidate: null
+  - reference: XTL1
+    value: 8.0MHz
+    footprint: working-import-fps:CERM_OSC
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: mechanical_mounting_hole_0_9_mm_round_plated
   - reference: '+0'
     value: ''
     footprint: working-import-fps:1X01
@@ -222,27 +229,6 @@ cad:
     - - 44.43
       - 0.0
   holes:
-  - reference: XTL1
-    role: shield_mount
-    x: 23.236
-    y: 3.772
-    drill_x: 0.9
-    drill_y: 0.9
-    plating: plated
-  - reference: XTL1
-    role: shield_mount
-    x: 25.776
-    y: 3.772
-    drill_x: 0.9
-    drill_y: 0.9
-    plating: plated
-  - reference: XTL1
-    role: shield_mount
-    x: 28.316
-    y: 3.772
-    drill_x: 0.9
-    drill_y: 0.9
-    plating: plated
   - reference: UNK_HOLE_0
     role: mounting
     x: 2.154

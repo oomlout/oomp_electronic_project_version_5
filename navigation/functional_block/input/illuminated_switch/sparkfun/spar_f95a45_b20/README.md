@@ -1,9 +1,0 @@
-<!-- block-examples:start -->
-# Input illuminated switch
-
-[Parent function](../../../../../../parts/functional_block_input_illuminated_switch/README.md) · [All examples](../../../../../../parts/functional_block_input_illuminated_switch/example/README.md)
-
-[example_0009 · Binary Blaster](../../../../../../parts/functional_block_input_illuminated_switch/example/example_0009/README.md)
-
-Former path · `functional_block_input_illuminated_switch_sparkfun_spar_f95a45_b20`
-<!-- block-examples:end -->

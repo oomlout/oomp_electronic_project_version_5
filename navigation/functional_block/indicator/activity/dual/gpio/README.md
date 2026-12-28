@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Gpio
+# GPIO
 
 [functional_block](../../../../README.md) / [indicator](../../../README.md) / [activity](../../README.md) / [dual](../README.md) / [gpio](README.md)
 

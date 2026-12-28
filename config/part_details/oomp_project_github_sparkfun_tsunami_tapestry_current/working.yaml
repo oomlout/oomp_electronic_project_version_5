@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 221b6c5cd71e12e09c749ef12f0edd8d439cc8d01d0e607bca4a29eb21ecbb98
+  input_sha256: 5f33615654be16c03401256c7aaeb585269f100d64104b2ccf15454602daa0ba
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: e73182e1dc236426577516d31b95a46701dc111e4816d6ef24f9c9e3a4313331
   units: mm
@@ -761,13 +761,6 @@ cad:
     - - 76.2
       - 0.0
   holes:
-  - reference: J11
-    role: shield_mount
-    x: 57.912
-    y: 65.278
-    drill_x: 0.381
-    drill_y: 0.381
-    plating: plated
   - reference: STANDOFF3
     role: locating
     x: 54.61
@@ -775,27 +768,6 @@ cad:
     drill_x: 3.302
     drill_y: 3.302
     plating: unplated
-  - reference: J12
-    role: shield_mount
-    x: 27.94
-    y: 48.26
-    drill_x: 0.381
-    drill_y: 0.381
-    plating: plated
-  - reference: J13
-    role: shield_mount
-    x: 27.94
-    y: 47.244
-    drill_x: 0.381
-    drill_y: 0.381
-    plating: plated
-  - reference: J9
-    role: shield_mount
-    x: 57.15
-    y: 37.846
-    drill_x: 0.381
-    drill_y: 0.381
-    plating: plated
   - reference: JP1
     role: locating
     x: 4.105
@@ -810,13 +782,6 @@ cad:
     drill_x: 0.85
     drill_y: 0.85
     plating: unplated
-  - reference: J5
-    role: shield_mount
-    x: 46.482
-    y: 7.62
-    drill_x: 0.381
-    drill_y: 0.381
-    plating: plated
   - reference: STANDOFF2
     role: locating
     x: 3.81
@@ -824,20 +789,6 @@ cad:
     drill_x: 3.302
     drill_y: 3.302
     plating: unplated
-  - reference: J3
-    role: shield_mount
-    x: 44.45
-    y: 7.62
-    drill_x: 0.381
-    drill_y: 0.381
-    plating: plated
-  - reference: J10
-    role: shield_mount
-    x: 57.15
-    y: 55.88
-    drill_x: 0.381
-    drill_y: 0.381
-    plating: plated
   - reference: STANDOFF4
     role: locating
     x: 72.39
@@ -845,27 +796,6 @@ cad:
     drill_x: 3.302
     drill_y: 3.302
     plating: unplated
-  - reference: J7
-    role: shield_mount
-    x: 49.784
-    y: 11.43
-    drill_x: 0.381
-    drill_y: 0.381
-    plating: plated
-  - reference: J8
-    role: shield_mount
-    x: 50.546
-    y: 12.446
-    drill_x: 0.381
-    drill_y: 0.381
-    plating: plated
-  - reference: J6
-    role: shield_mount
-    x: 47.498
-    y: 7.62
-    drill_x: 0.381
-    drill_y: 0.381
-    plating: plated
   - reference: STANDOFF1
     role: locating
     x: 3.81
@@ -873,14 +803,15 @@ cad:
     drill_x: 3.302
     drill_y: 3.302
     plating: unplated
-  - reference: J4
-    role: shield_mount
-    x: 45.466
-    y: 7.62
-    drill_x: 0.381
-    drill_y: 0.381
-    plating: plated
   pins:
+  - reference: J11
+    pin: P$1
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 57.912
+    y: 65.278
   - reference: J1
     pin: '1'
     name: 3.3V
@@ -961,6 +892,14 @@ cad:
     side: front
     x: 24.13
     y: 67.945
+  - reference: J12
+    pin: P$1
+    name: N$35
+    net: N$35
+    description: PCB net, function unverified
+    side: front
+    x: 27.94
+    y: 48.26
   - reference: JP2
     pin: '1'
     name: UIA0
@@ -1169,6 +1108,22 @@ cad:
     side: front
     x: 66.04
     y: 60.96
+  - reference: J13
+    pin: P$1
+    name: N$36
+    net: N$36
+    description: PCB net, function unverified
+    side: front
+    x: 27.94
+    y: 47.244
+  - reference: J9
+    pin: P$1
+    name: 3.3V_A
+    net: 3.3V_A
+    description: PCB net, function unverified
+    side: front
+    x: 57.15
+    y: 37.846
   - reference: JP1
     pin: D+
     name: HSDP
@@ -1233,6 +1188,30 @@ cad:
     side: front
     x: 4.63
     y: 57.12
+  - reference: J5
+    pin: P$1
+    name: N$33
+    net: N$33
+    description: PCB net, function unverified
+    side: front
+    x: 46.482
+    y: 7.62
+  - reference: J3
+    pin: P$1
+    name: N$31
+    net: N$31
+    description: PCB net, function unverified
+    side: front
+    x: 44.45
+    y: 7.62
+  - reference: J10
+    pin: P$1
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 57.15
+    y: 55.88
   - reference: TP3
     pin: '1'
     name: GND
@@ -1321,6 +1300,30 @@ cad:
     side: front
     x: 31.75
     y: 25.4
+  - reference: J7
+    pin: P$1
+    name: N$28
+    net: N$28
+    description: PCB net, function unverified
+    side: front
+    x: 49.784
+    y: 11.43
+  - reference: J8
+    pin: P$1
+    name: N$30
+    net: N$30
+    description: PCB net, function unverified
+    side: front
+    x: 50.546
+    y: 12.446
+  - reference: J6
+    pin: P$1
+    name: N$34
+    net: N$34
+    description: PCB net, function unverified
+    side: front
+    x: 47.498
+    y: 7.62
   - reference: JP5
     pin: CD/DAT3
     name: SDD3
@@ -1433,6 +1436,14 @@ cad:
     side: front
     x: 28.83
     y: 67.31
+  - reference: J4
+    pin: P$1
+    name: N$32
+    net: N$32
+    description: PCB net, function unverified
+    side: front
+    x: 45.466
+    y: 7.62
   - reference: J2
     pin: GND
     name: GND

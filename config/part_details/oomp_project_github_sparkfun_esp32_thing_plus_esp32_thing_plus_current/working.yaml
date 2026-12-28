@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: e197b759015bff7c4c9be46343657f23badcf706b0d1bb847b46a5ec1b3c59aa
+  input_sha256: e906af5cba554027d18a6cfda0f8b78b66af185a81db60d41b06e9da7f865db1
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 51a70f15265301b5081f391b8ec95a1fe06c95bf95baef68f021c967b2f0a140
   units: mm
@@ -452,13 +452,6 @@ cad:
     - - 22.86
       - 2.54
   holes:
-  - reference: TP1
-    role: shield_mount
-    x: 11.303
-    y: 44.069
-    drill_x: 0.381
-    drill_y: 0.381
-    plating: plated
   - reference: H2
     role: locating
     x: 20.32
@@ -714,22 +707,6 @@ cad:
     side: front
     x: 7.1798
     y: 39.64
-  - reference: JP2
-    pin: NC1
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 1.9798
-    y: 44.04
-  - reference: JP2
-    pin: NC2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 1.9798
-    y: 37.24
   - reference: J3
     pin: '1'
     name: GND
@@ -762,22 +739,6 @@ cad:
     side: front
     x: 5.08
     y: 50.522
-  - reference: J3
-    pin: NC1
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 1.405
-    y: 51.822
-  - reference: J3
-    pin: NC2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 1.405
-    y: 46.222
   - reference: J5
     pin: D+
     name: D+
@@ -847,7 +808,7 @@ cad:
     name: —
     net: ''
     description: No named connection in PCB
-    side: front
+    side: back
     x: 8.7196
     y: 56.7091
   - reference: J5
@@ -863,7 +824,7 @@ cad:
     name: —
     net: ''
     description: No named connection in PCB
-    side: front
+    side: back
     x: 14.1796
     y: 56.7091
   - reference: J5
@@ -879,7 +840,7 @@ cad:
     name: —
     net: ''
     description: No named connection in PCB
-    side: front
+    side: back
     x: 9.021
     y: 53.9832
   - reference: J5
@@ -887,7 +848,7 @@ cad:
     name: —
     net: ''
     description: No named connection in PCB
-    side: front
+    side: back
     x: 13.881
     y: 53.9832
   - reference: J5

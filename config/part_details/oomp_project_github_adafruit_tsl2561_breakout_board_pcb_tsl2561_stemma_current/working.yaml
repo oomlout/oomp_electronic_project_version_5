@@ -43,13 +43,20 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: ecfe5432e48153e96fae4ee8b85dcf6409a1ae66a2be8a6a626caa580de1ed78
+  input_sha256: 644253d7b1c0449f21b13a6a1d93df932e7517b1946c7cb904db5034b9c45cfe
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 0eef6421753c1c134f8ca087675ae0cf9465817ee2f0fc6741cf5a0ee0680e26
   units: mm
   coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
   match_source: current
   components:
+  - reference: GND_PAD0
+    value: SEWTAP-ALLIGATOR
+    footprint: working-import-fps:SEWALLI
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+    candidate: null
   - reference: C2
     value: 10uF
     footprint: working-import-fps:0805-NO
@@ -64,12 +71,33 @@ cad:
     status: matched
     oomp_id: electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin
     candidate: null
+  - reference: SCL_PAD0
+    value: SEWTAP-ALLIGATOR
+    footprint: working-import-fps:SEWALLI
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+    candidate: null
+  - reference: VIN_PAD0
+    value: SEWTAP-ALLIGATOR
+    footprint: working-import-fps:SEWALLI
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+    candidate: null
   - reference: C1
     value: 10uF
     footprint: working-import-fps:0805-NO
     side: front
     status: matched
     oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: SDA_PAD0
+    value: SEWTAP-ALLIGATOR
+    footprint: working-import-fps:SEWALLI
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
     candidate: null
   - reference: U2
     value: MIC5225-3.3
@@ -268,34 +296,6 @@ cad:
     - - 25.4
       - 12.7
   holes:
-  - reference: GND_PAD0
-    role: shield_mount
-    x: 3.6241
-    y: 18.034
-    drill_x: 3.2
-    drill_y: 3.2
-    plating: plated
-  - reference: SCL_PAD0
-    role: shield_mount
-    x: 3.6241
-    y: 7.366
-    drill_x: 3.2
-    drill_y: 3.2
-    plating: plated
-  - reference: VIN_PAD0
-    role: shield_mount
-    x: 21.7759
-    y: 18.034
-    drill_x: 3.2
-    drill_y: 3.2
-    plating: plated
-  - reference: SDA_PAD0
-    role: shield_mount
-    x: 21.7759
-    y: 7.366
-    drill_x: 3.2
-    drill_y: 3.2
-    plating: plated
   - reference: UNK_HOLE_1
     role: mounting
     x: 22.86
@@ -311,6 +311,38 @@ cad:
     drill_y: 2.8
     plating: unplated
   pins:
+  - reference: GND_PAD0
+    pin: P$1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.6241
+    y: 18.034
+  - reference: SCL_PAD0
+    pin: P$1
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 3.6241
+    y: 7.366
+  - reference: VIN_PAD0
+    pin: P$1
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 21.7759
+    y: 18.034
+  - reference: SDA_PAD0
+    pin: P$1
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 21.7759
+    y: 7.366
   - reference: X1
     pin: '1'
     name: GND

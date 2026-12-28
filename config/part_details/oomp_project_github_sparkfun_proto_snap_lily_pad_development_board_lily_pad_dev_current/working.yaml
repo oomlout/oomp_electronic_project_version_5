@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: ae44f342626a53e488b1daef617f84f5614717102bc56441e12a48e4f2d1e44b
+  input_sha256: 96d6345495d4763618a6048c776dee24aeb68cfad105292d36d691b308f33c8d
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: c0a4af3f3ba8e4604664938fea043f3065e10e6f3ed6221bd1bb40a447a24f5b
   units: mm
@@ -13205,6 +13205,22 @@ cad:
     drill_y: 0.381
     plating: unplated
   pins:
+  - reference: TEMPS0
+    pin: '1'
+    name: A1
+    net: A1
+    description: PCB net, function unverified
+    side: front
+    x: 98.04
+    y: 17.77
+  - reference: LIGHTS0
+    pin: '1'
+    name: A6
+    net: A6
+    description: PCB net, function unverified
+    side: front
+    x: 91.44
+    y: 28.06
   - reference: JP1
     pin: '1'
     name: GND
@@ -13221,30 +13237,142 @@ cad:
     side: front
     x: 41.77
     y: 24.3998
-  - reference: JP1
-    pin: NC1
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 36.57
-    y: 28.7998
-  - reference: JP1
-    pin: NC2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 36.57
-    y: 21.9998
-  - reference: JP4
+  - reference: LED-1
     pin: '1'
-    name: —
-    net: ''
-    description: No named connection in PCB
+    name: N$23
+    net: N$23
+    description: PCB net, function unverified
     side: front
-    x: 1.4732
-    y: 70.7136
+    x: 72.39
+    y: 67.183
+  - reference: TEMP-0
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 91.44
+    y: 6.37
+  - reference: U$24
+    pin: '1'
+    name: D10
+    net: D10
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 43.053
+  - reference: LIGHT-0
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 84.95
+    y: 39.31
+  - reference: VIBE-0
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.2
+    y: 10.22
+  - reference: LED+0
+    pin: '1'
+    name: N$19
+    net: N$19
+    description: PCB net, function unverified
+    side: front
+    x: 62.23
+    y: 58.547
+  - reference: LED-3
+    pin: '1'
+    name: N$29
+    net: N$29
+    description: PCB net, function unverified
+    side: front
+    x: 41.91
+    y: 67.183
+  - reference: TEMP+0
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 84.84
+    y: 17.77
+  - reference: VIBE+0
+    pin: '1'
+    name: D3
+    net: D3
+    description: PCB net, function unverified
+    side: front
+    x: 19.1987
+    y: 10.2201
+  - reference: LED+3
+    pin: '1'
+    name: N$28
+    net: N$28
+    description: PCB net, function unverified
+    side: front
+    x: 41.91
+    y: 58.547
+  - reference: U$23
+    pin: '1'
+    name: D11
+    net: D11
+    description: PCB net, function unverified
+    side: front
+    x: 19.2024
+    y: 39.3192
+  - reference: U$22
+    pin: '1'
+    name: D9
+    net: D9
+    description: PCB net, function unverified
+    side: front
+    x: 6.1976
+    y: 39.3192
+  - reference: U$32-0
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 84.94
+    y: 53.4
+  - reference: LED-4
+    pin: '1'
+    name: N$32
+    net: N$32
+    description: PCB net, function unverified
+    side: front
+    x: 31.75
+    y: 67.183
+  - reference: LIGHT+0
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 97.94
+    y: 39.31
+  - reference: LED-0
+    pin: '1'
+    name: N$20
+    net: N$20
+    description: PCB net, function unverified
+    side: front
+    x: 62.23
+    y: 67.183
+  - reference: U$25
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 12.7
+    y: 28.067
   - reference: JP2
     pin: '1'
     name: DTR
@@ -13293,12 +13421,44 @@ cad:
     side: front
     x: 45.72
     y: 18.3998
-  - reference: JP3
+  - reference: U$33+0
     pin: '1'
-    name: —
-    net: ''
-    description: No named connection in PCB
+    name: D7
+    net: D7
+    description: PCB net, function unverified
     side: front
-    x: 102.87
-    y: 1.27
+    x: 97.93
+    y: 60.9
+  - reference: LED+4
+    pin: '1'
+    name: N$31
+    net: N$31
+    description: PCB net, function unverified
+    side: front
+    x: 31.75
+    y: 58.547
+  - reference: LED+1
+    pin: '1'
+    name: N$22
+    net: N$22
+    description: PCB net, function unverified
+    side: front
+    x: 72.39
+    y: 58.547
+  - reference: LED-2
+    pin: '1'
+    name: N$26
+    net: N$26
+    description: PCB net, function unverified
+    side: front
+    x: 52.07
+    y: 67.183
+  - reference: LED+2
+    pin: '1'
+    name: N$25
+    net: N$25
+    description: PCB net, function unverified
+    side: front
+    x: 52.07
+    y: 58.547
 # END generated CAD

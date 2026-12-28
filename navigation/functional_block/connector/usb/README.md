@@ -5,6 +5,14 @@
 
 [Part record](../../../../parts/functional_block_connector_usb/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
+## Connector groups
+
+49 connector references on 39 boards. [Classification guide](../../../../boards/functional_blocks/connectors/README.md)
+
+| Group | Boards | Connectors |
+|---|---:|---:|
+| [Header](header/README.md) | 39 | 49 |
+
 ## [Examples · 395](../../../../parts/functional_block_connector_usb/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_connector_usb/example/example_0001/README.md) · Adafruit Metro RP2350 · B41

@@ -1,9 +1,0 @@
-<!-- block-examples:start -->
-# Power supply linear regulator ap2112k
-
-[Parent function](../../../../../../../parts/functional_block_power_supply_linear_regulator_ap2112k/README.md) · [All examples](../../../../../../../parts/functional_block_power_supply_linear_regulator_ap2112k/example/README.md)
-
-[example_0015 · Adafruit 1.3in 240x240 IPS TFT](../../../../../../../parts/functional_block_power_supply_linear_regulator_ap2112k/example/example_0015/README.md)
-
-Former path · `functional_block_power_supply_linear_regulator_ap2112k_adafruit_adaf_3b04aa`
-<!-- block-examples:end -->

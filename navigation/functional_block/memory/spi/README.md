@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Spi
+# SPI
 
 [functional_block](../../README.md) / [memory](../README.md) / [spi](README.md)
 

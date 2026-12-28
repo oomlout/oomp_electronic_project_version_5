@@ -1,9 +1,0 @@
-<!-- block-examples:start -->
-# Display panel oled
-
-[Parent function](../../../../../../../parts/functional_block_display_panel_oled/README.md) · [All examples](../../../../../../../parts/functional_block_display_panel_oled/example/README.md)
-
-[example_0009 · Adafruit OLED 128x32 Mono](../../../../../../../parts/functional_block_display_panel_oled/example/example_0009/README.md)
-
-Former path · `functional_block_display_panel_oled_adafruit_adaf_75c0c5`
-<!-- block-examples:end -->

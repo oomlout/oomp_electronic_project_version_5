@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 1be19112dcf5620fecbb174b13c8130b4b0aa5fd32d0d3fec3f691e18d26195b
+  input_sha256: 29d8db8c0df9a0fbeaaae36d02e439ecdd7ac6d703c940d1f37ceea5a66ad761
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: d7b52eccb5a3d63b85c8e7cc2040c3342da5487714892bc8b5335c75203adb59
   units: mm
@@ -3433,55 +3433,6 @@ cad:
     drill_x: 0.508
     drill_y: 0.508
     plating: unplated
-  - reference: JP9
-    role: shield_mount
-    x: 50.4825
-    y: 24.13
-    drill_x: 0.508
-    drill_y: 0.508
-    plating: plated
-  - reference: JP4
-    role: shield_mount
-    x: 30.7975
-    y: 19.685
-    drill_x: 0.508
-    drill_y: 0.508
-    plating: plated
-  - reference: JP3
-    role: shield_mount
-    x: 33.3375
-    y: 19.685
-    drill_x: 0.508
-    drill_y: 0.508
-    plating: plated
-  - reference: JP6
-    role: shield_mount
-    x: 30.7975
-    y: 22.225
-    drill_x: 0.508
-    drill_y: 0.508
-    plating: plated
-  - reference: JP7
-    role: shield_mount
-    x: 33.3375
-    y: 24.765
-    drill_x: 0.508
-    drill_y: 0.508
-    plating: plated
-  - reference: JP8
-    role: shield_mount
-    x: 30.7975
-    y: 24.765
-    drill_x: 0.508
-    drill_y: 0.508
-    plating: plated
-  - reference: JP5
-    role: shield_mount
-    x: 33.3375
-    y: 22.225
-    drill_x: 0.508
-    drill_y: 0.508
-    plating: plated
   pins:
   - reference: JP13
     pin: '1'
@@ -3635,4 +3586,60 @@ cad:
     side: front
     x: 63.5
     y: 36.195
+  - reference: JP9
+    pin: P$1
+    name: BATT3V
+    net: BATT3V
+    description: PCB net, function unverified
+    side: back
+    x: 50.4825
+    y: 24.13
+  - reference: JP4
+    pin: P$1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 30.7975
+    y: 19.685
+  - reference: JP3
+    pin: P$1
+    name: ~{RED}/SWDCLK
+    net: ~{RED}/SWDCLK
+    description: PCB net, function unverified
+    side: back
+    x: 33.3375
+    y: 19.685
+  - reference: JP6
+    pin: P$1
+    name: VDD
+    net: VDD
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 30.7975
+    y: 22.225
+  - reference: JP7
+    pin: P$1
+    name: ~{BLUE}/SWDIO
+    net: ~{BLUE}/SWDIO
+    description: PCB net, function unverified
+    side: back
+    x: 33.3375
+    y: 24.765
+  - reference: JP8
+    pin: P$1
+    name: ~{RST}
+    net: ~{RST}
+    description: Reset (inferred)
+    side: back
+    x: 30.7975
+    y: 24.765
+  - reference: JP5
+    pin: P$1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 33.3375
+    y: 22.225
 # END generated CAD
