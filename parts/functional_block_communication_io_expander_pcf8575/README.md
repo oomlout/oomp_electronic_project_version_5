@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [io_expander](../functional_block_communication_io_expander/README.md) / [pcf8575](../functional_block_communication_io_expander_pcf8575/README.md)
 
-**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
+**2 designs** · 2 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

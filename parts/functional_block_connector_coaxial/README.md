@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [coaxial](../functional_block_connector_coaxial/README.md)
 
-**25 designs** · 27 block occurrences · [Browse numbered examples](example/README.md)
+[Browse connectors by use, pitch and rows](../../navigation/functional_block/connector/README.md)
+
+**25 designs** · 27 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

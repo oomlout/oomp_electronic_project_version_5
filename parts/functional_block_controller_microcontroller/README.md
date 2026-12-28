@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [controller](../functional_block_controller/README.md) / [microcontroller](../functional_block_controller_microcontroller/README.md)
 
-**5 designs** · 5 block occurrences · [Browse numbered examples](example/README.md)
+**5 designs** · 5 uses · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0003/circuit.svg" alt="Circuit from example_0003">](example/example_0003/README.md)
 
 ## More specific functions
 

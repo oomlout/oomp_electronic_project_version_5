@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [battery](../functional_block_battery/README.md) / [charger](../functional_block_battery_charger/README.md) / [bq25185](../functional_block_battery_charger_bq25185/README.md)
 
-**3 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
+**3 designs** · 4 uses · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0001/circuit.svg" alt="Circuit from example_0001">](example/example_0001/README.md)
 
 ## Examples
 

@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [gnss](../functional_block_communication_gnss/README.md) / [sam_m8q](../functional_block_communication_gnss_sam_m8q/README.md)
 
-**2 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
+**2 designs** · 3 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

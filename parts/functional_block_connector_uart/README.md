@@ -1,9 +1,11 @@
 <!-- block-examples:start -->
-# Uart
+# UART
 
 [functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [uart](../functional_block_connector_uart/README.md)
 
-**42 designs** · 45 block occurrences · [Browse numbered examples](example/README.md)
+[Browse connectors by use, pitch and rows](../../navigation/functional_block/connector/README.md)
+
+**42 designs** · 45 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

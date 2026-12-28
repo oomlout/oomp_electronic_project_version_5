@@ -1,0 +1,21 @@
+<!-- atlas-category:start -->
+# Regulating element · Spark Fun BLEMate2
+
+[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Regulating element](../../README.md)
+
+component_role_power_supply_regulating_element · example_0754 · eceb99
+
+Maintains the output rail as the load changes.
+
+[Board overview](../../../oomp_project_github_sparkfun_ble_mate2_spark_fun_blemate2_current/README.md) · [Board pattern](../../../board_pattern_radio_uart/example/example_0003/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_ble_mate2_spark_fun_blemate2_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+
+The sketch illustrates the general role. The table records this particular circuit.
+
+[![Regulating element principle](summary.svg)](summary.svg)
+
+| Reference | Value or footprint | Pin → net | Evidence | Circuit |
+|---|---|---|---|---|
+| U2 | AP2202-ADJ | 1 → V_UNREG, 2 → GND, 3 → V_UNREG, 4 → Net-(U2-ADJ), 5 → 3.3V | Primary device in power supply/linear regulator/ap2202 | [B1](../../../functional_block_power_supply_linear_regulator_ap2202/example/example_0001/README.md) |
+
+Identify input, output, control or reference connections and verify the device function. These are CAD observations. Verify compatibility and fitted options separately.
+<!-- atlas-category:end -->

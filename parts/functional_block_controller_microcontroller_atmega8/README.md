@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [controller](../functional_block_controller/README.md) / [microcontroller](../functional_block_controller_microcontroller/README.md) / [atmega8](../functional_block_controller_microcontroller_atmega8/README.md)
 
-**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
+**3 designs** · 3 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

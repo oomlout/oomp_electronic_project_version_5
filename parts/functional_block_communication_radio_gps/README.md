@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [radio](../functional_block_communication_radio/README.md) / [gps](../functional_block_communication_radio_gps/README.md)
 
-**2 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
+**2 designs** · 3 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

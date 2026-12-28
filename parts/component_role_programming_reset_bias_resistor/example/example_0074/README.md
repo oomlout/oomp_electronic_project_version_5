@@ -1,0 +1,21 @@
+<!-- atlas-category:start -->
+# Reset bias resistor · Adafruit Mini Pi TFT 135x240 Color TFT
+
+[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Reset and programming](../../../component_role_programming/README.md) / [Reset bias resistor](../../README.md)
+
+component_role_programming_reset_bias_resistor · example_0074 · 37ddc8
+
+Sets the reset line's resting voltage.
+
+[Board overview](../../../oomp_project_github_adafruit_adafruit_mini_pi_tft_240x135_tft_pcb_adafruit_mini_pi_tft_135x240_color_tft_current/README.md) · [Board pattern](../../../board_pattern_display_shield_raspberry_pi/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_mini_pi_tft_240x135_tft_pcb_adafruit_mini_pi_tft_135x240_color_tft_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+
+The sketch illustrates the general role. The table records this particular circuit.
+
+[![Reset bias resistor principle](summary.svg)](summary.svg)
+
+| Reference | Value or footprint | Pin → net | Evidence | Circuit |
+|---|---|---|---|---|
+| R2 | 10K | 1 → TFT_RST, 2 → 3.3V | Reset connected to 3.3V | [B2](../../../functional_block_programming_reset/example/example_0021/README.md) |
+
+Verify a direct path from the reset pin through the resistor to supply or ground. These are CAD observations. Verify compatibility and fitted options separately.
+<!-- atlas-category:end -->

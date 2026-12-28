@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [audio](../functional_block_audio/README.md) / [microphone](../functional_block_audio_microphone/README.md)
 
-**35 designs** · 43 block occurrences · [Browse numbered examples](example/README.md)
+**35 designs** · 43 uses · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0002/circuit.svg" alt="Circuit from example_0002">](example/example_0002/README.md)
 
 ## Examples
 

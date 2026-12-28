@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [handshake](../functional_block_communication_handshake/README.md) / [cs_address](../functional_block_communication_handshake_cs_address/README.md)
 
-**8 designs** · 12 block occurrences · [Browse numbered examples](example/README.md)
+**8 designs** · 12 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

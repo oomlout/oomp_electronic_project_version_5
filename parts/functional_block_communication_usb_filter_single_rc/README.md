@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [usb_filter](../functional_block_communication_usb_filter/README.md) / [single_rc](../functional_block_communication_usb_filter_single_rc/README.md)
 
-**4 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
+**4 designs** · 4 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

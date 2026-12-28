@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Adc
+# ADC
 
 [functional_block](../functional_block/README.md) / [data_conversion](../functional_block_data_conversion/README.md) / [adc](../functional_block_data_conversion_adc/README.md)
 

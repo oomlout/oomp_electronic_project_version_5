@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [infrared](../functional_block_communication_infrared/README.md) / [receiver](../functional_block_communication_infrared_receiver/README.md)
 
-**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
+**3 designs** · 3 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

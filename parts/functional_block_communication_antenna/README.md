@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [antenna](../functional_block_communication_antenna/README.md)
 
-**6 designs** · 6 block occurrences · [Browse numbered examples](example/README.md)
+**6 designs** · 6 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

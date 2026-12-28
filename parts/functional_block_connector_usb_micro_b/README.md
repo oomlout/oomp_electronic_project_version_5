@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [usb](../functional_block_connector_usb/README.md) / [micro_b](../functional_block_connector_usb_micro_b/README.md)
 
-**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
+[Browse connectors by use, pitch and rows](../../navigation/functional_block/connector/README.md)
+
+**1 design** · 1 use · [Browse numbered examples](example/README.md)
 
 ## Examples
 

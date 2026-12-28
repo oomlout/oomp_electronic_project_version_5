@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [configuration](../functional_block_configuration/README.md) / [enable_pulldown](../functional_block_configuration_enable_pulldown/README.md)
 
-**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
+**3 designs** · 3 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

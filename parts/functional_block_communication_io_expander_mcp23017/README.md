@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [io_expander](../functional_block_communication_io_expander/README.md) / [mcp23017](../functional_block_communication_io_expander_mcp23017/README.md)
 
-**5 designs** · 6 block occurrences · [Browse numbered examples](example/README.md)
+**5 designs** · 6 uses · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0004/circuit.svg" alt="Circuit from example_0004">](example/example_0004/README.md)
 
 ## Examples
 

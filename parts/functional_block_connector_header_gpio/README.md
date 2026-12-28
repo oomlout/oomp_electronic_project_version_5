@@ -1,9 +1,13 @@
 <!-- block-examples:start -->
-# Gpio
+# GPIO
 
 [functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [header](../functional_block_connector_header/README.md) / [gpio](../functional_block_connector_header_gpio/README.md)
 
-**11 designs** · 11 block occurrences · [Browse numbered examples](example/README.md)
+A header exposes board signals on a row or grid of contacts. Compare the purpose, pitch and pin order before connecting another board.
+
+[Browse connectors by use, pitch and rows](../../navigation/functional_block/connector/README.md)
+
+**11 designs** · 11 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

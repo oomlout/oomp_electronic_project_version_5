@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [battery](../functional_block_battery/README.md) / [charge_program](../functional_block_battery_charge_program/README.md)
 
-**28 designs** · 32 block occurrences · [Browse numbered examples](example/README.md)
+**28 designs** · 32 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

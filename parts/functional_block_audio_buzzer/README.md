@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [audio](../functional_block_audio/README.md) / [buzzer](../functional_block_audio_buzzer/README.md)
 
-**24 designs** · 24 block occurrences · [Browse numbered examples](example/README.md)
+**24 designs** · 24 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

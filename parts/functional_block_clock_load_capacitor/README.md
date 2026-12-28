@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [clock](../functional_block_clock/README.md) / [load_capacitor](../functional_block_clock_load_capacitor/README.md)
 
-**28 designs** · 29 block occurrences · [Browse numbered examples](example/README.md)
+**28 designs** · 29 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [socket](../functional_block_connector_socket/README.md) / [micromod](../functional_block_connector_socket_micromod/README.md)
 
-**11 designs** · 12 block occurrences · [Browse numbered examples](example/README.md)
+[Browse connectors by use, pitch and rows](../../navigation/functional_block/connector/README.md)
+
+**11 designs** · 12 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

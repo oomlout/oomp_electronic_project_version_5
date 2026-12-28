@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [analog](../functional_block_analog/README.md) / [shunt_reference](../functional_block_analog_shunt_reference/README.md) / [tl431](../functional_block_analog_shunt_reference_tl431/README.md)
 
-**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
+**2 designs** · 2 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [arduino](../functional_block_connector_arduino/README.md)
 
-**61 designs** · 62 block occurrences · [Browse numbered examples](example/README.md)
+[Browse connectors by use, pitch and rows](../../navigation/functional_block/connector/README.md)
+
+**61 designs** · 62 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

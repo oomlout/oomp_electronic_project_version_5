@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [battery](../functional_block_battery/README.md) / [temperature_sense](../functional_block_battery_temperature_sense/README.md)
 
-**9 designs** · 11 block occurrences · [Browse numbered examples](example/README.md)
+**9 designs** · 11 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

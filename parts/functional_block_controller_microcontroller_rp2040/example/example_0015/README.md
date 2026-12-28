@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# RP2040_QFN56 · Example 15
+# Microcontroller · RP2040_QFN56 · Example 15
 
 [functional_block_controller_microcontroller_rp2040](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,19 @@ Source · adafruit / adaf_dc3a29
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Adafruit Feather RP2040 Think Ink · dc3a29](../../../oomp_project_github_adafruit_adafruit_feather_rp2040_think_ink_adafruit_feather_rp2040_think_ink_current/README.md#inside-the-board) | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dc3a29&block=B5) | layout_001 | IC1, C13, C18, C6, C7, C8 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on dc3a29 B5">](circuit.svg)
+
+Diagram from dc3a29 · B5. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| dc3a29 | IC1 · DVDD | Local bypass · C18 0.1uF · 1.2V to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dc3a29&block=B5) |
+| dc3a29 | IC1 · DVDD | Local bypass · C6 0.1uF · 1.2V to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dc3a29&block=B5) |
+| dc3a29 | IC1 · DVDD | Local bypass · C7 0.1uF · 1.2V to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dc3a29&block=B5) |
+| dc3a29 | IC1 · DVDD | Local bypass · C8 1uF/25V · 1.2V to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dc3a29&block=B5) |
 
 ## Components
 

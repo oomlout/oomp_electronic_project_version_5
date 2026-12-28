@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [analog](../functional_block_analog/README.md) / [switch](../functional_block_analog_switch/README.md) / [adg728](../functional_block_analog_switch_adg728/README.md)
 
-**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
+**1 design** · 1 use · [Browse numbered examples](example/README.md)
 
 ## Examples
 

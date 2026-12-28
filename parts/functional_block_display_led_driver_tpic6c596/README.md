@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [display](../functional_block_display/README.md) / [led_driver](../functional_block_display_led_driver/README.md) / [tpic6c596](../functional_block_display_led_driver_tpic6c596/README.md)
 
-**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
+**1 design** · 1 use · [Browse numbered examples](example/README.md)
 
 ## Examples
 

@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [audio](../functional_block_audio/README.md) / [codec](../functional_block_audio_codec/README.md) / [vs1053](../functional_block_audio_codec_vs1053/README.md)
 
-**5 designs** · 5 block occurrences · [Browse numbered examples](example/README.md)
+**5 designs** · 5 uses · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0001/circuit.svg" alt="Circuit from example_0001">](example/example_0001/README.md)
 
 ## Examples
 

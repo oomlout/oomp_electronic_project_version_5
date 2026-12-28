@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [battery](../functional_block_battery/README.md) / [charger](../functional_block_battery_charger/README.md) / [mcp73871](../functional_block_battery_charger_mcp73871/README.md)
 
-**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
+**2 designs** · 2 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

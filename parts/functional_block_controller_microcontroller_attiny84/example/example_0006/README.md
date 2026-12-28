@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# ATTINY84 · Example 6
+# Microcontroller · ATTINY84 · Example 6
 
 [functional_block_controller_microcontroller_attiny84](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · sparkfun / spar_9c99c2
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Spark Fun Servo Trigger · 9c99c2](../../../oomp_project_github_sparkfun_servo_trigger_spark_fun_servo_trigger_current/README.md#inside-the-board) | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9c99c2&block=B3) | layout_001 | U1, C5 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 9c99c2 B3">](circuit.svg)
+
+Diagram from 9c99c2 · B3. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 9c99c2 | U1 · VCC | Local bypass · C5 0.1uF · VCC to GND | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9c99c2&block=B3) |
 
 ## Components
 

@@ -5,7 +5,7 @@
 
 ## More specific functions
 
-- [Adc](../functional_block_analog_adc/README.md)
+- [ADC](../functional_block_analog_adc/README.md)
 - [Amplifier](../functional_block_analog_amplifier/README.md)
 - [Capacitor](../functional_block_analog_capacitor/README.md)
 - [Comparator](../functional_block_analog_comparator/README.md)

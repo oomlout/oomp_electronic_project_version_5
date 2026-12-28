@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Isp examples
+# ISP examples
 
 [Parent function](../README.md) · 14 distinct designs · 15 occurrences
 

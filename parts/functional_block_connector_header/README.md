@@ -3,7 +3,11 @@
 
 [functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [header](../functional_block_connector_header/README.md)
 
-**3,055 designs** · 4,201 block occurrences · [Browse numbered examples](example/README.md)
+A header exposes board signals on a row or grid of contacts. Compare the purpose, pitch and pin order before connecting another board.
+
+[Browse connectors by use, pitch and rows](../../navigation/functional_block/connector/README.md)
+
+**3,055 designs** · 4,201 uses · [Browse numbered examples](example/README.md)
 
 ## More specific functions
 
@@ -21,11 +25,11 @@
 - [Feather](../functional_block_connector_header_feather/README.md)
 - [Floppy](../functional_block_connector_header_floppy/README.md)
 - [Gnss](../functional_block_connector_header_gnss/README.md)
-- [Gpio](../functional_block_connector_header_gpio/README.md)
+- [GPIO](../functional_block_connector_header_gpio/README.md)
 - [I²C spi seven](../functional_block_connector_header_i2c_spi_seven/README.md)
 - [Io](../functional_block_connector_header_io/README.md)
-- [Isp](../functional_block_connector_header_isp/README.md)
-- [Jtag](../functional_block_connector_header_jtag/README.md)
+- [ISP](../functional_block_connector_header_isp/README.md)
+- [JTAG](../functional_block_connector_header_jtag/README.md)
 - [Led](../functional_block_connector_header_led/README.md)
 - [Logic](../functional_block_connector_header_logic/README.md)
 - [Matrix](../functional_block_connector_header_matrix/README.md)
@@ -44,10 +48,10 @@
 - [Redboard](../functional_block_connector_header_redboard/README.md)
 - [Spi eleven](../functional_block_connector_header_spi_eleven/README.md)
 - [Spi tpm 12](../functional_block_connector_header_spi_tpm_12/README.md)
-- [Swd](../functional_block_connector_header_swd/README.md)
+- [SWD](../functional_block_connector_header_swd/README.md)
 - [Teensy](../functional_block_connector_header_teensy/README.md)
 - [Thing plus](../functional_block_connector_header_thing_plus/README.md)
-- [Uart](../functional_block_connector_header_uart/README.md)
+- [UART](../functional_block_connector_header_uart/README.md)
 - [Uart six](../functional_block_connector_header_uart_six/README.md)
 - [USB](../functional_block_connector_header_usb/README.md)
 - [Xbee](../functional_block_connector_header_xbee/README.md)

@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [uart](../functional_block_communication_uart/README.md) / [series_resistor](../functional_block_communication_uart_series_resistor/README.md)
 
-**3 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
+**3 designs** · 4 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

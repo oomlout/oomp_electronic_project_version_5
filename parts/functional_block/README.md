@@ -32,7 +32,7 @@
 - [Protection](../functional_block_protection/README.md)
 - [Radio](../functional_block_radio/README.md)
 - [Relay](../functional_block_relay/README.md)
-- [Rf](../functional_block_rf/README.md)
+- [RF](../functional_block_rf/README.md)
 - [Security](../functional_block_security/README.md)
 - [Sensor](../functional_block_sensor/README.md)
 - [Test](../functional_block_test/README.md)

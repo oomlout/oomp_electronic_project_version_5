@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [analog](../functional_block_analog/README.md) / [converter](../functional_block_analog_converter/README.md)
 
-**4 designs** · 9 block occurrences · [Browse numbered examples](example/README.md)
+**4 designs** · 9 uses · [Browse numbered examples](example/README.md)
 
 ## More specific functions
 

@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# FT231XS ? · Example 1
+# Usb uart · FTS31XS-U · Example 1
 
 [functional_block_communication_usb_uart_ft231xs_unresolved](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,17 @@ Source · sparkfun / xbee_explorer / spar_11697
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [XBee Explorer Dongle · cd881f](../../../oomp_project_github_sparkfun_xbee_explorer_dongle_xbee_explorer_dongle_current/README.md#inside-the-board) | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cd881f&block=B3) | layout_001 | U4, C14, C11 | pilot |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on cd881f B3">](circuit.svg)
+
+Diagram from cd881f · B3. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| cd881f | U4 · VCCIO | Local bypass · C11 0.1uF · 3V-INT to GND | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cd881f&block=B3) |
+| cd881f | U4 · VCC | Local bypass · C14 0.1uF · 5V to GND | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cd881f&block=B3) |
 
 ## Components
 

@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [clock](../functional_block_clock/README.md) / [timer](../functional_block_clock_timer/README.md) / [7556](../functional_block_clock_timer_7556/README.md)
 
-**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
+**1 design** · 1 use · [Browse numbered examples](example/README.md)
 
 ## Examples
 

@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [analog](../functional_block_analog/README.md) / [transistor](../functional_block_analog_transistor/README.md)
 
-**379 designs** · 419 block occurrences · [Browse numbered examples](example/README.md)
+**379 designs** · 419 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

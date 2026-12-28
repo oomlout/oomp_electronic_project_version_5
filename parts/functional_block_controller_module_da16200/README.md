@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [controller](../functional_block_controller/README.md) / [module](../functional_block_controller_module/README.md) / [da16200](../functional_block_controller_module_da16200/README.md)
 
-**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
+**1 design** · 1 use · [Browse numbered examples](example/README.md)
 
 ## Examples
 

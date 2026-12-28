@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [battery](../functional_block_battery/README.md) / [charger](../functional_block_battery_charger/README.md)
 
-**66 designs** · 81 block occurrences · [Browse numbered examples](example/README.md)
+**66 designs** · 81 uses · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0002/circuit.svg" alt="Circuit from example_0002">](example/example_0002/README.md)
 
 ## More specific functions
 

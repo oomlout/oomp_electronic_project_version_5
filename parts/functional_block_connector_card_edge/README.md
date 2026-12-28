@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [card_edge](../functional_block_connector_card_edge/README.md)
 
-**8 designs** · 8 block occurrences · [Browse numbered examples](example/README.md)
+[Browse connectors by use, pitch and rows](../../navigation/functional_block/connector/README.md)
+
+**8 designs** · 8 uses · [Browse numbered examples](example/README.md)
 
 ## More specific functions
 

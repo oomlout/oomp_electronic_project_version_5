@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [display](../functional_block_display/README.md) / [controller](../functional_block_display_controller/README.md) / [ra8875](../functional_block_display_controller_ra8875/README.md)
 
-**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
+**1 design** · 1 use · [Browse numbered examples](example/README.md)
 
 ## Examples
 

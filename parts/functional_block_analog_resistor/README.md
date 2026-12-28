@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [analog](../functional_block_analog/README.md) / [resistor](../functional_block_analog_resistor/README.md)
 
-**1,411 designs** · 1,547 block occurrences · [Browse numbered examples](example/README.md)
+**1,411 designs** · 1,547 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

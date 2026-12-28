@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [de9](../functional_block_connector_de9/README.md)
 
-**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
+[Browse connectors by use, pitch and rows](../../navigation/functional_block/connector/README.md)
+
+**2 designs** · 2 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

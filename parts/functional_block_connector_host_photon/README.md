@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [host](../functional_block_connector_host/README.md) / [photon](../functional_block_connector_host_photon/README.md)
 
-**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
+[Browse connectors by use, pitch and rows](../../navigation/functional_block/connector/README.md)
+
+**3 designs** · 3 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

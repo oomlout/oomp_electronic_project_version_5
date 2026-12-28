@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [analog](../functional_block_analog/README.md) / [converter](../functional_block_analog_converter/README.md) / [mcp4725](../functional_block_analog_converter_mcp4725/README.md)
 
-**4 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
+**4 designs** · 4 uses · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0001/circuit.svg" alt="Circuit from example_0001">](example/example_0001/README.md)
 
 ## Examples
 

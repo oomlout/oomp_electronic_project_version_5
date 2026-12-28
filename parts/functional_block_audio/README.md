@@ -5,12 +5,12 @@
 
 ## More specific functions
 
-- [Adc](../functional_block_audio_adc/README.md)
+- [ADC](../functional_block_audio_adc/README.md)
 - [Amplifier](../functional_block_audio_amplifier/README.md)
 - [Buzzer](../functional_block_audio_buzzer/README.md)
 - [Codec](../functional_block_audio_codec/README.md)
 - [Coupling](../functional_block_audio_coupling/README.md)
-- [Dac](../functional_block_audio_dac/README.md)
+- [DAC](../functional_block_audio_dac/README.md)
 - [Decoder](../functional_block_audio_decoder/README.md)
 - [Filter](../functional_block_audio_filter/README.md)
 - [Input](../functional_block_audio_input/README.md)

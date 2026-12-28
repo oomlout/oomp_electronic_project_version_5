@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Dac examples
+# DAC examples
 
 [Parent function](../README.md) · 5 distinct designs · 5 occurrences
 

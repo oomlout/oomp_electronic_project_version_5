@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [controller](../functional_block_controller/README.md) / [microcontroller](../functional_block_controller_microcontroller/README.md) / [atmega32](../functional_block_controller_microcontroller_atmega32/README.md)
 
-**10 designs** · 10 block occurrences · [Browse numbered examples](example/README.md)
+**10 designs** · 10 uses · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0001/circuit.svg" alt="Circuit from example_0001">](example/example_0001/README.md)
 
 ## Examples
 

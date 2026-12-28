@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [fpc](../functional_block_connector_fpc/README.md) / [eyespi](../functional_block_connector_fpc_eyespi/README.md)
 
-**6 designs** · 13 block occurrences · [Browse numbered examples](example/README.md)
+[Browse connectors by use, pitch and rows](../../navigation/functional_block/connector/README.md)
+
+**6 designs** · 13 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

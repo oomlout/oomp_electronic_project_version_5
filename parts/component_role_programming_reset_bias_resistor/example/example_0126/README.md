@@ -1,0 +1,21 @@
+<!-- atlas-category:start -->
+# Reset bias resistor · ft231x breakout
+
+[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Reset and programming](../../../component_role_programming/README.md) / [Reset bias resistor](../../README.md)
+
+component_role_programming_reset_bias_resistor · example_0126 · 597d60
+
+Sets the reset line's resting voltage.
+
+[Board overview](../../../oomp_project_github_sparkfun_ft231_x_breakout_ft231x_breakout_current/README.md) · [Board pattern](../../../board_pattern_usb_uart/example/example_0003/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_ft231_x_breakout_ft231x_breakout_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+
+The sketch illustrates the general role. The table records this particular circuit.
+
+[![Reset bias resistor principle](summary.svg)](summary.svg)
+
+| Reference | Value or footprint | Pin → net | Evidence | Circuit |
+|---|---|---|---|---|
+| R6 | 10k | 1 → RESET, 2 → VOUT | Reset connected to VOUT | [B3](../../../functional_block_level_translation_mosfet_reset/example/example_0001/README.md) |
+
+Verify a direct path from the reset pin through the resistor to supply or ground. These are CAD observations. Verify compatibility and fitted options separately.
+<!-- atlas-category:end -->

@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# RP2040_QFN56 · Example 17
+# Microcontroller · RP2040_QFN56 · Example 17
 
 [functional_block_controller_microcontroller_rp2040](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,18 @@ Source · adafruit / adaf_faf9a0
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Adafruit Feather RP2040 Original · faf9a0](../../../oomp_project_github_adafruit_adafruit_feather_rp2040_pcb_adafruit_feather_rp2040_original_current/README.md#inside-the-board) | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=faf9a0&block=B5) | layout_001 | IC1, C12, C13, C14, C6, C7, C10, C8 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on faf9a0 B5">](circuit.svg)
+
+Diagram from faf9a0 · B5. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| faf9a0 | IC1 · DVDD | Local bypass · C6 0.1uF · 1.2V to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=faf9a0&block=B5) |
+| faf9a0 | IC1 · DVDD | Local bypass · C7 0.1uF · 1.2V to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=faf9a0&block=B5) |
+| faf9a0 | IC1 · DVDD | Local bypass · C8 1uF · 1.2V to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=faf9a0&block=B5) |
 
 ## Components
 

@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [clock](../functional_block_clock/README.md) / [oscillator](../functional_block_clock_oscillator/README.md)
 
-**9 designs** · 10 block occurrences · [Browse numbered examples](example/README.md)
+**9 designs** · 10 uses · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0008/circuit.svg" alt="Circuit from example_0008">](example/example_0008/README.md)
 
 ## More specific functions
 

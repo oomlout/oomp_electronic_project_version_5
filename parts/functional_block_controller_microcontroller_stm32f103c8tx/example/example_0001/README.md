@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# STM32F103C8Tx · Example 1
+# Microcontroller · STM32F103C8Tx · Example 1
 
 [functional_block_controller_microcontroller_stm32f103c8tx](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,19 @@ Source · hanqaqa / hanq_d245e1
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [STM32F103 Bluepill · d245e1](../../../oomp_project_github_hanqaqa_easyduino_stm32f103_bluepill_current/README.md#inside-the-board) | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d245e1&block=B6) | layout_001 | U2, C2, C3, C4 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on d245e1 B6">](circuit.svg)
+
+Diagram from d245e1 · B6. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| d245e1 | U2 · VDD | Local bypass · C1 100nF · +3.3V to GND (inferred, 1.71 mm) | [B17](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d245e1&block=B17) |
+| d245e1 | U2 · VDDA | Local bypass · C2 100nF · +3.3V to GND | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d245e1&block=B6) |
+| d245e1 | U2 · VDD | Local bypass · C3 100nF · +3.3V to GND | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d245e1&block=B6) |
+| d245e1 | U2 · VDD | Local bypass · C4 1uF · +3.3V to GND | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d245e1&block=B6) |
 
 ## Components
 

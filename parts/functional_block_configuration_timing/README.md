@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [configuration](../functional_block_configuration/README.md) / [timing](../functional_block_configuration_timing/README.md)
 
-**6 designs** · 6 block occurrences · [Browse numbered examples](example/README.md)
+**6 designs** · 6 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

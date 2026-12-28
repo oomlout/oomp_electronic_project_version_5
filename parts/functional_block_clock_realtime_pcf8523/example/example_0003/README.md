@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Backup clock · Example 3
+# Realtime · RTC_PCF8523/T · Example 3
 
 [functional_block_clock_realtime_pcf8523](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · adafruit / adaf_45a2c8
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Adafruit Pi Cowbell Adalogger · 45a2c8](../../../oomp_project_github_adafruit_adafruit_pi_cowbell_adalogger_pcb_adafruit_pi_cowbell_adalogger_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=45a2c8&block=B1) | layout_001 | IC1, Q1, R3, C1 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 45a2c8 B1">](circuit.svg)
+
+Diagram from 45a2c8 · B1. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 45a2c8 | IC1 · VDD | Local bypass · C1 10uF · Net-(IC1-VDD) to GND | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=45a2c8&block=B1) |
 
 ## Components
 

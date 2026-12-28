@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [controller](../functional_block_controller/README.md) / [module](../functional_block_controller_module/README.md) / [artemis](../functional_block_controller_module_artemis/README.md)
 
-**11 designs** · 12 block occurrences · [Browse numbered examples](example/README.md)
+**11 designs** · 12 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

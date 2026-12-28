@@ -3,7 +3,11 @@
 
 [functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [header](../functional_block_connector_header/README.md) / [uart_six](../functional_block_connector_header_uart_six/README.md)
 
-**4 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
+A header exposes board signals on a row or grid of contacts. Compare the purpose, pitch and pin order before connecting another board.
+
+[Browse connectors by use, pitch and rows](../../navigation/functional_block/connector/README.md)
+
+**4 designs** · 4 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

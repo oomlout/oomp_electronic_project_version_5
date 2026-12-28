@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# HT16K33 scan · Example 14
+# Led driver · 28-SOIC · Example 14
 
 [functional_block_display_led_driver_ht16k33](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · adafruit / adaf_e34631
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Adafruit HT16 K33 breakout · e34631](../../../oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_ht16_k33_breakout_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e34631&block=B1) | layout_001 | U2, C1 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on e34631 B1">](circuit.svg)
+
+Diagram from e34631 · B1. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| e34631 | U2 · VDD | Local bypass · C1 10uF · VDD to GND | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e34631&block=B1) |
 
 ## Components
 

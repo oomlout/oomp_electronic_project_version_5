@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [i2c](../functional_block_communication_i2c/README.md) / [buffer](../functional_block_communication_i2c_buffer/README.md) / [tca4307](../functional_block_communication_i2c_buffer_tca4307/README.md)
 
-**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
+**1 design** · 1 use · [Browse numbered examples](example/README.md)
 
 ## Examples
 

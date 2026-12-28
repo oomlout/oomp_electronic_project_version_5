@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [radio](../functional_block_communication_radio/README.md) / [bluetooth](../functional_block_communication_radio_bluetooth/README.md)
 
-**6 designs** · 7 block occurrences · [Browse numbered examples](example/README.md)
+**6 designs** · 7 uses · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0002/circuit.svg" alt="Circuit from example_0002">](example/example_0002/README.md)
 
 ## More specific functions
 

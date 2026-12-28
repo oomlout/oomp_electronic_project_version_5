@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [electrical_standoff](../functional_block_connector_electrical_standoff/README.md)
 
-**37 designs** · 84 block occurrences · [Browse numbered examples](example/README.md)
+[Browse connectors by use, pitch and rows](../../navigation/functional_block/connector/README.md)
+
+**37 designs** · 84 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

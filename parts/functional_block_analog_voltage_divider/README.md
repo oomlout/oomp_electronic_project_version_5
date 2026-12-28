@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [analog](../functional_block_analog/README.md) / [voltage_divider](../functional_block_analog_voltage_divider/README.md)
 
-**5 designs** · 5 block occurrences · [Browse numbered examples](example/README.md)
+**5 designs** · 5 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

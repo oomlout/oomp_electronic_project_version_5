@@ -1,0 +1,21 @@
+<!-- atlas-category:start -->
+# Output bypass capacitor · Micro Mod Asset Tracker
+
+[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Output bypass capacitor](../../README.md)
+
+component_role_power_supply_output_bypass_capacitor · example_0607 · f72512
+
+Supplies short load transients on the output side.
+
+[Board overview](../../../oomp_project_github_sparkfun_micro_mod_asset_tracker_micro_mod_asset_tracker_current/README.md) · [Board pattern](../../../board_pattern_radio_cellular/example/example_0005/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_micro_mod_asset_tracker_micro_mod_asset_tracker_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+
+The sketch illustrates the general role. The table records this particular circuit.
+
+[![Output bypass capacitor principle](summary.svg)](summary.svg)
+
+| Reference | Value or footprint | Pin → net | Evidence | Circuit |
+|---|---|---|---|---|
+| C53 | 1.0uF | 1 → 1.8V, 2 → GND | Recorded association with U14 at OUT on 1.8V | [B14](../../../functional_block_power_supply_linear_regulator_sp6214/example/example_0010/README.md) |
+
+Confirm the regulator output, return and local intent before assigning the role. These are CAD observations. Verify compatibility and fitted options separately.
+<!-- atlas-category:end -->

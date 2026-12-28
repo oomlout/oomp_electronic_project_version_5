@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [battery](../functional_block_battery/README.md) / [coin_cell](../functional_block_battery_coin_cell/README.md)
 
-**41 designs** · 57 block occurrences · [Browse numbered examples](example/README.md)
+**41 designs** · 57 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

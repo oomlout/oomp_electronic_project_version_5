@@ -3,6 +3,8 @@
 
 [functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md)
 
+[Browse connectors by use, pitch and rows](../../navigation/functional_block/connector/README.md)
+
 ## More specific functions
 
 - [Alligator](../functional_block_connector_alligator/README.md)
@@ -40,7 +42,7 @@
 - [I²C](../functional_block_connector_i2c/README.md)
 - [Infrared](../functional_block_connector_infrared/README.md)
 - [Ipod](../functional_block_connector_ipod/README.md)
-- [Jst](../functional_block_connector_jst/README.md)
+- [JST](../functional_block_connector_jst/README.md)
 - [Microbit](../functional_block_connector_microbit/README.md)
 - [Micromod](../functional_block_connector_micromod/README.md)
 - [Microsd card edge](../functional_block_connector_microsd_card_edge/README.md)
@@ -59,7 +61,7 @@
 - [Prototype strip](../functional_block_connector_prototype_strip/README.md)
 - [Qwiic](../functional_block_connector_qwiic/README.md)
 - [Raspberry pi](../functional_block_connector_raspberry_pi/README.md)
-- [Rf](../functional_block_connector_rf/README.md)
+- [RF](../functional_block_connector_rf/README.md)
 - [Satellite](../functional_block_connector_satellite/README.md)
 - [Sd card](../functional_block_connector_sd_card/README.md)
 - [Sd card edge](../functional_block_connector_sd_card_edge/README.md)
@@ -76,7 +78,7 @@
 - [Test fixture](../functional_block_connector_test_fixture/README.md)
 - [Touchscreen](../functional_block_connector_touchscreen/README.md)
 - [Trrs](../functional_block_connector_trrs/README.md)
-- [Uart](../functional_block_connector_uart/README.md)
+- [UART](../functional_block_connector_uart/README.md)
 - [Updi](../functional_block_connector_updi/README.md)
 - [USB](../functional_block_connector_usb/README.md)
 - [Wiichuck](../functional_block_connector_wiichuck/README.md)

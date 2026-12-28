@@ -3,7 +3,11 @@
 
 [functional_block](../functional_block/README.md) / [analog](../functional_block_analog/README.md) / [multiplexer](../functional_block_analog_multiplexer/README.md)
 
-**12 designs** · 12 block occurrences · [Browse numbered examples](example/README.md)
+A multiplexer selects one of several analog inputs and routes it to a shared output.
+
+**12 designs** · 12 uses · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0009/circuit.svg" alt="Circuit from example_0009">](example/example_0009/README.md)
 
 ## More specific functions
 

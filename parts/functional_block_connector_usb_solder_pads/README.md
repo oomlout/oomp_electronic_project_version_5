@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [usb](../functional_block_connector_usb/README.md) / [solder_pads](../functional_block_connector_usb_solder_pads/README.md)
 
-**1 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
+[Browse connectors by use, pitch and rows](../../navigation/functional_block/connector/README.md)
+
+**1 design** · 3 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

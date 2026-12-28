@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [clock](../functional_block_clock/README.md) / [crystal_network](../functional_block_clock_crystal_network/README.md)
 
-**26 designs** · 31 block occurrences · [Browse numbered examples](example/README.md)
+**26 designs** · 31 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [configuration](../functional_block_configuration/README.md) / [voltage_select](../functional_block_configuration_voltage_select/README.md)
 
-**4 designs** · 5 block occurrences · [Browse numbered examples](example/README.md)
+**4 designs** · 5 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

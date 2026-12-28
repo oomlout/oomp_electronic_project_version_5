@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [clock](../functional_block_clock/README.md) / [resonator](../functional_block_clock_resonator/README.md)
 
-**43 designs** · 53 block occurrences · [Browse numbered examples](example/README.md)
+**43 designs** · 53 uses · [Browse numbered examples](example/README.md)
 
 ## More specific functions
 

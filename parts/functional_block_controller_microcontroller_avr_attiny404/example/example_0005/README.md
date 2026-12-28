@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# ATtiny404 · Example 5
+# Microcontroller · ATTINY404-SSNR · Example 5
 
 [functional_block_controller_microcontroller_avr_attiny404](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -30,6 +30,38 @@ Source · soldered_electronics / sold_97558d
 | [MQ8 Breakout qwiic · f76a6c](../../../oomp_project_github_soldered_electronics_hydrogen_sensor_mq8_breakout_qwiic_hardware_design_sensor_gas_mq8_qwiic_current/README.md#inside-the-board) | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f76a6c&block=B3) | layout_001 | U4, C4 | proposed |
 | [MQ9 Breakout easyC · 72f6a9](../../../oomp_project_github_soldered_electronics_co_flammable_gasses_sensor_mq9_breakout_with_easy_c_hardware_design_sensor_gas_mq9_easyc_current/README.md#inside-the-board) | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=72f6a9&block=B3) | layout_001 | U4, C4 | proposed |
 | [MQ9 Breakout qwiic · f8cbcd](../../../oomp_project_github_soldered_electronics_co_flammable_gasses_sensor_mq9_breakout_qwiic_hardware_design_sensor_gas_mq9_qwiic_current/README.md#inside-the-board) | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8cbcd&block=B3) | layout_001 | U4, C4 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 97558d B3">](circuit.svg)
+
+Diagram from 97558d · B3. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 97558d | U4 · VDD | Local bypass · C4 100n · 5V to GND | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=97558d&block=B3) |
+| a04f90 | U4 · VDD | Local bypass · C4 100n · 5V to GND | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a04f90&block=B3) |
+| 310297 | U4 · VDD | Local bypass · C4 100n · 5V to GND | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=310297&block=B3) |
+| 090878 | U4 · VDD | Local bypass · C4 100n · 5V to GND | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=090878&block=B3) |
+| 8df2e0 | U4 · VDD | Local bypass · C4 100n · 5V to GND | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8df2e0&block=B3) |
+| 4cec37 | U4 · VDD | Local bypass · C4 100n · 5V to GND | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4cec37&block=B3) |
+| 84738c | U4 · VDD | Local bypass · C4 0.1uF · 5V to GND | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=84738c&block=B3) |
+| 0eba21 | U4 · VDD | Local bypass · C4 0.1uF · 5V to GND | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0eba21&block=B3) |
+| 3f0d33 | U4 · VDD | Local bypass · C4 100n · 5V to GND | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3f0d33&block=B3) |
+| 7e6877 | U4 · VDD | Local bypass · C4 100n · 5V to GND | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7e6877&block=B3) |
+| 999ce6 | U4 · VDD | Local bypass · C4 100n · 5V to GND | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=999ce6&block=B3) |
+| 04eb2f | U4 · VDD | Local bypass · C4 100n · 5V to GND | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=04eb2f&block=B3) |
+| cdf22b | U4 · VDD | Local bypass · C4 100n · 5V to GND | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cdf22b&block=B3) |
+| 9483ed | U4 · VDD | Local bypass · C4 100n · 5V to GND | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9483ed&block=B3) |
+| 6a2490 | U4 · VDD | Local bypass · C4 100n · 5V to GND | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6a2490&block=B3) |
+| 0e6730 | U4 · VDD | Local bypass · C4 100n · 5V to GND | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0e6730&block=B3) |
+| c112c8 | U4 · VDD | Local bypass · C4 100n · 5V to GND | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c112c8&block=B3) |
+| 7eb748 | U4 · VDD | Local bypass · C4 100n · 5V to GND | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7eb748&block=B3) |
+| 551779 | U4 · VDD | Local bypass · C4 100n · 5V to GND | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=551779&block=B3) |
+| e6b25d | U4 · VDD | Local bypass · C4 100n · 5V to GND | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e6b25d&block=B3) |
+| f76a6c | U4 · VDD | Local bypass · C4 100n · 5V to GND | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f76a6c&block=B3) |
+| 72f6a9 | U4 · VDD | Local bypass · C4 100n · 5V to GND | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=72f6a9&block=B3) |
+| f8cbcd | U4 · VDD | Local bypass · C4 100n · 5V to GND | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8cbcd&block=B3) |
 
 ## Components
 

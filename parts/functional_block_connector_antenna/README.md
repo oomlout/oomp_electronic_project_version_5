@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [antenna](../functional_block_connector_antenna/README.md)
 
-**24 designs** · 26 block occurrences · [Browse numbered examples](example/README.md)
+[Browse connectors by use, pitch and rows](../../navigation/functional_block/connector/README.md)
+
+**24 designs** · 26 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

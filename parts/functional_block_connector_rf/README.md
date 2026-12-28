@@ -1,9 +1,11 @@
 <!-- block-examples:start -->
-# Rf
+# RF
 
 [functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [rf](../functional_block_connector_rf/README.md)
 
-**22 designs** · 24 block occurrences · [Browse numbered examples](example/README.md)
+[Browse connectors by use, pitch and rows](../../navigation/functional_block/connector/README.md)
+
+**22 designs** · 24 uses · [Browse numbered examples](example/README.md)
 
 ## More specific functions
 

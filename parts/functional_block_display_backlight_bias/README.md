@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [display](../functional_block_display/README.md) / [backlight_bias](../functional_block_display_backlight_bias/README.md)
 
-**9 designs** · 9 block occurrences · [Browse numbered examples](example/README.md)
+**9 designs** · 9 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

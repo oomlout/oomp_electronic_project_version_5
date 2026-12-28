@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [data_conversion](../functional_block_data_conversion/README.md) / [adc](../functional_block_data_conversion_adc/README.md) / [ads1015](../functional_block_data_conversion_adc_ads1015/README.md)
 
-**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
+**1 design** · 1 use · [Browse numbered examples](example/README.md)
 
 ## Examples
 

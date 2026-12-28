@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [audio](../functional_block_audio/README.md) / [spectrum_analyzer](../functional_block_audio_spectrum_analyzer/README.md) / [msgeq7](../functional_block_audio_spectrum_analyzer_msgeq7/README.md)
 
-**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
+**2 designs** · 2 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [terminal](../functional_block_connector_terminal/README.md)
 
-**260 designs** · 283 block occurrences · [Browse numbered examples](example/README.md)
+[Browse connectors by use, pitch and rows](../../navigation/functional_block/connector/README.md)
+
+**260 designs** · 283 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

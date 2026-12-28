@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Atsamd21e · Example 3
+# Microcontroller · ATSAMD21E · Example 3
 
 [functional_block_controller_microcontroller_atsamd21e](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · adafruit / adaf_400ede_b3
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Adafruit Pixel Trinkey · 400ede](../../../oomp_project_github_adafruit_adafruit_pixel_trinkey_pcb_adafruit_pixel_trinkey_current/README.md#inside-the-board) | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=400ede&block=B3) | layout_001 | IC3, C4, C5 | partial |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 400ede B3">](circuit.svg)
+
+Diagram from 400ede · B3. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 400ede | IC3 · VDDA | Local bypass · C4 1uF · 3.3V to GND | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=400ede&block=B3) |
 
 ## Components
 

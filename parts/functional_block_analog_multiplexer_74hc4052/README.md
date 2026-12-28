@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [analog](../functional_block_analog/README.md) / [multiplexer](../functional_block_analog_multiplexer/README.md) / [74hc4052](../functional_block_analog_multiplexer_74hc4052/README.md)
 
-**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
+A multiplexer selects one of several analog inputs and routes it to a shared output.
+
+**1 design** · 1 use · [Browse numbered examples](example/README.md)
 
 ## Examples
 

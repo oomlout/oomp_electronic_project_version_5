@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [analog](../functional_block_analog/README.md) / [capacitor](../functional_block_analog_capacitor/README.md)
 
-**1,865 designs** · 2,357 block occurrences · [Browse numbered examples](example/README.md)
+**1,865 designs** · 2,357 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [clock](../functional_block_clock/README.md) / [generator](../functional_block_clock_generator/README.md) / [si5351](../functional_block_clock_generator_si5351/README.md)
 
-**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
+**1 design** · 1 use · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0001/circuit.svg" alt="Circuit from example_0001">](example/example_0001/README.md)
 
 ## Examples
 

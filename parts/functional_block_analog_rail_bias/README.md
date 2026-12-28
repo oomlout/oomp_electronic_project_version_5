@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [analog](../functional_block_analog/README.md) / [rail_bias](../functional_block_analog_rail_bias/README.md)
 
-**2,241 designs** · 2,672 block occurrences · [Browse numbered examples](example/README.md)
+**2,241 designs** · 2,672 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

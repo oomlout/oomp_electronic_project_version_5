@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [audio](../functional_block_audio/README.md) / [speech_synthesizer](../functional_block_audio_speech_synthesizer/README.md)
 
-**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
+**1 design** · 1 use · [Browse numbered examples](example/README.md)
 
 ## Examples
 

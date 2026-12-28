@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# ATTINY85-20S · Example 2
+# Microcontroller · ATTINY85-20S · Example 2
 
 [functional_block_controller_microcontroller_attiny8520](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · adafruit / adaf_ca1156
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Adafruit Trinket 3.3 V · ca1156](../../../oomp_project_github_adafruit_adafruit_trinket_pcb_adafruit_trinket_3_3_v_current/README.md#inside-the-board) | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca1156&block=B5) | layout_001 | IC3, C8 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on ca1156 B5">](circuit.svg)
+
+Diagram from ca1156 · B5. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| ca1156 | IC3 · VCC | Local bypass · C8 10uF · +3V3 to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca1156&block=B5) |
 
 ## Components
 

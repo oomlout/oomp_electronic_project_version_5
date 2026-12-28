@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [configuration](../functional_block_configuration/README.md) / [address](../functional_block_configuration_address/README.md) / [switch](../functional_block_configuration_address_switch/README.md)
 
-**2 designs** · 31 block occurrences · [Browse numbered examples](example/README.md)
+**2 designs** · 31 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

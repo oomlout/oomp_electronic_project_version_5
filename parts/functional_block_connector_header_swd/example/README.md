@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Swd examples
+# SWD examples
 
 [Parent function](../README.md) · 48 distinct designs · 55 occurrences
 

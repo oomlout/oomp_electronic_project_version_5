@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [controller](../functional_block_controller/README.md) / [microcontroller](../functional_block_controller_microcontroller/README.md) / [esp32](../functional_block_controller_microcontroller_esp32/README.md)
 
-**57 designs** · 58 block occurrences · [Browse numbered examples](example/README.md)
+**57 designs** · 58 uses · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0026/circuit.svg" alt="Circuit from example_0026">](example/example_0026/README.md)
 
 ## Examples
 

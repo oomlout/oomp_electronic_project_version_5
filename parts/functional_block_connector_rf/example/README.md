@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Rf examples
+# RF examples
 
 [Parent function](../README.md) · 22 distinct designs · 24 occurrences
 

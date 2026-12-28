@@ -1,9 +1,13 @@
 <!-- block-examples:start -->
-# Jst
+# JST
 
 [functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [jst](../functional_block_connector_jst/README.md)
 
-**141 designs** · 176 block occurrences · [Browse numbered examples](example/README.md)
+JST covers several connector series. Confirm the series, pitch, polarity and contact count before choosing a cable.
+
+[Browse connectors by use, pitch and rows](../../navigation/functional_block/connector/README.md)
+
+**141 designs** · 176 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

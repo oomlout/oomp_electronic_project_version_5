@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [analog](../functional_block_analog/README.md) / [adc](../functional_block_analog_adc/README.md) / [hx711](../functional_block_analog_adc_hx711/README.md)
 
-**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
+An analog-to-digital converter turns a voltage into a digital reading. Check the input range and reference before comparing readings.
+
+**2 designs** · 2 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

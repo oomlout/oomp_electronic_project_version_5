@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [audio](../functional_block_audio/README.md) / [dac](../functional_block_audio_dac/README.md) / [pcm5100](../functional_block_audio_dac_pcm5100/README.md)
 
-**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
+**1 design** · 1 use · [Browse numbered examples](example/README.md)
 
 ## Examples
 

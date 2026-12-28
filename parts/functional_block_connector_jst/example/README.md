@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Jst examples
+# JST examples
 
 [Parent function](../README.md) · 141 distinct designs · 176 occurrences
 

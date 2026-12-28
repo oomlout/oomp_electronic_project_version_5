@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [speaker](../functional_block_connector_speaker/README.md)
 
-**10 designs** · 10 block occurrences · [Browse numbered examples](example/README.md)
+[Browse connectors by use, pitch and rows](../../navigation/functional_block/connector/README.md)
+
+**10 designs** · 10 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [configuration](../functional_block_configuration/README.md) / [pullup](../functional_block_configuration_pullup/README.md)
 
-**52 designs** · 83 block occurrences · [Browse numbered examples](example/README.md)
+**52 designs** · 83 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

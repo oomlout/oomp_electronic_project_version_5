@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [buffer](../functional_block_communication_buffer/README.md)
 
-**12 designs** · 12 block occurrences · [Browse numbered examples](example/README.md)
+**12 designs** · 12 uses · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0007/circuit.svg" alt="Circuit from example_0007">](example/example_0007/README.md)
 
 ## More specific functions
 

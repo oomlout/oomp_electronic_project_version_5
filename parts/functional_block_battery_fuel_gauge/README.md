@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [battery](../functional_block_battery/README.md) / [fuel_gauge](../functional_block_battery_fuel_gauge/README.md)
 
-**34 designs** · 38 block occurrences · [Browse numbered examples](example/README.md)
+**34 designs** · 38 uses · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0015/circuit.svg" alt="Circuit from example_0015">](example/example_0015/README.md)
 
 ## More specific functions
 

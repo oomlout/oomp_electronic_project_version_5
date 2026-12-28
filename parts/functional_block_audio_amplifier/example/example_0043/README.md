@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Stereo output · Example 43
+# Amplifier · TPA6111 · Example 43
 
 [functional_block_audio_amplifier](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · sparkfun / spar_55f248
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Spark Fun Si4707 Breakout · 55f248](../../../oomp_project_github_sparkfun_si4707_breakout_spark_fun_si4707_breakout_current/README.md#inside-the-board) | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=55f248&block=B3) | layout_001 | U3, R9, R10, R11, R12, C3, C4, C8, C9, C10, L2, L3 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 55f248 B3">](circuit.svg)
+
+Diagram from 55f248 · B3. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 55f248 | U3 · VDD | Local bypass · C11 0.1uF · 3.3V to GND (inferred, 2.90 mm) | [B17](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=55f248&block=B17) |
 
 ## Components
 

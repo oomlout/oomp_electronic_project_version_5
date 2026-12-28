@@ -3,7 +3,11 @@
 
 [functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [power](../functional_block_connector_power/README.md) / [barrel](../functional_block_connector_power_barrel/README.md)
 
-**14 designs** · 16 block occurrences · [Browse numbered examples](example/README.md)
+The connector carries power. Verify polarity, ratings and whether the board supplies or receives power.
+
+[Browse connectors by use, pitch and rows](../../navigation/functional_block/connector/README.md)
+
+**14 designs** · 16 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

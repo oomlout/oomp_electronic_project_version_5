@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [battery](../functional_block_battery/README.md) / [backup](../functional_block_battery_backup/README.md)
 
-**30 designs** · 40 block occurrences · [Browse numbered examples](example/README.md)
+**30 designs** · 40 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

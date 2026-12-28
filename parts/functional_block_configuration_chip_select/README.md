@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [configuration](../functional_block_configuration/README.md) / [chip_select](../functional_block_configuration_chip_select/README.md)
 
-**29 designs** · 29 block occurrences · [Browse numbered examples](example/README.md)
+**29 designs** · 29 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

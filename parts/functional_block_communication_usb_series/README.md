@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [usb](../functional_block_communication_usb/README.md) / [series](../functional_block_communication_usb_series/README.md)
 
-**12 designs** · 12 block occurrences · [Browse numbered examples](example/README.md)
+**12 designs** · 12 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

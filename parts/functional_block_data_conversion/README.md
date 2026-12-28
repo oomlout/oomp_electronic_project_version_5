@@ -5,7 +5,7 @@
 
 ## More specific functions
 
-- [Adc](../functional_block_data_conversion_adc/README.md)
+- [ADC](../functional_block_data_conversion_adc/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

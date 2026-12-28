@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [package_adapter](../functional_block_connector_package_adapter/README.md)
 
-**39 designs** · 39 block occurrences · [Browse numbered examples](example/README.md)
+[Browse connectors by use, pitch and rows](../../navigation/functional_block/connector/README.md)
+
+**39 designs** · 39 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

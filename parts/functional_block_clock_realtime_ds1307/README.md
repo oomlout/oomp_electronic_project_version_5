@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [clock](../functional_block_clock/README.md) / [realtime](../functional_block_clock_realtime/README.md) / [ds1307](../functional_block_clock_realtime_ds1307/README.md)
 
-**7 designs** · 7 block occurrences · [Browse numbered examples](example/README.md)
+**7 designs** · 7 uses · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0002/circuit.svg" alt="Circuit from example_0002">](example/example_0002/README.md)
 
 ## Examples
 

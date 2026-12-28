@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [i2c_pullup](../functional_block_communication_i2c_pullup/README.md)
 
-**10 designs** · 10 block occurrences · [Browse numbered examples](example/README.md)
+**10 designs** · 10 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

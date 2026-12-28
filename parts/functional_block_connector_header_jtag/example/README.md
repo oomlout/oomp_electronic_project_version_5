@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Jtag examples
+# JTAG examples
 
 [Parent function](../README.md) · 2 distinct designs · 2 occurrences
 

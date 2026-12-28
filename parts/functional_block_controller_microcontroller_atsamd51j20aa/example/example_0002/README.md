@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# ATSAMD51J20A-A · Example 2
+# Microcontroller · ATSAMD51J20A-A · Example 2
 
 [functional_block_controller_microcontroller_atsamd51j20aa](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,19 @@ Source · sparkfun / spar_c9570e
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Micro Mod SAMD51 · c9570e](../../../oomp_project_github_sparkfun_micro_mod_processor_board_samd51_micro_mod_samd51_current/README.md#inside-the-board) | [B2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c9570e&block=B2) | layout_001 | U2, C10, C11 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on c9570e B2">](circuit.svg)
+
+Diagram from c9570e · B2. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| c9570e | U2 · VDDIO | Local bypass · C3 0.1uF · 3.3V to GND (inferred, 1.30 mm) | [B13](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c9570e&block=B13) |
+| c9570e | U2 · VDDIO | Local bypass · C5 0.1uF · 3.3V to GND (inferred, 1.16 mm) | [B14](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c9570e&block=B14) |
+| c9570e | U2 · VDDIO | Local bypass · C6 0.1uF · 3.3V to GND (inferred, 1.96 mm) | [B15](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c9570e&block=B15) |
+| c9570e | U2 · VDDIO | Local bypass · C7 0.1uF · 3.3V to GND (inferred, 1.29 mm) | [B16](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c9570e&block=B16) |
 
 ## Components
 

@@ -3,7 +3,11 @@
 
 [functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [usb_uart](../functional_block_communication_usb_uart/README.md) / [ch340](../functional_block_communication_usb_uart_ch340/README.md)
 
-**32 designs** · 44 block occurrences · [Browse numbered examples](example/README.md)
+A USB-to-UART bridge connects a computer to a serial data interface.
+
+**32 designs** · 44 uses · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0003/circuit.svg" alt="Circuit from example_0003">](example/example_0003/README.md)
 
 ## Examples
 

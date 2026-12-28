@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Load cell converter · Example 3
+# Converter · HX711 · Example 3
 
 [functional_block_analog_converter_hx711](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,17 @@ Source · soldered_electronics / sold_6af9ea
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [HX711 Load Cell · 6af9ea](../../../oomp_project_github_soldered_electronics_load_cell_ampfilier_hx711_board_hardware_design_sensor_load_cell_hx711_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6af9ea&block=B1) | layout_001 | U1, C3, C5, C6 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 6af9ea B1">](circuit.svg)
+
+Diagram from 6af9ea · B1. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 6af9ea | U1 · DVDD | Local bypass · C5 100nF · VCC to GND | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6af9ea&block=B1) |
+| 6af9ea | U1 · DVDD | Local bypass · C6 10uF · VCC to GND | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6af9ea&block=B1) |
 
 ## Components
 

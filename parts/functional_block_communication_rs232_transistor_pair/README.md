@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [rs232](../functional_block_communication_rs232/README.md) / [transistor_pair](../functional_block_communication_rs232_transistor_pair/README.md)
 
-**1 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
+**1 design** · 2 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

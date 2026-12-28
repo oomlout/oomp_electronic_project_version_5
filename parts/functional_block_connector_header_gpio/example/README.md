@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Gpio examples
+# GPIO examples
 
 [Parent function](../README.md) · 11 distinct designs · 11 occurrences
 

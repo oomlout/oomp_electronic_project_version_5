@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [analog](../functional_block_analog/README.md) / [rc_filter](../functional_block_analog_rc_filter/README.md) / [differential](../functional_block_analog_rc_filter_differential/README.md)
 
-**7 designs** · 7 block occurrences · [Browse numbered examples](example/README.md)
+**7 designs** · 7 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

@@ -3,6 +3,8 @@
 
 [functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [host](../functional_block_connector_host/README.md)
 
+[Browse connectors by use, pitch and rows](../../navigation/functional_block/connector/README.md)
+
 ## More specific functions
 
 - [Edison](../functional_block_connector_host_edison/README.md)

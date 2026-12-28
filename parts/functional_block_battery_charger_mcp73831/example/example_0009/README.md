@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Cell charger · Example 9
+# Charger · MCP73831T-2ACI/OT · Example 9
 
 [functional_block_battery_charger_mcp73831](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · adafruit / adaf_4cf6f1
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Adafruit Feather RP2040 DVI · 4cf6f1](../../../oomp_project_github_adafruit_adafruit_feather_rp2040_dvi_pcb_adafruit_feather_rp2040_dvi_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4cf6f1&block=B1) | layout_001 | U3, R8 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 4cf6f1 B1">](circuit.svg)
+
+Diagram from 4cf6f1 · B1. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 4cf6f1 | U3 · VBAT | Local bypass · C20 10uF · VBAT to GND (inferred, 1.67 mm) | [B45](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4cf6f1&block=B45) |
 
 ## Components
 

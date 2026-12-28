@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Load cell ADC · Example 2
+# Converter · HX711 · Example 2
 
 [functional_block_analog_converter_hx711](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -9,6 +9,17 @@ Source · soldered_electronics / sold_0b3ba5
 |---|---|---|---|---|
 | [HX711 Load Cell easyC · 0b3ba5](../../../oomp_project_github_soldered_electronics_load_cell_ampfilier_hx711_board_with_easy_c_hardware_design_sensor_load_cell_hx711_easyc_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0b3ba5&block=B1) | layout_001 | U1, Q1, R3, R4, R7, C1, C2, C3 | proposed |
 | [HX711 Load Cell qwiic · 29ad9a](../../../oomp_project_github_soldered_electronics_load_cell_ampfilier_hx711_board_qwiic_hardware_design_sensor_load_cell_hx711_qwiic_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=29ad9a&block=B1) | layout_001 | U1, Q1, R3, R4, R7, C1, C2, C3 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 0b3ba5 B1">](circuit.svg)
+
+Diagram from 0b3ba5 · B1. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 0b3ba5 | U1 · DVDD | Local bypass · C6 10uF · 3V3 to GND (inferred, 2.61 mm) | [B10](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0b3ba5&block=B10) |
+| 29ad9a | U1 · DVDD | Local bypass · C6 10uF · 3V3 to GND (inferred, 2.61 mm) | [B10](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=29ad9a&block=B10) |
 
 ## Components
 
