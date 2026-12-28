@@ -1,9 +1,0 @@
-<!-- block-examples:start -->
-# Configuration resistor network
-
-[Parent function](../../../../../../parts/functional_block_configuration_resistor_network/README.md) · [All examples](../../../../../../parts/functional_block_configuration_resistor_network/example/README.md)
-
-[example_0032 · LIS3DH Breakout](../../../../../../parts/functional_block_configuration_resistor_network/example/example_0032/README.md)
-
-Former path · `functional_block_configuration_resistor_network_adafruit_adaf_17f708`
-<!-- block-examples:end -->

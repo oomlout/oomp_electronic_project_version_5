@@ -1,7 +1,0 @@
-<!-- block-examples:start -->
-# Configuration resistor network
-
-[Parent function](../../../../../parts/functional_block_configuration_resistor_network/README.md) · [All examples](../../../../../parts/functional_block_configuration_resistor_network/example/README.md)
-
-Former path · `functional_block_configuration_resistor_network_sparkfun`
-<!-- block-examples:end -->

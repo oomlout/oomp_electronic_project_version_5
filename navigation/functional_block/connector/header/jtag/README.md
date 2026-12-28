@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Jtag
+# JTAG
 
 [functional_block](../../../README.md) / [connector](../../README.md) / [header](../README.md) / [jtag](README.md)
 

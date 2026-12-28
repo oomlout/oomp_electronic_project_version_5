@@ -1,9 +1,0 @@
-<!-- block-examples:start -->
-# Configuration address bias
-
-[Parent function](../../../../../../parts/functional_block_configuration_address_bias/README.md) · [All examples](../../../../../../parts/functional_block_configuration_address_bias/example/README.md)
-
-[example_0021 · Adafruit MAX9744](../../../../../../parts/functional_block_configuration_address_bias/example/example_0021/README.md)
-
-Former path · `functional_block_configuration_address_bias_adafruit_adaf_b32588`
-<!-- block-examples:end -->

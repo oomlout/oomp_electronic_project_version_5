@@ -1,7 +1,0 @@
-<!-- block-examples:start -->
-# Connector header io
-
-[Parent function](../../../../../../parts/functional_block_connector_header_io/README.md) · [All examples](../../../../../../parts/functional_block_connector_header_io/example/README.md)
-
-Former path · `functional_block_connector_header_io_adafruit`
-<!-- block-examples:end -->

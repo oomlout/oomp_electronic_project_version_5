@@ -5,6 +5,36 @@
 
 [Part record](../../../parts/functional_block_connector/README.md) · [Browse by function](../../../docs/functional_blocks/README.md)
 
+## Connector groups
+
+6,577 connector references on 1,702 boards. [Classification guide](../../../boards/functional_blocks/connectors/README.md)
+
+Choose a use or browse by physical format. Both routes lead to the same numbered examples.
+
+| Group | Boards | Connectors |
+|---|---:|---:|
+| [Arduino shield](arduino_shield/README.md) | 80 | 80 |
+| [CAN](can/README.md) | 4 | 4 |
+| [Data only](data/README.md) | 456 | 853 |
+| [GPIO](gpio/README.md) | 463 | 981 |
+| [Return only](ground/README.md) | 100 | 159 |
+| [Header](header/README.md) | 1,639 | 5,248 |
+| [I²C](i2c/README.md) | 784 | 1,503 |
+| [I²S](i2s/README.md) | 11 | 13 |
+| [ISP](isp/README.md) | 45 | 49 |
+| [JST](jst/README.md) | 740 | 1,329 |
+| [JTAG](jtag/README.md) | 11 | 11 |
+| [One wire](one_wire/README.md) | 2 | 2 |
+| [Power](power/README.md) | 393 | 624 |
+| [Power and data](power_and_data/README.md) | 508 | 783 |
+| [RS-485](rs485/README.md) | 2 | 2 |
+| [SPI](spi/README.md) | 170 | 197 |
+| [SWD](swd/README.md) | 89 | 94 |
+| [UART](uart/README.md) | 216 | 259 |
+| [Unclassified](unclassified/README.md) | 211 | 855 |
+| [UPDI](updi/README.md) | 56 | 59 |
+| [USB](usb/README.md) | 39 | 49 |
+
 ## More specific functions
 
 - [Alligator](alligator/README.md)
@@ -42,7 +72,7 @@
 - [I²C](i2c/README.md)
 - [Infrared](infrared/README.md)
 - [Ipod](ipod/README.md)
-- [Jst](jst/README.md)
+- [JST](jst/README.md)
 - [Microbit](microbit/README.md)
 - [Micromod](micromod/README.md)
 - [Microsd card edge](microsd_card_edge/README.md)
@@ -61,7 +91,7 @@
 - [Prototype strip](prototype_strip/README.md)
 - [Qwiic](qwiic/README.md)
 - [Raspberry pi](raspberry_pi/README.md)
-- [Rf](rf/README.md)
+- [RF](rf/README.md)
 - [Satellite](satellite/README.md)
 - [Sd card](sd_card/README.md)
 - [Sd card edge](sd_card_edge/README.md)
@@ -78,7 +108,7 @@
 - [Test fixture](test_fixture/README.md)
 - [Touchscreen](touchscreen/README.md)
 - [Trrs](trrs/README.md)
-- [Uart](uart/README.md)
+- [UART](uart/README.md)
 - [Updi](updi/README.md)
 - [USB](usb/README.md)
 - [Wiichuck](wiichuck/README.md)

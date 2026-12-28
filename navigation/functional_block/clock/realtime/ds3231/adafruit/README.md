@@ -1,7 +1,0 @@
-<!-- block-examples:start -->
-# Clock realtime ds3231
-
-[Parent function](../../../../../../parts/functional_block_clock_realtime_ds3231/README.md) · [All examples](../../../../../../parts/functional_block_clock_realtime_ds3231/example/README.md)
-
-Former path · `functional_block_clock_realtime_ds3231_adafruit`
-<!-- block-examples:end -->

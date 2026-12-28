@@ -1,9 +1,0 @@
-<!-- block-examples:start -->
-# Configuration pullup
-
-[Parent function](../../../../../../parts/functional_block_configuration_pullup/README.md) · [All examples](../../../../../../parts/functional_block_configuration_pullup/example/README.md)
-
-[example_0003 · Adafruit 1.54in e Ink Breakout](../../../../../../parts/functional_block_configuration_pullup/example/example_0003/README.md)
-
-Former path · `functional_block_configuration_pullup_adafruit_adaf_0ab7f0`
-<!-- block-examples:end -->

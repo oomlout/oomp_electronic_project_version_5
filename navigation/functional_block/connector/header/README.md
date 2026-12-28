@@ -7,6 +7,29 @@
 
 [Header functions and pins](BY_FUNCTION.md)
 
+## Connector groups
+
+5,248 connector references on 1,639 boards. [Classification guide](../../../../boards/functional_blocks/connectors/README.md)
+
+| Group | Boards | Connectors |
+|---|---:|---:|
+| [0.4 mm](0_4_mm/README.md) | 14 | 14 |
+| [1.27 mm](1_27_mm/README.md) | 73 | 76 |
+| [2.54 mm](2_54_mm/README.md) | 1,532 | 4,316 |
+| [2 mm](2_mm/README.md) | 4 | 6 |
+| [3.5 mm](3_5_mm/README.md) | 2 | 2 |
+| [5.08 mm](5_08_mm/README.md) | 1 | 1 |
+| [Multi bank](multi_bank/README.md) | 3 | 3 |
+
+### Examples at this level
+
+- [Page 1 · 0–1 contacts](connectors_001.md) · 150 references
+- [Page 2 · 1 contacts](connectors_002.md) · 150 references
+- [Page 3 · 1 contacts](connectors_003.md) · 150 references
+- [Page 4 · 1 contacts](connectors_004.md) · 150 references
+- [Page 5 · 1–30 contacts](connectors_005.md) · 150 references
+- [Page 6 · 30–160 contacts](connectors_006.md) · 80 references
+
 ## [Examples · 3,055](../../../../parts/functional_block_connector_header/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_connector_header/example/example_0001/README.md) · Adafruit Metro RP2350 · B40
@@ -32,11 +55,11 @@
 - [Feather](feather/README.md)
 - [Floppy](floppy/README.md)
 - [Gnss](gnss/README.md)
-- [Gpio](gpio/README.md)
+- [GPIO](gpio/README.md)
 - [I²C spi seven](i2c_spi_seven/README.md)
 - [Io](io/README.md)
-- [Isp](isp/README.md)
-- [Jtag](jtag/README.md)
+- [ISP](isp/README.md)
+- [JTAG](jtag/README.md)
 - [Led](led/README.md)
 - [Logic](logic/README.md)
 - [Matrix](matrix/README.md)
@@ -55,10 +78,10 @@
 - [Redboard](redboard/README.md)
 - [Spi eleven](spi_eleven/README.md)
 - [Spi tpm 12](spi_tpm_12/README.md)
-- [Swd](swd/README.md)
+- [SWD](swd/README.md)
 - [Teensy](teensy/README.md)
 - [Thing plus](thing_plus/README.md)
-- [Uart](uart/README.md)
+- [UART](uart/README.md)
 - [Uart six](uart_six/README.md)
 - [USB](usb/README.md)
 - [Xbee](xbee/README.md)

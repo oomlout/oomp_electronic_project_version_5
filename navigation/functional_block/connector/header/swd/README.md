@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Swd
+# SWD
 
 [functional_block](../../../README.md) / [connector](../../README.md) / [header](../README.md) / [swd](README.md)
 

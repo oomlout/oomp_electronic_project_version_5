@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Uart
+# UART
 
 [functional_block](../../../README.md) / [connector](../../README.md) / [header](../README.md) / [uart](README.md)
 

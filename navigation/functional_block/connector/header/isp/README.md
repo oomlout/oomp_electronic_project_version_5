@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Isp
+# ISP
 
 [functional_block](../../../README.md) / [connector](../../README.md) / [header](../README.md) / [isp](README.md)
 

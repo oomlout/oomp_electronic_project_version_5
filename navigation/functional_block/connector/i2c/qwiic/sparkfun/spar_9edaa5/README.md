@@ -1,9 +1,0 @@
-<!-- block-examples:start -->
-# Connector i2c qwiic
-
-[Parent function](../../../../../../../parts/functional_block_connector_i2c_qwiic/README.md) · [All examples](../../../../../../../parts/functional_block_connector_i2c_qwiic/example/README.md)
-
-[example_0132 · Qwiic Accelerometer MMA8452 Q](../../../../../../../parts/functional_block_connector_i2c_qwiic/example/example_0132/README.md)
-
-Former path · `functional_block_connector_i2c_qwiic_sparkfun_spar_9edaa5`
-<!-- block-examples:end -->

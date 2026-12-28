@@ -5,6 +5,15 @@
 
 [Part record](../../../../parts/functional_block_connector_i2c/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
+## Connector groups
+
+1,503 connector references on 784 boards. [Classification guide](../../../../boards/functional_blocks/connectors/README.md)
+
+| Group | Boards | Connectors |
+|---|---:|---:|
+| [Header](header/README.md) | 543 | 603 |
+| [JST](jst/README.md) | 531 | 900 |
+
 ## [Examples · 12](../../../../parts/functional_block_connector_i2c/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_connector_i2c/example/example_0001/README.md) · Adafruit Hallowing M4 · B43

@@ -1,9 +1,0 @@
-<!-- block-examples:start -->
-# Communication usb hub
-
-[Parent function](../../../../../../parts/functional_block_communication_usb_hub/README.md) · [All examples](../../../../../../parts/functional_block_communication_usb_hub/example/README.md)
-
-[example_0002 · Spark Fun RTK EVK](../../../../../../parts/functional_block_communication_usb_hub/example/example_0002/README.md)
-
-Former path · `functional_block_communication_usb_hub_sparkfun_spar_01de2e`
-<!-- block-examples:end -->

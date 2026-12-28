@@ -1,9 +1,0 @@
-<!-- block-examples:start -->
-# Configuration strap
-
-[Parent function](../../../../../../parts/functional_block_configuration_strap/README.md) · [All examples](../../../../../../parts/functional_block_configuration_strap/example/README.md)
-
-[example_0826 · SparkFun IoT RedBoard - RP2350](../../../../../../parts/functional_block_configuration_strap/example/example_0826/README.md)
-
-Former path · `functional_block_configuration_strap_sparkfun_spar_933e6f_b53`
-<!-- block-examples:end -->
