@@ -1,14 +1,19 @@
-<!-- functional-block:start -->
-# Clock realtime
+<!-- block-examples:start -->
+# Realtime
 
-Topology · 0 boards · 0 occurrences
+[functional_block](../functional_block/README.md) / [clock](../functional_block_clock/README.md) / [realtime](../functional_block_clock_realtime/README.md)
 
-**Digital** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[clock](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/clock)\_[realtime](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/clock/realtime)
+## More specific functions
 
-[Parent module](../functional_block_clock/README.md) · [All functional blocks](../functional_block/README.md)
+- [Ds1307](../functional_block_clock_realtime_ds1307/README.md)
+- [Ds1337](../functional_block_clock_realtime_ds1337/README.md)
+- [Ds3231](../functional_block_clock_realtime_ds3231/README.md)
+- [Ds3234](../functional_block_clock_realtime_ds3234/README.md)
+- [Pcf85063](../functional_block_clock_realtime_pcf85063/README.md)
+- [Pcf8523](../functional_block_clock_realtime_pcf8523/README.md)
+- [Rv1805](../functional_block_clock_realtime_rv1805/README.md)
+- [Rv3028](../functional_block_clock_realtime_rv3028/README.md)
+- [Rv8803](../functional_block_clock_realtime_rv8803/README.md)
 
-No examples assigned yet.
-
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

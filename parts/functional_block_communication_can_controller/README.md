@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Controller
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [can](../functional_block_communication_can/README.md) / [controller](../functional_block_communication_can_controller/README.md)
 
-[functional_block_communication_can_controller](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 02a790](../oomp_project_github_adafruit_adafruit_rp2040_can_bus_feather_pcb_adafruit_rp2040_can_bus_feather_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_rp2040_can_bus_feather_pcb_adafruit_rp2040_can_bus_feather_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/can/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit RP2040 CAN Bus Feather · B33
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/communication/can/controller/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit RP2040 CAN Bus Feather · 02a790](../oomp_project_github_adafruit_adafruit_rp2040_can_bus_feather_pcb_adafruit_rp2040_can_bus_feather_current/README.md) | [B33](../oomp_project_github_adafruit_adafruit_rp2040_can_bus_feather_pcb_adafruit_rp2040_can_bus_feather_current/oomp_normalized/presentation/functional_blocks.html#B33) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

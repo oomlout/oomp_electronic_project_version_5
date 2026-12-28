@@ -1,24 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # L86
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [gnss](../functional_block_communication_gnss/README.md) / [l86](../functional_block_communication_gnss_l86/README.md)
 
-[functional_block_communication_gnss_l86](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from f7d9d3](../oomp_project_github_soldered_electronics_gnss_gps_l86_m33_breakout_hardware_design_sensor_gnss_l86m33_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_soldered_electronics_gnss_gps_l86_m33_breakout_hardware_design_sensor_gnss_l86m33_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/gnss/README.md)
+- [example_0001](example/example_0001/README.md) · L86-M33 GNSS easyC · B10
+- [example_0002](example/example_0002/README.md) · L86-M33 GNSS · B10
 
-### Subcategories
-
-- [soldered_electronics](../../navigation/functional_block/communication/gnss/l86/soldered_electronics/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [L86-M33 GNSS · f7d9d3](../oomp_project_github_soldered_electronics_gnss_gps_l86_m33_breakout_hardware_design_sensor_gnss_l86m33_current/README.md) | [B10](../oomp_project_github_soldered_electronics_gnss_gps_l86_m33_breakout_hardware_design_sensor_gnss_l86m33_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [L86-M33 GNSS easyC · a40f06](../oomp_project_github_soldered_electronics_gnss_gps_l86_m33_breakout_with_easy_c_hardware_design_sensor_gnss_l86m33_easyc_current/README.md) | [B10](../oomp_project_github_soldered_electronics_gnss_gps_l86_m33_breakout_with_easy_c_hardware_design_sensor_gnss_l86m33_easyc_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

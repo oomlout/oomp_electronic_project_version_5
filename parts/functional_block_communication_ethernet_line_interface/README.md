@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Line interface
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [ethernet](../functional_block_communication_ethernet/README.md) / [line_interface](../functional_block_communication_ethernet_line_interface/README.md)
 
-[functional_block_communication_ethernet_line_interface](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 7eda92](../oomp_project_github_sparkfun_spark_fun_micro_mod_single_pair_ethernet_function_board_adin1110_spark_fun_micro_mod_function_adin1110_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_micro_mod_single_pair_ethernet_function_board_adin1110_spark_fun_micro_mod_function_adin1110_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/ethernet/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun Micro Mod Function ADIN1110 · B1
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/communication/ethernet/line_interface/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Micro Mod Function ADIN1110 · 7eda92](../oomp_project_github_sparkfun_spark_fun_micro_mod_single_pair_ethernet_function_board_adin1110_spark_fun_micro_mod_function_adin1110_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_micro_mod_single_pair_ethernet_function_board_adin1110_spark_fun_micro_mod_function_adin1110_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

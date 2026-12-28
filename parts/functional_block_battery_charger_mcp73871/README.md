@@ -1,24 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Mcp73871
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [battery](../functional_block_battery/README.md) / [charger](../functional_block_battery_charger/README.md) / [mcp73871](../functional_block_battery_charger_mcp73871/README.md)
 
-[functional_block_battery_charger_mcp73871](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from c4fbf5](../oomp_project_github_adafruit_adafruit_power_boost_1000_c_adafruit_power_boost_1000_c_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_power_boost_1000_c_adafruit_power_boost_1000_c_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/battery/charger/README.md)
+- [example_0001](example/example_0001/README.md) · MCP73871 Solar Charger v4 · B1
+- [example_0002](example/example_0002/README.md) · Adafruit Power Boost 1000 C · B6
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/battery/charger/mcp73871/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Power Boost 1000 C · c4fbf5](../oomp_project_github_adafruit_adafruit_power_boost_1000_c_adafruit_power_boost_1000_c_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_power_boost_1000_c_adafruit_power_boost_1000_c_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | partial |
-| [MCP73871 Solar Charger v4 · b00aaf](../oomp_project_github_adafruit_usb_dc_solar_lithium_ion_polymer_charger_mcp73871_solar_charger_v4_current/README.md) | [B1](../oomp_project_github_adafruit_usb_dc_solar_lithium_ion_polymer_charger_mcp73871_solar_charger_v4_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Nina w102
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [radio](../functional_block_communication_radio/README.md) / [nina_w102](../functional_block_communication_radio_nina_w102/README.md)
 
-[functional_block_communication_radio_nina_w102](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from efe82f](../oomp_project_github_adafruit_adafruit_airlift_bitsy_add_on_pcb_adafruit_airlift_bitsy_add_on_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_airlift_bitsy_add_on_pcb_adafruit_airlift_bitsy_add_on_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/radio/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Airlift Bitsy Add On · B3
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/communication/radio/nina_w102/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Airlift Bitsy Add On · efe82f](../oomp_project_github_adafruit_adafruit_airlift_bitsy_add_on_pcb_adafruit_airlift_bitsy_add_on_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_airlift_bitsy_add_on_pcb_adafruit_airlift_bitsy_add_on_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,38 +1,21 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Uart
 
-**11 boards** · 14 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [uart](../functional_block_communication_uart/README.md)
 
-[functional_block_communication_uart](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 75c7ec](../oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_a_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_a_current/oomp_normalized/presentation/functional_blocks.png)
+## More specific functions
 
-[Parent category](../../navigation/functional_block/communication/README.md)
+- [Multiplexer](../functional_block_communication_uart_multiplexer/README.md)
+- [Sc16is750](../functional_block_communication_uart_sc16is750/README.md)
+- [Selector](../functional_block_communication_uart_selector/README.md)
+- [Series resistor](../functional_block_communication_uart_series_resistor/README.md)
+- [Switch](../functional_block_communication_uart_switch/README.md)
 
-### Subcategories
+## Examples
 
-- [multiplexer](../../navigation/functional_block/communication/uart/multiplexer/README.md)
-- [sc16is750](../../navigation/functional_block/communication/uart/sc16is750/README.md)
-- [selector](../../navigation/functional_block/communication/uart/selector/README.md)
-- [series_resistor](../../navigation/functional_block/communication/uart/series_resistor/README.md)
-- [sparkfun](../../navigation/functional_block/communication/uart/sparkfun/README.md)
-- [switch](../../navigation/functional_block/communication/uart/switch/README.md)
+- [example_0001](example/example_0001/README.md) · Raspi Robot Board · B3
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [FTDI Friend Rev A · 75c7ec](../oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_a_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_a_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [FTDI Friend Rev A · d13797](../oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_a_rev_a/README.md) | [B6](../oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_a_rev_a/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [FTDI Friend Rev B · 7cf135](../oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_b_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_b_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [FTDI Smart Basic · 40d394](../oomp_project_github_sparkfun_ftdi_smart_basic_ftdi_smart_basic_current/README.md) | [B1](../oomp_project_github_sparkfun_ftdi_smart_basic_ftdi_smart_basic_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Sparkfun Mi P Pro Mini Pack · 43bf0b](../oomp_project_github_sparkfun_mi_p_pro_mini_pack_sparkfun_mi_p_pro_mini_pack_current/README.md) | [B1](../oomp_project_github_sparkfun_mi_p_pro_mini_pack_sparkfun_mi_p_pro_mini_pack_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Teensy 3 1 XBee Adapter · 499383](../oomp_project_github_sparkfun_teensy_3_1_xbee_adapter_teensy_3_1_xbee_adapter_current/README.md) | [B1](../oomp_project_github_sparkfun_teensy_3_1_xbee_adapter_teensy_3_1_xbee_adapter_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Raspi Robot Board · 089c8d](../oomp_project_github_sparkfun_raspi_robot_raspi_robot_board_current/README.md) | [B3](../oomp_project_github_sparkfun_raspi_robot_raspi_robot_board_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Spark Fun MIDI Shield · 2528e1](../oomp_project_github_sparkfun_midi_shield_spark_fun_midi_shield_current/README.md) | [B7](../oomp_project_github_sparkfun_midi_shield_spark_fun_midi_shield_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [Adafruit EZ Link Breakout · d68dc2](../oomp_project_github_adafruit_adafruit_bluefruit_classic_pcbs_adafruit_ez_link_breakout_current/README.md) | [B8](../oomp_project_github_adafruit_adafruit_bluefruit_classic_pcbs_adafruit_ez_link_breakout_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-| [Spark Fun Simblee Breakout · 261146](../oomp_project_github_sparkfun_spark_fun_simblee_breakout_board_spark_fun_simblee_breakout_current/README.md) | [B5](../oomp_project_github_sparkfun_spark_fun_simblee_breakout_board_spark_fun_simblee_breakout_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [WiFly Shield · 9b7230](../oomp_project_github_sparkfun_wi_fly_shield_wifly_shield_current/README.md) | [B12](../oomp_project_github_sparkfun_wi_fly_shield_wifly_shield_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

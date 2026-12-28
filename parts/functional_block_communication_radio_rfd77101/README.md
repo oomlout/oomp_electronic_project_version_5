@@ -1,24 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Rfd77101
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [radio](../functional_block_communication_radio/README.md) / [rfd77101](../functional_block_communication_radio_rfd77101/README.md)
 
-[functional_block_communication_radio_rfd77101](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 00c071](../oomp_project_github_sparkfun_spark_fun_lily_pad_simblee_lily_pad_simblee_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_lily_pad_simblee_lily_pad_simblee_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/radio/README.md)
+- [example_0001](example/example_0001/README.md) · Lily Pad Simblee · B10
+- [example_0002](example/example_0002/README.md) · Spark Fun Simblee Breakout · B4
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/communication/radio/rfd77101/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Lily Pad Simblee · 00c071](../oomp_project_github_sparkfun_spark_fun_lily_pad_simblee_lily_pad_simblee_current/README.md) | [B10](../oomp_project_github_sparkfun_spark_fun_lily_pad_simblee_lily_pad_simblee_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [Spark Fun Simblee Breakout · 261146](../oomp_project_github_sparkfun_spark_fun_simblee_breakout_board_spark_fun_simblee_breakout_current/README.md) | [B4](../oomp_project_github_sparkfun_spark_fun_simblee_breakout_board_spark_fun_simblee_breakout_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Pcf85063
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [clock](../functional_block_clock/README.md) / [realtime](../functional_block_clock_realtime/README.md) / [pcf85063](../functional_block_clock_realtime_pcf85063/README.md)
 
-[functional_block_clock_realtime_pcf85063](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from c3fda1](../oomp_project_github_sparkfun_n_rf9160_thing_plus_n_rf9160_thing_plus_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_n_rf9160_thing_plus_n_rf9160_thing_plus_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/clock/realtime/README.md)
+- [example_0001](example/example_0001/README.md) · n RF9160 Thing Plus · B9
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/clock/realtime/pcf85063/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [n RF9160 Thing Plus · c3fda1](../oomp_project_github_sparkfun_n_rf9160_thing_plus_n_rf9160_thing_plus_current/README.md) | [B9](../oomp_project_github_sparkfun_n_rf9160_thing_plus_n_rf9160_thing_plus_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

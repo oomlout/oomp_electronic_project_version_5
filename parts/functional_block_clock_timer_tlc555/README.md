@@ -1,25 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tlc555
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [clock](../functional_block_clock/README.md) / [timer](../functional_block_clock_timer/README.md) / [tlc555](../functional_block_clock_timer_tlc555/README.md)
 
-[functional_block_clock_timer_tlc555](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from ef5a9d](../oomp_project_github_soldered_electronics_capacitive_soil_sensor_hardware_design_sensor_capacitive_soil_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_soldered_electronics_capacitive_soil_sensor_hardware_design_sensor_capacitive_soil_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/clock/timer/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit 555 PWM Output STEMMA · B1
+- [example_0002](example/example_0002/README.md) · Capacitive Soil Sensor · B1
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/clock/timer/tlc555/adafruit/README.md)
-- [soldered_electronics](../../navigation/functional_block/clock/timer/tlc555/soldered_electronics/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Capacitive Soil Sensor · ef5a9d](../oomp_project_github_soldered_electronics_capacitive_soil_sensor_hardware_design_sensor_capacitive_soil_current/README.md) | [B1](../oomp_project_github_soldered_electronics_capacitive_soil_sensor_hardware_design_sensor_capacitive_soil_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit 555 PWM Output STEMMA · a99137](../oomp_project_github_adafruit_adafruit_555_pwm_output_stemma_pcb_adafruit_555_pwm_output_stemma_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_555_pwm_output_stemma_pcb_adafruit_555_pwm_output_stemma_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

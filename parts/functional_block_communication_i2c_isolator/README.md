@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Isolator
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [i2c](../functional_block_communication_i2c/README.md) / [isolator](../functional_block_communication_i2c_isolator/README.md)
 
-[functional_block_communication_i2c_isolator](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from bec5fd](../oomp_project_github_adafruit_adafruit_iso1540_pcb_adafruit_iso1540_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_iso1540_pcb_adafruit_iso1540_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/i2c/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit ISO1540 · B5
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/communication/i2c/isolator/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit ISO1540 · bec5fd](../oomp_project_github_adafruit_adafruit_iso1540_pcb_adafruit_iso1540_current/README.md) | [B5](../oomp_project_github_adafruit_adafruit_iso1540_pcb_adafruit_iso1540_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

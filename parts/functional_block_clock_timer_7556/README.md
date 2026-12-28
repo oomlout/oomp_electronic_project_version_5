@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # 7556
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [clock](../functional_block_clock/README.md) / [timer](../functional_block_clock_timer/README.md) / [7556](../functional_block_clock_timer_7556/README.md)
 
-[functional_block_clock_timer_7556](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 135f0c](../oomp_project_github_sparkfun_sparkpunk_sparkpunk_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_sparkpunk_sparkpunk_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/clock/timer/README.md)
+- [example_0001](example/example_0001/README.md) · sparkpunk · B1
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/clock/timer/7556/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [sparkpunk · 135f0c](../oomp_project_github_sparkfun_sparkpunk_sparkpunk_current/README.md) | [B1](../oomp_project_github_sparkfun_sparkpunk_sparkpunk_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

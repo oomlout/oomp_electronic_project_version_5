@@ -1,24 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Nrf51822
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [radio](../functional_block_communication_radio/README.md) / [nrf51822](../functional_block_communication_radio_nrf51822/README.md)
 
-[functional_block_communication_radio_nrf51822](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from c0379f](../oomp_project_github_adafruit_adafruit_bluefruit_le_spi_friend_pcb_adafruit_bluefruit_le_spi_friend_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_bluefruit_le_spi_friend_pcb_adafruit_bluefruit_le_spi_friend_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/radio/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Bluefruit LE Shield · B7
+- [example_0002](example/example_0002/README.md) · Adafruit Bluefruit LE SPI Friend · B8
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/communication/radio/nrf51822/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Bluefruit LE SPI Friend · c0379f](../oomp_project_github_adafruit_adafruit_bluefruit_le_spi_friend_pcb_adafruit_bluefruit_le_spi_friend_current/README.md) | [B8](../oomp_project_github_adafruit_adafruit_bluefruit_le_spi_friend_pcb_adafruit_bluefruit_le_spi_friend_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-| [Adafruit Bluefruit LE Shield · 7705ad](../oomp_project_github_adafruit_adafruit_bluefruit_le_shield_pcb_adafruit_bluefruit_le_shield_current/README.md) | [B7](../oomp_project_github_adafruit_adafruit_bluefruit_le_shield_pcb_adafruit_bluefruit_le_shield_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Supercapacitor
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [battery](../functional_block_battery/README.md) / [charger](../functional_block_battery_charger/README.md) / [supercapacitor](../functional_block_battery_charger_supercapacitor/README.md)
 
-[functional_block_battery_charger_supercapacitor](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 88f851](../oomp_project_github_sparkfun_spark_fun_artemis_global_tracker_spark_fun_artemis_global_tracker_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_artemis_global_tracker_spark_fun_artemis_global_tracker_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/battery/charger/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun Artemis Global Tracker · B63
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/battery/charger/supercapacitor/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Artemis Global Tracker · 88f851](../oomp_project_github_sparkfun_spark_fun_artemis_global_tracker_spark_fun_artemis_global_tracker_current/README.md) | [B63](../oomp_project_github_sparkfun_spark_fun_artemis_global_tracker_spark_fun_artemis_global_tracker_current/oomp_normalized/presentation/functional_blocks.html#B63) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

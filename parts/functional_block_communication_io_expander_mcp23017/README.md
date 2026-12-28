@@ -1,28 +1,17 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Mcp23017
 
-**6 boards** · 6 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [io_expander](../functional_block_communication_io_expander/README.md) / [mcp23017](../functional_block_communication_io_expander_mcp23017/README.md)
 
-[functional_block_communication_io_expander_mcp23017](README.md)
+**5 designs** · 6 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 265590](../oomp_project_github_adafruit_adafruit_16x2_lcd_pi_plate_adafruit_rgblcdplate_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_16x2_lcd_pi_plate_adafruit_rgblcdplate_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/io_expander/README.md)
+- [example_0001](example/example_0001/README.md) · adafruit rgblcdplate · B3
+- [example_0002](example/example_0002/README.md) · Adafruit Arcade Bonnet · B5
+- [example_0003](example/example_0003/README.md) · Adafruit GPIO Expander Bonnet · B13
+- [example_0004](example/example_0004/README.md) · Adafruit MCP23017 GPIO Expander · B5
+- [example_0005](example/example_0005/README.md) · RGB LCD Shield · B3
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/communication/io_expander/mcp23017/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [adafruit rgblcdplate · 265590](../oomp_project_github_adafruit_adafruit_16x2_lcd_pi_plate_adafruit_rgblcdplate_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_16x2_lcd_pi_plate_adafruit_rgblcdplate_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [RGB LCD Shield · c12fa0](../oomp_project_github_adafruit_adafruit_rgb_lcd_shield_pcb_rgb_lcd_shield_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_rgb_lcd_shield_pcb_rgb_lcd_shield_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [RGB LCD Shield Rev B · 9e2667](../oomp_project_github_adafruit_adafruit_rgb_lcd_shield_pcb_rgb_lcd_shield_rev_b_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_rgb_lcd_shield_pcb_rgb_lcd_shield_rev_b_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit MCP23017 GPIO Expander · aef311](../oomp_project_github_adafruit_adafruit_mcp23017_pcb_adafruit_mcp23017_gpio_expander_current/README.md) | [B5](../oomp_project_github_adafruit_adafruit_mcp23017_pcb_adafruit_mcp23017_gpio_expander_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Adafruit Arcade Bonnet · 2ad0b3](../oomp_project_github_adafruit_adafruit_arcade_bonnet_pcb_adafruit_arcade_bonnet_current/README.md) | [B5](../oomp_project_github_adafruit_adafruit_arcade_bonnet_pcb_adafruit_arcade_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Adafruit GPIO Expander Bonnet · a60268](../oomp_project_github_adafruit_adafruit_gpio_expander_bonnet_pcbs_adafruit_gpio_expander_bonnet_current/README.md) | [B13](../oomp_project_github_adafruit_adafruit_gpio_expander_bonnet_pcbs_adafruit_gpio_expander_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

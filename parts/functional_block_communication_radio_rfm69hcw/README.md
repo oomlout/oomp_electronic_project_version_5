@@ -1,25 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Rfm69hcw
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [radio](../functional_block_communication_radio/README.md) / [rfm69hcw](../functional_block_communication_radio_rfm69hcw/README.md)
 
-[functional_block_communication_radio_rfm69hcw](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from f450a1](../oomp_project_github_sparkfun_rfm69_hcw_breakout_rfm69_hcw_bob_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_rfm69_hcw_breakout_rfm69_hcw_bob_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/radio/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit RFM+Lo Ra Breakout · B5
+- [example_0002](example/example_0002/README.md) · RFM69 HCW BOB · B1
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/communication/radio/rfm69hcw/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/communication/radio/rfm69hcw/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [RFM69 HCW BOB · f450a1](../oomp_project_github_sparkfun_rfm69_hcw_breakout_rfm69_hcw_bob_current/README.md) | [B1](../oomp_project_github_sparkfun_rfm69_hcw_breakout_rfm69_hcw_bob_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit RFM+Lo Ra Breakout · 8702d6](../oomp_project_github_adafruit_adafruit_rfm_lo_ra_radio_breakout_pcb_adafruit_rfm_lo_ra_breakout_current/README.md) | [B5](../oomp_project_github_adafruit_adafruit_rfm_lo_ra_radio_breakout_pcb_adafruit_rfm_lo_ra_breakout_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,25 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Fgpmmopa6h
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [gnss](../functional_block_communication_gnss/README.md) / [fgpmmopa6h](../functional_block_communication_gnss_fgpmmopa6h/README.md)
 
-[functional_block_communication_gnss_fgpmmopa6h](README.md)
+**2 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from f05798](../oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/gnss/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Ultimate GPS USB C · B12
+- [example_0002](example/example_0002/README.md) · Adafruit Ultimate GPS · B7
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/communication/gnss/fgpmmopa6h/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Ultimate GPS · f05798](../oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_current/README.md) | [B7](../oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [Adafruit Ultimate GPS USB C · 53b5b4](../oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_usb_c_current/README.md) | [B12](../oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_usb_c_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-| [Adafruit Ultimate GPS USB Micro B · 300ec9](../oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_usb_micro_b_current/README.md) | [B8](../oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_usb_micro_b_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

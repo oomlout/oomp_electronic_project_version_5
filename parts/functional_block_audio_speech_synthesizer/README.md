@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Speech synthesizer
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [audio](../functional_block_audio/README.md) / [speech_synthesizer](../functional_block_audio_speech_synthesizer/README.md)
 
-[functional_block_audio_speech_synthesizer](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 7ba5d9](../oomp_project_github_sparkfun_voice_box_shield_spark_fun_voice_box_shield_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_voice_box_shield_spark_fun_voice_box_shield_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/audio/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun Voice Box Shield · B8
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/audio/speech_synthesizer/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Voice Box Shield · 7ba5d9](../oomp_project_github_sparkfun_voice_box_shield_spark_fun_voice_box_shield_current/README.md) | [B8](../oomp_project_github_sparkfun_voice_box_shield_spark_fun_voice_box_shield_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

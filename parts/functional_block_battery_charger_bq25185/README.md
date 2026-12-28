@@ -1,26 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Bq25185
 
-**4 boards** · 4 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [battery](../functional_block_battery/README.md) / [charger](../functional_block_battery_charger/README.md) / [bq25185](../functional_block_battery_charger_bq25185/README.md)
 
-[functional_block_battery_charger_bq25185](README.md)
+**3 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 3246a5](../oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/battery/charger/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit bq25185 Breakout · B1
+- [example_0002](example/example_0002/README.md) · Adafruit bq25185 with 5 V Boost Breakout · B1
+- [example_0003](example/example_0003/README.md) · Adafruit bq25185 with 3.3 V Output · B1
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/battery/charger/bq25185/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit bq25185 Breakout · 3246a5](../oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit bq25185 Breakout1 · 917c75](../oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout1_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout1_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit bq25185 with 3.3 V Output · 9b8a20](../oomp_project_github_adafruit_adafruit_bq25185_with_3_3_v_buck_pcb_adafruit_bq25185_with_3_3_v_output_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_bq25185_with_3_3_v_buck_pcb_adafruit_bq25185_with_3_3_v_output_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit bq25185 with 5 V Boost Breakout · 6839c7](../oomp_project_github_adafruit_adafruit_bq25185_with_5_v_boost_pcb_adafruit_bq25185_with_5_v_boost_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_bq25185_with_5_v_boost_pcb_adafruit_bq25185_with_5_v_boost_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tca9534
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [io_expander](../functional_block_communication_io_expander/README.md) / [tca9534](../functional_block_communication_io_expander_tca9534/README.md)
 
-[functional_block_communication_io_expander_tca9534](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from bb13ba](../oomp_project_github_sparkfun_qwiic_gpio_qwiic_gpio_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_qwiic_gpio_qwiic_gpio_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/io_expander/README.md)
+- [example_0001](example/example_0001/README.md) · Qwiic GPIO · B1
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/communication/io_expander/tca9534/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic GPIO · bb13ba](../oomp_project_github_sparkfun_qwiic_gpio_qwiic_gpio_current/README.md) | [B1](../oomp_project_github_sparkfun_qwiic_gpio_qwiic_gpio_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

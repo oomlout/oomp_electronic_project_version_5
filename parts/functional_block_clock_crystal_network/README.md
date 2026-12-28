@@ -1,54 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Crystal network
 
-**31 boards** · 31 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [clock](../functional_block_clock/README.md) / [crystal_network](../functional_block_clock_crystal_network/README.md)
 
-[functional_block_clock_crystal_network](README.md)
+**26 designs** · 31 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from e029f8](../oomp_project_github_adafruit_adafruit_vs1053_breakout_pcb_adafruit_vs1053_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_vs1053_breakout_pcb_adafruit_vs1053_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/clock/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Feather M0 Express · B1
+- [example_0002](example/example_0002/README.md) · Adafruit Itsy Bitsy RP2040 · B2
+- [example_0003](example/example_0003/README.md) · Adafruit QT2040 Trinkey · B1
+- [example_0004](example/example_0004/README.md) · Adafruit Pi Cowbell CAN Bus · B2
+- [example_0005](example/example_0005/README.md) · Adafruit KB2040 · B1
 
-### Subcategories
+[All 26 examples](example/README.md)
 
-- [adafruit](../../navigation/functional_block/clock/crystal_network/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/clock/crystal_network/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit VS1053 Breakout · e029f8](../oomp_project_github_adafruit_adafruit_vs1053_breakout_pcb_adafruit_vs1053_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_vs1053_breakout_pcb_adafruit_vs1053_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Clock Generator 5 PV49 V60 · 5d777c](../oomp_project_github_sparkfun_spark_fun_clock_generator_5_p49_v60_spark_fun_clock_generator_5_pv49_v60_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_clock_generator_5_p49_v60_spark_fun_clock_generator_5_pv49_v60_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit CAN Bus BFF · d66458](../oomp_project_github_adafruit_adafruit_can_bus_bff_pcb_adafruit_can_bus_bff_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_can_bus_bff_pcb_adafruit_can_bus_bff_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Pi Cowbell CAN Bus · 411239](../oomp_project_github_adafruit_adafruit_pi_cowbell_can_bus_pcb_adafruit_pi_cowbell_can_bus_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_pi_cowbell_can_bus_pcb_adafruit_pi_cowbell_can_bus_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | partial |
-| [Adafruit USB Host BFF · bb6eef](../oomp_project_github_adafruit_adafruit_usb_host_bff_pcb_adafruit_usb_host_bff_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_usb_host_bff_pcb_adafruit_usb_host_bff_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Wiz5500 Ethernet Co Processor Breakout Board · e20dae](../oomp_project_github_adafruit_adafruit_wiz5500_ethernet_co_processor_breakout_board_pcb_adafruit_wiz5500_ethernet_co_processor_breakout_board_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_wiz5500_ethernet_co_processor_breakout_board_pcb_adafruit_wiz5500_ethernet_co_processor_breakout_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic FM Transceiver Si4721 · 01fa45](../oomp_project_github_sparkfun_qwiic_fm_transceiver_si4721_qwiic_fm_transceiver_si4721_current/README.md) | [B1](../oomp_project_github_sparkfun_qwiic_fm_transceiver_si4721_qwiic_fm_transceiver_si4721_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Si471x PCB · e15d81](../oomp_project_github_adafruit_adafruit_si4713_pcb_adafruit_si471x_pcb_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_si4713_pcb_adafruit_si471x_pcb_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun FM Tuner Basic Breakout · b26e97](../oomp_project_github_sparkfun_fm_tuner_basic_breakout_si4703_spark_fun_fm_tuner_basic_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_fm_tuner_basic_breakout_si4703_spark_fun_fm_tuner_basic_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Si4703 Eval · 7e0f2f](../oomp_project_github_sparkfun_si4703_fm_tuner_evaluation_board_spark_fun_si4703_eval_current/README.md) | [B1](../oomp_project_github_sparkfun_si4703_fm_tuner_evaluation_board_spark_fun_si4703_eval_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Si4707 Breakout · 55f248](../oomp_project_github_sparkfun_si4707_breakout_spark_fun_si4707_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_si4707_breakout_spark_fun_si4707_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Tranceiver Breakout n RF24 L01 · 40cc16](../oomp_project_github_sparkfun_transceiver_breakout_n_rf24_l01_spark_fun_tranceiver_breakout_n_rf24_l01_current/README.md) | [B1](../oomp_project_github_sparkfun_transceiver_breakout_n_rf24_l01_spark_fun_tranceiver_breakout_n_rf24_l01_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Transceiver Breakout NRF24 LU1 · df1f47](../oomp_project_github_sparkfun_transceiver_breakout_n_rf24_lu1_rp_sma_spark_fun_transceiver_breakout_nrf24_lu1_current/README.md) | [B1](../oomp_project_github_sparkfun_transceiver_breakout_n_rf24_lu1_rp_sma_spark_fun_transceiver_breakout_nrf24_lu1_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Transceiver Breakout RPSMA · 81b635](../oomp_project_github_sparkfun_transceiver_breakout_n_rf24_l01_rp_sma_spark_fun_transceiver_breakout_rpsma_current/README.md) | [B1](../oomp_project_github_sparkfun_transceiver_breakout_n_rf24_l01_rp_sma_spark_fun_transceiver_breakout_rpsma_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [SparkFun nRF2401A Transceiver with Trace Antenna · 64b767](../oomp_project_github_sparkfun_n_rf2401_a_transceiver_trace_antenna_n_rf2401_a_trace_current/README.md) | [B1](../oomp_project_github_sparkfun_n_rf2401_a_transceiver_trace_antenna_n_rf2401_a_trace_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [n RF2401 A Chip · d4c7f6](../oomp_project_github_sparkfun_n_rf2401_a_transceiver_chip_antenna_n_rf2401_a_chip_current/README.md) | [B1](../oomp_project_github_sparkfun_n_rf2401_a_transceiver_chip_antenna_n_rf2401_a_chip_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Serial LCD Kit · 5abc24](../oomp_project_github_sparkfun_serial_lcd_kit_serial_lcd_kit_current/README.md) | [B1](../oomp_project_github_sparkfun_serial_lcd_kit_serial_lcd_kit_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Tiny Programmer · b8852d](../oomp_project_github_sparkfun_tiny_avr_programmer_tiny_programmer_current/README.md) | [B1](../oomp_project_github_sparkfun_tiny_avr_programmer_tiny_programmer_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit USB Serial Char LCD · ae0438](../oomp_project_github_adafruit_adafruit_usb_serial_rgb_character_backpack_pcb_adafruit_usb_serial_char_lcd_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_usb_serial_rgb_character_backpack_pcb_adafruit_usb_serial_char_lcd_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit Feather M0 Adalogger · 4da17b](../oomp_project_github_adafruit_adafruit_feather_m0_adalogger_pcb_adafruit_feather_m0_adalogger_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_feather_m0_adalogger_pcb_adafruit_feather_m0_adalogger_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Feather M0 Basic · e2d77b](../oomp_project_github_adafruit_adafruit_feather_m0_basic_proto_pcb_adafruit_feather_m0_basic_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_feather_m0_basic_proto_pcb_adafruit_feather_m0_basic_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Adafruit Feather M0 Express · 137e36](../oomp_project_github_adafruit_adafruit_feather_m0_express_pcb_adafruit_feather_m0_express_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_feather_m0_express_pcb_adafruit_feather_m0_express_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Feather M0 RFMxx · 91c64b](../oomp_project_github_adafruit_adafruit_feather_m0_rfm_lo_ra_pcb_adafruit_feather_m0_rfmxx_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_feather_m0_rfm_lo_ra_pcb_adafruit_feather_m0_rfmxx_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Adafruit Feather M0 Wi Fi · 48b7ab](../oomp_project_github_adafruit_adafruit_feather_m0_wi_fi_winc1500_pcb_adafruit_feather_m0_wi_fi_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_feather_m0_wi_fi_winc1500_pcb_adafruit_feather_m0_wi_fi_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_003 | proposed |
-| [Adafruit Feather Zero BLE · df88bd](../oomp_project_github_adafruit_adafruit_feather_m0_bluefruit_le_pcb_adafruit_feather_zero_ble_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_feather_m0_bluefruit_le_pcb_adafruit_feather_zero_ble_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_004 | proposed |
-| [Adafruit Itsy Bitsy RP2040 · 1f2a53](../oomp_project_github_adafruit_adafruit_itsy_bitsy_rp2040_pcb_adafruit_itsy_bitsy_rp2040_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_itsy_bitsy_rp2040_pcb_adafruit_itsy_bitsy_rp2040_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | partial |
-| [Adafruit Itsy Bitsy n RF52840 Express · e5aa26](../oomp_project_github_adafruit_adafruit_itsy_bitsy_n_rf52840_express_pcb_adafruit_itsy_bitsy_n_rf52840_express_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_itsy_bitsy_n_rf52840_express_pcb_adafruit_itsy_bitsy_n_rf52840_express_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | partial |
-| [Adafruit KB2040 · 4b4266](../oomp_project_github_adafruit_adafruit_kb2040_pcb_adafruit_kb2040_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_kb2040_pcb_adafruit_kb2040_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit QT Py RP2040 · 68dfdc](../oomp_project_github_adafruit_adafruit_qt_py_rp2040_pcb_adafruit_qt_py_rp2040_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_qt_py_rp2040_pcb_adafruit_qt_py_rp2040_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Adafruit QT2040 Trinkey · 2b7d51](../oomp_project_github_adafruit_adafruit_trinkey_qt2040_pcb_adafruit_qt2040_trinkey_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_trinkey_qt2040_pcb_adafruit_qt2040_trinkey_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [A111 Pulsed Radar Breakout · 259aa0](../oomp_project_github_sparkfun_spark_fun_pulsed_radar_breakout_a111_a111_pulsed_radar_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_pulsed_radar_breakout_a111_a111_pulsed_radar_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

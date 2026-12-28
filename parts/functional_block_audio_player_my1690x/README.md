@@ -1,24 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # My1690x
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [audio](../functional_block_audio/README.md) / [player](../functional_block_audio_player/README.md) / [my1690x](../functional_block_audio_player_my1690x/README.md)
 
-[functional_block_audio_player_my1690x](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 382cdb](../oomp_project_github_sparkfun_spark_fun_audio_player_breakout_my1690_x_16_s_audio_player_breakout_my1690x_16s_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_audio_player_breakout_my1690_x_16_s_audio_player_breakout_my1690x_16s_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/audio/player/README.md)
+- [example_0001](example/example_0001/README.md) · Audio Player Breakout MY1690X-16S · B10
+- [example_0002](example/example_0002/README.md) · SparkFun Serial MP3 Player Shield - MY1690X-16S · B13
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/audio/player/my1690x/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Audio Player Breakout MY1690X-16S · 382cdb](../oomp_project_github_sparkfun_spark_fun_audio_player_breakout_my1690_x_16_s_audio_player_breakout_my1690x_16s_current/README.md) | [B10](../oomp_project_github_sparkfun_spark_fun_audio_player_breakout_my1690_x_16_s_audio_player_breakout_my1690x_16s_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [SparkFun Serial MP3 Player Shield - MY1690X-16S · ef529a](../oomp_project_github_sparkfun_spark_fun_serial_mp3_player_shield_my1690_x_spark_fun_serial_mp3_player_shield_my1690_x_current/README.md) | [B13](../oomp_project_github_sparkfun_spark_fun_serial_mp3_player_shield_my1690_x_spark_fun_serial_mp3_player_shield_my1690_x_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

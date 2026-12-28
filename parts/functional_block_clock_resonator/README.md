@@ -1,82 +1,23 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Resonator
 
-**58 boards** · 58 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [clock](../functional_block_clock/README.md) / [resonator](../functional_block_clock_resonator/README.md)
 
-[functional_block_clock_resonator](README.md)
+**43 designs** · 53 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 59779d](../oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/presentation/functional_blocks.png)
+## More specific functions
 
-[Parent category](../../navigation/functional_block/clock/README.md)
+- [Three pad](../functional_block_clock_resonator_three_pad/README.md)
 
-### Subcategories
+## Examples
 
-- [adafruit](../../navigation/functional_block/clock/resonator/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/clock/resonator/sparkfun/README.md)
-- [three_pad](../../navigation/functional_block/clock/resonator/three_pad/README.md)
+- [example_0001](example/example_0001/README.md) · Itsy Bitsy 32u4 5 V · B6
+- [example_0002](example/example_0002/README.md) · Adafruit Pro Trinket 5v0 · B9
+- [example_0003](example/example_0003/README.md) · Adafruit FT232 H Original · B9
+- [example_0004](example/example_0004/README.md) · Adafruit Feather 328 P · B13
+- [example_0005](example/example_0005/README.md) · Adafruit Bluefruit LE Micro · B10
 
-### Compare boards
+[All 43 examples](example/README.md)
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Arduino Pro Mini 328 · 59779d](../oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/README.md) | [B5](../oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Adafruit FT232 H · b60507](../oomp_project_github_adafruit_adafruit_ft232_h_breakout_pcb_adafruit_ft232_h_current/README.md) | [B14](../oomp_project_github_adafruit_adafruit_ft232_h_breakout_pcb_adafruit_ft232_h_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | proposed |
-| [Adafruit FT232 H Original · 3fe99a](../oomp_project_github_adafruit_adafruit_ft232_h_breakout_pcb_adafruit_ft232_h_original_current/README.md) | [B9](../oomp_project_github_adafruit_adafruit_ft232_h_breakout_pcb_adafruit_ft232_h_original_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-| [Graphic LCD Backpack · 9e331d](../oomp_project_github_sparkfun_graphic_lcd_serial_backpack_graphic_lcd_backpack_current/README.md) | [B5](../oomp_project_github_sparkfun_graphic_lcd_serial_backpack_graphic_lcd_backpack_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Adafruit Bluefruit LE Micro · 47254b](../oomp_project_github_adafruit_adafruit_bluefruit_le_micro_pcb_adafruit_bluefruit_le_micro_current/README.md) | [B10](../oomp_project_github_adafruit_adafruit_bluefruit_le_micro_pcb_adafruit_bluefruit_le_micro_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [Adafruit Feather 328 P · 44504f](../oomp_project_github_adafruit_adafruit_feather_328_p_pcb_adafruit_feather_328_p_current/README.md) | [B13](../oomp_project_github_adafruit_adafruit_feather_328_p_pcb_adafruit_feather_328_p_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | proposed |
-| [Adafruit Feather 32u4 Adalogger · 512806](../oomp_project_github_adafruit_adafruit_feather_32u4_adalogger_pcb_adafruit_feather_32u4_adalogger_current/README.md) | [B11](../oomp_project_github_adafruit_adafruit_feather_32u4_adalogger_pcb_adafruit_feather_32u4_adalogger_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-| [Adafruit Feather 32u4 Basic · 69c69d](../oomp_project_github_adafruit_adafruit_feather_32u4_basic_proto_pcb_adafruit_feather_32u4_basic_current/README.md) | [B10](../oomp_project_github_adafruit_adafruit_feather_32u4_basic_proto_pcb_adafruit_feather_32u4_basic_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [Adafruit Feather 32u4 Bluefruit LE · cfb632](../oomp_project_github_adafruit_adafruit_feather_32u4_bluefruit_le_pcb_adafruit_feather_32u4_bluefruit_le_current/README.md) | [B12](../oomp_project_github_adafruit_adafruit_feather_32u4_bluefruit_le_pcb_adafruit_feather_32u4_bluefruit_le_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-| [Adafruit Feather 32u4 RFMxx · d2c3a7](../oomp_project_github_adafruit_adafruit_feather_32u4_rfm_lo_ra_pcb_adafruit_feather_32u4_rfmxx_current/README.md) | [B10](../oomp_project_github_adafruit_adafruit_feather_32u4_rfm_lo_ra_pcb_adafruit_feather_32u4_rfmxx_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [Adafruit Mini POV4 Kit · eb4900](../oomp_project_github_adafruit_adafruit_mini_pov4_kit_adafruit_mini_pov4_kit_current/README.md) | [B15](../oomp_project_github_adafruit_adafruit_mini_pov4_kit_adafruit_mini_pov4_kit_current/oomp_normalized/presentation/functional_blocks.html#B15) | layout_001 | proposed |
-| [Adafruit Pro Trinket 3v3 · 80430a](../oomp_project_github_adafruit_adafruit_pro_trinket_pcbs_adafruit_pro_trinket_3v3_current/README.md) | [B9](../oomp_project_github_adafruit_adafruit_pro_trinket_pcbs_adafruit_pro_trinket_3v3_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-| [Adafruit Pro Trinket 5v0 · 31f146](../oomp_project_github_adafruit_adafruit_pro_trinket_pcbs_adafruit_pro_trinket_5v0_current/README.md) | [B9](../oomp_project_github_adafruit_adafruit_pro_trinket_pcbs_adafruit_pro_trinket_5v0_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-| [Itsy Bitsy 32u4 3 V · e43d58](../oomp_project_github_adafruit_adafruit_itsy_bitsy_32u4_pcb_itsy_bitsy_32u4_3_v_current/README.md) | [B7](../oomp_project_github_adafruit_adafruit_itsy_bitsy_32u4_pcb_itsy_bitsy_32u4_3_v_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | partial |
-| [Itsy Bitsy 32u4 5 V · 0bd6e5](../oomp_project_github_adafruit_adafruit_itsy_bitsy_32u4_pcb_itsy_bitsy_32u4_5_v_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_itsy_bitsy_32u4_pcb_itsy_bitsy_32u4_5_v_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Menta · a8a860](../oomp_project_github_adafruit_adafruit_menta_pcb_menta_current/README.md) | [B8](../oomp_project_github_adafruit_adafruit_menta_pcb_menta_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | partial |
-| [Metro Mini · ab207e](../oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_mini_current/README.md) | [B10](../oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_mini_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [Metro Mini 328 STEMMA QT · c07e74](../oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_mini_328_stemma_qt_current/README.md) | [B13](../oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_mini_328_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | proposed |
-| [TV-B-Gone 3 · 99532e](../oomp_project_github_adafruit_tv_b_gone_kit_tv_b_gone_3_current/README.md) | [B5](../oomp_project_github_adafruit_tv_b_gone_kit_tv_b_gone_3_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | partial |
-| [Arduino Fio · 683280](../oomp_project_github_sparkfun_arduino_fio_arduino_fio_current/README.md) | [B12](../oomp_project_github_sparkfun_arduino_fio_arduino_fio_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-| [Arduino Pro · 32d0db](../oomp_project_github_sparkfun_arduino_pro_328_arduino_pro_current/README.md) | [B10](../oomp_project_github_sparkfun_arduino_pro_328_arduino_pro_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [Gator Log · 5f6f15](../oomp_project_github_sparkfun_gator_log_gator_log_current/README.md) | [B6](../oomp_project_github_sparkfun_gator_log_gator_log_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Lily Pad Arduino Simple Snap · 079796](../oomp_project_github_sparkfun_lily_pad_arduino_simple_snap_lily_pad_arduino_simple_snap_current/README.md) | [B8](../oomp_project_github_sparkfun_lily_pad_arduino_simple_snap_lily_pad_arduino_simple_snap_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-| [Lily Pad Simple · 292920](../oomp_project_github_sparkfun_lily_pad_arduino_simple_lily_pad_simple_current/README.md) | [B8](../oomp_project_github_sparkfun_lily_pad_arduino_simple_lily_pad_simple_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_002 | proposed |
-| [Lilypad Arduino USB · 3b730e](../oomp_project_github_sparkfun_lily_pad_arduino_usb_lilypad_arduino_usb_current/README.md) | [B16](../oomp_project_github_sparkfun_lily_pad_arduino_usb_lilypad_arduino_usb_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | proposed |
-| [Mr Roboto · bda88a](../oomp_project_github_sparkfun_mr_roboto_mr_roboto_current/README.md) | [B13](../oomp_project_github_sparkfun_mr_roboto_mr_roboto_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | partial |
-| [OpenLog · 51fca1](../oomp_project_github_sparkfun_open_log_openlog_current/README.md) | [B6](../oomp_project_github_sparkfun_open_log_openlog_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_002 | proposed |
-| [Pico Board · 05fc76](../oomp_project_github_sparkfun_pico_board_pico_board_current/README.md) | [B15](../oomp_project_github_sparkfun_pico_board_pico_board_current/oomp_normalized/presentation/functional_blocks.html#B15) | layout_001 | proposed |
-| [Pro Mini Candy · 8682bf](../oomp_project_github_sparkfun_pro_mini_candy_pro_mini_candy_current/README.md) | [B9](../oomp_project_github_sparkfun_pro_mini_candy_pro_mini_candy_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-| [Qduino Mini · 8cdc26](../oomp_project_github_sparkfun_qduino_mini_qduino_mini_current/README.md) | [B14](../oomp_project_github_sparkfun_qduino_mini_qduino_mini_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | proposed |
-| [Qduino Mini · fa74d4](../oomp_project_github_sparkfun_qduino_mini_sfe_qduino_mini_current/README.md) | [B14](../oomp_project_github_sparkfun_qduino_mini_sfe_qduino_mini_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | proposed |
-| [Qwiic Open Log · eb0a75](../oomp_project_github_sparkfun_qwiic_open_log_qwiic_open_log_current/README.md) | [B7](../oomp_project_github_sparkfun_qwiic_open_log_qwiic_open_log_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [Red Board · ef4e7d](../oomp_project_github_sparkfun_red_board_edge_red_board_current/README.md) | [B17](../oomp_project_github_sparkfun_red_board_edge_red_board_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | proposed |
-| [Spark Fun Badger Stick · 605436](../oomp_project_github_sparkfun_badger_stick_spark_fun_badger_stick_current/README.md) | [B12](../oomp_project_github_sparkfun_badger_stick_spark_fun_badger_stick_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-| [Spark Fun Mega Pro Mini 3.3 V · 4f49e0](../oomp_project_github_sparkfun_mega_pro_mini_spark_fun_mega_pro_mini_3_3_v_current/README.md) | [B8](../oomp_project_github_sparkfun_mega_pro_mini_spark_fun_mega_pro_mini_3_3_v_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-| [Spark Fun Micro View · 6b229a](../oomp_project_github_sparkfun_micro_view_spark_fun_micro_view_current/README.md) | [B6](../oomp_project_github_sparkfun_micro_view_spark_fun_micro_view_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | partial |
-| [Spark Fun Red Stick · cdf6ac](../oomp_project_github_sparkfun_red_stick_spark_fun_red_stick_current/README.md) | [B14](../oomp_project_github_sparkfun_red_stick_spark_fun_red_stick_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | partial |
-| [Sparkfun Mi P Pro Mini Pack · 43bf0b](../oomp_project_github_sparkfun_mi_p_pro_mini_pack_sparkfun_mi_p_pro_mini_pack_current/README.md) | [B10](../oomp_project_github_sparkfun_mi_p_pro_mini_pack_sparkfun_mi_p_pro_mini_pack_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [Spark Fun Servo Trigger · 9c99c2](../oomp_project_github_sparkfun_servo_trigger_spark_fun_servo_trigger_current/README.md) | [B4](../oomp_project_github_sparkfun_servo_trigger_spark_fun_servo_trigger_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [adafruit flora mainboard 2 · f05299](../oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_2_current/README.md) | [B12](../oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_2_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | partial |
-| [Serial LCD Backpack · 16803c](../oomp_project_github_sparkfun_serial_enabled_lcd_backpack_serial_lcd_backpack_current/README.md) | [B4](../oomp_project_github_sparkfun_serial_enabled_lcd_backpack_serial_lcd_backpack_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Adafruit EZ SFX Mini · ed33ff](../oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_mini_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_mini_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit EZ SFX with Headphone · a451b6](../oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_with_headphone_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_with_headphone_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit 50pin to 40pin TFT with AR1100 Adapter · 9d2db0](../oomp_project_github_adafruit_adafruit_50pin_to_40pin_tft_with_ar1100_adapter_pcb_adafruit_50pin_to_40pin_tft_with_ar1100_adapter_current/README.md) | [B4](../oomp_project_github_adafruit_adafruit_50pin_to_40pin_tft_with_ar1100_adapter_pcb_adafruit_50pin_to_40pin_tft_with_ar1100_adapter_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [RG Medium Matrix · f1478a](../oomp_project_github_sparkfun_led_matrix_serial_interface_red_green_rg_medium_matrix_current/README.md) | [B3](../oomp_project_github_sparkfun_led_matrix_serial_interface_red_green_rg_medium_matrix_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [AVR ISP Shield · 52b35e](../oomp_project_github_sparkfun_avr_isp_shield_avr_isp_shield_current/README.md) | [B5](../oomp_project_github_sparkfun_avr_isp_shield_avr_isp_shield_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Adafruit EZ SFX with Amp · 95f0d6](../oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_with_amp_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_with_amp_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | partial |
-| [arduino block · 0020e4](../oomp_project_github_sparkfun_edison_arduino_block_arduino_block_current/README.md) | [B7](../oomp_project_github_sparkfun_edison_arduino_block_arduino_block_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [Lily Pad Dev Simple · 5217e7](../oomp_project_github_sparkfun_proto_snap_lily_pad_dev_simple_lily_pad_dev_simple_current/README.md) | [B12](../oomp_project_github_sparkfun_proto_snap_lily_pad_dev_simple_lily_pad_dev_simple_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_002 | proposed |
-| [Lily Pad MP3a · 7b2a26](../oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/README.md) | [B42](../oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/oomp_normalized/presentation/functional_blocks.html#B42) | layout_003 | proposed |
-| [Papa Soundie · 12f2a8](../oomp_project_github_sparkfun_papa_soundie_audio_player_papa_soundie_current/README.md) | [B40](../oomp_project_github_sparkfun_papa_soundie_audio_player_papa_soundie_current/oomp_normalized/presentation/functional_blocks.html#B40) | layout_001 | proposed |
-| [EL Sequencer · 5cf2a6](../oomp_project_github_sparkfun_el_sequencer_el_sequencer_current/README.md) | [B22](../oomp_project_github_sparkfun_el_sequencer_el_sequencer_current/oomp_normalized/presentation/functional_blocks.html#B22) | layout_001 | proposed |
-| [Red VThing Plus · a80b4f](../oomp_project_github_sparkfun_spark_fun_red_v_thing_plus_red_vthing_plus_current/README.md) | [B26](../oomp_project_github_sparkfun_spark_fun_red_v_thing_plus_red_vthing_plus_current/oomp_normalized/presentation/functional_blocks.html#B26) | layout_001 | proposed |
-| [Red Five · f86e88](../oomp_project_github_sparkfun_red_v_red_five_current/README.md) | [B26](../oomp_project_github_sparkfun_red_v_red_five_current/oomp_normalized/presentation/functional_blocks.html#B26) | layout_002 | proposed |
-| [Lily Pad Dev · d5a61f](../oomp_project_github_sparkfun_proto_snap_lily_pad_development_board_lily_pad_dev_current/README.md) | [B21](../oomp_project_github_sparkfun_proto_snap_lily_pad_development_board_lily_pad_dev_current/oomp_normalized/presentation/functional_blocks.html#B21) | layout_001 | partial |
-| [Lily Pad Proto Snap Plus · 30d43c](../oomp_project_github_sparkfun_lily_pad_proto_snap_plus_lily_pad_proto_snap_plus_current/README.md) | [B30](../oomp_project_github_sparkfun_lily_pad_proto_snap_plus_lily_pad_proto_snap_plus_current/oomp_normalized/presentation/functional_blocks.html#B30) | layout_001 | proposed |
-| [Spark Fun Stepoko · fcf525](../oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/README.md) | [B104](../oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/oomp_normalized/presentation/functional_blocks.html#B104) | layout_001 | proposed |
-| [UDB5 · f9d0af](../oomp_project_github_sparkfun_udb5_udb5_current/README.md) | [B39](../oomp_project_github_sparkfun_udb5_udb5_current/oomp_normalized/presentation/functional_blocks.html#B39) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

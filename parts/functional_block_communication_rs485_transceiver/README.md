@@ -1,24 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Transceiver
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [rs485](../functional_block_communication_rs485/README.md) / [transceiver](../functional_block_communication_rs485_transceiver/README.md)
 
-[functional_block_communication_rs485_transceiver](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 542366](../oomp_project_github_sparkfun_rs_485_breakout_rs485_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_rs_485_breakout_rs485_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/rs485/README.md)
+- [example_0001](example/example_0001/README.md) · RS485 Breakout · B3
+- [example_0002](example/example_0002/README.md) · Spark Fun USB RS485 Converter · B5
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/communication/rs485/transceiver/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [RS485 Breakout · 542366](../oomp_project_github_sparkfun_rs_485_breakout_rs485_breakout_current/README.md) | [B3](../oomp_project_github_sparkfun_rs_485_breakout_rs485_breakout_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | partial |
-| [Spark Fun USB RS485 Converter · 7b2ba0](../oomp_project_github_sparkfun_usb_rs_485_converter_spark_fun_usb_rs485_converter_current/README.md) | [B5](../oomp_project_github_sparkfun_usb_rs_485_converter_spark_fun_usb_rs485_converter_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

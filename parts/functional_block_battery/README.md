@@ -1,28 +1,23 @@
-<!-- functional-block:start -->
+<!-- block-examples:start -->
 # Battery
 
-<!-- square:start -->
-[Browse by function](../../docs/functional_blocks/battery/README.md) · [functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md)
+[functional_block](../functional_block/README.md) / [battery](../functional_block_battery/README.md)
 
-[<img width="360" src="../oomp_project_github_adafruit_adafruit_ds3231_precision_rtc_breakout_pcb_adafruit_ds3231_stemma_qt_current/oomp_normalized/presentation/module_square.svg" alt="4afe56 modules">](../oomp_project_github_adafruit_adafruit_ds3231_precision_rtc_breakout_pcb_adafruit_ds3231_stemma_qt_current/README.md#inside-the-board)
+## More specific functions
 
-[Adafruit DS3231 STEMMA QT · 4afe56](../oomp_project_github_adafruit_adafruit_ds3231_precision_rtc_breakout_pcb_adafruit_ds3231_stemma_qt_current/README.md#inside-the-board) · [Open B5 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4afe56&block=B5)
-<!-- square:end -->
+- [Backup](../functional_block_battery_backup/README.md)
+- [Charge program](../functional_block_battery_charge_program/README.md)
+- [Charger](../functional_block_battery_charger/README.md)
+- [Coin cell](../functional_block_battery_coin_cell/README.md)
+- [Coulomb counter](../functional_block_battery_coulomb_counter/README.md)
+- [Fuel gauge](../functional_block_battery_fuel_gauge/README.md)
+- [Holder](../functional_block_battery_holder/README.md)
+- [Input limit](../functional_block_battery_input_limit/README.md)
+- [Input sense](../functional_block_battery_input_sense/README.md)
+- [Temperature sense](../functional_block_battery_temperature_sense/README.md)
+- [Termination](../functional_block_battery_termination/README.md)
+- [Timer](../functional_block_battery_timer/README.md)
+- [Voltage sense](../functional_block_battery_voltage_sense/README.md)
 
-
-
-Function · 0 boards · 0 occurrences
-
-**Power** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[battery](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/battery)
-
-[Parent module](../functional_block/README.md) · [All functional blocks](../functional_block/README.md)
-
-### Awaiting examples
-
-[Charger](../functional_block_battery_charger/README.md) · [Fuel gauge](../functional_block_battery_fuel_gauge/README.md)
-
-No examples assigned yet.
-
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

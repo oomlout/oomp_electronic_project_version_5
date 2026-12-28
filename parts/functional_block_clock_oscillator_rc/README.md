@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Rc
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [clock](../functional_block_clock/README.md) / [oscillator](../functional_block_clock_oscillator/README.md) / [rc](../functional_block_clock_oscillator_rc/README.md)
 
-[functional_block_clock_oscillator_rc](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 994c76](../oomp_project_github_sparkfun_open_pir_spark_fun_open_pir_ncs36000_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_open_pir_spark_fun_open_pir_ncs36000_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/clock/oscillator/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun Open PIR NCS36000 · B4
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/clock/oscillator/rc/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Open PIR NCS36000 · 994c76](../oomp_project_github_sparkfun_open_pir_spark_fun_open_pir_ncs36000_current/README.md) | [B4](../oomp_project_github_sparkfun_open_pir_spark_fun_open_pir_ncs36000_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Id12 20
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [rfid](../functional_block_communication_rfid/README.md) / [id12_20](../functional_block_communication_rfid_id12_20/README.md)
 
-[functional_block_communication_rfid_id12_20](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 449334](../oomp_project_github_sparkfun_rfid_usb_reader_rfid_usb_reader_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_rfid_usb_reader_rfid_usb_reader_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/rfid/README.md)
+- [example_0001](example/example_0001/README.md) · RFID USB Reader · B6
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/communication/rfid/id12_20/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [RFID USB Reader · 449334](../oomp_project_github_sparkfun_rfid_usb_reader_rfid_usb_reader_current/README.md) | [B6](../oomp_project_github_sparkfun_rfid_usb_reader_rfid_usb_reader_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,25 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Sam m8q
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [gnss](../functional_block_communication_gnss/README.md) / [sam_m8q](../functional_block_communication_gnss_sam_m8q/README.md)
 
-[functional_block_communication_gnss_sam_m8q](README.md)
+**2 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 877a76](../oomp_project_github_sparkfun_spark_fun_u_blox_sam_m8_q_spark_fun_ublox_sam_m8_q_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_u_blox_sam_m8_q_spark_fun_ublox_sam_m8_q_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/gnss/README.md)
+- [example_0001](example/example_0001/README.md) · Qwiic GNSS SAM-M8Q · B13
+- [example_0002](example/example_0002/README.md) · Spark Fun Ublox SAM M8 Q · B10
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/communication/gnss/sam_m8q/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Ublox SAM M8 Q · 877a76](../oomp_project_github_sparkfun_spark_fun_u_blox_sam_m8_q_spark_fun_ublox_sam_m8_q_current/README.md) | [B10](../oomp_project_github_sparkfun_spark_fun_u_blox_sam_m8_q_spark_fun_ublox_sam_m8_q_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [Qwiic GNSS SAM-M8Q · 237f4c](../oomp_project_github_sparkfun_spark_fun_qwiic_gnss_sam_m8_q_qwiic_gnss_sam_m8q_current/README.md) | [B13](../oomp_project_github_sparkfun_spark_fun_qwiic_gnss_sam_m8_q_qwiic_gnss_sam_m8q_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | proposed |
-| [Qwiic GNSS SAM-M8Q · caa9fc](../oomp_project_github_sparkfun_spark_fun_qwiic_gnss_sam_m8_q_qwiic_gnss_sam_m8q_v0_1/README.md) | [B13](../oomp_project_github_sparkfun_spark_fun_qwiic_gnss_sam_m8_q_qwiic_gnss_sam_m8q_v0_1/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

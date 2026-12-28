@@ -250,6 +250,13 @@ def _project_match_map(data_directory, details, production_footprints):
         if footprint_name.startswith(("electronic_", "mechanical_")):
             matches[footprint.get("reference", "")] = footprint_name
 
+    # A representative drawing is insufficient evidence for a purchasing code.
+    # Keep explicit board and production overrides authoritative.
+    for component in project_data.get("components", []):
+        review = component.get("oomp", {}).get("variant_review")
+        if review and not review.get("order_confirmed"):
+            matches.pop(component.get("reference", ""), None)
+
     for reference, oomp_id in dict(details.get("project_match_overrides", {})).items():
         if str(oomp_id).strip() != "":
             matches[str(reference)] = str(oomp_id)

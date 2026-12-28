@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Obd
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [obd](../functional_block_communication_obd/README.md)
 
-[functional_block_communication_obd](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from f478e0](../oomp_project_github_sparkfun_obd_ii_uart_obd_ii_uart_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_obd_ii_uart_obd_ii_uart_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/README.md)
+- [example_0001](example/example_0001/README.md) · OBD II UART · B56
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/communication/obd/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [OBD II UART · f478e0](../oomp_project_github_sparkfun_obd_ii_uart_obd_ii_uart_current/README.md) | [B56](../oomp_project_github_sparkfun_obd_ii_uart_obd_ii_uart_current/oomp_normalized/presentation/functional_blocks.html#B56) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

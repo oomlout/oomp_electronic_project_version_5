@@ -1,28 +1,18 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Wifi
 
-**4 boards** · 4 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [radio](../functional_block_communication_radio/README.md) / [wifi](../functional_block_communication_radio_wifi/README.md)
 
-[functional_block_communication_radio_wifi](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 48b7ab](../oomp_project_github_adafruit_adafruit_feather_m0_wi_fi_winc1500_pcb_adafruit_feather_m0_wi_fi_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_feather_m0_wi_fi_winc1500_pcb_adafruit_feather_m0_wi_fi_current/oomp_normalized/presentation/functional_blocks.png)
+## More specific functions
 
-[Parent category](../../navigation/functional_block/communication/radio/README.md)
+- [Cc3000](../functional_block_communication_radio_wifi_cc3000/README.md)
+- [Winc1500](../functional_block_communication_radio_wifi_winc1500/README.md)
 
-### Subcategories
+## Examples
 
-- [adafruit](../../navigation/functional_block/communication/radio/wifi/adafruit/README.md)
-- [cc3000](../../navigation/functional_block/communication/radio/wifi/cc3000/README.md)
-- [winc1500](../../navigation/functional_block/communication/radio/wifi/winc1500/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Feather M0 Wi Fi · B12
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Feather M0 Wi Fi · 48b7ab](../oomp_project_github_adafruit_adafruit_feather_m0_wi_fi_winc1500_pcb_adafruit_feather_m0_wi_fi_current/README.md) | [B12](../oomp_project_github_adafruit_adafruit_feather_m0_wi_fi_winc1500_pcb_adafruit_feather_m0_wi_fi_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-| [Adafruit CC3000 Breakout · 7179e5](../oomp_project_github_adafruit_adafruit_cc3000_breakout_pcb_adafruit_cc3000_breakout_current/README.md) | [B7](../oomp_project_github_adafruit_adafruit_cc3000_breakout_pcb_adafruit_cc3000_breakout_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [Adafruit WINC1500 Breakout · 16be4b](../oomp_project_github_adafruit_adafruit_atwinc1500_wi_fi_breakout_pcb_adafruit_winc1500_breakout_current/README.md) | [B7](../oomp_project_github_adafruit_adafruit_atwinc1500_wi_fi_breakout_pcb_adafruit_winc1500_breakout_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [CC3000 Wi Fi Breakout · 38c507](../oomp_project_github_sparkfun_cc3000_wi_fi_breakout_cc3000_wi_fi_breakout_current/README.md) | [B9](../oomp_project_github_sparkfun_cc3000_wi_fi_breakout_cc3000_wi_fi_breakout_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

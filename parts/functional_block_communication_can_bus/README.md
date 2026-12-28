@@ -1,14 +1,20 @@
-<!-- functional-block:start -->
-# Communication can bus
+<!-- block-examples:start -->
+# Can bus
 
-Topology · 0 boards · 0 occurrences
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [can_bus](../functional_block_communication_can_bus/README.md)
 
-**Digital** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[communication](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/communication)\_[can_bus](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/communication/can_bus)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[Parent module](../functional_block_communication/README.md) · [All functional blocks](../functional_block/README.md)
+## More specific functions
 
-No examples assigned yet.
+- [Mcp2515](../functional_block_communication_can_bus_mcp2515/README.md)
+- [Mcp2551](../functional_block_communication_can_bus_mcp2551/README.md)
+- [Termination](../functional_block_communication_can_bus_termination/README.md)
+- [Tja1051](../functional_block_communication_can_bus_tja1051/README.md)
 
+## Examples
 
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+- [example_0001](example/example_0001/README.md) · OBD II UART · B55
+
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

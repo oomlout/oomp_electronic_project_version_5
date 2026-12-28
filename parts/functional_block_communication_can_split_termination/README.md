@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Split termination
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [can](../functional_block_communication_can/README.md) / [split_termination](../functional_block_communication_can_split_termination/README.md)
 
-[functional_block_communication_can_split_termination](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 468122](../oomp_project_github_adafruit_adafruit_can_pal_pcb_adafruit_can_pal_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_can_pal_pcb_adafruit_can_pal_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/can/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit CAN Pal Breakout · B1
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/communication/can/split_termination/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit CAN Pal Breakout · 468122](../oomp_project_github_adafruit_adafruit_can_pal_pcb_adafruit_can_pal_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_can_pal_pcb_adafruit_can_pal_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

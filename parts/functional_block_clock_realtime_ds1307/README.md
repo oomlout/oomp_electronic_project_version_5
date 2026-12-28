@@ -1,30 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ds1307
 
-**7 boards** · 7 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [clock](../functional_block_clock/README.md) / [realtime](../functional_block_clock_realtime/README.md) / [ds1307](../functional_block_clock_realtime_ds1307/README.md)
 
-[functional_block_clock_realtime_ds1307](README.md)
+**7 designs** · 7 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 0fbea0](../oomp_project_github_adafruit_ds1307_breakout_board_ds1307_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_ds1307_breakout_board_ds1307_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/clock/realtime/README.md)
+- [example_0001](example/example_0001/README.md) · DS1307 · B2
+- [example_0002](example/example_0002/README.md) · DS1307 Rev B · B2
+- [example_0003](example/example_0003/README.md) · Monochron Ratt · B3
+- [example_0004](example/example_0004/README.md) · Datalogger Shield · B1
+- [example_0005](example/example_0005/README.md) · Adafruit RGB Matrix HAT · B3
 
-### Subcategories
+[All 7 examples](example/README.md)
 
-- [adafruit](../../navigation/functional_block/clock/realtime/ds1307/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/clock/realtime/ds1307/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [DS1307 · 0fbea0](../oomp_project_github_adafruit_ds1307_breakout_board_ds1307_current/README.md) | [B2](../oomp_project_github_adafruit_ds1307_breakout_board_ds1307_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [DS1307 Rev B · 2ca178](../oomp_project_github_adafruit_ds1307_breakout_board_ds1307_rev_b_current/README.md) | [B2](../oomp_project_github_adafruit_ds1307_breakout_board_ds1307_rev_b_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [RTC Module · 3ed2eb](../oomp_project_github_sparkfun_rtc_module_rtc_module_current/README.md) | [B2](../oomp_project_github_sparkfun_rtc_module_rtc_module_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Adafruit RGB Matrix HAT · b7d1fe](../oomp_project_github_adafruit_adafruit_rgb_matrix_hat_pcb_adafruit_rgb_matrix_hat_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_rgb_matrix_hat_pcb_adafruit_rgb_matrix_hat_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Datalogger Shield · 92bf95](../oomp_project_github_adafruit_data_logger_shield_datalogger_shield_current/README.md) | [B1](../oomp_project_github_adafruit_data_logger_shield_datalogger_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [SMT Datalogger Shield · e3337b](../oomp_project_github_adafruit_data_logger_shield_smt_datalogger_shield_current/README.md) | [B1](../oomp_project_github_adafruit_data_logger_shield_smt_datalogger_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Monochron Ratt · 31474c](../oomp_project_github_adafruit_monochron_monochron_ratt_current/README.md) | [B3](../oomp_project_github_adafruit_monochron_monochron_ratt_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

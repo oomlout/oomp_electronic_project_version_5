@@ -1,26 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Matching
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [rf](../functional_block_communication_rf/README.md) / [matching](../functional_block_communication_rf_matching/README.md)
 
-[functional_block_communication_rf_matching](README.md)
+**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from e20525](../oomp_project_github_sparkfun_lte_cat_m1_shield_lte_cat_m1_shield_sara_r4_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_lte_cat_m1_shield_lte_cat_m1_shield_sara_r4_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/rf/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Circuit Playground Bluefruit · B1
+- [example_0002](example/example_0002/README.md) · n RF9160 Thing Plus · B1
+- [example_0003](example/example_0003/README.md) · lte cat m1 shield sara r4 · B1
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/communication/rf/matching/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/communication/rf/matching/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [lte cat m1 shield sara r4 · e20525](../oomp_project_github_sparkfun_lte_cat_m1_shield_lte_cat_m1_shield_sara_r4_current/README.md) | [B1](../oomp_project_github_sparkfun_lte_cat_m1_shield_lte_cat_m1_shield_sara_r4_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Circuit Playground Bluefruit · 8d11ce](../oomp_project_github_adafruit_adafruit_circuit_playground_bluefruit_pcb_adafruit_circuit_playground_bluefruit_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_circuit_playground_bluefruit_pcb_adafruit_circuit_playground_bluefruit_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [n RF9160 Thing Plus · c3fda1](../oomp_project_github_sparkfun_n_rf9160_thing_plus_n_rf9160_thing_plus_current/README.md) | [B1](../oomp_project_github_sparkfun_n_rf9160_thing_plus_n_rf9160_thing_plus_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

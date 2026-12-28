@@ -1,28 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Rfid
 
-**4 boards** · 4 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [rfid](../functional_block_communication_rfid/README.md)
 
-[functional_block_communication_rfid](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 449334](../oomp_project_github_sparkfun_rfid_usb_reader_rfid_usb_reader_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_rfid_usb_reader_rfid_usb_reader_current/oomp_normalized/presentation/functional_blocks.png)
+## More specific functions
 
-[Parent category](../../navigation/functional_block/communication/README.md)
+- [Id12 20](../functional_block_communication_rfid_id12_20/README.md)
+- [Nano](../functional_block_communication_rfid_nano/README.md)
 
-### Subcategories
+## Examples
 
-- [id12_20](../../navigation/functional_block/communication/rfid/id12_20/README.md)
-- [nano](../../navigation/functional_block/communication/rfid/nano/README.md)
-- [sparkfun](../../navigation/functional_block/communication/rfid/sparkfun/README.md)
+- [example_0001](example/example_0001/README.md) · cryptoshield · B14
+- [example_0002](example/example_0002/README.md) · Qwiic RFID IDXXLA · B7
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [RFID USB Reader · 449334](../oomp_project_github_sparkfun_rfid_usb_reader_rfid_usb_reader_current/README.md) | [B6](../oomp_project_github_sparkfun_rfid_usb_reader_rfid_usb_reader_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Simultaneous RFID Tag Reader · c0e8d2](../oomp_project_github_sparkfun_simultaneous_rfid_tag_reader_simultaneous_rfid_tag_reader_current/README.md) | [B7](../oomp_project_github_sparkfun_simultaneous_rfid_tag_reader_simultaneous_rfid_tag_reader_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [Qwiic RFID IDXXLA · ad1466](../oomp_project_github_sparkfun_spark_fun_qwiic_rfid_id_xxla_qwiic_rfid_idxxla_current/README.md) | [B7](../oomp_project_github_sparkfun_spark_fun_qwiic_rfid_id_xxla_qwiic_rfid_idxxla_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [cryptoshield · 7a87b0](../oomp_project_github_sparkfun_crypto_shield_cryptoshield_current/README.md) | [B14](../oomp_project_github_sparkfun_crypto_shield_cryptoshield_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

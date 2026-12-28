@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Spectrum analyzer
 
-**1 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [audio](../functional_block_audio/README.md) / [spectrum_analyzer](../functional_block_audio_spectrum_analyzer/README.md)
 
-[functional_block_audio_spectrum_analyzer](README.md)
+## More specific functions
 
-[![Example from ce1ace](../oomp_project_github_sparkfun_spectrum_shield_spectrum_shield_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spectrum_shield_spectrum_shield_current/oomp_normalized/presentation/functional_blocks.png)
+- [Msgeq7](../functional_block_audio_spectrum_analyzer_msgeq7/README.md)
 
-[Parent category](../../navigation/functional_block/audio/README.md)
-
-### Subcategories
-
-- [msgeq7](../../navigation/functional_block/audio/spectrum_analyzer/msgeq7/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spectrum Shield · ce1ace](../oomp_project_github_sparkfun_spectrum_shield_spectrum_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_spectrum_shield_spectrum_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

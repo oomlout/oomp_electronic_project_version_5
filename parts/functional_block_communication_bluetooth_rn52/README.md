@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Rn52
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [bluetooth](../functional_block_communication_bluetooth/README.md) / [rn52](../functional_block_communication_bluetooth_rn52/README.md)
 
-[functional_block_communication_bluetooth_rn52](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 2f9318](../oomp_project_github_sparkfun_rn_52_spark_fun_rn_52_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_rn_52_spark_fun_rn_52_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/bluetooth/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun RN 52 Breakout · B3
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/communication/bluetooth/rn52/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun RN 52 Breakout · 2f9318](../oomp_project_github_sparkfun_rn_52_spark_fun_rn_52_breakout_current/README.md) | [B3](../oomp_project_github_sparkfun_rn_52_spark_fun_rn_52_breakout_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

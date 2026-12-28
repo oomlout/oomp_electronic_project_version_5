@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Sc16is750
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [uart](../functional_block_communication_uart/README.md) / [sc16is750](../functional_block_communication_uart_sc16is750/README.md)
 
-[functional_block_communication_uart_sc16is750](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 9b7230](../oomp_project_github_sparkfun_wi_fly_shield_wifly_shield_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_wi_fly_shield_wifly_shield_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/uart/README.md)
+- [example_0001](example/example_0001/README.md) · WiFly Shield · B12
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/communication/uart/sc16is750/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [WiFly Shield · 9b7230](../oomp_project_github_sparkfun_wi_fly_shield_wifly_shield_current/README.md) | [B12](../oomp_project_github_sparkfun_wi_fly_shield_wifly_shield_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

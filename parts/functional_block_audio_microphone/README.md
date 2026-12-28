@@ -1,14 +1,19 @@
-<!-- functional-block:start -->
-# Audio microphone
+<!-- block-examples:start -->
+# Microphone
 
-Topology · 0 boards · 0 occurrences
+[functional_block](../functional_block/README.md) / [audio](../functional_block_audio/README.md) / [microphone](../functional_block_audio_microphone/README.md)
 
-**Analog** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[audio](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/audio)\_[microphone](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/audio/microphone)
+**35 designs** · 43 block occurrences · [Browse numbered examples](example/README.md)
 
-[Parent module](../functional_block_audio/README.md) · [All functional blocks](../functional_block/README.md)
+## Examples
 
-No examples assigned yet.
+- [example_0001](example/example_0001/README.md) · Adafruit Feather n RF52840 Sense · B20
+- [example_0002](example/example_0002/README.md) · Adafruit I2 S MEMS Microphone Breakout ICS 43434 · B1
+- [example_0003](example/example_0003/README.md) · Adafruit Sparkle Motion Stick · B7
+- [example_0004](example/example_0004/README.md) · Adafruit Circuit Playground · B28
+- [example_0005](example/example_0005/README.md) · Adafruit MAX4466 Mic Amp · B1
 
+[All 35 examples](example/README.md)
 
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

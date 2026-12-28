@@ -275,6 +275,11 @@ def update_board(row, samples):
     d = read_board(row)
     folder = ROOT / "parts" / d["id"]
     content, image = board_section(d, samples.get(d["short"]), row["status"])
+    # Harvest membership is historical. Match links follow the latest local build.
+    from boards.build.matches.working import square_links
+    matches = folder / "oomp_normalized/oomp/matches.json"
+    if matches.is_file():
+        content = square_links(content, json.loads(matches.read_bytes())["references"])
     page = folder / "README.md"
     old = page.read_bytes().decode("utf8")
     pic = folder / "oomp_normalized/presentation/module_square.svg"

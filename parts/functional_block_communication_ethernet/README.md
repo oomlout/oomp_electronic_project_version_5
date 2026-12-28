@@ -1,14 +1,29 @@
-<!-- functional-block:start -->
-# Communication ethernet
+<!-- block-examples:start -->
+# Ethernet
 
-Topology · 0 boards · 0 occurrences
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [ethernet](../functional_block_communication_ethernet/README.md)
 
-**Digital** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[communication](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/communication)\_[ethernet](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/communication/ethernet)
+**6 designs** · 6 block occurrences · [Browse numbered examples](example/README.md)
 
-[Parent module](../functional_block_communication/README.md) · [All functional blocks](../functional_block/README.md)
+## More specific functions
 
-No examples assigned yet.
+- [Adin1110](../functional_block_communication_ethernet_adin1110/README.md)
+- [Line interface](../functional_block_communication_ethernet_line_interface/README.md)
+- [Magnetics](../functional_block_communication_ethernet_magnetics/README.md)
+- [Rx](../functional_block_communication_ethernet_rx/README.md)
+- [Termination](../functional_block_communication_ethernet_termination/README.md)
+- [Tx](../functional_block_communication_ethernet_tx/README.md)
+- [W5500](../functional_block_communication_ethernet_w5500/README.md)
 
+## Examples
 
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+- [example_0001](example/example_0001/README.md) · Adafruit Ethernet Feather Wing · B2
+- [example_0002](example/example_0002/README.md) · Adafruit Ethernet Feather Wing · B13
+- [example_0003](example/example_0003/README.md) · Adafruit Wiz5500 Ethernet Co Processor Breakout Board · B17
+- [example_0004](example/example_0004/README.md) · Spark Fun RTK EVK · B121
+- [example_0005](example/example_0005/README.md) · SparkFun IoT RedBoard - ESP32-P4 (PoE) · B64
+
+[All 6 examples](example/README.md)
+
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

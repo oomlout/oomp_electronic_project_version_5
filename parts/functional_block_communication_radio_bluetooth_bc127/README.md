@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Bc127
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [radio](../functional_block_communication_radio/README.md) / [bluetooth](../functional_block_communication_radio_bluetooth/README.md) / [bc127](../functional_block_communication_radio_bluetooth_bc127/README.md)
 
-[functional_block_communication_radio_bluetooth_bc127](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from d7be83](../oomp_project_github_sparkfun_bc127_breakout_board_bc127_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_bc127_breakout_board_bc127_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/radio/bluetooth/README.md)
+- [example_0001](example/example_0001/README.md) · BC127 Breakout · B15
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/communication/radio/bluetooth/bc127/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [BC127 Breakout · d7be83](../oomp_project_github_sparkfun_bc127_breakout_board_bc127_breakout_current/README.md) | [B15](../oomp_project_github_sparkfun_bc127_breakout_board_bc127_breakout_current/oomp_normalized/presentation/functional_blocks.html#B15) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

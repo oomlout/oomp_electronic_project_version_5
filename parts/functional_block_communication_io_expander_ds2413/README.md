@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ds2413
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [io_expander](../functional_block_communication_io_expander/README.md) / [ds2413](../functional_block_communication_io_expander_ds2413/README.md)
 
-[functional_block_communication_io_expander_ds2413](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 7f2605](../oomp_project_github_adafruit_adafruit_ds2413_pcb_adafruit_ds2413_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_ds2413_pcb_adafruit_ds2413_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/io_expander/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit DS2413 · B1
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/communication/io_expander/ds2413/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit DS2413 · 7f2605](../oomp_project_github_adafruit_adafruit_ds2413_pcb_adafruit_ds2413_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_ds2413_pcb_adafruit_ds2413_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

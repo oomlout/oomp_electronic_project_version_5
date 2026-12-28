@@ -1,25 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Transceiver
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [can](../functional_block_communication_can/README.md) / [transceiver](../functional_block_communication_can_transceiver/README.md)
 
-[functional_block_communication_can_transceiver](README.md)
+**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 468122](../oomp_project_github_adafruit_adafruit_can_pal_pcb_adafruit_can_pal_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_can_pal_pcb_adafruit_can_pal_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/can/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Pi Cowbell CAN Bus · B8
+- [example_0002](example/example_0002/README.md) · Adafruit CAN Pal Breakout · B3
+- [example_0003](example/example_0003/README.md) · Adafruit Feather M4 Express CAN · B25
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/communication/can/transceiver/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit CAN Pal Breakout · 468122](../oomp_project_github_adafruit_adafruit_can_pal_pcb_adafruit_can_pal_breakout_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_can_pal_pcb_adafruit_can_pal_breakout_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit Pi Cowbell CAN Bus · 411239](../oomp_project_github_adafruit_adafruit_pi_cowbell_can_bus_pcb_adafruit_pi_cowbell_can_bus_current/README.md) | [B8](../oomp_project_github_adafruit_adafruit_pi_cowbell_can_bus_pcb_adafruit_pi_cowbell_can_bus_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | partial |
-| [Adafruit Feather M4 Express CAN · abf90f](../oomp_project_github_adafruit_adafruit_feather_m4_can_pcb_adafruit_feather_m4_express_can_current/README.md) | [B25](../oomp_project_github_adafruit_adafruit_feather_m4_can_pcb_adafruit_feather_m4_express_can_current/oomp_normalized/presentation/functional_blocks.html#B25) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

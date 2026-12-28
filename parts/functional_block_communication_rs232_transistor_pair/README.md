@@ -1,24 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Transistor pair
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [rs232](../functional_block_communication_rs232/README.md) / [transistor_pair](../functional_block_communication_rs232_transistor_pair/README.md)
 
-[functional_block_communication_rs232_transistor_pair](README.md)
+**1 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 0582d0](../oomp_project_github_sparkfun_rs232_shifter_sparkfun_rs232_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_rs232_shifter_sparkfun_rs232_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/rs232/README.md)
+- [example_0001](example/example_0001/README.md) · Sparkfun RS232 · B1
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/communication/rs232/transistor_pair/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Sparkfun RS232 · 0582d0](../oomp_project_github_sparkfun_rs232_shifter_sparkfun_rs232_current/README.md) | [B1](../oomp_project_github_sparkfun_rs232_shifter_sparkfun_rs232_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Sparkfun RS232 · ef25de](../oomp_project_github_sparkfun_rs232_shifter_smd_sparkfun_rs232_current/README.md) | [B1](../oomp_project_github_sparkfun_rs232_shifter_smd_sparkfun_rs232_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ds1077
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [clock](../functional_block_clock/README.md) / [oscillator](../functional_block_clock_oscillator/README.md) / [ds1077](../functional_block_clock_oscillator_ds1077/README.md)
 
-[functional_block_clock_oscillator_ds1077](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 9f963b](../oomp_project_github_sparkfun_ds1077_breakout_ds1077_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_ds1077_breakout_ds1077_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/clock/oscillator/README.md)
+- [example_0001](example/example_0001/README.md) · DS1077 breakout · B1
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/clock/oscillator/ds1077/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [DS1077 breakout · 9f963b](../oomp_project_github_sparkfun_ds1077_breakout_ds1077_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_ds1077_breakout_ds1077_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Lt3652
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [battery](../functional_block_battery/README.md) / [charger](../functional_block_battery_charger/README.md) / [lt3652](../functional_block_battery_charger_lt3652/README.md)
 
-[functional_block_battery_charger_lt3652](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 505800](../oomp_project_github_sparkfun_sunny_buddy_sunny_buddy_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_sunny_buddy_sunny_buddy_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/battery/charger/README.md)
+- [example_0001](example/example_0001/README.md) · Sunny Buddy · B13
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/battery/charger/lt3652/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Sunny Buddy · 505800](../oomp_project_github_sparkfun_sunny_buddy_sunny_buddy_current/README.md) | [B13](../oomp_project_github_sparkfun_sunny_buddy_sunny_buddy_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,29 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Bias
 
-**7 boards** · 7 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [radio](../functional_block_communication_radio/README.md) / [bias](../functional_block_communication_radio_bias/README.md)
 
-[functional_block_communication_radio_bias](README.md)
+**7 designs** · 7 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from d0db7f](../oomp_project_github_sparkfun_spark_fun_gps_breakout_xa1110_qwiic_qwiic_gps_titan_x1_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_gps_breakout_xa1110_qwiic_qwiic_gps_titan_x1_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/radio/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun Venus GPS SMA Connector · B9
+- [example_0002](example/example_0002/README.md) · Spark Fun u blox GNSS MAX M10 S · B2
+- [example_0003](example/example_0003/README.md) · Spark Fun Venus GPS Logger · B7
+- [example_0004](example/example_0004/README.md) · Spark Fun NEO M8 U · B2
+- [example_0005](example/example_0005/README.md) · GNSS DAN-F10N · B2
 
-### Subcategories
+[All 7 examples](example/README.md)
 
-- [sparkfun](../../navigation/functional_block/communication/radio/bias/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic GPS Titan X1 · d0db7f](../oomp_project_github_sparkfun_spark_fun_gps_breakout_xa1110_qwiic_qwiic_gps_titan_x1_current/README.md) | [B9](../oomp_project_github_sparkfun_spark_fun_gps_breakout_xa1110_qwiic_qwiic_gps_titan_x1_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-| [Spark Fun NEO M8 U · c6254f](../oomp_project_github_sparkfun_spark_fun_u_blox_neo_m8_u_spark_fun_neo_m8_u_current/README.md) | [B2](../oomp_project_github_sparkfun_spark_fun_u_blox_neo_m8_u_spark_fun_neo_m8_u_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Spark Fun Venus GPS Logger · a5d2cd](../oomp_project_github_sparkfun_venus_gps_logger_sma_spark_fun_venus_gps_logger_current/README.md) | [B7](../oomp_project_github_sparkfun_venus_gps_logger_sma_spark_fun_venus_gps_logger_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [Spark Fun Venus GPS SMA Connector · 565307](../oomp_project_github_sparkfun_venus_gps_sma_connector_spark_fun_venus_gps_sma_connector_current/README.md) | [B9](../oomp_project_github_sparkfun_venus_gps_sma_connector_spark_fun_venus_gps_sma_connector_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-| [Spark Fun ZOE M8 Q GPS · e57a8d](../oomp_project_github_sparkfun_spark_fun_u_blox_zoe_m8_q_spark_fun_zoe_m8_q_gps_current/README.md) | [B2](../oomp_project_github_sparkfun_spark_fun_u_blox_zoe_m8_q_spark_fun_zoe_m8_q_gps_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Spark Fun u blox GNSS MAX M10 S · 87ed09](../oomp_project_github_sparkfun_spark_fun_u_blox_max_m10_s_spark_fun_u_blox_gnss_max_m10_s_current/README.md) | [B2](../oomp_project_github_sparkfun_spark_fun_u_blox_max_m10_s_spark_fun_u_blox_gnss_max_m10_s_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [GNSS DAN-F10N · c9636b](../oomp_project_github_sparkfun_spark_fun_gnss_dan_f10_n_gnss_dan_f10n_current/README.md) | [B2](../oomp_project_github_sparkfun_spark_fun_gnss_dan_f10_n_gnss_dan_f10n_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

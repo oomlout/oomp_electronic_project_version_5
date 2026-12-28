@@ -1,22 +1,14 @@
-<!-- functional-block:start -->
-# Communication radio xbee
+<!-- block-examples:start -->
+# Xbee
 
-Specification · 2 boards · 2 occurrences
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [radio](../functional_block_communication_radio/README.md) / [xbee](../functional_block_communication_radio_xbee/README.md)
 
-**Digital** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[communication](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/communication)\_[radio](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/communication/radio)\_[xbee](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/communication/radio/xbee)
+**2 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[Parent module](../functional_block_communication_radio/README.md) · [All functional blocks](../functional_block/README.md)
+## Examples
 
-**Example** · [XBee Explorer USB · XBee socket · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_communication_radio_xbee_sparkfun_xbee_explorer_spar_11812/index.html#ab2406/B4)
+- [example_0001](example/example_0001/README.md) · Lily Pad XBee · B4
+- [example_0002](example/example_0002/README.md) · XBee Explorer USB · B4
 
-[<img src="../functional_block_communication_radio_xbee_sparkfun_xbee_explorer_spar_11812/oomp_normalized/presentation/layout_001_ab2406.webp" width="520" alt="XBee Explorer USB · XBee socket · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_communication_radio_xbee_sparkfun_xbee_explorer_spar_11812/index.html#ab2406/B4)
-
-## Explore
-
-| [Sparkfun](../functional_block_communication_radio_xbee_sparkfun/README.md) · Digital · 2 |
-| :---: |
-| [<img width="245" src="../functional_block_communication_radio_xbee_sparkfun_xbee_explorer_spar_11812/oomp_normalized/presentation/layout_001_ab2406.webp" alt="XBee Explorer USB">](../functional_block_communication_radio_xbee_sparkfun/README.md) |
-
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Transceiver
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [rs232](../functional_block_communication_rs232/README.md) / [transceiver](../functional_block_communication_rs232_transceiver/README.md)
 
-[functional_block_communication_rs232_transceiver](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 51200b](../oomp_project_github_adafruit_adafruit_rs232_pal_pcb_adafruit_rs232_pal_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_rs232_pal_pcb_adafruit_rs232_pal_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/rs232/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit RS232 Pal · B1
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/communication/rs232/transceiver/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit RS232 Pal · 51200b](../oomp_project_github_adafruit_adafruit_rs232_pal_pcb_adafruit_rs232_pal_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_rs232_pal_pcb_adafruit_rs232_pal_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

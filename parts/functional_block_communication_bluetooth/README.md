@@ -1,26 +1,18 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Bluetooth
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [bluetooth](../functional_block_communication_bluetooth/README.md)
 
-[functional_block_communication_bluetooth](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 2f9318](../oomp_project_github_sparkfun_rn_52_spark_fun_rn_52_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_rn_52_spark_fun_rn_52_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## More specific functions
 
-[Parent category](../../navigation/functional_block/communication/README.md)
+- [Rn52](../functional_block_communication_bluetooth_rn52/README.md)
 
-### Subcategories
+## Examples
 
-- [rn52](../../navigation/functional_block/communication/bluetooth/rn52/README.md)
-- [sparkfun](../../navigation/functional_block/communication/bluetooth/sparkfun/README.md)
+- [example_0001](example/example_0001/README.md) · Purpletooth Jamboree · B58
+- [example_0002](example/example_0002/README.md) · SparkFun Thing Plus - RA6M5 · B36
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun RN 52 Breakout · 2f9318](../oomp_project_github_sparkfun_rn_52_spark_fun_rn_52_breakout_current/README.md) | [B3](../oomp_project_github_sparkfun_rn_52_spark_fun_rn_52_breakout_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [SparkFun Thing Plus - RA6M5 · c6430b](../oomp_project_github_sparkfun_spark_fun_thing_plus_ra6_m5_spark_fun_thing_plus_ra6_m5_current/README.md) | [B36](../oomp_project_github_sparkfun_spark_fun_thing_plus_ra6_m5_spark_fun_thing_plus_ra6_m5_current/oomp_normalized/presentation/functional_blocks.html#B36) | layout_001 | proposed |
-| [Purpletooth Jamboree · 1ea811](../oomp_project_github_sparkfun_purpletooth_jamboree_purpletooth_jamboree_current/README.md) | [B58](../oomp_project_github_sparkfun_purpletooth_jamboree_purpletooth_jamboree_current/oomp_normalized/presentation/functional_blocks.html#B58) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

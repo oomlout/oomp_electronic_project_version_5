@@ -1,40 +1,51 @@
-<!-- functional-block:start -->
+<!-- block-examples:start -->
 # Communication
 
-<!-- square:start -->
-[Browse by function](../../docs/functional_blocks/communication/README.md) · [functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md)
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md)
 
-[<img width="360" src="../oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current/oomp_normalized/presentation/module_square.svg" alt="0c4fe4 modules">](../oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current/README.md#inside-the-board)
+## More specific functions
 
-[SparkFun BMP384 · 0c4fe4](../oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current/README.md#inside-the-board) · [Open B3 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0c4fe4&block=B3)
-<!-- square:end -->
+- [Antenna](../functional_block_communication_antenna/README.md)
+- [Bluetooth](../functional_block_communication_bluetooth/README.md)
+- [Buffer](../functional_block_communication_buffer/README.md)
+- [Can](../functional_block_communication_can/README.md)
+- [Can bus](../functional_block_communication_can_bus/README.md)
+- [Cellular](../functional_block_communication_cellular/README.md)
+- [Differential driver](../functional_block_communication_differential_driver/README.md)
+- [Dvi](../functional_block_communication_dvi/README.md)
+- [Ethernet](../functional_block_communication_ethernet/README.md)
+- [Gnss](../functional_block_communication_gnss/README.md)
+- [Gps](../functional_block_communication_gps/README.md)
+- [Handshake](../functional_block_communication_handshake/README.md)
+- [I²C](../functional_block_communication_i2c/README.md)
+- [I²C bias](../functional_block_communication_i2c_bias/README.md)
+- [I²C pullup](../functional_block_communication_i2c_pullup/README.md)
+- [Infrared](../functional_block_communication_infrared/README.md)
+- [Io expander](../functional_block_communication_io_expander/README.md)
+- [Midi](../functional_block_communication_midi/README.md)
+- [Obd](../functional_block_communication_obd/README.md)
+- [One wire](../functional_block_communication_one_wire/README.md)
+- [Optocoupler](../functional_block_communication_optocoupler/README.md)
+- [Radio](../functional_block_communication_radio/README.md)
+- [Rf](../functional_block_communication_rf/README.md)
+- [Rf splitter](../functional_block_communication_rf_splitter/README.md)
+- [Rfid](../functional_block_communication_rfid/README.md)
+- [Rs232](../functional_block_communication_rs232/README.md)
+- [Rs485](../functional_block_communication_rs485/README.md)
+- [Satellite](../functional_block_communication_satellite/README.md)
+- [Uart](../functional_block_communication_uart/README.md)
+- [USB](../functional_block_communication_usb/README.md)
+- [USB bridge](../functional_block_communication_usb_bridge/README.md)
+- [USB fifo](../functional_block_communication_usb_fifo/README.md)
+- [USB filter](../functional_block_communication_usb_filter/README.md)
+- [USB hid](../functional_block_communication_usb_hid/README.md)
+- [USB host](../functional_block_communication_usb_host/README.md)
+- [USB hub](../functional_block_communication_usb_hub/README.md)
+- [USB isolator](../functional_block_communication_usb_isolator/README.md)
+- [USB pd](../functional_block_communication_usb_pd/README.md)
+- [USB switch](../functional_block_communication_usb_switch/README.md)
+- [USB uart](../functional_block_communication_usb_uart/README.md)
+- [Wifi](../functional_block_communication_wifi/README.md)
 
-
-
-Function · 9 boards · 19 occurrences
-
-**Digital** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[communication](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/communication)
-
-[Parent module](../functional_block/README.md) · [All functional blocks](../functional_block/README.md)
-
-**Example** · [XBee Explorer USB · Data filter · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_communication_usb_filter_dual_rc_sparkfun_xbee_explorer_spar_11812/index.html#ab2406/B2)
-
-[<img src="../functional_block_communication_usb_filter_dual_rc_sparkfun_xbee_explorer_spar_11812/oomp_normalized/presentation/layout_001_ab2406.webp" width="520" alt="XBee Explorer USB · Data filter · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_communication_usb_filter_dual_rc_sparkfun_xbee_explorer_spar_11812/index.html#ab2406/B2)
-
-## Explore
-
-| [Handshake](../functional_block_communication_handshake/README.md) · Digital · 7 | [I2C](../functional_block_communication_i2c/README.md) · Digital · 4 | [Radio](../functional_block_communication_radio/README.md) · Digital · 2 |
-| :---: | :---: | :---: |
-| [<img width="245" src="../functional_block_communication_handshake_xbee_sparkfun_xbee_explorer_spar_11812/oomp_normalized/presentation/layout_001_ab2406.webp" alt="XBee Explorer USB">](../functional_block_communication_handshake/README.md) | [<img width="245" src="../functional_block_communication_i2c_pullups_sparkfun_qwiic_spar_16466/oomp_normalized/presentation/layout_001_a1aca7.webp" alt="SparkFun BME680">](../functional_block_communication_i2c/README.md) | [<img width="245" src="../functional_block_communication_radio_xbee_sparkfun_xbee_explorer_spar_11812/oomp_normalized/presentation/layout_001_ab2406.webp" alt="XBee Explorer USB">](../functional_block_communication_radio/README.md) |
-
-| [USB filter](../functional_block_communication_usb_filter/README.md) · Analog · 2 | [USB uart](../functional_block_communication_usb_uart/README.md) · Digital · 4 |
-| :---: | :---: |
-| [<img width="245" src="../functional_block_communication_usb_filter_dual_rc_sparkfun_xbee_explorer_spar_11812/oomp_normalized/presentation/layout_001_ab2406.webp" alt="XBee Explorer USB">](../functional_block_communication_usb_filter/README.md) | [<img width="245" src="../functional_block_communication_usb_uart_ch340g_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" alt="Serial Basic CH340G">](../functional_block_communication_usb_uart/README.md) |
-
-### Awaiting examples
-
-[Can bus](../functional_block_communication_can_bus/README.md) · [Ethernet](../functional_block_communication_ethernet/README.md)
-
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

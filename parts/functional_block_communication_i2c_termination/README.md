@@ -1,24 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Termination
 
-**2 boards** · 4 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [i2c](../functional_block_communication_i2c/README.md) / [termination](../functional_block_communication_i2c_termination/README.md)
 
-[functional_block_communication_i2c_termination](README.md)
+**4 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 090baa](../oomp_project_github_sparkfun_spark_fun_differential_i2_c_breakout_pca9615_qwiic_spark_fun_differential_i2_c_breakout_pca9615_qwiic_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_differential_i2_c_breakout_pca9615_qwiic_spark_fun_differential_i2_c_breakout_pca9615_qwiic_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/i2c/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun Differential I2 C Breakout PCA9615 Qwiic · B2
+- [example_0002](example/example_0002/README.md) · Spark Fun Differential I2 C Breakout PCA9615 Qwiic · B3
+- [example_0003](example/example_0003/README.md) · Spark Fun Qwiic Bus Endpoint · B2
+- [example_0004](example/example_0004/README.md) · Spark Fun Qwiic Bus Endpoint · B3
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/communication/i2c/termination/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Differential I2 C Breakout PCA9615 Qwiic · 090baa](../oomp_project_github_sparkfun_spark_fun_differential_i2_c_breakout_pca9615_qwiic_spark_fun_differential_i2_c_breakout_pca9615_qwiic_current/README.md) | [B2](../oomp_project_github_sparkfun_spark_fun_differential_i2_c_breakout_pca9615_qwiic_spark_fun_differential_i2_c_breakout_pca9615_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Spark Fun Qwiic Bus Endpoint · af47ff](../oomp_project_github_sparkfun_qwiic_bus_end_point_spark_fun_qwiic_bus_endpoint_current/README.md) | [B2](../oomp_project_github_sparkfun_qwiic_bus_end_point_spark_fun_qwiic_bus_endpoint_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

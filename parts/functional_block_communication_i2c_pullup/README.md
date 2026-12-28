@@ -1,27 +1,19 @@
+<!-- block-examples:start -->
+# I²C pullup
 
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [i2c_pullup](../functional_block_communication_i2c_pullup/README.md)
 
-<!-- catalogue-blocks:start -->
-# I2c pullup
+**10 designs** · 10 block occurrences · [Browse numbered examples](example/README.md)
 
-**4 boards** · 10 examples · No ideal selected
+## Examples
 
-[functional_block_communication_i2c_pullup](README.md)
+- [example_0001](example/example_0001/README.md) · feather five · B35
+- [example_0002](example/example_0002/README.md) · feather five · B36
+- [example_0003](example/example_0003/README.md) · picodvi · B32
+- [example_0004](example/example_0004/README.md) · picodvi · B33
+- [example_0005](example/example_0005/README.md) · feather ice40 · B27
 
-[![Example from 0d6455](../oomp_project_github_adafruit_pico_dvi_picodvi_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_pico_dvi_picodvi_current/oomp_normalized/presentation/functional_blocks.png)
+[All 10 examples](example/README.md)
 
-[Parent category](../../navigation/functional_block/communication/README.md)
-
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/communication/i2c_pullup/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/communication/i2c_pullup/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [picodvi · 0d6455](../oomp_project_github_adafruit_pico_dvi_picodvi_current/README.md) | [B32](../oomp_project_github_adafruit_pico_dvi_picodvi_current/oomp_normalized/presentation/functional_blocks.html#B32) | layout_001 | partial |
-| [feather five · 03505a](../oomp_project_github_adafruit_feather_risc_v_pcb_feather_five_current/README.md) | [B35](../oomp_project_github_adafruit_feather_risc_v_pcb_feather_five_current/oomp_normalized/presentation/functional_blocks.html#B35) | layout_001 | partial |
-| [feather ice40 · 26a310](../oomp_project_github_adafruit_feather_ice40_pcb_feather_ice40_current/README.md) | [B27](../oomp_project_github_adafruit_feather_ice40_pcb_feather_ice40_current/oomp_normalized/presentation/functional_blocks.html#B27) | layout_001 | partial |
-| [Red Board Edge · 80114c](../oomp_project_github_sparkfun_red_board_edge_red_board_edge_current/README.md) | [B46](../oomp_project_github_sparkfun_red_board_edge_red_board_edge_current/oomp_normalized/presentation/functional_blocks.html#B46) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

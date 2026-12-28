@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# Fuel gauge · Example 21
+
+[functional_block_battery_fuel_gauge](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · sparkfun / spar_8cdc26
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [Qduino Mini · 8cdc26](../../../oomp_project_github_sparkfun_qduino_mini_qduino_mini_current/README.md#inside-the-board) | [B13](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8cdc26&block=B13) | layout_001 | U3 | proposed |
+
+## Components
+
+MAX17048
+
+First listed board · [8cdc26 analysis](../../../../parts/oomp_project_github_sparkfun_qduino_mini_qduino_mini_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_battery_fuel_gauge_sparkfun_spar_8cdc26`
+<!-- block-examples:end -->

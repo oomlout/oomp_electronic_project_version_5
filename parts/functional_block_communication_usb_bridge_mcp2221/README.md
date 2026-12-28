@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Mcp2221
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [usb_bridge](../functional_block_communication_usb_bridge/README.md) / [mcp2221](../functional_block_communication_usb_bridge_mcp2221/README.md)
 
-[functional_block_communication_usb_bridge_mcp2221](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from e2fd1b](../oomp_project_github_adafruit_adafruit_mcp2221_pcb_adafruit_mcp2221_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_mcp2221_pcb_adafruit_mcp2221_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/usb_bridge/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit MCP2221 · B6
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/communication/usb_bridge/mcp2221/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MCP2221 · e2fd1b](../oomp_project_github_adafruit_adafruit_mcp2221_pcb_adafruit_mcp2221_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_mcp2221_pcb_adafruit_mcp2221_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

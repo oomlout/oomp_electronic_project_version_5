@@ -1,23 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Msgeq7
 
-**1 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [audio](../functional_block_audio/README.md) / [spectrum_analyzer](../functional_block_audio_spectrum_analyzer/README.md) / [msgeq7](../functional_block_audio_spectrum_analyzer_msgeq7/README.md)
 
-[functional_block_audio_spectrum_analyzer_msgeq7](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from ce1ace](../oomp_project_github_sparkfun_spectrum_shield_spectrum_shield_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spectrum_shield_spectrum_shield_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/audio/spectrum_analyzer/README.md)
+- [example_0001](example/example_0001/README.md) · Spectrum Shield · B1
+- [example_0002](example/example_0002/README.md) · Spectrum Shield · B2
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/audio/spectrum_analyzer/msgeq7/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spectrum Shield · ce1ace](../oomp_project_github_sparkfun_spectrum_shield_spectrum_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_spectrum_shield_spectrum_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

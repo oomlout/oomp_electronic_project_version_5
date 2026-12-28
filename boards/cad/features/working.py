@@ -48,6 +48,158 @@ def single_contact_reason(reference, footprint):
     return None
 
 
+_PROBE_LANDS = {
+    # Actual copper dimensions in mm. Some imported values name a different size.
+    "TESTPOINT-0.75MM": ("1", 0.75, 0.75),
+    "TESTPOINT-1.0MM": ("1", 1.016, 1.016),
+    "TESTPOINT-1.25MM": ("1", 1.25, 1.25),
+    "B1,27": ("TP", 1.27, 1.27),
+    "TP-1P0": ("TP", 1.0, 1.0),
+    "TP15R": ("TP", 1.5, 1.5),
+    "TP16R": ("TP", 1.6, 1.6),
+    "PAD-1.5X2.0": ("P$1", 1.5, 2.0),
+    "PAD.03X.03": ("P$1", 0.762, 0.762),
+    "PAD.03X.04": ("P$1", 1.016, 1.016),
+    "1P-35MIL": ("P$1", 0.889, 0.889),
+    "TESTPOINT_RECT_1X3MM": ("P$1", 3.0, 1.5),
+    "TESTPOINT_PLUS_1X3MM": ("P$1", 0.5, 0.5),
+    "TESTPOINT_MINUS_1X3MM": ("P$1", 0.5, 0.5),
+}
+
+
+def fabricated_contact_reason(fields, pcb):
+    """Only known copper patterns qualify. TESTPOINT_SMT also fits a purchased contact."""
+    name = pcb.get("library_id", "").rsplit(":", 1)[-1].upper()
+    pads = pcb.get("pads") or []
+    if (
+        not pads
+        or fields.get("mpn")
+        or fields.get("manufacturer")
+        or pcb.get("is_mounting_hole")
+    ):
+        return None
+    numbers = {str(p.get("number", "")) for p in pads}
+
+    def size(p):
+        dims = p.get("size") or {}
+        return dims.get("x"), dims.get("y")
+
+    def smd(p):
+        return p.get("type") == "smd" and not (p.get("drill") or {}).get("diameter")
+
+    def bare(p):
+        layers = set(p.get("layers") or [])
+        return (
+            smd(p)
+            and bool(layers & {"F.Cu", "B.Cu"})
+            and not any(layer.endswith(".Paste") for layer in layers)
+        )
+
+    def lands(labels, dims):
+        return (
+            len(pads) == len(labels)
+            and numbers == set(labels)
+            and all(smd(p) and size(p) == dims for p in pads)
+        )
+
+    if len(pads) == 1:
+        p = pads[0]
+        if name in _PROBE_LANDS and bare(p):
+            expected = _PROBE_LANDS[name]
+            if (str(p.get("number")), *size(p)) == expected and any(
+                layer.endswith(".Mask") for layer in p["layers"]
+            ):
+                return "Exposed probe land with no solder paste, formed on the PCB."
+        if p.get("type") == "thru_hole":
+            package = re.sub(r"_\d+$", "", name)
+            drill = (p.get("drill") or {}).get("diameter")
+            sewing = {
+                "PETAL-SMALL-2SIDE": (3.216, 2.2),
+                "PETAL-MEDIUM-2SIDE": (3.81, 2.794),
+                "PETAL-LONG-1-2SIDE": (4.064, 2.794),
+                "PAD-LONG-2-SIDED": (4.064, 2.794),
+            }
+            if package in sewing and numbers == {"1"}:
+                width, diameter = sewing[package]
+                if size(p) == (width, width) and drill == diameter:
+                    return "Plated sewing or wire contact formed in the board."
+            if (
+                name == "CAPSENSE_BUTTON_PADS_ONLY"
+                and numbers == {"CAPSENSE_PAD"}
+                and size(p) == (0.8636, 0.8636)
+                and drill == 0.508
+            ):
+                return "Capacitive sensing electrode formed in the PCB."
+
+    if all(bare(p) for p in pads):
+        probe_sets = {"PAD_05_03X2_TP": "123456", "PAD_05_03X2_TP_NO4": "12356"}
+        if name in probe_sets and lands(probe_sets[name], (1.27, 1.27)):
+            return "Programming fixture contact pads formed in the PCB."
+        if name == "TEST_3.08_4P" and lands("1234", (1.2, 1.2)):
+            return "Four exposed programming test pads."
+        if name == "SOLDER_PAD_2" and lands(["P$1", "P$2"], (1.016, 2.54)):
+            return "Two wire solder lands formed on the PCB."
+        if name in {"2PT_GND_TIE", "2PT_GND_TIE_SMALL"} and lands(
+            ["P$1", "P$2"], (0.5, 0.5) if name.endswith("_SMALL") else (1.27, 0.635)
+        ):
+            return "Copper net tie formed on the PCB."
+        touch = {
+            "CAPTOUCH_6X9MM_GOLD": (9.0, 6.0),
+            "CAPTOUCH_6X9MM": (9.0, 6.0),
+            "CAPTOUCH_7X9MM": (9.0, 7.0),
+        }
+        if (name in touch and lands(["P$1"], touch[name])) or (
+            name == "CAPTOUCH_5SLIDER"
+            and lands([f"P${i}" for i in range(1, 6)], (1.27, 1.27))
+        ):
+            return "Capacitive touch electrodes formed in the PCB."
+
+    jumper = re.fullmatch(
+        r"SMT-JUMPER_([23])_(?:(?:[12]-)?NC_PASTE|NO)_(?:NO-)?SILK", name
+    )
+    if jumper or name in {
+        "PAD-HUMPER-3-1&2_NC_BY_PASTE_YES_SILK_FULL_BOX",
+        "PAD-JUMPER-3-NO-TIGHT",
+    }:
+        if lands("12" if jumper and jumper[1] == "2" else "123", (0.635, 1.27)):
+            return "Solder jumper lands formed in the PCB."
+    if (
+        (name == "SJ_ROUND" and lands("12", (0.3048, 0.1524)))
+        or (name == "JUMPER-ROUND-NC" and lands(["P$1", "P$2"], (0.2, 0.2)))
+        or (name == "JUMPER-ROUND-3-NO-R" and lands(["P$1", "P$2", "P$3"], (0.2, 0.2)))
+        or (
+            name == "SJ-SHORT"
+            and len(pads) == 3
+            and numbers == {"1", "2", "S"}
+            and all(
+                smd(p)
+                and size(p)
+                == ((0.1524, 0.508) if p["number"] == "S" else (1.016, 0.254))
+                for p in pads
+            )
+        )
+    ):
+        return "Solder jumper formed in copper."
+    bite = re.fullmatch(r"MOUSE-BITE-([2346])", name)
+    if bite:
+        count = int(bite[1])
+        holes = [
+            p
+            for p in pads
+            if p.get("type") == "np_thru_hole"
+            and not p.get("net")
+            and (p.get("drill") or {}).get("diameter") == 0.381
+        ]
+        traces = [p for p in pads if bare(p) and size(p) == (0.508, 0.2032)]
+        if (
+            len(holes) == count + 1
+            and len(traces) == count
+            and len(pads) == 2 * count + 1
+        ):
+            return "Panel breakaway perforations and copper traces."
+    return None
+
+
 def reviewed_features(groups, components, overrides=None, blocked=None):
     if not groups:
         return {}

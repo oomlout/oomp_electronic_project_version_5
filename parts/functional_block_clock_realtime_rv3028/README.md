@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Rv3028
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [clock](../functional_block_clock/README.md) / [realtime](../functional_block_clock_realtime/README.md) / [rv3028](../functional_block_clock_realtime_rv3028/README.md)
 
-[functional_block_clock_realtime_rv3028](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from eb1a4c](../oomp_project_github_sparkfun_gator_rtc_gator_rtc_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_gator_rtc_gator_rtc_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/clock/realtime/README.md)
+- [example_0001](example/example_0001/README.md) · Gator rtc · B4
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/clock/realtime/rv3028/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Gator rtc · eb1a4c](../oomp_project_github_sparkfun_gator_rtc_gator_rtc_current/README.md) | [B4](../oomp_project_github_sparkfun_gator_rtc_gator_rtc_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

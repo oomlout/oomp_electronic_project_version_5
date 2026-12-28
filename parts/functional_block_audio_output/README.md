@@ -1,27 +1,17 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Output
 
-**4 boards** · 5 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [audio](../functional_block_audio/README.md) / [output](../functional_block_audio_output/README.md)
 
-[functional_block_audio_output](README.md)
+**5 designs** · 5 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from e029f8](../oomp_project_github_adafruit_adafruit_vs1053_breakout_pcb_adafruit_vs1053_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_vs1053_breakout_pcb_adafruit_vs1053_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/audio/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit VS1053 Breakout · B2
+- [example_0002](example/example_0002/README.md) · Adafruit VS1053 Breakout · B3
+- [example_0003](example/example_0003/README.md) · sparkpunk · B10
+- [example_0004](example/example_0004/README.md) · Spark Fun Noisy Cricket · B4
+- [example_0005](example/example_0005/README.md) · Gram Piano · B9
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/audio/output/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/audio/output/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit VS1053 Breakout · e029f8](../oomp_project_github_adafruit_adafruit_vs1053_breakout_pcb_adafruit_vs1053_breakout_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_vs1053_breakout_pcb_adafruit_vs1053_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Gram Piano · c5c9af](../oomp_project_github_sparkfun_gram_piano_gram_piano_current/README.md) | [B9](../oomp_project_github_sparkfun_gram_piano_gram_piano_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-| [Spark Fun Noisy Cricket · ac7323](../oomp_project_github_sparkfun_noisy_cricket_1_5_w_stereo_amplifier_breakout_spark_fun_noisy_cricket_current/README.md) | [B4](../oomp_project_github_sparkfun_noisy_cricket_1_5_w_stereo_amplifier_breakout_spark_fun_noisy_cricket_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [sparkpunk · 135f0c](../oomp_project_github_sparkfun_sparkpunk_sparkpunk_current/README.md) | [B10](../oomp_project_github_sparkfun_sparkpunk_sparkpunk_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,25 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Cc3000
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [radio](../functional_block_communication_radio/README.md) / [wifi](../functional_block_communication_radio_wifi/README.md) / [cc3000](../functional_block_communication_radio_wifi_cc3000/README.md)
 
-[functional_block_communication_radio_wifi_cc3000](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 7179e5](../oomp_project_github_adafruit_adafruit_cc3000_breakout_pcb_adafruit_cc3000_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_cc3000_breakout_pcb_adafruit_cc3000_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/radio/wifi/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit CC3000 Breakout · B7
+- [example_0002](example/example_0002/README.md) · CC3000 Wi Fi Breakout · B9
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/communication/radio/wifi/cc3000/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/communication/radio/wifi/cc3000/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit CC3000 Breakout · 7179e5](../oomp_project_github_adafruit_adafruit_cc3000_breakout_pcb_adafruit_cc3000_breakout_current/README.md) | [B7](../oomp_project_github_adafruit_adafruit_cc3000_breakout_pcb_adafruit_cc3000_breakout_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [CC3000 Wi Fi Breakout · 38c507](../oomp_project_github_sparkfun_cc3000_wi_fi_breakout_cc3000_wi_fi_breakout_current/README.md) | [B9](../oomp_project_github_sparkfun_cc3000_wi_fi_breakout_cc3000_wi_fi_breakout_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,24 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Switch
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [uart](../functional_block_communication_uart/README.md) / [switch](../functional_block_communication_uart_switch/README.md)
 
-[functional_block_communication_uart_switch](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 40d394](../oomp_project_github_sparkfun_ftdi_smart_basic_ftdi_smart_basic_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_ftdi_smart_basic_ftdi_smart_basic_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/uart/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun MIDI Shield · B10
+- [example_0002](example/example_0002/README.md) · FTDI Smart Basic · B1
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/communication/uart/switch/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [FTDI Smart Basic · 40d394](../oomp_project_github_sparkfun_ftdi_smart_basic_ftdi_smart_basic_current/README.md) | [B1](../oomp_project_github_sparkfun_ftdi_smart_basic_ftdi_smart_basic_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun MIDI Shield · 2528e1](../oomp_project_github_sparkfun_midi_shield_spark_fun_midi_shield_current/README.md) | [B10](../oomp_project_github_sparkfun_midi_shield_spark_fun_midi_shield_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,22 +1,19 @@
-<!-- functional-block:start -->
-# Communication handshake cs address
+<!-- block-examples:start -->
+# Cs address
 
-Specification · 5 boards · 5 occurrences
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [handshake](../functional_block_communication_handshake/README.md) / [cs_address](../functional_block_communication_handshake_cs_address/README.md)
 
-**Digital** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[communication](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/communication)\_[handshake](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/communication/handshake)\_[cs_address](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/communication/handshake/cs_address)
+**8 designs** · 12 block occurrences · [Browse numbered examples](example/README.md)
 
-[Parent module](../functional_block_communication_handshake/README.md) · [All functional blocks](../functional_block/README.md)
+## Examples
 
-**Example** · [Adafruit BME680 · CS and address · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_communication_handshake_cs_address_adafruit_stemma_qt_adaf_bme680/index.html#d42e21/B6)
+- [example_0001](example/example_0001/README.md) · Adafruit BMP280 · B5
+- [example_0002](example/example_0002/README.md) · Adafruit BME680 · B6
+- [example_0003](example/example_0003/README.md) · Jed Parsons LIS3DH · B3
+- [example_0004](example/example_0004/README.md) · SparkFun Qwiic BME280 · B3
+- [example_0005](example/example_0005/README.md) · SparkFun BME680 · B3
 
-[<img src="../functional_block_communication_handshake_cs_address_adafruit_stemma_qt_adaf_bme680/oomp_normalized/presentation/layout_001_d42e21.webp" width="520" alt="Adafruit BME680 · CS and address · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_communication_handshake_cs_address_adafruit_stemma_qt_adaf_bme680/index.html#d42e21/B6)
+[All 8 examples](example/README.md)
 
-## Explore
-
-| [Adafruit](../functional_block_communication_handshake_cs_address_adafruit/README.md) · Digital · 1 | [Sparkfun](../functional_block_communication_handshake_cs_address_sparkfun/README.md) · Digital · 4 |
-| :---: | :---: |
-| [<img width="245" src="../functional_block_communication_handshake_cs_address_adafruit_stemma_qt_adaf_bme680/oomp_normalized/presentation/layout_001_d42e21.webp" alt="Adafruit BME680">](../functional_block_communication_handshake_cs_address_adafruit/README.md) | [<img width="245" src="../functional_block_communication_handshake_cs_address_sparkfun_qwiic_spar_16466/oomp_normalized/presentation/layout_001_a1aca7.webp" alt="SparkFun BME680">](../functional_block_communication_handshake_cs_address_sparkfun/README.md) |
-
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

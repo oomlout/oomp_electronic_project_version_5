@@ -1,22 +1,23 @@
-<!-- functional-block:start -->
-# Clock crystal
+<!-- block-examples:start -->
+# Crystal
 
-Topology · 1 boards · 1 occurrences
+[functional_block](../functional_block/README.md) / [clock](../functional_block_clock/README.md) / [crystal](../functional_block_clock_crystal/README.md)
 
-**Digital** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[clock](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/clock)\_[crystal](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/clock/crystal)
+**199 designs** · 220 block occurrences · [Browse numbered examples](example/README.md)
 
-[Parent module](../functional_block_clock/README.md) · [All functional blocks](../functional_block/README.md)
+## More specific functions
 
-**Example** · [Serial Basic CH340G · 12 MHz clock · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_clock_crystal_12_mhz_sparkfun_serial_basic_spar_14050/index.html#dac161/B7)
+- [12 mhz](../functional_block_clock_crystal_12_mhz/README.md)
 
-[<img src="../functional_block_clock_crystal_12_mhz_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" width="520" alt="Serial Basic CH340G · 12 MHz clock · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_clock_crystal_12_mhz_sparkfun_serial_basic_spar_14050/index.html#dac161/B7)
+## Examples
 
-## Explore
+- [example_0001](example/example_0001/README.md) · Adafruit Metro RP2350 · B32
+- [example_0002](example/example_0002/README.md) · Adafruit RP2040 CAN Bus Feather · B30
+- [example_0003](example/example_0003/README.md) · feather five · B46
+- [example_0004](example/example_0004/README.md) · Adafruit Feather RP2040 Scorpio · B22
+- [example_0005](example/example_0005/README.md) · USB Boarduino 2.0 · B2
 
-| [12 mhz](../functional_block_clock_crystal_12_mhz/README.md) · Digital · 1 |
-| :---: |
-| [<img width="245" src="../functional_block_clock_crystal_12_mhz_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" alt="Serial Basic CH340G">](../functional_block_clock_crystal_12_mhz/README.md) |
+[All 199 examples](example/README.md)
 
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

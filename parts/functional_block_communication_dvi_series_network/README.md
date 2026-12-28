@@ -1,25 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Series network
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [dvi](../functional_block_communication_dvi/README.md) / [series_network](../functional_block_communication_dvi_series_network/README.md)
 
-[functional_block_communication_dvi_series_network](README.md)
+**2 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 6f4016](../oomp_project_github_adafruit_adafruit_dvi_breakout_board_pcb_adafruit_dvi_breakout_board_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_dvi_breakout_board_pcb_adafruit_dvi_breakout_board_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/dvi/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit DVI Sock for Pico · B1
+- [example_0002](example/example_0002/README.md) · Adafruit DVI Breakout Board · B1
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/communication/dvi/series_network/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit DVI Breakout Board · 6f4016](../oomp_project_github_adafruit_adafruit_dvi_breakout_board_pcb_adafruit_dvi_breakout_board_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_dvi_breakout_board_pcb_adafruit_dvi_breakout_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit DVI Sock for Pico · 00ebb6](../oomp_project_github_adafruit_adafruit_dvi_sock_for_pico_pcb_adafruit_dvi_sock_for_pico_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_dvi_sock_for_pico_pcb_adafruit_dvi_sock_for_pico_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [DVI · 4e1154](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_dvi_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_dvi_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

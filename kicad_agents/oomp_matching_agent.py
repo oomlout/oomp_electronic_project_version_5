@@ -1,5 +1,6 @@
 """Explainable OOMP component matcher intended for use by an AI agent or pipeline."""
 
+from boards.matching import working as intake
 from component_taxonomy import package_token
 from kicad_agents.pad_registration import (
     JST_SH4, JST_SH4_VERTICAL, SH4_LAYOUT, SH4_VERTICAL_LAYOUT, array_layout, fit_pads, sh4_centres,
@@ -974,7 +975,10 @@ class OompPartIndex:
                 self.parts.append(part)
                 self.by_id[identifier] = part
             self.generic_parts = index['generic_parts']
+            self.intake = intake.prepare(index.get('identities', {}))
             return
+        identities = {}
+        targets = {r['oomp_id'] for r in intake.rules()}
         for part_directory in sorted(self.parts_directory.iterdir()):
             working_yaml = part_directory / "working.yaml"
             if not part_directory.is_dir() or not working_yaml.is_file():
@@ -992,6 +996,8 @@ class OompPartIndex:
             if part_directory.name.startswith("electronic_"):
                 loader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
                 metadata = yaml.load(working_yaml.read_text(encoding="utf-8"), Loader=loader) or {}
+                if part_directory.name in targets:
+                    identities[part_directory.name] = intake.identity(metadata, part_directory)
                 rules = metadata.get("generic_match") or {}
                 if rules:
                     self.generic_parts.append({
@@ -1000,6 +1006,8 @@ class OompPartIndex:
                         "package": package_token(metadata),
                         "rules": rules,
                     })
+
+        self.intake = intake.prepare(identities)
 
     def generic_matches(self, fields):
         if fields.get("mpn") or fields.get("manufacturer"):
@@ -1045,6 +1053,10 @@ def _pcb_feature_reason(fields, pcb):
     pads = pcb.get("pads")
     if not name or not isinstance(pads, list):
         return None
+    from boards.cad.features.working import fabricated_contact_reason
+    reason = fabricated_contact_reason(fields, pcb)
+    if reason:
+        return reason
     if name.startswith(("petal_small_2side","sewingtap_","sewalli","pcb_alli")):
         from boards.cad.features.working import sew_contact
         if sew_contact(pcb):
@@ -1381,6 +1393,18 @@ def match_component(index, component, overrides=None, blocked=None):
         else:
             result.update(status="ambiguous", reasons=["Conflicting or unavailable explicit OOMP library identifiers."])
         return result
+
+    # Resolve qualified package identities before applying a reference-only
+    # resistor guess (RESET0 and RIGHTAMP0 both start with R). Preserve
+    # explicit choices and successful existing proposals.
+    if not proposed_id or proposed_id not in index.by_id:
+        evidence = intake.resolve(getattr(index, "intake", {}), fields, pcb, _first_schematic_unit(component),
+                                  component.get("connectivity_cross_check"), (component.get("schematic") or {}).get("units"))
+        if evidence:
+            result.update(evidence)
+            if evidence.get("proposed_oomp_id"):
+                result["inferred"]["kind"] = evidence["proposed_oomp_id"].split("_")[1]
+            return result
 
     pads = [p for p in pcb.get("pads", []) if p.get("number")]
     if (kind == "resistor" and len({p["number"] for p in pads}) > 2) or (

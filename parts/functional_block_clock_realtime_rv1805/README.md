@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Rv1805
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [clock](../functional_block_clock/README.md) / [realtime](../functional_block_clock_realtime/README.md) / [rv1805](../functional_block_clock_realtime_rv1805/README.md)
 
-[functional_block_clock_realtime_rv1805](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 041ec4](../oomp_project_github_sparkfun_qwiic_rtc_module_rtc_module_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_qwiic_rtc_module_rtc_module_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/clock/realtime/README.md)
+- [example_0001](example/example_0001/README.md) · RTC Module · B4
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/clock/realtime/rv1805/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [RTC Module · 041ec4](../oomp_project_github_sparkfun_qwiic_rtc_module_rtc_module_current/README.md) | [B4](../oomp_project_github_sparkfun_qwiic_rtc_module_rtc_module_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

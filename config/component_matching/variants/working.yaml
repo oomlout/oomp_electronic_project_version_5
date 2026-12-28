@@ -1,0 +1,112 @@
+schema: 1
+units: mm
+families:
+  4UCONN-20329:
+    oomp_id: electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329
+    order: '20329'
+    form: micro_usb
+    footprints:
+    - 4UCONN_20329
+    - 4UCONN_20329_NARROW
+    - 4UCONN_20329_SLIM
+    - 4UCONN_20329_V2
+    pins: 6
+    span: 2.6
+    pad:
+    - 0.4
+    - 1.35
+    datasheet_sha256: 2aafc624cf472d8f9df5bee6576aa1b919e529d2eac858754276e248758ad9c4
+    page: 1
+  MBR0540:
+    oomp_id: electronic_diode_schottky_sod_123_onsemi_mbr0540
+    order: MBR0540
+    form: diode
+    footprints:
+    - SOD-123FL
+    pins: 2
+    span: 3.27
+    pad:
+    - 0.88
+    - 1.02
+    datasheet_sha256: de5fc6cb3ce9371c712586f88120fd8146f7230536ec1ddb0af58deeac78497a
+    page: 4
+  PMEG4005EJ:
+    oomp_id: electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115
+    order: PMEG4005EJ,115
+    form: diode
+    footprints:
+    - SOD-323
+    pins: 2
+    span: 2.2
+    pad:
+    - 0.5
+    - 0.5
+    datasheet_sha256: 2f175f457d5f753f01eccdea9dd3b1bb6a69f85a1c58e669974325e72df92a04
+    page: 5
+  NSR0320:
+    oomp_id: electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g
+    order: NSR0320MW2T1G
+    form: diode
+    footprints:
+    - SOD-323F
+    - SOD-323_MINI
+    pins: 2
+    span: 2.22
+    pad:
+    - 0.63
+    - 0.83
+    datasheet_sha256: ef7ad1ca88e9e362929d9bb70fdaf720784a066f9412d07faf27e2741593f23d
+    page: 3
+  PMEG2020AEA:
+    oomp_id: electronic_diode_schottky_sod_323_nexperia_pmeg2020aea_115
+    order: PMEG2020AEA,115
+    form: diode
+    footprints:
+    - SOD-323F
+    pins: 2
+    span: 2.2
+    pad:
+    - 0.5
+    - 0.5
+    datasheet_sha256: 3c5090b1a1f1af6f97dfb69b50004b378bf245de8308336477d96db3b2f52696
+    page: 5
+  BAS16:
+    oomp_id: electronic_diode_switching_sod_323_vishay_bas16ws_e3_08
+    order: BAS16WS-E3-08
+    form: diode
+    footprints:
+    - SOD-323
+    pins: 2
+    span: 2.4
+    pad:
+    - 0.8
+    - 0.6
+    datasheet_sha256: 5b725aa8886de61b5e1b1b37861b0696c5448e899958dc0144fd6a2a1cf6c039
+    page: 3
+  AR1100:
+    oomp_id: electronic_ic_controller_resistive_touch_screen_ssop_20_microchip_ar1100_i_ss
+    order: AR1100-I/SS
+    form: dual_row
+    footprints:
+    - TSSOP20-5.3MMBODY
+    pins: 20
+    span: 7.0
+    # Module turned a quarter turn into the PCB footprint's local axes.
+    pad: [0.4, 1.9]
+    datasheet_sha256: f314bf0e177b68acacbed608eabf4664034d5b4f105bac5ebd9ce525e66f4695
+    module_sha256: e9f050bf5bb334ea14354a1995a2ecd9f14bc0f309c421b1a1cd25050b0b14b6
+    pitch: 0.65
+    symbol: AR1100_SSOP
+  W25Q32FV:
+    oomp_id: electronic_ic_memory_serial_flash_32_megabit_soic_8_wide_winbond_w25q32fvssig
+    order: W25Q32FVSSIG
+    form: dual_row
+    footprints:
+    - SOIC-8
+    pins: 8
+    span: 7.175
+    pad: [0.65, 1.625]
+    datasheet_sha256: 96eb24acd6da2e8cf2171de2ac6a6f2eac6c0663789f97b2592e45901b9bb35f
+    module_sha256: 9ee97e155a78104cb3baeba4e3f9d08e7eff429f174235ea55f3ed27743ee274
+    pitch: 1.27
+    symbol: W25Q32FVSS

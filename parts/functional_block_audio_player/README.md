@@ -1,26 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Player
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [audio](../functional_block_audio/README.md) / [player](../functional_block_audio_player/README.md)
 
-[functional_block_audio_player](README.md)
+## More specific functions
 
-[![Example from 382cdb](../oomp_project_github_sparkfun_spark_fun_audio_player_breakout_my1690_x_16_s_audio_player_breakout_my1690x_16s_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_audio_player_breakout_my1690_x_16_s_audio_player_breakout_my1690x_16s_current/oomp_normalized/presentation/functional_blocks.png)
+- [Isd1932](../functional_block_audio_player_isd1932/README.md)
+- [My1690x](../functional_block_audio_player_my1690x/README.md)
 
-[Parent category](../../navigation/functional_block/audio/README.md)
-
-### Subcategories
-
-- [isd1932](../../navigation/functional_block/audio/player/isd1932/README.md)
-- [my1690x](../../navigation/functional_block/audio/player/my1690x/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Audio Player Breakout MY1690X-16S · 382cdb](../oomp_project_github_sparkfun_spark_fun_audio_player_breakout_my1690_x_16_s_audio_player_breakout_my1690x_16s_current/README.md) | [B10](../oomp_project_github_sparkfun_spark_fun_audio_player_breakout_my1690_x_16_s_audio_player_breakout_my1690x_16s_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [ISD1932 Breakout · b15875](../oomp_project_github_sparkfun_voice_recorder_breakout_isd1932_isd1932_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_voice_recorder_breakout_isd1932_isd1932_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [SparkFun Serial MP3 Player Shield - MY1690X-16S · ef529a](../oomp_project_github_sparkfun_spark_fun_serial_mp3_player_shield_my1690_x_spark_fun_serial_mp3_player_shield_my1690_x_current/README.md) | [B13](../oomp_project_github_sparkfun_spark_fun_serial_mp3_player_shield_my1690_x_spark_fun_serial_mp3_player_shield_my1690_x_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

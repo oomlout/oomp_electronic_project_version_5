@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Bq24075
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [battery](../functional_block_battery/README.md) / [charger](../functional_block_battery_charger/README.md) / [bq24075](../functional_block_battery_charger_bq24075/README.md)
 
-[functional_block_battery_charger_bq24075](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 72d352](../oomp_project_github_sparkfun_battery_babysitter_sparkfun_battery_babysitter_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_battery_babysitter_sparkfun_battery_babysitter_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/battery/charger/README.md)
+- [example_0001](example/example_0001/README.md) · sparkfun battery babysitter · B1
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/battery/charger/bq24075/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [sparkfun battery babysitter · 72d352](../oomp_project_github_sparkfun_battery_babysitter_sparkfun_battery_babysitter_current/README.md) | [B1](../oomp_project_github_sparkfun_battery_babysitter_sparkfun_battery_babysitter_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

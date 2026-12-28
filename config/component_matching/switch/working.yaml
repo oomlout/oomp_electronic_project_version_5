@@ -1,0 +1,97 @@
+schema: 1
+units: mm
+probable_geometry:
+  max_center_offset_mm: 0.30
+  max_dimension_change_percent: 40
+families:
+  KMR2:
+    oomp_id: electronic_switch_tactile_surface_mount_ck_kmr221nglfs
+    order: KMR221NGLFS
+    form: SPST-NO
+    footprints:
+    - BTN_KMR2_4.6X2.8
+    - KMR2
+    - SW_SPST_KMR2
+    probable_footprints:
+    - BTN_KMR2_SLIM
+    span:
+    - 4.1
+    - 1.6
+    pad:
+    - 0.9
+    - 1.0
+    page: 2
+    datasheet_sha256: 3c24b6f4cf737280f6668492955bfa694cb41865b7ef1d411b3ba681aa8a29a4
+    source: C&K B-12
+    module_sha256: 2cc4459bc6607fe6357299b7eb0ed5e1dbbfc946bf91ae2d65349ac01e0fa707
+    symbols:
+    - SWITCH_TACT_SMT4.6X2.8
+    - SPST_TACT-KMR2
+    - SWITCH_TACT_SMT_KMR2SLIM
+  EVQ-Q2:
+    oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
+    order: EVQ-Q2K02W
+    form: SPST-NO
+    footprints:
+    - EVQ-Q2
+    probable_footprints:
+    - EVQ-Q2_SMALLER
+    span:
+    - 6.8
+    - 4.0
+    pad:
+    - 3.2
+    - 1.0
+    page: 3
+    datasheet_sha256: e52225d0f27ee446fdf789efd0ebd7ce6c8488bfdbe8d7e05bfe7596b36de361
+    source: Panasonic No. 3
+    module_sha256: 10b69f1b34f8126f5e2e406919b4bb9869ffb0181c2f0c070d7a8b810e1b8681
+    symbols:
+    - SWITCH_TACT_SMT
+    - SPST_TACT-EVQQ2
+    - EVQQ2
+    - SWITCH_TACT_SMT_EVQQ2_SMALL
+  AYZ0202:
+    oomp_id: electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
+    order: AYZ0202AGRL
+    form: DPDT
+    footprints:
+    - AYZ0202
+    - SWITCH_DPDT_SMD_AYZ0202
+    span:
+    - 5.0
+    - 5.65
+    pad:
+    - 1
+    - 1.15
+    page: 2
+    datasheet_sha256: b7cf60c09b63a444cf024e75400206732767f6a3841e7cc8bfab3b320e9386ea
+    source: C&K J-47
+    hole_pitch: 3.0
+    hole_diameter: 0.85
+  RKB2:
+    oomp_id: electronic_switch_tactile_surface_mount_ck_rkb2sjg250smtrlfs
+    order: RKB2SJG250SMTRLFS
+    form: SPST-NO
+    footprints: [BTN_RKB2_4.6X2.8]
+    symbols: [SWITCH_TACT_SMT_RKB2]
+    span: [4.5, 2.15]
+    pad: [1.0, 0.7]
+    source: C&K B-176
+    page: 4
+    datasheet_sha256: fa15715c9efd8c17573b045f94414b1d9c9f5dde919310f2c7eaa93f3f2c0235
+  EG1390:
+    oomp_id: electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b
+    order: EG1390B
+    form: DPDT
+    footprints: [EG1390]
+    symbols: [SWITCH_DPDTEG1390, DPDT-EG1390]
+    terminals: [O1, P1, S1, O2, P2, S2]
+    span: [5.0, 5.6]
+    pad: [1.0, 1.5]
+    hole_pitch: 3.0
+    hole_diameter: 0.9
+    hole_tolerance: 0.1
+    source: E-Switch EG1390
+    page: 1
+    datasheet_sha256: 3c51535c35f38183062f5fbb3773ddbce766b337725774044aeb0645878c4fc9

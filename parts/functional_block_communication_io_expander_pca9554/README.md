@@ -1,24 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Pca9554
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [io_expander](../functional_block_communication_io_expander/README.md) / [pca9554](../functional_block_communication_io_expander_pca9554/README.md)
 
-[functional_block_communication_io_expander_pca9554](README.md)
+**1 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from d95f66](../oomp_project_github_sparkfun_spark_fun_qwiic_directional_pad_qwiic_directional_pad_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_qwiic_directional_pad_qwiic_directional_pad_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/communication/io_expander/README.md)
+- [example_0001](example/example_0001/README.md) · Qwiic Directional Pad · B10
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/communication/io_expander/pca9554/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic Directional Pad · d95f66](../oomp_project_github_sparkfun_spark_fun_qwiic_directional_pad_qwiic_directional_pad_current/README.md) | [B10](../oomp_project_github_sparkfun_spark_fun_qwiic_directional_pad_qwiic_directional_pad_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [Qwiic Navigation Switch · a5b736](../oomp_project_github_sparkfun_spark_fun_qwiic_navigation_switch_qwiic_navigation_switch_current/README.md) | [B10](../oomp_project_github_sparkfun_spark_fun_qwiic_navigation_switch_qwiic_navigation_switch_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

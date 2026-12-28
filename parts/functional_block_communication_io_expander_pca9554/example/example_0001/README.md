@@ -1,0 +1,20 @@
+<!-- block-examples:start -->
+# Pca9554 · Example 1
+
+[functional_block_communication_io_expander_pca9554](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · sparkfun / spar_d95f66
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [Qwiic Directional Pad · d95f66](../../../oomp_project_github_sparkfun_spark_fun_qwiic_directional_pad_qwiic_directional_pad_current/README.md#inside-the-board) | [B10](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d95f66&block=B10) | layout_001 | U4 | proposed |
+| [Qwiic Navigation Switch · a5b736](../../../oomp_project_github_sparkfun_spark_fun_qwiic_navigation_switch_qwiic_navigation_switch_current/README.md#inside-the-board) | [B10](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a5b736&block=B10) | layout_001 | U4 | proposed |
+
+## Components
+
+[electronic_ic_logic_io_expander_tssop_16_texas_instruments_pca9554pw](https://oom.lt/electronic_ic_logic_io_expander_tssop_16_texas_instruments_pca9554pw)
+
+First listed board · [d95f66 analysis](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_directional_pad_qwiic_directional_pad_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_communication_io_expander_pca9554_sparkfun_spar_d95f66`
+<!-- block-examples:end -->
