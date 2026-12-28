@@ -1,24 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Photoresistor
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [light](../functional_block_sensor_light/README.md) / [photoresistor](../functional_block_sensor_light_photoresistor/README.md)
 
-[functional_block_sensor_light_photoresistor](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 161694](../oomp_project_github_sparkfun_qtechknow_ardu_sensor_learning_kit_sensor_board_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_qtechknow_ardu_sensor_learning_kit_sensor_board_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/light/README.md)
+- [example_0001](example/example_0001/README.md) · Sensor Board · B2
+- [example_0002](example/example_0002/README.md) · Danger Shield · B2
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/sensor/light/photoresistor/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Sensor Board · 161694](../oomp_project_github_sparkfun_qtechknow_ardu_sensor_learning_kit_sensor_board_current/README.md) | [B2](../oomp_project_github_sparkfun_qtechknow_ardu_sensor_learning_kit_sensor_board_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Danger Shield · 9831a2](../oomp_project_github_sparkfun_danger_shield_danger_shield_current/README.md) | [B2](../oomp_project_github_sparkfun_danger_shield_danger_shield_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

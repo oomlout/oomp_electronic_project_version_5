@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Lsm6dsow
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [motion](../functional_block_sensor_motion/README.md) / [lsm6dsow](../functional_block_sensor_motion_lsm6dsow/README.md)
 
-[functional_block_sensor_motion_lsm6dsow](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 674634](../oomp_project_github_adafruit_adafruit_lsm6_dsox_pcb_adafruit_lsm6_dsow_rev_b_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_lsm6_dsox_pcb_adafruit_lsm6_dsow_rev_b_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/motion/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit LSM6DSOW 6 DoF Accelerometer and Gyroscope - STEMMA QT / Qwiic · B6
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/sensor/motion/lsm6dsow/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit LSM6DSOW 6 DoF Accelerometer and Gyroscope - STEMMA QT / Qwiic · 674634](../oomp_project_github_adafruit_adafruit_lsm6_dsox_pcb_adafruit_lsm6_dsow_rev_b_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_lsm6_dsox_pcb_adafruit_lsm6_dsow_rev_b_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

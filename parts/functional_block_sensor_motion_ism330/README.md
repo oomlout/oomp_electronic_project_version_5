@@ -1,25 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ism330
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [motion](../functional_block_sensor_motion/README.md) / [ism330](../functional_block_sensor_motion_ism330/README.md)
 
-[functional_block_sensor_motion_ism330](README.md)
+**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 39c3ab](../oomp_project_github_sparkfun_spark_fun_thing_plus_nina_b306_spark_fun_thing_plus_nina_b306_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_thing_plus_nina_b306_spark_fun_thing_plus_nina_b306_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/motion/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun Watershed Monitor · B15
+- [example_0002](example/example_0002/README.md) · Spark Fun Thing Plus NINA B306 · B11
+- [example_0003](example/example_0003/README.md) · Spark Fun Data Logger Io T 9 DOF · B11
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/sensor/motion/ism330/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Thing Plus NINA B306 · 39c3ab](../oomp_project_github_sparkfun_spark_fun_thing_plus_nina_b306_spark_fun_thing_plus_nina_b306_current/README.md) | [B11](../oomp_project_github_sparkfun_spark_fun_thing_plus_nina_b306_spark_fun_thing_plus_nina_b306_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-| [Spark Fun Watershed Monitor · 02bc7c](../oomp_project_github_sparkfun_spark_fun_watershed_monitor_spark_fun_watershed_monitor_current/README.md) | [B15](../oomp_project_github_sparkfun_spark_fun_watershed_monitor_spark_fun_watershed_monitor_current/oomp_normalized/presentation/functional_blocks.html#B15) | layout_001 | proposed |
-| [Spark Fun Data Logger Io T 9 DOF · b4395f](../oomp_project_github_sparkfun_spark_fun_data_logger_io_t_9_do_f_spark_fun_data_logger_io_t_9_dof_current/README.md) | [B11](../oomp_project_github_sparkfun_spark_fun_data_logger_io_t_9_do_f_spark_fun_data_logger_io_t_9_dof_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Lis331dl
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [motion](../functional_block_sensor_motion/README.md) / [lis331dl](../functional_block_sensor_motion_lis331dl/README.md)
 
-[functional_block_sensor_motion_lis331dl](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 1d46a3](../oomp_project_github_sparkfun_triple_axis_accelerometer_breakout_h3_lis331_dl_spark_fun_tri_axis_accel_breakout_h3_lis331_dl_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_triple_axis_accelerometer_breakout_h3_lis331_dl_spark_fun_tri_axis_accel_breakout_h3_lis331_dl_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/motion/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun Tri Axis Accel Breakout H3 LIS331 DL · B2
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/sensor/motion/lis331dl/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Tri Axis Accel Breakout H3 LIS331 DL · 1d46a3](../oomp_project_github_sparkfun_triple_axis_accelerometer_breakout_h3_lis331_dl_spark_fun_tri_axis_accel_breakout_h3_lis331_dl_current/README.md) | [B2](../oomp_project_github_sparkfun_triple_axis_accelerometer_breakout_h3_lis331_dl_spark_fun_tri_axis_accel_breakout_h3_lis331_dl_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

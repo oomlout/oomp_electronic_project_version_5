@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ir receiver
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [optical](../functional_block_sensor_optical/README.md) / [ir_receiver](../functional_block_sensor_optical_ir_receiver/README.md)
 
-[functional_block_sensor_optical_ir_receiver](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from b0cdff](../oomp_project_github_sparkfun_ir_receiver_breakout_spark_fun_ir_receiver_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_ir_receiver_breakout_spark_fun_ir_receiver_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/optical/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun IR Receiver · B1
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/sensor/optical/ir_receiver/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun IR Receiver · b0cdff](../oomp_project_github_sparkfun_ir_receiver_breakout_spark_fun_ir_receiver_current/README.md) | [B1](../oomp_project_github_sparkfun_ir_receiver_breakout_spark_fun_ir_receiver_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

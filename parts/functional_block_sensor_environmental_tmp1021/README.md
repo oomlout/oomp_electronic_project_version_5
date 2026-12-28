@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tmp1021
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [environmental](../functional_block_sensor_environmental/README.md) / [tmp1021](../functional_block_sensor_environmental_tmp1021/README.md)
 
-[functional_block_sensor_environmental_tmp1021](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from b75af0](../oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/environmental/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun ESP8266 Thinga · B9
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/sensor/environmental/tmp1021/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun ESP8266 Thinga · b75af0](../oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/README.md) | [B9](../oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

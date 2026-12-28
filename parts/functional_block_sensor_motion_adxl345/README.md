@@ -1,27 +1,17 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Adxl345
 
-**5 boards** · 5 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [motion](../functional_block_sensor_motion/README.md) / [adxl345](../functional_block_sensor_motion_adxl345/README.md)
 
-[functional_block_sensor_motion_adxl345](README.md)
+**5 designs** · 5 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 55b432](../oomp_project_github_sparkfun_adxl345_breakout_adxl345_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_adxl345_breakout_adxl345_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/motion/README.md)
+- [example_0001](example/example_0001/README.md) · ADXL345 Breakout · B1
+- [example_0002](example/example_0002/README.md) · Spectacle Accelerometer Input Board · B6
+- [example_0003](example/example_0003/README.md) · Spark Fun IMU Fusion Board · B3
+- [example_0004](example/example_0004/README.md) · IMU Digital Combo Board 6 Degrees of Freedom ITG3200 ADXL345 · B2
+- [example_0005](example/example_0005/README.md) · ADXL345 Eval Board v11 · B6
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/sensor/motion/adxl345/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ADXL345 Breakout · 55b432](../oomp_project_github_sparkfun_adxl345_breakout_adxl345_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_adxl345_breakout_adxl345_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [IMU Digital Combo Board 6 Degrees of Freedom ITG3200 ADXL345 · b6a500](../oomp_project_github_sparkfun_imu_digital_combo_board_imu_digital_combo_board_6_degrees_of_freedom_itg3200_adxl345_current/README.md) | [B2](../oomp_project_github_sparkfun_imu_digital_combo_board_imu_digital_combo_board_6_degrees_of_freedom_itg3200_adxl345_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Spark Fun IMU Fusion Board · 7a2636](../oomp_project_github_sparkfun_imu_fusion_board_spark_fun_imu_fusion_board_current/README.md) | [B3](../oomp_project_github_sparkfun_imu_fusion_board_spark_fun_imu_fusion_board_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Spectacle Accelerometer Input Board · 65bfe5](../oomp_project_github_sparkfun_spectacle_accelerometer_input_board_spectacle_accelerometer_input_board_current/README.md) | [B6](../oomp_project_github_sparkfun_spectacle_accelerometer_input_board_spectacle_accelerometer_input_board_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | partial |
-| [ADXL345 Eval Board v11 · ca26dd](../oomp_project_github_sparkfun_adxl345_eval_adxl345_eval_board_v11_current/README.md) | [B6](../oomp_project_github_sparkfun_adxl345_eval_adxl345_eval_board_v11_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Max30102
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [optical](../functional_block_sensor_optical/README.md) / [max30102](../functional_block_sensor_optical_max30102/README.md)
 
-[functional_block_sensor_optical_max30102](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from fef171](../oomp_project_github_sparkfun_gator_particle_gator_particle_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_gator_particle_gator_particle_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/optical/README.md)
+- [example_0001](example/example_0001/README.md) · Gator Particle · B6
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/sensor/optical/max30102/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Gator Particle · fef171](../oomp_project_github_sparkfun_gator_particle_gator_particle_current/README.md) | [B6](../oomp_project_github_sparkfun_gator_particle_gator_particle_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

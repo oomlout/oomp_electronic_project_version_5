@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Rpi1031
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [motion](../functional_block_sensor_motion/README.md) / [rpi1031](../functional_block_sensor_motion_rpi1031/README.md)
 
-[functional_block_sensor_motion_rpi1031](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 6e46b0](../oomp_project_github_sparkfun_tilt_a_whirl_breakout_tilt_a_whirl_rpi_1031_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_tilt_a_whirl_breakout_tilt_a_whirl_rpi_1031_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/motion/README.md)
+- [example_0001](example/example_0001/README.md) · Tilt A Whirl RPI 1031 · B1
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/sensor/motion/rpi1031/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Tilt A Whirl RPI 1031 · 6e46b0](../oomp_project_github_sparkfun_tilt_a_whirl_breakout_tilt_a_whirl_rpi_1031_current/README.md) | [B1](../oomp_project_github_sparkfun_tilt_a_whirl_breakout_tilt_a_whirl_rpi_1031_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

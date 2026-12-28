@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # As5600
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [motion](../functional_block_sensor_motion/README.md) / [as5600](../functional_block_sensor_motion_as5600/README.md)
 
-[functional_block_sensor_motion_as5600](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from f6ed41](../oomp_project_github_adafruit_adafruit_as5600_magnetic_angle_sensor_pcb_adafruit_as5600_magnetic_angle_sensor_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_as5600_magnetic_angle_sensor_pcb_adafruit_as5600_magnetic_angle_sensor_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/motion/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit AS5600 Magnetic Angle Sensor · B6
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/sensor/motion/as5600/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit AS5600 Magnetic Angle Sensor · f6ed41](../oomp_project_github_adafruit_adafruit_as5600_magnetic_angle_sensor_pcb_adafruit_as5600_magnetic_angle_sensor_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_as5600_magnetic_angle_sensor_pcb_adafruit_as5600_magnetic_angle_sensor_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

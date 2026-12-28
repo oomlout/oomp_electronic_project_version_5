@@ -1,24 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Apds9301
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [optical](../functional_block_sensor_optical/README.md) / [apds9301](../functional_block_sensor_optical_apds9301/README.md)
 
-[functional_block_sensor_optical_apds9301](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 970b77](../oomp_project_github_sparkfun_apds_9301_breakout_apds_9301_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_apds_9301_breakout_apds_9301_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/optical/README.md)
+- [example_0001](example/example_0001/README.md) · sparkfun esp32 environment sensor shield · B4
+- [example_0002](example/example_0002/README.md) · APDS 9301 Breakout · B2
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/sensor/optical/apds9301/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [APDS 9301 Breakout · 970b77](../oomp_project_github_sparkfun_apds_9301_breakout_apds_9301_breakout_current/README.md) | [B2](../oomp_project_github_sparkfun_apds_9301_breakout_apds_9301_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [sparkfun esp32 environment sensor shield · 0322ac](../oomp_project_github_sparkfun_esp32_environment_sensor_shield_sparkfun_esp32_environment_sensor_shield_current/README.md) | [B4](../oomp_project_github_sparkfun_esp32_environment_sensor_shield_sparkfun_esp32_environment_sensor_shield_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

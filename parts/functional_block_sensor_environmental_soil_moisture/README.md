@@ -1,26 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Soil moisture
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [environmental](../functional_block_sensor_environmental/README.md) / [soil_moisture](../functional_block_sensor_environmental_soil_moisture/README.md)
 
-[functional_block_sensor_environmental_soil_moisture](README.md)
+**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from d27863](../oomp_project_github_adafruit_adafruit_simple_soil_moisture_sensor_pcb_adafruit_simple_soil_moisture_sensor_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_simple_soil_moisture_sensor_pcb_adafruit_simple_soil_moisture_sensor_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/environmental/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Simple Soil Moisture Sensor · B1
+- [example_0002](example/example_0002/README.md) · Spark Fun Soil Moisture Sensor · B1
+- [example_0003](example/example_0003/README.md) · Spark Fun Soil Moisture Sensor · B1
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/sensor/environmental/soil_moisture/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/sensor/environmental/soil_moisture/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Simple Soil Moisture Sensor · d27863](../oomp_project_github_adafruit_adafruit_simple_soil_moisture_sensor_pcb_adafruit_simple_soil_moisture_sensor_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_simple_soil_moisture_sensor_pcb_adafruit_simple_soil_moisture_sensor_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Soil Moisture Sensor · 5ed95c](../oomp_project_github_sparkfun_soil_moisture_sensor_spark_fun_soil_moisture_sensor_current/README.md) | [B1](../oomp_project_github_sparkfun_soil_moisture_sensor_spark_fun_soil_moisture_sensor_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Soil Moisture Sensor · b855dc](../oomp_project_github_sparkfun_gator_soil_spark_fun_soil_moisture_sensor_current/README.md) | [B1](../oomp_project_github_sparkfun_gator_soil_spark_fun_soil_moisture_sensor_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

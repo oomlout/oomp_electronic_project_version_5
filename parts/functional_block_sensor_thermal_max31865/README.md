@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Max31865
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [thermal](../functional_block_sensor_thermal/README.md) / [max31865](../functional_block_sensor_thermal_max31865/README.md)
 
-[functional_block_sensor_thermal_max31865](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from dda2cc](../oomp_project_github_adafruit_adafruit_max31865_pcb_adafruit_max31865_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_max31865_pcb_adafruit_max31865_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/thermal/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit MAX31865 · B1
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/sensor/thermal/max31865/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MAX31865 · dda2cc](../oomp_project_github_adafruit_adafruit_max31865_pcb_adafruit_max31865_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_max31865_pcb_adafruit_max31865_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

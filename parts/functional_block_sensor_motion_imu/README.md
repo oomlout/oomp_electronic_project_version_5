@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Imu
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [motion](../functional_block_sensor_motion/README.md) / [imu](../functional_block_sensor_motion_imu/README.md)
 
-[functional_block_sensor_motion_imu](README.md)
+## More specific functions
 
-[![Example from 12d373](../oomp_project_github_adafruit_adafruit_lsm6_ds33_lis3_mdl_pcb_adafruit_lis3_mdl_lsm6_ds33_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_lsm6_ds33_lis3_mdl_pcb_adafruit_lis3_mdl_lsm6_ds33_current/oomp_normalized/presentation/functional_blocks.png)
+- [Lsm6ds33](../functional_block_sensor_motion_imu_lsm6ds33/README.md)
 
-[Parent category](../../navigation/functional_block/sensor/motion/README.md)
-
-### Subcategories
-
-- [lsm6ds33](../../navigation/functional_block/sensor/motion/imu/lsm6ds33/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit LIS3MDL + LSM6DS33 · 12d373](../oomp_project_github_adafruit_adafruit_lsm6_ds33_lis3_mdl_pcb_adafruit_lis3_mdl_lsm6_ds33_current/README.md) | [B7](../oomp_project_github_adafruit_adafruit_lsm6_ds33_lis3_mdl_pcb_adafruit_lis3_mdl_lsm6_ds33_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

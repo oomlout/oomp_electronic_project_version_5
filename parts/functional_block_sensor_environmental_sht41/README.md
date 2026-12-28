@@ -1,24 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Sht41
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [environmental](../functional_block_sensor_environmental/README.md) / [sht41](../functional_block_sensor_environmental_sht41/README.md)
 
-[functional_block_sensor_environmental_sht41](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 1fc662](../oomp_project_github_adafruit_adafruit_sht40_pcb_adafruit_sht41_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_sht40_pcb_adafruit_sht41_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/environmental/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit SHT41 · B6
+- [example_0002](example/example_0002/README.md) · Adafruit STCC4 and SHT41 CO2 Temperature and Humidity Sensor · B6
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/sensor/environmental/sht41/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit SHT41 · 1fc662](../oomp_project_github_adafruit_adafruit_sht40_pcb_adafruit_sht41_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_sht40_pcb_adafruit_sht41_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Adafruit STCC4 and SHT41 CO2 Temperature and Humidity Sensor · 758303](../oomp_project_github_adafruit_adafruit_stcc4_and_sht41_co2_temperature_and_humidity_sensor_pcb_adafruit_stcc4_and_sht41_co2_temperature_and_humidity_sensor_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_stcc4_and_sht41_co2_temperature_and_humidity_sensor_pcb_adafruit_stcc4_and_sht41_co2_temperature_and_humidity_sensor_current/oomp_normalized/presentation/blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

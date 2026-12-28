@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Zmod4450
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [environmental](../functional_block_sensor_environmental/README.md) / [zmod4450](../functional_block_sensor_environmental_zmod4450/README.md)
 
-[functional_block_sensor_environmental_zmod4450](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from b68908](../oomp_project_github_sparkfun_spark_fun_refrigeration_gas_sensor_zmod4450_qwiic_spark_fun_refrigerator_gas_sensor_zmod4450_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_refrigeration_gas_sensor_zmod4450_qwiic_spark_fun_refrigerator_gas_sensor_zmod4450_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/environmental/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun Refrigerator Gas Sensor ZMOD4450 · B4
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/sensor/environmental/zmod4450/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Refrigerator Gas Sensor ZMOD4450 · b68908](../oomp_project_github_sparkfun_spark_fun_refrigeration_gas_sensor_zmod4450_qwiic_spark_fun_refrigerator_gas_sensor_zmod4450_current/README.md) | [B4](../oomp_project_github_sparkfun_spark_fun_refrigeration_gas_sensor_zmod4450_qwiic_spark_fun_refrigerator_gas_sensor_zmod4450_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

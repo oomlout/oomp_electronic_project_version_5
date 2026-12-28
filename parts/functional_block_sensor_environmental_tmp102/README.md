@@ -1,26 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tmp102
 
-**4 boards** · 4 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [environmental](../functional_block_sensor_environmental/README.md) / [tmp102](../functional_block_sensor_environmental_tmp102/README.md)
 
-[functional_block_sensor_environmental_tmp102](README.md)
+**4 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 69f007](../oomp_project_github_sparkfun_digital_temperature_sensor_breakout_tmp102_digital_temperature_sensor_breakout_tmp102_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_digital_temperature_sensor_breakout_tmp102_digital_temperature_sensor_breakout_tmp102_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/environmental/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun open Scale · B8
+- [example_0002](example/example_0002/README.md) · Digital Temperature Sensor Breakout TMP102 · B2
+- [example_0003](example/example_0003/README.md) · Spark Fun TMP102 Qwiic · B4
+- [example_0004](example/example_0004/README.md) · SparkFun OpenScale - IoT · B12
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/sensor/environmental/tmp102/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Digital Temperature Sensor Breakout TMP102 · 69f007](../oomp_project_github_sparkfun_digital_temperature_sensor_breakout_tmp102_digital_temperature_sensor_breakout_tmp102_current/README.md) | [B2](../oomp_project_github_sparkfun_digital_temperature_sensor_breakout_tmp102_digital_temperature_sensor_breakout_tmp102_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Spark Fun TMP102 Qwiic · ae3aed](../oomp_project_github_sparkfun_temperature_sensor_tmp102_qwiic_spark_fun_tmp102_qwiic_current/README.md) | [B4](../oomp_project_github_sparkfun_temperature_sensor_tmp102_qwiic_spark_fun_tmp102_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Spark Fun open Scale · 3bf145](../oomp_project_github_sparkfun_open_scale_spark_fun_open_scale_current/README.md) | [B8](../oomp_project_github_sparkfun_open_scale_spark_fun_open_scale_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-| [SparkFun OpenScale - IoT · b49130](../oomp_project_github_sparkfun_spark_fun_open_scale_io_t_spark_fun_open_scale_bt_current/README.md) | [B12](../oomp_project_github_sparkfun_spark_fun_open_scale_io_t_spark_fun_open_scale_bt_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Hmc6343
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [magnetic](../functional_block_sensor_magnetic/README.md) / [hmc6343](../functional_block_sensor_magnetic_hmc6343/README.md)
 
-[functional_block_sensor_magnetic_hmc6343](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 7342c3](../oomp_project_github_sparkfun_hmc6343_breakout_spark_fun_hmc6343_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_hmc6343_breakout_spark_fun_hmc6343_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/magnetic/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun HMC6343 Breakout · B2
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/sensor/magnetic/hmc6343/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun HMC6343 Breakout · 7342c3](../oomp_project_github_sparkfun_hmc6343_breakout_spark_fun_hmc6343_breakout_current/README.md) | [B2](../oomp_project_github_sparkfun_hmc6343_breakout_spark_fun_hmc6343_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

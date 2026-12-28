@@ -1,25 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Lsm6ds33
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [motion](../functional_block_sensor_motion/README.md) / [lsm6ds33](../functional_block_sensor_motion_lsm6ds33/README.md)
 
-[functional_block_sensor_motion_lsm6ds33](README.md)
+**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from bd17f2](../oomp_project_github_adafruit_adafruit_lsm6_ds33_pcb_adfruit_lsm6_ds33_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_lsm6_ds33_pcb_adfruit_lsm6_ds33_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/motion/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Feather n RF52840 Sense · B11
+- [example_0002](example/example_0002/README.md) · Adafruit CLUE n RF52840 Express · B10
+- [example_0003](example/example_0003/README.md) · Adfruit LSM6 DS33 · B6
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/sensor/motion/lsm6ds33/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adfruit LSM6 DS33 · bd17f2](../oomp_project_github_adafruit_adafruit_lsm6_ds33_pcb_adfruit_lsm6_ds33_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_lsm6_ds33_pcb_adfruit_lsm6_ds33_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Adafruit Feather n RF52840 Sense · 09ee16](../oomp_project_github_adafruit_adafruit_feather_n_rf52840_sense_pcb_adafruit_feather_n_rf52840_sense_current/README.md) | [B11](../oomp_project_github_adafruit_adafruit_feather_n_rf52840_sense_pcb_adafruit_feather_n_rf52840_sense_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-| [Adafruit CLUE n RF52840 Express · 60de65](../oomp_project_github_adafruit_adafruit_clue_pcb_adafruit_clue_n_rf52840_express_current/README.md) | [B10](../oomp_project_github_adafruit_adafruit_clue_pcb_adafruit_clue_n_rf52840_express_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

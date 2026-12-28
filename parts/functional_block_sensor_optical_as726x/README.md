@@ -1,25 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # As726x
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [optical](../functional_block_sensor_optical/README.md) / [as726x](../functional_block_sensor_optical_as726x/README.md)
 
-[functional_block_sensor_optical_as726x](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 80ec79](../oomp_project_github_sparkfun_qwiic_spectral_sensor_as726_x_qwiic_spectral_sensor_as726x_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_qwiic_spectral_sensor_as726_x_qwiic_spectral_sensor_as726x_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/optical/README.md)
+- [example_0001](example/example_0001/README.md) · AS726x Spectral · B5
+- [example_0002](example/example_0002/README.md) · Qwiic Spectral Sensor AS726x · B3
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/sensor/optical/as726x/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/sensor/optical/as726x/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic Spectral Sensor AS726x · 80ec79](../oomp_project_github_sparkfun_qwiic_spectral_sensor_as726_x_qwiic_spectral_sensor_as726x_current/README.md) | [B3](../oomp_project_github_sparkfun_qwiic_spectral_sensor_as726_x_qwiic_spectral_sensor_as726x_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [AS726x Spectral · f4dbc1](../oomp_project_github_adafruit_adafruit_as7262_breakout_pcb_as726x_spectral_current/README.md) | [B5](../oomp_project_github_adafruit_adafruit_as7262_breakout_pcb_as726x_spectral_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

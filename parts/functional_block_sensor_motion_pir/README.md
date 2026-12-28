@@ -1,25 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Pir
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [motion](../functional_block_sensor_motion/README.md) / [pir](../functional_block_sensor_motion_pir/README.md)
 
-[functional_block_sensor_motion_pir](README.md)
+**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from fc11b7](../oomp_project_github_sparkfun_spark_fun_pir_breakout_spark_fun_pir_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_pir_breakout_spark_fun_pir_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/motion/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun Open PIR NCS36000 · B1
+- [example_0002](example/example_0002/README.md) · Qwiic PIR · B1
+- [example_0003](example/example_0003/README.md) · Spark Fun PIR Breakout · B1
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/sensor/motion/pir/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun PIR Breakout · fc11b7](../oomp_project_github_sparkfun_spark_fun_pir_breakout_spark_fun_pir_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_pir_breakout_spark_fun_pir_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic PIR · f3fad8](../oomp_project_github_sparkfun_qwiic_pir_qwiic_pir_current/README.md) | [B1](../oomp_project_github_sparkfun_qwiic_pir_qwiic_pir_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Open PIR NCS36000 · 994c76](../oomp_project_github_sparkfun_open_pir_spark_fun_open_pir_ncs36000_current/README.md) | [B1](../oomp_project_github_sparkfun_open_pir_spark_fun_open_pir_ncs36000_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

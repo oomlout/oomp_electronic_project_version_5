@@ -1,24 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Vl6180
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [optical](../functional_block_sensor_optical/README.md) / [vl6180](../functional_block_sensor_optical_vl6180/README.md)
 
-[functional_block_sensor_optical_vl6180](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 2bef46](../oomp_project_github_sparkfun_to_f_range_finder_sensor_vl6180_spark_fun_vl6180_sensor_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_to_f_range_finder_sensor_vl6180_spark_fun_vl6180_sensor_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/optical/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun VL6180 Breakout · B2
+- [example_0002](example/example_0002/README.md) · Spark Fun VL6180 Sensor · B5
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/sensor/optical/vl6180/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun VL6180 Sensor · 2bef46](../oomp_project_github_sparkfun_to_f_range_finder_sensor_vl6180_spark_fun_vl6180_sensor_current/README.md) | [B5](../oomp_project_github_sparkfun_to_f_range_finder_sensor_vl6180_spark_fun_vl6180_sensor_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | partial |
-| [Spark Fun VL6180 Breakout · 208b87](../oomp_project_github_sparkfun_to_f_range_finder_breakout_vl6180_spark_fun_vl6180_breakout_current/README.md) | [B2](../oomp_project_github_sparkfun_to_f_range_finder_breakout_vl6180_spark_fun_vl6180_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

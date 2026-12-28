@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Mprseriespressurei2c
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [environmental](../functional_block_sensor_environmental/README.md) / [mprseriespressurei2c](../functional_block_sensor_environmental_mprseriespressurei2c/README.md)
 
-[functional_block_sensor_environmental_mprseriespressurei2c](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 900173](../oomp_project_github_sparkfun_micro_pressure_sensor_spark_fun_micro_pressure_sensor_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_micro_pressure_sensor_spark_fun_micro_pressure_sensor_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/environmental/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun Micro Pressure Sensor · B4
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/sensor/environmental/mprseriespressurei2c/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Micro Pressure Sensor · 900173](../oomp_project_github_sparkfun_micro_pressure_sensor_spark_fun_micro_pressure_sensor_current/README.md) | [B4](../oomp_project_github_sparkfun_micro_pressure_sensor_spark_fun_micro_pressure_sensor_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

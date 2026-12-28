@@ -1,24 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Vl53l5cx
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [optical](../functional_block_sensor_optical/README.md) / [vl53l5cx](../functional_block_sensor_optical_vl53l5cx/README.md)
 
-[functional_block_sensor_optical_vl53l5cx](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from f7782f](../oomp_project_github_sparkfun_spark_fun_qwiic_to_f_imager_vl53_l5_cx_spark_fun_qwiic_to_f_imager_vl53_l5_cx_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_qwiic_to_f_imager_vl53_l5_cx_spark_fun_qwiic_to_f_imager_vl53_l5_cx_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/optical/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun Qwiic To F Imager VL53 L5 CX Mini · B4
+- [example_0002](example/example_0002/README.md) · Spark Fun Qwiic To F Imager VL53 L5 CX · B3
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/sensor/optical/vl53l5cx/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Qwiic To F Imager VL53 L5 CX · f7782f](../oomp_project_github_sparkfun_spark_fun_qwiic_to_f_imager_vl53_l5_cx_spark_fun_qwiic_to_f_imager_vl53_l5_cx_current/README.md) | [B3](../oomp_project_github_sparkfun_spark_fun_qwiic_to_f_imager_vl53_l5_cx_spark_fun_qwiic_to_f_imager_vl53_l5_cx_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Spark Fun Qwiic To F Imager VL53 L5 CX Mini · dc98a9](../oomp_project_github_sparkfun_spark_fun_qwiic_to_f_imager_vl53_l5_cx_mini_spark_fun_qwiic_to_f_imager_vl53_l5_cx_mini_current/README.md) | [B4](../oomp_project_github_sparkfun_spark_fun_qwiic_to_f_imager_vl53_l5_cx_mini_spark_fun_qwiic_to_f_imager_vl53_l5_cx_mini_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,25 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ad8495
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [thermocouple](../functional_block_sensor_thermocouple/README.md) / [ad8495](../functional_block_sensor_thermocouple_ad8495/README.md)
 
-[functional_block_sensor_thermocouple_ad8495](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 25e881](../oomp_project_github_soldered_electronics_thermocouple_sensor_ad8495_breakout_hardware_design_sensor_thermocouple_ad8495_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_soldered_electronics_thermocouple_sensor_ad8495_breakout_hardware_design_sensor_thermocouple_ad8495_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/thermocouple/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit AD849x Thermo · B1
+- [example_0002](example/example_0002/README.md) · AD8495 Breakout · B1
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/sensor/thermocouple/ad8495/adafruit/README.md)
-- [soldered_electronics](../../navigation/functional_block/sensor/thermocouple/ad8495/soldered_electronics/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [AD8495 Breakout · 25e881](../oomp_project_github_soldered_electronics_thermocouple_sensor_ad8495_breakout_hardware_design_sensor_thermocouple_ad8495_current/README.md) | [B1](../oomp_project_github_soldered_electronics_thermocouple_sensor_ad8495_breakout_hardware_design_sensor_thermocouple_ad8495_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit AD849x Thermo · 9e6547](../oomp_project_github_adafruit_adafruit_ad8495_breakout_pcb_adafruit_ad849x_thermo_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_ad8495_breakout_pcb_adafruit_ad849x_thermo_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

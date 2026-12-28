@@ -1,24 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Itg3200
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [motion](../functional_block_sensor_motion/README.md) / [itg3200](../functional_block_sensor_motion_itg3200/README.md)
 
-[functional_block_sensor_motion_itg3200](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from b6a500](../oomp_project_github_sparkfun_imu_digital_combo_board_imu_digital_combo_board_6_degrees_of_freedom_itg3200_adxl345_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_imu_digital_combo_board_imu_digital_combo_board_6_degrees_of_freedom_itg3200_adxl345_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/motion/README.md)
+- [example_0001](example/example_0001/README.md) · Triple axis digital output gyro ITG 3200 Breakout · B2
+- [example_0002](example/example_0002/README.md) · IMU Digital Combo Board 6 Degrees of Freedom ITG3200 ADXL345 · B3
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/sensor/motion/itg3200/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [IMU Digital Combo Board 6 Degrees of Freedom ITG3200 ADXL345 · b6a500](../oomp_project_github_sparkfun_imu_digital_combo_board_imu_digital_combo_board_6_degrees_of_freedom_itg3200_adxl345_current/README.md) | [B3](../oomp_project_github_sparkfun_imu_digital_combo_board_imu_digital_combo_board_6_degrees_of_freedom_itg3200_adxl345_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Triple axis digital output gyro ITG 3200 Breakout · b69e0c](../oomp_project_github_sparkfun_itg_3200_breakout_triple_axis_digital_output_gyro_itg_3200_breakout_current/README.md) | [B2](../oomp_project_github_sparkfun_itg_3200_breakout_triple_axis_digital_output_gyro_itg_3200_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,22 +1,74 @@
-<!-- functional-block:start -->
-# Sensor motion
+<!-- block-examples:start -->
+# Motion
 
-Topology · 1 boards · 1 occurrences
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [motion](../functional_block_sensor_motion/README.md)
 
-**Analog** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[sensor](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/sensor)\_[motion](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/sensor/motion)
+## More specific functions
 
-[Parent module](../functional_block_sensor/README.md) · [All functional blocks](../functional_block/README.md)
+- [Accelerometer](../functional_block_sensor_motion_accelerometer/README.md)
+- [Adxl343](../functional_block_sensor_motion_adxl343/README.md)
+- [Adxl345](../functional_block_sensor_motion_adxl345/README.md)
+- [Adxl362](../functional_block_sensor_motion_adxl362/README.md)
+- [Adxl377](../functional_block_sensor_motion_adxl377/README.md)
+- [Am312](../functional_block_sensor_motion_am312/README.md)
+- [As5600](../functional_block_sensor_motion_as5600/README.md)
+- [Bma400](../functional_block_sensor_motion_bma400/README.md)
+- [Bma456](../functional_block_sensor_motion_bma456/README.md)
+- [Bmi270](../functional_block_sensor_motion_bmi270/README.md)
+- [Bmi330](../functional_block_sensor_motion_bmi330/README.md)
+- [Bno055](../functional_block_sensor_motion_bno055/README.md)
+- [Bno080](../functional_block_sensor_motion_bno080/README.md)
+- [Bno086](../functional_block_sensor_motion_bno086/README.md)
+- [Fxas21002](../functional_block_sensor_motion_fxas21002/README.md)
+- [Fxos8700](../functional_block_sensor_motion_fxos8700/README.md)
+- [Icm20649](../functional_block_sensor_motion_icm20649/README.md)
+- [Icm20948](../functional_block_sensor_motion_icm20948/README.md)
+- [Im19](../functional_block_sensor_motion_im19/README.md)
+- [Imu](../functional_block_sensor_motion_imu/README.md)
+- [Imu3000](../functional_block_sensor_motion_imu3000/README.md)
+- [Ism330](../functional_block_sensor_motion_ism330/README.md)
+- [Ism330dhcx](../functional_block_sensor_motion_ism330dhcx/README.md)
+- [Itg3200](../functional_block_sensor_motion_itg3200/README.md)
+- [Kx134](../functional_block_sensor_motion_kx134/README.md)
+- [L3g4200d](../functional_block_sensor_motion_l3g4200d/README.md)
+- [L3gd20](../functional_block_sensor_motion_l3gd20/README.md)
+- [Lis2dh12](../functional_block_sensor_motion_lis2dh12/README.md)
+- [Lis2dh12ns](../functional_block_sensor_motion_lis2dh12ns/README.md)
+- [Lis2dh12tr](../functional_block_sensor_motion_lis2dh12tr/README.md)
+- [Lis2mdl](../functional_block_sensor_motion_lis2mdl/README.md)
+- [Lis331](../functional_block_sensor_motion_lis331/README.md)
+- [Lis331dl](../functional_block_sensor_motion_lis331dl/README.md)
+- [Lis3dh](../functional_block_sensor_motion_lis3dh/README.md)
+- [Lis3dhtr](../functional_block_sensor_motion_lis3dhtr/README.md)
+- [Lis3mdl](../functional_block_sensor_motion_lis3mdl/README.md)
+- [Lpy5xxx](../functional_block_sensor_motion_lpy5xxx/README.md)
+- [Lsm303agr](../functional_block_sensor_motion_lsm303agr/README.md)
+- [Lsm303c](../functional_block_sensor_motion_lsm303c/README.md)
+- [Lsm303dlh](../functional_block_sensor_motion_lsm303dlh/README.md)
+- [Lsm303dlhc](../functional_block_sensor_motion_lsm303dlhc/README.md)
+- [Lsm6ds0](../functional_block_sensor_motion_lsm6ds0/README.md)
+- [Lsm6ds3](../functional_block_sensor_motion_lsm6ds3/README.md)
+- [Lsm6ds33](../functional_block_sensor_motion_lsm6ds33/README.md)
+- [Lsm6dsow](../functional_block_sensor_motion_lsm6dsow/README.md)
+- [Lsm6dsox](../functional_block_sensor_motion_lsm6dsox/README.md)
+- [Lsm6dsv16x](../functional_block_sensor_motion_lsm6dsv16x/README.md)
+- [Lsm9ds0](../functional_block_sensor_motion_lsm9ds0/README.md)
+- [Lsm9ds0tr](../functional_block_sensor_motion_lsm9ds0tr/README.md)
+- [Lsm9ds1](../functional_block_sensor_motion_lsm9ds1/README.md)
+- [Lsm9ds1tr](../functional_block_sensor_motion_lsm9ds1tr/README.md)
+- [Magnetometer](../functional_block_sensor_motion_magnetometer/README.md)
+- [Mma7455](../functional_block_sensor_motion_mma7455/README.md)
+- [Mma8451](../functional_block_sensor_motion_mma8451/README.md)
+- [Mma8452](../functional_block_sensor_motion_mma8452/README.md)
+- [Mpu6000](../functional_block_sensor_motion_mpu6000/README.md)
+- [Mpu6050](../functional_block_sensor_motion_mpu6050/README.md)
+- [Mpu9150](../functional_block_sensor_motion_mpu9150/README.md)
+- [Mpu9250](../functional_block_sensor_motion_mpu9250/README.md)
+- [Msa301](../functional_block_sensor_motion_msa301/README.md)
+- [Ncs36000](../functional_block_sensor_motion_ncs36000/README.md)
+- [Pir](../functional_block_sensor_motion_pir/README.md)
+- [Rpi1031](../functional_block_sensor_motion_rpi1031/README.md)
+- [Tilt](../functional_block_sensor_motion_tilt/README.md)
 
-**Example** · [ADXL345 STEMMA QT · ADXL343 · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_sensor_motion_accelerometer_adxl343_adafruit_stemma_qt_adaf_1231/index.html#6afc22/B3)
-
-[<img src="../functional_block_sensor_motion_accelerometer_adxl343_adafruit_stemma_qt_adaf_1231/oomp_normalized/presentation/layout_001_6afc22.webp" width="520" alt="ADXL345 STEMMA QT · ADXL343 · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_sensor_motion_accelerometer_adxl343_adafruit_stemma_qt_adaf_1231/index.html#6afc22/B3)
-
-## Explore
-
-| [Accelerometer](../functional_block_sensor_motion_accelerometer/README.md) · Analog · 1 |
-| :---: |
-| [<img width="245" src="../functional_block_sensor_motion_accelerometer_adxl343_adafruit_stemma_qt_adaf_1231/oomp_normalized/presentation/layout_001_6afc22.webp" alt="ADXL345 STEMMA QT">](../functional_block_sensor_motion_accelerometer/README.md) |
-
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

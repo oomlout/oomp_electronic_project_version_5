@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # As7341
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [optical](../functional_block_sensor_optical/README.md) / [as7341](../functional_block_sensor_optical_as7341/README.md)
 
-[functional_block_sensor_optical_as7341](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from bf6679](../oomp_project_github_adafruit_adafruit_as7341_pcb_adafruit_as7341_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_as7341_pcb_adafruit_as7341_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/optical/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit AS7341 · B6
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/sensor/optical/as7341/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit AS7341 · bf6679](../oomp_project_github_adafruit_adafruit_as7341_pcb_adafruit_as7341_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_as7341_pcb_adafruit_as7341_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

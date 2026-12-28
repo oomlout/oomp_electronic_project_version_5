@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Scd41
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [environmental](../functional_block_sensor_environmental/README.md) / [scd41](../functional_block_sensor_environmental_scd41/README.md)
 
-[functional_block_sensor_environmental_scd41](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from b9d961](../oomp_project_github_adafruit_adafruit_scd_4x_pcb_adafruit_scd_41_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_scd_4x_pcb_adafruit_scd_41_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/environmental/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit SCD 41 · B5
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/sensor/environmental/scd41/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit SCD 41 · b9d961](../oomp_project_github_adafruit_adafruit_scd_4x_pcb_adafruit_scd_41_current/README.md) | [B5](../oomp_project_github_adafruit_adafruit_scd_4x_pcb_adafruit_scd_41_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

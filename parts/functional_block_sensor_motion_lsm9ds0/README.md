@@ -1,24 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Lsm9ds0
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [motion](../functional_block_sensor_motion/README.md) / [lsm9ds0](../functional_block_sensor_motion_lsm9ds0/README.md)
 
-[functional_block_sensor_motion_lsm9ds0](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 63b72e](../oomp_project_github_sparkfun_lsm9_ds0_breakout_spark_fun_lsm9ds0_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_lsm9_ds0_breakout_spark_fun_lsm9ds0_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/motion/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun lsm9ds0 breakout · B2
+- [example_0002](example/example_0002/README.md) · 9dof block · B2
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/sensor/motion/lsm9ds0/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun lsm9ds0 breakout · 63b72e](../oomp_project_github_sparkfun_lsm9_ds0_breakout_spark_fun_lsm9ds0_breakout_current/README.md) | [B2](../oomp_project_github_sparkfun_lsm9_ds0_breakout_spark_fun_lsm9ds0_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [9dof block · 929288](../oomp_project_github_sparkfun_edison_9_dof_block_9dof_block_current/README.md) | [B2](../oomp_project_github_sparkfun_edison_9_dof_block_9dof_block_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

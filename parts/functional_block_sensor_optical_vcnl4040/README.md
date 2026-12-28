@@ -1,25 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Vcnl4040
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [optical](../functional_block_sensor_optical/README.md) / [vcnl4040](../functional_block_sensor_optical_vcnl4040/README.md)
 
-[functional_block_sensor_optical_vcnl4040](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from aee917](../oomp_project_github_adafruit_adafruit_vcnl4040_pcb_adafruit_vcnl4040_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_vcnl4040_pcb_adafruit_vcnl4040_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/optical/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit VCNL4040 · B6
+- [example_0002](example/example_0002/README.md) · Qwiic Proximity Sensor VCNL4040 · B4
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/sensor/optical/vcnl4040/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/sensor/optical/vcnl4040/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit VCNL4040 · aee917](../oomp_project_github_adafruit_adafruit_vcnl4040_pcb_adafruit_vcnl4040_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_vcnl4040_pcb_adafruit_vcnl4040_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Qwiic Proximity Sensor VCNL4040 · abdced](../oomp_project_github_sparkfun_qwiic_proximity_sensor_qwiic_proximity_sensor_vcnl4040_current/README.md) | [B4](../oomp_project_github_sparkfun_qwiic_proximity_sensor_qwiic_proximity_sensor_vcnl4040_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

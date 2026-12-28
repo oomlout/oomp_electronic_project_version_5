@@ -1,24 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Mcp9700
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [temperature](../functional_block_sensor_temperature/README.md) / [mcp9700](../functional_block_sensor_temperature_mcp9700/README.md)
 
-[functional_block_sensor_temperature_mcp9700](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 92e5e4](../oomp_project_github_sparkfun_digital_sandbox_digital_sandbox_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_digital_sandbox_digital_sandbox_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/temperature/README.md)
+- [example_0001](example/example_0001/README.md) · Digital Sandbox · B14
+- [example_0002](example/example_0002/README.md) · Lily Pad Dev · B14
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/sensor/temperature/mcp9700/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Digital Sandbox · 92e5e4](../oomp_project_github_sparkfun_digital_sandbox_digital_sandbox_current/README.md) | [B14](../oomp_project_github_sparkfun_digital_sandbox_digital_sandbox_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | proposed |
-| [Lily Pad Dev · d5a61f](../oomp_project_github_sparkfun_proto_snap_lily_pad_development_board_lily_pad_dev_current/README.md) | [B14](../oomp_project_github_sparkfun_proto_snap_lily_pad_development_board_lily_pad_dev_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

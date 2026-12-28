@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Phototransistor
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [light](../functional_block_sensor_light/README.md) / [phototransistor](../functional_block_sensor_light_phototransistor/README.md)
 
-[functional_block_sensor_light_phototransistor](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from e2dc2f](../oomp_project_github_adafruit_blm_badge_pcb_blm_badge_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_blm_badge_pcb_blm_badge_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/light/README.md)
+- [example_0001](example/example_0001/README.md) · BLM Badge · B1
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/sensor/light/phototransistor/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [BLM Badge · e2dc2f](../oomp_project_github_adafruit_blm_badge_pcb_blm_badge_current/README.md) | [B1](../oomp_project_github_adafruit_blm_badge_pcb_blm_badge_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

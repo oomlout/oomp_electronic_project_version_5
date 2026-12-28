@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Scd43
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [environmental](../functional_block_sensor_environmental/README.md) / [scd43](../functional_block_sensor_environmental_scd43/README.md)
 
-[functional_block_sensor_environmental_scd43](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 30c6a1](../oomp_project_github_adafruit_adafruit_scd_4x_pcb_adafruit_scd43_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_scd_4x_pcb_adafruit_scd43_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/environmental/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit SCD43 · B5
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/sensor/environmental/scd43/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit SCD43 · 30c6a1](../oomp_project_github_adafruit_adafruit_scd_4x_pcb_adafruit_scd43_current/README.md) | [B5](../oomp_project_github_adafruit_adafruit_scd_4x_pcb_adafruit_scd43_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

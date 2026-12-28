@@ -1,26 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Mlx90393
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [magnetic](../functional_block_sensor_magnetic/README.md) / [mlx90393](../functional_block_sensor_magnetic_mlx90393/README.md)
 
-[functional_block_sensor_magnetic_mlx90393](README.md)
+**2 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 8c38e5](../oomp_project_github_adafruit_adafruit_mlx90393_pcb_adafruit_mlx90393_wide_range_magnetometer_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_mlx90393_pcb_adafruit_mlx90393_wide_range_magnetometer_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/magnetic/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit MLX90393 Wide Range Magnetometer · B5
+- [example_0002](example/example_0002/README.md) · Qwiic MLX90393 Magnetometer · B3
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/sensor/magnetic/mlx90393/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/sensor/magnetic/mlx90393/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MLX90393 Wide Range Magnetometer · 8c38e5](../oomp_project_github_adafruit_adafruit_mlx90393_pcb_adafruit_mlx90393_wide_range_magnetometer_current/README.md) | [B5](../oomp_project_github_adafruit_adafruit_mlx90393_pcb_adafruit_mlx90393_wide_range_magnetometer_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Qwiic MLX90393 Magnetometer · 408fd1](../oomp_project_github_sparkfun_qwiic_magnetometer_mlx90393_qwiic_mlx90393_magnetometer_current/README.md) | [B3](../oomp_project_github_sparkfun_qwiic_magnetometer_mlx90393_qwiic_mlx90393_magnetometer_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit MLX90393 QT · bab5bb](../oomp_project_github_adafruit_adafruit_mlx90393_pcb_adafruit_mlx90393_qt_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_mlx90393_pcb_adafruit_mlx90393_qt_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

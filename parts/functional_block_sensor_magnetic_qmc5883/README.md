@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Qmc5883
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [magnetic](../functional_block_sensor_magnetic/README.md) / [qmc5883](../functional_block_sensor_magnetic_qmc5883/README.md)
 
-[functional_block_sensor_magnetic_qmc5883](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from d63727](../oomp_project_github_adafruit_adafruit_qmc5883_p_triple_axis_magnetometer_pcb_adafruit_qmc5883_p_magnetometer_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_qmc5883_p_triple_axis_magnetometer_pcb_adafruit_qmc5883_p_magnetometer_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/magnetic/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit QMC5883 P Magnetometer · B6
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/sensor/magnetic/qmc5883/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit QMC5883 P Magnetometer · d63727](../oomp_project_github_adafruit_adafruit_qmc5883_p_triple_axis_magnetometer_pcb_adafruit_qmc5883_p_magnetometer_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_qmc5883_p_triple_axis_magnetometer_pcb_adafruit_qmc5883_p_magnetometer_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,26 +1,17 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Qre1113
 
-**4 boards** · 5 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [optical](../functional_block_sensor_optical/README.md) / [reflective](../functional_block_sensor_optical_reflective/README.md) / [qre1113](../functional_block_sensor_optical_reflective_qre1113/README.md)
 
-[functional_block_sensor_optical_reflective_qre1113](README.md)
+**5 designs** · 5 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 8309b6](../oomp_project_github_sparkfun_qre1113_line_sensor_analog_qre1113_line_sensor_breakout_analog_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_qre1113_line_sensor_analog_qre1113_line_sensor_breakout_analog_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/optical/reflective/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun QRE1113 Line Sensor Breakout Digital · B1
+- [example_0002](example/example_0002/README.md) · Red Bot Line Sensor · B1
+- [example_0003](example/example_0003/README.md) · SparkFun QRE1113 Analog · B2
+- [example_0004](example/example_0004/README.md) · Magician encoder · B1
+- [example_0005](example/example_0005/README.md) · Magician encoder · B2
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/sensor/optical/reflective/qre1113/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun QRE1113 Analog · 8309b6](../oomp_project_github_sparkfun_qre1113_line_sensor_analog_qre1113_line_sensor_breakout_analog_current/README.md) | [B2](../oomp_project_github_sparkfun_qre1113_line_sensor_analog_qre1113_line_sensor_breakout_analog_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Red Bot Line Sensor · 5eaea7](../oomp_project_github_sparkfun_red_bot_line_sensor_red_bot_line_sensor_current/README.md) | [B1](../oomp_project_github_sparkfun_red_bot_line_sensor_red_bot_line_sensor_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun QRE1113 Line Sensor Breakout Digital · 242986](../oomp_project_github_sparkfun_qre1113_line_sensor_breakout_digital_spark_fun_qre1113_line_sensor_breakout_digital_current/README.md) | [B1](../oomp_project_github_sparkfun_qre1113_line_sensor_breakout_digital_spark_fun_qre1113_line_sensor_breakout_digital_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Magician encoder · 906b14](../oomp_project_github_sparkfun_magician_encoder_magician_encoder_current/README.md) | [B1](../oomp_project_github_sparkfun_magician_encoder_magician_encoder_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

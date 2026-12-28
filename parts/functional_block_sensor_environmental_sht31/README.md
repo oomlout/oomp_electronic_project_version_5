@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Sht31
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [environmental](../functional_block_sensor_environmental/README.md) / [sht31](../functional_block_sensor_environmental_sht31/README.md)
 
-[functional_block_sensor_environmental_sht31](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 5ccc33](../oomp_project_github_adafruit_adafruit_sht31_sensor_breakout_pcb_adafruit_sht31_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_sht31_sensor_breakout_pcb_adafruit_sht31_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/environmental/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit SHT31 Breakout · B2
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/sensor/environmental/sht31/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit SHT31 Breakout · 5ccc33](../oomp_project_github_adafruit_adafruit_sht31_sensor_breakout_pcb_adafruit_sht31_breakout_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_sht31_sensor_breakout_pcb_adafruit_sht31_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

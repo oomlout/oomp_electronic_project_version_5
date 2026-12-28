@@ -1,27 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Shtc3
 
-**4 boards** · 4 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [environmental](../functional_block_sensor_environmental/README.md) / [shtc3](../functional_block_sensor_environmental_shtc3/README.md)
 
-[functional_block_sensor_environmental_shtc3](README.md)
+**4 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from dc1e87](../oomp_project_github_adafruit_adafruit_shtc3_pcb_adafruit_shtc3_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_shtc3_pcb_adafruit_shtc3_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/environmental/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit SHTC3 · B6
+- [example_0002](example/example_0002/README.md) · SparkFun CO2 Sensor - STC31 (Qwiic) · B4
+- [example_0003](example/example_0003/README.md) · SHTC3 Breakout · B4
+- [example_0004](example/example_0004/README.md) · Micro Mod Environmental · B5
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/sensor/environmental/shtc3/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/sensor/environmental/shtc3/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit SHTC3 · dc1e87](../oomp_project_github_adafruit_adafruit_shtc3_pcb_adafruit_shtc3_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_shtc3_pcb_adafruit_shtc3_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Micro Mod Environmental · 92a57e](../oomp_project_github_sparkfun_micro_mod_environmental_sensor_function_board_micro_mod_environmental_current/README.md) | [B5](../oomp_project_github_sparkfun_micro_mod_environmental_sensor_function_board_micro_mod_environmental_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [SparkFun CO2 Sensor - STC31 (Qwiic) · 059954](../oomp_project_github_sparkfun_spark_fun_co2_sensor_stc31_spark_fun_stc31_current/README.md) | [B4](../oomp_project_github_sparkfun_spark_fun_co2_sensor_stc31_spark_fun_stc31_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [SHTC3 Breakout · 8ffae4](../oomp_project_github_sparkfun_spark_fun_humidity_sensor_shtc3_shtc3_breakout_current/README.md) | [B4](../oomp_project_github_sparkfun_spark_fun_humidity_sensor_shtc3_shtc3_breakout_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

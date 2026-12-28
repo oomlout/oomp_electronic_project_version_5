@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Bh1750
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [optical](../functional_block_sensor_optical/README.md) / [bh1750](../functional_block_sensor_optical_bh1750/README.md)
 
-[functional_block_sensor_optical_bh1750](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from c22a1f](../oomp_project_github_adafruit_adafruit_bh1750_pcb_adafruit_bh1750_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_bh1750_pcb_adafruit_bh1750_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/optical/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit BH1750 · B6
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/sensor/optical/bh1750/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit BH1750 · c22a1f](../oomp_project_github_adafruit_adafruit_bh1750_pcb_adafruit_bh1750_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_bh1750_pcb_adafruit_bh1750_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

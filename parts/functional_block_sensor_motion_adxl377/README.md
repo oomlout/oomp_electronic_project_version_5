@@ -1,25 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Adxl377
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [motion](../functional_block_sensor_motion/README.md) / [adxl377](../functional_block_sensor_motion_adxl377/README.md)
 
-[functional_block_sensor_motion_adxl377](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 345eb1](../oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl377_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl377_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/motion/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit ADXL377 · B1
+- [example_0002](example/example_0002/README.md) · ADXL377 Breakout · B1
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/sensor/motion/adxl377/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/sensor/motion/adxl377/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit ADXL377 · 345eb1](../oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl377_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl377_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [ADXL377 Breakout · 3c068a](../oomp_project_github_sparkfun_adxl377_breakout_adxl377_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_adxl377_breakout_adxl377_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

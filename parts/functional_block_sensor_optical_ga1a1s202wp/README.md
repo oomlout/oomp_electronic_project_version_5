@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ga1a1s202wp
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [optical](../functional_block_sensor_optical/README.md) / [ga1a1s202wp](../functional_block_sensor_optical_ga1a1s202wp/README.md)
 
-[functional_block_sensor_optical_ga1a1s202wp](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 6e31f0](../oomp_project_github_adafruit_adafruit_ga1_a1_s202_wp_breakout_pcb_ga1_a1_s202_wp_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_ga1_a1_s202_wp_breakout_pcb_ga1_a1_s202_wp_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/optical/README.md)
+- [example_0001](example/example_0001/README.md) · GA1 A1 S202 WP · B1
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/sensor/optical/ga1a1s202wp/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [GA1 A1 S202 WP · 6e31f0](../oomp_project_github_adafruit_adafruit_ga1_a1_s202_wp_breakout_pcb_ga1_a1_s202_wp_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_ga1_a1_s202_wp_breakout_pcb_ga1_a1_s202_wp_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

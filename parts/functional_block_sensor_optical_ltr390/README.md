@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ltr390
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [optical](../functional_block_sensor_optical/README.md) / [ltr390](../functional_block_sensor_optical_ltr390/README.md)
 
-[functional_block_sensor_optical_ltr390](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 34ff80](../oomp_project_github_adafruit_adafruit_ltr390_pcb_adafruit_ltr390_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_ltr390_pcb_adafruit_ltr390_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/optical/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit LTR390 · B6
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/sensor/optical/ltr390/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit LTR390 · 34ff80](../oomp_project_github_adafruit_adafruit_ltr390_pcb_adafruit_ltr390_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_ltr390_pcb_adafruit_ltr390_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

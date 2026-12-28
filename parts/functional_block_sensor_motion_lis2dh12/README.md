@@ -1,27 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Lis2dh12
 
-**5 boards** · 5 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [motion](../functional_block_sensor_motion/README.md) / [lis2dh12](../functional_block_sensor_motion_lis2dh12/README.md)
 
-[functional_block_sensor_motion_lis2dh12](README.md)
+**4 designs** · 5 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from a081ce](../oomp_project_github_sparkfun_artemis_dev_kit_artemis_dev_kit_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_artemis_dev_kit_artemis_dev_kit_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/motion/README.md)
+- [example_0001](example/example_0001/README.md) · Artemis Dev Kit · B13
+- [example_0002](example/example_0002/README.md) · Spark Fun Tensor Flow Ambiq Apollo3 · B10
+- [example_0003](example/example_0003/README.md) · Machine Learning MM Carrier · B8
+- [example_0004](example/example_0004/README.md) · Spark Fun RTK Express · B12
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/sensor/motion/lis2dh12/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Artemis Dev Kit · a081ce](../oomp_project_github_sparkfun_artemis_dev_kit_artemis_dev_kit_current/README.md) | [B13](../oomp_project_github_sparkfun_artemis_dev_kit_artemis_dev_kit_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | proposed |
-| [Machine Learning MM Carrier · c7b93c](../oomp_project_github_sparkfun_micro_mod_machine_learning_carrier_machine_learning_mm_carrier_current/README.md) | [B8](../oomp_project_github_sparkfun_micro_mod_machine_learning_carrier_machine_learning_mm_carrier_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-| [Spark Fun Tensor Flow Ambiq Apollo3 · ab76dc](../oomp_project_github_sparkfun_spark_fun_edge_spark_fun_tensor_flow_ambiq_apollo3_current/README.md) | [B10](../oomp_project_github_sparkfun_spark_fun_edge_spark_fun_tensor_flow_ambiq_apollo3_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [Spark Fun RTK Express · e8310f](../oomp_project_github_sparkfun_spark_fun_rtk_express_spark_fun_rtk_express_current/README.md) | [B12](../oomp_project_github_sparkfun_spark_fun_rtk_express_spark_fun_rtk_express_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-| [Spark Fun RTK Express Plus · fd6c1b](../oomp_project_github_sparkfun_spark_fun_rtk_express_plus_spark_fun_rtk_express_plus_current/README.md) | [B13](../oomp_project_github_sparkfun_spark_fun_rtk_express_plus_spark_fun_rtk_express_plus_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

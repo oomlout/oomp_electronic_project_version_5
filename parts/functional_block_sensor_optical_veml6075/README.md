@@ -1,26 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Veml6075
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [optical](../functional_block_sensor_optical/README.md) / [veml6075](../functional_block_sensor_optical_veml6075/README.md)
 
-[functional_block_sensor_optical_veml6075](README.md)
+**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from e8b92a](../oomp_project_github_adafruit_adafruit_veml6075_uv_sensor_pcb_adafruit_veml6075_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_veml6075_uv_sensor_pcb_adafruit_veml6075_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/optical/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit VEML6075 · B4
+- [example_0002](example/example_0002/README.md) · Micro Mod Weather Carrier · B9
+- [example_0003](example/example_0003/README.md) · Qwiic UV Sensor VEML6075 · B4
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/sensor/optical/veml6075/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/sensor/optical/veml6075/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit VEML6075 · e8b92a](../oomp_project_github_adafruit_adafruit_veml6075_uv_sensor_pcb_adafruit_veml6075_current/README.md) | [B4](../oomp_project_github_adafruit_adafruit_veml6075_uv_sensor_pcb_adafruit_veml6075_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Qwiic UV Sensor VEML6075 · 58e346](../oomp_project_github_sparkfun_spark_fun_uv_sensor_qwiic_uv_sensor_veml6075_current/README.md) | [B4](../oomp_project_github_sparkfun_spark_fun_uv_sensor_qwiic_uv_sensor_veml6075_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Micro Mod Weather Carrier · 58bfda](../oomp_project_github_sparkfun_micro_mod_weather_carrier_board_micro_mod_weather_carrier_current/README.md) | [B9](../oomp_project_github_sparkfun_micro_mod_weather_carrier_board_micro_mod_weather_carrier_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

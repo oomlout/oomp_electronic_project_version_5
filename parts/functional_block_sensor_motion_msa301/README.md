@@ -1,25 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Msa301
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [motion](../functional_block_sensor_motion/README.md) / [msa301](../functional_block_sensor_motion_msa301/README.md)
 
-[functional_block_sensor_motion_msa301](README.md)
+**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 79e111](../oomp_project_github_adafruit_adafruit_msa301_pcb_adafruit_msa301_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_msa301_pcb_adafruit_msa301_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/motion/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit MSA311 · B1
+- [example_0002](example/example_0002/README.md) · Adafruit Hallowing M4 · B10
+- [example_0003](example/example_0003/README.md) · Adafruit MSA301 · B1
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/sensor/motion/msa301/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MSA301 · 79e111](../oomp_project_github_adafruit_adafruit_msa301_pcb_adafruit_msa301_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_msa301_pcb_adafruit_msa301_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit MSA311 · 127d1a](../oomp_project_github_adafruit_adafruit_msa311_pcb_adafruit_msa311_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_msa311_pcb_adafruit_msa311_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit Hallowing M4 · 1823f8](../oomp_project_github_adafruit_adafruit_hallowing_m4_pcb_adafruit_hallowing_m4_current/README.md) | [B10](../oomp_project_github_adafruit_adafruit_hallowing_m4_pcb_adafruit_hallowing_m4_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

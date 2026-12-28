@@ -1,25 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Amg8833
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [thermal](../functional_block_sensor_thermal/README.md) / [infrared_array](../functional_block_sensor_thermal_infrared_array/README.md) / [amg8833](../functional_block_sensor_thermal_infrared_array_amg8833/README.md)
 
-[functional_block_sensor_thermal_infrared_array_amg8833](README.md)
+**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from af4803](../oomp_project_github_adafruit_adafruit_amg8833_breakout_pcb_adafruit_amg8833_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_amg8833_breakout_pcb_adafruit_amg8833_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/thermal/infrared_array/README.md)
+- [example_0001](example/example_0001/README.md) · AMG8833 · B1
+- [example_0002](example/example_0002/README.md) · Adafruit AMG8833 · B1
+- [example_0003](example/example_0003/README.md) · Adafruit AMG8833 Feather Wing · B1
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/sensor/thermal/infrared_array/amg8833/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit AMG8833 Feather Wing · af4803](../oomp_project_github_adafruit_adafruit_amg8833_breakout_pcb_adafruit_amg8833_feather_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_amg8833_breakout_pcb_adafruit_amg8833_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [AMG8833 · 3e8013](../oomp_project_github_adafruit_adafruit_amg8833_breakout_pcb_amg8833_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_amg8833_breakout_pcb_amg8833_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit AMG8833 · af069c](../oomp_project_github_adafruit_adafruit_amg8833_breakout_pcb_adafruit_amg8833_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_amg8833_breakout_pcb_adafruit_amg8833_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

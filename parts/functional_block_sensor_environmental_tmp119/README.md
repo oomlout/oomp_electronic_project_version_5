@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tmp119
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [environmental](../functional_block_sensor_environmental/README.md) / [tmp119](../functional_block_sensor_environmental_tmp119/README.md)
 
-[functional_block_sensor_environmental_tmp119](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from fde482](../oomp_project_github_adafruit_adafruit_tmp119_temperature_sensor_pcb_adafruit_tmp119_temperature_sensor_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_tmp119_temperature_sensor_pcb_adafruit_tmp119_temperature_sensor_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/environmental/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit TMP119 Temperature Sensor · B4
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/sensor/environmental/tmp119/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TMP119 Temperature Sensor · fde482](../oomp_project_github_adafruit_adafruit_tmp119_temperature_sensor_pcb_adafruit_tmp119_temperature_sensor_current/README.md) | [B4](../oomp_project_github_adafruit_adafruit_tmp119_temperature_sensor_pcb_adafruit_tmp119_temperature_sensor_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

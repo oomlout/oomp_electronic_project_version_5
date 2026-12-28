@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Kx134
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [motion](../functional_block_sensor_motion/README.md) / [kx134](../functional_block_sensor_motion_kx134/README.md)
 
-[functional_block_sensor_motion_kx134](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 1f0a63](../oomp_project_github_sparkfun_qwiic_kx13_x_qwiic_kx13_x_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_qwiic_kx13_x_qwiic_kx13_x_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/motion/README.md)
+- [example_0001](example/example_0001/README.md) · Qwiic KX13 X · B1
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/sensor/motion/kx134/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic KX13 X · 1f0a63](../oomp_project_github_sparkfun_qwiic_kx13_x_qwiic_kx13_x_current/README.md) | [B1](../oomp_project_github_sparkfun_qwiic_kx13_x_qwiic_kx13_x_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

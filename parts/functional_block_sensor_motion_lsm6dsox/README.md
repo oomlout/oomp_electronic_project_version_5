@@ -1,29 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Lsm6dsox
 
-**6 boards** · 6 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [motion](../functional_block_sensor_motion/README.md) / [lsm6dsox](../functional_block_sensor_motion_lsm6dsox/README.md)
 
-[functional_block_sensor_motion_lsm6dsox](README.md)
+**6 designs** · 6 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 02dfe8](../oomp_project_github_adafruit_adafruit_lsm6_dsox_lis3_mdl_pcb_adafruit_lis3_mdl_lsm6_dsox_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_lsm6_dsox_lis3_mdl_pcb_adafruit_lis3_mdl_lsm6_dsox_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/motion/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit LIS3 MDL + LSM6 DSOX · B7
+- [example_0002](example/example_0002/README.md) · Adafruit ISM330 DHCX + LIS3 MDL Feather Wing · B6
+- [example_0003](example/example_0003/README.md) · Adafruit LIS3 MDL + LSM6 DSOX Feather Wing · B6
+- [example_0004](example/example_0004/README.md) · Adafruit LSM6 DSOX · B6
+- [example_0005](example/example_0005/README.md) · XRP Controller Beta · B7
 
-### Subcategories
+[All 6 examples](example/README.md)
 
-- [adafruit](../../navigation/functional_block/sensor/motion/lsm6dsox/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/sensor/motion/lsm6dsox/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit LIS3 MDL + LSM6 DSOX · 02dfe8](../oomp_project_github_adafruit_adafruit_lsm6_dsox_lis3_mdl_pcb_adafruit_lis3_mdl_lsm6_dsox_current/README.md) | [B7](../oomp_project_github_adafruit_adafruit_lsm6_dsox_lis3_mdl_pcb_adafruit_lis3_mdl_lsm6_dsox_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [Adafruit LSM6 DSOX · f3e8f8](../oomp_project_github_adafruit_adafruit_lsm6_dsox_pcb_adafruit_lsm6_dsox_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_lsm6_dsox_pcb_adafruit_lsm6_dsox_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Adafruit ISM330 DHCX + LIS3 MDL Feather Wing · 7bcdbe](../oomp_project_github_adafruit_adafruit_ism330_dhcx_lis3_mdl_feather_wing_pcb_adafruit_ism330_dhcx_lis3_mdl_feather_wing_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_ism330_dhcx_lis3_mdl_feather_wing_pcb_adafruit_ism330_dhcx_lis3_mdl_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | partial |
-| [Adafruit LIS3 MDL + LSM6 DSOX Feather Wing · d163ec](../oomp_project_github_adafruit_adafruit_lsm6_dsox_lis3_mdl_pcb_adafruit_lis3_mdl_lsm6_dsox_feather_wing_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_lsm6_dsox_lis3_mdl_pcb_adafruit_lis3_mdl_lsm6_dsox_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [XRP Controller Beta · b51eec](../oomp_project_github_sparkfun_spark_fun_xrp_controller_xrp_controller_beta_current/README.md) | [B7](../oomp_project_github_sparkfun_spark_fun_xrp_controller_xrp_controller_beta_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [Spark Fun XRP Controller · f97338](../oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/README.md) | [B15](../oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/oomp_normalized/presentation/functional_blocks.html#B15) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

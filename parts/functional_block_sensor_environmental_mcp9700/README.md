@@ -1,24 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Mcp9700
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [environmental](../functional_block_sensor_environmental/README.md) / [mcp9700](../functional_block_sensor_environmental_mcp9700/README.md)
 
-[functional_block_sensor_environmental_mcp9700](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 10c6e0](../oomp_project_github_sparkfun_lily_pad_temperature_sensor_lily_pad_temperature_sensor_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_lily_pad_temperature_sensor_lily_pad_temperature_sensor_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/environmental/README.md)
+- [example_0001](example/example_0001/README.md) · Lily Pad Temperature Sensor · B1
+- [example_0002](example/example_0002/README.md) · gator Bytes Sensor board · B3
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/sensor/environmental/mcp9700/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Lily Pad Temperature Sensor · 10c6e0](../oomp_project_github_sparkfun_lily_pad_temperature_sensor_lily_pad_temperature_sensor_current/README.md) | [B1](../oomp_project_github_sparkfun_lily_pad_temperature_sensor_lily_pad_temperature_sensor_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [gator Bytes Sensor board · a26beb](../oomp_project_github_sparkfun_gator_starter_gator_bytes_sensor_board_current/README.md) | [B3](../oomp_project_github_sparkfun_gator_starter_gator_bytes_sensor_board_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

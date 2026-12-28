@@ -1,24 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Si1145
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [optical](../functional_block_sensor_optical/README.md) / [si1145](../functional_block_sensor_optical_si1145/README.md)
 
-[functional_block_sensor_optical_si1145](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 572018](../oomp_project_github_adafruit_adafruit_flora_si1145_light_sensor_pcb_adafruit_flora_si1145_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_flora_si1145_light_sensor_pcb_adafruit_flora_si1145_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/sensor/optical/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Flora Si1145 · B3
+- [example_0002](example/example_0002/README.md) · Adafruit Si1145 Breakout · B4
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/sensor/optical/si1145/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Flora Si1145 · 572018](../oomp_project_github_adafruit_adafruit_flora_si1145_light_sensor_pcb_adafruit_flora_si1145_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_flora_si1145_light_sensor_pcb_adafruit_flora_si1145_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit Si1145 Breakout · a39afc](../oomp_project_github_adafruit_adafruit_si1145_light_sensor_pcb_adafruit_si1145_breakout_current/README.md) | [B4](../oomp_project_github_adafruit_adafruit_si1145_light_sensor_pcb_adafruit_si1145_breakout_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->
