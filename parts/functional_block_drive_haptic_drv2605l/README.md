@@ -1,26 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Drv2605l
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [drive](../functional_block_drive/README.md) / [haptic](../functional_block_drive_haptic/README.md) / [drv2605l](../functional_block_drive_haptic_drv2605l/README.md)
 
-[functional_block_drive_haptic_drv2605l](README.md)
+**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 136941](../oomp_project_github_adafruit_adafruit_drv2605_pcb_adafruit_drv2605_l_stemma_qt_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_drv2605_pcb_adafruit_drv2605_l_stemma_qt_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/drive/haptic/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit DRV2605 L STEMMA QT · B3
+- [example_0002](example/example_0002/README.md) · Adafruit DRV2605 L · B2
+- [example_0003](example/example_0003/README.md) · Haptic Motor Driver DRV2605 L · B1
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/drive/haptic/drv2605l/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/drive/haptic/drv2605l/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit DRV2605 L STEMMA QT · 136941](../oomp_project_github_adafruit_adafruit_drv2605_pcb_adafruit_drv2605_l_stemma_qt_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_drv2605_pcb_adafruit_drv2605_l_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit DRV2605 L · 8684d9](../oomp_project_github_adafruit_adafruit_drv2605_pcb_adafruit_drv2605_l_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_drv2605_pcb_adafruit_drv2605_l_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Haptic Motor Driver DRV2605 L · a6bc7e](../oomp_project_github_sparkfun_haptic_motor_driver_haptic_motor_driver_drv2605_l_current/README.md) | [B1](../oomp_project_github_sparkfun_haptic_motor_driver_haptic_motor_driver_drv2605_l_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

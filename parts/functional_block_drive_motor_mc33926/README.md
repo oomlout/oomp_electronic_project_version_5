@@ -1,23 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Mc33926
 
-**1 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [drive](../functional_block_drive/README.md) / [motor](../functional_block_drive_motor/README.md) / [mc33926](../functional_block_drive_motor_mc33926/README.md)
 
-[functional_block_drive_motor_mc33926](README.md)
+**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 739098](../oomp_project_github_sparkfun_esp32_power_control_shield_spark_fun_esp32_power_control_shield_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_esp32_power_control_shield_spark_fun_esp32_power_control_shield_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/drive/motor/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun ESP32 Power Control Shield · B1
+- [example_0002](example/example_0002/README.md) · Spark Fun ESP32 Power Control Shield · B2
+- [example_0003](example/example_0003/README.md) · Spark Fun ESP32 Power Control Shield · B3
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/drive/motor/mc33926/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun ESP32 Power Control Shield · 739098](../oomp_project_github_sparkfun_esp32_power_control_shield_spark_fun_esp32_power_control_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_esp32_power_control_shield_spark_fun_esp32_power_control_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

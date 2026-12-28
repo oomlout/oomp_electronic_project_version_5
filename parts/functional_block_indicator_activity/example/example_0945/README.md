@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# Indicator · Example 945
+
+[functional_block_indicator_activity](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · sparkfun / spar_f552a2
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [sparkfun nrf52832 breakout · f552a2](../../../oomp_project_github_sparkfun_n_rf52832_breakout_sparkfun_nrf52832_breakout_current/README.md#inside-the-board) | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f552a2&block=B4) | layout_001 | D2, R1 | proposed |
+
+## Components
+
+[electronic_led_0603_blue](https://oom.lt/electronic_led_0603_blue), [electronic_resistor_0603_1000_ohm](https://oom.lt/electronic_resistor_0603_1000_ohm)
+
+First listed board · [f552a2 analysis](../../../../parts/oomp_project_github_sparkfun_n_rf52832_breakout_sparkfun_nrf52832_breakout_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_indicator_activity_sparkfun_spar_f552a2`
+<!-- block-examples:end -->

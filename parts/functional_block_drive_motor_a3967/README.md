@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # A3967
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [drive](../functional_block_drive/README.md) / [motor](../functional_block_drive_motor/README.md) / [a3967](../functional_block_drive_motor_a3967/README.md)
 
-[functional_block_drive_motor_a3967](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 2b196a](../oomp_project_github_sparkfun_easy_driver_easy_driver_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_easy_driver_easy_driver_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/drive/motor/README.md)
+- [example_0001](example/example_0001/README.md) · Easy Driver · B5
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/drive/motor/a3967/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Easy Driver · 2b196a](../oomp_project_github_sparkfun_easy_driver_easy_driver_current/README.md) | [B5](../oomp_project_github_sparkfun_easy_driver_easy_driver_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

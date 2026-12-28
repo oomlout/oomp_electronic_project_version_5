@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Vk16k33
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [display](../functional_block_display/README.md) / [led_driver](../functional_block_display_led_driver/README.md) / [vk16k33](../functional_block_display_led_driver_vk16k33/README.md)
 
-[functional_block_display_led_driver_vk16k33](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 32cc1e](../oomp_project_github_sparkfun_qwiic_alphanumeric_display_breakout_qwiic_alphanumeric_display_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_qwiic_alphanumeric_display_breakout_qwiic_alphanumeric_display_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/display/led_driver/README.md)
+- [example_0001](example/example_0001/README.md) · Qwiic Alphanumeric Display · B5
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/display/led_driver/vk16k33/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic Alphanumeric Display · 32cc1e](../oomp_project_github_sparkfun_qwiic_alphanumeric_display_breakout_qwiic_alphanumeric_display_current/README.md) | [B5](../oomp_project_github_sparkfun_qwiic_alphanumeric_display_breakout_qwiic_alphanumeric_display_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

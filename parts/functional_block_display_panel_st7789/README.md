@@ -1,27 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # St7789
 
-**5 boards** · 5 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [display](../functional_block_display/README.md) / [panel](../functional_block_display_panel/README.md) / [st7789](../functional_block_display_panel_st7789/README.md)
 
-[functional_block_display_panel_st7789](README.md)
+**4 designs** · 5 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 3b04aa](../oomp_project_github_adafruit_adafruit_1_3_inch_240x240_tft_pcb_adafruit_1_3in_240x240_ips_tft_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_1_3_inch_240x240_tft_pcb_adafruit_1_3in_240x240_ips_tft_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/display/panel/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit 1.3in 240x240 IPS TFT · B3
+- [example_0002](example/example_0002/README.md) · Adafruit Pi Mini TFT 240x240 · B6
+- [example_0003](example/example_0003/README.md) · Adafruit 1.3in Color TFT Bonnet · B5
+- [example_0004](example/example_0004/README.md) · Adafruit 1.9in 320x170 Color IPS TFT · B3
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/display/panel/st7789/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit 1.3in 240x240 IPS TFT · 3b04aa](../oomp_project_github_adafruit_adafruit_1_3_inch_240x240_tft_pcb_adafruit_1_3in_240x240_ips_tft_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_1_3_inch_240x240_tft_pcb_adafruit_1_3in_240x240_ips_tft_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit 1.3in 240x240 IPS TFT EYESPI · 4fae52](../oomp_project_github_adafruit_adafruit_1_3_inch_240x240_tft_pcb_adafruit_1_3in_240x240_ips_tft_eyespi_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_1_3_inch_240x240_tft_pcb_adafruit_1_3in_240x240_ips_tft_eyespi_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_002 | proposed |
-| [Adafruit 1.9in 320x170 Color IPS TFT · c5c867](../oomp_project_github_adafruit_adafruit_1_9in_320x170_color_ips_tft_pcb_adafruit_1_9in_320x170_color_ips_tft_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_1_9in_320x170_color_ips_tft_pcb_adafruit_1_9in_320x170_color_ips_tft_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit Pi Mini TFT 240x240 · 5771f0](../oomp_project_github_adafruit_adafruit_mini_pi_tft_240x135_tft_pcb_adafruit_pi_mini_tft_240x240_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_mini_pi_tft_240x135_tft_pcb_adafruit_pi_mini_tft_240x240_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Adafruit 1.3in Color TFT Bonnet · 8277b4](../oomp_project_github_adafruit_adafruit_1_3in_color_tft_bonnet_pcb_adafruit_1_3in_color_tft_bonnet_current/README.md) | [B5](../oomp_project_github_adafruit_adafruit_1_3in_color_tft_bonnet_pcb_adafruit_1_3in_color_tft_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Led
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [illumination](../functional_block_illumination/README.md) / [led](../functional_block_illumination_led/README.md)
 
-[functional_block_illumination_led](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from f4dbc1](../oomp_project_github_adafruit_adafruit_as7262_breakout_pcb_as726x_spectral_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_as7262_breakout_pcb_as726x_spectral_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/illumination/README.md)
+- [example_0001](example/example_0001/README.md) · AS726x Spectral · B3
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/illumination/led/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [AS726x Spectral · f4dbc1](../oomp_project_github_adafruit_adafruit_as7262_breakout_pcb_as726x_spectral_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_as7262_breakout_pcb_as726x_spectral_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,29 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Seven segment
 
-**6 boards** · 6 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [display](../functional_block_display/README.md) / [seven_segment](../functional_block_display_seven_segment/README.md)
 
-[functional_block_display_seven_segment](README.md)
+**6 designs** · 6 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from e4f940](../oomp_project_github_sparkfun_open_segment_open_segment_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_open_segment_open_segment_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/display/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit 7seg backpack · B4
+- [example_0002](example/example_0002/README.md) · 7 seg featherwing · B4
+- [example_0003](example/example_0003/README.md) · Adafruit 1.2in 7 segment · B4
+- [example_0004](example/example_0004/README.md) · Adafruit 0.56 7 Segment QT · B6
+- [example_0005](example/example_0005/README.md) · Danger Shield · B1
 
-### Subcategories
+[All 6 examples](example/README.md)
 
-- [adafruit](../../navigation/functional_block/display/seven_segment/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/display/seven_segment/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Open Segment · e4f940](../oomp_project_github_sparkfun_open_segment_open_segment_current/README.md) | [B2](../oomp_project_github_sparkfun_open_segment_open_segment_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Adafruit 1.2in 7 segment · 7c3364](../oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_1_2in_7_segment_current/README.md) | [B4](../oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_1_2in_7_segment_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Adafruit 7seg backpack · 79aef9](../oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_7seg_backpack_current/README.md) | [B4](../oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_7seg_backpack_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Adafruit 0.56 7 Segment QT · 911616](../oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_0_56_7_segment_qt_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_0_56_7_segment_qt_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [7 seg featherwing · 7ad396](../oomp_project_github_adafruit_adafruit_led_backpack_feather_wing_pcb_7_seg_featherwing_current/README.md) | [B4](../oomp_project_github_adafruit_adafruit_led_backpack_feather_wing_pcb_7_seg_featherwing_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Danger Shield · 9831a2](../oomp_project_github_sparkfun_danger_shield_danger_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_danger_shield_danger_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

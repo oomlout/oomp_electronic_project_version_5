@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Fan
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [drive](../functional_block_drive/README.md) / [fan](../functional_block_drive_fan/README.md)
 
-[functional_block_drive_fan](README.md)
+## More specific functions
 
-[![Example from 03e6f7](../oomp_project_github_adafruit_adafruit_emc2101_pcb_adafruit_emc2101_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_emc2101_pcb_adafruit_emc2101_current/oomp_normalized/presentation/functional_blocks.png)
+- [Emc2101](../functional_block_drive_fan_emc2101/README.md)
 
-[Parent category](../../navigation/functional_block/drive/README.md)
-
-### Subcategories
-
-- [emc2101](../../navigation/functional_block/drive/fan/emc2101/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit EMC2101 · 03e6f7](../oomp_project_github_adafruit_adafruit_emc2101_pcb_adafruit_emc2101_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_emc2101_pcb_adafruit_emc2101_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

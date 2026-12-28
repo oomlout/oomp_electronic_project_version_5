@@ -1,24 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Is31fl3731
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [drive](../functional_block_drive/README.md) / [led](../functional_block_drive_led/README.md) / [is31fl3731](../functional_block_drive_led_is31fl3731/README.md)
 
-[functional_block_drive_led_is31fl3731](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 457be5](../oomp_project_github_adafruit_adafruit_charlie_plex_bonnet_pcbs_adafruit_charlie_plex_bonnet_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_charlie_plex_bonnet_pcbs_adafruit_charlie_plex_bonnet_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/drive/led/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Charlie Wing · B2
+- [example_0002](example/example_0002/README.md) · Adafruit Charlie Plex Bonnet · B1
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/drive/led/is31fl3731/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Charlie Plex Bonnet · 457be5](../oomp_project_github_adafruit_adafruit_charlie_plex_bonnet_pcbs_adafruit_charlie_plex_bonnet_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_charlie_plex_bonnet_pcbs_adafruit_charlie_plex_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Charlie Wing · 297563](../oomp_project_github_adafruit_adafruit_7x15_charlie_plex_led_feather_wing_adafruit_charlie_wing_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_7x15_charlie_plex_led_feather_wing_adafruit_charlie_wing_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

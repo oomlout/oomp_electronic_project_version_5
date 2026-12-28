@@ -1,51 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Oled
 
-**28 boards** · 28 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [display](../functional_block_display/README.md) / [panel](../functional_block_display_panel/README.md) / [oled](../functional_block_display_panel_oled/README.md)
 
-[functional_block_display_panel_oled](README.md)
+**28 designs** · 28 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 6b229a](../oomp_project_github_sparkfun_micro_view_spark_fun_micro_view_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_micro_view_spark_fun_micro_view_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/display/panel/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit 1.27 128x96 RGB OLED · B1
+- [example_0002](example/example_0002/README.md) · Adafruit Macro Pad 2040 · B2
+- [example_0003](example/example_0003/README.md) · 128x64 Mono OLED PCB v2 · B1
+- [example_0004](example/example_0004/README.md) · Adafruit OLED 128x32 Mono I2 C STEMMA QT · B1
+- [example_0005](example/example_0005/README.md) · Adafruit OLED Feather Wing · B1
 
-### Subcategories
+[All 28 examples](example/README.md)
 
-- [adafruit](../../navigation/functional_block/display/panel/oled/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/display/panel/oled/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Micro View · 6b229a](../oomp_project_github_sparkfun_micro_view_spark_fun_micro_view_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_view_spark_fun_micro_view_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [128x64 Mono OLED PCB · ad14d7](../oomp_project_github_adafruit_adafruit_128x64_monochrome_oled_pcb_128x64_mono_oled_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_128x64_monochrome_oled_pcb_128x64_mono_oled_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit 128x32 Pi OLED · b5eb6b](../oomp_project_github_adafruit_adafruit_pi_oled_128x32_pcb_adafruit_128x32_pi_oled_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_pi_oled_128x32_pcb_adafruit_128x32_pi_oled_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit OLED 128x32 Mono I2 C · e519ca](../oomp_project_github_adafruit_adafruit_128x32_i2_c_oled_breakout_pcb_adafruit_oled_128x32_mono_i2_c_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_128x32_i2_c_oled_breakout_pcb_adafruit_oled_128x32_mono_i2_c_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit OLED 128x32 Mono I2 C STEMMA QT · 346bad](../oomp_project_github_adafruit_adafruit_128x32_i2_c_oled_breakout_pcb_adafruit_oled_128x32_mono_i2_c_stemma_qt_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_128x32_i2_c_oled_breakout_pcb_adafruit_oled_128x32_mono_i2_c_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun RTK Facet Display SD · 3b031c](../oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_display_sd_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_display_sd_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [0.96in 128x64 OLED STEMMA QT · 83989f](../oomp_project_github_adafruit_adafruit_128x64_monochrome_oled_pcb_0_96in_128x64_oled_stemma_qt_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_128x64_monochrome_oled_pcb_0_96in_128x64_oled_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [128x64 Mono OLED PCB v2 · 34505c](../oomp_project_github_adafruit_adafruit_128x64_monochrome_oled_pcb_128x64_mono_oled_v2_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_128x64_monochrome_oled_pcb_128x64_mono_oled_v2_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit 1.27 128x96 RGB OLED · 11b53a](../oomp_project_github_adafruit_adafruit_1_27inch_color_oled_breakout_pcb_adafruit_1_27_128x96_rgb_oled_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_1_27inch_color_oled_breakout_pcb_adafruit_1_27_128x96_rgb_oled_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit 1.3 128x64 OLED Original · af6edc](../oomp_project_github_adafruit_adafruit_1_3inch_128x64_mono_oled_pcb_adafruit_1_3_128x64_oled_original_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_1_3inch_128x64_mono_oled_pcb_adafruit_1_3_128x64_oled_original_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit 1.3in 128x64 OLED STEMMA QT · f2a7ab](../oomp_project_github_adafruit_adafruit_1_3inch_128x64_mono_oled_pcb_adafruit_1_3in_128x64_oled_stemma_qt_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_1_3inch_128x64_mono_oled_pcb_adafruit_1_3in_128x64_oled_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit 1.5 128x128 RGB OLED · aea37d](../oomp_project_github_adafruit_adafruit_1_5inch_color_oled_pcb_adafruit_1_5_128x128_rgb_oled_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_1_5inch_color_oled_pcb_adafruit_1_5_128x128_rgb_oled_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit 96x64 RGB OLED Breakout · 41b8e9](../oomp_project_github_adafruit_adafruit_96x64_rgb_oled_breakout_pcb_adafruit_96x64_rgb_oled_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_96x64_rgb_oled_breakout_pcb_adafruit_96x64_rgb_oled_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Grayscale 1.5 inch 128x128 OLED · 480c7c](../oomp_project_github_adafruit_adafruit_grayscale_1_5_inch_128x128_oled_pcb_adafruit_grayscale_1_5_inch_128x128_oled_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_grayscale_1_5_inch_128x128_oled_pcb_adafruit_grayscale_1_5_inch_128x128_oled_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Monochrome 1.12in 128x128 OLED · ee9b72](../oomp_project_github_adafruit_adafruit_1_12in_128x128_oled_pcb_adafruit_monochrome_1_12in_128x128_oled_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_1_12in_128x128_oled_pcb_adafruit_monochrome_1_12in_128x128_oled_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit OLED 128x32 Mono · 75c0c5](../oomp_project_github_adafruit_adafruit_128x32_spi_oled_breakout_board_pcb_adafruit_oled_128x32_mono_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_128x32_spi_oled_breakout_board_pcb_adafruit_oled_128x32_mono_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [1.81 Grayscale OLED Breakout · a1c558](../oomp_project_github_sparkfun_flexible_grayscale_oled_1_81_grayscale_oled_breakout_current/README.md) | [B2](../oomp_project_github_sparkfun_flexible_grayscale_oled_1_81_grayscale_oled_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Qwiic OLED Breakout · 754248](../oomp_project_github_sparkfun_qwiic_micro_oled_qwiic_oled_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_qwiic_micro_oled_qwiic_oled_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Micro OLED Breakout · 639758](../oomp_project_github_sparkfun_micro_oled_breakout_spark_fun_micro_oled_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_oled_breakout_spark_fun_micro_oled_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Transparent Graphical OLED Breakout · 0cb288](../oomp_project_github_sparkfun_qwiic_transparent_graphical_oled_spark_fun_transparent_graphical_oled_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_qwiic_transparent_graphical_oled_spark_fun_transparent_graphical_oled_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun RTK Facet Display SD · 53c1be](../oomp_project_github_sparkfun_spark_fun_rtk_facet_display_spark_fun_rtk_facet_display_sd_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_rtk_facet_display_spark_fun_rtk_facet_display_sd_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Photon Micro OLED Shield · bccd8e](../oomp_project_github_sparkfun_photon_oled_shield_photon_micro_oled_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_photon_oled_shield_photon_micro_oled_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit 128x64 OLED Bonnet · f9ed87](../oomp_project_github_adafruit_adafruit_128x64_oled_bonnet_for_raspberry_pi_pcb_adafruit_128x64_oled_bonnet_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_128x64_oled_bonnet_for_raspberry_pi_pcb_adafruit_128x64_oled_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit 2.23 inch Monochrome OLED Bonnet · 619d3d](../oomp_project_github_adafruit_adafruit_2_23_inch_monochrome_oled_bonnet_pcb_adafruit_2_23_inch_monochrome_oled_bonnet_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_2_23_inch_monochrome_oled_bonnet_pcb_adafruit_2_23_inch_monochrome_oled_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Lo Ra Radio Bonnet with OLED · f00edd](../oomp_project_github_adafruit_adafruit_radio_bonnet_pcb_adafruit_lo_ra_radio_bonnet_with_oled_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_radio_bonnet_pcb_adafruit_lo_ra_radio_bonnet_with_oled_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit OLED Feather Wing · 39d4fe](../oomp_project_github_adafruit_adafruit_oled_feather_wing_pcb_adafruit_oled_feather_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_oled_feather_wing_pcb_adafruit_oled_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [oled block · 204a5f](../oomp_project_github_sparkfun_edison_oled_block_oled_block_current/README.md) | [B1](../oomp_project_github_sparkfun_edison_oled_block_oled_block_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Macro Pad 2040 · 16958c](../oomp_project_github_adafruit_adafruit_macro_pad_rp2040_pcb_adafruit_macro_pad_2040_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_macro_pad_rp2040_pcb_adafruit_macro_pad_2040_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

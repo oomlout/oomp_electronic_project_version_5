@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Stepper
 
-**1 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [drive](../functional_block_drive/README.md) / [stepper](../functional_block_drive_stepper/README.md)
 
-[functional_block_drive_stepper](README.md)
+## More specific functions
 
-[![Example from 3f9f33](../oomp_project_github_sparkfun_ei_bot_board_ei_bot_board_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_ei_bot_board_ei_bot_board_current/oomp_normalized/presentation/functional_blocks.png)
+- [A4983](../functional_block_drive_stepper_a4983/README.md)
 
-[Parent category](../../navigation/functional_block/drive/README.md)
-
-### Subcategories
-
-- [a4983](../../navigation/functional_block/drive/stepper/a4983/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Ei Bot Board · 3f9f33](../oomp_project_github_sparkfun_ei_bot_board_ei_bot_board_current/README.md) | [B7](../oomp_project_github_sparkfun_ei_bot_board_ei_bot_board_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

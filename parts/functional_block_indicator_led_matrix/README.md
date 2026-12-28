@@ -1,26 +1,17 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Led matrix
 
-**3 boards** · 5 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [indicator](../functional_block_indicator/README.md) / [led_matrix](../functional_block_indicator_led_matrix/README.md)
 
-[functional_block_indicator_led_matrix](README.md)
+**5 designs** · 5 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 8e0c24](../oomp_project_github_adafruit_adafruit_trellis_adafruit_trellis_4x4_3mm_ht16_k33_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_trellis_adafruit_trellis_4x4_3mm_ht16_k33_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/indicator/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Trellis 4x4 3mm HT16 K33 · B25
+- [example_0002](example/example_0002/README.md) · Spark Fun Bar Graph Breakout · B5
+- [example_0003](example/example_0003/README.md) · Spark Fun Bar Graph Breakout · B6
+- [example_0004](example/example_0004/README.md) · Spark Fun Bar Graph Breakout · B7
+- [example_0005](example/example_0005/README.md) · Ardu Sensor Shield · B1
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/indicator/led_matrix/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/indicator/led_matrix/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Trellis 4x4 3mm HT16 K33 · 8e0c24](../oomp_project_github_adafruit_adafruit_trellis_adafruit_trellis_4x4_3mm_ht16_k33_current/README.md) | [B25](../oomp_project_github_adafruit_adafruit_trellis_adafruit_trellis_4x4_3mm_ht16_k33_current/oomp_normalized/presentation/functional_blocks.html#B25) | layout_001 | proposed |
-| [Ardu Sensor Shield · 31485b](../oomp_project_github_sparkfun_qtechknow_ardu_sensor_learning_kit_ardu_sensor_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_qtechknow_ardu_sensor_learning_kit_ardu_sensor_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Bar Graph Breakout · 29d15f](../oomp_project_github_sparkfun_bar_graph_breakout_kit_spark_fun_bar_graph_breakout_current/README.md) | [B5](../oomp_project_github_sparkfun_bar_graph_breakout_kit_spark_fun_bar_graph_breakout_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

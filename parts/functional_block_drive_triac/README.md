@@ -1,24 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Triac
 
-**2 boards** · 16 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [drive](../functional_block_drive/README.md) / [triac](../functional_block_drive_triac/README.md)
 
-[functional_block_drive_triac](README.md)
+**16 designs** · 16 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from d70410](../oomp_project_github_sparkfun_el_escudo_dos_spark_fun_el_escudo_dos_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_el_escudo_dos_spark_fun_el_escudo_dos_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/drive/README.md)
+- [example_0001](example/example_0001/README.md) · EL Sequencer · B2
+- [example_0002](example/example_0002/README.md) · EL Sequencer · B3
+- [example_0003](example/example_0003/README.md) · EL Sequencer · B4
+- [example_0004](example/example_0004/README.md) · EL Sequencer · B5
+- [example_0005](example/example_0005/README.md) · EL Sequencer · B6
 
-### Subcategories
+[All 16 examples](example/README.md)
 
-- [sparkfun](../../navigation/functional_block/drive/triac/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun EL Escudo Dos · d70410](../oomp_project_github_sparkfun_el_escudo_dos_spark_fun_el_escudo_dos_current/README.md) | [B1](../oomp_project_github_sparkfun_el_escudo_dos_spark_fun_el_escudo_dos_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [EL Sequencer · 5cf2a6](../oomp_project_github_sparkfun_el_sequencer_el_sequencer_current/README.md) | [B2](../oomp_project_github_sparkfun_el_sequencer_el_sequencer_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

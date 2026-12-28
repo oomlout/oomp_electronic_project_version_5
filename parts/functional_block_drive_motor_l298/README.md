@@ -1,24 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # L298
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [drive](../functional_block_drive/README.md) / [motor](../functional_block_drive_motor/README.md) / [l298](../functional_block_drive_motor_l298/README.md)
 
-[functional_block_drive_motor_l298](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from e9a12b](../oomp_project_github_sparkfun_full_bridge_motor_driver_breakout_l298_n_spark_fun_full_bridge_motor_driver_breakout_l298_n_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_full_bridge_motor_driver_breakout_l298_n_spark_fun_full_bridge_motor_driver_breakout_l298_n_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/drive/motor/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun Ardumoto · B15
+- [example_0002](example/example_0002/README.md) · Spark Fun Full Bridge Motor Driver Breakout L298 N · B1
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/drive/motor/l298/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Full Bridge Motor Driver Breakout L298 N · e9a12b](../oomp_project_github_sparkfun_full_bridge_motor_driver_breakout_l298_n_spark_fun_full_bridge_motor_driver_breakout_l298_n_current/README.md) | [B1](../oomp_project_github_sparkfun_full_bridge_motor_driver_breakout_l298_n_spark_fun_full_bridge_motor_driver_breakout_l298_n_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Ardumoto · 6efdcc](../oomp_project_github_sparkfun_ardumoto_motor_driver_shield_spark_fun_ardumoto_current/README.md) | [B15](../oomp_project_github_sparkfun_ardumoto_motor_driver_shield_spark_fun_ardumoto_current/oomp_normalized/presentation/functional_blocks.html#B15) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

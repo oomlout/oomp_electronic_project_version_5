@@ -1,24 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Led data
 
-**2 boards** · 4 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [drive](../functional_block_drive/README.md) / [led_data](../functional_block_drive_led_data/README.md)
 
-[functional_block_drive_led_data](README.md)
+**4 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 9c7a1f](../oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_m0_wing_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_m0_wing_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/drive/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Neo PXL8 M0 Wing · B1
+- [example_0002](example/example_0002/README.md) · Adafruit Neo PXL8 M0 Wing · B2
+- [example_0003](example/example_0003/README.md) · Adafruit Neo PXL8 M4 Wing · B1
+- [example_0004](example/example_0004/README.md) · Adafruit Neo PXL8 M4 Wing · B2
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/drive/led_data/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Neo PXL8 M0 Wing · 9c7a1f](../oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_m0_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_m0_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Neo PXL8 M4 Wing · c3a957](../oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_m4_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_m4_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

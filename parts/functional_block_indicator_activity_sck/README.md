@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Sck
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [indicator](../functional_block_indicator/README.md) / [activity](../functional_block_indicator_activity/README.md) / [sck](../functional_block_indicator_activity_sck/README.md)
 
-[functional_block_indicator_activity_sck](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 59779d](../oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/indicator/activity/README.md)
+- [example_0001](example/example_0001/README.md) · SparkFun Arduino Pro Mini 328 · B10
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/indicator/activity/sck/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Arduino Pro Mini 328 · 59779d](../oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/README.md) | [B10](../oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

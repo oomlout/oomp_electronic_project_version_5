@@ -1,28 +1,30 @@
-<!-- functional-block:start -->
+<!-- block-examples:start -->
 # Drive
 
-<!-- square:start -->
-[Browse by function](../../docs/functional_blocks/drive/README.md) · [functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md)
+[functional_block](../functional_block/README.md) / [drive](../functional_block_drive/README.md)
 
-[<img width="360" src="../oomp_project_github_sparkfun_motor_driver_dual_tb6612_fng_spark_fun_motor_driver_tb6612_fng_current/oomp_normalized/presentation/module_square.svg" alt="69ca77 modules">](../oomp_project_github_sparkfun_motor_driver_dual_tb6612_fng_spark_fun_motor_driver_tb6612_fng_current/README.md#inside-the-board)
+## More specific functions
 
-[SparkFun TB6612FNG v11 · 69ca77](../oomp_project_github_sparkfun_motor_driver_dual_tb6612_fng_spark_fun_motor_driver_tb6612_fng_current/README.md#inside-the-board) · [Open B2 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69ca77&block=B2)
-<!-- square:end -->
+- [Backlight](../functional_block_drive_backlight/README.md)
+- [Current sink](../functional_block_drive_current_sink/README.md)
+- [Darlington array](../functional_block_drive_darlington_array/README.md)
+- [Fan](../functional_block_drive_fan/README.md)
+- [Haptic](../functional_block_drive_haptic/README.md)
+- [Illumination](../functional_block_drive_illumination/README.md)
+- [Led](../functional_block_drive_led/README.md)
+- [Led data](../functional_block_drive_led_data/README.md)
+- [Low side mosfet](../functional_block_drive_low_side_mosfet/README.md)
+- [Low side transistor](../functional_block_drive_low_side_transistor/README.md)
+- [Mosfet](../functional_block_drive_mosfet/README.md)
+- [Motor](../functional_block_drive_motor/README.md)
+- [Piezo](../functional_block_drive_piezo/README.md)
+- [Pwm](../functional_block_drive_pwm/README.md)
+- [Relay](../functional_block_drive_relay/README.md)
+- [Series resistor](../functional_block_drive_series_resistor/README.md)
+- [Solenoid](../functional_block_drive_solenoid/README.md)
+- [Stepper](../functional_block_drive_stepper/README.md)
+- [Triac](../functional_block_drive_triac/README.md)
+- [Ultrasonic](../functional_block_drive_ultrasonic/README.md)
 
-
-
-Function · 0 boards · 0 occurrences
-
-**Power** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[drive](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/drive)
-
-[Parent module](../functional_block/README.md) · [All functional blocks](../functional_block/README.md)
-
-### Awaiting examples
-
-[Motor](../functional_block_drive_motor/README.md) · [Relay](../functional_block_drive_relay/README.md)
-
-No examples assigned yet.
-
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

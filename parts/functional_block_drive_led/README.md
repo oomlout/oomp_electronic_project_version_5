@@ -1,29 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Led
 
-**5 boards** · 5 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [drive](../functional_block_drive/README.md) / [led](../functional_block_drive_led/README.md)
 
-[functional_block_drive_led](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 2b4cf7](../oomp_project_github_adafruit_rp2040_based_tester_brains_pcb_adafruit_rp2040_tester_brains_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_rp2040_based_tester_brains_pcb_adafruit_rp2040_tester_brains_current/oomp_normalized/presentation/functional_blocks.png)
+## More specific functions
 
-[Parent category](../../navigation/functional_block/drive/README.md)
+- [Is31fl3731](../functional_block_drive_led_is31fl3731/README.md)
+- [Is31fl3741](../functional_block_drive_led_is31fl3741/README.md)
 
-### Subcategories
+## Examples
 
-- [adafruit](../../navigation/functional_block/drive/led/adafruit/README.md)
-- [is31fl3731](../../navigation/functional_block/drive/led/is31fl3731/README.md)
-- [is31fl3741](../../navigation/functional_block/drive/led/is31fl3741/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit RP2040 Tester Brains · B9
+- [example_0002](example/example_0002/README.md) · Adafruit LED Sequin · B1
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit RP2040 Tester Brains · 2b4cf7](../oomp_project_github_adafruit_rp2040_based_tester_brains_pcb_adafruit_rp2040_tester_brains_current/README.md) | [B9](../oomp_project_github_adafruit_rp2040_based_tester_brains_pcb_adafruit_rp2040_tester_brains_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-| [Adafruit LED Sequin · f60678](../oomp_project_github_adafruit_adafruit_led_sequin_pcb_adafruit_led_sequin_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_led_sequin_pcb_adafruit_led_sequin_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Charlie Plex Bonnet · 457be5](../oomp_project_github_adafruit_adafruit_charlie_plex_bonnet_pcbs_adafruit_charlie_plex_bonnet_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_charlie_plex_bonnet_pcbs_adafruit_charlie_plex_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Charlie Wing · 297563](../oomp_project_github_adafruit_adafruit_7x15_charlie_plex_led_feather_wing_adafruit_charlie_wing_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_7x15_charlie_plex_led_feather_wing_adafruit_charlie_wing_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Adafruit Eye Lights LED Glasses · 0577e4](../oomp_project_github_adafruit_adafruit_eye_lights_led_glasses_and_driver_pcb_adafruit_eye_lights_led_glasses_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_eye_lights_led_glasses_and_driver_pcb_adafruit_eye_lights_led_glasses_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

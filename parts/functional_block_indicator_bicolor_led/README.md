@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Bicolor led
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [indicator](../functional_block_indicator/README.md) / [bicolor_led](../functional_block_indicator_bicolor_led/README.md)
 
-[functional_block_indicator_bicolor_led](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from f3be7c](../oomp_project_github_sparkfun_roshamglo_spark_fun_roshamglo_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_roshamglo_spark_fun_roshamglo_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/indicator/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun Roshamglo · B21
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/indicator/bicolor_led/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Roshamglo · f3be7c](../oomp_project_github_sparkfun_roshamglo_spark_fun_roshamglo_current/README.md) | [B21](../oomp_project_github_sparkfun_roshamglo_spark_fun_roshamglo_current/oomp_normalized/presentation/functional_blocks.html#B21) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

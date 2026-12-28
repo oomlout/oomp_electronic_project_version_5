@@ -1,27 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Drv8835
 
-**5 boards** · 6 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [drive](../functional_block_drive/README.md) / [motor](../functional_block_drive_motor/README.md) / [drv8835](../functional_block_drive_motor_drv8835/README.md)
 
-[functional_block_drive_motor_drv8835](README.md)
+**6 designs** · 6 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from c0ff5d](../oomp_project_github_sparkfun_serial_controlled_motor_driver_serial_controlled_motor_driver_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_serial_controlled_motor_driver_serial_controlled_motor_driver_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/drive/motor/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun Micro Bit Moto Bit · B4
+- [example_0002](example/example_0002/README.md) · XRP Controller Beta · B5
+- [example_0003](example/example_0003/README.md) · XRP Controller Beta · B6
+- [example_0004](example/example_0004/README.md) · Serial Controlled Motor Driver · B6
+- [example_0005](example/example_0005/README.md) · Spark Fun Qwiic Motor Driver · B5
 
-### Subcategories
+[All 6 examples](example/README.md)
 
-- [sparkfun](../../navigation/functional_block/drive/motor/drv8835/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Serial Controlled Motor Driver · c0ff5d](../oomp_project_github_sparkfun_serial_controlled_motor_driver_serial_controlled_motor_driver_current/README.md) | [B6](../oomp_project_github_sparkfun_serial_controlled_motor_driver_serial_controlled_motor_driver_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Spark Fun Micro Bit Moto Bit · 45b3d3](../oomp_project_github_sparkfun_micro_bit_moto_bit_spark_fun_micro_bit_moto_bit_current/README.md) | [B4](../oomp_project_github_sparkfun_micro_bit_moto_bit_spark_fun_micro_bit_moto_bit_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Spark Fun Qwiic Motor Driver · c90630](../oomp_project_github_sparkfun_qwiic_motor_driver_spark_fun_qwiic_motor_driver_current/README.md) | [B5](../oomp_project_github_sparkfun_qwiic_motor_driver_spark_fun_qwiic_motor_driver_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [XRP Controller Beta · b51eec](../oomp_project_github_sparkfun_spark_fun_xrp_controller_xrp_controller_beta_current/README.md) | [B5](../oomp_project_github_sparkfun_spark_fun_xrp_controller_xrp_controller_beta_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Spark Fun Auto p HAT · d9aa4c](../oomp_project_github_sparkfun_spark_fun_auto_p_hat_spark_fun_auto_p_hat_current/README.md) | [B8](../oomp_project_github_sparkfun_spark_fun_auto_p_hat_spark_fun_auto_p_hat_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

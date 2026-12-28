@@ -1,22 +1,24 @@
-<!-- functional-block:start -->
-# Indicator activity
+<!-- block-examples:start -->
+# Activity
 
-Topology · 2 boards · 2 occurrences
+[functional_block](../functional_block/README.md) / [indicator](../functional_block_indicator/README.md) / [activity](../functional_block_indicator_activity/README.md)
 
-**Display** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[indicator](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/indicator)\_[activity](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/indicator/activity)
+**1,000 designs** · 1,188 block occurrences · [Browse numbered examples](example/README.md)
 
-[Parent module](../functional_block_indicator/README.md) · [All functional blocks](../functional_block/README.md)
+## More specific functions
 
-**Example** · [Serial Basic CH340G · Activity · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_indicator_activity_dual_buffered_rx_sparkfun_serial_basic_spar_14050/index.html#dac161/B6)
+- [Dual](../functional_block_indicator_activity_dual/README.md)
+- [Sck](../functional_block_indicator_activity_sck/README.md)
 
-[<img src="../functional_block_indicator_activity_dual_buffered_rx_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" width="520" alt="Serial Basic CH340G · Activity · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_indicator_activity_dual_buffered_rx_sparkfun_serial_basic_spar_14050/index.html#dac161/B6)
+## Examples
 
-## Explore
+- [example_0001](example/example_0001/README.md) · Adafruit Metro RP2350 · B4
+- [example_0002](example/example_0002/README.md) · Adafruit Bluefruit EZ Key · B1
+- [example_0003](example/example_0003/README.md) · Adafruit Bluefruit EZ Key · B2
+- [example_0004](example/example_0004/README.md) · Adafruit AT42 QT1070 Breakout · B2
+- [example_0005](example/example_0005/README.md) · Adafruit AT42 QT1070 Breakout · B3
 
-| [Dual](../functional_block_indicator_activity_dual/README.md) · Display · 2 |
-| :---: |
-| [<img width="245" src="../functional_block_indicator_activity_dual_buffered_rx_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" alt="Serial Basic CH340G">](../functional_block_indicator_activity_dual/README.md) |
+[All 1,000 examples](example/README.md)
 
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

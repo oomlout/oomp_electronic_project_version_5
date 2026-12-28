@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Video overlay
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [display](../functional_block_display/README.md) / [video_overlay](../functional_block_display_video_overlay/README.md)
 
-[functional_block_display_video_overlay](README.md)
+## More specific functions
 
-[![Example from f6adaf](../oomp_project_github_sparkfun_on_screen_display_breakout_max7456_spark_fun_on_screen_display_max7456_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_on_screen_display_breakout_max7456_spark_fun_on_screen_display_max7456_current/oomp_normalized/presentation/functional_blocks.png)
+- [Max7456](../functional_block_display_video_overlay_max7456/README.md)
 
-[Parent category](../../navigation/functional_block/display/README.md)
-
-### Subcategories
-
-- [max7456](../../navigation/functional_block/display/video_overlay/max7456/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun On Screen Display MAX7456 · f6adaf](../oomp_project_github_sparkfun_on_screen_display_breakout_max7456_spark_fun_on_screen_display_max7456_current/README.md) | [B4](../oomp_project_github_sparkfun_on_screen_display_breakout_max7456_spark_fun_on_screen_display_max7456_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->
