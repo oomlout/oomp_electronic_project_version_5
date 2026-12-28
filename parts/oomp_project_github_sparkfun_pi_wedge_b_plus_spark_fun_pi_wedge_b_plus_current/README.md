@@ -49,27 +49,50 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b3ae2d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_pi_wedge_b_plus_spark_fun_pi_wedge_b_plus_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [sparkfun](../../navigation/board_pattern/passive_adapter/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [example_0038](../board_pattern_passive_adapter/example/example_0038/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Pi Wedge B Plus modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Pi Wedge B Plus modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks) | [Power supply](#power-supply-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0726/README.md) · [SPI](../interface_digital_spi/example/example_0317/README.md) · [UART](../interface_digital_uart/example/example_0377/README.md) |
+| [Connector standard](../connector_standard/README.md) | [Raspberry Pi 40-pin](../connector_standard_expansion_raspberry_pi_40_pin/example/example_0023/README.md) |
 
-### Connector blocks
+[Contact](#circuit-1) | [Power and data header](#circuit-2) | [I²C header](#circuit-3) | [Bypass](#circuit-4)
+
+<a name="circuit-1"></a>
+### Contact · FTDI_DEVICE · RASPBERRYPI-B+-GPIO
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b3ae2d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0144](../functional_block_connector_contact/example/example_0144/README.md) | JP1 FTDI_DEVICE (unmatched) |
-| [B2 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b3ae2d&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0372](../functional_block_connector_contact/example/example_0372/README.md) | JP2 RASPBERRYPI-B+-GPIO (unmatched) |
-| [B3 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b3ae2d&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2522](../functional_block_connector_header/example/example_2522/README.md) | [JP3 M17KIT](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_17_pin) |
-| [B4 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b3ae2d&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2523](../functional_block_connector_header/example/example_2523/README.md) | [JP4 M17KIT](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_17_pin) |
+| [B1 · Contact · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b3ae2d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0144](../functional_block_connector_contact/example/example_0144/README.md) | JP1 FTDI_DEVICE (unmatched) |
+| [B2 · Contact · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b3ae2d&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0372](../functional_block_connector_contact/example/example_0372/README.md) | JP2 RASPBERRYPI-B+-GPIO (unmatched) |
 
-### Power supply blocks
+<a name="circuit-2"></a>
+### Power and data header · JP3 · 17 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b3ae2d&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1065](../functional_block_power_supply_bypass/example/example_1065/README.md) | C3V0 10uf (unmatched) |
-| [B6 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b3ae2d&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1066](../functional_block_power_supply_bypass/example/example_1066/README.md) | C5V0 10uf (unmatched) |
+| [B3 · Power and data header · JP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b3ae2d&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2522](../functional_block_connector_header/example/example_2522/README.md)<br>JP3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP3 M17KIT](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_17_pin) |
+
+<a name="circuit-3"></a>
+### I²C header · JP4 · 17 pads · 2.54 mm
+
+This connector exposes the I²C clock and data lines.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · I²C header · JP4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b3ae2d&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2523](../functional_block_connector_header/example/example_2523/README.md)<br>JP4 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [header](../../navigation/functional_block/connector/i2c/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/i2c/header/2_54_mm/README.md) | [JP4 M17KIT](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_17_pin) |
+
+<a name="circuit-4"></a>
+### Bypass · 2 × 10uf
+
+A bypass capacitor sits between a rail and its return.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Bypass · C3V0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b3ae2d&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1065](../functional_block_power_supply_bypass/example/example_1065/README.md) | C3V0 10uf (unmatched) |
+| [B6 · Bypass · C5V0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b3ae2d&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1066](../functional_block_power_supply_bypass/example/example_1066/README.md) | C5V0 10uf (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

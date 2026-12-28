@@ -7,16 +7,25 @@ function:
 function_source: inferred
 complexity: moderate
 interface:
-- SPI
-- UART
-form_factor:
-- Portrait
-block_part_id: []
-functional_blocks: pending
+- interface_digital_spi
+- interface_digital_uart
+form_factor: []
+block_part_id:
+- functional_block_clock_resonator_three_pad
+- functional_block_communication_i2c_pullups
+- functional_block_connector_header_breakout
+- functional_block_connector_header_uart_six
+- functional_block_controller_microcontroller_avr_atmega328
+- functional_block_indicator_activity_sck
+- functional_block_indicator_status_power
+- functional_block_power_supply_linear_regulator_mic5205
+- functional_block_power_supply_rail_isolation_two_pad_paste
+- functional_block_programming_reset_dtr
+functional_blocks: available
 width: 17.78
 height: 33.02
 components: 23
-pins: 36
+pins: 34
 layers: 2
 tracks: 349
 vias: 29
@@ -57,7 +66,7 @@ status:
     - parts/oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/mcp_assets/layers.json
     next_action: Check printed dimensions and hole centres against the physical board.
   electrical:
-    state: partial
+    state: inferred
     evidence:
     - parts/oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/presentation/bom.csv
     - parts/oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/presentation/pinout.csv
@@ -65,16 +74,19 @@ status:
     - parts/oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/mcp_assets/schematic/netlist.json
     - parts/oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/mcp_assets/layers.json
     - parts/oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/mcp_assets/routing.json
-    next_action: Resolve blank pin nets against the schematic.
+    next_action: Cross-check connector numbering, signal roles and supplies against schematic pins.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/presentation/previews/board.webp
     - parts/oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -83,3 +95,16 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Portrait
+connector_standard: []
+component_role:
+- component_role_indicator_current_limiting_resistor
+- component_role_indicator_led
+- component_role_power_supply_input_bypass_capacitor
+- component_role_power_supply_local_bypass_capacitor
+- component_role_power_supply_regulating_element
+- component_role_programming_reset_bias_resistor
+- component_role_programming_reset_switch
+board_pattern:
+- board_pattern_mcu_breakout_spi

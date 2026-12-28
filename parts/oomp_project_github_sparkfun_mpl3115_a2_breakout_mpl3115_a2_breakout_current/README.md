@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **9 of 10 eligible references (90.0%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 15 other references. The PCB contains 16 footprints. The last render placed 6 component models.
+OOMP matched **9 of 10 eligible references (90.0%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 15 other references. The PCB contains 16 footprints. The last render placed 6 component models. Check model coverage for U1, C2. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -66,35 +66,48 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=27abe3) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_mpl3115_a2_breakout_mpl3115_a2_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [sparkfun](../../navigation/board_pattern/sensor_breakout/i2c/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0050](../board_pattern_sensor_breakout_i2c/example/example_0050/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="MPL3115 A2 breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="MPL3115 A2 breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Communication](#communication-blocks) | [Sensor](#sensor-blocks) | [Analog](#analog-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0172/README.md) |
+| [Component role](../component_role/README.md) | [I²C bus pull-up resistor](../component_role_communication_i2c_bus_pull_up_resistor/example/example_0071/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0146/README.md) |
 
-### Communication blocks
+[Pullups · I²C](#circuit-1) | [Environmental sensor](#circuit-2) | [Capacitor](#circuit-3) | [I²C header](#circuit-4)
+
+<a name="circuit-1"></a>
+### Pullups · I²C · R1 · 1k
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=27abe3&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0135](../functional_block_communication_i2c_pullups/example/example_0135/README.md) | [R1 1k](https://oom.lt/electronic_resistor_0402_1000_ohm) · [R2 1k](https://oom.lt/electronic_resistor_0402_1000_ohm) |
+| [B1 · Pullups · I²C · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=27abe3&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0135](../functional_block_communication_i2c_pullups/example/example_0135/README.md) | [R1 1k](https://oom.lt/electronic_resistor_0402_1000_ohm) · [R2 1k](https://oom.lt/electronic_resistor_0402_1000_ohm) |
 
-### Sensor blocks
+<a name="circuit-2"></a>
+### Environmental sensor · U1 · MPL3115A2LGA8
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · MPL3115A2LGA8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=27abe3&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [mpl3115a2](../../navigation/functional_block/sensor/environmental/mpl3115a2/README.md) / [example_0002](../functional_block_sensor_environmental_mpl3115a2/example/example_0002/README.md) | U1 MPL3115A2LGA8 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) · [C4 1uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) |
-
-### Analog blocks
+The sensor measures environmental conditions and makes the readings available to the host.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=27abe3&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0899](../functional_block_analog_capacitor/example/example_0899/README.md) | [C3 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
+| [B2 · Environmental sensor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=27abe3&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [mpl3115a2](../../navigation/functional_block/sensor/environmental/mpl3115a2/README.md) / [example_0002](../functional_block_sensor_environmental_mpl3115a2/example/example_0002/README.md)<br>↳ Local bypass · C1 0.1uF · VCC to GND<br>↳ Local bypass · C2 10uF · VCC to GND<br>↳ Local bypass · C4 1uF · VCC to GND | U1 MPL3115A2LGA8 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) · [C4 1uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) |
 
-### Connector blocks
+<a name="circuit-3"></a>
+### Capacitor · C3 · 0.1uF
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=27abe3&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1584](../functional_block_connector_header/example/example_1584/README.md) | [JP4 M06SIP](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B3 · Capacitor · C3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=27abe3&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0899](../functional_block_analog_capacitor/example/example_0899/README.md) | [C3 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
+
+<a name="circuit-4"></a>
+### I²C header · JP4 · 6 pads · 2.54 mm
+
+This connector exposes the I²C clock and data lines.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · I²C header · JP4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=27abe3&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1584](../functional_block_connector_header/example/example_1584/README.md)<br>JP4 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [header](../../navigation/functional_block/connector/i2c/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/i2c/header/2_54_mm/README.md) | [JP4 M06SIP](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

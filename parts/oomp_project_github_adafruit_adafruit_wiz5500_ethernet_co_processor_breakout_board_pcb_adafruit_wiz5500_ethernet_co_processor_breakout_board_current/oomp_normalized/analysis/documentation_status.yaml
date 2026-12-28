@@ -8,12 +8,25 @@ function:
 function_source: inferred
 complexity: moderate
 interface:
-- SPI
-form_factor:
-- breakout
-- Portrait
-block_part_id: []
-functional_blocks: pending
+- interface_digital_spi
+form_factor: []
+block_part_id:
+- functional_block_analog_capacitor
+- functional_block_analog_rail_bias
+- functional_block_analog_resistor
+- functional_block_clock_crystal_network
+- functional_block_communication_buffer_74ahc1g125
+- functional_block_communication_ethernet
+- functional_block_communication_ethernet_rx
+- functional_block_communication_ethernet_tx
+- functional_block_configuration_strap
+- functional_block_connector_ethernet
+- functional_block_connector_header
+- functional_block_level_translation_integrated_74hc4050
+- functional_block_power_supply_bypass
+- functional_block_power_supply_ferrite
+- functional_block_power_supply_linear_regulator_ap2112k
+functional_blocks: available
 width: 26.67
 height: 42.037
 components: 40
@@ -73,14 +86,17 @@ status:
     - parts/oomp_project_github_adafruit_adafruit_wiz5500_ethernet_co_processor_breakout_board_pcb_adafruit_wiz5500_ethernet_co_processor_breakout_board_current/oomp_normalized/mcp_assets/routing.json
     next_action: Cross-check connector numbering, signal roles and supplies against schematic pins.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_adafruit_adafruit_wiz5500_ethernet_co_processor_breakout_board_pcb_adafruit_wiz5500_ethernet_co_processor_breakout_board_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_adafruit_adafruit_wiz5500_ethernet_co_processor_breakout_board_pcb_adafruit_wiz5500_ethernet_co_processor_breakout_board_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_adafruit_adafruit_wiz5500_ethernet_co_processor_breakout_board_pcb_adafruit_wiz5500_ethernet_co_processor_breakout_board_current/oomp_normalized/presentation/previews/survey.webp
     - parts/oomp_project_github_adafruit_adafruit_wiz5500_ethernet_co_processor_breakout_board_pcb_adafruit_wiz5500_ethernet_co_processor_breakout_board_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_adafruit_adafruit_wiz5500_ethernet_co_processor_breakout_board_pcb_adafruit_wiz5500_ethernet_co_processor_breakout_board_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -89,3 +105,14 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Portrait
+connector_standard: []
+component_role:
+- component_role_power_supply_input_bypass_capacitor
+- component_role_power_supply_local_bypass_capacitor
+- component_role_power_supply_output_bypass_capacitor
+- component_role_power_supply_regulating_element
+- component_role_programming_reset_bias_resistor
+board_pattern:
+- board_pattern_ethernet_spi

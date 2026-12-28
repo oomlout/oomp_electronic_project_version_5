@@ -70,26 +70,40 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff3de6) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_proto_pedal_gyrator_eq_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [equalizer](../../navigation/board_pattern/audio/equalizer/README.md) / [sparkfun](../../navigation/board_pattern/audio/equalizer/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [equalizer](../../navigation/board_pattern/audio/equalizer/README.md) / [example_0001](../board_pattern_audio_equalizer/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="gyrator eq modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="gyrator eq modules">](oomp_normalized/presentation/module_square.svg)
 
-[Audio](#audio-blocks) | [Connector](#connector-blocks)
+[Input](#circuit-1) | [Amplifier](#circuit-2) | [Filter](#circuit-3) | [Audio input header](#circuit-4)
 
-### Audio blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Input buffer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff3de6&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [input](../../navigation/functional_block/audio/input/README.md) / [example_0012](../functional_block_audio_input/example/example_0012/README.md) | Q1 5LN01SP (unmatched) · C2 0.1uf (unmatched) · R11 1M (unmatched) · R3 10k (unmatched) · C1 10uf (unmatched) |
-| [B2 · Gain and bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff3de6&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [example_0055](../functional_block_audio_amplifier/example/example_0055/README.md) | IC1 LM358 (unmatched) · R1 10k (unmatched) · R2 10k (unmatched) · R4 100K (unmatched) · R5 100K (unmatched) · R6 47 (unmatched) · C10 100pf (unmatched) · C3 10uf (unmatched) |
-| [B3 · Gyrator filters](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff3de6&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [filter](../../navigation/functional_block/audio/filter/README.md) / [example_0012](../functional_block_audio_filter/example/example_0012/README.md) | IC2 LM358 (unmatched) · RV1 10k (unmatched) · C4 0.01uf (unmatched) · R7 2.2k (unmatched) · R8 2.2k (unmatched) · C5 0.1uf (unmatched) · C6 0.1uf (unmatched) · RV2 10k (unmatched) · C8 1uf (unmatched) · C7 1uf (unmatched) · R9 2.2k (unmatched) · R10 2.2k (unmatched) · C9 1uf (unmatched) |
-
-### Connector blocks
+<a name="circuit-1"></a>
+### Input · Q1 · 5LN01SP
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Audio input](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff3de6&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_3040](../functional_block_connector_header/example/example_3040/README.md) | [J1 input](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
-| [B5 · Audio output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff3de6&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_3041](../functional_block_connector_header/example/example_3041/README.md) | [J2 output](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+| [B1 · Input · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff3de6&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [input](../../navigation/functional_block/audio/input/README.md) / [example_0012](../functional_block_audio_input/example/example_0012/README.md) | Q1 5LN01SP (unmatched) · C2 0.1uf (unmatched) · R11 1M (unmatched) · R3 10k (unmatched) · C1 10uf (unmatched) |
+
+<a name="circuit-2"></a>
+### Amplifier · IC1 · LM358
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Amplifier · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff3de6&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [example_0055](../functional_block_audio_amplifier/example/example_0055/README.md) | IC1 LM358 (unmatched) · R1 10k (unmatched) · R2 10k (unmatched) · R4 100K (unmatched) · R5 100K (unmatched) · R6 47 (unmatched) · C10 100pf (unmatched) · C3 10uf (unmatched) |
+
+<a name="circuit-3"></a>
+### Filter · IC2 · LM358
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Filter · IC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff3de6&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [filter](../../navigation/functional_block/audio/filter/README.md) / [example_0012](../functional_block_audio_filter/example/example_0012/README.md) | IC2 LM358 (unmatched) · RV1 10k (unmatched) · C4 0.01uf (unmatched) · R7 2.2k (unmatched) · R8 2.2k (unmatched) · C5 0.1uf (unmatched) · C6 0.1uf (unmatched) · RV2 10k (unmatched) · C8 1uf (unmatched) · C7 1uf (unmatched) · R9 2.2k (unmatched) · R10 2.2k (unmatched) · C9 1uf (unmatched) |
+
+<a name="circuit-4"></a>
+### Audio input header · 2 × 1 pads
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Audio input header · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff3de6&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_3040](../functional_block_connector_header/example/example_3040/README.md)<br>J1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) | [J1 input](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+| [B5 · Audio output header · J2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff3de6&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_3041](../functional_block_connector_header/example/example_3041/README.md)<br>J2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) | [J2 output](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

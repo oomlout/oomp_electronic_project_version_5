@@ -59,35 +59,80 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d98f4f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_adjustable_lipo_charger_sparkfun_adjustable_li_po_charger_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [charger](../../navigation/board_pattern/battery/charger/README.md) / [sparkfun](../../navigation/board_pattern/battery/charger/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [charger](../../navigation/board_pattern/battery/charger/README.md) / [example_0022](../board_pattern_battery_charger/example/example_0022/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Sparkfun Adjustable Li Po Charger modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Sparkfun Adjustable Li Po Charger modules">](oomp_normalized/presentation/module_square.svg)
 
-[Battery](#battery-blocks) | [Indicator](#indicator-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0713/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0792/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0777/README.md) |
 
-### Battery blocks
+[Charger](#circuit-1) | [Charge program](#circuit-2) | [Charge status](#circuit-3) | [Indicator](#circuit-4) | [Coin cell](#circuit-5) | [Power · JST](#circuit-6) | [Power header](#circuit-7) | [USB](#circuit-8)
+
+<a name="circuit-1"></a>
+### Charger · U1 · MCP73831
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Battery charger](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d98f4f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charger](../../navigation/functional_block/battery/charger/README.md) / [mcp73831](../../navigation/functional_block/battery/charger/mcp73831/README.md) / [example_0065](../functional_block_battery_charger_mcp73831/example/example_0065/README.md) | U1 MCP73831 (unmatched) · [C1 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) · [C3 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) |
-| [B2 · Charge selection](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d98f4f&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charge_program](../../navigation/functional_block/battery/charge_program/README.md) / [example_0028](../functional_block_battery_charge_program/example/example_0028/README.md) | SW1 DIP-06 (unmatched) · [R1 2.0k](https://oom.lt/electronic_resistor_0603_2000_ohm) · [R2 2.49k](https://oom.lt/electronic_resistor_0603_2490_ohm) · [R3 3.3k](https://oom.lt/electronic_resistor_0603_3300_ohm) · [R4 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R5 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R6 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · R7 PTH (unmatched) |
-| [B5 · Coin cell](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d98f4f&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [example_0037](../functional_block_battery_coin_cell/example/example_0037/README.md) | BT1 BATTERY-24.5MM_SMD (unmatched) |
+| [B1 · Charger · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d98f4f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charger](../../navigation/functional_block/battery/charger/README.md) / [mcp73831](../../navigation/functional_block/battery/charger/mcp73831/README.md) / [example_0065](../functional_block_battery_charger_mcp73831/example/example_0065/README.md)<br>↳ Local bypass · C3 4.7uF · V_BATT to GND | U1 MCP73831 (unmatched) · [C1 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) · [C3 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) |
 
-### Indicator blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B3 · Charge status](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d98f4f&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [charge](../../navigation/functional_block/indicator/status/charge/README.md) / [example_0019](../functional_block_indicator_status_charge/example/example_0019/README.md) | [D1 BLUE](https://oom.lt/electronic_led_0603_blue) · [R8 330](https://oom.lt/electronic_resistor_0603_330_ohm) |
-| [B4 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d98f4f&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0336](../functional_block_indicator_status_power/example/example_0336/README.md) | [D2 RED](https://oom.lt/electronic_led_0603_red) · [R9 470](https://oom.lt/electronic_resistor_0603_470_ohm) |
-
-### Connector blocks
+<a name="circuit-2"></a>
+### Charge program · SW1 · DIP-06
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Battery](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d98f4f&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [battery](../../navigation/functional_block/connector/battery/README.md) / [example_0043](../functional_block_connector_battery/example/example_0043/README.md) | J1 JST_2MM_MALE (unmatched) |
-| [B7 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d98f4f&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1582](../functional_block_connector_header/example/example_1582/README.md) | [J2 CONN_021X02_NO_SILK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
-| [B8 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d98f4f&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2763](../functional_block_connector_header/example/example_2763/README.md) | [J4 CONN_021X02_NO_SILK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
-| [B9 · Usb](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d98f4f&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0362](../functional_block_connector_usb/example/example_0362/README.md) | J3 USB_MICRO-B_HALF_PTH (unmatched) |
+| [B2 · Charge program · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d98f4f&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charge_program](../../navigation/functional_block/battery/charge_program/README.md) / [example_0028](../functional_block_battery_charge_program/example/example_0028/README.md) | SW1 DIP-06 (unmatched) · [R1 2.0k](https://oom.lt/electronic_resistor_0603_2000_ohm) · [R2 2.49k](https://oom.lt/electronic_resistor_0603_2490_ohm) · [R3 3.3k](https://oom.lt/electronic_resistor_0603_3300_ohm) · [R4 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R5 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R6 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · R7 PTH (unmatched) |
+
+<a name="circuit-3"></a>
+### Charge status · D1 · BLUE
+
+The indicator makes the state of a supply or signal visible.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Charge status · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d98f4f&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [charge](../../navigation/functional_block/indicator/status/charge/README.md) / [example_0019](../functional_block_indicator_status_charge/example/example_0019/README.md) | [D1 BLUE](https://oom.lt/electronic_led_0603_blue) · [R8 330](https://oom.lt/electronic_resistor_0603_330_ohm) |
+
+<a name="circuit-4"></a>
+### Indicator · D2 · RED
+
+The indicator makes the state of a supply or signal visible.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Indicator · D2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d98f4f&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0336](../functional_block_indicator_status_power/example/example_0336/README.md) | [D2 RED](https://oom.lt/electronic_led_0603_red) · [R9 470](https://oom.lt/electronic_resistor_0603_470_ohm) |
+
+<a name="circuit-5"></a>
+### Coin cell · BT1 · BATTERY-24.5MM_SMD
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Coin cell · BT1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d98f4f&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [example_0037](../functional_block_battery_coin_cell/example/example_0037/README.md) | BT1 BATTERY-24.5MM_SMD (unmatched) |
+
+<a name="circuit-6"></a>
+### Power · JST · J1 · 2 pads · 2 mm
+
+The connector carries power.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Power · JST · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d98f4f&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [battery](../../navigation/functional_block/connector/battery/README.md) / [example_0043](../functional_block_connector_battery/example/example_0043/README.md)<br>J1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [jst](../../navigation/functional_block/connector/power/jst/README.md) / [2_mm](../../navigation/functional_block/connector/power/jst/2_mm/README.md) | J1 JST_2MM_MALE (unmatched) |
+
+<a name="circuit-7"></a>
+### Power header · 2 × 2 pads · 2.54 mm
+
+The connector carries power.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Power header · J2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d98f4f&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1582](../functional_block_connector_header/example/example_1582/README.md)<br>J2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [header](../../navigation/functional_block/connector/power/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power/header/2_54_mm/README.md) | [J2 CONN_021X02_NO_SILK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+| [B8 · Power header · J4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d98f4f&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2763](../functional_block_connector_header/example/example_2763/README.md)<br>J4 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [header](../../navigation/functional_block/connector/power/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power/header/2_54_mm/README.md) | [J4 CONN_021X02_NO_SILK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+
+<a name="circuit-8"></a>
+### USB · J3 · USB_MICRO-B_HALF_PTH
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · USB · J3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d98f4f&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0362](../functional_block_connector_usb/example/example_0362/README.md) | J3 USB_MICRO-B_HALF_PTH (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

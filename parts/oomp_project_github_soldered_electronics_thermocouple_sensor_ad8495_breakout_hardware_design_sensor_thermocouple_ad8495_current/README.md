@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **15 of 15 eligible references (100.0%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 20 other references. The PCB contains 26 footprints. The last render placed 11 component models.
+OOMP matched **15 of 15 eligible references (100.0%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 20 other references. The PCB contains 26 footprints. The last render placed 11 component models. Check model coverage for —, —, —, K1, U1, —, —, —. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -69,36 +69,46 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=25e881) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_soldered_electronics_thermocouple_sensor_ad8495_breakout_hardware_design_sensor_thermocouple_ad8495_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [soldered_electronics](../../navigation/board_pattern/sensor_breakout/soldered_electronics/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [example_0010](../board_pattern_sensor_breakout/example/example_0010/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="AD8495 Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="AD8495 Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Sensor](#sensor-blocks) | [Analog](#analog-blocks) | [Power supply](#power-supply-blocks) | [Connector](#connector-blocks)
+[Thermocouple sensor](#circuit-1) | [Shunt reference](#circuit-2) | [Ferrite](#circuit-3) | [Data only header](#circuit-4) | [Terminal](#circuit-5)
 
-### Sensor blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Thermocouple](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=25e881&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [thermocouple](../../navigation/functional_block/sensor/thermocouple/README.md) / [ad8495](../../navigation/functional_block/sensor/thermocouple/ad8495/README.md) / [example_0002](../functional_block_sensor_thermocouple_ad8495/example/example_0002/README.md) | [U2 AD8495ARMZ](https://oom.lt/electronic_ic_amplifier_thermocouple_amplifier_msop_8_texas_instruments_ad8495armz) (candidate) · [R2 100R](https://oom.lt/electronic_resistor_0603_100_ohm) · [R3 100R](https://oom.lt/electronic_resistor_0603_100_ohm) · [R1 1M](https://oom.lt/electronic_resistor_0603_1000000_ohm) · [C1 0.01uF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [C3 0.01uF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
-
-### Analog blocks
+<a name="circuit-1"></a>
+### Thermocouple sensor · U2 · AD8495ARMZ
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Shunt reference](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=25e881&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [shunt_reference](../../navigation/functional_block/analog/shunt_reference/README.md) / [tl431](../../navigation/functional_block/analog/shunt_reference/tl431/README.md) / [example_0001](../functional_block_analog_shunt_reference_tl431/example/example_0001/README.md) | [U1 TL431ACDBZ](https://oom.lt/electronic_ic_power_management_shunt_regulator_sot_23_3_texas_instruments_tl431acdbz) · [R4 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+| [B1 · Thermocouple sensor · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=25e881&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [thermocouple](../../navigation/functional_block/sensor/thermocouple/README.md) / [ad8495](../../navigation/functional_block/sensor/thermocouple/ad8495/README.md) / [example_0002](../functional_block_sensor_thermocouple_ad8495/example/example_0002/README.md) | [U2 AD8495ARMZ](https://oom.lt/electronic_ic_amplifier_thermocouple_amplifier_msop_8_texas_instruments_ad8495armz) · [R2 100R](https://oom.lt/electronic_resistor_0603_100_ohm) · [R3 100R](https://oom.lt/electronic_resistor_0603_100_ohm) · [R1 1M](https://oom.lt/electronic_resistor_0603_1000000_ohm) · [C1 0.01uF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [C3 0.01uF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
-### Power supply blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B3 · Supply filter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=25e881&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [ferrite](../../navigation/functional_block/power_supply/ferrite/README.md) / [example_0119](../functional_block_power_supply_ferrite/example/example_0119/README.md) | [L1 Ferrite bead](https://oom.lt/electronic_ferrite_bead_0603_600_ohm_500_milliamp) (candidate) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
-
-### Connector blocks
+<a name="circuit-2"></a>
+### Shunt reference · U1 · TL431ACDBZ
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Thermocouple amplifier output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=25e881&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1299](../functional_block_connector_header/example/example_1299/README.md) | [K2 HEADER_MALE_3X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
-| [B5 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=25e881&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0153](../functional_block_connector_terminal/example/example_0153/README.md) | [K1 TERMINAL_KF235-5.0-2P](https://oom.lt/electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin_kf235_5_0_2p) |
+| [B2 · Shunt reference · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=25e881&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [shunt_reference](../../navigation/functional_block/analog/shunt_reference/README.md) / [tl431](../../navigation/functional_block/analog/shunt_reference/tl431/README.md) / [example_0001](../functional_block_analog_shunt_reference_tl431/example/example_0001/README.md) | [U1 TL431ACDBZ](https://oom.lt/electronic_ic_power_management_shunt_regulator_sot_23_3_texas_instruments_tl431acdbz) · [R4 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+
+<a name="circuit-3"></a>
+### Ferrite · L1 · Ferrite bead
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Ferrite · L1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=25e881&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [ferrite](../../navigation/functional_block/power_supply/ferrite/README.md) / [example_0119](../functional_block_power_supply_ferrite/example/example_0119/README.md) | [L1 Ferrite bead](https://oom.lt/electronic_ferrite_bead_0603_600_ohm_500_milliamp) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+<a name="circuit-4"></a>
+### Data only header · K2 · 3 pads
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Data only header · K2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=25e881&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1299](../functional_block_connector_header/example/example_1299/README.md)<br>K2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) | [K2 HEADER_MALE_3X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+
+<a name="circuit-5"></a>
+### Terminal · K1 · TERMINAL_KF235-5.0-2P
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Terminal · K1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=25e881&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0153](../functional_block_connector_terminal/example/example_0153/README.md) | [K1 TERMINAL_KF235-5.0-2P](https://oom.lt/electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin_kf235_5_0_2p) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

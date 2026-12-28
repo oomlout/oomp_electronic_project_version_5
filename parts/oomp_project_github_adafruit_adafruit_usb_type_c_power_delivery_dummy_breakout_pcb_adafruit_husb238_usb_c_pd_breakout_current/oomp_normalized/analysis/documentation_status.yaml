@@ -9,17 +9,24 @@ function:
 function_source: inferred
 complexity: moderate
 interface:
-- I2C
-- USB
-form_factor:
-- breakout
-- Portrait
-block_part_id: []
-functional_blocks: pending
+- interface_digital_i2c
+- interface_digital_usb
+form_factor: []
+block_part_id:
+- functional_block_communication_usb_pd_husb238
+- functional_block_configuration_current_select
+- functional_block_configuration_voltage_select
+- functional_block_connector_header
+- functional_block_connector_terminal
+- functional_block_connector_usb
+- functional_block_power_supply_bypass
+- functional_block_power_supply_load_switch
+- functional_block_power_supply_rc_filter
+functional_blocks: available
 width: 20.32
 height: 23.495
 components: 18
-pins: 35
+pins: 24
 layers: 2
 tracks: 169
 vias: 22
@@ -69,14 +76,17 @@ status:
     - parts/oomp_project_github_adafruit_adafruit_usb_type_c_power_delivery_dummy_breakout_pcb_adafruit_husb238_usb_c_pd_breakout_current/oomp_normalized/mcp_assets/routing.json
     next_action: Resolve blank pin nets against the schematic.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_adafruit_adafruit_usb_type_c_power_delivery_dummy_breakout_pcb_adafruit_husb238_usb_c_pd_breakout_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_adafruit_adafruit_usb_type_c_power_delivery_dummy_breakout_pcb_adafruit_husb238_usb_c_pd_breakout_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_adafruit_adafruit_usb_type_c_power_delivery_dummy_breakout_pcb_adafruit_husb238_usb_c_pd_breakout_current/oomp_normalized/presentation/previews/board.webp
     - parts/oomp_project_github_adafruit_adafruit_usb_type_c_power_delivery_dummy_breakout_pcb_adafruit_husb238_usb_c_pd_breakout_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_adafruit_adafruit_usb_type_c_power_delivery_dummy_breakout_pcb_adafruit_husb238_usb_c_pd_breakout_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -85,3 +95,10 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Portrait
+connector_standard: []
+component_role:
+- component_role_connector_usb_receptacle
+board_pattern:
+- board_pattern_power_converter_usb_pd

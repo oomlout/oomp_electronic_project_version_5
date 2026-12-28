@@ -47,33 +47,36 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=46431a) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_5_way_tactile_switch_breakout_spark_fun_5_way_tactile_switch_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [sparkfun](../../navigation/board_pattern/input/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [example_0011](../board_pattern_input/example/example_0011/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun 5 Way Tactile Switch Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun 5 Way Tactile Switch Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Analog](#analog-blocks) | [Connector](#connector-blocks) | [Input](#input-blocks)
+[Rail bias](#circuit-1) | [Power and data header](#circuit-2) | [Switch](#circuit-3)
 
-### Analog blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=46431a&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1207](../functional_block_analog_rail_bias/example/example_1207/README.md) | [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
-| [B2 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=46431a&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1208](../functional_block_analog_rail_bias/example/example_1208/README.md) | [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
-| [B3 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=46431a&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1209](../functional_block_analog_rail_bias/example/example_1209/README.md) | [R3 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
-| [B4 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=46431a&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1210](../functional_block_analog_rail_bias/example/example_1210/README.md) | [R4 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
-| [B5 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=46431a&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1211](../functional_block_analog_rail_bias/example/example_1211/README.md) | [R5 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
-
-### Connector blocks
+<a name="circuit-1"></a>
+### Rail bias · 5 × 10K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=46431a&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1764](../functional_block_connector_header/example/example_1764/README.md) | [JP1 M07](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+| [B1 · Rail bias · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=46431a&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1207](../functional_block_analog_rail_bias/example/example_1207/README.md) | [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B2 · Rail bias · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=46431a&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1208](../functional_block_analog_rail_bias/example/example_1208/README.md) | [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B3 · Rail bias · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=46431a&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1209](../functional_block_analog_rail_bias/example/example_1209/README.md) | [R3 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B4 · Rail bias · R4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=46431a&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1210](../functional_block_analog_rail_bias/example/example_1210/README.md) | [R4 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B5 · Rail bias · R5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=46431a&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1211](../functional_block_analog_rail_bias/example/example_1211/README.md) | [R5 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
 
-### Input blocks
+<a name="circuit-2"></a>
+### Power and data header · JP1 · 7 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=46431a&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0514](../functional_block_input_switch/example/example_0514/README.md) | S1 5-WAY-TACTILE-SWITCH (unmatched) |
+| [B6 · Power and data header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=46431a&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1764](../functional_block_connector_header/example/example_1764/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP1 M07](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+
+<a name="circuit-3"></a>
+### Switch · S1 · 5-WAY-TACTILE-SWITCH
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=46431a&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0514](../functional_block_input_switch/example/example_0514/README.md) | S1 5-WAY-TACTILE-SWITCH (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

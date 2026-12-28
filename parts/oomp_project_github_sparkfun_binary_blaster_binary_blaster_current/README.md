@@ -61,80 +61,108 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_binary_blaster_binary_blaster_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [controller](../../navigation/board_pattern/controller/README.md) / [game](../../navigation/board_pattern/controller/game/README.md) / [sparkfun](../../navigation/board_pattern/controller/game/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [controller](../../navigation/board_pattern/controller/README.md) / [game](../../navigation/board_pattern/controller/game/README.md) / [example_0003](../board_pattern_controller_game/example/example_0003/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Binary Blaster modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Binary Blaster modules">](oomp_normalized/presentation/module_square.svg)
 
-[Programming](#programming-blocks) | [Controller](#controller-blocks) | [Display](#display-blocks) | [Audio](#audio-blocks) | [Battery](#battery-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks) | [Input](#input-blocks) | [Power supply](#power-supply-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [UART](../interface_digital_uart/example/example_0515/README.md) |
+| [Component role](../component_role/README.md) | [Reset bias resistor](../component_role_programming_reset_bias_resistor/example/example_0360/README.md) |
 
-### Programming blocks
+[Reset](#circuit-1) | [Microcontroller](#circuit-2) | [Segment](#circuit-3) | [Buzzer](#circuit-4) | [Holder](#circuit-5) | [Strap](#circuit-6) | [UART header](#circuit-7) | [Illuminated switch](#circuit-8) | [Switch](#circuit-9) | [3.3V rail bypass](#circuit-10) | [Debug port](#circuit-11)
+
+<a name="circuit-1"></a>
+### Reset · R1 · 10K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Serial reset](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0221](../functional_block_programming_reset/example/example_0221/README.md) | R1 10K (unmatched) · C2 0.1uF (unmatched) |
-| [B24 · Debug port](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B24)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [debug_port](../../navigation/functional_block/programming/debug_port/README.md) / [example_0060](../functional_block_programming_debug_port/example/example_0060/README.md) | JP3 AVR_SPI_PRG_6NS (unmatched) |
+| [B1 · Reset · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0221](../functional_block_programming_reset/example/example_0221/README.md) | R1 10K (unmatched) · C2 0.1uF (unmatched) |
 
-### Controller blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · AVR-MEGA8-P-KEYED-14](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [avr](../../navigation/functional_block/controller/microcontroller/avr/README.md) / [example_0002](../functional_block_controller_microcontroller_avr/example/example_0002/README.md) | U$7 AVR-MEGA8-P-KEYED-14 (unmatched) |
-
-### Display blocks
+<a name="circuit-2"></a>
+### Microcontroller · U$7 · AVR-MEGA8-P-KEYED-14
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · 7-SEGMENT-DISPLAY-1"-REDEZ](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [segment](../../navigation/functional_block/display/segment/README.md) / [example_0015](../functional_block_display_segment/example/example_0015/README.md) | U$1 7-SEGMENT-DISPLAY-1"-REDEZ (unmatched) |
-| [B4 · 7-SEGMENT-DISPLAY-1"-REDEZ](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [segment](../../navigation/functional_block/display/segment/README.md) / [example_0016](../functional_block_display_segment/example/example_0016/README.md) | U$6 7-SEGMENT-DISPLAY-1"-REDEZ (unmatched) |
+| [B2 · Microcontroller · U$7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [avr](../../navigation/functional_block/controller/microcontroller/avr/README.md) / [example_0002](../functional_block_controller_microcontroller_avr/example/example_0002/README.md) | U$7 AVR-MEGA8-P-KEYED-14 (unmatched) |
 
-### Audio blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B5 · Buzzer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [buzzer](../../navigation/functional_block/audio/buzzer/README.md) / [example_0024](../functional_block_audio_buzzer/example/example_0024/README.md) | SG1 BUZZER (unmatched) |
-
-### Battery blocks
+<a name="circuit-3"></a>
+### Segment · 2 × 7-SEGMENT-DISPLAY-1"-REDEZ
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Holder](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [holder](../../navigation/functional_block/battery/holder/README.md) / [example_0010](../functional_block_battery_holder/example/example_0010/README.md) | BAT1 AA (unmatched) |
-| [B7 · Holder](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [holder](../../navigation/functional_block/battery/holder/README.md) / [example_0011](../functional_block_battery_holder/example/example_0011/README.md) | BAT2 AA (unmatched) |
+| [B3 · Segment · U$1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [segment](../../navigation/functional_block/display/segment/README.md) / [example_0015](../functional_block_display_segment/example/example_0015/README.md) | U$1 7-SEGMENT-DISPLAY-1"-REDEZ (unmatched) |
+| [B4 · Segment · U$6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [segment](../../navigation/functional_block/display/segment/README.md) / [example_0016](../functional_block_display_segment/example/example_0016/README.md) | U$6 7-SEGMENT-DISPLAY-1"-REDEZ (unmatched) |
 
-### Configuration blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B8 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_1147](../functional_block_configuration_strap/example/example_1147/README.md) | JP10 JUMPER-3SMD (unmatched) |
-| [B9 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_1154](../functional_block_configuration_strap/example/example_1154/README.md) | JP11 JUMPER-3SMD (unmatched) |
-| [B10 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_1148](../functional_block_configuration_strap/example/example_1148/README.md) | JP12 JUMPER-3SMD (unmatched) |
-| [B11 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_1149](../functional_block_configuration_strap/example/example_1149/README.md) | JP13 JUMPER-3SMD (unmatched) |
-| [B12 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_1150](../functional_block_configuration_strap/example/example_1150/README.md) | JP14 JUMPER-3SMD (unmatched) |
-| [B13 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_1151](../functional_block_configuration_strap/example/example_1151/README.md) | JP4 JUMPER-3SMD (unmatched) |
-| [B14 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_1152](../functional_block_configuration_strap/example/example_1152/README.md) | JP8 JUMPER-3SMD (unmatched) |
-| [B15 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_1153](../functional_block_configuration_strap/example/example_1153/README.md) | JP9 JUMPER-3SMD (unmatched) |
-
-### Connector blocks
+<a name="circuit-4"></a>
+### Buzzer · SG1 · BUZZER
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B16 · Serial access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2980](../functional_block_connector_header/example/example_2980/README.md) | [JP1 Serial](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B5 · Buzzer · SG1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [buzzer](../../navigation/functional_block/audio/buzzer/README.md) / [example_0024](../functional_block_audio_buzzer/example/example_0024/README.md) | SG1 BUZZER (unmatched) |
 
-### Input blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B17 · Illuminated switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [illuminated_switch](../../navigation/functional_block/input/illuminated_switch/README.md) / [example_0006](../functional_block_input_illuminated_switch/example/example_0006/README.md) | S3 SWITCH-MOMENTARY-LEDEZ (unmatched) |
-| [B18 · Illuminated switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B18)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [illuminated_switch](../../navigation/functional_block/input/illuminated_switch/README.md) / [example_0007](../functional_block_input_illuminated_switch/example/example_0007/README.md) | S4 SWITCH-MOMENTARY-LEDEZ (unmatched) |
-| [B19 · Illuminated switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [illuminated_switch](../../navigation/functional_block/input/illuminated_switch/README.md) / [example_0008](../functional_block_input_illuminated_switch/example/example_0008/README.md) | S5 SWITCH-MOMENTARY-LEDEZ (unmatched) |
-| [B20 · Illuminated switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [illuminated_switch](../../navigation/functional_block/input/illuminated_switch/README.md) / [example_0009](../functional_block_input_illuminated_switch/example/example_0009/README.md) | S6 SWITCH-MOMENTARY-LEDEZ (unmatched) |
-| [B21 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B21)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0729](../functional_block_input_switch/example/example_0729/README.md) | S1 Power (unmatched) |
-| [B22 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B22)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0730](../functional_block_input_switch/example/example_0730/README.md) | S2 SWITCH-SPDTKIT (unmatched) |
-
-### Power supply blocks
+<a name="circuit-5"></a>
+### Holder · 2 × AA
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B23 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B23)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1432](../functional_block_power_supply_bypass/example/example_1432/README.md) | C1 0.1uF (unmatched) |
+| [B6 · Holder · BAT1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [holder](../../navigation/functional_block/battery/holder/README.md) / [example_0010](../functional_block_battery_holder/example/example_0010/README.md) | BAT1 AA (unmatched) |
+| [B7 · Holder · BAT2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [holder](../../navigation/functional_block/battery/holder/README.md) / [example_0011](../functional_block_battery_holder/example/example_0011/README.md) | BAT2 AA (unmatched) |
+
+<a name="circuit-6"></a>
+### Strap · 8 × JUMPER-3SMD
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Strap · JP10](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_1147](../functional_block_configuration_strap/example/example_1147/README.md) | JP10 JUMPER-3SMD (unmatched) |
+| [B9 · Strap · JP11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_1154](../functional_block_configuration_strap/example/example_1154/README.md) | JP11 JUMPER-3SMD (unmatched) |
+| [B10 · Strap · JP12](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_1148](../functional_block_configuration_strap/example/example_1148/README.md) | JP12 JUMPER-3SMD (unmatched) |
+| [B11 · Strap · JP13](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_1149](../functional_block_configuration_strap/example/example_1149/README.md) | JP13 JUMPER-3SMD (unmatched) |
+| [B12 · Strap · JP14](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_1150](../functional_block_configuration_strap/example/example_1150/README.md) | JP14 JUMPER-3SMD (unmatched) |
+| [B13 · Strap · JP4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_1151](../functional_block_configuration_strap/example/example_1151/README.md) | JP4 JUMPER-3SMD (unmatched) |
+| [B14 · Strap · JP8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_1152](../functional_block_configuration_strap/example/example_1152/README.md) | JP8 JUMPER-3SMD (unmatched) |
+| [B15 · Strap · JP9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_1153](../functional_block_configuration_strap/example/example_1153/README.md) | JP9 JUMPER-3SMD (unmatched) |
+
+<a name="circuit-7"></a>
+### UART header · JP1 · 6 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B16 · UART header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2980](../functional_block_connector_header/example/example_2980/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [uart](../../navigation/functional_block/connector/uart/README.md) / [header](../../navigation/functional_block/connector/uart/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/uart/header/2_54_mm/README.md) | [JP1 Serial](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+
+<a name="circuit-8"></a>
+### Illuminated switch · 4 × SWITCH-MOMENTARY-LEDEZ
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B17 · Illuminated switch · S3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [illuminated_switch](../../navigation/functional_block/input/illuminated_switch/README.md) / [example_0006](../functional_block_input_illuminated_switch/example/example_0006/README.md) | S3 SWITCH-MOMENTARY-LEDEZ (unmatched) |
+| [B18 · Illuminated switch · S4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B18)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [illuminated_switch](../../navigation/functional_block/input/illuminated_switch/README.md) / [example_0007](../functional_block_input_illuminated_switch/example/example_0007/README.md) | S4 SWITCH-MOMENTARY-LEDEZ (unmatched) |
+| [B19 · Illuminated switch · S5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [illuminated_switch](../../navigation/functional_block/input/illuminated_switch/README.md) / [example_0008](../functional_block_input_illuminated_switch/example/example_0008/README.md) | S5 SWITCH-MOMENTARY-LEDEZ (unmatched) |
+| [B20 · Illuminated switch · S6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [illuminated_switch](../../navigation/functional_block/input/illuminated_switch/README.md) / [example_0009](../functional_block_input_illuminated_switch/example/example_0009/README.md) | S6 SWITCH-MOMENTARY-LEDEZ (unmatched) |
+
+<a name="circuit-9"></a>
+### Switch · Power · SWITCH-SPDTKIT
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B21 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B21)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0729](../functional_block_input_switch/example/example_0729/README.md) | S1 Power (unmatched) |
+| [B22 · Switch · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B22)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0730](../functional_block_input_switch/example/example_0730/README.md) | S2 SWITCH-SPDTKIT (unmatched) |
+
+<a name="circuit-10"></a>
+### 3.3V rail bypass · C1 · 0.1uF
+
+A bypass capacitor sits between a rail and its return.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B23 · 3.3V rail bypass · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B23)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1432](../functional_block_power_supply_bypass/example/example_1432/README.md) | C1 0.1uF (unmatched) |
+
+<a name="circuit-11"></a>
+### Debug port · JP3 · AVR_SPI_PRG_6NS
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B24 · Debug port · JP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B24)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [debug_port](../../navigation/functional_block/programming/debug_port/README.md) / [example_0060](../functional_block_programming_debug_port/example/example_0060/README.md)<br>JP3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [isp](../../navigation/functional_block/connector/isp/README.md) / [header](../../navigation/functional_block/connector/isp/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/isp/header/2_54_mm/README.md) / [dual_row](../../navigation/functional_block/connector/isp/header/2_54_mm/dual_row/README.md) | JP3 AVR_SPI_PRG_6NS (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

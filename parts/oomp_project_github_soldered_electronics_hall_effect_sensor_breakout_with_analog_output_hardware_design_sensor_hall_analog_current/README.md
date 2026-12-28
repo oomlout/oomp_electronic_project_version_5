@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **5 of 5 eligible references (100.0%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 17 other references. The PCB contains 21 footprints. The last render placed 2 component models.
+OOMP matched **5 of 5 eligible references (100.0%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 17 other references. The PCB contains 21 footprints. The last render placed 2 component models. Check model coverage for —, U1, —, —, —, —, —, —, —, —, —. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -62,23 +62,29 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=566391) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_analog_output_hardware_design_sensor_hall_analog_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [soldered_electronics](../../navigation/board_pattern/sensor_breakout/soldered_electronics/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [example_0022](../board_pattern_sensor_breakout/example/example_0022/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Hall Effect Analog Output modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Hall Effect Analog Output modules">](oomp_normalized/presentation/module_square.svg)
 
-[Sensor](#sensor-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0316/README.md) |
 
-### Sensor blocks
+[Magnetic sensor](#circuit-1) | [Power and data header](#circuit-2)
+
+<a name="circuit-1"></a>
+### Magnetic sensor · U1 · SI7211-B-00-IV
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Hall sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=566391&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [magnetic](../../navigation/functional_block/sensor/magnetic/README.md) / [si7211](../../navigation/functional_block/sensor/magnetic/si7211/README.md) / [example_0001](../functional_block_sensor_magnetic_si7211/example/example_0001/README.md) | [U1 SI7211-B-00-IV](https://oom.lt/electronic_ic_sensor_hall_effect_sot_23_5_silicon_labs_si7211_b_00_iv) (candidate) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B1 · Magnetic sensor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=566391&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [magnetic](../../navigation/functional_block/sensor/magnetic/README.md) / [si7211](../../navigation/functional_block/sensor/magnetic/si7211/README.md) / [example_0001](../functional_block_sensor_magnetic_si7211/example/example_0001/README.md)<br>↳ Local bypass · C1 0.1uF · VCC to GND | [U1 SI7211-B-00-IV](https://oom.lt/electronic_ic_sensor_hall_effect_sot_23_5_silicon_labs_si7211_b_00_iv) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
-### Connector blocks
+<a name="circuit-2"></a>
+### Power and data header · K1 · 3 pads
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Analog Hall output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=566391&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1305](../functional_block_connector_header/example/example_1305/README.md) | [K1 HEADER_MALE_3X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B2 · Power and data header · K1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=566391&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1305](../functional_block_connector_header/example/example_1305/README.md)<br>K1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) | [K1 HEADER_MALE_3X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

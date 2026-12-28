@@ -53,25 +53,39 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=58af3b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_dc_dc_converter_breakout_spark_fun_dc_dc_converter_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [module](../../navigation/board_pattern/power_converter/module/README.md) / [sparkfun](../../navigation/board_pattern/power_converter/module/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [module](../../navigation/board_pattern/power_converter/module/README.md) / [example_0001](../board_pattern_power_converter_module/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun DC DC Converter Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun DC DC Converter Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Power supply](#power-supply-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Input bypass capacitor](../component_role_power_supply_input_bypass_capacitor/example/example_0204/README.md) · [Output bypass capacitor](../component_role_power_supply_output_bypass_capacitor/example/example_0218/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0277/README.md) |
 
-### Power supply blocks
+[Switching converter](#circuit-1) | [Enable](#circuit-2) | [Power and data header](#circuit-3)
+
+<a name="circuit-1"></a>
+### Switching converter · U1 · DC-DC_CONVERTER
+
+A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · MODULE](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=58af3b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [module](../../navigation/functional_block/power_supply/switching_converter/module/README.md) / [example_0001](../functional_block_power_supply_switching_converter_module/example/example_0001/README.md) | U1 DC-DC_CONVERTER (unmatched) · C2 22uF-35v (unmatched) · C1 100uF-25V (unmatched) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R2 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) |
-| [B2 · ON/OFF control](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=58af3b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [enable](../../navigation/functional_block/power_supply/enable/README.md) / [example_0023](../functional_block_power_supply_enable/example/example_0023/README.md) | Q1 MOSFET-NCHANNELSMD (unmatched) · [R1 22K](https://oom.lt/electronic_resistor_0603_22000_ohm) |
+| [B1 · Switching converter · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=58af3b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [module](../../navigation/functional_block/power_supply/switching_converter/module/README.md) / [example_0001](../functional_block_power_supply_switching_converter_module/example/example_0001/README.md)<br>↳ Input bypass · C2 22uF-35v · VIN to GND<br>↳ Output bypass · C1 100uF-25V · VOUT to GND<br>↳ Output bypass · C3 0.1uF · VOUT to GND | U1 DC-DC_CONVERTER (unmatched) · C2 22uF-35v (unmatched) · C1 100uF-25V (unmatched) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R2 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) |
 
-### Connector blocks
+<a name="circuit-2"></a>
+### Enable · Q1 · MOSFET-NCHANNELSMD
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=58af3b&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1894](../functional_block_connector_header/example/example_1894/README.md) | [OUT0 M03PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
-| [B4 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=58af3b&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1895](../functional_block_connector_header/example/example_1895/README.md) | [IN0 M05PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+| [B2 · Enable · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=58af3b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [enable](../../navigation/functional_block/power_supply/enable/README.md) / [example_0023](../functional_block_power_supply_enable/example/example_0023/README.md) | Q1 MOSFET-NCHANNELSMD (unmatched) · [R1 22K](https://oom.lt/electronic_resistor_0603_22000_ohm) |
+
+<a name="circuit-3"></a>
+### Power and data header · 3 pads · 2.54 mm · 5 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Power and data header · OUT0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=58af3b&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1894](../functional_block_connector_header/example/example_1894/README.md)<br>OUT0 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [OUT0 M03PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B4 · Power and data header · IN0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=58af3b&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1895](../functional_block_connector_header/example/example_1895/README.md)<br>IN0 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [IN0 M05PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

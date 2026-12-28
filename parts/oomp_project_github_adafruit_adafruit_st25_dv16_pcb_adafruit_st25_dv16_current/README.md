@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **8 of 11 eligible references (72.7%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 22 other references. The PCB contains 20 footprints. The last render placed 6 component models.
+OOMP matched **8 of 11 eligible references (72.7%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 22 other references. The PCB contains 20 footprints. The last render placed 6 component models. Check model coverage for RF1, ANT1, R3. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -76,43 +76,66 @@ The last fabrication report lists **59 DRC violations** (21 errors and 38 warnin
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1a6b8b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_st25_dv16_pcb_adafruit_st25_dv16_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [nfc](../../navigation/board_pattern/radio/nfc/README.md) / [i2c](../../navigation/board_pattern/radio/nfc/i2c/README.md) / [adafruit](../../navigation/board_pattern/radio/nfc/i2c/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [nfc](../../navigation/board_pattern/radio/nfc/README.md) / [i2c](../../navigation/board_pattern/radio/nfc/i2c/README.md) / [example_0001](../board_pattern_radio_nfc_i2c/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit ST25 DV16 modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit ST25 DV16 modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks) | [Configuration](#configuration-blocks) | [Communication](#communication-blocks) | [Indicator](#indicator-blocks) | [Power supply](#power-supply-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0122/README.md) |
+| [Connector standard](../connector_standard/README.md) | [STEMMA QT](../connector_standard_i2c_stemma_qt/example/example_0038/README.md) |
+| [Component role](../component_role/README.md) | [Indicator LED](../component_role_indicator_led/example/example_0101/README.md) |
 
-### Connector blocks
+[I²C · JST SH](#circuit-1) | [Resistor network](#circuit-2) | [Radio](#circuit-3) | [Radio](#circuit-4) | [Power](#circuit-5) | [VCC rail bypass](#circuit-6)
+
+<a name="circuit-1"></a>
+### I²C · JST SH · CONN3 · 4 pads · 1 mm
+
+This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · I2C access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1a6b8b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [stemma_qt](../../navigation/functional_block/connector/i2c/stemma_qt/README.md) / [example_0027](../functional_block_connector_i2c_stemma_qt/example/example_0027/README.md) | [CONN3 STEMMA_I2C_QT](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) · [CONN4 STEMMA_I2C_QT](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) · [JP1 HEADER-1X670MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B1 · I²C · JST SH · CONN3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1a6b8b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [stemma_qt](../../navigation/functional_block/connector/i2c/stemma_qt/README.md) / [example_0027](../functional_block_connector_i2c_stemma_qt/example/example_0027/README.md)<br>CONN3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [jst](../../navigation/functional_block/connector/i2c/jst/README.md) / [sh](../../navigation/functional_block/connector/i2c/jst/sh/README.md) / [1_mm](../../navigation/functional_block/connector/i2c/jst/sh/1_mm/README.md)<br>CONN4 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [jst](../../navigation/functional_block/connector/i2c/jst/README.md) / [sh](../../navigation/functional_block/connector/i2c/jst/sh/README.md) / [1_mm](../../navigation/functional_block/connector/i2c/jst/sh/1_mm/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [header](../../navigation/functional_block/connector/i2c/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/i2c/header/2_54_mm/README.md) | [CONN3 STEMMA_I2C_QT](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) · [CONN4 STEMMA_I2C_QT](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) · [JP1 HEADER-1X670MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
 
-### Configuration blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Resistor array](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1a6b8b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0040](../functional_block_configuration_resistor_network/example/example_0040/README.md) | R3 10K (unmatched) |
-
-### Communication blocks
+<a name="circuit-2"></a>
+### Resistor network · R3 · 10K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Antenna](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1a6b8b&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [radio](../../navigation/functional_block/communication/radio/README.md) / [antenna](../../navigation/functional_block/communication/radio/antenna/README.md) / [example_0001](../functional_block_communication_radio_antenna/example/example_0001/README.md) | ANT1 NFC_ANTENNA_25X15 (unmatched) |
-| [B4 · St25dv](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1a6b8b&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [radio](../../navigation/functional_block/communication/radio/README.md) / [nfc](../../navigation/functional_block/communication/radio/nfc/README.md) / [st25dv](../../navigation/functional_block/communication/radio/nfc/st25dv/README.md) / [example_0001](../functional_block_communication_radio_nfc_st25dv/example/example_0001/README.md) | RF1 ST25DVXX_TSSOP (unmatched) |
+| [B2 · Resistor network · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1a6b8b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0040](../functional_block_configuration_resistor_network/example/example_0040/README.md) | R3 10K (unmatched) |
 
-### Indicator blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B5 · Power](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1a6b8b&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0012](../functional_block_indicator_status_power/example/example_0012/README.md) | [D1 GREEN](https://oom.lt/electronic_led_0603_green) |
-
-### Power supply blocks
+<a name="circuit-3"></a>
+### Radio · ANT1 · NFC_ANTENNA_25X15
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1a6b8b&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0679](../functional_block_power_supply_bypass/example/example_0679/README.md) | [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
-| [B7 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1a6b8b&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0680](../functional_block_power_supply_bypass/example/example_0680/README.md) | [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B3 · Radio · ANT1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1a6b8b&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [radio](../../navigation/functional_block/communication/radio/README.md) / [antenna](../../navigation/functional_block/communication/radio/antenna/README.md) / [example_0001](../functional_block_communication_radio_antenna/example/example_0001/README.md) | ANT1 NFC_ANTENNA_25X15 (unmatched) |
+
+<a name="circuit-4"></a>
+### Radio · RF1 · ST25DVXX_TSSOP
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Radio · RF1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1a6b8b&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [radio](../../navigation/functional_block/communication/radio/README.md) / [nfc](../../navigation/functional_block/communication/radio/nfc/README.md) / [st25dv](../../navigation/functional_block/communication/radio/nfc/st25dv/README.md) / [example_0001](../functional_block_communication_radio_nfc_st25dv/example/example_0001/README.md) | RF1 ST25DVXX_TSSOP (unmatched) |
+
+<a name="circuit-5"></a>
+### Power · D1 · GREEN
+
+The indicator makes the state of a supply or signal visible.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Power · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1a6b8b&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0012](../functional_block_indicator_status_power/example/example_0012/README.md) | [D1 GREEN](https://oom.lt/electronic_led_0603_green) |
+
+<a name="circuit-6"></a>
+### VCC rail bypass · 0.1uF · 10uF
+
+A bypass capacitor sits between a rail and its return.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · VCC rail bypass · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1a6b8b&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0679](../functional_block_power_supply_bypass/example/example_0679/README.md) | [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B7 · VCC rail bypass · C3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1a6b8b&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0680](../functional_block_power_supply_bypass/example/example_0680/README.md) | [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

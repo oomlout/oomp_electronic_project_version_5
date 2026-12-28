@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **2 of 5 eligible references (40.0%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 1 other references. The PCB contains 6 footprints. The last render placed 2 component models.
+OOMP matched **2 of 5 eligible references (40.0%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 1 other references. The PCB contains 6 footprints. The last render placed 2 component models. Check model coverage for U$1, Q1, Q2.
 
 ### Matched parts
 
@@ -71,21 +71,28 @@ The last fabrication report lists **19 DRC violations** (8 errors and 11 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f1c482) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_6_pin_sot_23_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [adafruit](../../navigation/board_pattern/passive_adapter/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [example_0056](../board_pattern_passive_adapter/example/example_0056/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="6 pin SOT 23 modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="6 pin SOT 23 modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks)
+[Header](#circuit-1) | [Package adapter](#circuit-2)
 
-### Connector blocks
+<a name="circuit-1"></a>
+### Header · 2 × 3 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f1c482&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1207](../functional_block_connector_header/example/example_1207/README.md) | [JP1 PINHD-1X3CB](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
-| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f1c482&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1208](../functional_block_connector_header/example/example_1208/README.md) | [JP2 PINHD-1X3CB](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
-| [B3 · Package adapter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f1c482&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [package_adapter](../../navigation/functional_block/connector/package_adapter/README.md) / [example_0024](../functional_block_connector_package_adapter/example/example_0024/README.md) | U$1 LT3426 (unmatched) |
-| [B4 · Package adapter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f1c482&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [package_adapter](../../navigation/functional_block/connector/package_adapter/README.md) / [example_0025](../functional_block_connector_package_adapter/example/example_0025/README.md) | Q1 MOSFET-NREFLOW (unmatched) |
-| [B5 · Package adapter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f1c482&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [package_adapter](../../navigation/functional_block/connector/package_adapter/README.md) / [example_0026](../functional_block_connector_package_adapter/example/example_0026/README.md) | Q2 MOSFET-NREFLOW (unmatched) |
+| [B1 · Header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f1c482&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1207](../functional_block_connector_header/example/example_1207/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/unclassified/header/2_54_mm/README.md) | [JP1 PINHD-1X3CB](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B2 · Header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f1c482&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1208](../functional_block_connector_header/example/example_1208/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/unclassified/header/2_54_mm/README.md) | [JP2 PINHD-1X3CB](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+
+<a name="circuit-2"></a>
+### Package adapter · 2 × MOSFET-NREFLOW · LT3426
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Package adapter · U$1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f1c482&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [package_adapter](../../navigation/functional_block/connector/package_adapter/README.md) / [example_0024](../functional_block_connector_package_adapter/example/example_0024/README.md) | U$1 LT3426 (unmatched) |
+| [B4 · Package adapter · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f1c482&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [package_adapter](../../navigation/functional_block/connector/package_adapter/README.md) / [example_0025](../functional_block_connector_package_adapter/example/example_0025/README.md) | Q1 MOSFET-NREFLOW (unmatched) |
+| [B5 · Package adapter · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f1c482&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [package_adapter](../../navigation/functional_block/connector/package_adapter/README.md) / [example_0026](../functional_block_connector_package_adapter/example/example_0026/README.md) | Q2 MOSFET-NREFLOW (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

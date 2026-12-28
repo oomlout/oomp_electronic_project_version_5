@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **11 of 12 eligible references (91.7%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 23 other references. The PCB contains 21 footprints. The last render placed 9 component models.
+OOMP matched **11 of 12 eligible references (91.7%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 23 other references. The PCB contains 21 footprints. The last render placed 9 component models. Check model coverage for U1. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -72,53 +72,73 @@ The last fabrication report lists **138 DRC violations** (89 errors and 49 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce29e4) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_tca9548_a_i2_c_multiplexer_pcb_adafruit_tca9548_a_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [i2c_multiplexer](../../navigation/board_pattern/interface/i2c_multiplexer/README.md) / [adafruit](../../navigation/board_pattern/interface/i2c_multiplexer/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [i2c_multiplexer](../../navigation/board_pattern/interface/i2c_multiplexer/README.md) / [example_0001](../board_pattern_interface_i2c_multiplexer/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit TCA9548 A modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit TCA9548 A modules">](oomp_normalized/presentation/module_square.svg)
 
-[Communication](#communication-blocks) | [Analog](#analog-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks) | [Power supply](#power-supply-blocks) | [Programming](#programming-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Reset bias resistor](../component_role_programming_reset_bias_resistor/example/example_0297/README.md) |
 
-### Communication blocks
+[Pullups · I²C](#circuit-1) | [Rail bias](#circuit-2) | [Multiplexer · I²C](#circuit-3) | [Address](#circuit-4) | [I²C header](#circuit-5) | [VCC rail bypass](#circuit-6) | [Reset bias](#circuit-7)
+
+<a name="circuit-1"></a>
+### Pullups · I²C · R1 · 10K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Input pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce29e4&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0069](../functional_block_communication_i2c_pullups/example/example_0069/README.md) | [R1 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · SDAPU0 SOLDERJUMPERCLOSED (unmatched) · [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · SCLPU0 SOLDERJUMPERCLOSED (unmatched) |
-| [B5 · Multiplexer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce29e4&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [multiplexer](../../navigation/functional_block/communication/i2c/multiplexer/README.md) / [example_0002](../functional_block_communication_i2c_multiplexer/example/example_0002/README.md) | U1  TCA9548APWR (unmatched) |
+| [B1 · Pullups · I²C · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce29e4&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0069](../functional_block_communication_i2c_pullups/example/example_0069/README.md) | [R1 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · SDAPU0 SOLDERJUMPERCLOSED (unmatched) · [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · SCLPU0 SOLDERJUMPERCLOSED (unmatched) |
 
-### Analog blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce29e4&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0588](../functional_block_analog_rail_bias/example/example_0588/README.md) | [R3 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
-| [B3 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce29e4&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0589](../functional_block_analog_rail_bias/example/example_0589/README.md) | [R4 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
-| [B4 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce29e4&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0590](../functional_block_analog_rail_bias/example/example_0590/README.md) | [R5 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
-
-### Configuration blocks
+<a name="circuit-2"></a>
+### Rail bias · 3 × 10K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Address](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce29e4&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0010](../functional_block_configuration_address/example/example_0010/README.md) | A2 SOLDERJUMPER (unmatched) |
-| [B7 · Address](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce29e4&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0115](../functional_block_configuration_address/example/example_0115/README.md) | A0 SOLDERJUMPER (unmatched) |
-| [B8 · Address](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce29e4&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0116](../functional_block_configuration_address/example/example_0116/README.md) | A1 SOLDERJUMPER (unmatched) |
+| [B2 · Rail bias · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce29e4&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0588](../functional_block_analog_rail_bias/example/example_0588/README.md) | [R3 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B3 · Rail bias · R4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce29e4&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0589](../functional_block_analog_rail_bias/example/example_0589/README.md) | [R4 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B4 · Rail bias · R5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce29e4&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0590](../functional_block_analog_rail_bias/example/example_0590/README.md) | [R5 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B9 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce29e4&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1054](../functional_block_connector_header/example/example_1054/README.md) | [JP1 HEADER-1X12](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_12_pin) |
-| [B10 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce29e4&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1055](../functional_block_connector_header/example/example_1055/README.md) | [JP3 HEADER-1X12](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_12_pin) |
-
-### Power supply blocks
+<a name="circuit-3"></a>
+### Multiplexer · I²C · U1 ·  TCA9548APWR
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B11 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce29e4&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0680](../functional_block_power_supply_bypass/example/example_0680/README.md) | [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B5 · Multiplexer · I²C · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce29e4&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [multiplexer](../../navigation/functional_block/communication/i2c/multiplexer/README.md) / [example_0002](../functional_block_communication_i2c_multiplexer/example/example_0002/README.md) | U1  TCA9548APWR (unmatched) |
 
-### Programming blocks
+<a name="circuit-4"></a>
+### Address · 3 × SOLDERJUMPER
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B12 · Reset bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce29e4&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset_bias](../../navigation/functional_block/programming/reset_bias/README.md) / [example_0064](../functional_block_programming_reset_bias/example/example_0064/README.md) | [R6 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B6 · Address · A2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce29e4&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0010](../functional_block_configuration_address/example/example_0010/README.md) | A2 SOLDERJUMPER (unmatched) |
+| [B7 · Address · A0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce29e4&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0115](../functional_block_configuration_address/example/example_0115/README.md) | A0 SOLDERJUMPER (unmatched) |
+| [B8 · Address · A1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce29e4&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0116](../functional_block_configuration_address/example/example_0116/README.md) | A1 SOLDERJUMPER (unmatched) |
+
+<a name="circuit-5"></a>
+### I²C header · 2 × 12 pads · 2.54 mm
+
+This connector exposes the I²C clock and data lines.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · I²C header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce29e4&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1054](../functional_block_connector_header/example/example_1054/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [header](../../navigation/functional_block/connector/i2c/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/i2c/header/2_54_mm/README.md) | [JP1 HEADER-1X12](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_12_pin) |
+| [B10 · I²C header · JP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce29e4&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1055](../functional_block_connector_header/example/example_1055/README.md)<br>JP3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [header](../../navigation/functional_block/connector/i2c/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/i2c/header/2_54_mm/README.md) | [JP3 HEADER-1X12](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_12_pin) |
+
+<a name="circuit-6"></a>
+### VCC rail bypass · C1 · 10uF
+
+A bypass capacitor sits between a rail and its return.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B11 · VCC rail bypass · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce29e4&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0680](../functional_block_power_supply_bypass/example/example_0680/README.md) | [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+<a name="circuit-7"></a>
+### Reset bias · R6 · 10K
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B12 · Reset bias · R6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce29e4&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset_bias](../../navigation/functional_block/programming/reset_bias/README.md) / [example_0064](../functional_block_programming_reset_bias/example/example_0064/README.md) | [R6 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

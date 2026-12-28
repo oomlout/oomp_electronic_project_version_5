@@ -54,41 +54,72 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d5fb5a) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_mini_moto_spark_fun_mini_moto_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [sparkfun](../../navigation/board_pattern/driver/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [example_0010](../board_pattern_driver/example/example_0010/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Mini Moto modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Mini Moto modules">](oomp_normalized/presentation/module_square.svg)
 
-[Drive](#drive-blocks) | [Configuration](#configuration-blocks) | [Communication](#communication-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0849/README.md) |
+| [Component role](../component_role/README.md) | [Address strap](../component_role_communication_i2c_address_strap/example/example_0128/README.md) · [I²C bus pull-up resistor](../component_role_communication_i2c_bus_pull_up_resistor/example/example_0405/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0767/README.md) |
 
-### Drive blocks
+[Motor](#circuit-1) | [Address](#circuit-2) | [Pullups · I²C](#circuit-3) | [Power header](#circuit-4) | [Bridge outputs header](#circuit-5) | [I²C header](#circuit-6) | [Terminal](#circuit-7)
+
+<a name="circuit-1"></a>
+### Motor · U1 · DRV8830
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · DRV8830 bridge](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d5fb5a&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [drv8830](../../navigation/functional_block/drive/motor/drv8830/README.md) / [example_0001](../functional_block_drive_motor_drv8830/example/example_0001/README.md) | U1 DRV8830 (unmatched) · [R3 0.22](https://oom.lt/electronic_resistor_0805_0_22_ohm) · [R4 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B1 · Motor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d5fb5a&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [drv8830](../../navigation/functional_block/drive/motor/drv8830/README.md) / [example_0001](../functional_block_drive_motor_drv8830/example/example_0001/README.md)<br>↳ Local bypass · C1 0.1uF · VCC to GND | U1 DRV8830 (unmatched) · [R3 0.22](https://oom.lt/electronic_resistor_0805_0_22_ohm) · [R4 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
-### Configuration blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Address links](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d5fb5a&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0246](../functional_block_configuration_address/example/example_0246/README.md) | JP1 JUMPER-31-2 (unmatched) · JP2 JUMPER-31-2 (unmatched) · [R5 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
-
-### Communication blocks
+<a name="circuit-2"></a>
+### Address · JP1 · JUMPER-31-2
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d5fb5a&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0312](../functional_block_communication_i2c_pullups/example/example_0312/README.md) | [R1 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R2 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+| [B2 · Address · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d5fb5a&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0246](../functional_block_configuration_address/example/example_0246/README.md) | JP1 JUMPER-31-2 (unmatched) · JP2 JUMPER-31-2 (unmatched) · [R5 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
 
-### Connector blocks
+<a name="circuit-3"></a>
+### Pullups · I²C · R1 · 1K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Bridge supply](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d5fb5a&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2718](../functional_block_connector_header/example/example_2718/README.md) | [J1 M02PTH3](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
-| [B5 · Bridge supply](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d5fb5a&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2718](../functional_block_connector_header/example/example_2718/README.md) | [J3 M02PTH3](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
-| [B6 · Bridge outputs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d5fb5a&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2719](../functional_block_connector_header/example/example_2719/README.md) | [J5 M02PTH3](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
-| [B7 · Motor bus and fault](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d5fb5a&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2720](../functional_block_connector_header/example/example_2720/README.md) | J7 M04X2 (unmatched) |
-| [B8 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d5fb5a&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0236](../functional_block_connector_terminal/example/example_0236/README.md) | J2 M023.5MM (unmatched) |
-| [B9 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d5fb5a&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0236](../functional_block_connector_terminal/example/example_0236/README.md) | J4 M023.5MM (unmatched) |
-| [B10 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d5fb5a&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0237](../functional_block_connector_terminal/example/example_0237/README.md) | J6 M023.5MM (unmatched) |
+| [B3 · Pullups · I²C · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d5fb5a&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0312](../functional_block_communication_i2c_pullups/example/example_0312/README.md) | [R1 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R2 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+
+<a name="circuit-4"></a>
+### Power header · 2 × 2 pads · 2.54 mm
+
+The connector carries power.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Power header · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d5fb5a&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2718](../functional_block_connector_header/example/example_2718/README.md)<br>J1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [header](../../navigation/functional_block/connector/power/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power/header/2_54_mm/README.md) | [J1 M02PTH3](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+| [B5 · Power header · J3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d5fb5a&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2718](../functional_block_connector_header/example/example_2718/README.md)<br>J3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [header](../../navigation/functional_block/connector/power/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power/header/2_54_mm/README.md) | [J3 M02PTH3](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+
+<a name="circuit-5"></a>
+### Bridge outputs header · J5 · 2 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Bridge outputs header · J5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d5fb5a&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2719](../functional_block_connector_header/example/example_2719/README.md)<br>J5 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/unclassified/header/2_54_mm/README.md) | [J5 M02PTH3](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+
+<a name="circuit-6"></a>
+### I²C header · J7 · 2 × 4 · 2.54 mm
+
+This connector exposes the I²C clock and data lines.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · I²C header · J7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d5fb5a&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2720](../functional_block_connector_header/example/example_2720/README.md)<br>J7 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [header](../../navigation/functional_block/connector/i2c/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/i2c/header/2_54_mm/README.md) / [dual_row](../../navigation/functional_block/connector/i2c/header/2_54_mm/dual_row/README.md) | J7 M04X2 (unmatched) |
+
+<a name="circuit-7"></a>
+### Terminal · 3 × M023.5MM
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Terminal · J2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d5fb5a&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0236](../functional_block_connector_terminal/example/example_0236/README.md) | J2 M023.5MM (unmatched) |
+| [B9 · Terminal · J4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d5fb5a&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0236](../functional_block_connector_terminal/example/example_0236/README.md) | J4 M023.5MM (unmatched) |
+| [B10 · Terminal · J6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d5fb5a&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0237](../functional_block_connector_terminal/example/example_0237/README.md) | J6 M023.5MM (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

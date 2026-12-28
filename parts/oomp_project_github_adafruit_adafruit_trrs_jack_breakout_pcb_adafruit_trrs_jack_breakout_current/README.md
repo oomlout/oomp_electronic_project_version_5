@@ -70,18 +70,25 @@ The last fabrication report lists **22 DRC violations** (2 errors and 20 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d8dc85) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_trrs_jack_breakout_pcb_adafruit_trrs_jack_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [adafruit](../../navigation/board_pattern/passive_adapter/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [example_0051](../board_pattern_passive_adapter/example/example_0051/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit TRRS Jack Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit TRRS Jack Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks)
+[Trrs](#circuit-1) | [Data only header](#circuit-2)
 
-### Connector blocks
+<a name="circuit-1"></a>
+### Trrs · X1 · TRRS_2SWITCH_PJ332A
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Trrs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d8dc85&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [audio](../../navigation/functional_block/connector/audio/README.md) / [trrs](../../navigation/functional_block/connector/audio/trrs/README.md) / [example_0003](../functional_block_connector_audio_trrs/example/example_0003/README.md) | X1 TRRS_2SWITCH_PJ332A (unmatched) |
-| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d8dc85&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1099](../functional_block_connector_header/example/example_1099/README.md) | [JP1 HEADER-1X670MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B1 · Trrs · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d8dc85&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [audio](../../navigation/functional_block/connector/audio/README.md) / [trrs](../../navigation/functional_block/connector/audio/trrs/README.md) / [example_0003](../functional_block_connector_audio_trrs/example/example_0003/README.md) | X1 TRRS_2SWITCH_PJ332A (unmatched) |
+
+<a name="circuit-2"></a>
+### Data only header · JP1 · 6 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Data only header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d8dc85&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1099](../functional_block_connector_header/example/example_1099/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/data/header/2_54_mm/README.md) | [JP1 HEADER-1X670MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

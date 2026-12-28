@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **24 of 24 eligible references (100.0%)**. Those matches cover 15 distinct catalogue entries. The matcher excluded 50 other references. The PCB contains 58 footprints. The last render placed 14 component models.
+OOMP matched **24 of 24 eligible references (100.0%)**. Those matches cover 15 distinct catalogue entries. The matcher excluded 50 other references. The PCB contains 58 footprints. The last render placed 14 component models. Check model coverage for K4, —, U1, —, —, K3, —, U2, K1, —, L1, —, —, —, —, —, —, —, —, —, —, —, —, —, —, —, —, —, —. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -73,59 +73,81 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=310297) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_soldered_electronics_hydrogen_sulfide_sensor_mq136_breakout_with_easy_c_hardware_design_sensor_gas_mq136_easyc_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [soldered_electronics](../../navigation/board_pattern/sensor_breakout/i2c/soldered_electronics/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0061](../board_pattern_sensor_breakout_i2c/example/example_0061/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="MQ136 Breakout easyC modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="MQ136 Breakout easyC modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks) | [Level translation](#level-translation-blocks) | [Controller](#controller-blocks) | [Power supply](#power-supply-blocks) | [Sensor](#sensor-blocks) | [Configuration](#configuration-blocks) | [Programming](#programming-blocks) | [Indicator](#indicator-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0206/README.md) · [UPDI](../interface_programming_updi/example/example_0015/README.md) |
+| [Connector standard](../connector_standard/README.md) | [easyC](../connector_standard_i2c_easyc/example/example_0011/README.md) |
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0151/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0177/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0183/README.md) · [Output bypass capacitor](../component_role_power_supply_output_bypass_capacitor/example/example_0119/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0155/README.md) |
 
-### Connector blocks
+[Easyc · I²C](#circuit-1) | [I²C level shift](#circuit-2) | [Microcontroller](#circuit-3) | [Switching converter](#circuit-4) | [Gas sensor](#circuit-5) | [Address](#circuit-6) | [Updi](#circuit-7) | [D0 light](#circuit-8)
+
+<a name="circuit-1"></a>
+### Easyc · I²C · K1 · easyC-SMD
+
+This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Bus access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=310297&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [easyc](../../navigation/functional_block/connector/i2c/easyc/README.md) / [example_0006](../functional_block_connector_i2c_easyc/example/example_0006/README.md) | [K1 easyC-SMD](https://oom.lt/electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf) (candidate) · [K3 easyC-SMD](https://oom.lt/electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf) (candidate) |
+| [B1 · Easyc · I²C · K1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=310297&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [easyc](../../navigation/functional_block/connector/i2c/easyc/README.md) / [example_0006](../functional_block_connector_i2c_easyc/example/example_0006/README.md) | [K1 easyC-SMD](https://oom.lt/electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf) · [K3 easyC-SMD](https://oom.lt/electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf) |
 
-### Level translation blocks
+<a name="circuit-2"></a>
+### I²C level shift · U2 · NMOS-DUAL
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Level shift](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=310297&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [mosfet](../../navigation/functional_block/level_translation/mosfet/README.md) / [dual_i2c](../../navigation/functional_block/level_translation/mosfet/dual_i2c/README.md) / [example_0056](../functional_block_level_translation_mosfet_dual_i2c/example/example_0056/README.md) | [U2 NMOS-DUAL](https://oom.lt/electronic_transistor_sot_363_6_mosfet_n_channel_dual) · [R5 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R3 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R2 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R4 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · JP2 SMD_JUMPER_3_PAD_TRACE (unmatched) · JP1 SMD_JUMPER_3_PAD_TRACE (unmatched) |
-
-### Controller blocks
+The MOSFET circuit connects signals that use different logic voltages.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · ATtiny404](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=310297&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [avr](../../navigation/functional_block/controller/microcontroller/avr/README.md) / [attiny404](../../navigation/functional_block/controller/microcontroller/avr/attiny404/README.md) / [example_0005](../functional_block_controller_microcontroller_avr_attiny404/example/example_0005/README.md) | [U4 ATTINY404-SSNR](https://oom.lt/electronic_ic_microcontroller_8_bit_avr_soic_14_microchip_attiny404_ssnr) · [C4 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B2 · I²C level shift · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=310297&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [mosfet](../../navigation/functional_block/level_translation/mosfet/README.md) / [dual_i2c](../../navigation/functional_block/level_translation/mosfet/dual_i2c/README.md) / [example_0056](../functional_block_level_translation_mosfet_dual_i2c/example/example_0056/README.md) | [U2 NMOS-DUAL](https://oom.lt/electronic_transistor_sot_363_6_mosfet_n_channel_dual) · [R5 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R3 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R2 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R4 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · JP2 SMD_JUMPER_3_PAD_TRACE (unmatched) · JP1 SMD_JUMPER_3_PAD_TRACE (unmatched) |
 
-### Power supply blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B4 · TPS613222A](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=310297&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [tps613222a](../../navigation/functional_block/power_supply/switching_converter/boost/tps613222a/README.md) / [example_0002](../functional_block_power_supply_switching_converter_boost_tps613222a/example/example_0002/README.md) | [U3 TPS613222A](https://oom.lt/electronic_ic_power_management_boost_converter_sot_23_5_texas_instruments_tps613222a) · [L1 DFE201612E-2R2M=P2](https://oom.lt/electronic_inductor_0806_2_2_micro_henry) · [C3 C1608X7S1A475K080AC](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) (candidate) · [C1 CL10A226MPCNUBE](https://oom.lt/electronic_capacitor_0603_22_micro_farad) (candidate) · [C2 CL10A226MPCNUBE](https://oom.lt/electronic_capacitor_0603_22_micro_farad) (candidate) |
-
-### Sensor blocks
+<a name="circuit-3"></a>
+### Microcontroller · U4 · ATTINY404-SSNR
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · MQ-X](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=310297&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [gas](../../navigation/functional_block/sensor/gas/README.md) / [mq_series](../../navigation/functional_block/sensor/gas/mq_series/README.md) / [example_0002](../functional_block_sensor_gas_mq_series/example/example_0002/README.md) | [U1 MQ-X](https://oom.lt/electronic_sensor_mq_6_pin) · [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B3 · Microcontroller · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=310297&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [avr](../../navigation/functional_block/controller/microcontroller/avr/README.md) / [attiny404](../../navigation/functional_block/controller/microcontroller/avr/attiny404/README.md) / [example_0005](../functional_block_controller_microcontroller_avr_attiny404/example/example_0005/README.md)<br>↳ Local bypass · C4 100n · 5V to GND | [U4 ATTINY404-SSNR](https://oom.lt/electronic_ic_microcontroller_8_bit_avr_soic_14_microchip_attiny404_ssnr) · [C4 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
-### Configuration blocks
+<a name="circuit-4"></a>
+### Switching converter · U3 · TPS613222A
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B6 · Address](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=310297&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [switch](../../navigation/functional_block/configuration/address/switch/README.md) / [example_0001](../functional_block_configuration_address_switch/example/example_0001/README.md) | [K4 DSHP03TS-S](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_dshp03ts_s) (candidate) |
-
-### Programming blocks
+A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · UPDI](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=310297&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [updi](../../navigation/functional_block/programming/updi/README.md) / [example_0002](../functional_block_programming_updi/example/example_0002/README.md) | [K2 HEADER-UPDI](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B4 · Switching converter · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=310297&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [tps613222a](../../navigation/functional_block/power_supply/switching_converter/boost/tps613222a/README.md) / [example_0002](../functional_block_power_supply_switching_converter_boost_tps613222a/example/example_0002/README.md)<br>↳ Output bypass · C1 CL10A226MPCNUBE · 5V to GND<br>↳ Output bypass · C2 CL10A226MPCNUBE · 5V to GND | [U3 TPS613222A](https://oom.lt/electronic_ic_power_management_boost_converter_sot_23_5_texas_instruments_tps613222a) · [L1 DFE201612E-2R2M=P2](https://oom.lt/electronic_inductor_0806_2_2_micro_henry) · [C3 C1608X7S1A475K080AC](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) · [C1 CL10A226MPCNUBE](https://oom.lt/electronic_capacitor_0603_22_micro_farad) · [C2 CL10A226MPCNUBE](https://oom.lt/electronic_capacitor_0603_22_micro_farad) |
 
-### Indicator blocks
+<a name="circuit-5"></a>
+### Gas sensor · U1 · MQ-X
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B8 · D0 light](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=310297&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [output](../../navigation/functional_block/indicator/status/output/README.md) / [example_0002](../functional_block_indicator_status_output/example/example_0002/README.md) | [D1 purple](https://oom.lt/electronic_led_0402) · [R6 2k2](https://oom.lt/electronic_resistor_0402_2200_ohm) |
+| [B5 · Gas sensor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=310297&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [gas](../../navigation/functional_block/sensor/gas/README.md) / [mq_series](../../navigation/functional_block/sensor/gas/mq_series/README.md) / [example_0002](../functional_block_sensor_gas_mq_series/example/example_0002/README.md) | [U1 MQ-X](https://oom.lt/electronic_sensor_mq_6_pin) · [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+<a name="circuit-6"></a>
+### Address · K4 · DSHP03TS-S
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Address · K4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=310297&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [switch](../../navigation/functional_block/configuration/address/switch/README.md) / [example_0001](../functional_block_configuration_address_switch/example/example_0001/README.md) | [K4 DSHP03TS-S](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_dshp03ts_s) |
+
+<a name="circuit-7"></a>
+### Updi · K2 · HEADER-UPDI
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Updi · K2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=310297&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [updi](../../navigation/functional_block/programming/updi/README.md) / [example_0002](../functional_block_programming_updi/example/example_0002/README.md)<br>K2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [updi](../../navigation/functional_block/connector/updi/README.md) / [header](../../navigation/functional_block/connector/updi/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/updi/header/2_54_mm/README.md) | [K2 HEADER-UPDI](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+
+<a name="circuit-8"></a>
+### D0 light · D1 · purple
+
+The indicator makes the state of a supply or signal visible.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · D0 light · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=310297&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [output](../../navigation/functional_block/indicator/status/output/README.md) / [example_0002](../functional_block_indicator_status_output/example/example_0002/README.md) | [D1 purple](https://oom.lt/electronic_led_0402) · [R6 2k2](https://oom.lt/electronic_resistor_0402_2200_ohm) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

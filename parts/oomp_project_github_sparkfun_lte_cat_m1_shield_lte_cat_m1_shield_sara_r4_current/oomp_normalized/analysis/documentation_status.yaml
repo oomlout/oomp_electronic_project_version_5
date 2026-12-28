@@ -7,16 +7,42 @@ function:
 function_source: inferred
 complexity: complex
 interface:
-- USB
+- interface_digital_usb
 form_factor:
-- shield
-- Landscape
-block_part_id: []
-functional_blocks: pending
+- form_factor_arduino_uno
+block_part_id:
+- functional_block_analog_capacitor
+- functional_block_analog_diode
+- functional_block_analog_rail_bias
+- functional_block_analog_resistor
+- functional_block_analog_transistor
+- functional_block_battery_charger
+- functional_block_communication_antenna
+- functional_block_communication_cellular
+- functional_block_communication_rf_matching
+- functional_block_configuration_strap
+- functional_block_connector_battery
+- functional_block_connector_header
+- functional_block_connector_header_arduino
+- functional_block_connector_i2c_qwiic
+- functional_block_connector_rf
+- functional_block_connector_sim
+- functional_block_connector_usb
+- functional_block_indicator_activity
+- functional_block_indicator_status_power
+- functional_block_input_switch
+- functional_block_level_translation_integrated
+- functional_block_level_translation_integrated_txb0104
+- functional_block_power_supply_bypass
+- functional_block_power_supply_linear_regulator
+- functional_block_power_supply_linear_regulator_ap2112k
+- functional_block_programming_reset
+- functional_block_protection_transient_suppression
+functional_blocks: available
 width: 68.072
 height: 53.34
 components: 59
-pins: 58
+pins: 86
 layers: 2
 tracks: 641
 vias: 395
@@ -63,14 +89,17 @@ status:
     - parts/oomp_project_github_sparkfun_lte_cat_m1_shield_lte_cat_m1_shield_sara_r4_current/oomp_normalized/mcp_assets/routing.json
     next_action: Resolve blank pin nets against the schematic.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_sparkfun_lte_cat_m1_shield_lte_cat_m1_shield_sara_r4_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_sparkfun_lte_cat_m1_shield_lte_cat_m1_shield_sara_r4_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_sparkfun_lte_cat_m1_shield_lte_cat_m1_shield_sara_r4_current/oomp_normalized/presentation/previews/board.webp
     - parts/oomp_project_github_sparkfun_lte_cat_m1_shield_lte_cat_m1_shield_sara_r4_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_sparkfun_lte_cat_m1_shield_lte_cat_m1_shield_sara_r4_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -79,3 +108,17 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Landscape
+connector_standard:
+- connector_standard_expansion_arduino_uno
+component_role:
+- component_role_indicator_current_limiting_resistor
+- component_role_indicator_led
+- component_role_power_supply_input_bypass_capacitor
+- component_role_power_supply_local_bypass_capacitor
+- component_role_power_supply_output_bypass_capacitor
+- component_role_power_supply_regulating_element
+- component_role_programming_reset_switch
+board_pattern:
+- board_pattern_radio_cellular

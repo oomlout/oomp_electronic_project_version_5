@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **0 of 6 eligible references (0.0%)**. Those matches cover 0 distinct catalogue entries. The matcher excluded 2 other references. The PCB contains 8 footprints. The last render placed 0 component models.
+OOMP matched **0 of 6 eligible references (0.0%)**. Those matches cover 0 distinct catalogue entries. The matcher excluded 2 other references. The PCB contains 8 footprints. The last render placed 0 component models. Check model coverage for JP2, U$1, JP1, JP4, JP3, U$2.
 
 ### Matched parts
 
@@ -70,22 +70,29 @@ The last fabrication report lists **105 DRC violations** (14 errors and 91 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8d04d2) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_14_pin_soic_tssop_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [adafruit](../../navigation/board_pattern/passive_adapter/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [example_0029](../board_pattern_passive_adapter/example/example_0029/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="14 pin SOIC+TSSOP modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="14 pin SOIC+TSSOP modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks)
+[Package adapter](#circuit-1) | [Pad row](#circuit-2)
 
-### Connector blocks
+<a name="circuit-1"></a>
+### Package adapter · 14-PINSOIC-NW · 14-PINTSSOP-NW
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Package adapter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8d04d2&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [package_adapter](../../navigation/functional_block/connector/package_adapter/README.md) / [example_0008](../functional_block_connector_package_adapter/example/example_0008/README.md) | U$1 14-PINSOIC-NW (unmatched) |
-| [B2 · Package adapter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8d04d2&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [package_adapter](../../navigation/functional_block/connector/package_adapter/README.md) / [example_0009](../functional_block_connector_package_adapter/example/example_0009/README.md) | U$2 14-PINTSSOP-NW (unmatched) |
-| [B3 · Pad row](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8d04d2&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [pad_row](../../navigation/functional_block/connector/pad_row/README.md) / [example_0011](../functional_block_connector_pad_row/example/example_0011/README.md) | JP1 PADS-3 (unmatched) |
-| [B4 · Pad row](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8d04d2&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [pad_row](../../navigation/functional_block/connector/pad_row/README.md) / [example_0012](../functional_block_connector_pad_row/example/example_0012/README.md) | JP2 PADS-3 (unmatched) |
-| [B5 · Pad row](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8d04d2&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [pad_row](../../navigation/functional_block/connector/pad_row/README.md) / [example_0013](../functional_block_connector_pad_row/example/example_0013/README.md) | JP3 PADS-4 (unmatched) |
-| [B6 · Pad row](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8d04d2&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [pad_row](../../navigation/functional_block/connector/pad_row/README.md) / [example_0014](../functional_block_connector_pad_row/example/example_0014/README.md) | JP4 PADS-4 (unmatched) |
+| [B1 · Package adapter · U$1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8d04d2&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [package_adapter](../../navigation/functional_block/connector/package_adapter/README.md) / [example_0008](../functional_block_connector_package_adapter/example/example_0008/README.md) | U$1 14-PINSOIC-NW (unmatched) |
+| [B2 · Package adapter · U$2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8d04d2&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [package_adapter](../../navigation/functional_block/connector/package_adapter/README.md) / [example_0009](../functional_block_connector_package_adapter/example/example_0009/README.md) | U$2 14-PINTSSOP-NW (unmatched) |
+
+<a name="circuit-2"></a>
+### Pad row · 2 × PADS-3 · 2 × PADS-4
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Pad row · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8d04d2&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [pad_row](../../navigation/functional_block/connector/pad_row/README.md) / [example_0011](../functional_block_connector_pad_row/example/example_0011/README.md) | JP1 PADS-3 (unmatched) |
+| [B4 · Pad row · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8d04d2&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [pad_row](../../navigation/functional_block/connector/pad_row/README.md) / [example_0012](../functional_block_connector_pad_row/example/example_0012/README.md) | JP2 PADS-3 (unmatched) |
+| [B5 · Pad row · JP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8d04d2&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [pad_row](../../navigation/functional_block/connector/pad_row/README.md) / [example_0013](../functional_block_connector_pad_row/example/example_0013/README.md) | JP3 PADS-4 (unmatched) |
+| [B6 · Pad row · JP4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8d04d2&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [pad_row](../../navigation/functional_block/connector/pad_row/README.md) / [example_0014](../functional_block_connector_pad_row/example/example_0014/README.md) | JP4 PADS-4 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

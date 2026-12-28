@@ -53,32 +53,61 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=713775) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_lipo_charger_basic_micro_usb_spark_fun_lipo_charger_basic_micro_usb_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [charger](../../navigation/board_pattern/battery/charger/README.md) / [sparkfun](../../navigation/board_pattern/battery/charger/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [charger](../../navigation/board_pattern/battery/charger/README.md) / [example_0012](../board_pattern_battery_charger/example/example_0012/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Lipo Charger Basic micro USB modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Lipo Charger Basic micro USB modules">](oomp_normalized/presentation/module_square.svg)
 
-[Battery](#battery-blocks) | [Indicator](#indicator-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0354/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0398/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0410/README.md) |
 
-### Battery blocks
+[Charger](#circuit-1) | [Charge program](#circuit-2) | [Activity](#circuit-3) | [Power · JST](#circuit-4) | [Power header](#circuit-5) | [USB](#circuit-6)
+
+<a name="circuit-1"></a>
+### Charger · U1 · MCP73831
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · MCP73831](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=713775&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charger](../../navigation/functional_block/battery/charger/README.md) / [mcp73831](../../navigation/functional_block/battery/charger/mcp73831/README.md) / [example_0050](../functional_block_battery_charger_mcp73831/example/example_0050/README.md) | U1 MCP73831 (unmatched) · [C3 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) · [C4 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) |
-| [B2 · PROG network](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=713775&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charge_program](../../navigation/functional_block/battery/charge_program/README.md) / [example_0024](../functional_block_battery_charge_program/example/example_0024/README.md) | [R4 2.0k](https://oom.lt/electronic_resistor_0603_2000_ohm) · R1 RESISTORPTH-1/4W-VERT-KIT (unmatched) |
+| [B1 · Charger · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=713775&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charger](../../navigation/functional_block/battery/charger/README.md) / [mcp73831](../../navigation/functional_block/battery/charger/mcp73831/README.md) / [example_0050](../functional_block_battery_charger_mcp73831/example/example_0050/README.md)<br>↳ Local bypass · C4 4.7uF · VCC to GND | U1 MCP73831 (unmatched) · [C3 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) · [C4 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) |
 
-### Indicator blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=713775&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0612](../functional_block_indicator_activity/example/example_0612/README.md) | [D11 RED](https://oom.lt/electronic_led_0603_red) · [R3 330](https://oom.lt/electronic_resistor_0603_330_ohm) |
-
-### Connector blocks
+<a name="circuit-2"></a>
+### Charge program · R4 · 2.0k
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Battery](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=713775&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [battery](../../navigation/functional_block/connector/battery/README.md) / [example_0060](../functional_block_connector_battery/example/example_0060/README.md) | JP1 JST (unmatched) |
-| [B5 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=713775&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2470](../functional_block_connector_header/example/example_2470/README.md) | [JP8 M02PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
-| [B6 · Usb](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=713775&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0274](../functional_block_connector_usb/example/example_0274/README.md) | [JP9 Micro USB](https://oom.lt/electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb) (candidate) |
+| [B2 · Charge program · R4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=713775&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charge_program](../../navigation/functional_block/battery/charge_program/README.md) / [example_0024](../functional_block_battery_charge_program/example/example_0024/README.md) | [R4 2.0k](https://oom.lt/electronic_resistor_0603_2000_ohm) · R1 RESISTORPTH-1/4W-VERT-KIT (unmatched) |
+
+<a name="circuit-3"></a>
+### Activity · D11 · RED
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Activity · D11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=713775&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0612](../functional_block_indicator_activity/example/example_0612/README.md) | [D11 RED](https://oom.lt/electronic_led_0603_red) · [R3 330](https://oom.lt/electronic_resistor_0603_330_ohm) |
+
+<a name="circuit-4"></a>
+### Power · JST · JP1 · 2 pads · 2 mm
+
+The connector carries power.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Power · JST · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=713775&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [battery](../../navigation/functional_block/connector/battery/README.md) / [example_0060](../functional_block_connector_battery/example/example_0060/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [jst](../../navigation/functional_block/connector/power/jst/README.md) / [2_mm](../../navigation/functional_block/connector/power/jst/2_mm/README.md) | JP1 JST (unmatched) |
+
+<a name="circuit-5"></a>
+### Power header · JP8 · 2 pads · 2.54 mm
+
+The connector carries power.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Power header · JP8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=713775&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2470](../functional_block_connector_header/example/example_2470/README.md)<br>JP8 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [header](../../navigation/functional_block/connector/power/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power/header/2_54_mm/README.md) | [JP8 M02PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+
+<a name="circuit-6"></a>
+### USB · JP9 · Micro USB
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · USB · JP9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=713775&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0274](../functional_block_connector_usb/example/example_0274/README.md) | [JP9 Micro USB](https://oom.lt/electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

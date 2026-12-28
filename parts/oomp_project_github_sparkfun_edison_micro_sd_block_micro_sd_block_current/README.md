@@ -48,30 +48,44 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc993e) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_edison_micro_sd_block_micro_sd_block_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [memory](../../navigation/board_pattern/memory/README.md) / [sd_card](../../navigation/board_pattern/memory/sd_card/README.md) / [sparkfun](../../navigation/board_pattern/memory/sd_card/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [memory](../../navigation/board_pattern/memory/README.md) / [sd_card](../../navigation/board_pattern/memory/sd_card/README.md) / [example_0001](../board_pattern_memory_sd_card/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Micro SD Block modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Micro SD Block modules">](oomp_normalized/presentation/module_square.svg)
 
-[Level translation](#level-translation-blocks) | [Connector](#connector-blocks) | [Memory](#memory-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0827/README.md) · [UART](../interface_digital_uart/example/example_0426/README.md) · [USB data](../interface_digital_usb/example/example_0295/README.md) |
+| [Component role](../component_role/README.md) | [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0743/README.md) |
 
-### Level translation blocks
+[Txb0108](#circuit-1) | [GPIO header](#circuit-2) | [Edison](#circuit-3) | [Removable](#circuit-4)
+
+<a name="circuit-1"></a>
+### Txb0108 · U4 · TXB0108
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Card translation](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc993e&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [txb0108](../../navigation/functional_block/level_translation/integrated/txb0108/README.md) / [example_0011](../functional_block_level_translation_integrated_txb0108/example/example_0011/README.md) | U4 TXB0108 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B1 · Txb0108 · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc993e&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [txb0108](../../navigation/functional_block/level_translation/integrated/txb0108/README.md) / [example_0011](../functional_block_level_translation_integrated_txb0108/example/example_0011/README.md)<br>↳ Local bypass · C1 0.1uF · 1.8V to GND | U4 TXB0108 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Edison](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc993e&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [edison](../../navigation/functional_block/connector/header/edison/README.md) / [example_0001](../functional_block_connector_header_edison/example/example_0001/README.md) | U3 EDISON_CONNECTOR_FULLHEADER (unmatched) |
-| [B3 · Edison](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc993e&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [host](../../navigation/functional_block/connector/host/README.md) / [edison](../../navigation/functional_block/connector/host/edison/README.md) / [example_0002](../functional_block_connector_host_edison/example/example_0002/README.md) | U2 EDISON_CONNECTOR_FULLMOUNTING_HOLES (unmatched) |
-
-### Memory blocks
+<a name="circuit-2"></a>
+### GPIO header · U3 · 2 × 37 · 0.4 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Removable](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc993e&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [removable](../../navigation/functional_block/memory/removable/README.md) / [example_0098](../functional_block_memory_removable/example/example_0098/README.md) | U1 USD-SOCKETNEW (unmatched) |
+| [B2 · GPIO header · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc993e&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [edison](../../navigation/functional_block/connector/header/edison/README.md) / [example_0001](../functional_block_connector_header_edison/example/example_0001/README.md)<br>U3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) / [0_4_mm](../../navigation/functional_block/connector/gpio/header/0_4_mm/README.md) / [dual_row](../../navigation/functional_block/connector/gpio/header/0_4_mm/dual_row/README.md) | U3 EDISON_CONNECTOR_FULLHEADER (unmatched) |
+
+<a name="circuit-3"></a>
+### Edison · U2 · EDISON_CONNECTOR_FULLMOUNTING_HOLES
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Edison · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc993e&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [host](../../navigation/functional_block/connector/host/README.md) / [edison](../../navigation/functional_block/connector/host/edison/README.md) / [example_0002](../functional_block_connector_host_edison/example/example_0002/README.md) | U2 EDISON_CONNECTOR_FULLMOUNTING_HOLES (unmatched) |
+
+<a name="circuit-4"></a>
+### Removable · U1 · USD-SOCKETNEW
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Removable · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc993e&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [removable](../../navigation/functional_block/memory/removable/README.md) / [example_0098](../functional_block_memory_removable/example/example_0098/README.md) | U1 USD-SOCKETNEW (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

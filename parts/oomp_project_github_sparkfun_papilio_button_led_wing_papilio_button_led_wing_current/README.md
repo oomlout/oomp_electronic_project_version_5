@@ -55,45 +55,61 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=98fb58) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_papilio_button_led_wing_papilio_button_led_wing_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [sparkfun](../../navigation/board_pattern/input/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [example_0021](../board_pattern_input/example/example_0021/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Papilio Button LED Wing modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Papilio Button LED Wing modules">](oomp_normalized/presentation/module_square.svg)
 
-[Indicator](#indicator-blocks) | [Analog](#analog-blocks) | [Connector](#connector-blocks) | [Input](#input-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0493/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0552/README.md) |
 
-### Indicator blocks
+[Activity](#circuit-1) | [Rail bias](#circuit-2) | [Power header](#circuit-3) | [GPIO header](#circuit-4) | [Switch](#circuit-5)
+
+<a name="circuit-1"></a>
+### Activity · Blue · Green + 2 more
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=98fb58&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0731](../functional_block_indicator_activity/example/example_0731/README.md) | [LED4 Blue](https://oom.lt/electronic_led_0603_blue) · [R4 220](https://oom.lt/electronic_resistor_0402_220_ohm) |
-| [B2 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=98fb58&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0732](../functional_block_indicator_activity/example/example_0732/README.md) | [LED3 Green](https://oom.lt/electronic_led_0603_green) · [R3 220](https://oom.lt/electronic_resistor_0402_220_ohm) |
-| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=98fb58&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0733](../functional_block_indicator_activity/example/example_0733/README.md) | [LED1 Red](https://oom.lt/electronic_led_0603_red) · [R1 220](https://oom.lt/electronic_resistor_0402_220_ohm) |
-| [B4 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=98fb58&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0734](../functional_block_indicator_activity/example/example_0734/README.md) | [LED2 Yellow](https://oom.lt/electronic_led_0603_yellow) · [R2 220](https://oom.lt/electronic_resistor_0402_220_ohm) |
+| [B1 · Activity · LED4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=98fb58&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0731](../functional_block_indicator_activity/example/example_0731/README.md) | [LED4 Blue](https://oom.lt/electronic_led_0603_blue) · [R4 220](https://oom.lt/electronic_resistor_0402_220_ohm) |
+| [B2 · Activity · LED3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=98fb58&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0732](../functional_block_indicator_activity/example/example_0732/README.md) | [LED3 Green](https://oom.lt/electronic_led_0603_green) · [R3 220](https://oom.lt/electronic_resistor_0402_220_ohm) |
+| [B3 · Activity · LED1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=98fb58&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0733](../functional_block_indicator_activity/example/example_0733/README.md) | [LED1 Red](https://oom.lt/electronic_led_0603_red) · [R1 220](https://oom.lt/electronic_resistor_0402_220_ohm) |
+| [B4 · Activity · LED2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=98fb58&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0734](../functional_block_indicator_activity/example/example_0734/README.md) | [LED2 Yellow](https://oom.lt/electronic_led_0603_yellow) · [R2 220](https://oom.lt/electronic_resistor_0402_220_ohm) |
 
-### Analog blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B5 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=98fb58&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1634](../functional_block_analog_rail_bias/example/example_1634/README.md) | [R5 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) |
-| [B6 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=98fb58&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1635](../functional_block_analog_rail_bias/example/example_1635/README.md) | [R6 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) |
-| [B7 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=98fb58&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1636](../functional_block_analog_rail_bias/example/example_1636/README.md) | [R7 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) |
-| [B8 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=98fb58&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1637](../functional_block_analog_rail_bias/example/example_1637/README.md) | [R8 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) |
-
-### Connector blocks
+<a name="circuit-2"></a>
+### Rail bias · 4 × 10k
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B9 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=98fb58&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2417](../functional_block_connector_header/example/example_2417/README.md) | [JP1 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
-| [B10 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=98fb58&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2418](../functional_block_connector_header/example/example_2418/README.md) | [JP2 M081X08](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+| [B5 · Rail bias · R5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=98fb58&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1634](../functional_block_analog_rail_bias/example/example_1634/README.md) | [R5 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) |
+| [B6 · Rail bias · R6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=98fb58&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1635](../functional_block_analog_rail_bias/example/example_1635/README.md) | [R6 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) |
+| [B7 · Rail bias · R7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=98fb58&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1636](../functional_block_analog_rail_bias/example/example_1636/README.md) | [R7 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) |
+| [B8 · Rail bias · R8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=98fb58&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1637](../functional_block_analog_rail_bias/example/example_1637/README.md) | [R8 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) |
 
-### Input blocks
+<a name="circuit-3"></a>
+### Power header · JP1 · 4 pads · 2.54 mm
+
+The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B11 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=98fb58&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0619](../functional_block_input_switch/example/example_0619/README.md) | S1 Button 1 (unmatched) |
-| [B12 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=98fb58&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0620](../functional_block_input_switch/example/example_0620/README.md) | S2 Button 2 (unmatched) |
-| [B13 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=98fb58&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0621](../functional_block_input_switch/example/example_0621/README.md) | S3 Button 3 (unmatched) |
-| [B14 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=98fb58&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0622](../functional_block_input_switch/example/example_0622/README.md) | S4 Button 4 (unmatched) |
+| [B9 · Power header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=98fb58&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2417](../functional_block_connector_header/example/example_2417/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [header](../../navigation/functional_block/connector/power/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power/header/2_54_mm/README.md) | [JP1 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+
+<a name="circuit-4"></a>
+### GPIO header · JP2 · 8 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · GPIO header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=98fb58&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2418](../functional_block_connector_header/example/example_2418/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/gpio/header/2_54_mm/README.md) | [JP2 M081X08](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+
+<a name="circuit-5"></a>
+### Switch · Button 1 · Button 2 + 2 more
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B11 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=98fb58&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0619](../functional_block_input_switch/example/example_0619/README.md) | S1 Button 1 (unmatched) |
+| [B12 · Switch · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=98fb58&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0620](../functional_block_input_switch/example/example_0620/README.md) | S2 Button 2 (unmatched) |
+| [B13 · Switch · S3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=98fb58&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0621](../functional_block_input_switch/example/example_0621/README.md) | S3 Button 3 (unmatched) |
+| [B14 · Switch · S4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=98fb58&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0622](../functional_block_input_switch/example/example_0622/README.md) | S4 Button 4 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

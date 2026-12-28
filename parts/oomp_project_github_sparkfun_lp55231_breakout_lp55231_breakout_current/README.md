@@ -55,58 +55,83 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_lp55231_breakout_lp55231_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [led_driver](../../navigation/board_pattern/lighting/led_driver/README.md) / [sparkfun](../../navigation/board_pattern/lighting/led_driver/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [led_driver](../../navigation/board_pattern/lighting/led_driver/README.md) / [example_0001](../board_pattern_lighting_led_driver/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="LP55231 breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="LP55231 breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Lighting](#lighting-blocks) | [Communication](#communication-blocks) | [Analog](#analog-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks) | [Indicator](#indicator-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0268/README.md) |
+| [Component role](../component_role/README.md) | [Address strap](../component_role_communication_i2c_address_strap/example/example_0036/README.md) · [I²C bus pull-up resistor](../component_role_communication_i2c_bus_pull_up_resistor/example/example_0119/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0236/README.md) |
 
-### Lighting blocks
+[Led driver](#circuit-1) | [Pullups · I²C](#circuit-2) | [Rail bias](#circuit-3) | [Signal link](#circuit-4) | [Address](#circuit-5) | [I²C header](#circuit-6) | [Led header](#circuit-7) | [Rgb led](#circuit-8)
+
+<a name="circuit-1"></a>
+### Led driver · U1 · LP55231WQFN
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · LED controller](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [lighting](../../navigation/functional_block/lighting/README.md) / [led_driver](../../navigation/functional_block/lighting/led_driver/README.md) / [lp55231](../../navigation/functional_block/lighting/led_driver/lp55231/README.md) / [example_0001](../functional_block_lighting_led_driver_lp55231/example/example_0001/README.md) | U1 LP55231WQFN (unmatched) · [C1 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C2 0.47uf](https://oom.lt/electronic_capacitor_0603_470_nano_farad) · [C3 0.47uf](https://oom.lt/electronic_capacitor_0603_470_nano_farad) · [C4 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B1 · Led driver · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [lighting](../../navigation/functional_block/lighting/README.md) / [led_driver](../../navigation/functional_block/lighting/led_driver/README.md) / [lp55231](../../navigation/functional_block/lighting/led_driver/lp55231/README.md) / [example_0001](../functional_block_lighting_led_driver_lp55231/example/example_0001/README.md)<br>↳ Local bypass · C1 1.0uF · VCC to GND | U1 LP55231WQFN (unmatched) · [C1 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C2 0.47uf](https://oom.lt/electronic_capacitor_0603_470_nano_farad) · [C3 0.47uf](https://oom.lt/electronic_capacitor_0603_470_nano_farad) · [C4 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
-### Communication blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0161](../functional_block_communication_i2c_pullups/example/example_0161/README.md) | [R4 4.7K](https://oom.lt/electronic_resistor_0603_4700_ohm) · [R5 4.7K](https://oom.lt/electronic_resistor_0603_4700_ohm) · JP3 I2C-PULLUPS (unmatched) |
-
-### Analog blocks
+<a name="circuit-2"></a>
+### Pullups · I²C · R4 · 4.7K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1188](../functional_block_analog_rail_bias/example/example_1188/README.md) | [R1 150K](https://oom.lt/electronic_resistor_0603_150000_ohm) |
-| [B4 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1189](../functional_block_analog_rail_bias/example/example_1189/README.md) | [R2 150K](https://oom.lt/electronic_resistor_0603_150000_ohm) |
-| [B5 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1190](../functional_block_analog_rail_bias/example/example_1190/README.md) | [R3 150K](https://oom.lt/electronic_resistor_0603_150000_ohm) |
+| [B2 · Pullups · I²C · R4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0161](../functional_block_communication_i2c_pullups/example/example_0161/README.md) | [R4 4.7K](https://oom.lt/electronic_resistor_0603_4700_ohm) · [R5 4.7K](https://oom.lt/electronic_resistor_0603_4700_ohm) · JP3 I2C-PULLUPS (unmatched) |
 
-### Configuration blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B6 · Signal link](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [signal_link](../../navigation/functional_block/configuration/signal_link/README.md) / [example_0026](../functional_block_configuration_signal_link/example/example_0026/README.md) | JP4 Defeat LED1 (unmatched) |
-| [B7 · Signal link](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [signal_link](../../navigation/functional_block/configuration/signal_link/README.md) / [example_0027](../functional_block_configuration_signal_link/example/example_0027/README.md) | JP5 Defeat LED2 (unmatched) |
-| [B8 · Signal link](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [signal_link](../../navigation/functional_block/configuration/signal_link/README.md) / [example_0028](../functional_block_configuration_signal_link/example/example_0028/README.md) | JP6 Defeat LED3 (unmatched) |
-| [B9 · Address](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0172](../functional_block_configuration_address/example/example_0172/README.md) | JP2 A0 (unmatched) |
-| [B10 · Address](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0173](../functional_block_configuration_address/example/example_0173/README.md) | JP1 A1 (unmatched) |
-
-### Connector blocks
+<a name="circuit-3"></a>
+### Rail bias · 3 × 150K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B11 · LED controller](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1714](../functional_block_connector_header/example/example_1714/README.md) | [J1 To micro](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
-| [B12 · Led](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [led](../../navigation/functional_block/connector/header/led/README.md) / [example_0001](../functional_block_connector_header_led/example/example_0001/README.md) | J2 USER LED (unmatched) |
-| [B13 · Led](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [led](../../navigation/functional_block/connector/header/led/README.md) / [example_0002](../functional_block_connector_header_led/example/example_0002/README.md) | J3 USER LED (unmatched) |
-| [B14 · Led](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [led](../../navigation/functional_block/connector/header/led/README.md) / [example_0003](../functional_block_connector_header_led/example/example_0003/README.md) | J4 USER LED (unmatched) |
+| [B3 · Rail bias · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1188](../functional_block_analog_rail_bias/example/example_1188/README.md) | [R1 150K](https://oom.lt/electronic_resistor_0603_150000_ohm) |
+| [B4 · Rail bias · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1189](../functional_block_analog_rail_bias/example/example_1189/README.md) | [R2 150K](https://oom.lt/electronic_resistor_0603_150000_ohm) |
+| [B5 · Rail bias · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1190](../functional_block_analog_rail_bias/example/example_1190/README.md) | [R3 150K](https://oom.lt/electronic_resistor_0603_150000_ohm) |
 
-### Indicator blocks
+<a name="circuit-4"></a>
+### Signal link · Defeat LED1 · Defeat LED2 + 1 more
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B15 · Rgb led](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [rgb_led](../../navigation/functional_block/indicator/rgb_led/README.md) / [example_0003](../functional_block_indicator_rgb_led/example/example_0003/README.md) | [LED1 TRICOLOR-5050](https://oom.lt/electronic_led_5050) (candidate) |
-| [B16 · Rgb led](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [rgb_led](../../navigation/functional_block/indicator/rgb_led/README.md) / [example_0004](../functional_block_indicator_rgb_led/example/example_0004/README.md) | [LED2 TRICOLOR-5050](https://oom.lt/electronic_led_5050) (candidate) |
-| [B17 · Rgb led](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [rgb_led](../../navigation/functional_block/indicator/rgb_led/README.md) / [example_0005](../functional_block_indicator_rgb_led/example/example_0005/README.md) | [LED3 TRICOLOR-5050](https://oom.lt/electronic_led_5050) (candidate) |
+| [B6 · Signal link · JP4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [signal_link](../../navigation/functional_block/configuration/signal_link/README.md) / [example_0026](../functional_block_configuration_signal_link/example/example_0026/README.md) | JP4 Defeat LED1 (unmatched) |
+| [B7 · Signal link · JP5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [signal_link](../../navigation/functional_block/configuration/signal_link/README.md) / [example_0027](../functional_block_configuration_signal_link/example/example_0027/README.md) | JP5 Defeat LED2 (unmatched) |
+| [B8 · Signal link · JP6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [signal_link](../../navigation/functional_block/configuration/signal_link/README.md) / [example_0028](../functional_block_configuration_signal_link/example/example_0028/README.md) | JP6 Defeat LED3 (unmatched) |
+
+<a name="circuit-5"></a>
+### Address · A0 · A1
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · Address · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0172](../functional_block_configuration_address/example/example_0172/README.md) | JP2 A0 (unmatched) |
+| [B10 · Address · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0173](../functional_block_configuration_address/example/example_0173/README.md) | JP1 A1 (unmatched) |
+
+<a name="circuit-6"></a>
+### I²C header · J1 · 8 pads · 2.54 mm
+
+This connector exposes the I²C clock and data lines.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B11 · I²C header · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1714](../functional_block_connector_header/example/example_1714/README.md)<br>J1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [header](../../navigation/functional_block/connector/i2c/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/i2c/header/2_54_mm/README.md) | [J1 To micro](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+
+<a name="circuit-7"></a>
+### Led header · 3 × 4 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B12 · Led header · J2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [led](../../navigation/functional_block/connector/header/led/README.md) / [example_0001](../functional_block_connector_header_led/example/example_0001/README.md)<br>J2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/unclassified/header/2_54_mm/README.md) | J2 USER LED (unmatched) |
+| [B13 · Led header · J3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [led](../../navigation/functional_block/connector/header/led/README.md) / [example_0002](../functional_block_connector_header_led/example/example_0002/README.md)<br>J3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/unclassified/header/2_54_mm/README.md) | J3 USER LED (unmatched) |
+| [B14 · Led header · J4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [led](../../navigation/functional_block/connector/header/led/README.md) / [example_0003](../functional_block_connector_header_led/example/example_0003/README.md)<br>J4 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/unclassified/header/2_54_mm/README.md) | J4 USER LED (unmatched) |
+
+<a name="circuit-8"></a>
+### Rgb led · 3 × TRICOLOR-5050
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B15 · Rgb led · LED1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [rgb_led](../../navigation/functional_block/indicator/rgb_led/README.md) / [example_0003](../functional_block_indicator_rgb_led/example/example_0003/README.md) | LED1 TRICOLOR-5050 (unmatched) |
+| [B16 · Rgb led · LED2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [rgb_led](../../navigation/functional_block/indicator/rgb_led/README.md) / [example_0004](../functional_block_indicator_rgb_led/example/example_0004/README.md) | LED2 TRICOLOR-5050 (unmatched) |
+| [B17 · Rgb led · LED3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=40c0ec&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [rgb_led](../../navigation/functional_block/indicator/rgb_led/README.md) / [example_0005](../functional_block_indicator_rgb_led/example/example_0005/README.md) | LED3 TRICOLOR-5050 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

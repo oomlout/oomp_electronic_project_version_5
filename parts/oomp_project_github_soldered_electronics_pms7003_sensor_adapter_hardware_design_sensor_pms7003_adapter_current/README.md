@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **9 of 9 eligible references (100.0%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 28 other references. The PCB contains 28 footprints. The last render placed 5 component models.
+OOMP matched **9 of 9 eligible references (100.0%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 28 other references. The PCB contains 28 footprints. The last render placed 5 component models. Check model coverage for —, —, —, —, —, —, —, —, L1, —, —, K2, —, —, —, —. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -65,24 +65,39 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2e25e9) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_soldered_electronics_pms7003_sensor_adapter_hardware_design_sensor_pms7003_adapter_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_adapter](../../navigation/board_pattern/sensor_adapter/README.md) / [uart](../../navigation/board_pattern/sensor_adapter/uart/README.md) / [soldered_electronics](../../navigation/board_pattern/sensor_adapter/uart/soldered_electronics/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_adapter](../../navigation/board_pattern/sensor_adapter/README.md) / [uart](../../navigation/board_pattern/sensor_adapter/uart/README.md) / [example_0001](../board_pattern_sensor_adapter_uart/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="PMS7003 Adapter modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="PMS7003 Adapter modules">](oomp_normalized/presentation/module_square.svg)
 
-[Power supply](#power-supply-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [UART](../interface_digital_uart/example/example_0093/README.md) |
+| [Component role](../component_role/README.md) | [Output bypass capacitor](../component_role_power_supply_output_bypass_capacitor/example/example_0114/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0147/README.md) |
 
-### Power supply blocks
+[Switching converter](#circuit-1) | [UART header](#circuit-2) | [UART header](#circuit-3)
+
+<a name="circuit-1"></a>
+### Switching converter · U1 · TPS613222A
+
+A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Sensor boost rail](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2e25e9&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [tps613222](../../navigation/functional_block/power_supply/switching_converter/tps613222/README.md) / [example_0001](../functional_block_power_supply_switching_converter_tps613222/example/example_0001/README.md) | [U1 TPS613222A](https://oom.lt/electronic_ic_power_management_boost_converter_sot_23_5_texas_instruments_tps613222a) · [L1 DFE201612E-2R2M=P2](https://oom.lt/electronic_inductor_0806_2_2_micro_henry) · [C3 C1608X7S1A475K080AC](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) (candidate) · [C1 CL10A226MPCNUBE](https://oom.lt/electronic_capacitor_0603_22_micro_farad) (candidate) · [C2 CL10A226MPCNUBE](https://oom.lt/electronic_capacitor_0603_22_micro_farad) (candidate) |
+| [B1 · Switching converter · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2e25e9&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [tps613222](../../navigation/functional_block/power_supply/switching_converter/tps613222/README.md) / [example_0001](../functional_block_power_supply_switching_converter_tps613222/example/example_0001/README.md)<br>↳ Output bypass · C1 CL10A226MPCNUBE · 5V to GND<br>↳ Output bypass · C2 CL10A226MPCNUBE · 5V to GND | [U1 TPS613222A](https://oom.lt/electronic_ic_power_management_boost_converter_sot_23_5_texas_instruments_tps613222a) · [L1 DFE201612E-2R2M=P2](https://oom.lt/electronic_inductor_0806_2_2_micro_henry) · [C3 C1608X7S1A475K080AC](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) · [C1 CL10A226MPCNUBE](https://oom.lt/electronic_capacitor_0603_22_micro_farad) · [C2 CL10A226MPCNUBE](https://oom.lt/electronic_capacitor_0603_22_micro_farad) |
 
-### Connector blocks
+<a name="circuit-2"></a>
+### UART header · K2 · 2 × 5 · 1.27 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · PMS7003 sensor interface](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2e25e9&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1301](../functional_block_connector_header/example/example_1301/README.md) | [K2 HEADER_MALE_5x2_1.27mm](https://oom.lt/electronic_connector_header_1_27_mm_pitch_surface_mount_10_pin_socket_header_female_5x2_1_27_mm_smd) (candidate) |
-| [B3 · PMS7003 host interface](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2e25e9&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1302](../functional_block_connector_header/example/example_1302/README.md) | [K1 HEADER_MALE_6X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B2 · UART header · K2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2e25e9&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1301](../functional_block_connector_header/example/example_1301/README.md)<br>K2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [uart](../../navigation/functional_block/connector/uart/README.md) / [header](../../navigation/functional_block/connector/uart/header/README.md) / [1_27_mm](../../navigation/functional_block/connector/uart/header/1_27_mm/README.md) / [dual_row](../../navigation/functional_block/connector/uart/header/1_27_mm/dual_row/README.md) | [K2 HEADER_MALE_5x2_1.27mm](https://oom.lt/electronic_connector_header_1_27_mm_pitch_surface_mount_10_pin_socket_header_female_5x2_1_27_mm_smd) |
+
+<a name="circuit-3"></a>
+### UART header · K1 · 6 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · UART header · K1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2e25e9&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1302](../functional_block_connector_header/example/example_1302/README.md)<br>K1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [uart](../../navigation/functional_block/connector/uart/README.md) / [header](../../navigation/functional_block/connector/uart/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/uart/header/2_54_mm/README.md) | [K1 HEADER_MALE_6X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

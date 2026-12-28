@@ -46,29 +46,32 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8de0aa) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_photo_interrupter_breakout_photo_interrupter_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [sparkfun](../../navigation/board_pattern/sensor_breakout/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [example_0041](../board_pattern_sensor_breakout/example/example_0041/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Photo Interrupter Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Photo Interrupter Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Sensor](#sensor-blocks) | [Analog](#analog-blocks) | [Connector](#connector-blocks)
+[Optical sensor](#circuit-1) | [Rail bias](#circuit-2) | [Power and data header](#circuit-3)
 
-### Sensor blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · GP1A57HR](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8de0aa&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [interrupter](../../navigation/functional_block/sensor/optical/interrupter/README.md) / [example_0001](../functional_block_sensor_optical_interrupter/example/example_0001/README.md) | U1 GP1A57HR (unmatched) |
-
-### Analog blocks
+<a name="circuit-1"></a>
+### Optical sensor · U1 · GP1A57HR
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8de0aa&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1556](../functional_block_analog_rail_bias/example/example_1556/README.md) | R1 220 (unmatched) |
+| [B1 · Optical sensor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8de0aa&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [interrupter](../../navigation/functional_block/sensor/optical/interrupter/README.md) / [example_0001](../functional_block_sensor_optical_interrupter/example/example_0001/README.md) | U1 GP1A57HR (unmatched) |
 
-### Connector blocks
+<a name="circuit-2"></a>
+### Rail bias · R1 · 220
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8de0aa&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2323](../functional_block_connector_header/example/example_2323/README.md) | [JP1 M03PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B2 · Rail bias · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8de0aa&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1556](../functional_block_analog_rail_bias/example/example_1556/README.md) | R1 220 (unmatched) |
+
+<a name="circuit-3"></a>
+### Power and data header · JP1 · 3 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Power and data header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8de0aa&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2323](../functional_block_connector_header/example/example_2323/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP1 M03PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

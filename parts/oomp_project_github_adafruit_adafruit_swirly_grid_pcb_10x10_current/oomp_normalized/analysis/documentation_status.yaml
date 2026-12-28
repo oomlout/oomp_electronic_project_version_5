@@ -7,10 +7,9 @@ function:
 function_source: inferred
 complexity: simple
 interface: []
-form_factor:
-- Near square bounds
+form_factor: []
 block_part_id: []
-functional_blocks: pending
+functional_blocks: available
 width: 152.4
 height: 152.4
 components: 0
@@ -57,14 +56,17 @@ status:
     next_action: Locate the parent schematic and check the terminal export. Inspect both faces for edge contacts and custom connectors.
       Check the component list against PCB footprints.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_adafruit_adafruit_swirly_grid_pcb_10x10_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_adafruit_adafruit_swirly_grid_pcb_10x10_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_adafruit_adafruit_swirly_grid_pcb_10x10_current/oomp_normalized/presentation/previews/board.webp
     - parts/oomp_project_github_adafruit_adafruit_swirly_grid_pcb_10x10_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_adafruit_adafruit_swirly_grid_pcb_10x10_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -73,3 +75,9 @@ status:
 applicability:
   sheet_annotations: not applicable
   outline_overlay: pending
+orientation:
+- Near square bounds
+connector_standard: []
+component_role: []
+board_pattern:
+- board_pattern_non_electrical_artwork

@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **4 of 11 eligible references (36.4%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 8 other references. The PCB contains 16 footprints. The last render placed 4 component models.
+OOMP matched **4 of 11 eligible references (36.4%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 8 other references. The PCB contains 16 footprints. The last render placed 4 component models. Check model coverage for CH1, R2, L1, R1, D1, SJ2, U1.
 
 ### Matched parts
 
@@ -70,31 +70,46 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a377d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_femto_buck_femtobuck_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [led_driver](../../navigation/board_pattern/power_converter/led_driver/README.md) / [sparkfun](../../navigation/board_pattern/power_converter/led_driver/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [led_driver](../../navigation/board_pattern/power_converter/led_driver/README.md) / [example_0002](../board_pattern_power_converter_led_driver/example/example_0002/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="femtobuck modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="femtobuck modules">](oomp_normalized/presentation/module_square.svg)
 
-[Lighting](#lighting-blocks) | [Analog](#analog-blocks) | [Connector](#connector-blocks)
+[Led driver](#circuit-1) | [Current sense](#circuit-2) | [Header](#circuit-3) | [Power and data header](#circuit-4) | [Terminal](#circuit-5)
 
-### Lighting blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · AL8860 1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a377d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [lighting](../../navigation/functional_block/lighting/README.md) / [led_driver](../../navigation/functional_block/lighting/led_driver/README.md) / [buck](../../navigation/functional_block/lighting/led_driver/buck/README.md) / [al8860](../../navigation/functional_block/lighting/led_driver/buck/al8860/README.md) / [example_0004](../functional_block_lighting_led_driver_buck_al8860/example/example_0004/README.md) | U1 AL8860 (unmatched) · L1 33µH/±20%/1.4A (unmatched) · D1 MBRA140 (unmatched) · [C1 1uF](https://oom.lt/electronic_capacitor_1206_1_micro_farad) · [C2 2.2uF](https://oom.lt/electronic_capacitor_1206_2_2_micro_farad) |
-
-### Analog blocks
+<a name="circuit-1"></a>
+### Led driver · U1 · AL8860
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · SET network 1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a377d&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [current_sense](../../navigation/functional_block/analog/current_sense/README.md) / [example_0015](../functional_block_analog_current_sense/example/example_0015/README.md) | [R2 0.3R](https://oom.lt/electronic_resistor_0805_0_3_ohm) (candidate) · [R1 0.3R](https://oom.lt/electronic_resistor_0805_0_3_ohm) (candidate) · SJ2 NO Jumper (unmatched) |
+| [B1 · Led driver · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a377d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [lighting](../../navigation/functional_block/lighting/README.md) / [led_driver](../../navigation/functional_block/lighting/led_driver/README.md) / [buck](../../navigation/functional_block/lighting/led_driver/buck/README.md) / [al8860](../../navigation/functional_block/lighting/led_driver/buck/al8860/README.md) / [example_0004](../functional_block_lighting_led_driver_buck_al8860/example/example_0004/README.md) | U1 AL8860 (unmatched) · L1 33µH/±20%/1.4A (unmatched) · D1 MBRA140 (unmatched) · [C1 1uF](https://oom.lt/electronic_capacitor_1206_1_micro_farad) · [C2 2.2uF](https://oom.lt/electronic_capacitor_1206_2_2_micro_farad) |
 
-### Connector blocks
+<a name="circuit-2"></a>
+### Current sense · R2 · 0.3R
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a377d&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2262](../functional_block_connector_header/example/example_2262/README.md) | [JP2 M02PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
-| [B4 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a377d&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2263](../functional_block_connector_header/example/example_2263/README.md) | [JP1 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
-| [B5 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a377d&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0216](../functional_block_connector_terminal/example/example_0216/README.md) | CH1 CONN_023.5MM_LOCK (unmatched) |
+| [B2 · Current sense · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a377d&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [current_sense](../../navigation/functional_block/analog/current_sense/README.md) / [example_0015](../functional_block_analog_current_sense/example/example_0015/README.md) | R2 0.3R (unmatched) · R1 0.3R (unmatched) · SJ2 NO Jumper (unmatched) |
+
+<a name="circuit-3"></a>
+### Header · JP2 · 2 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a377d&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2262](../functional_block_connector_header/example/example_2262/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/unclassified/header/2_54_mm/README.md) | [JP2 M02PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+
+<a name="circuit-4"></a>
+### Power and data header · JP1 · 4 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Power and data header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a377d&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2263](../functional_block_connector_header/example/example_2263/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP1 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+
+<a name="circuit-5"></a>
+### Terminal · CH1 · CONN_023.5MM_LOCK
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Terminal · CH1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a377d&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0216](../functional_block_connector_terminal/example/example_0216/README.md) | CH1 CONN_023.5MM_LOCK (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

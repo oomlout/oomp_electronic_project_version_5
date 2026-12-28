@@ -47,25 +47,35 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0b5f7d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_myo_ware_power_shield_myo_ware_power_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [holder](../../navigation/board_pattern/battery/holder/README.md) / [sparkfun](../../navigation/board_pattern/battery/holder/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [holder](../../navigation/board_pattern/battery/holder/README.md) / [example_0001](../board_pattern_battery_holder/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Myo Ware Power Shield modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Myo Ware Power Shield modules">](oomp_normalized/presentation/module_square.svg)
 
-[Battery](#battery-blocks) | [Connector](#connector-blocks)
+[Coin cell](#circuit-1) | [Power header](#circuit-2) | [Return only header](#circuit-3)
 
-### Battery blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Coin cell](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0b5f7d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [example_0018](../functional_block_battery_coin_cell/example/example_0018/README.md) | BAT1 20mm coincell (unmatched) |
-| [B2 · Coin cell](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0b5f7d&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [example_0018](../functional_block_battery_coin_cell/example/example_0018/README.md) | BAT2 20mm coincell (unmatched) |
-
-### Connector blocks
+<a name="circuit-1"></a>
+### Coin cell · 2 × 20mm coincell
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Cell supply](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0b5f7d&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1388](../functional_block_connector_header/example/example_1388/README.md) | [JP2 PROCESSED](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
-| [B4 · Raw row](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0b5f7d&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1389](../functional_block_connector_header/example/example_1389/README.md) | [JP1 RAW](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B1 · Coin cell · BAT1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0b5f7d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [example_0018](../functional_block_battery_coin_cell/example/example_0018/README.md) | BAT1 20mm coincell (unmatched) |
+| [B2 · Coin cell · BAT2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0b5f7d&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [example_0018](../functional_block_battery_coin_cell/example/example_0018/README.md) | BAT2 20mm coincell (unmatched) |
+
+<a name="circuit-2"></a>
+### Power header · JP2 · 3 pads · 2.54 mm
+
+The connector carries power.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Power header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0b5f7d&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1388](../functional_block_connector_header/example/example_1388/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [header](../../navigation/functional_block/connector/power/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power/header/2_54_mm/README.md) | [JP2 PROCESSED](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+
+<a name="circuit-3"></a>
+### Return only header · JP1 · 3 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Return only header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0b5f7d&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1389](../functional_block_connector_header/example/example_1389/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [ground](../../navigation/functional_block/connector/ground/README.md) / [header](../../navigation/functional_block/connector/ground/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/ground/header/2_54_mm/README.md) | [JP1 RAW](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

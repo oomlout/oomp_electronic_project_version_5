@@ -46,18 +46,25 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a07db4) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_micro_bit_breakout_micro_bit_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [sparkfun](../../navigation/board_pattern/passive_adapter/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [example_0034](../board_pattern_passive_adapter/example/example_0034/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Micro Bit Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Micro Bit Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks)
+[Contact](#circuit-1) | [Power and data header](#circuit-2)
 
-### Connector blocks
+<a name="circuit-1"></a>
+### Contact · J1 · EDGE-80PTH-RA
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a07db4&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0352](../functional_block_connector_contact/example/example_0352/README.md) | J1 EDGE-80PTH-RA (unmatched) |
-| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a07db4&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2447](../functional_block_connector_header/example/example_2447/README.md) | [J2 M22PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_22_pin) |
+| [B1 · Contact · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a07db4&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0352](../functional_block_connector_contact/example/example_0352/README.md) | J1 EDGE-80PTH-RA (unmatched) |
+
+<a name="circuit-2"></a>
+### Power and data header · J2 · 22 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Power and data header · J2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a07db4&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2447](../functional_block_connector_header/example/example_2447/README.md)<br>J2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [J2 M22PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_22_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

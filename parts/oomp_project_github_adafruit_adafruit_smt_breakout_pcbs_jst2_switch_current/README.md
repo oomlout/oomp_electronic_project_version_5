@@ -29,7 +29,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **0 of 3 eligible references (0.0%)**. Those matches cover 0 distinct catalogue entries. The matcher excluded 4 other references. The PCB contains 7 footprints. The last render placed 0 component models.
+OOMP matched **0 of 3 eligible references (0.0%)**. Those matches cover 0 distinct catalogue entries. The matcher excluded 4 other references. The PCB contains 7 footprints. The last render placed 0 component models. Check model coverage for JP1, SW1, X1.
 
 ### Matched parts
 
@@ -59,24 +59,32 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2a4232) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_jst2_switch_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [adafruit](../../navigation/board_pattern/input/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [example_0006](../board_pattern_input/example/example_0006/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="JST2 switch modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="JST2 switch modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks) | [Input](#input-blocks)
+[Contact](#circuit-1) | [Contact](#circuit-2) | [Switch](#circuit-3)
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2a4232&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0013](../functional_block_connector_contact/example/example_0013/README.md) | X1 CON_JST_PH_2PIN (unmatched) |
-| [B2 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2a4232&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0014](../functional_block_connector_contact/example/example_0014/README.md) | JP1 PADS-4 (unmatched) |
-
-### Input blocks
+<a name="circuit-1"></a>
+### Contact · X1 · 2 pads · 2 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2a4232&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0089](../functional_block_input_switch/example/example_0089/README.md) | SW1 DPDT-EG1390 (unmatched) |
+| [B1 · Contact · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2a4232&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0013](../functional_block_connector_contact/example/example_0013/README.md)<br>X1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [jst](../../navigation/functional_block/connector/unclassified/jst/README.md) / [ph](../../navigation/functional_block/connector/unclassified/jst/ph/README.md) / [2_mm](../../navigation/functional_block/connector/unclassified/jst/ph/2_mm/README.md) | X1 CON_JST_PH_2PIN (unmatched) |
+
+<a name="circuit-2"></a>
+### Contact · JP1 · PADS-4
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Contact · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2a4232&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0014](../functional_block_connector_contact/example/example_0014/README.md) | JP1 PADS-4 (unmatched) |
+
+<a name="circuit-3"></a>
+### Switch · SW1 · DPDT-EG1390
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2a4232&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0089](../functional_block_input_switch/example/example_0089/README.md) | SW1 DPDT-EG1390 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

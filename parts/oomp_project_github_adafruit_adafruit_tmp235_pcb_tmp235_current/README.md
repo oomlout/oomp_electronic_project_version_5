@@ -50,30 +50,47 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0906a) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_tmp235_pcb_tmp235_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [adafruit](../../navigation/board_pattern/sensor_breakout/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [example_0053](../board_pattern_sensor_breakout/example/example_0053/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="TMP235 modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="TMP235 modules">](oomp_normalized/presentation/module_square.svg)
 
-[Sensor](#sensor-blocks) | [Indicator](#indicator-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0577/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0644/README.md) |
 
-### Sensor blocks
+[Environmental sensor](#circuit-1) | [Indicator](#circuit-2) | [Power and data header](#circuit-3) | [Power and data · JST PH](#circuit-4)
+
+<a name="circuit-1"></a>
+### Environmental sensor · X1 · TMP235_DCKR
+
+The sensor measures environmental conditions and makes the readings available to the host.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Temperature](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0906a&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [tmp235](../../navigation/functional_block/sensor/environmental/tmp235/README.md) / [example_0001](../functional_block_sensor_environmental_tmp235/example/example_0001/README.md) | X1 TMP235_DCKR (unmatched) · [C1 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
+| [B1 · Environmental sensor · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0906a&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [tmp235](../../navigation/functional_block/sensor/environmental/tmp235/README.md) / [example_0001](../functional_block_sensor_environmental_tmp235/example/example_0001/README.md) | X1 TMP235_DCKR (unmatched) · [C1 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
 
-### Indicator blocks
+<a name="circuit-2"></a>
+### Indicator · D2 · GREEN
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0906a&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0099](../functional_block_indicator_status_power/example/example_0099/README.md) | [D2 GREEN](https://oom.lt/electronic_led_0805_green) · [R3 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · SJ1 SOLDERJUMPER_CLOSED (unmatched) |
-
-### Connector blocks
+The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Temperature output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0906a&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0677](../functional_block_connector_header/example/example_0677/README.md) | [JP1 0.1" Header](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
-| [B4 · Jst](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0906a&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0056](../functional_block_connector_jst/example/example_0056/README.md) | X4 JST PH 3 (unmatched) |
+| [B2 · Indicator · D2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0906a&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0099](../functional_block_indicator_status_power/example/example_0099/README.md) | [D2 GREEN](https://oom.lt/electronic_led_0805_green) · [R3 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · SJ1 SOLDERJUMPER_CLOSED (unmatched) |
+
+<a name="circuit-3"></a>
+### Power and data header · JP1 · 3 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Power and data header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0906a&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0677](../functional_block_connector_header/example/example_0677/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP1 0.1" Header](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+
+<a name="circuit-4"></a>
+### Power and data · JST PH · X4 · 3 pads · 2 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Power and data · JST PH · X4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0906a&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0056](../functional_block_connector_jst/example/example_0056/README.md)<br>X4 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [jst](../../navigation/functional_block/connector/power_and_data/jst/README.md) / [ph](../../navigation/functional_block/connector/power_and_data/jst/ph/README.md) / [2_mm](../../navigation/functional_block/connector/power_and_data/jst/ph/2_mm/README.md) | X4 JST PH 3 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

@@ -46,18 +46,25 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=42ba34) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_gps_breakout_gps_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [jst](../../navigation/board_pattern/passive_adapter/jst/README.md) / [sparkfun](../../navigation/board_pattern/passive_adapter/jst/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [jst](../../navigation/board_pattern/passive_adapter/jst/README.md) / [example_0001](../board_pattern_passive_adapter_jst/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="GPS Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="GPS Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks)
+[Header](#circuit-1) | [Jst](#circuit-2)
 
-### Connector blocks
+<a name="circuit-1"></a>
+### Header · JP1 · 6 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=42ba34&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1733](../functional_block_connector_header/example/example_1733/README.md) | [JP1 M06SIP](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
-| [B2 · Jst](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=42ba34&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0088](../functional_block_connector_jst/example/example_0088/README.md) | U1 JST_VERTICAL (unmatched) |
+| [B1 · Header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=42ba34&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1733](../functional_block_connector_header/example/example_1733/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/unclassified/header/2_54_mm/README.md) | [JP1 M06SIP](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+
+<a name="circuit-2"></a>
+### Jst · U1 · 6 pads · 1 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Jst · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=42ba34&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0088](../functional_block_connector_jst/example/example_0088/README.md)<br>U1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [jst](../../navigation/functional_block/connector/unclassified/jst/README.md) / [1_mm](../../navigation/functional_block/connector/unclassified/jst/1_mm/README.md) | U1 JST_VERTICAL (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

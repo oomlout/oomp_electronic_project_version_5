@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **21 of 30 eligible references (70.0%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 44 other references. The PCB contains 47 footprints. The last render placed 19 component models.
+OOMP matched **21 of 30 eligible references (70.0%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 44 other references. The PCB contains 47 footprints. The last render placed 19 component models. Check model coverage for L1, Q1, L2, VR1, D1, VR2, U1, D2, R4. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -88,29 +88,79 @@ The last fabrication report lists **146 DRC violations** (26 errors and 120 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e3d0a2) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_tps65131_split_power_supply_pcb_adafruit_tps65131_split_power_supply_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [split_rail](../../navigation/board_pattern/power_converter/split_rail/README.md) / [adafruit](../../navigation/board_pattern/power_converter/split_rail/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [split_rail](../../navigation/board_pattern/power_converter/split_rail/README.md) / [example_0001](../board_pattern_power_converter_split_rail/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit TPS65131 Split Power Supply modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit TPS65131 Split Power Supply modules">](oomp_normalized/presentation/module_square.svg)
 
-[Power supply](#power-supply-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Regulating element](../component_role_power_supply_regulating_element/example/example_0728/README.md) |
 
-### Power supply blocks
+**Still to verify** · Check L1 and L2 YSMC0420V-4R7M against the NR401 land pattern before reuse.
+
+[Switching converter](#circuit-1) | [Switching converter](#circuit-2) | [Switching converter](#circuit-3) | [Feedback](#circuit-4) | [Feedback](#circuit-5) | [RC filter](#circuit-6) | [Power and data header](#circuit-7) | [Enable](#circuit-8)
+
+<a name="circuit-1"></a>
+### Switching converter · U1 · TPS65131
+
+A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Split converter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e3d0a2&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [split_rail](../../navigation/functional_block/power_supply/switching_converter/split_rail/README.md) / [tps65131](../../navigation/functional_block/power_supply/switching_converter/split_rail/tps65131/README.md) / [example_0001](../functional_block_power_supply_switching_converter_split_rail_tps65131/example/example_0001/README.md) | U1 TPS65131 (unmatched) · [C2 22uF/16V](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C6 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [C7 4.7nF](https://oom.lt/electronic_capacitor_0603_4_7_nano_farad) · [C8 220nF](https://oom.lt/electronic_capacitor_0603_220_nano_farad) |
-| [B2 · Positive stage](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e3d0a2&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [example_0008](../functional_block_power_supply_switching_converter_boost/example/example_0008/README.md) | L1 4.7uH 2A / YSMC0420V-4R7M (unmatched) · Q1 AO3401A (unmatched) · [D1 MBR120](https://oom.lt/electronic_diode_schottky_sod_123) (candidate) · [C1 22uF/16V](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C4 22uF/16V](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C40 22uF/16V](https://oom.lt/electronic_capacitor_0805_22_micro_farad) |
-| [B3 · Negative stage](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e3d0a2&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [inverting](../../navigation/functional_block/power_supply/switching_converter/inverting/README.md) / [example_0001](../functional_block_power_supply_switching_converter_inverting/example/example_0001/README.md) | L2 4.7uH 2A / YSMC0420V-4R7M (unmatched) · [D2 MBR120](https://oom.lt/electronic_diode_schottky_sod_123) (candidate) · [C5 22uF/16V](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C50 22uF/16V](https://oom.lt/electronic_capacitor_0805_22_micro_farad) |
-| [B4 · Positive feedback](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e3d0a2&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [feedback](../../navigation/functional_block/power_supply/feedback/README.md) / [positive](../../navigation/functional_block/power_supply/feedback/positive/README.md) / [example_0001](../functional_block_power_supply_feedback_positive/example/example_0001/README.md) | [R1 560K](https://oom.lt/electronic_resistor_0603_560000_ohm) · [R2 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) · VR1 100K (unmatched) · [C9 15pF](https://oom.lt/electronic_capacitor_0603_15_pico_farad) |
-| [B5 · Negative feedback](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e3d0a2&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [feedback](../../navigation/functional_block/power_supply/feedback/README.md) / [negative](../../navigation/functional_block/power_supply/feedback/negative/README.md) / [example_0001](../functional_block_power_supply_feedback_negative/example/example_0001/README.md) | [R3 750K](https://oom.lt/electronic_resistor_0603_750000_ohm) · [R4 59K](https://oom.lt/electronic_resistor_0603_59000_ohm) (candidate) · VR2 100K (unmatched) · [C10 15pF](https://oom.lt/electronic_capacitor_0603_15_pico_farad) · [R6 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) |
-| [B6 · VIN filter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e3d0a2&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [rc_filter](../../navigation/functional_block/power_supply/rc_filter/README.md) / [example_0004](../functional_block_power_supply_rc_filter/example/example_0004/README.md) | [R7 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
-| [B8 · Enable](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e3d0a2&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [enable](../../navigation/functional_block/power_supply/enable/README.md) / [example_0019](../functional_block_power_supply_enable/example/example_0019/README.md) | [R5 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) |
+| [B1 · Switching converter · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e3d0a2&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [split_rail](../../navigation/functional_block/power_supply/switching_converter/split_rail/README.md) / [tps65131](../../navigation/functional_block/power_supply/switching_converter/split_rail/tps65131/README.md) / [example_0001](../functional_block_power_supply_switching_converter_split_rail_tps65131/example/example_0001/README.md) | U1 TPS65131 (unmatched) · [C2 22uF/16V](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C6 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [C7 4.7nF](https://oom.lt/electronic_capacitor_0603_4_7_nano_farad) · [C8 220nF](https://oom.lt/electronic_capacitor_0603_220_nano_farad) |
 
-### Connector blocks
+<a name="circuit-2"></a>
+### Switching converter · L1 · 4.7uH 2A / YSMC0420V-4R7M
+
+A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e3d0a2&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1142](../functional_block_connector_header/example/example_1142/README.md) | [JP2 HEADER-1X7THICKER](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+| [B2 · Switching converter · L1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e3d0a2&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [example_0008](../functional_block_power_supply_switching_converter_boost/example/example_0008/README.md) | L1 4.7uH 2A / YSMC0420V-4R7M (unmatched) · Q1 AO3401A (unmatched) · D1 MBR120 (unmatched) · [C1 22uF/16V](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C4 22uF/16V](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C40 22uF/16V](https://oom.lt/electronic_capacitor_0805_22_micro_farad) |
+
+<a name="circuit-3"></a>
+### Switching converter · L2 · 4.7uH 2A / YSMC0420V-4R7M
+
+A switching converter changes the supply voltage.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Switching converter · L2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e3d0a2&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [inverting](../../navigation/functional_block/power_supply/switching_converter/inverting/README.md) / [example_0001](../functional_block_power_supply_switching_converter_inverting/example/example_0001/README.md) | L2 4.7uH 2A / YSMC0420V-4R7M (unmatched) · D2 MBR120 (unmatched) · [C5 22uF/16V](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C50 22uF/16V](https://oom.lt/electronic_capacitor_0805_22_micro_farad) |
+
+<a name="circuit-4"></a>
+### Feedback · R1 · 560K
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Feedback · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e3d0a2&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [feedback](../../navigation/functional_block/power_supply/feedback/README.md) / [positive](../../navigation/functional_block/power_supply/feedback/positive/README.md) / [example_0001](../functional_block_power_supply_feedback_positive/example/example_0001/README.md) | [R1 560K](https://oom.lt/electronic_resistor_0603_560000_ohm) · [R2 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) · VR1 100K (unmatched) · [C9 15pF](https://oom.lt/electronic_capacitor_0603_15_pico_farad) |
+
+<a name="circuit-5"></a>
+### Feedback · R3 · 750K
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Feedback · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e3d0a2&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [feedback](../../navigation/functional_block/power_supply/feedback/README.md) / [negative](../../navigation/functional_block/power_supply/feedback/negative/README.md) / [example_0001](../functional_block_power_supply_feedback_negative/example/example_0001/README.md) | [R3 750K](https://oom.lt/electronic_resistor_0603_750000_ohm) · R4 59K (unmatched) · VR2 100K (unmatched) · [C10 15pF](https://oom.lt/electronic_capacitor_0603_15_pico_farad) · [R6 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) |
+
+<a name="circuit-6"></a>
+### RC filter · R7 · 100
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · RC filter · R7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e3d0a2&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [rc_filter](../../navigation/functional_block/power_supply/rc_filter/README.md) / [example_0004](../functional_block_power_supply_rc_filter/example/example_0004/README.md) | [R7 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+<a name="circuit-7"></a>
+### Power and data header · JP2 · 7 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Power and data header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e3d0a2&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1142](../functional_block_connector_header/example/example_1142/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP2 HEADER-1X7THICKER](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+
+<a name="circuit-8"></a>
+### Enable · R5 · 47K
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Enable · R5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e3d0a2&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [enable](../../navigation/functional_block/power_supply/enable/README.md) / [example_0019](../functional_block_power_supply_enable/example/example_0019/README.md) | [R5 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

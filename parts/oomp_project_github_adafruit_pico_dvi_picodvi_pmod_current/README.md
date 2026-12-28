@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **11 of 12 eligible references (91.7%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 0 other references. The PCB contains 12 footprints. The last render placed 11 component models.
+OOMP matched **11 of 12 eligible references (91.7%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 0 other references. The PCB contains 12 footprints. The last render placed 11 component models. Check model coverage for J3.
 
 ### Matched parts
 
@@ -63,38 +63,59 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca8884) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_pico_dvi_picodvi_pmod_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [unclassified](../../navigation/board_pattern/unclassified/README.md) / [pcb_only](../../navigation/board_pattern/unclassified/pcb_only/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [unclassified](../../navigation/board_pattern/unclassified/README.md) / [pcb_only](../../navigation/board_pattern/unclassified/pcb_only/README.md) / [example_0027](../board_pattern_unclassified_pcb_only/example/example_0027/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="picodvi pmod modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="picodvi pmod modules">](oomp_normalized/presentation/module_square.svg)
 
-[Analog](#analog-blocks) | [Power supply](#power-supply-blocks) | [Connector](#connector-blocks)
+**Still to verify** · Obtain the matching schematic for the recorded upstream design and compare every terminal group.
 
-### Analog blocks
+[Capacitor](#circuit-1) | [+5V rail bypass](#circuit-2) | [Power and data header](#circuit-3) | [Power header](#circuit-4) | [Contact](#circuit-5)
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca8884&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0459](../functional_block_analog_capacitor/example/example_0459/README.md) | [C1 220n](https://oom.lt/electronic_capacitor_0402_220_nano_farad) |
-| [B2 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca8884&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0460](../functional_block_analog_capacitor/example/example_0460/README.md) | [C2 220n](https://oom.lt/electronic_capacitor_0402_220_nano_farad) |
-| [B3 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca8884&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0461](../functional_block_analog_capacitor/example/example_0461/README.md) | [C3 220n](https://oom.lt/electronic_capacitor_0402_220_nano_farad) |
-| [B4 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca8884&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0462](../functional_block_analog_capacitor/example/example_0462/README.md) | [C4 220n](https://oom.lt/electronic_capacitor_0402_220_nano_farad) |
-| [B5 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca8884&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0463](../functional_block_analog_capacitor/example/example_0463/README.md) | [C5 220n](https://oom.lt/electronic_capacitor_0402_220_nano_farad) |
-| [B6 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca8884&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0464](../functional_block_analog_capacitor/example/example_0464/README.md) | [C6 220n](https://oom.lt/electronic_capacitor_0402_220_nano_farad) |
-| [B7 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca8884&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0465](../functional_block_analog_capacitor/example/example_0465/README.md) | [C7 220n](https://oom.lt/electronic_capacitor_0402_220_nano_farad) |
-| [B8 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca8884&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0466](../functional_block_analog_capacitor/example/example_0466/README.md) | [C8 220n](https://oom.lt/electronic_capacitor_0402_220_nano_farad) |
-
-### Power supply blocks
+<a name="circuit-1"></a>
+### Capacitor · 8 × 220n
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B9 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca8884&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0700](../functional_block_power_supply_bypass/example/example_0700/README.md) | [C9 220n](https://oom.lt/electronic_capacitor_0402_220_nano_farad) |
+| [B1 · Capacitor · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca8884&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0459](../functional_block_analog_capacitor/example/example_0459/README.md) | [C1 220n](https://oom.lt/electronic_capacitor_0402_220_nano_farad) |
+| [B2 · Capacitor · C2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca8884&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0460](../functional_block_analog_capacitor/example/example_0460/README.md) | [C2 220n](https://oom.lt/electronic_capacitor_0402_220_nano_farad) |
+| [B3 · Capacitor · C3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca8884&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0461](../functional_block_analog_capacitor/example/example_0461/README.md) | [C3 220n](https://oom.lt/electronic_capacitor_0402_220_nano_farad) |
+| [B4 · Capacitor · C4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca8884&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0462](../functional_block_analog_capacitor/example/example_0462/README.md) | [C4 220n](https://oom.lt/electronic_capacitor_0402_220_nano_farad) |
+| [B5 · Capacitor · C5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca8884&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0463](../functional_block_analog_capacitor/example/example_0463/README.md) | [C5 220n](https://oom.lt/electronic_capacitor_0402_220_nano_farad) |
+| [B6 · Capacitor · C6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca8884&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0464](../functional_block_analog_capacitor/example/example_0464/README.md) | [C6 220n](https://oom.lt/electronic_capacitor_0402_220_nano_farad) |
+| [B7 · Capacitor · C7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca8884&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0465](../functional_block_analog_capacitor/example/example_0465/README.md) | [C7 220n](https://oom.lt/electronic_capacitor_0402_220_nano_farad) |
+| [B8 · Capacitor · C8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca8884&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0466](../functional_block_analog_capacitor/example/example_0466/README.md) | [C8 220n](https://oom.lt/electronic_capacitor_0402_220_nano_farad) |
 
-### Connector blocks
+<a name="circuit-2"></a>
+### +5V rail bypass · C9 · 220n
+
+A bypass capacitor sits between a rail and its return.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B10 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca8884&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1035](../functional_block_connector_header/example/example_1035/README.md) | [J1 02x06](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_12_pin) |
-| [B11 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca8884&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1036](../functional_block_connector_header/example/example_1036/README.md) | [J2 Conn_01x02](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
-| [B12 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca8884&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0067](../functional_block_connector_contact/example/example_0067/README.md) | J3 HDMI_A (unmatched) |
+| [B9 · +5V rail bypass · C9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca8884&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0700](../functional_block_power_supply_bypass/example/example_0700/README.md) | [C9 220n](https://oom.lt/electronic_capacitor_0402_220_nano_farad) |
+
+<a name="circuit-3"></a>
+### Power and data header · J1 · 2 × 6 · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · Power and data header · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca8884&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1035](../functional_block_connector_header/example/example_1035/README.md)<br>J1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) / [dual_row](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/dual_row/README.md) | [J1 02x06](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_12_pin) |
+
+<a name="circuit-4"></a>
+### Power header · J2 · 2 pads · 2.54 mm
+
+The connector carries power.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B11 · Power header · J2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca8884&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1036](../functional_block_connector_header/example/example_1036/README.md)<br>J2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [header](../../navigation/functional_block/connector/power/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power/header/2_54_mm/README.md) | [J2 Conn_01x02](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+
+<a name="circuit-5"></a>
+### Contact · J3 · HDMI_A
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B12 · Contact · J3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca8884&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0067](../functional_block_connector_contact/example/example_0067/README.md) | J3 HDMI_A (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

@@ -7,12 +7,17 @@ function:
 function_source: inferred
 complexity: moderate
 interface:
-- UART
-- USB
-form_factor:
-- Near square bounds
-block_part_id: []
-functional_blocks: pending
+- interface_digital_uart
+- interface_digital_usb
+form_factor: []
+block_part_id:
+- functional_block_communication_usb_uart_ch340
+- functional_block_configuration_strap
+- functional_block_connector_header
+- functional_block_connector_micromod
+- functional_block_indicator_status_power
+- functional_block_power_supply_bypass
+functional_blocks: available
 width: 22.0
 height: 22.0
 components: 7
@@ -76,14 +81,17 @@ status:
     - parts/oomp_project_github_sparkfun_micro_mod_asset_tracker_update_tool_micro_mod_asset_tracker_firmware_update_tool_current/oomp_normalized/mcp_assets/routing.json
     next_action: Resolve blank pin nets against the schematic.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_sparkfun_micro_mod_asset_tracker_update_tool_micro_mod_asset_tracker_firmware_update_tool_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_sparkfun_micro_mod_asset_tracker_update_tool_micro_mod_asset_tracker_firmware_update_tool_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_sparkfun_micro_mod_asset_tracker_update_tool_micro_mod_asset_tracker_firmware_update_tool_current/oomp_normalized/presentation/previews/survey.webp
     - parts/oomp_project_github_sparkfun_micro_mod_asset_tracker_update_tool_micro_mod_asset_tracker_firmware_update_tool_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_sparkfun_micro_mod_asset_tracker_update_tool_micro_mod_asset_tracker_firmware_update_tool_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -92,3 +100,11 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Near square bounds
+connector_standard: []
+component_role:
+- component_role_indicator_current_limiting_resistor
+- component_role_indicator_led
+board_pattern:
+- board_pattern_programmer_usb_uart

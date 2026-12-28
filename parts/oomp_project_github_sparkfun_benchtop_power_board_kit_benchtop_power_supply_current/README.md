@@ -29,7 +29,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **12 of 20 eligible references (60.0%)**. Those matches cover 2 distinct catalogue entries. The matcher excluded 7 other references. The PCB contains 24 footprints. The last render placed 0 component models.
+OOMP matched **12 of 20 eligible references (60.0%)**. Those matches cover 2 distinct catalogue entries. The matcher excluded 7 other references. The PCB contains 24 footprints. The last render placed 0 component models. Check model coverage for F2, F4, F3, LED1, F1, J1, S9. The match total includes 12 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -65,42 +65,60 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_benchtop_power_board_kit_benchtop_power_supply_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_distribution](../../navigation/board_pattern/power_distribution/README.md) / [atx](../../navigation/board_pattern/power_distribution/atx/README.md) / [sparkfun](../../navigation/board_pattern/power_distribution/atx/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_distribution](../../navigation/board_pattern/power_distribution/README.md) / [atx](../../navigation/board_pattern/power_distribution/atx/README.md) / [example_0001](../board_pattern_power_distribution_atx/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Benchtop Power Supply modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Benchtop Power Supply modules">](oomp_normalized/presentation/module_square.svg)
 
-[Protection](#protection-blocks) | [Indicator](#indicator-blocks) | [Connector](#connector-blocks) | [Power supply](#power-supply-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0447/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0497/README.md) |
 
-### Protection blocks
+[Fuse](#circuit-1) | [Indicator](#circuit-2) | [Binding post](#circuit-3) | [Atx](#circuit-4) | [Enable](#circuit-5)
+
+<a name="circuit-1"></a>
+### Fuse · 4 × FUSEX20MM
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Fused 5V](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [fuse](../../navigation/functional_block/protection/fuse/README.md) / [output](../../navigation/functional_block/protection/fuse/output/README.md) / [example_0001](../functional_block_protection_fuse_output/example/example_0001/README.md) | F1 FUSEX20MM (unmatched) · S4 BINDING_POST (unmatched) |
-| [B2 · Fused 3.3V](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [fuse](../../navigation/functional_block/protection/fuse/README.md) / [output](../../navigation/functional_block/protection/fuse/output/README.md) / [example_0002](../functional_block_protection_fuse_output/example/example_0002/README.md) | F2 FUSEX20MM (unmatched) · S2 BINDING_POST (unmatched) |
-| [B3 · Fused 12V](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [fuse](../../navigation/functional_block/protection/fuse/README.md) / [output](../../navigation/functional_block/protection/fuse/output/README.md) / [example_0003](../functional_block_protection_fuse_output/example/example_0003/README.md) | F3 FUSEX20MM (unmatched) · S6 BINDING_POST (unmatched) |
-| [B4 · Fused -12V](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [fuse](../../navigation/functional_block/protection/fuse/README.md) / [output](../../navigation/functional_block/protection/fuse/output/README.md) / [example_0004](../functional_block_protection_fuse_output/example/example_0004/README.md) | F4 FUSEX20MM (unmatched) · S8 BINDING_POST (unmatched) |
+| [B1 · Fuse · F1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [fuse](../../navigation/functional_block/protection/fuse/README.md) / [output](../../navigation/functional_block/protection/fuse/output/README.md) / [example_0001](../functional_block_protection_fuse_output/example/example_0001/README.md) | F1 FUSEX20MM (unmatched) · [S4 BINDING_POST](https://oom.lt/mechanical_mounting_hole_1_5_mm_round_plated) |
+| [B2 · Fuse · F2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [fuse](../../navigation/functional_block/protection/fuse/README.md) / [output](../../navigation/functional_block/protection/fuse/output/README.md) / [example_0002](../functional_block_protection_fuse_output/example/example_0002/README.md) | F2 FUSEX20MM (unmatched) · [S2 BINDING_POST](https://oom.lt/mechanical_mounting_hole_1_5_mm_round_plated) |
+| [B3 · Fuse · F3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [fuse](../../navigation/functional_block/protection/fuse/README.md) / [output](../../navigation/functional_block/protection/fuse/output/README.md) / [example_0003](../functional_block_protection_fuse_output/example/example_0003/README.md) | F3 FUSEX20MM (unmatched) · [S6 BINDING_POST](https://oom.lt/mechanical_mounting_hole_1_5_mm_round_plated) |
+| [B4 · Fuse · F4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [fuse](../../navigation/functional_block/protection/fuse/README.md) / [output](../../navigation/functional_block/protection/fuse/output/README.md) / [example_0004](../functional_block_protection_fuse_output/example/example_0004/README.md) | F4 FUSEX20MM (unmatched) · [S8 BINDING_POST](https://oom.lt/mechanical_mounting_hole_1_5_mm_round_plated) |
 
-### Indicator blocks
+<a name="circuit-2"></a>
+### Indicator · LED1 · RED
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B5 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0275](../functional_block_indicator_status_power/example/example_0275/README.md) | LED1 RED (unmatched) · R1 1K (unmatched) |
-
-### Connector blocks
+The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Binding post](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [binding_post](../../navigation/functional_block/connector/binding_post/README.md) / [example_0001](../functional_block_connector_binding_post/example/example_0001/README.md) | S1 BINDING_POST (unmatched) |
-| [B7 · Binding post](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [binding_post](../../navigation/functional_block/connector/binding_post/README.md) / [example_0001](../functional_block_connector_binding_post/example/example_0001/README.md) | S3 BINDING_POST (unmatched) |
-| [B8 · Binding post](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [binding_post](../../navigation/functional_block/connector/binding_post/README.md) / [example_0001](../functional_block_connector_binding_post/example/example_0001/README.md) | S5 BINDING_POST (unmatched) |
-| [B9 · Binding post](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [binding_post](../../navigation/functional_block/connector/binding_post/README.md) / [example_0001](../functional_block_connector_binding_post/example/example_0001/README.md) | S7 BINDING_POST (unmatched) |
-| [B10 · Atx](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [atx](../../navigation/functional_block/connector/power/atx/README.md) / [example_0001](../functional_block_connector_power_atx/example/example_0001/README.md) | J1 ATX24RH (unmatched) |
+| [B5 · Indicator · LED1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0275](../functional_block_indicator_status_power/example/example_0275/README.md) | LED1 RED (unmatched) · R1 1K (unmatched) |
 
-### Power supply blocks
+<a name="circuit-3"></a>
+### Binding post · 4 × BINDING_POST
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B11 · Enable](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [enable](../../navigation/functional_block/power_supply/enable/README.md) / [example_0024](../functional_block_power_supply_enable/example/example_0024/README.md) | S9 SWITCH-SPDTKIT (unmatched) |
+| [B6 · Binding post · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [binding_post](../../navigation/functional_block/connector/binding_post/README.md) / [example_0001](../functional_block_connector_binding_post/example/example_0001/README.md) | [S1 BINDING_POST](https://oom.lt/mechanical_mounting_hole_1_5_mm_round_plated) |
+| [B7 · Binding post · S3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [binding_post](../../navigation/functional_block/connector/binding_post/README.md) / [example_0001](../functional_block_connector_binding_post/example/example_0001/README.md) | [S3 BINDING_POST](https://oom.lt/mechanical_mounting_hole_1_5_mm_round_plated) |
+| [B8 · Binding post · S5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [binding_post](../../navigation/functional_block/connector/binding_post/README.md) / [example_0001](../functional_block_connector_binding_post/example/example_0001/README.md) | [S5 BINDING_POST](https://oom.lt/mechanical_mounting_hole_1_5_mm_round_plated) |
+| [B9 · Binding post · S7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [binding_post](../../navigation/functional_block/connector/binding_post/README.md) / [example_0001](../functional_block_connector_binding_post/example/example_0001/README.md) | [S7 BINDING_POST](https://oom.lt/mechanical_mounting_hole_1_5_mm_round_plated) |
+
+<a name="circuit-4"></a>
+### Atx · J1 · ATX24RH
+
+The connector carries power.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · Atx · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [atx](../../navigation/functional_block/connector/power/atx/README.md) / [example_0001](../functional_block_connector_power_atx/example/example_0001/README.md) | J1 ATX24RH (unmatched) |
+
+<a name="circuit-5"></a>
+### Enable · S9 · SWITCH-SPDTKIT
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B11 · Enable · S9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a645f&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [enable](../../navigation/functional_block/power_supply/enable/README.md) / [example_0024](../functional_block_power_supply_enable/example/example_0024/README.md) | S9 SWITCH-SPDTKIT (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

@@ -55,38 +55,59 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c29c2f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_usb_power_gauge_pcb_adafruit_usb_power_gauge_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [current](../../navigation/board_pattern/sensor_breakout/current/README.md) / [adafruit](../../navigation/board_pattern/sensor_breakout/current/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [current](../../navigation/board_pattern/sensor_breakout/current/README.md) / [example_0002](../board_pattern_sensor_breakout_current/example/example_0002/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit USB Power Gauge modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit USB Power Gauge modules">](oomp_normalized/presentation/module_square.svg)
 
-[Sensor](#sensor-blocks) | [Indicator](#indicator-blocks) | [Controller](#controller-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [SPI](../interface_digital_spi/example/example_0346/README.md) |
+| [Component role](../component_role/README.md) | [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0711/README.md) |
 
-### Sensor blocks
+[Current sensor](#circuit-1) | [Charlieplex](#circuit-2) | [Microcontroller](#circuit-3) | [Data only header](#circuit-4) | [SPI header](#circuit-5) | [USB](#circuit-6)
+
+<a name="circuit-1"></a>
+### Current sensor · U2 · INA169
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Ina169](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c29c2f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [current](../../navigation/functional_block/sensor/current/README.md) / [ina169](../../navigation/functional_block/sensor/current/ina169/README.md) / [example_0002](../functional_block_sensor_current_ina169/example/example_0002/README.md) | U2 INA169 (unmatched) · [RSHUNT0 0.1/1% 0.1W+](https://oom.lt/electronic_resistor_0805_0_1_ohm) (candidate) · [R2 10K 1%](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B1 · Current sensor · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c29c2f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [current](../../navigation/functional_block/sensor/current/README.md) / [ina169](../../navigation/functional_block/sensor/current/ina169/README.md) / [example_0002](../functional_block_sensor_current_ina169/example/example_0002/README.md) | U2 INA169 (unmatched) · RSHUNT0 0.1/1% 0.1W+ (unmatched) · [R2 10K 1%](https://oom.lt/electronic_resistor_0805_10000_ohm) |
 
-### Indicator blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Charlieplex](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c29c2f&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [charlieplex](../../navigation/functional_block/indicator/charlieplex/README.md) / [example_0001](../functional_block_indicator_charlieplex/example/example_0001/README.md) | [L1 Blue](https://oom.lt/electronic_led_0805_blue) · [L2 Blue](https://oom.lt/electronic_led_0805_blue) · [L3 Blue](https://oom.lt/electronic_led_0805_blue) · [L4 Green](https://oom.lt/electronic_led_0805_green) · [L5 Blue](https://oom.lt/electronic_led_0805_blue) · [L6 Blue](https://oom.lt/electronic_led_0805_blue) · [R1 470](https://oom.lt/electronic_resistor_0805_470_ohm) · [R3 470](https://oom.lt/electronic_resistor_0805_470_ohm) · [R6 470](https://oom.lt/electronic_resistor_0805_470_ohm) |
-
-### Controller blocks
+<a name="circuit-2"></a>
+### Charlieplex · L1 · Blue
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · ATTINY85V-10S](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c29c2f&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny85](../../navigation/functional_block/controller/microcontroller/attiny85/README.md) / [example_0005](../functional_block_controller_microcontroller_attiny85/example/example_0005/README.md) | IC3 ATTINY85V-10S (unmatched) · [C8 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B2 · Charlieplex · L1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c29c2f&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [charlieplex](../../navigation/functional_block/indicator/charlieplex/README.md) / [example_0001](../functional_block_indicator_charlieplex/example/example_0001/README.md) | [L1 Blue](https://oom.lt/electronic_led_0805_blue) · [L2 Blue](https://oom.lt/electronic_led_0805_blue) · [L3 Blue](https://oom.lt/electronic_led_0805_blue) · [L4 Green](https://oom.lt/electronic_led_0805_green) · [L5 Blue](https://oom.lt/electronic_led_0805_blue) · [L6 Blue](https://oom.lt/electronic_led_0805_blue) · [R1 470](https://oom.lt/electronic_resistor_0805_470_ohm) · [R3 470](https://oom.lt/electronic_resistor_0805_470_ohm) · [R6 470](https://oom.lt/electronic_resistor_0805_470_ohm) |
 
-### Connector blocks
+<a name="circuit-3"></a>
+### Microcontroller · IC3 · ATTINY85V-10S
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Gauge signal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c29c2f&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1004](../functional_block_connector_header/example/example_1004/README.md) | [JP1 PINHD-1X1CB](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
-| [B5 · SPI access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c29c2f&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1005](../functional_block_connector_header/example/example_1005/README.md) | [JP2 PINHD-1X6CB](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
-| [B6 · Usb](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c29c2f&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0142](../functional_block_connector_usb/example/example_0142/README.md) | X3 USB_TYPEAPTHFML (unmatched) |
-| [B7 · Usb](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c29c2f&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0143](../functional_block_connector_usb/example/example_0143/README.md) | X2 USB_TYPEA_CLIENTTHM (unmatched) |
+| [B3 · Microcontroller · IC3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c29c2f&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny85](../../navigation/functional_block/controller/microcontroller/attiny85/README.md) / [example_0005](../functional_block_controller_microcontroller_attiny85/example/example_0005/README.md)<br>↳ Local bypass · C8 10uF · VIN- to GND | IC3 ATTINY85V-10S (unmatched) · [C8 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+<a name="circuit-4"></a>
+### Data only header · JP1 · 1 pads
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Data only header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c29c2f&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1004](../functional_block_connector_header/example/example_1004/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) | [JP1 PINHD-1X1CB](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+
+<a name="circuit-5"></a>
+### SPI header · JP2 · 6 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · SPI header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c29c2f&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1005](../functional_block_connector_header/example/example_1005/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [spi](../../navigation/functional_block/connector/spi/README.md) / [header](../../navigation/functional_block/connector/spi/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/spi/header/2_54_mm/README.md) | [JP2 PINHD-1X6CB](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+
+<a name="circuit-6"></a>
+### USB · USB_TYPEAPTHFML · USB_TYPEA_CLIENTTHM
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · USB · X3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c29c2f&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0142](../functional_block_connector_usb/example/example_0142/README.md) | X3 USB_TYPEAPTHFML (unmatched) |
+| [B7 · USB · X2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c29c2f&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0143](../functional_block_connector_usb/example/example_0143/README.md) | X2 USB_TYPEA_CLIENTTHM (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

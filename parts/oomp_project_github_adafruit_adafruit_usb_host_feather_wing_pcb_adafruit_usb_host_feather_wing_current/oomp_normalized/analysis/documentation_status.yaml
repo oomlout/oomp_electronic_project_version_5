@@ -9,14 +9,25 @@ function:
 function_source: inferred
 complexity: moderate
 interface:
-- I2C
-- SPI
-- UART
+- interface_digital_i2c
+- interface_digital_spi
+- interface_digital_uart
 form_factor:
-- Feather
-- Landscape
-block_part_id: []
-functional_blocks: pending
+- form_factor_feather_wing
+block_part_id:
+- functional_block_clock_crystal
+- functional_block_communication_usb_host_max3421e
+- functional_block_connector_feather
+- functional_block_connector_header
+- functional_block_connector_usb
+- functional_block_indicator_status_power
+- functional_block_power_supply_diode_or
+- functional_block_power_supply_ferrite
+- functional_block_power_supply_filter
+- functional_block_power_supply_switching_converter_boost_tps61023
+- functional_block_programming_reset
+- functional_block_protection_transient_suppression
+functional_blocks: available
 width: 50.8
 height: 22.86
 components: 37
@@ -82,14 +93,17 @@ status:
     - parts/oomp_project_github_adafruit_adafruit_usb_host_feather_wing_pcb_adafruit_usb_host_feather_wing_current/oomp_normalized/mcp_assets/routing.json
     next_action: Resolve blank pin nets against the schematic.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_adafruit_adafruit_usb_host_feather_wing_pcb_adafruit_usb_host_feather_wing_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_adafruit_adafruit_usb_host_feather_wing_pcb_adafruit_usb_host_feather_wing_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_adafruit_adafruit_usb_host_feather_wing_pcb_adafruit_usb_host_feather_wing_current/oomp_normalized/presentation/previews/survey.webp
     - parts/oomp_project_github_adafruit_adafruit_usb_host_feather_wing_pcb_adafruit_usb_host_feather_wing_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_adafruit_adafruit_usb_host_feather_wing_pcb_adafruit_usb_host_feather_wing_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -98,3 +112,14 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Landscape
+connector_standard: []
+component_role:
+- component_role_power_supply_input_bypass_capacitor
+- component_role_power_supply_local_bypass_capacitor
+- component_role_power_supply_output_bypass_capacitor
+- component_role_power_supply_regulating_element
+- component_role_programming_reset_switch
+board_pattern:
+- board_pattern_interface_usb_host

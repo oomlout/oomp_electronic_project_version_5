@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **6 of 10 eligible references (60.0%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 3 other references. The PCB contains 5 footprints. The last render placed 3 component models.
+OOMP matched **6 of 10 eligible references (60.0%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 3 other references. The PCB contains 5 footprints. The last render placed 3 component models. Check model coverage for Q2, Q1.
 
 ### Matched parts
 
@@ -69,21 +69,36 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eee778) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_kicad_libraries_ideal_diode_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mixed](../../navigation/board_pattern/mixed/README.md) / [adafruit](../../navigation/board_pattern/mixed/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mixed](../../navigation/board_pattern/mixed/README.md) / [example_0004](../board_pattern_mixed/example/example_0004/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Ideal Diode modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Ideal Diode modules">](oomp_normalized/presentation/module_square.svg)
 
-[Analog](#analog-blocks)
+**Still to verify** · Keep the block local to its source sheet. Require an actual host design for board boundaries and external wiring.
 
-### Analog blocks
+[Capacitor](#circuit-1) | [Transistor](#circuit-2) | [Rail bias](#circuit-3)
+
+<a name="circuit-1"></a>
+### Capacitor · C34 · 1uF/16V(10%)
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eee778&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0537](../functional_block_analog_capacitor/example/example_0537/README.md) | [C34 1uF/16V(10%)](https://oom.lt/electronic_capacitor_0402_1_micro_farad) |
-| [B2 · Transistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eee778&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0079](../functional_block_analog_transistor/example/example_0079/README.md) | Q1 MBT3906DW1 (unmatched) |
-| [B3 · Transistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eee778&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0080](../functional_block_analog_transistor/example/example_0080/README.md) | Q2 AO3401A (unmatched) |
-| [B4 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eee778&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0654](../functional_block_analog_rail_bias/example/example_0654/README.md) | [R7 10K(1%)](https://oom.lt/electronic_resistor_0402_10000_ohm) |
-| [B5 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eee778&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0655](../functional_block_analog_rail_bias/example/example_0655/README.md) | [R8 51K(1%)](https://oom.lt/electronic_resistor_0402_51000_ohm) |
+| [B1 · Capacitor · C34](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eee778&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0537](../functional_block_analog_capacitor/example/example_0537/README.md) | [C34 1uF/16V(10%)](https://oom.lt/electronic_capacitor_0402_1_micro_farad) |
+
+<a name="circuit-2"></a>
+### Transistor · MBT3906DW1 · AO3401A
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Transistor · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eee778&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0079](../functional_block_analog_transistor/example/example_0079/README.md) | Q1 MBT3906DW1 (unmatched) |
+| [B3 · Transistor · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eee778&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0080](../functional_block_analog_transistor/example/example_0080/README.md) | Q2 AO3401A (unmatched) |
+
+<a name="circuit-3"></a>
+### Rail bias · 10K(1%) · 51K(1%)
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Rail bias · R7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eee778&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0654](../functional_block_analog_rail_bias/example/example_0654/README.md) | [R7 10K(1%)](https://oom.lt/electronic_resistor_0402_10000_ohm) |
+| [B5 · Rail bias · R8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eee778&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0655](../functional_block_analog_rail_bias/example/example_0655/README.md) | [R8 51K(1%)](https://oom.lt/electronic_resistor_0402_51000_ohm) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

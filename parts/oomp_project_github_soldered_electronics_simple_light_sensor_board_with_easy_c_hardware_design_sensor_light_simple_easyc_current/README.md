@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **18 of 18 eligible references (100.0%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 30 other references. The PCB contains 42 footprints. The last render placed 10 component models.
+OOMP matched **18 of 18 eligible references (100.0%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 30 other references. The PCB contains 42 footprints. The last render placed 10 component models. Check model coverage for K3, —, K1, —, K5, —, —, —, —, —, K6, —, —, —, —, —. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -69,48 +69,68 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e75939) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_soldered_electronics_simple_light_sensor_board_with_easy_c_hardware_design_sensor_light_simple_easyc_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [soldered_electronics](../../navigation/board_pattern/sensor_breakout/i2c/soldered_electronics/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0302](../board_pattern_sensor_breakout_i2c/example/example_0302/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Simple Light Sensor easyC modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Simple Light Sensor easyC modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks) | [Indicator](#indicator-blocks) | [Communication](#communication-blocks) | [Controller](#controller-blocks) | [Configuration](#configuration-blocks) | [Programming](#programming-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0927/README.md) · [UPDI](../interface_programming_updi/example/example_0050/README.md) |
+| [Connector standard](../connector_standard/README.md) | [easyC](../connector_standard_i2c_easyc/example/example_0042/README.md) |
+| [Component role](../component_role/README.md) | [I²C bus pull-up resistor](../component_role_communication_i2c_bus_pull_up_resistor/example/example_0436/README.md) · [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0755/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0836/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0830/README.md) |
 
-### Connector blocks
+[Data only · JST SH](#circuit-1) | [Easyc · I²C](#circuit-2) | [Activity](#circuit-3) | [Pullups · I²C](#circuit-4) | [Microcontroller](#circuit-5) | [Address](#circuit-6) | [Updi](#circuit-7)
+
+<a name="circuit-1"></a>
+### Data only · JST SH · K1 · 2 pads · 1 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e75939&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sensor](../../navigation/functional_block/connector/sensor/README.md) / [example_0001](../functional_block_connector_sensor/example/example_0001/README.md) | [K1 JST-SH_2pin_1mm_C145954](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_2_pin_jst_sm02b_srss_tb) · [K2 HEADER_MALE_2X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) · [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C1 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
-| [B2 · I2C access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e75939&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [easyc](../../navigation/functional_block/connector/i2c/easyc/README.md) / [example_0006](../functional_block_connector_i2c_easyc/example/example_0006/README.md) | [K3 easyC-SMD](https://oom.lt/electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf) (candidate) · [K5 easyC-SMD](https://oom.lt/electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf) (candidate) |
+| [B1 · Data only · JST SH · K1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e75939&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sensor](../../navigation/functional_block/connector/sensor/README.md) / [example_0001](../functional_block_connector_sensor/example/example_0001/README.md)<br>K1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [jst](../../navigation/functional_block/connector/data/jst/README.md) / [sh](../../navigation/functional_block/connector/data/jst/sh/README.md) / [1_mm](../../navigation/functional_block/connector/data/jst/sh/1_mm/README.md)<br>K2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/data/header/2_54_mm/README.md) | [K1 JST-SH_2pin_1mm_C145954](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_2_pin_jst_sm02b_srss_tb) · [K2 HEADER_MALE_2X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) · [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C1 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
-### Indicator blocks
+<a name="circuit-2"></a>
+### Easyc · I²C · K3 · easyC-SMD
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e75939&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0354](../functional_block_indicator_activity/example/example_0354/README.md) | [D1 purple](https://oom.lt/electronic_led_0402) · [R2 2k2](https://oom.lt/electronic_resistor_0402_2200_ohm) |
-
-### Communication blocks
+This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e75939&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0093](../functional_block_communication_i2c_pullups/example/example_0093/README.md) | [R3 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R4 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B2 · Easyc · I²C · K3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e75939&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [easyc](../../navigation/functional_block/connector/i2c/easyc/README.md) / [example_0006](../functional_block_connector_i2c_easyc/example/example_0006/README.md) | [K3 easyC-SMD](https://oom.lt/electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf) · [K5 easyC-SMD](https://oom.lt/electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf) |
 
-### Controller blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B5 · ATTINY404-SSNR](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e75939&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny404](../../navigation/functional_block/controller/microcontroller/attiny404/README.md) / [example_0004](../functional_block_controller_microcontroller_attiny404/example/example_0004/README.md) | [U1 ATTINY404-SSNR](https://oom.lt/electronic_ic_microcontroller_8_bit_avr_soic_14_microchip_attiny404_ssnr) · [C2 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
-
-### Configuration blocks
+<a name="circuit-3"></a>
+### Activity · D1 · purple
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Address](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e75939&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0134](../functional_block_configuration_address/example/example_0134/README.md) | [K6 DSHP03TS-S](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_dshp03ts_s) |
+| [B3 · Activity · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e75939&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0354](../functional_block_indicator_activity/example/example_0354/README.md) | [D1 purple](https://oom.lt/electronic_led_0402) · [R2 2k2](https://oom.lt/electronic_resistor_0402_2200_ohm) |
 
-### Programming blocks
+<a name="circuit-4"></a>
+### Pullups · I²C · R3 · 10k
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · Updi](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e75939&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [updi](../../navigation/functional_block/programming/updi/README.md) / [example_0003](../functional_block_programming_updi/example/example_0003/README.md) | [K4 HEADER-UPDI](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B4 · Pullups · I²C · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e75939&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0093](../functional_block_communication_i2c_pullups/example/example_0093/README.md) | [R3 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R4 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+<a name="circuit-5"></a>
+### Microcontroller · U1 · ATTINY404-SSNR
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Microcontroller · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e75939&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny404](../../navigation/functional_block/controller/microcontroller/attiny404/README.md) / [example_0004](../functional_block_controller_microcontroller_attiny404/example/example_0004/README.md)<br>↳ Local bypass · C2 100n · 3V3 to GND | [U1 ATTINY404-SSNR](https://oom.lt/electronic_ic_microcontroller_8_bit_avr_soic_14_microchip_attiny404_ssnr) · [C2 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+<a name="circuit-6"></a>
+### Address · K6 · DSHP03TS-S
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Address · K6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e75939&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0134](../functional_block_configuration_address/example/example_0134/README.md) | [K6 DSHP03TS-S](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_dshp03ts_s) |
+
+<a name="circuit-7"></a>
+### Updi · K4 · HEADER-UPDI
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Updi · K4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e75939&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [updi](../../navigation/functional_block/programming/updi/README.md) / [example_0003](../functional_block_programming_updi/example/example_0003/README.md)<br>K4 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [updi](../../navigation/functional_block/connector/updi/README.md) / [header](../../navigation/functional_block/connector/updi/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/updi/header/2_54_mm/README.md) | [K4 HEADER-UPDI](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

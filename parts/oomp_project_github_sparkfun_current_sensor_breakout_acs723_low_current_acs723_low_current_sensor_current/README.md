@@ -57,38 +57,58 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e9043f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_current_sensor_breakout_acs723_low_current_acs723_low_current_sensor_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [sparkfun](../../navigation/board_pattern/sensor_breakout/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [example_0068](../board_pattern_sensor_breakout/example/example_0068/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="ACS723 Low Current Sensor modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="ACS723 Low Current Sensor modules">](oomp_normalized/presentation/module_square.svg)
 
-[Sensor](#sensor-blocks) | [Analog](#analog-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0836/README.md) |
 
-### Sensor blocks
+[Current sensor](#circuit-1) | [Amplifier](#circuit-2) | [Mode](#circuit-3) | [Electrical standoff](#circuit-4) | [Data only header](#circuit-5) | [Power and data header](#circuit-6)
+
+<a name="circuit-1"></a>
+### Current sensor · U1 · ACS723
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Current sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e9043f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [current](../../navigation/functional_block/sensor/current/README.md) / [acs723](../../navigation/functional_block/sensor/current/acs723/README.md) / [example_0002](../functional_block_sensor_current_acs723/example/example_0002/README.md) | U1 ACS723 (unmatched) · [C5 1nF](https://oom.lt/electronic_capacitor_0603_1_nano_farad) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B1 · Current sensor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e9043f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [current](../../navigation/functional_block/sensor/current/README.md) / [acs723](../../navigation/functional_block/sensor/current/acs723/README.md) / [example_0002](../functional_block_sensor_current_acs723/example/example_0002/README.md)<br>↳ Local bypass · C3 0.1uF · VCC to GND<br>↳ Local bypass · C4 0.1uF · VCC to GND | U1 ACS723 (unmatched) · [C5 1nF](https://oom.lt/electronic_capacitor_0603_1_nano_farad) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
-### Analog blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Gain and offset](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e9043f&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [opa344](../../navigation/functional_block/analog/amplifier/opa344/README.md) / [example_0003](../functional_block_analog_amplifier_opa344/example/example_0003/README.md) | [U2 OPA344](https://oom.lt/electronic_ic_amplifier_operational_amplifier_sot_23_5_texas_instruments_opa344) · [R2 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) · VR1 10k (unmatched) · [R1 22k](https://oom.lt/electronic_resistor_0603_22000_ohm) · [C1 100pF](https://oom.lt/electronic_capacitor_0603_100_pico_farad) · VR2 10k (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
-
-### Configuration blocks
+<a name="circuit-2"></a>
+### Amplifier · U2 · OPA344
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Bandwidth](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e9043f&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode](../../navigation/functional_block/configuration/mode/README.md) / [example_0063](../functional_block_configuration_mode/example/example_0063/README.md) | JP1 JUMPER-SMT_2_NO_SILK (unmatched) · [R5 4.7k](https://oom.lt/electronic_resistor_0603_4700_ohm) |
+| [B2 · Amplifier · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e9043f&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [opa344](../../navigation/functional_block/analog/amplifier/opa344/README.md) / [example_0003](../functional_block_analog_amplifier_opa344/example/example_0003/README.md) | [U2 OPA344](https://oom.lt/electronic_ic_amplifier_operational_amplifier_sot_23_5_texas_instruments_opa344) · [R2 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) · VR1 10k (unmatched) · [R1 22k](https://oom.lt/electronic_resistor_0603_22000_ohm) · [C1 100pF](https://oom.lt/electronic_capacitor_0603_100_pico_farad) · VR2 10k (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
-### Connector blocks
+<a name="circuit-3"></a>
+### Mode · JP1 · JUMPER-SMT_2_NO_SILK
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Electrical standoff](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e9043f&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [electrical_standoff](../../navigation/functional_block/connector/electrical_standoff/README.md) / [example_0027](../functional_block_connector_electrical_standoff/example/example_0027/README.md) | J1 CONN_01SMTSO-256-ET-0.165DIA (unmatched) |
-| [B5 · Electrical standoff](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e9043f&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [electrical_standoff](../../navigation/functional_block/connector/electrical_standoff/README.md) / [example_0028](../functional_block_connector_electrical_standoff/example/example_0028/README.md) | J2 CONN_01SMTSO-256-ET-0.165DIA (unmatched) |
-| [B6 · Current path](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e9043f&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2848](../functional_block_connector_header/example/example_2848/README.md) | [J3 CONN_021X02_NO_SILK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
-| [B7 · Amplified current output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e9043f&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2849](../functional_block_connector_header/example/example_2849/README.md) | [JP3 M03PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B3 · Mode · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e9043f&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode](../../navigation/functional_block/configuration/mode/README.md) / [example_0063](../functional_block_configuration_mode/example/example_0063/README.md) | JP1 JUMPER-SMT_2_NO_SILK (unmatched) · [R5 4.7k](https://oom.lt/electronic_resistor_0603_4700_ohm) |
+
+<a name="circuit-4"></a>
+### Electrical standoff · 2 × CONN_01SMTSO-256-ET-0.165DIA
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Electrical standoff · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e9043f&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [electrical_standoff](../../navigation/functional_block/connector/electrical_standoff/README.md) / [example_0027](../functional_block_connector_electrical_standoff/example/example_0027/README.md) | J1 CONN_01SMTSO-256-ET-0.165DIA (unmatched) |
+| [B5 · Electrical standoff · J2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e9043f&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [electrical_standoff](../../navigation/functional_block/connector/electrical_standoff/README.md) / [example_0028](../functional_block_connector_electrical_standoff/example/example_0028/README.md) | J2 CONN_01SMTSO-256-ET-0.165DIA (unmatched) |
+
+<a name="circuit-5"></a>
+### Data only header · J3 · 2 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Data only header · J3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e9043f&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2848](../functional_block_connector_header/example/example_2848/README.md)<br>J3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/data/header/2_54_mm/README.md) | [J3 CONN_021X02_NO_SILK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+
+<a name="circuit-6"></a>
+### Power and data header · JP3 · 3 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Power and data header · JP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e9043f&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2849](../functional_block_connector_header/example/example_2849/README.md)<br>JP3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP3 M03PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

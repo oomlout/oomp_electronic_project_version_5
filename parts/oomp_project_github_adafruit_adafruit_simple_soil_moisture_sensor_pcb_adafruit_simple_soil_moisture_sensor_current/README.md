@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **5 of 7 eligible references (71.4%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 20 other references. The PCB contains 21 footprints. The last render placed 2 component models.
+OOMP matched **5 of 7 eligible references (71.4%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 20 other references. The PCB contains 21 footprints. The last render placed 2 component models. Check model coverage for CN1, Q1. The match total includes 3 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -72,26 +72,36 @@ The last fabrication report lists **85 DRC violations** (28 errors and 57 warnin
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d27863) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_simple_soil_moisture_sensor_pcb_adafruit_simple_soil_moisture_sensor_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [adafruit](../../navigation/board_pattern/sensor_breakout/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [example_0061](../board_pattern_sensor_breakout/example/example_0061/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit Simple Soil Moisture Sensor modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Simple Soil Moisture Sensor modules">](oomp_normalized/presentation/module_square.svg)
 
-[Sensor](#sensor-blocks) | [Connector](#connector-blocks)
+[Environmental sensor](#circuit-1) | [Contact](#circuit-2) | [Power and data · JST SH](#circuit-3)
 
-### Sensor blocks
+<a name="circuit-1"></a>
+### Environmental sensor · Q1 · MMBT3904
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Soil readout](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d27863&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [soil_moisture](../../navigation/functional_block/sensor/environmental/soil_moisture/README.md) / [example_0001](../functional_block_sensor_environmental_soil_moisture/example/example_0001/README.md) | Q1 MMBT3904 (unmatched) · SOIL2 TESTPOINTROUND2MMNO (unmatched) · [R1 100](https://oom.lt/electronic_resistor_0805_100_ohm) · SOIL1 TESTPOINTROUND2MMNO (unmatched) · [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
-
-### Connector blocks
+The sensor measures environmental conditions and makes the readings available to the host.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d27863&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0070](../functional_block_connector_contact/example/example_0070/README.md) | TP1 SEWTAPPCB_ALLIGATOR (unmatched) |
-| [B3 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d27863&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0071](../functional_block_connector_contact/example/example_0071/README.md) | TP2 SEWTAPPCB_ALLIGATOR (unmatched) |
-| [B4 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d27863&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0072](../functional_block_connector_contact/example/example_0072/README.md) | TP3 SEWTAPPCB_ALLIGATOR (unmatched) |
-| [B5 · Jst](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d27863&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0069](../functional_block_connector_jst/example/example_0069/README.md) | CN1 JST_SH3 (unmatched) |
+| [B1 · Environmental sensor · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d27863&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [soil_moisture](../../navigation/functional_block/sensor/environmental/soil_moisture/README.md) / [example_0001](../functional_block_sensor_environmental_soil_moisture/example/example_0001/README.md) | Q1 MMBT3904 (unmatched) · SOIL2 TESTPOINTROUND2MMNO (unmatched) · [R1 100](https://oom.lt/electronic_resistor_0805_100_ohm) · SOIL1 TESTPOINTROUND2MMNO (unmatched) · [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+
+<a name="circuit-2"></a>
+### Contact · 3 × SEWTAPPCB_ALLIGATOR
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Contact · TP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d27863&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0070](../functional_block_connector_contact/example/example_0070/README.md) | [TP1 SEWTAPPCB_ALLIGATOR](https://oom.lt/mechanical_mounting_hole_3_2_mm_round_plated) |
+| [B3 · Contact · TP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d27863&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0071](../functional_block_connector_contact/example/example_0071/README.md) | [TP2 SEWTAPPCB_ALLIGATOR](https://oom.lt/mechanical_mounting_hole_3_2_mm_round_plated) |
+| [B4 · Contact · TP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d27863&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0072](../functional_block_connector_contact/example/example_0072/README.md) | [TP3 SEWTAPPCB_ALLIGATOR](https://oom.lt/mechanical_mounting_hole_3_2_mm_round_plated) |
+
+<a name="circuit-3"></a>
+### Power and data · JST SH · CN1 · 3 pads · 1 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Power and data · JST SH · CN1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d27863&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0069](../functional_block_connector_jst/example/example_0069/README.md)<br>CN1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [jst](../../navigation/functional_block/connector/power_and_data/jst/README.md) / [sh](../../navigation/functional_block/connector/power_and_data/jst/sh/README.md) / [1_mm](../../navigation/functional_block/connector/power_and_data/jst/sh/1_mm/README.md) | CN1 JST_SH3 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

@@ -6,11 +6,39 @@ function:
 - microcontroller
 function_source: inferred
 complexity: complex
-interface: []
-form_factor:
-- Landscape
-block_part_id: []
-functional_blocks: pending
+interface:
+- interface_digital_i2c
+form_factor: []
+block_part_id:
+- functional_block_analog_capacitor
+- functional_block_analog_diode
+- functional_block_analog_rail_bias
+- functional_block_analog_resistor
+- functional_block_analog_transistor
+- functional_block_battery_charger
+- functional_block_clock_crystal
+- functional_block_communication_antenna
+- functional_block_communication_i2c_pullups
+- functional_block_configuration_strap
+- functional_block_connector_battery
+- functional_block_connector_header
+- functional_block_connector_header_uart
+- functional_block_connector_rf
+- functional_block_connector_usb
+- functional_block_controller_microcontroller_esp8266
+- functional_block_indicator_activity
+- functional_block_indicator_status_power
+- functional_block_input_switch
+- functional_block_memory_flash
+- functional_block_power_supply_bypass
+- functional_block_power_supply_inductor
+- functional_block_power_supply_linear_regulator_ap2112k
+- functional_block_programming_reset_bias
+- functional_block_security_authentication
+- functional_block_sensor_environmental_tmp1021
+- functional_block_sensor_optical_tsl2561
+- functional_block_test_contact
+functional_blocks: available
 width: 55.372
 height: 25.908
 components: 43
@@ -58,14 +86,17 @@ status:
     - parts/oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/oomp_normalized/mcp_assets/routing.json
     next_action: Resolve blank pin nets against the schematic.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/oomp_normalized/presentation/previews/board.webp
     - parts/oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -74,3 +105,17 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Landscape
+connector_standard: []
+component_role:
+- component_role_communication_i2c_bus_pull_up_resistor
+- component_role_indicator_current_limiting_resistor
+- component_role_indicator_led
+- component_role_power_supply_input_bypass_capacitor
+- component_role_power_supply_local_bypass_capacitor
+- component_role_power_supply_output_bypass_capacitor
+- component_role_power_supply_regulating_element
+- component_role_programming_reset_bias_resistor
+board_pattern:
+- board_pattern_mcu_breakout_esp8266

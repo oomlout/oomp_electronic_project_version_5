@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **9 of 12 eligible references (75.0%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 14 other references. The PCB contains 16 footprints. The last render placed 7 component models.
+OOMP matched **9 of 12 eligible references (75.0%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 14 other references. The PCB contains 16 footprints. The last render placed 7 component models. Check model coverage for U1, FB1, FB2. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -74,45 +74,71 @@ The last fabrication report lists **35 DRC violations** (4 errors and 31 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc5ea6) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_ads1_x15_breakout_board_pcbs_adafruit_ads1015_12_bit_i2_c_adc_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [data_converter](../../navigation/board_pattern/data_converter/README.md) / [adafruit](../../navigation/board_pattern/data_converter/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [data_converter](../../navigation/board_pattern/data_converter/README.md) / [example_0003](../board_pattern_data_converter/example/example_0003/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit ADS1015 12 Bit I2 C ADC modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit ADS1015 12 Bit I2 C ADC modules">](oomp_normalized/presentation/module_square.svg)
 
-[Communication](#communication-blocks) | [Analog](#analog-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks) | [Power supply](#power-supply-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0825/README.md) |
+| [Component role](../component_role/README.md) | [I²C bus pull-up resistor](../component_role_communication_i2c_bus_pull_up_resistor/example/example_0392/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0741/README.md) |
 
-### Communication blocks
+Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement suggests the pairing.
+
+[Pullups · I²C](#circuit-1) | [Capacitor](#circuit-2) | [Converter](#circuit-3) | [Address bias](#circuit-4) | [Rail bias](#circuit-5) | [I²C header](#circuit-6) | [Ferrite](#circuit-7)
+
+<a name="circuit-1"></a>
+### Pullups · I²C · R1 · 10K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc5ea6&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0068](../functional_block_communication_i2c_pullups/example/example_0068/README.md) | [R1 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B1 · Pullups · I²C · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc5ea6&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0068](../functional_block_communication_i2c_pullups/example/example_0068/README.md) | [R1 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
 
-### Analog blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc5ea6&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0467](../functional_block_analog_capacitor/example/example_0467/README.md) | [C2 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
-| [B3 · Ads1015](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc5ea6&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [converter](../../navigation/functional_block/analog/converter/README.md) / [ads1015](../../navigation/functional_block/analog/converter/ads1015/README.md) / [example_0004](../functional_block_analog_converter_ads1015/example/example_0004/README.md) | U1 ADS1015IDGST (unmatched) |
-| [B5 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc5ea6&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0577](../functional_block_analog_rail_bias/example/example_0577/README.md) | [R4 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
-
-### Configuration blocks
+<a name="circuit-2"></a>
+### Capacitor · C2 · 10µF
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Address bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc5ea6&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address_bias](../../navigation/functional_block/configuration/address_bias/README.md) / [example_0025](../functional_block_configuration_address_bias/example/example_0025/README.md) | [R3 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B2 · Capacitor · C2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc5ea6&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0467](../functional_block_analog_capacitor/example/example_0467/README.md) | [C2 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B6 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc5ea6&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1038](../functional_block_connector_header/example/example_1038/README.md) | [JP1 HEADER-1X1070MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) |
-
-### Power supply blocks
+<a name="circuit-3"></a>
+### Converter · U1 · ADS1015IDGST
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc5ea6&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0704](../functional_block_power_supply_bypass/example/example_0704/README.md) | [C1 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
-| [B8 · Ferrite](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc5ea6&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [ferrite](../../navigation/functional_block/power_supply/ferrite/README.md) / [example_0091](../functional_block_power_supply_ferrite/example/example_0091/README.md) | FB1 FERRITE (unmatched) |
-| [B9 · Ferrite](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc5ea6&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [ferrite](../../navigation/functional_block/power_supply/ferrite/README.md) / [example_0092](../functional_block_power_supply_ferrite/example/example_0092/README.md) | FB2 FERRITE (unmatched) |
+| [B3 · Converter · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc5ea6&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [converter](../../navigation/functional_block/analog/converter/README.md) / [ads1015](../../navigation/functional_block/analog/converter/ads1015/README.md) / [example_0004](../functional_block_analog_converter_ads1015/example/example_0004/README.md)<br>↳ Local bypass · C1 10µF · VDD to GND (inferred, 3.03 mm) | U1 ADS1015IDGST (unmatched) |
+| [B7 · Local bypass for U1 (inferred) · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc5ea6&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0704](../functional_block_power_supply_bypass/example/example_0704/README.md) | [C1 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+<a name="circuit-4"></a>
+### Address bias · R3 · 10K
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Address bias · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc5ea6&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address_bias](../../navigation/functional_block/configuration/address_bias/README.md) / [example_0025](../functional_block_configuration_address_bias/example/example_0025/README.md) | [R3 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+
+<a name="circuit-5"></a>
+### Rail bias · R4 · 10K
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Rail bias · R4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc5ea6&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0577](../functional_block_analog_rail_bias/example/example_0577/README.md) | [R4 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+
+<a name="circuit-6"></a>
+### I²C header · JP1 · 10 pads · 2.54 mm
+
+This connector exposes the I²C clock and data lines.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · I²C header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc5ea6&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1038](../functional_block_connector_header/example/example_1038/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [header](../../navigation/functional_block/connector/i2c/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/i2c/header/2_54_mm/README.md) | [JP1 HEADER-1X1070MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) |
+
+<a name="circuit-7"></a>
+### Ferrite · 2 × FERRITE
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Ferrite · FB1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc5ea6&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [ferrite](../../navigation/functional_block/power_supply/ferrite/README.md) / [example_0091](../functional_block_power_supply_ferrite/example/example_0091/README.md) | FB1 FERRITE (unmatched) |
+| [B9 · Ferrite · FB2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc5ea6&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [ferrite](../../navigation/functional_block/power_supply/ferrite/README.md) / [example_0092](../functional_block_power_supply_ferrite/example/example_0092/README.md) | FB2 FERRITE (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

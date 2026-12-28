@@ -46,23 +46,25 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=33eb21) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_led_tactile_button_breakout_button_led_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [sparkfun](../../navigation/board_pattern/input/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [example_0008](../board_pattern_input/example/example_0008/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Button LED Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Button LED Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks) | [Input](#input-blocks)
+[Header](#circuit-1) | [Illuminated switch](#circuit-2)
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=33eb21&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1640](../functional_block_connector_header/example/example_1640/README.md) | [JP1 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
-
-### Input blocks
+<a name="circuit-1"></a>
+### Header · JP1 · 4 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Illuminated switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=33eb21&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [illuminated_switch](../../navigation/functional_block/input/illuminated_switch/README.md) / [example_0004](../functional_block_input_illuminated_switch/example/example_0004/README.md) | S1 Switch (unmatched) |
+| [B1 · Header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=33eb21&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1640](../functional_block_connector_header/example/example_1640/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/unclassified/header/2_54_mm/README.md) | [JP1 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+
+<a name="circuit-2"></a>
+### Illuminated switch · S1 · Switch
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Illuminated switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=33eb21&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [illuminated_switch](../../navigation/functional_block/input/illuminated_switch/README.md) / [example_0004](../functional_block_input_illuminated_switch/example/example_0004/README.md) | S1 Switch (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

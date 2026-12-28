@@ -53,36 +53,52 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=594594) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_tpl5111_reset_enable_timer_pcb_adafruit_tpl5111_reset_enable_timer_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [clock](../../navigation/board_pattern/clock/README.md) / [timer](../../navigation/board_pattern/clock/timer/README.md) / [adafruit](../../navigation/board_pattern/clock/timer/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [clock](../../navigation/board_pattern/clock/README.md) / [timer](../../navigation/board_pattern/clock/timer/README.md) / [example_0001](../board_pattern_clock_timer/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit TPL5111 Reset Enable Timer modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit TPL5111 Reset Enable Timer modules">](oomp_normalized/presentation/module_square.svg)
 
-[Clock](#clock-blocks) | [Configuration](#configuration-blocks) | [Indicator](#indicator-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0277/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0312/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0325/README.md) |
 
-### Clock blocks
+[Timer](#circuit-1) | [Timing](#circuit-2) | [Activity](#circuit-3) | [Power · JST PH](#circuit-4) | [Power and data header](#circuit-5)
+
+<a name="circuit-1"></a>
+### Timer · U1 · TPL5111DDC
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Enable timer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=594594&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [timer](../../navigation/functional_block/clock/timer/README.md) / [tpl5111](../../navigation/functional_block/clock/timer/tpl5111/README.md) / [example_0001](../functional_block_clock_timer_tpl5111/example/example_0001/README.md) | U1 TPL5111DDC (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [R1 1M](https://oom.lt/electronic_resistor_0805_1000000_ohm) |
+| [B1 · Timer · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=594594&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [timer](../../navigation/functional_block/clock/timer/README.md) / [tpl5111](../../navigation/functional_block/clock/timer/tpl5111/README.md) / [example_0001](../functional_block_clock_timer_tpl5111/example/example_0001/README.md)<br>↳ Local bypass · C1 10uF · VBAT to GND | U1 TPL5111DDC (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [R1 1M](https://oom.lt/electronic_resistor_0805_1000000_ohm) |
 
-### Configuration blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Delay setting](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=594594&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [timing](../../navigation/functional_block/configuration/timing/README.md) / [example_0001](../functional_block_configuration_timing/example/example_0001/README.md) | VR1 200k (unmatched) · SJ2 SOLDERJUMPERCLOSED (unmatched) · SW1 MANUAL (unmatched) |
-
-### Indicator blocks
+<a name="circuit-2"></a>
+### Timing · VR1 · 200k
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=594594&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0130](../functional_block_indicator_activity/example/example_0130/README.md) | [D1 GREEN](https://oom.lt/electronic_led_0805_green) · [R2 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) · SJ1 SOLDERJUMPERCLOSED (unmatched) |
+| [B2 · Timing · VR1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=594594&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [timing](../../navigation/functional_block/configuration/timing/README.md) / [example_0001](../functional_block_configuration_timing/example/example_0001/README.md) | VR1 200k (unmatched) · SJ2 SOLDERJUMPERCLOSED (unmatched) · SW1 MANUAL (unmatched) |
 
-### Connector blocks
+<a name="circuit-3"></a>
+### Activity · D1 · GREEN
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Battery](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=594594&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [battery](../../navigation/functional_block/connector/battery/README.md) / [example_0015](../functional_block_connector_battery/example/example_0015/README.md) | B1 JSTPH2 (unmatched) |
-| [B5 · Timer control](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=594594&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0449](../functional_block_connector_header/example/example_0449/README.md) | [JP1 HEADER-1X576MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+| [B3 · Activity · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=594594&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0130](../functional_block_indicator_activity/example/example_0130/README.md) | [D1 GREEN](https://oom.lt/electronic_led_0805_green) · [R2 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) · SJ1 SOLDERJUMPERCLOSED (unmatched) |
+
+<a name="circuit-4"></a>
+### Power · JST PH · B1 · 2 pads · 2 mm
+
+The connector carries power.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Power · JST PH · B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=594594&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [battery](../../navigation/functional_block/connector/battery/README.md) / [example_0015](../functional_block_connector_battery/example/example_0015/README.md)<br>B1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [jst](../../navigation/functional_block/connector/power/jst/README.md) / [ph](../../navigation/functional_block/connector/power/jst/ph/README.md) / [2_mm](../../navigation/functional_block/connector/power/jst/ph/2_mm/README.md) | B1 JSTPH2 (unmatched) |
+
+<a name="circuit-5"></a>
+### Power and data header · JP1 · 5 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Power and data header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=594594&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0449](../functional_block_connector_header/example/example_0449/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP1 HEADER-1X576MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

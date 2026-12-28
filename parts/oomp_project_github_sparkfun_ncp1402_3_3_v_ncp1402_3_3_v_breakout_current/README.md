@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **2 of 6 eligible references (33.3%)**. Those matches cover 2 distinct catalogue entries. The matcher excluded 10 other references. The PCB contains 12 footprints. The last render placed 1 component models.
+OOMP matched **2 of 6 eligible references (33.3%)**. Those matches cover 2 distinct catalogue entries. The matcher excluded 10 other references. The PCB contains 12 footprints. The last render placed 1 component model. Check model coverage for C2, L1, D1, C1, U1.
 
 ### Matched parts
 
@@ -65,32 +65,67 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef78d0) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_ncp1402_3_3_v_ncp1402_3_3_v_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [sparkfun](../../navigation/board_pattern/power_converter/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [example_0005](../board_pattern_power_converter/example/example_0005/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="NCP1402 3.3 V Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="NCP1402 3.3 V Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Analog](#analog-blocks) | [Connector](#connector-blocks) | [Power supply](#power-supply-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Regulating element](../component_role_power_supply_regulating_element/example/example_0762/README.md) |
 
-### Analog blocks
+**Still to verify** · U1 3.3 V title, NCP1402 output suffix unspecified
+
+[Diode](#circuit-1) | [Power header](#circuit-2) | [VIN rail bypass](#circuit-3) | [VOUT rail bypass](#circuit-4) | [Inductor](#circuit-5) | [Switching converter](#circuit-6)
+
+<a name="circuit-1"></a>
+### Diode · D1 · MBRA140
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Diode](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef78d0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0593](../functional_block_analog_diode/example/example_0593/README.md) | D1 MBRA140 (unmatched) |
+| [B1 · Diode · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef78d0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0593](../functional_block_analog_diode/example/example_0593/README.md) | D1 MBRA140 (unmatched) |
 
-### Connector blocks
+<a name="circuit-2"></a>
+### Power header · JP1 · 3 pads · 2.54 mm
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef78d0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2900](../functional_block_connector_header/example/example_2900/README.md) | [JP1 M03PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
-
-### Power supply blocks
+The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef78d0&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1407](../functional_block_power_supply_bypass/example/example_1407/README.md) | [C1 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) |
-| [B4 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef78d0&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1408](../functional_block_power_supply_bypass/example/example_1408/README.md) | C2 68uF (unmatched) |
-| [B5 · Inductor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef78d0&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [inductor](../../navigation/functional_block/power_supply/inductor/README.md) / [example_0088](../functional_block_power_supply_inductor/example/example_0088/README.md) | L1 47uH (unmatched) |
-| [B6 · Boost](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef78d0&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [example_0017](../functional_block_power_supply_switching_converter_boost/example/example_0017/README.md) | U1 NCP1402 (unmatched) |
+| [B2 · Power header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef78d0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2900](../functional_block_connector_header/example/example_2900/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [header](../../navigation/functional_block/connector/power/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power/header/2_54_mm/README.md) | [JP1 M03PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+
+<a name="circuit-3"></a>
+### VIN rail bypass · C1 · 10uF
+
+A bypass capacitor sits between a rail and its return.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · VIN rail bypass · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef78d0&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1407](../functional_block_power_supply_bypass/example/example_1407/README.md) | [C1 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) |
+
+<a name="circuit-4"></a>
+### VOUT rail bypass · C2 · 68uF
+
+A bypass capacitor sits between a rail and its return.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · VOUT rail bypass · C2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef78d0&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1408](../functional_block_power_supply_bypass/example/example_1408/README.md) | C2 68uF (unmatched) |
+
+<a name="circuit-5"></a>
+### Inductor · L1 · 47uH
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Inductor · L1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef78d0&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [inductor](../../navigation/functional_block/power_supply/inductor/README.md) / [example_0088](../functional_block_power_supply_inductor/example/example_0088/README.md) | L1 47uH (unmatched) |
+
+<a name="circuit-6"></a>
+### Switching converter · U1 · NCP1402
+
+A switching converter changes the supply voltage.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Switching converter · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef78d0&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [example_0017](../functional_block_power_supply_switching_converter_boost/example/example_0017/README.md) | U1 NCP1402 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

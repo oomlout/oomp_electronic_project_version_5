@@ -8,12 +8,13 @@ function:
 function_source: inferred
 complexity: simple
 interface:
-- UART
-form_factor:
-- breakout
-- Near square bounds
-block_part_id: []
-functional_blocks: pending
+- interface_digital_uart
+form_factor: []
+block_part_id:
+- functional_block_communication_gnss_gp2106
+- functional_block_connector_header
+- functional_block_power_supply_bypass
+functional_blocks: available
 width: 13.97
 height: 15.24
 components: 4
@@ -72,14 +73,17 @@ status:
     - parts/oomp_project_github_sparkfun_gp_2106_breakout_spark_fun_gp_2106_breakout_current/oomp_normalized/mcp_assets/routing.json
     next_action: Cross-check connector numbering, signal roles and supplies against schematic pins.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_sparkfun_gp_2106_breakout_spark_fun_gp_2106_breakout_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_sparkfun_gp_2106_breakout_spark_fun_gp_2106_breakout_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_sparkfun_gp_2106_breakout_spark_fun_gp_2106_breakout_current/oomp_normalized/presentation/previews/survey.webp
     - parts/oomp_project_github_sparkfun_gp_2106_breakout_spark_fun_gp_2106_breakout_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_sparkfun_gp_2106_breakout_spark_fun_gp_2106_breakout_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -88,3 +92,10 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Near square bounds
+connector_standard: []
+component_role:
+- component_role_power_supply_local_bypass_capacitor
+board_pattern:
+- board_pattern_radio

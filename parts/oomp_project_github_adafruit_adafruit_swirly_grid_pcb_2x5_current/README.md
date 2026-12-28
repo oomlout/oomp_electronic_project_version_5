@@ -63,9 +63,9 @@ The last fabrication report lists **0 DRC violations** (0 errors and 0 warnings)
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1fdb9b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_swirly_grid_pcb_2x5_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [non_electrical](../../navigation/board_pattern/non_electrical/README.md) / [artwork](../../navigation/board_pattern/non_electrical/artwork/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [non_electrical](../../navigation/board_pattern/non_electrical/README.md) / [artwork](../../navigation/board_pattern/non_electrical/artwork/README.md) / [example_0001](../board_pattern_non_electrical_artwork/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="2x5 modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="2x5 modules">](oomp_normalized/presentation/module_square.svg)
 
 Non-electrical board.
 <!-- square:end -->

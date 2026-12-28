@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **18 of 20 eligible references (90.0%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 39 other references. The PCB contains 35 footprints. Assembly placement coverage is unavailable.
+OOMP matched **18 of 20 eligible references (90.0%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 39 other references. The PCB contains 35 footprints. Assembly placement coverage is unavailable. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -49,42 +49,50 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=789acf) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_neo_pixel_sticks_neo_pixel_stick_8_wwa_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [addressable_led](../../navigation/board_pattern/lighting/addressable_led/README.md) / [adafruit](../../navigation/board_pattern/lighting/addressable_led/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [addressable_led](../../navigation/board_pattern/lighting/addressable_led/README.md) / [example_0006](../board_pattern_lighting_addressable_led/example/example_0006/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Neo Pixel Stick 8 WWA modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Neo Pixel Stick 8 WWA modules">](oomp_normalized/presentation/module_square.svg)
 
-[Indicator](#indicator-blocks) | [Analog](#analog-blocks) | [Connector](#connector-blocks) | [Power supply](#power-supply-blocks)
+[Addressable LED](#circuit-1) | [Series resistor](#circuit-2) | [Pad row](#circuit-3) | [+5V rail bypass](#circuit-4)
 
-### Indicator blocks
+<a name="circuit-1"></a>
+### Addressable LED · LED1 · SKC6812
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Pixel chain](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=789acf&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [addressable_led](../../navigation/functional_block/indicator/addressable_led/README.md) / [example_0026](../functional_block_indicator_addressable_led/example/example_0026/README.md) | [LED1 SKC6812](https://oom.lt/electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w) (candidate) · [LED2 SKC6812](https://oom.lt/electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w) (candidate) · [LED3 SKC6812](https://oom.lt/electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w) (candidate) · [LED4 SKC6812](https://oom.lt/electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w) (candidate) · [LED5 SKC6812](https://oom.lt/electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w) (candidate) · [LED6 SKC6812](https://oom.lt/electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w) (candidate) · [LED7 SKC6812](https://oom.lt/electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w) (candidate) · [LED8 SKC6812](https://oom.lt/electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w) (candidate) |
-
-### Analog blocks
+The LED receives colour and brightness data through its control input.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Series resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=789acf&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [series_resistor](../../navigation/functional_block/analog/series_resistor/README.md) / [example_0025](../functional_block_analog_series_resistor/example/example_0025/README.md) | [R1 470 ohm](https://oom.lt/electronic_resistor_0603_470_ohm) |
+| [B1 · Addressable LED · LED1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=789acf&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [addressable_led](../../navigation/functional_block/indicator/addressable_led/README.md) / [example_0026](../functional_block_indicator_addressable_led/example/example_0026/README.md) | [LED1 SKC6812](https://oom.lt/electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w) · [LED2 SKC6812](https://oom.lt/electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w) · [LED3 SKC6812](https://oom.lt/electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w) · [LED4 SKC6812](https://oom.lt/electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w) · [LED5 SKC6812](https://oom.lt/electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w) · [LED6 SKC6812](https://oom.lt/electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w) · [LED7 SKC6812](https://oom.lt/electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w) · [LED8 SKC6812](https://oom.lt/electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w) |
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B3 · Pad row](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=789acf&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [pad_row](../../navigation/functional_block/connector/pad_row/README.md) / [example_0009](../functional_block_connector_pad_row/example/example_0009/README.md) | CN1 1X4SMT (unmatched) |
-| [B4 · Pad row](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=789acf&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [pad_row](../../navigation/functional_block/connector/pad_row/README.md) / [example_0010](../functional_block_connector_pad_row/example/example_0010/README.md) | CN2 1X4SMT (unmatched) |
-
-### Power supply blocks
+<a name="circuit-2"></a>
+### Series resistor · R1 · 470 ohm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=789acf&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0477](../functional_block_power_supply_bypass/example/example_0477/README.md) | [C1 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
-| [B6 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=789acf&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0477](../functional_block_power_supply_bypass/example/example_0477/README.md) | [C2 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
-| [B7 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=789acf&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0477](../functional_block_power_supply_bypass/example/example_0477/README.md) | [C3 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
-| [B8 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=789acf&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0477](../functional_block_power_supply_bypass/example/example_0477/README.md) | [C4 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
-| [B9 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=789acf&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0477](../functional_block_power_supply_bypass/example/example_0477/README.md) | [C5 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
-| [B10 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=789acf&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0477](../functional_block_power_supply_bypass/example/example_0477/README.md) | [C6 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
-| [B11 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=789acf&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0477](../functional_block_power_supply_bypass/example/example_0477/README.md) | [C7 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B2 · Series resistor · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=789acf&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [series_resistor](../../navigation/functional_block/analog/series_resistor/README.md) / [example_0025](../functional_block_analog_series_resistor/example/example_0025/README.md) | [R1 470 ohm](https://oom.lt/electronic_resistor_0603_470_ohm) |
+
+<a name="circuit-3"></a>
+### Pad row · 2 × 1X4SMT
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Pad row · CN1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=789acf&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [pad_row](../../navigation/functional_block/connector/pad_row/README.md) / [example_0009](../functional_block_connector_pad_row/example/example_0009/README.md) | CN1 1X4SMT (unmatched) |
+| [B4 · Pad row · CN2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=789acf&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [pad_row](../../navigation/functional_block/connector/pad_row/README.md) / [example_0010](../functional_block_connector_pad_row/example/example_0010/README.md) | CN2 1X4SMT (unmatched) |
+
+<a name="circuit-4"></a>
+### +5V rail bypass · 7 × 1.0uF
+
+A bypass capacitor sits between a rail and its return.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · +5V rail bypass · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=789acf&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0477](../functional_block_power_supply_bypass/example/example_0477/README.md) | [C1 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B6 · +5V rail bypass · C2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=789acf&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0477](../functional_block_power_supply_bypass/example/example_0477/README.md) | [C2 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B7 · +5V rail bypass · C3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=789acf&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0477](../functional_block_power_supply_bypass/example/example_0477/README.md) | [C3 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B8 · +5V rail bypass · C4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=789acf&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0477](../functional_block_power_supply_bypass/example/example_0477/README.md) | [C4 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B9 · +5V rail bypass · C5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=789acf&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0477](../functional_block_power_supply_bypass/example/example_0477/README.md) | [C5 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B10 · +5V rail bypass · C6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=789acf&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0477](../functional_block_power_supply_bypass/example/example_0477/README.md) | [C6 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B11 · +5V rail bypass · C7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=789acf&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0477](../functional_block_power_supply_bypass/example/example_0477/README.md) | [C7 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

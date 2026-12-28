@@ -45,29 +45,36 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e8843d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_lily_pixel_spark_fun_lily_pixel_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [sparkfun](../../navigation/board_pattern/lighting/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [example_0012](../board_pattern_lighting/example/example_0012/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Lily Pixel modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Lily Pixel modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks) | [Indicator](#indicator-blocks) | [Power supply](#power-supply-blocks)
+[Sew tabs](#circuit-1) | [Addressable LED](#circuit-2) | [VCC rail bypass](#circuit-3)
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Sew tabs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e8843d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0053](../functional_block_connector_sew_tab/example/example_0053/README.md) | JP1 SEWTAP6 (unmatched) · JP2 SEWTAP6 (unmatched) · JP3 SEWTAP6 (unmatched) · JP4 SEWTAP6 (unmatched) · JP5 SEWTAP6 (unmatched) · JP6 SEWTAP6 (unmatched) |
-
-### Indicator blocks
+<a name="circuit-1"></a>
+### Sew tabs · JP1 · SEWTAP6
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Addressable led](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e8843d&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [addressable_led](../../navigation/functional_block/indicator/addressable_led/README.md) / [example_0174](../functional_block_indicator_addressable_led/example/example_0174/README.md) | D1 WS2812B (unmatched) |
+| [B1 · Sew tabs · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e8843d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0053](../functional_block_connector_sew_tab/example/example_0053/README.md) | JP1 SEWTAP6 (unmatched) · JP2 SEWTAP6 (unmatched) · JP3 SEWTAP6 (unmatched) · JP4 SEWTAP6 (unmatched) · JP5 SEWTAP6 (unmatched) · JP6 SEWTAP6 (unmatched) |
 
-### Power supply blocks
+<a name="circuit-2"></a>
+### Addressable LED · D1 · WS2812B
+
+The LED receives colour and brightness data through its control input.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e8843d&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0982](../functional_block_power_supply_bypass/example/example_0982/README.md) | [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B2 · Addressable LED · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e8843d&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [addressable_led](../../navigation/functional_block/indicator/addressable_led/README.md) / [example_0174](../functional_block_indicator_addressable_led/example/example_0174/README.md) | D1 WS2812B (unmatched) |
+
+<a name="circuit-3"></a>
+### VCC rail bypass · C2 · 0.1uF
+
+A bypass capacitor sits between a rail and its return.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · VCC rail bypass · C2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e8843d&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0982](../functional_block_power_supply_bypass/example/example_0982/README.md) | [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

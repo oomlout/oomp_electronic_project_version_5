@@ -8,15 +8,43 @@ function:
 function_source: inferred
 complexity: complex
 interface:
-- SPI
-form_factor:
-- Near square bounds
-block_part_id: []
-functional_blocks: pending
+- interface_digital_i2c
+- interface_digital_spi
+- interface_digital_uart
+form_factor: []
+block_part_id:
+- functional_block_analog_capacitor
+- functional_block_analog_diode
+- functional_block_analog_rail_bias
+- functional_block_analog_resistor
+- functional_block_audio_amplifier_tpa2016d2
+- functional_block_audio_codec_vs1053
+- functional_block_audio_output_filter
+- functional_block_battery_charger_mcp73831
+- functional_block_clock_crystal
+- functional_block_clock_resonator
+- functional_block_communication_i2c_pullups
+- functional_block_configuration_strap
+- functional_block_connector_audio
+- functional_block_connector_battery
+- functional_block_connector_header
+- functional_block_connector_sew_tab
+- functional_block_controller_microcontroller_atmega328
+- functional_block_indicator_activity
+- functional_block_indicator_status_power
+- functional_block_input_encoder
+- functional_block_input_switch
+- functional_block_memory_removable
+- functional_block_power_supply_bypass
+- functional_block_power_supply_linear_regulator_mic5219
+- functional_block_power_supply_linear_regulator_sp6214
+- functional_block_programming_debug_port
+- functional_block_test_contact
+functional_blocks: available
 width: 68.58
 height: 68.58
-components: 106
-pins: 37
+components: 107
+pins: 33
 layers: 2
 tracks: 946
 vias: 117
@@ -54,7 +82,7 @@ status:
     - parts/oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/oomp_normalized/mcp_assets/layers.json
     next_action: Check printed dimensions and hole centres against the physical board.
   electrical:
-    state: partial
+    state: inferred
     evidence:
     - parts/oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/oomp_normalized/presentation/bom.csv
     - parts/oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/oomp_normalized/presentation/pinout.csv
@@ -62,16 +90,19 @@ status:
     - parts/oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/oomp_normalized/mcp_assets/schematic/netlist.json
     - parts/oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/oomp_normalized/mcp_assets/layers.json
     - parts/oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/oomp_normalized/mcp_assets/routing.json
-    next_action: Resolve blank pin nets against the schematic.
+    next_action: Cross-check connector numbering, signal roles and supplies against schematic pins.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/oomp_normalized/presentation/previews/board.webp
     - parts/oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -80,3 +111,16 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Near square bounds
+connector_standard: []
+component_role:
+- component_role_communication_i2c_bus_pull_up_resistor
+- component_role_indicator_current_limiting_resistor
+- component_role_indicator_led
+- component_role_power_supply_local_bypass_capacitor
+- component_role_power_supply_output_bypass_capacitor
+- component_role_power_supply_regulating_element
+- component_role_programming_reset_bias_resistor
+board_pattern:
+- board_pattern_audio

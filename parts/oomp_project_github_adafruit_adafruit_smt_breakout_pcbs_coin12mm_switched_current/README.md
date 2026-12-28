@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **5 of 7 eligible references (71.4%)**. Those matches cover 2 distinct catalogue entries. The matcher excluded 5 other references. The PCB contains 12 footprints. The last render placed 1 component models.
+OOMP matched **5 of 7 eligible references (71.4%)**. Those matches cover 2 distinct catalogue entries. The matcher excluded 5 other references. The PCB contains 12 footprints. The last render placed 1 component model. Check model coverage for SW1, B1. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -71,29 +71,34 @@ The last fabrication report lists **15 DRC violations** (8 errors and 7 warnings
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d207b8) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_coin12mm_switched_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [adafruit](../../navigation/board_pattern/battery/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [example_0004](../board_pattern_battery/example/example_0004/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="coin12mm switched modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="coin12mm switched modules">](oomp_normalized/presentation/module_square.svg)
 
-[Battery](#battery-blocks) | [Connector](#connector-blocks) | [Input](#input-blocks)
+[Coin cell](#circuit-1) | [Power header](#circuit-2) | [Switch](#circuit-3)
 
-### Battery blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Coin cell](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d207b8&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [example_0017](../functional_block_battery_coin_cell/example/example_0017/README.md) | B1 BATTERYCR1220_SMT (unmatched) |
-
-### Connector blocks
+<a name="circuit-1"></a>
+### Coin cell · B1 · BATTERYCR1220_SMT
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d207b8&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1071](../functional_block_connector_header/example/example_1071/README.md) | [CN1 1X4-CLEANBIG](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B1 · Coin cell · B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d207b8&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [example_0017](../functional_block_battery_coin_cell/example/example_0017/README.md) | B1 BATTERYCR1220_SMT (unmatched) |
 
-### Input blocks
+<a name="circuit-2"></a>
+### Power header · CN1 · 4 pads · 2.54 mm
+
+The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d207b8&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0351](../functional_block_input_switch/example/example_0351/README.md) | SW1 DPDT-EG1390 (unmatched) |
+| [B2 · Power header · CN1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d207b8&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1071](../functional_block_connector_header/example/example_1071/README.md)<br>CN1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [header](../../navigation/functional_block/connector/power/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power/header/2_54_mm/README.md) | [CN1 1X4-CLEANBIG](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+
+<a name="circuit-3"></a>
+### Switch · SW1 · DPDT-EG1390
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d207b8&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0351](../functional_block_input_switch/example/example_0351/README.md) | SW1 DPDT-EG1390 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **10 of 10 eligible references (100.0%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 12 other references. The PCB contains 10 footprints. The last render placed 9 component models.
+OOMP matched **10 of 10 eligible references (100.0%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 12 other references. The PCB contains 10 footprints. The last render placed 9 component models. Check model coverage for IC1.
 
 ### Matched parts
 
@@ -71,23 +71,29 @@ The last fabrication report lists **49 DRC violations** (1 errors and 48 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=79e3a5) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_electrolama_tpm_modules_tpm_module_14pin_lpc_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [security](../../navigation/board_pattern/security/README.md) / [lpc](../../navigation/board_pattern/security/lpc/README.md) / [electrolama](../../navigation/board_pattern/security/lpc/electrolama/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [security](../../navigation/board_pattern/security/README.md) / [lpc](../../navigation/board_pattern/security/lpc/README.md) / [example_0001](../board_pattern_security_lpc/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="TPM Module 14 Pin LPC modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="TPM Module 14 Pin LPC modules">](oomp_normalized/presentation/module_square.svg)
 
-[Security](#security-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0445/README.md) · [Reset bias resistor](../component_role_programming_reset_bias_resistor/example/example_0178/README.md) |
 
-### Security blocks
+[Trusted platform module](#circuit-1) | [Power and data header](#circuit-2)
+
+<a name="circuit-1"></a>
+### Trusted platform module · IC1 · Infineon-SLB9665
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · LPC TPM](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=79e3a5&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [security](../../navigation/functional_block/security/README.md) / [trusted_platform_module](../../navigation/functional_block/security/trusted_platform_module/README.md) / [lpc](../../navigation/functional_block/security/trusted_platform_module/lpc/README.md) / [slb9665](../../navigation/functional_block/security/trusted_platform_module/lpc/slb9665/README.md) / [example_0001](../functional_block_security_trusted_platform_module_lpc_slb9665/example/example_0001/README.md) | [IC1 Infineon-SLB9665](https://oom.lt/electronic_ic_trusted_platform_module_trusted_platform_module_qfn_32_5_mm_x_5_mm_infineon_slb9665) · [C1 4u7](https://oom.lt/electronic_capacitor_0402_4_7_micro_farad) · [C2 100n](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C3 100n](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C4 100n](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C5 100n](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C6 100n](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [R1 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R2 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) |
+| [B1 · Trusted platform module · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=79e3a5&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [security](../../navigation/functional_block/security/README.md) / [trusted_platform_module](../../navigation/functional_block/security/trusted_platform_module/README.md) / [lpc](../../navigation/functional_block/security/trusted_platform_module/lpc/README.md) / [slb9665](../../navigation/functional_block/security/trusted_platform_module/lpc/slb9665/README.md) / [example_0001](../functional_block_security_trusted_platform_module_lpc_slb9665/example/example_0001/README.md)<br>↳ Local bypass · C1 4u7 · VDD to GND<br>↳ Local bypass · C2 100n · VDD to GND<br>↳ Local bypass · C3 100n · VDD to GND<br>↳ Local bypass · C4 100n · VDD to GND<br>↳ Local bypass · C5 100n · VDD to GND<br>↳ Local bypass · C6 100n · VDD to GND | [IC1 Infineon-SLB9665](https://oom.lt/electronic_ic_trusted_platform_module_trusted_platform_module_qfn_32_5_mm_x_5_mm_infineon_slb9665) · [C1 4u7](https://oom.lt/electronic_capacitor_0402_4_7_micro_farad) · [C2 100n](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C3 100n](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C4 100n](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C5 100n](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C6 100n](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [R1 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R2 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) |
 
-### Connector blocks
+<a name="circuit-2"></a>
+### Power and data header · J1 · 2 × 7 · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · LPC host](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=79e3a5&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1287](../functional_block_connector_header/example/example_1287/README.md) | [J1 Conn_02x07](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_14_pin) |
+| [B2 · Power and data header · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=79e3a5&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1287](../functional_block_connector_header/example/example_1287/README.md)<br>J1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) / [dual_row](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/dual_row/README.md) | [J1 Conn_02x07](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_14_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

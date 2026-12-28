@@ -59,31 +59,46 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=72edaa) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_tps61169_constant_current_boost_converter_pcb_adafruit_tps61169_constant_current_boost_converter_led_driver_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [adafruit](../../navigation/board_pattern/lighting/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [example_0004](../board_pattern_lighting/example/example_0004/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit TPS61169 Constant Current Boost Converter LED Driver modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit TPS61169 Constant Current Boost Converter LED Driver modules">](oomp_normalized/presentation/module_square.svg)
 
-[Power supply](#power-supply-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Input bypass capacitor](../component_role_power_supply_input_bypass_capacitor/example/example_0264/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0359/README.md) |
 
-### Power supply blocks
+[Switching converter](#circuit-1) | [Current select](#circuit-2) | [LED boost and PWM header](#circuit-3) | [Terminal](#circuit-4)
+
+<a name="circuit-1"></a>
+### Switching converter · U3 · TPS61169
+
+A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · LED boost](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=72edaa&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [tps61169](../../navigation/functional_block/power_supply/switching_converter/tps61169/README.md) / [example_0001](../functional_block_power_supply_switching_converter_tps61169/example/example_0001/README.md) | U3 TPS61169 (unmatched) · L1 6.8~10uH/2A (unmatched) · [D2 PMEG4010ER](https://oom.lt/electronic_diode_schottky_sod_123) (candidate) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C2 1uF/50V](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C8 1uF/50V](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C7 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) |
+| [B1 · Switching converter · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=72edaa&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [tps61169](../../navigation/functional_block/power_supply/switching_converter/tps61169/README.md) / [example_0001](../functional_block_power_supply_switching_converter_tps61169/example/example_0001/README.md)<br>↳ Input bypass · C7 22uF · VIN to GND | U3 TPS61169 (unmatched) · L1 6.8~10uH/2A (unmatched) · D2 PMEG4010ER (unmatched) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C2 1uF/50V](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C8 1uF/50V](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C7 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) |
 
-### Configuration blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Sense selection](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=72edaa&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [current_select](../../navigation/functional_block/configuration/current_select/README.md) / [example_0001](../functional_block_configuration_current_select/example/example_0001/README.md) | SW2 4DIP 1.27mm (unmatched) · [R4 1 ohm](https://oom.lt/electronic_resistor_0603_1_ohm) · [R5 2.1 ohm](https://oom.lt/electronic_resistor_0603_2_1_ohm) (candidate) · [R2 4.2 ohm](https://oom.lt/electronic_resistor_0603_4_2_ohm) (candidate) · [R3 8.2 ohm](https://oom.lt/electronic_resistor_0603_8_2_ohm) · [R7 8.2 ohm](https://oom.lt/electronic_resistor_0603_8_2_ohm) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
-
-### Connector blocks
+<a name="circuit-2"></a>
+### Current select · SW2 · 4DIP 1.27mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · LED boost and PWM](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=72edaa&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0563](../functional_block_connector_header/example/example_0563/README.md) | [JP1 HEADER-1X576MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
-| [B4 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=72edaa&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0064](../functional_block_connector_terminal/example/example_0064/README.md) | X1 3.5MM 2P (unmatched) |
-| [B5 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=72edaa&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0065](../functional_block_connector_terminal/example/example_0065/README.md) | X2 3.5MM 2P (unmatched) |
+| [B2 · Current select · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=72edaa&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [current_select](../../navigation/functional_block/configuration/current_select/README.md) / [example_0001](../functional_block_configuration_current_select/example/example_0001/README.md) | SW2 4DIP 1.27mm (unmatched) · [R4 1 ohm](https://oom.lt/electronic_resistor_0603_1_ohm) · R5 2.1 ohm (unmatched) · R2 4.2 ohm (unmatched) · [R3 8.2 ohm](https://oom.lt/electronic_resistor_0603_8_2_ohm) · [R7 8.2 ohm](https://oom.lt/electronic_resistor_0603_8_2_ohm) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+<a name="circuit-3"></a>
+### LED boost and PWM header · JP1 · 5 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · LED boost and PWM header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=72edaa&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0563](../functional_block_connector_header/example/example_0563/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/unclassified/header/2_54_mm/README.md) | [JP1 HEADER-1X576MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+
+<a name="circuit-4"></a>
+### Terminal · 2 × 3.5MM 2P
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Terminal · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=72edaa&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0064](../functional_block_connector_terminal/example/example_0064/README.md) | X1 3.5MM 2P (unmatched) |
+| [B5 · Terminal · X2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=72edaa&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0065](../functional_block_connector_terminal/example/example_0065/README.md) | X2 3.5MM 2P (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

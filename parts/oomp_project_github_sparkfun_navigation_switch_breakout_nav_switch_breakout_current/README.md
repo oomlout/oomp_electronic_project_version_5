@@ -45,23 +45,25 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=892843) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_navigation_switch_breakout_nav_switch_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [sparkfun](../../navigation/board_pattern/input/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [example_0017](../board_pattern_input/example/example_0017/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Nav Switch Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Nav Switch Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks) | [Input](#input-blocks)
+[Header](#circuit-1) | [Switch](#circuit-2)
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=892843&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2250](../functional_block_connector_header/example/example_2250/README.md) | [JP1 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
-
-### Input blocks
+<a name="circuit-1"></a>
+### Header · JP1 · 4 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=892843&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0591](../functional_block_input_switch/example/example_0591/README.md) | JP2 NAV_SWITCH (unmatched) |
+| [B1 · Header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=892843&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2250](../functional_block_connector_header/example/example_2250/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/unclassified/header/2_54_mm/README.md) | [JP1 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+
+<a name="circuit-2"></a>
+### Switch · JP2 · NAV_SWITCH
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Switch · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=892843&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0591](../functional_block_input_switch/example/example_0591/README.md) | JP2 NAV_SWITCH (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

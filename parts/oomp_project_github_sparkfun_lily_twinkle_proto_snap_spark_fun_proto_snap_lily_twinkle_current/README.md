@@ -50,50 +50,60 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6a3c4) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_lily_twinkle_proto_snap_spark_fun_proto_snap_lily_twinkle_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [wearable](../../navigation/board_pattern/wearable/README.md) / [indicator](../../navigation/board_pattern/wearable/indicator/README.md) / [sparkfun](../../navigation/board_pattern/wearable/indicator/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [wearable](../../navigation/board_pattern/wearable/README.md) / [indicator](../../navigation/board_pattern/wearable/indicator/README.md) / [example_0002](../board_pattern_wearable_indicator/example/example_0002/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Proto Snap Lily Twinkle modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Proto Snap Lily Twinkle modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks) | [Indicator](#indicator-blocks) | [Controller](#controller-blocks) | [Battery](#battery-blocks) | [Power supply](#power-supply-blocks) | [Programming](#programming-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0653/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0731/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0724/README.md) · [Reset bias resistor](../component_role_programming_reset_bias_resistor/example/example_0287/README.md) |
 
-### Connector blocks
+[Sew tabs](#circuit-1) | [Activity](#circuit-2) | [Microcontroller](#circuit-3) | [Coin cell](#circuit-4) | [Input switch](#circuit-5) | [Reset bias](#circuit-6)
+
+<a name="circuit-1"></a>
+### Sew tabs · B1+0 · SEWTAP6
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Sew tabs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6a3c4&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0049](../functional_block_connector_sew_tab/example/example_0049/README.md) | B1+0 SEWTAP6 (unmatched) · B1-0 SEWTAP6 (unmatched) · B2+0 SEWTAP6 (unmatched) · B2-0 SEWTAP6 (unmatched) · UNK1_U$2 SEWTAP6 (unmatched) · UNK1_U$3 SEWTAP6 (unmatched) · UNK1_U$4 SEWTAP6 (unmatched) · UNK1_U$5 SEWTAP6 (unmatched) · UNK1_U$6 SEWTAP6 (unmatched) · UNK1_U$7 SEWTAP6 (unmatched) · UNK3_LED+0 SEWTAP6 (unmatched) · UNK3_LED-0 SEWTAP6 (unmatched) · UNK4_LED+0 SEWTAP6 (unmatched) · UNK4_LED-0 SEWTAP6 (unmatched) · UNK5_LED+0 SEWTAP6 (unmatched) · UNK5_LED-0 SEWTAP6 (unmatched) · UNK6_LED+0 SEWTAP6 (unmatched) · UNK6_LED-0 SEWTAP6 (unmatched) |
+| [B1 · Sew tabs · B1+0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6a3c4&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0049](../functional_block_connector_sew_tab/example/example_0049/README.md) | B1+0 SEWTAP6 (unmatched) · B1-0 SEWTAP6 (unmatched) · B2+0 SEWTAP6 (unmatched) · B2-0 SEWTAP6 (unmatched) · UNK1_U$2 SEWTAP6 (unmatched) · UNK1_U$3 SEWTAP6 (unmatched) · UNK1_U$4 SEWTAP6 (unmatched) · UNK1_U$5 SEWTAP6 (unmatched) · UNK1_U$6 SEWTAP6 (unmatched) · UNK1_U$7 SEWTAP6 (unmatched) · UNK3_LED+0 SEWTAP6 (unmatched) · UNK3_LED-0 SEWTAP6 (unmatched) · UNK4_LED+0 SEWTAP6 (unmatched) · UNK4_LED-0 SEWTAP6 (unmatched) · UNK5_LED+0 SEWTAP6 (unmatched) · UNK5_LED-0 SEWTAP6 (unmatched) · UNK6_LED+0 SEWTAP6 (unmatched) · UNK6_LED-0 SEWTAP6 (unmatched) |
 
-### Indicator blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6a3c4&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0843](../functional_block_indicator_activity/example/example_0843/README.md) | [LED1 White](https://oom.lt/electronic_led_1206_white) · [R1 100](https://oom.lt/electronic_resistor_0603_100_ohm) |
-| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6a3c4&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0844](../functional_block_indicator_activity/example/example_0844/README.md) | [LED2 White](https://oom.lt/electronic_led_1206_white) · [R2 100](https://oom.lt/electronic_resistor_0603_100_ohm) |
-| [B4 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6a3c4&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0845](../functional_block_indicator_activity/example/example_0845/README.md) | [LED3 White](https://oom.lt/electronic_led_1206_white) · [R3 100](https://oom.lt/electronic_resistor_0603_100_ohm) |
-| [B5 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6a3c4&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0846](../functional_block_indicator_activity/example/example_0846/README.md) | [LED4 White](https://oom.lt/electronic_led_1206_white) · [R4 100](https://oom.lt/electronic_resistor_0603_100_ohm) |
-
-### Controller blocks
+<a name="circuit-2"></a>
+### Activity · 4 × White
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · ATTINY85](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6a3c4&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny85](../../navigation/functional_block/controller/microcontroller/attiny85/README.md) / [example_0012](../functional_block_controller_microcontroller_attiny85/example/example_0012/README.md) | U1 ATTINY85 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
+| [B2 · Activity · LED1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6a3c4&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0843](../functional_block_indicator_activity/example/example_0843/README.md) | [LED1 White](https://oom.lt/electronic_led_1206_white) · [R1 100](https://oom.lt/electronic_resistor_0603_100_ohm) |
+| [B3 · Activity · LED2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6a3c4&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0844](../functional_block_indicator_activity/example/example_0844/README.md) | [LED2 White](https://oom.lt/electronic_led_1206_white) · [R2 100](https://oom.lt/electronic_resistor_0603_100_ohm) |
+| [B4 · Activity · LED3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6a3c4&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0845](../functional_block_indicator_activity/example/example_0845/README.md) | [LED3 White](https://oom.lt/electronic_led_1206_white) · [R3 100](https://oom.lt/electronic_resistor_0603_100_ohm) |
+| [B5 · Activity · LED4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6a3c4&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0846](../functional_block_indicator_activity/example/example_0846/README.md) | [LED4 White](https://oom.lt/electronic_led_1206_white) · [R4 100](https://oom.lt/electronic_resistor_0603_100_ohm) |
 
-### Battery blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B7 · Coin cell](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6a3c4&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [example_0035](../functional_block_battery_coin_cell/example/example_0035/README.md) | BAT1 BATTERY20MM_4LEGS (unmatched) |
-
-### Power supply blocks
+<a name="circuit-3"></a>
+### Microcontroller · U1 · ATTINY85
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B8 · Input switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6a3c4&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [input_switch](../../navigation/functional_block/power_supply/input_switch/README.md) / [example_0036](../functional_block_power_supply_input_switch/example/example_0036/README.md) | S1 SWITCH-SPDTSMD (unmatched) |
+| [B6 · Microcontroller · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6a3c4&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny85](../../navigation/functional_block/controller/microcontroller/attiny85/README.md) / [example_0012](../functional_block_controller_microcontroller_attiny85/example/example_0012/README.md)<br>↳ Local bypass · C1 0.1uF · VCC to GND | U1 ATTINY85 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
 
-### Programming blocks
+<a name="circuit-4"></a>
+### Coin cell · BAT1 · BATTERY20MM_4LEGS
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B9 · Reset bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6a3c4&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset_bias](../../navigation/functional_block/programming/reset_bias/README.md) / [example_0154](../functional_block_programming_reset_bias/example/example_0154/README.md) | [R5 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) |
+| [B7 · Coin cell · BAT1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6a3c4&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [example_0035](../functional_block_battery_coin_cell/example/example_0035/README.md) | BAT1 BATTERY20MM_4LEGS (unmatched) |
+
+<a name="circuit-5"></a>
+### Input switch · S1 · SWITCH-SPDTSMD
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Input switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6a3c4&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [input_switch](../../navigation/functional_block/power_supply/input_switch/README.md) / [example_0036](../functional_block_power_supply_input_switch/example/example_0036/README.md) | S1 SWITCH-SPDTSMD (unmatched) |
+
+<a name="circuit-6"></a>
+### Reset bias · R5 · 10k
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · Reset bias · R5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6a3c4&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset_bias](../../navigation/functional_block/programming/reset_bias/README.md) / [example_0154](../functional_block_programming_reset_bias/example/example_0154/README.md) | [R5 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

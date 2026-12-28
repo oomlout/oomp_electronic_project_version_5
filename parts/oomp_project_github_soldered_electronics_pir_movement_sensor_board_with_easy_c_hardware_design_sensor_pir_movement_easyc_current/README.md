@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **13 of 14 eligible references (92.9%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 27 other references. The PCB contains 36 footprints. The last render placed 5 component models.
+OOMP matched **13 of 14 eligible references (92.9%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 27 other references. The PCB contains 36 footprints. The last render placed 5 component models. Check model coverage for K3, K4, K1, K5, U2. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -69,47 +69,61 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c34e50) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_soldered_electronics_pir_movement_sensor_board_with_easy_c_hardware_design_sensor_pir_movement_easyc_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [soldered_electronics](../../navigation/board_pattern/sensor_breakout/i2c/soldered_electronics/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0265](../board_pattern_sensor_breakout_i2c/example/example_0265/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="PIR Movement Sensor easyC modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="PIR Movement Sensor easyC modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks) | [Indicator](#indicator-blocks) | [Controller](#controller-blocks) | [Sensor](#sensor-blocks) | [Configuration](#configuration-blocks) | [Programming](#programming-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0795/README.md) · [UPDI](../interface_programming_updi/example/example_0044/README.md) |
+| [Connector standard](../connector_standard/README.md) | [easyC](../connector_standard_i2c_easyc/example/example_0037/README.md) |
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0638/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0716/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0713/README.md) |
 
-### Connector blocks
+[Easyc · I²C](#circuit-1) | [Activity](#circuit-2) | [Microcontroller](#circuit-3) | [Motion sensor](#circuit-4) | [Address](#circuit-5) | [Updi](#circuit-6)
+
+<a name="circuit-1"></a>
+### Easyc · I²C · K1 · easyC-SMD
+
+This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · I2C access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c34e50&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [easyc](../../navigation/functional_block/connector/i2c/easyc/README.md) / [example_0007](../functional_block_connector_i2c_easyc/example/example_0007/README.md) | [K1 easyC-SMD](https://oom.lt/electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf) (candidate) · [K3 easyC-SMD](https://oom.lt/electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf) (candidate) |
+| [B1 · Easyc · I²C · K1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c34e50&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [easyc](../../navigation/functional_block/connector/i2c/easyc/README.md) / [example_0007](../functional_block_connector_i2c_easyc/example/example_0007/README.md) | [K1 easyC-SMD](https://oom.lt/electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf) · [K3 easyC-SMD](https://oom.lt/electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf) |
 
-### Indicator blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c34e50&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0353](../functional_block_indicator_activity/example/example_0353/README.md) | [D1 Purple](https://oom.lt/electronic_led_0402) · [R1 2k2](https://oom.lt/electronic_resistor_0402_2200_ohm) |
-
-### Controller blocks
+<a name="circuit-2"></a>
+### Activity · D1 · Purple
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · ATTINY404-SSNR](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c34e50&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny404](../../navigation/functional_block/controller/microcontroller/attiny404/README.md) / [example_0003](../functional_block_controller_microcontroller_attiny404/example/example_0003/README.md) | [U3 ATTINY404-SSNR](https://oom.lt/electronic_ic_microcontroller_8_bit_avr_soic_14_microchip_attiny404_ssnr) · [C3 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B2 · Activity · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c34e50&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0353](../functional_block_indicator_activity/example/example_0353/README.md) | [D1 Purple](https://oom.lt/electronic_led_0402) · [R1 2k2](https://oom.lt/electronic_resistor_0402_2200_ohm) |
 
-### Sensor blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B4 · AM312](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c34e50&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [am312](../../navigation/functional_block/sensor/motion/am312/README.md) / [example_0001](../functional_block_sensor_motion_am312/example/example_0001/README.md) | [U2 AM312](https://oom.lt/electronic_sensor_pir_3_pin_am312) |
-
-### Configuration blocks
+<a name="circuit-3"></a>
+### Microcontroller · U3 · ATTINY404-SSNR
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Address](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c34e50&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0134](../functional_block_configuration_address/example/example_0134/README.md) | [K4 DSHP03TS-S](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_dshp03ts_s) |
+| [B3 · Microcontroller · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c34e50&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny404](../../navigation/functional_block/controller/microcontroller/attiny404/README.md) / [example_0003](../functional_block_controller_microcontroller_attiny404/example/example_0003/README.md)<br>↳ Local bypass · C3 100n · 3V3 to GND | [U3 ATTINY404-SSNR](https://oom.lt/electronic_ic_microcontroller_8_bit_avr_soic_14_microchip_attiny404_ssnr) · [C3 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
-### Programming blocks
+<a name="circuit-4"></a>
+### Motion sensor · U2 · AM312
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Updi](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c34e50&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [updi](../../navigation/functional_block/programming/updi/README.md) / [example_0003](../functional_block_programming_updi/example/example_0003/README.md) | [K2 HEADER-UPDI](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B4 · Motion sensor · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c34e50&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [am312](../../navigation/functional_block/sensor/motion/am312/README.md) / [example_0001](../functional_block_sensor_motion_am312/example/example_0001/README.md) | [U2 AM312](https://oom.lt/electronic_sensor_pir_3_pin_am312) |
+
+<a name="circuit-5"></a>
+### Address · K4 · DSHP03TS-S
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Address · K4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c34e50&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0134](../functional_block_configuration_address/example/example_0134/README.md) | [K4 DSHP03TS-S](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_dshp03ts_s) |
+
+<a name="circuit-6"></a>
+### Updi · K2 · HEADER-UPDI
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Updi · K2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c34e50&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [updi](../../navigation/functional_block/programming/updi/README.md) / [example_0003](../functional_block_programming_updi/example/example_0003/README.md)<br>K2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [updi](../../navigation/functional_block/connector/updi/README.md) / [header](../../navigation/functional_block/connector/updi/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/updi/header/2_54_mm/README.md) | [K2 HEADER-UPDI](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

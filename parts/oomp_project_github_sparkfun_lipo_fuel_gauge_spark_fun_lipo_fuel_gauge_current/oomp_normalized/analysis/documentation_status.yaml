@@ -7,15 +7,21 @@ function:
 function_source: inferred
 complexity: simple
 interface:
-- I2C
-form_factor:
-- Portrait
-block_part_id: []
-functional_blocks: pending
+- interface_digital_i2c
+form_factor: []
+block_part_id:
+- functional_block_analog_rail_bias
+- functional_block_battery_fuel_gauge_max1704x
+- functional_block_battery_voltage_sense
+- functional_block_communication_i2c_pullups
+- functional_block_connector_battery
+- functional_block_connector_header
+- functional_block_power_supply_rc_filter
+functional_blocks: available
 width: 10.16
 height: 24.13
 components: 13
-pins: 16
+pins: 10
 layers: 2
 tracks: 79
 vias: 14
@@ -52,7 +58,7 @@ status:
     - parts/oomp_project_github_sparkfun_lipo_fuel_gauge_spark_fun_lipo_fuel_gauge_current/oomp_normalized/mcp_assets/layers.json
     next_action: Check printed dimensions and hole centres against the physical board.
   electrical:
-    state: partial
+    state: inferred
     evidence:
     - parts/oomp_project_github_sparkfun_lipo_fuel_gauge_spark_fun_lipo_fuel_gauge_current/oomp_normalized/presentation/bom.csv
     - parts/oomp_project_github_sparkfun_lipo_fuel_gauge_spark_fun_lipo_fuel_gauge_current/oomp_normalized/presentation/pinout.csv
@@ -60,16 +66,19 @@ status:
     - parts/oomp_project_github_sparkfun_lipo_fuel_gauge_spark_fun_lipo_fuel_gauge_current/oomp_normalized/mcp_assets/schematic/netlist.json
     - parts/oomp_project_github_sparkfun_lipo_fuel_gauge_spark_fun_lipo_fuel_gauge_current/oomp_normalized/mcp_assets/layers.json
     - parts/oomp_project_github_sparkfun_lipo_fuel_gauge_spark_fun_lipo_fuel_gauge_current/oomp_normalized/mcp_assets/routing.json
-    next_action: Resolve blank pin nets against the schematic.
+    next_action: Cross-check connector numbering, signal roles and supplies against schematic pins.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_sparkfun_lipo_fuel_gauge_spark_fun_lipo_fuel_gauge_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_sparkfun_lipo_fuel_gauge_spark_fun_lipo_fuel_gauge_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_sparkfun_lipo_fuel_gauge_spark_fun_lipo_fuel_gauge_current/oomp_normalized/presentation/previews/board.webp
     - parts/oomp_project_github_sparkfun_lipo_fuel_gauge_spark_fun_lipo_fuel_gauge_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_sparkfun_lipo_fuel_gauge_spark_fun_lipo_fuel_gauge_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -78,3 +87,10 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Portrait
+connector_standard: []
+component_role:
+- component_role_communication_i2c_bus_pull_up_resistor
+board_pattern:
+- board_pattern_battery_fuel_gauge

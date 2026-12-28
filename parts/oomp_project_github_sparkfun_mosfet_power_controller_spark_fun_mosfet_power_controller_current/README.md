@@ -54,28 +54,64 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75a700) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_mosfet_power_controller_spark_fun_mosfet_power_controller_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [load_switch](../../navigation/board_pattern/drive/load_switch/README.md) / [sparkfun](../../navigation/board_pattern/drive/load_switch/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [load_switch](../../navigation/board_pattern/drive/load_switch/README.md) / [example_0001](../board_pattern_drive_load_switch/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun MOSFET Power Controller modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun MOSFET Power Controller modules">](oomp_normalized/presentation/module_square.svg)
 
-[Drive](#drive-blocks) | [Connector](#connector-blocks)
+[Low side mosfet](#circuit-1) | [Sew tabs](#circuit-2) | [Power header](#circuit-3) | [Data only header](#circuit-4) | [Data only · JST](#circuit-5) | [Power and data · JST](#circuit-6) | [Power · JST](#circuit-7)
 
-### Drive blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Load return](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75a700&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [low_side_mosfet](../../navigation/functional_block/drive/low_side_mosfet/README.md) / [example_0010](../functional_block_drive_low_side_mosfet/example/example_0010/README.md) | Q1 FDS6630A (unmatched) · [R1 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R2 1M](https://oom.lt/electronic_resistor_0402_1000000_ohm) |
-
-### Connector blocks
+<a name="circuit-1"></a>
+### Low side mosfet · Q1 · FDS6630A
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Sew tabs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75a700&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0039](../functional_block_connector_sew_tab/example/example_0039/README.md) | BH3 OUT+ (unmatched) · BH4 OUT- (unmatched) · BH1 TRIG+ (unmatched) · BH2 TRIG- (unmatched) |
-| [B3 · Load supply](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75a700&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2110](../functional_block_connector_header/example/example_2110/README.md) | [JP2 M02PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
-| [B4 · Trigger](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75a700&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2111](../functional_block_connector_header/example/example_2111/README.md) | [JP5 M02PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
-| [B5 · Jst](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75a700&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0102](../functional_block_connector_jst/example/example_0102/README.md) | JP3 JST-PTH (unmatched) |
-| [B6 · Jst](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75a700&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0103](../functional_block_connector_jst/example/example_0103/README.md) | JP4 JST-PTH (unmatched) |
-| [B7 · Jst](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75a700&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0104](../functional_block_connector_jst/example/example_0104/README.md) | JP1 JST-SMT (unmatched) |
+| [B1 · Low side mosfet · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75a700&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [low_side_mosfet](../../navigation/functional_block/drive/low_side_mosfet/README.md) / [example_0010](../functional_block_drive_low_side_mosfet/example/example_0010/README.md) | Q1 FDS6630A (unmatched) · [R1 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R2 1M](https://oom.lt/electronic_resistor_0402_1000000_ohm) |
+
+<a name="circuit-2"></a>
+### Sew tabs · BH3 · OUT+
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Sew tabs · BH3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75a700&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0039](../functional_block_connector_sew_tab/example/example_0039/README.md) | BH3 OUT+ (unmatched) · BH4 OUT- (unmatched) · BH1 TRIG+ (unmatched) · BH2 TRIG- (unmatched) |
+
+<a name="circuit-3"></a>
+### Power header · JP2 · 2 pads · 2.54 mm
+
+The connector carries power.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Power header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75a700&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2110](../functional_block_connector_header/example/example_2110/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [header](../../navigation/functional_block/connector/power/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power/header/2_54_mm/README.md) | [JP2 M02PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+
+<a name="circuit-4"></a>
+### Data only header · JP5 · 2 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Data only header · JP5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75a700&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2111](../functional_block_connector_header/example/example_2111/README.md)<br>JP5 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/data/header/2_54_mm/README.md) | [JP5 M02PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+
+<a name="circuit-5"></a>
+### Data only · JST · JP3 · 2 pads · 2 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Data only · JST · JP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75a700&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0102](../functional_block_connector_jst/example/example_0102/README.md)<br>JP3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [jst](../../navigation/functional_block/connector/data/jst/README.md) / [2_mm](../../navigation/functional_block/connector/data/jst/2_mm/README.md) | JP3 JST-PTH (unmatched) |
+
+<a name="circuit-6"></a>
+### Power and data · JST · JP4 · 2 pads · 2 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Power and data · JST · JP4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75a700&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0103](../functional_block_connector_jst/example/example_0103/README.md)<br>JP4 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [jst](../../navigation/functional_block/connector/power_and_data/jst/README.md) / [2_mm](../../navigation/functional_block/connector/power_and_data/jst/2_mm/README.md) | JP4 JST-PTH (unmatched) |
+
+<a name="circuit-7"></a>
+### Power · JST · JP1 · 2 pads · 2 mm
+
+The connector carries power.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Power · JST · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75a700&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0104](../functional_block_connector_jst/example/example_0104/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [jst](../../navigation/functional_block/connector/power/jst/README.md) / [2_mm](../../navigation/functional_block/connector/power/jst/2_mm/README.md) | JP1 JST-SMT (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

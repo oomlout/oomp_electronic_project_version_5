@@ -9,12 +9,14 @@ function:
 function_source: inferred
 complexity: simple
 interface:
-- SPI
-form_factor:
-- breakout
-- Near square bounds
-block_part_id: []
-functional_blocks: pending
+- interface_digital_spi
+form_factor: []
+block_part_id:
+- functional_block_analog_rail_bias
+- functional_block_battery_backup
+- functional_block_clock_realtime_ds3234
+- functional_block_connector_header
+functional_blocks: available
 width: 20.32
 height: 20.32
 components: 5
@@ -74,14 +76,17 @@ status:
     - parts/oomp_project_github_sparkfun_dead_on_rtc_dead_on_rtc_ds3234_breakout_current/oomp_normalized/mcp_assets/routing.json
     next_action: Cross-check connector numbering, signal roles and supplies against schematic pins.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_sparkfun_dead_on_rtc_dead_on_rtc_ds3234_breakout_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_sparkfun_dead_on_rtc_dead_on_rtc_ds3234_breakout_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: inferred
     evidence:
     - parts/oomp_project_github_sparkfun_dead_on_rtc_dead_on_rtc_ds3234_breakout_current/oomp_normalized/presentation/previews/survey.webp
     - parts/oomp_project_github_sparkfun_dead_on_rtc_dead_on_rtc_ds3234_breakout_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_sparkfun_dead_on_rtc_dead_on_rtc_ds3234_breakout_current/oomp_normalized/presentation/functional_blocks.png
     - parts/oomp_project_github_sparkfun_dead_on_rtc_dead_on_rtc_ds3234_breakout_current/oomp_normalized/presentation/atlas/guide.pdf
     next_action: Compare highlighted pads with both copper faces.
   review:
@@ -94,3 +99,10 @@ applicability:
   Component identification: 1
   Decoupling detail: 5
   Power map: 2
+orientation:
+- Near square bounds
+connector_standard: []
+component_role:
+- component_role_power_supply_local_bypass_capacitor
+board_pattern:
+- board_pattern_clock_realtime_spi

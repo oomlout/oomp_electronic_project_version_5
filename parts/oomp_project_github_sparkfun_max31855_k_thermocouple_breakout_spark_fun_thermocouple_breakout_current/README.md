@@ -51,31 +51,44 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c9afe0) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_max31855_k_thermocouple_breakout_spark_fun_thermocouple_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [sparkfun](../../navigation/board_pattern/sensor_breakout/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [example_0059](../board_pattern_sensor_breakout/example/example_0059/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Thermocouple Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Thermocouple Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Sensor](#sensor-blocks) | [Connector](#connector-blocks) | [Test](#test-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0735/README.md) |
 
-### Sensor blocks
+[Thermocouple sensor](#circuit-1) | [SPI header](#circuit-2) | [Sensor](#circuit-3) | [Test contacts](#circuit-4)
+
+<a name="circuit-1"></a>
+### Thermocouple sensor · U1 · MAX31855K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Thermocouple](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c9afe0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [thermocouple](../../navigation/functional_block/sensor/thermocouple/README.md) / [max31855](../../navigation/functional_block/sensor/thermocouple/max31855/README.md) / [example_0001](../functional_block_sensor_thermocouple_max31855/example/example_0001/README.md) | U1 MAX31855K (unmatched) · L2 470OHM (unmatched) · L1 470OHM (unmatched) · [C2 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B1 · Thermocouple sensor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c9afe0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [thermocouple](../../navigation/functional_block/sensor/thermocouple/README.md) / [max31855](../../navigation/functional_block/sensor/thermocouple/max31855/README.md) / [example_0001](../functional_block_sensor_thermocouple_max31855/example/example_0001/README.md)<br>↳ Local bypass · C1 0.1uF · VCC to GND | U1 MAX31855K (unmatched) · L2 470OHM (unmatched) · L1 470OHM (unmatched) · [C2 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Thermocouple SPI, DNP](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c9afe0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2680](../functional_block_connector_header/example/example_2680/README.md) | JP1 DNP (unmatched) |
-| [B3 · Sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c9afe0&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sensor](../../navigation/functional_block/connector/sensor/README.md) / [example_0004](../functional_block_connector_sensor/example/example_0004/README.md) | JP2 PCB_THERMOCOUPLE (unmatched) |
-
-### Test blocks
+<a name="circuit-2"></a>
+### SPI header · JP1 · 6 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c9afe0&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_1065](../functional_block_test_contact/example/example_1065/README.md) | TP1 TEST-POINTTP_15TH_THRU (unmatched) |
-| [B5 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c9afe0&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_1066](../functional_block_test_contact/example/example_1066/README.md) | TP2 TEST-POINTTP_15TH_THRU (unmatched) |
+| [B2 · SPI header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c9afe0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2680](../functional_block_connector_header/example/example_2680/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [spi](../../navigation/functional_block/connector/spi/README.md) / [header](../../navigation/functional_block/connector/spi/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/spi/header/2_54_mm/README.md) | JP1 DNP (unmatched) |
+
+<a name="circuit-3"></a>
+### Sensor · JP2 · PCB_THERMOCOUPLE
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Sensor · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c9afe0&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sensor](../../navigation/functional_block/connector/sensor/README.md) / [example_0004](../functional_block_connector_sensor/example/example_0004/README.md) | JP2 PCB_THERMOCOUPLE (unmatched) |
+
+<a name="circuit-4"></a>
+### Test contacts · 2 × TEST-POINTTP_15TH_THRU
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Test contacts · TP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c9afe0&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_1065](../functional_block_test_contact/example/example_1065/README.md) | TP1 TEST-POINTTP_15TH_THRU (unmatched) |
+| [B5 · Test contacts · TP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c9afe0&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_1066](../functional_block_test_contact/example/example_1066/README.md) | TP2 TEST-POINTTP_15TH_THRU (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

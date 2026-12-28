@@ -7,11 +7,18 @@ function:
 function_source: inferred
 complexity: moderate
 interface:
-- USB
-form_factor:
-- Landscape
-block_part_id: []
-functional_blocks: pending
+- interface_digital_usb
+form_factor: []
+block_part_id:
+- functional_block_connector_header
+- functional_block_connector_usb
+- functional_block_controller_microcontroller_ch552
+- functional_block_indicator_activity
+- functional_block_indicator_status_power
+- functional_block_programming_boot
+- functional_block_protection_overcurrent
+- functional_block_test_contact
+functional_blocks: available
 width: 40.64
 height: 11.9888
 components: 13
@@ -70,14 +77,17 @@ status:
     - parts/oomp_project_github_adafruit_ch55xduino_simple_ch552_current/oomp_normalized/mcp_assets/routing.json
     next_action: Cross-check connector numbering, signal roles and supplies against schematic pins.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_adafruit_ch55xduino_simple_ch552_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_adafruit_ch55xduino_simple_ch552_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_adafruit_ch55xduino_simple_ch552_current/oomp_normalized/presentation/previews/survey.webp
     - parts/oomp_project_github_adafruit_ch55xduino_simple_ch552_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_adafruit_ch55xduino_simple_ch552_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -86,3 +96,13 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Landscape
+connector_standard: []
+component_role:
+- component_role_connector_usb_receptacle
+- component_role_indicator_current_limiting_resistor
+- component_role_indicator_led
+- component_role_power_supply_local_bypass_capacitor
+board_pattern:
+- board_pattern_controller_usb

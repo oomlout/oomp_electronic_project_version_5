@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **24 of 32 eligible references (75.0%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 27 other references. The PCB contains 38 footprints. The last render placed 19 component models.
+OOMP matched **24 of 32 eligible references (75.0%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 27 other references. The PCB contains 38 footprints. The last render placed 19 component models. Check model coverage for JP2, JP3, C1, Q1, X2, S1, F1, U1, U2. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -79,76 +79,134 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_pocket_avr_programmer_avr_pocket_programmer_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [programmer](../../navigation/board_pattern/programmer/README.md) / [avr](../../navigation/board_pattern/programmer/avr/README.md) / [sparkfun](../../navigation/board_pattern/programmer/avr/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [programmer](../../navigation/board_pattern/programmer/README.md) / [avr](../../navigation/board_pattern/programmer/avr/README.md) / [example_0001](../board_pattern_programmer_avr/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="AVR Pocket Programmer modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="AVR Pocket Programmer modules">](oomp_normalized/presentation/module_square.svg)
 
-[Clock](#clock-blocks) | [Communication](#communication-blocks) | [Indicator](#indicator-blocks) | [Controller](#controller-blocks) | [Analog](#analog-blocks) | [Connector](#connector-blocks) | [Power supply](#power-supply-blocks) | [Programming](#programming-blocks) | [Protection](#protection-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [USB data](../interface_digital_usb/example/example_0147/README.md) |
+| [Component role](../component_role/README.md) | [USB receptacle](../component_role_connector_usb_receptacle/example/example_0113/README.md) · [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0326/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0363/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0370/README.md) · [Reset bias resistor](../component_role_programming_reset_bias_resistor/example/example_0144/README.md) |
 
-### Clock blocks
+Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement suggests the pairing.
+
+[Crystal](#circuit-1) | [Buffer](#circuit-2) | [Activity](#circuit-3) | [Indicator](#circuit-4) | [Microcontroller](#circuit-5) | [Capacitor](#circuit-6) | [Resistor](#circuit-7) | [USB](#circuit-8) | [Power header](#circuit-9) | [USB](#circuit-10) | [Status](#circuit-11) | [Input switch](#circuit-12) | [Isp](#circuit-13) | [Reset bias](#circuit-14) | [Overcurrent](#circuit-15)
+
+<a name="circuit-1"></a>
+### Crystal · Q1 · 12 MHz
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Crystal and loads](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [crystal](../../navigation/functional_block/clock/crystal/README.md) / [example_0119](../functional_block_clock_crystal/example/example_0119/README.md) | Q1 12 MHz (unmatched) · [C4 22pF](https://oom.lt/electronic_capacitor_0603_22_pico_farad) · [C3 22pF](https://oom.lt/electronic_capacitor_0603_22_pico_farad) |
+| [B1 · Crystal · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [crystal](../../navigation/functional_block/clock/crystal/README.md) / [example_0119](../functional_block_clock_crystal/example/example_0119/README.md) | Q1 12 MHz (unmatched) · [C4 22pF](https://oom.lt/electronic_capacitor_0603_22_pico_farad) · [C3 22pF](https://oom.lt/electronic_capacitor_0603_22_pico_farad) |
 
-### Communication blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Target buffer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [buffer](../../navigation/functional_block/communication/buffer/README.md) / [example_0012](../functional_block_communication_buffer/example/example_0012/README.md) | U2 74ACT125D (unmatched) · [R7 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [R8 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [R10 22K](https://oom.lt/electronic_resistor_0603_22000_ohm) |
-| [B9 · Series resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb](../../navigation/functional_block/communication/usb/README.md) / [series_resistor](../../navigation/functional_block/communication/usb/series_resistor/README.md) / [example_0021](../functional_block_communication_usb_series_resistor/example/example_0021/README.md) | [R1 27](https://oom.lt/electronic_resistor_0603_27_ohm) |
-| [B10 · Series resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb](../../navigation/functional_block/communication/usb/README.md) / [series_resistor](../../navigation/functional_block/communication/usb/series_resistor/README.md) / [example_0022](../functional_block_communication_usb_series_resistor/example/example_0022/README.md) | [R2 27](https://oom.lt/electronic_resistor_0603_27_ohm) |
-
-### Indicator blocks
+<a name="circuit-2"></a>
+### Buffer · U2 · 74ACT125D
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0586](../functional_block_indicator_activity/example/example_0586/README.md) | [D1 Blue](https://oom.lt/electronic_led_0603_blue) · [R4 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
-| [B4 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0241](../functional_block_indicator_status_power/example/example_0241/README.md) | [D3 Blue](https://oom.lt/electronic_led_0603_blue) · [R9 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
-| [B5 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0587](../functional_block_indicator_activity/example/example_0587/README.md) | [D2 Red](https://oom.lt/electronic_led_0603_red) · [R5 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
-| [B13 · Status](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [example_0391](../functional_block_indicator_status/example/example_0391/README.md) | [LED1 Blue](https://oom.lt/electronic_led_0603_blue) |
-| [B14 · Status](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [example_0392](../functional_block_indicator_status/example/example_0392/README.md) | [LED2 Blue](https://oom.lt/electronic_led_0603_blue) |
+| [B2 · Buffer · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [buffer](../../navigation/functional_block/communication/buffer/README.md) / [example_0012](../functional_block_communication_buffer/example/example_0012/README.md) | U2 74ACT125D (unmatched) · [R7 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [R8 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [R10 22K](https://oom.lt/electronic_resistor_0603_22000_ohm) |
 
-### Controller blocks
+<a name="circuit-3"></a>
+### Activity · Blue · Red
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · ATTINY2313-20S](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny231320](../../navigation/functional_block/controller/microcontroller/attiny231320/README.md) / [example_0001](../functional_block_controller_microcontroller_attiny231320/example/example_0001/README.md) | U1 ATTINY2313-20S (unmatched) |
+| [B3 · Activity · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0586](../functional_block_indicator_activity/example/example_0586/README.md) | [D1 Blue](https://oom.lt/electronic_led_0603_blue) · [R4 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+| [B5 · Activity · D2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0587](../functional_block_indicator_activity/example/example_0587/README.md) | [D2 Red](https://oom.lt/electronic_led_0603_red) · [R5 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
 
-### Analog blocks
+<a name="circuit-4"></a>
+### Indicator · D3 · Blue
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B7 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_1059](../functional_block_analog_capacitor/example/example_1059/README.md) | [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
-| [B8 · Resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0784](../functional_block_analog_resistor/example/example_0784/README.md) | [R3 1.5K](https://oom.lt/electronic_resistor_0603_1500_ohm) |
-
-### Connector blocks
+The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B11 · VCC contacts](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1995](../functional_block_connector_header/example/example_1995/README.md) | [JP1 Power Select](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
-| [B12 · Usb](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0265](../functional_block_connector_usb/example/example_0265/README.md) | X2 USBSMD (unmatched) |
+| [B4 · Indicator · D3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0241](../functional_block_indicator_status_power/example/example_0241/README.md) | [D3 Blue](https://oom.lt/electronic_led_0603_blue) · [R9 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
 
-### Power supply blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B15 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1123](../functional_block_power_supply_bypass/example/example_1123/README.md) | [C1 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) |
-| [B16 · Input switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [input_switch](../../navigation/functional_block/power_supply/input_switch/README.md) / [example_0026](../functional_block_power_supply_input_switch/example/example_0026/README.md) | S1 Power Select (unmatched) |
-
-### Programming blocks
+<a name="circuit-5"></a>
+### Microcontroller · U1 · ATTINY2313-20S
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B17 · Isp](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [isp](../../navigation/functional_block/programming/isp/README.md) / [example_0016](../functional_block_programming_isp/example/example_0016/README.md) | JP2 AVR_SPI_PRG_6PTH (unmatched) |
-| [B18 · Isp](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B18)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [isp](../../navigation/functional_block/programming/isp/README.md) / [example_0017](../functional_block_programming_isp/example/example_0017/README.md) | JP3 AVR_SPI_PROG2SHROUDED_SMD (unmatched) |
-| [B19 · Reset bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset_bias](../../navigation/functional_block/programming/reset_bias/README.md) / [example_0116](../functional_block_programming_reset_bias/example/example_0116/README.md) | [R6 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+| [B6 · Microcontroller · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny231320](../../navigation/functional_block/controller/microcontroller/attiny231320/README.md) / [example_0001](../functional_block_controller_microcontroller_attiny231320/example/example_0001/README.md)<br>↳ Local bypass · C1 10uF · VCC to GND (inferred, 2.51 mm) | U1 ATTINY2313-20S (unmatched) |
+| [B15 · Local bypass for U1 (inferred) · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1123](../functional_block_power_supply_bypass/example/example_1123/README.md) | [C1 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) |
 
-### Protection blocks
+<a name="circuit-6"></a>
+### Capacitor · C2 · 0.1uF
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B20 · Overcurrent](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [overcurrent](../../navigation/functional_block/protection/overcurrent/README.md) / [example_0044](../functional_block_protection_overcurrent/example/example_0044/README.md) | F1 500mA (unmatched) |
+| [B7 · Capacitor · C2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_1059](../functional_block_analog_capacitor/example/example_1059/README.md) | [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+<a name="circuit-7"></a>
+### Resistor · R3 · 1.5K
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Resistor · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0784](../functional_block_analog_resistor/example/example_0784/README.md) | [R3 1.5K](https://oom.lt/electronic_resistor_0603_1500_ohm) |
+
+<a name="circuit-8"></a>
+### USB · 2 × 27
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · USB · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb](../../navigation/functional_block/communication/usb/README.md) / [series_resistor](../../navigation/functional_block/communication/usb/series_resistor/README.md) / [example_0021](../functional_block_communication_usb_series_resistor/example/example_0021/README.md) | [R1 27](https://oom.lt/electronic_resistor_0603_27_ohm) |
+| [B10 · USB · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb](../../navigation/functional_block/communication/usb/README.md) / [series_resistor](../../navigation/functional_block/communication/usb/series_resistor/README.md) / [example_0022](../functional_block_communication_usb_series_resistor/example/example_0022/README.md) | [R2 27](https://oom.lt/electronic_resistor_0603_27_ohm) |
+
+<a name="circuit-9"></a>
+### Power header · JP1 · 2 pads · 2.54 mm
+
+The connector carries power.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B11 · Power header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1995](../functional_block_connector_header/example/example_1995/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [header](../../navigation/functional_block/connector/power/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power/header/2_54_mm/README.md) | [JP1 Power Select](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+
+<a name="circuit-10"></a>
+### USB · X2 · USBSMD
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B12 · USB · X2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0265](../functional_block_connector_usb/example/example_0265/README.md) | X2 USBSMD (unmatched) |
+
+<a name="circuit-11"></a>
+### Status · 2 × Blue
+
+The indicator makes the state of a supply or signal visible.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B13 · Status · LED1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [example_0391](../functional_block_indicator_status/example/example_0391/README.md) | [LED1 Blue](https://oom.lt/electronic_led_0603_blue) |
+| [B14 · Status · LED2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [example_0392](../functional_block_indicator_status/example/example_0392/README.md) | [LED2 Blue](https://oom.lt/electronic_led_0603_blue) |
+
+<a name="circuit-12"></a>
+### Input switch · S1 · Power Select
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B16 · Input switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [input_switch](../../navigation/functional_block/power_supply/input_switch/README.md) / [example_0026](../functional_block_power_supply_input_switch/example/example_0026/README.md) | S1 Power Select (unmatched) |
+
+<a name="circuit-13"></a>
+### Isp · AVR_SPI_PRG_6PTH · AVR_SPI_PROG2SHROUDED_SMD
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B17 · Isp · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [isp](../../navigation/functional_block/programming/isp/README.md) / [example_0016](../functional_block_programming_isp/example/example_0016/README.md) | JP2 AVR_SPI_PRG_6PTH (unmatched) |
+| [B18 · Isp · JP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B18)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [isp](../../navigation/functional_block/programming/isp/README.md) / [example_0017](../functional_block_programming_isp/example/example_0017/README.md) | JP3 AVR_SPI_PROG2SHROUDED_SMD (unmatched) |
+
+<a name="circuit-14"></a>
+### Reset bias · R6 · 1K
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B19 · Reset bias · R6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset_bias](../../navigation/functional_block/programming/reset_bias/README.md) / [example_0116](../functional_block_programming_reset_bias/example/example_0116/README.md) | [R6 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+
+<a name="circuit-15"></a>
+### Overcurrent · F1 · 500mA
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B20 · Overcurrent · F1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [overcurrent](../../navigation/functional_block/protection/overcurrent/README.md) / [example_0044](../functional_block_protection_overcurrent/example/example_0044/README.md) | F1 500mA (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

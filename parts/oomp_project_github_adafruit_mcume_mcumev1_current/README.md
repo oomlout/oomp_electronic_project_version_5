@@ -63,9 +63,11 @@ The last fabrication report lists **305 DRC violations** (0 errors and 305 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=697b7d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_mcume_mcumev1_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [unclassified](../../navigation/board_pattern/unclassified/README.md) / [pcb_only](../../navigation/board_pattern/unclassified/pcb_only/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [unclassified](../../navigation/board_pattern/unclassified/README.md) / [pcb_only](../../navigation/board_pattern/unclassified/pcb_only/README.md) / [example_0016](../board_pattern_unclassified_pcb_only/example/example_0016/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="mcumev1 modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="mcumev1 modules">](oomp_normalized/presentation/module_square.svg)
+
+**Still to verify** · Recover the exact design with terminal and net identities.
 
 Circuit membership remains unverified.
 <!-- square:end -->

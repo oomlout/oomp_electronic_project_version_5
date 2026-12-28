@@ -52,37 +52,62 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=239f55) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_edison_i2_c_breakout_block_i2_c_breakout_block_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [i2c](../../navigation/board_pattern/interface/i2c/README.md) / [sparkfun](../../navigation/board_pattern/interface/i2c/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [i2c](../../navigation/board_pattern/interface/i2c/README.md) / [example_0004](../board_pattern_interface_i2c/example/example_0004/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="I2 C Breakout Block modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="I2 C Breakout Block modules">](oomp_normalized/presentation/module_square.svg)
 
-[Power supply](#power-supply-blocks) | [Level translation](#level-translation-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0157/README.md) · [UART](../interface_digital_uart/example/example_0076/README.md) · [USB data](../interface_digital_usb/example/example_0054/README.md) |
+| [Component role](../component_role/README.md) | [I²C bus pull-up resistor](../component_role_communication_i2c_bus_pull_up_resistor/example/example_0065/README.md) · [Input bypass capacitor](../component_role_power_supply_input_bypass_capacitor/example/example_0086/README.md) · [Output bypass capacitor](../component_role_power_supply_output_bypass_capacitor/example/example_0089/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0115/README.md) |
 
-### Power supply blocks
+[Linear regulator](#circuit-1) | [Pca9306](#circuit-2) | [Strap](#circuit-3) | [I²C header](#circuit-4) | [GPIO header](#circuit-5) | [Edison](#circuit-6)
+
+<a name="circuit-1"></a>
+### Linear regulator · U1 · MIC5205
+
+A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Local regulator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=239f55&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic5205](../../navigation/functional_block/power_supply/linear_regulator/mic5205/README.md) / [example_0001](../functional_block_power_supply_linear_regulator_mic5205/example/example_0001/README.md) | U1 MIC5205 (unmatched) · [C3 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) · [C4 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) |
+| [B1 · Linear regulator · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=239f55&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic5205](../../navigation/functional_block/power_supply/linear_regulator/mic5205/README.md) / [example_0001](../functional_block_power_supply_linear_regulator_mic5205/example/example_0001/README.md)<br>↳ Input bypass · C3 10uF · VSYS to GND<br>↳ Output bypass · C4 10uF · 3.3V-REGULATED to GND | U1 MIC5205 (unmatched) · [C3 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) · [C4 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) |
 
-### Level translation blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · PCA9306 bus bridge](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=239f55&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [pca9306](../../navigation/functional_block/level_translation/integrated/pca9306/README.md) / [example_0003](../functional_block_level_translation_integrated_pca9306/example/example_0003/README.md) | U2 PCA9306 (unmatched) · [R3 200k](https://oom.lt/electronic_resistor_0603_200000_ohm) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · R4 DNP (unmatched) · R5 DNP (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
-
-### Configuration blocks
+<a name="circuit-2"></a>
+### Pca9306 · U2 · PCA9306
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=239f55&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0540](../functional_block_configuration_strap/example/example_0540/README.md) | SJ1 Power Select (unmatched) |
+| [B2 · Pca9306 · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=239f55&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [pca9306](../../navigation/functional_block/level_translation/integrated/pca9306/README.md) / [example_0003](../functional_block_level_translation_integrated_pca9306/example/example_0003/README.md) | U2 PCA9306 (unmatched) · [R3 200k](https://oom.lt/electronic_resistor_0603_200000_ohm) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · R4 DNP (unmatched) · R5 DNP (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
-### Connector blocks
+<a name="circuit-3"></a>
+### Strap · SJ1 · Power Select
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Translated I2C](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=239f55&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1564](../functional_block_connector_header/example/example_1564/README.md) | JP2 M04SMD_RA_FEMALE (unmatched) |
-| [B5 · Edison](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=239f55&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [edison](../../navigation/functional_block/connector/header/edison/README.md) / [example_0001](../functional_block_connector_header_edison/example/example_0001/README.md) | U$3 EDISON_CONNECTOR_FULLHEADER (unmatched) |
-| [B6 · Edison](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=239f55&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [host](../../navigation/functional_block/connector/host/README.md) / [edison](../../navigation/functional_block/connector/host/edison/README.md) / [example_0002](../functional_block_connector_host_edison/example/example_0002/README.md) | U$2 EDISON_CONNECTOR_FULLMOUNTING_HOLES (unmatched) |
+| [B3 · Strap · SJ1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=239f55&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0540](../functional_block_configuration_strap/example/example_0540/README.md) | SJ1 Power Select (unmatched) |
+
+<a name="circuit-4"></a>
+### I²C header · JP2 · 4 pads · 2.54 mm
+
+This connector exposes the I²C clock and data lines.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · I²C header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=239f55&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1564](../functional_block_connector_header/example/example_1564/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [header](../../navigation/functional_block/connector/i2c/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/i2c/header/2_54_mm/README.md) | JP2 M04SMD_RA_FEMALE (unmatched) |
+
+<a name="circuit-5"></a>
+### GPIO header · U$3 · 2 × 37 · 0.4 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · GPIO header · U$3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=239f55&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [edison](../../navigation/functional_block/connector/header/edison/README.md) / [example_0001](../functional_block_connector_header_edison/example/example_0001/README.md)<br>U$3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) / [0_4_mm](../../navigation/functional_block/connector/gpio/header/0_4_mm/README.md) / [dual_row](../../navigation/functional_block/connector/gpio/header/0_4_mm/dual_row/README.md) | U$3 EDISON_CONNECTOR_FULLHEADER (unmatched) |
+
+<a name="circuit-6"></a>
+### Edison · U$2 · EDISON_CONNECTOR_FULLMOUNTING_HOLES
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Edison · U$2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=239f55&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [host](../../navigation/functional_block/connector/host/README.md) / [edison](../../navigation/functional_block/connector/host/edison/README.md) / [example_0002](../functional_block_connector_host_edison/example/example_0002/README.md) | U$2 EDISON_CONNECTOR_FULLMOUNTING_HOLES (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

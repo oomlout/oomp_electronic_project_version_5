@@ -7,16 +7,33 @@ function:
 function_source: inferred
 complexity: moderate
 interface:
-- USB
+- interface_digital_i2c
+- interface_digital_spi
+- interface_digital_uart
+- interface_digital_usb
+- interface_programming_swd
 form_factor:
-- Feather
-- Landscape
-block_part_id: []
-functional_blocks: pending
+- form_factor_feather_controller
+block_part_id:
+- functional_block_analog_diode
+- functional_block_analog_rail_bias
+- functional_block_battery_charger_mcp73831
+- functional_block_battery_voltage_sense
+- functional_block_connector_antenna
+- functional_block_connector_battery
+- functional_block_connector_header
+- functional_block_connector_usb
+- functional_block_controller_module_wiced
+- functional_block_indicator_activity
+- functional_block_memory_flash
+- functional_block_power_supply_bypass
+- functional_block_power_supply_linear_regulator_ap2112
+- functional_block_programming_reset
+functional_blocks: available
 width: 50.8
 height: 22.86
 components: 29
-pins: 46
+pins: 36
 layers: 2
 tracks: 754
 vias: 92
@@ -63,14 +80,17 @@ status:
     - parts/oomp_project_github_adafruit_adafruit_wiced_wi_fi_feather_pcb_adafruit_wiced_wi_fi_feather_current/oomp_normalized/mcp_assets/routing.json
     next_action: Resolve blank pin nets against the schematic.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_adafruit_adafruit_wiced_wi_fi_feather_pcb_adafruit_wiced_wi_fi_feather_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_adafruit_adafruit_wiced_wi_fi_feather_pcb_adafruit_wiced_wi_fi_feather_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_adafruit_adafruit_wiced_wi_fi_feather_pcb_adafruit_wiced_wi_fi_feather_current/oomp_normalized/presentation/previews/board.webp
     - parts/oomp_project_github_adafruit_adafruit_wiced_wi_fi_feather_pcb_adafruit_wiced_wi_fi_feather_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_adafruit_adafruit_wiced_wi_fi_feather_pcb_adafruit_wiced_wi_fi_feather_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -79,3 +99,14 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Landscape
+connector_standard: []
+component_role:
+- component_role_connector_usb_receptacle
+- component_role_power_supply_local_bypass_capacitor
+- component_role_power_supply_output_bypass_capacitor
+- component_role_power_supply_regulating_element
+- component_role_programming_reset_switch
+board_pattern:
+- board_pattern_mcu_breakout_wifi

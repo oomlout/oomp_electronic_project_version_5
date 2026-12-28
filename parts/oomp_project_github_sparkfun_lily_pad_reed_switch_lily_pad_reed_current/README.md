@@ -45,23 +45,25 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f84158) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_lily_pad_reed_switch_lily_pad_reed_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [sparkfun](../../navigation/board_pattern/input/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [example_0031](../board_pattern_input/example/example_0031/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Lily Pad reed modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Lily Pad reed modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks) | [Input](#input-blocks)
+[Sew tabs](#circuit-1) | [Switch](#circuit-2)
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Sew tabs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f84158&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0056](../functional_block_connector_sew_tab/example/example_0056/README.md) | SLIDEOFF0 SEWTAP8 (unmatched) · SLIDEON0 SEWTAP8 (unmatched) |
-
-### Input blocks
+<a name="circuit-1"></a>
+### Sew tabs · SLIDEOFF0 · SEWTAP8
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f84158&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0726](../functional_block_input_switch/example/example_0726/README.md) | S1 REED (unmatched) |
+| [B1 · Sew tabs · SLIDEOFF0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f84158&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0056](../functional_block_connector_sew_tab/example/example_0056/README.md) | SLIDEOFF0 SEWTAP8 (unmatched) · SLIDEON0 SEWTAP8 (unmatched) |
+
+<a name="circuit-2"></a>
+### Switch · S1 · REED
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f84158&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0726](../functional_block_input_switch/example/example_0726/README.md) | S1 REED (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

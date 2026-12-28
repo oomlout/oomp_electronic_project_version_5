@@ -8,10 +8,16 @@ function:
 function_source: inferred
 complexity: moderate
 interface: []
-form_factor:
-- Landscape
-block_part_id: []
-functional_blocks: pending
+form_factor: []
+block_part_id:
+- functional_block_analog_amplifier_ad8232
+- functional_block_analog_rc_filter
+- functional_block_analog_reference_filter
+- functional_block_configuration_mode
+- functional_block_connector_audio
+- functional_block_connector_header
+- functional_block_indicator_activity
+functional_blocks: available
 width: 35.56
 height: 27.94
 components: 30
@@ -59,14 +65,17 @@ status:
     - parts/oomp_project_github_sparkfun_ad8232_heart_rate_monitor_ad8232_heart_rate_monitor_current/oomp_normalized/mcp_assets/routing.json
     next_action: Resolve blank pin nets against the schematic.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_sparkfun_ad8232_heart_rate_monitor_ad8232_heart_rate_monitor_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_sparkfun_ad8232_heart_rate_monitor_ad8232_heart_rate_monitor_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_sparkfun_ad8232_heart_rate_monitor_ad8232_heart_rate_monitor_current/oomp_normalized/presentation/previews/board.webp
     - parts/oomp_project_github_sparkfun_ad8232_heart_rate_monitor_ad8232_heart_rate_monitor_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_sparkfun_ad8232_heart_rate_monitor_ad8232_heart_rate_monitor_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -75,3 +84,11 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Landscape
+connector_standard: []
+component_role:
+- component_role_indicator_current_limiting_resistor
+- component_role_indicator_led
+board_pattern:
+- board_pattern_sensor_breakout_analog

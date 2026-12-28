@@ -7,10 +7,13 @@ function:
 function_source: inferred
 complexity: simple
 interface: []
-form_factor:
-- Portrait
-block_part_id: []
-functional_blocks: pending
+form_factor: []
+block_part_id:
+- functional_block_communication_handshake_spi_tpm_pullups
+- functional_block_connector_header_spi_tpm_12
+- functional_block_power_supply_bypass_parallel
+- functional_block_security_trusted_platform_module_spi_slb9670
+functional_blocks: available
 width: 16.5
 height: 20.0
 components: 8
@@ -58,14 +61,17 @@ status:
     - parts/oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/oomp_normalized/mcp_assets/routing.json
     next_action: Cross-check connector numbering, signal roles and supplies against schematic pins.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/oomp_normalized/presentation/previews/board.webp
     - parts/oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -74,3 +80,10 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Portrait
+connector_standard: []
+component_role:
+- component_role_programming_reset_bias_resistor
+board_pattern:
+- board_pattern_security_module_spi

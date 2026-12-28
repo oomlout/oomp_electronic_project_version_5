@@ -7,14 +7,20 @@ function:
 function_source: inferred
 complexity: simple
 interface: []
-form_factor:
-- Landscape
-block_part_id: []
-functional_blocks: pending
+form_factor: []
+block_part_id:
+- functional_block_connector_header_pixel
+- functional_block_controller_microcontroller_pic12
+- functional_block_drive_low_side_mosfet
+- functional_block_drive_series_resistor
+- functional_block_indicator_rgb_led
+- functional_block_power_supply_bypass
+- functional_block_test_contact
+functional_blocks: available
 width: 24.13
 height: 19.685
-components: 19
-pins: 0
+components: 21
+pins: 6
 layers: 2
 tracks: 109
 vias: 3
@@ -48,7 +54,7 @@ status:
     - parts/oomp_project_github_adafruit_pixie_3_w_smart_led_pcb_pixie_current/oomp_normalized/mcp_assets/layers.json
     next_action: Check printed dimensions and hole centres against the physical board.
   electrical:
-    state: partial
+    state: inferred
     evidence:
     - parts/oomp_project_github_adafruit_pixie_3_w_smart_led_pcb_pixie_current/oomp_normalized/presentation/bom.csv
     - parts/oomp_project_github_adafruit_pixie_3_w_smart_led_pcb_pixie_current/oomp_normalized/presentation/pinout.csv
@@ -56,16 +62,19 @@ status:
     - parts/oomp_project_github_adafruit_pixie_3_w_smart_led_pcb_pixie_current/oomp_normalized/mcp_assets/schematic/netlist.json
     - parts/oomp_project_github_adafruit_pixie_3_w_smart_led_pcb_pixie_current/oomp_normalized/mcp_assets/layers.json
     - parts/oomp_project_github_adafruit_pixie_3_w_smart_led_pcb_pixie_current/oomp_normalized/mcp_assets/routing.json
-    next_action: Inspect both faces for edge contacts and custom connectors.
+    next_action: Cross-check connector numbering, signal roles and supplies against schematic pins.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_adafruit_pixie_3_w_smart_led_pcb_pixie_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_adafruit_pixie_3_w_smart_led_pcb_pixie_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_adafruit_pixie_3_w_smart_led_pcb_pixie_current/oomp_normalized/presentation/previews/board.webp
     - parts/oomp_project_github_adafruit_pixie_3_w_smart_led_pcb_pixie_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_adafruit_pixie_3_w_smart_led_pcb_pixie_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -74,3 +83,10 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Landscape
+connector_standard: []
+component_role:
+- component_role_power_supply_local_bypass_capacitor
+board_pattern:
+- board_pattern_lighting_rgb

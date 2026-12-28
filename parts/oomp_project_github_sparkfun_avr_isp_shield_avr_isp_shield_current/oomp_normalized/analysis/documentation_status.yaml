@@ -8,13 +8,22 @@ function:
 function_source: inferred
 complexity: simple
 interface:
-- SPI
-- UART
-form_factor:
-- shield
-- Landscape
-block_part_id: []
-functional_blocks: pending
+- interface_digital_spi
+- interface_digital_uart
+- interface_programming_isp
+form_factor: []
+block_part_id:
+- functional_block_clock_resonator_three_pad
+- functional_block_configuration_strap
+- functional_block_configuration_supply_select
+- functional_block_connector_header_arduino
+- functional_block_connector_header_isp
+- functional_block_connector_socket
+- functional_block_indicator_activity
+- functional_block_indicator_status_power
+- functional_block_programming_reset
+- functional_block_programming_reset_bias
+functional_blocks: available
 width: 59.69
 height: 53.34
 components: 17
@@ -77,14 +86,17 @@ status:
     - parts/oomp_project_github_sparkfun_avr_isp_shield_avr_isp_shield_current/oomp_normalized/mcp_assets/routing.json
     next_action: Cross-check connector numbering, signal roles and supplies against schematic pins.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_sparkfun_avr_isp_shield_avr_isp_shield_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_sparkfun_avr_isp_shield_avr_isp_shield_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_sparkfun_avr_isp_shield_avr_isp_shield_current/oomp_normalized/presentation/previews/survey.webp
     - parts/oomp_project_github_sparkfun_avr_isp_shield_avr_isp_shield_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_sparkfun_avr_isp_shield_avr_isp_shield_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -93,3 +105,13 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Landscape
+connector_standard:
+- connector_standard_programming_avr_isp
+component_role:
+- component_role_indicator_current_limiting_resistor
+- component_role_indicator_led
+- component_role_programming_reset_bias_resistor
+board_pattern:
+- board_pattern_programming_isp

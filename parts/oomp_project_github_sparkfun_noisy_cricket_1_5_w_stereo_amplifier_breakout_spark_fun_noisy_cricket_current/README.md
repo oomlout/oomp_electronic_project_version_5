@@ -55,26 +55,44 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ac7323) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_noisy_cricket_1_5_w_stereo_amplifier_breakout_spark_fun_noisy_cricket_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [sparkfun](../../navigation/board_pattern/audio/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0034](../board_pattern_audio/example/example_0034/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Noisy Cricket modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Noisy Cricket modules">](oomp_normalized/presentation/module_square.svg)
 
-[Audio](#audio-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0628/README.md) |
 
-### Audio blocks
+[Amplifier](#circuit-1) | [Input](#circuit-2) | [Output](#circuit-3) | [Stereo and mono audio header](#circuit-4)
+
+<a name="circuit-1"></a>
+### Amplifier · U1 · LM4853
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · LM4853 control](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ac7323&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [example_0049](../functional_block_audio_amplifier/example/example_0049/README.md) | U1 LM4853 (unmatched) · POT1 20k (unmatched) · JP1 JUMPER-SMT_2_NO_NO-SILK (unmatched) · [R6 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · [R5 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · [C5 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C6 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
-| [B2 · Left input](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ac7323&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [input](../../navigation/functional_block/audio/input/README.md) / [example_0009](../functional_block_audio_input/example/example_0009/README.md) | [C1 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [R1 2.2k](https://oom.lt/electronic_resistor_0603_2200_ohm) · R7   (unmatched) |
-| [B3 · Right input](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ac7323&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [input](../../navigation/functional_block/audio/input/README.md) / [example_0010](../functional_block_audio_input/example/example_0010/README.md) | [C2 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [R2 2.2k](https://oom.lt/electronic_resistor_0603_2200_ohm) · R8   (unmatched) |
-| [B4 · Stereo outputs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ac7323&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [output](../../navigation/functional_block/audio/output/README.md) / [example_0004](../functional_block_audio_output/example/example_0004/README.md) | C3 100uF (unmatched) · C4 100uF (unmatched) · [R4 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R3 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) · JP2 JUMPER-SMT_2_NO_NO-SILK (unmatched) |
+| [B1 · Amplifier · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ac7323&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [example_0049](../functional_block_audio_amplifier/example/example_0049/README.md)<br>↳ Local bypass · C6 1.0uF · VCC to GND | U1 LM4853 (unmatched) · POT1 20k (unmatched) · JP1 JUMPER-SMT_2_NO_NO-SILK (unmatched) · [R6 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · [R5 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · [C5 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C6 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
-### Connector blocks
+<a name="circuit-2"></a>
+### Input · 2 × 1.0uF
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Stereo and mono audio](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ac7323&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2485](../functional_block_connector_header/example/example_2485/README.md) | [J1 CONN_10NO_SILK_PTH_FEMALE](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) |
+| [B2 · Input · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ac7323&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [input](../../navigation/functional_block/audio/input/README.md) / [example_0009](../functional_block_audio_input/example/example_0009/README.md) | [C1 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [R1 2.2k](https://oom.lt/electronic_resistor_0603_2200_ohm) · R7   (unmatched) |
+| [B3 · Input · C2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ac7323&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [input](../../navigation/functional_block/audio/input/README.md) / [example_0010](../functional_block_audio_input/example/example_0010/README.md) | [C2 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [R2 2.2k](https://oom.lt/electronic_resistor_0603_2200_ohm) · R8   (unmatched) |
+
+<a name="circuit-3"></a>
+### Output · C3 · 100uF
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Output · C3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ac7323&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [output](../../navigation/functional_block/audio/output/README.md) / [example_0004](../functional_block_audio_output/example/example_0004/README.md) | C3 100uF (unmatched) · C4 100uF (unmatched) · [R4 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R3 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) · JP2 JUMPER-SMT_2_NO_NO-SILK (unmatched) |
+
+<a name="circuit-4"></a>
+### Stereo and mono audio header · J1 · 10 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Stereo and mono audio header · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ac7323&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2485](../functional_block_connector_header/example/example_2485/README.md)<br>J1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/unclassified/header/2_54_mm/README.md) | [J1 CONN_10NO_SILK_PTH_FEMALE](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

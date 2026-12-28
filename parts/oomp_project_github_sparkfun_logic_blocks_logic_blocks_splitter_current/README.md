@@ -47,19 +47,20 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=62d8cf) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_splitter_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [sparkfun](../../navigation/board_pattern/passive_adapter/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [example_0018](../board_pattern_passive_adapter/example/example_0018/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Logic Blocks splitter modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Logic Blocks splitter modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks)
+[Contact](#circuit-1)
 
-### Connector blocks
+<a name="circuit-1"></a>
+### Contact · 2 × M03SMD_RA_MALE_POST · M03SMD-RA-FEMALE
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=62d8cf&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0184](../functional_block_connector_contact/example/example_0184/README.md) | JP1 M03SMD-RA-FEMALE (unmatched) |
-| [B2 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=62d8cf&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0185](../functional_block_connector_contact/example/example_0185/README.md) | JP5 M03SMD_RA_MALE_POST (unmatched) |
-| [B3 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=62d8cf&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0185](../functional_block_connector_contact/example/example_0185/README.md) | JP6 M03SMD_RA_MALE_POST (unmatched) |
+| [B1 · Contact · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=62d8cf&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0184](../functional_block_connector_contact/example/example_0184/README.md) | JP1 M03SMD-RA-FEMALE (unmatched) |
+| [B2 · Contact · JP5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=62d8cf&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0185](../functional_block_connector_contact/example/example_0185/README.md) | JP5 M03SMD_RA_MALE_POST (unmatched) |
+| [B3 · Contact · JP6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=62d8cf&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0185](../functional_block_connector_contact/example/example_0185/README.md) | JP6 M03SMD_RA_MALE_POST (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

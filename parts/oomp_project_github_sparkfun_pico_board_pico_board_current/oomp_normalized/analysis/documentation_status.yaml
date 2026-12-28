@@ -7,13 +7,27 @@ function:
 function_source: inferred
 complexity: moderate
 interface:
-- SPI
-- UART
-- USB
-form_factor:
-- Landscape
-block_part_id: []
-functional_blocks: pending
+- interface_digital_spi
+- interface_digital_uart
+- interface_digital_usb
+form_factor: []
+block_part_id:
+- functional_block_analog_capacitor
+- functional_block_analog_reference_filter
+- functional_block_audio_amplifier
+- functional_block_clock_resonator
+- functional_block_communication_usb_uart_ft232
+- functional_block_connector_usb
+- functional_block_controller_microcontroller_atmega328
+- functional_block_indicator_activity
+- functional_block_input_resistance
+- functional_block_input_slider_potentiometer
+- functional_block_input_switch
+- functional_block_power_supply_bypass
+- functional_block_programming_isp
+- functional_block_programming_reset_bias
+- functional_block_sensor_optical_temt6000
+functional_blocks: available
 width: 110.4987
 height: 59.055
 components: 41
@@ -79,14 +93,17 @@ status:
     - parts/oomp_project_github_sparkfun_pico_board_pico_board_current/oomp_normalized/mcp_assets/routing.json
     next_action: Resolve blank pin nets against the schematic.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_sparkfun_pico_board_pico_board_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_sparkfun_pico_board_pico_board_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_sparkfun_pico_board_pico_board_current/oomp_normalized/presentation/previews/survey.webp
     - parts/oomp_project_github_sparkfun_pico_board_pico_board_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_sparkfun_pico_board_pico_board_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -95,3 +112,12 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Landscape
+connector_standard: []
+component_role:
+- component_role_connector_usb_receptacle
+- component_role_indicator_current_limiting_resistor
+- component_role_indicator_led
+board_pattern:
+- board_pattern_sensor_interface_usb

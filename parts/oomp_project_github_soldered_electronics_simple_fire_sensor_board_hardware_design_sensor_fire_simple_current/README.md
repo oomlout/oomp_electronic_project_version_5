@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **12 of 13 eligible references (92.3%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 27 other references. The PCB contains 34 footprints. The last render placed 9 component models.
+OOMP matched **12 of 13 eligible references (92.3%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 27 other references. The PCB contains 34 footprints. The last render placed 9 component models. Check model coverage for —, —, —, —, —, —, —, R4, —, K3, —, —, —, —. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -69,37 +69,57 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5a084e) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_soldered_electronics_simple_fire_sensor_board_hardware_design_sensor_fire_simple_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [analog](../../navigation/board_pattern/sensor_breakout/analog/README.md) / [soldered_electronics](../../navigation/board_pattern/sensor_breakout/analog/soldered_electronics/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [analog](../../navigation/board_pattern/sensor_breakout/analog/README.md) / [example_0005](../board_pattern_sensor_breakout_analog/example/example_0005/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Simple Fire Sensor modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Simple Fire Sensor modules">](oomp_normalized/presentation/module_square.svg)
 
-[Analog](#analog-blocks) | [Indicator](#indicator-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0284/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0319/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0330/README.md) |
 
-### Analog blocks
+[Comparator](#circuit-1) | [Activity](#circuit-2) | [Pullup](#circuit-3) | [Data only header](#circuit-4) | [Power and data header](#circuit-5) | [Data only · JST SH](#circuit-6)
+
+<a name="circuit-1"></a>
+### Comparator · U1 · LM393
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · LM393 threshold](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5a084e&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [comparator](../../navigation/functional_block/analog/comparator/README.md) / [adjustable](../../navigation/functional_block/analog/comparator/adjustable/README.md) / [lm393](../../navigation/functional_block/analog/comparator/adjustable/lm393/README.md) / [example_0001](../functional_block_analog_comparator_adjustable_lm393/example/example_0001/README.md) | [U1 LM393](https://oom.lt/electronic_ic_logic_comparator_soic_8_lm393) · R4 tc33x-2-103e (unmatched) · [R2 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B1 · Comparator · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5a084e&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [comparator](../../navigation/functional_block/analog/comparator/README.md) / [adjustable](../../navigation/functional_block/analog/comparator/adjustable/README.md) / [lm393](../../navigation/functional_block/analog/comparator/adjustable/lm393/README.md) / [example_0001](../functional_block_analog_comparator_adjustable_lm393/example/example_0001/README.md)<br>↳ Local bypass · C2 0.1uF · 5V to GND | [U1 LM393](https://oom.lt/electronic_ic_logic_comparator_soic_8_lm393) · R4 tc33x-2-103e (unmatched) · [R2 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
-### Indicator blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5a084e&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0354](../functional_block_indicator_activity/example/example_0354/README.md) | [D1 purple](https://oom.lt/electronic_led_0402) · [R3 2k2](https://oom.lt/electronic_resistor_0402_2200_ohm) |
-
-### Configuration blocks
+<a name="circuit-2"></a>
+### Activity · D1 · purple
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Pullup](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5a084e&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [pullup](../../navigation/functional_block/configuration/pullup/README.md) / [example_0027](../functional_block_configuration_pullup/example/example_0027/README.md) | [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B2 · Activity · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5a084e&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0354](../functional_block_indicator_activity/example/example_0354/README.md) | [D1 purple](https://oom.lt/electronic_led_0402) · [R3 2k2](https://oom.lt/electronic_resistor_0402_2200_ohm) |
 
-### Connector blocks
+<a name="circuit-3"></a>
+### Pullup · R1 · 10k
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · External sensor input](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5a084e&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1308](../functional_block_connector_header/example/example_1308/README.md) | [K1 HEADER_MALE_2X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
-| [B5 · Analog and threshold outputs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5a084e&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1316](../functional_block_connector_header/example/example_1316/README.md) | [K2 HEADER_MALE_4X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
-| [B6 · Jst](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5a084e&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0084](../functional_block_connector_jst/example/example_0084/README.md) | [K3 JST-SH_2pin_1mm_C145954](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_2_pin_jst_sm02b_srss_tb) |
+| [B3 · Pullup · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5a084e&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [pullup](../../navigation/functional_block/configuration/pullup/README.md) / [example_0027](../functional_block_configuration_pullup/example/example_0027/README.md) | [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+<a name="circuit-4"></a>
+### Data only header · K1 · 2 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Data only header · K1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5a084e&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1308](../functional_block_connector_header/example/example_1308/README.md)<br>K1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/data/header/2_54_mm/README.md) | [K1 HEADER_MALE_2X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+
+<a name="circuit-5"></a>
+### Power and data header · K2 · 4 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Power and data header · K2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5a084e&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1316](../functional_block_connector_header/example/example_1316/README.md)<br>K2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [K2 HEADER_MALE_4X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+
+<a name="circuit-6"></a>
+### Data only · JST SH · K3 · 2 pads · 1 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Data only · JST SH · K3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5a084e&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0084](../functional_block_connector_jst/example/example_0084/README.md)<br>K3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [jst](../../navigation/functional_block/connector/data/jst/README.md) / [sh](../../navigation/functional_block/connector/data/jst/sh/README.md) / [1_mm](../../navigation/functional_block/connector/data/jst/sh/1_mm/README.md) | [K3 JST-SH_2pin_1mm_C145954](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_2_pin_jst_sm02b_srss_tb) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

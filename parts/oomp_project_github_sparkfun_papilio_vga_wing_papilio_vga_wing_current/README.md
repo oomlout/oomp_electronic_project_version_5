@@ -49,29 +49,51 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a2c27) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_papilio_vga_wing_papilio_vga_wing_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [video](../../navigation/board_pattern/passive_adapter/video/README.md) / [sparkfun](../../navigation/board_pattern/passive_adapter/video/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [video](../../navigation/board_pattern/passive_adapter/video/README.md) / [example_0001](../board_pattern_passive_adapter_video/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Papilio VGA Wing modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Papilio VGA Wing modules">](oomp_normalized/presentation/module_square.svg)
 
-[Analog](#analog-blocks) | [Connector](#connector-blocks)
+[Resistor](#circuit-1) | [Series resistor](#circuit-2) | [D sub](#circuit-3) | [Power header](#circuit-4) | [Data only header](#circuit-5)
 
-### Analog blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · RED sum](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a2c27&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0957](../functional_block_analog_resistor/example/example_0957/README.md) | [R3 270](https://oom.lt/electronic_resistor_0402_270_ohm) · [R6 270](https://oom.lt/electronic_resistor_0402_270_ohm) |
-| [B2 · GREEN sum](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a2c27&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0958](../functional_block_analog_resistor/example/example_0958/README.md) | [R4 270](https://oom.lt/electronic_resistor_0402_270_ohm) · [R7 270](https://oom.lt/electronic_resistor_0402_270_ohm) |
-| [B3 · BLUE sum](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a2c27&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0959](../functional_block_analog_resistor/example/example_0959/README.md) | [R5 270](https://oom.lt/electronic_resistor_0402_270_ohm) · [R8 270](https://oom.lt/electronic_resistor_0402_270_ohm) |
-| [B4 · Series resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a2c27&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [series_resistor](../../navigation/functional_block/analog/series_resistor/README.md) / [example_0042](../functional_block_analog_series_resistor/example/example_0042/README.md) | [R1 82.5](https://oom.lt/electronic_resistor_0402_82_5_ohm) (candidate) |
-| [B5 · Series resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a2c27&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [series_resistor](../../navigation/functional_block/analog/series_resistor/README.md) / [example_0043](../functional_block_analog_series_resistor/example/example_0043/README.md) | [R2 82.5](https://oom.lt/electronic_resistor_0402_82_5_ohm) (candidate) |
-
-### Connector blocks
+<a name="circuit-1"></a>
+### Resistor · 3 × 270
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · D sub](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a2c27&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [d_sub](../../navigation/functional_block/connector/d_sub/README.md) / [example_0003](../functional_block_connector_d_sub/example/example_0003/README.md) | JP3 DB15 (unmatched) |
-| [B7 · Wing power](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a2c27&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2901](../functional_block_connector_header/example/example_2901/README.md) | [JP1 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
-| [B8 · VGA controls](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a2c27&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2261](../functional_block_connector_header/example/example_2261/README.md) | [JP2 M081X08](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+| [B1 · Resistor · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a2c27&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0957](../functional_block_analog_resistor/example/example_0957/README.md) | [R3 270](https://oom.lt/electronic_resistor_0402_270_ohm) · [R6 270](https://oom.lt/electronic_resistor_0402_270_ohm) |
+| [B2 · Resistor · R4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a2c27&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0958](../functional_block_analog_resistor/example/example_0958/README.md) | [R4 270](https://oom.lt/electronic_resistor_0402_270_ohm) · [R7 270](https://oom.lt/electronic_resistor_0402_270_ohm) |
+| [B3 · Resistor · R5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a2c27&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0959](../functional_block_analog_resistor/example/example_0959/README.md) | [R5 270](https://oom.lt/electronic_resistor_0402_270_ohm) · [R8 270](https://oom.lt/electronic_resistor_0402_270_ohm) |
+
+<a name="circuit-2"></a>
+### Series resistor · 2 × 82.5
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Series resistor · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a2c27&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [series_resistor](../../navigation/functional_block/analog/series_resistor/README.md) / [example_0042](../functional_block_analog_series_resistor/example/example_0042/README.md) | R1 82.5 (unmatched) |
+| [B5 · Series resistor · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a2c27&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [series_resistor](../../navigation/functional_block/analog/series_resistor/README.md) / [example_0043](../functional_block_analog_series_resistor/example/example_0043/README.md) | R2 82.5 (unmatched) |
+
+<a name="circuit-3"></a>
+### D sub · JP3 · DB15
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · D sub · JP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a2c27&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [d_sub](../../navigation/functional_block/connector/d_sub/README.md) / [example_0003](../functional_block_connector_d_sub/example/example_0003/README.md) | JP3 DB15 (unmatched) |
+
+<a name="circuit-4"></a>
+### Power header · JP1 · 4 pads · 2.54 mm
+
+The connector carries power.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Power header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a2c27&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2901](../functional_block_connector_header/example/example_2901/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [header](../../navigation/functional_block/connector/power/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power/header/2_54_mm/README.md) | [JP1 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+
+<a name="circuit-5"></a>
+### Data only header · JP2 · 8 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Data only header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a2c27&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2261](../functional_block_connector_header/example/example_2261/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/data/header/2_54_mm/README.md) | [JP2 M081X08](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

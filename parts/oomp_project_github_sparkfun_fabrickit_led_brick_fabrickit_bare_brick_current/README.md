@@ -50,33 +50,42 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f28da1) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_fabrickit_led_brick_fabrickit_bare_brick_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mixed](../../navigation/board_pattern/mixed/README.md) / [sparkfun](../../navigation/board_pattern/mixed/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mixed](../../navigation/board_pattern/mixed/README.md) / [example_0006](../board_pattern_mixed/example/example_0006/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Fabrickit Bare Brick modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Fabrickit Bare Brick modules">](oomp_normalized/presentation/module_square.svg)
 
-[Analog](#analog-blocks) | [Connector](#connector-blocks) | [Indicator](#indicator-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Indicator LED](../component_role_indicator_led/example/example_0870/README.md) |
 
-### Analog blocks
+[Rail bias](#circuit-1) | [Contact](#circuit-2) | [Status](#circuit-3)
+
+<a name="circuit-1"></a>
+### Rail bias · R1 · RESISTOR0603
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f28da1&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_2051](../functional_block_analog_rail_bias/example/example_2051/README.md) | R1 RESISTOR0603 (unmatched) |
+| [B1 · Rail bias · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f28da1&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_2051](../functional_block_analog_rail_bias/example/example_2051/README.md) | R1 RESISTOR0603 (unmatched) |
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f28da1&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0442](../functional_block_connector_contact/example/example_0442/README.md) | J1 FKIT-RIBBON_CONNECTOR-2MM_L_REV2 (unmatched) |
-| [B3 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f28da1&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0442](../functional_block_connector_contact/example/example_0442/README.md) | J2 FKIT-RIBBON_CONNECTOR-2MM_L_REV2 (unmatched) |
-| [B4 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f28da1&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0443](../functional_block_connector_contact/example/example_0443/README.md) | J3 FKIT-RIBBON_CONNECTOR-2MM_R_REV2 (unmatched) |
-| [B5 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f28da1&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0443](../functional_block_connector_contact/example/example_0443/README.md) | J4 FKIT-RIBBON_CONNECTOR-2MM_R_REV2 (unmatched) |
-
-### Indicator blocks
+<a name="circuit-2"></a>
+### Contact · 2 × FKIT-RIBBON_CONNECTOR-2MM_L_REV2 · 2 × FKIT-RIBBON_CONNECTOR-2MM_R_REV2
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Status](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f28da1&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [example_0422](../functional_block_indicator_status/example/example_0422/README.md) | [LED1 LED](https://oom.lt/electronic_led_1206) |
-| [B7 · Status](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f28da1&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [example_0423](../functional_block_indicator_status/example/example_0423/README.md) | LED2 LED-3MM-NO_SILK (unmatched) |
+| [B2 · Contact · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f28da1&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0442](../functional_block_connector_contact/example/example_0442/README.md) | J1 FKIT-RIBBON_CONNECTOR-2MM_L_REV2 (unmatched) |
+| [B3 · Contact · J2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f28da1&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0442](../functional_block_connector_contact/example/example_0442/README.md) | J2 FKIT-RIBBON_CONNECTOR-2MM_L_REV2 (unmatched) |
+| [B4 · Contact · J3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f28da1&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0443](../functional_block_connector_contact/example/example_0443/README.md) | J3 FKIT-RIBBON_CONNECTOR-2MM_R_REV2 (unmatched) |
+| [B5 · Contact · J4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f28da1&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0443](../functional_block_connector_contact/example/example_0443/README.md) | J4 FKIT-RIBBON_CONNECTOR-2MM_R_REV2 (unmatched) |
+
+<a name="circuit-3"></a>
+### Status · LED · LED-3MM-NO_SILK
+
+The indicator makes the state of a supply or signal visible.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Status · LED1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f28da1&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [example_0422](../functional_block_indicator_status/example/example_0422/README.md) | [LED1 LED](https://oom.lt/electronic_led_1206) |
+| [B7 · Status · LED2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f28da1&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [example_0423](../functional_block_indicator_status/example/example_0423/README.md) | LED2 LED-3MM-NO_SILK (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

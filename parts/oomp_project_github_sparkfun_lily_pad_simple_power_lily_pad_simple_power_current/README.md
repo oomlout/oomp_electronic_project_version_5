@@ -55,38 +55,66 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76efbe) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_lily_pad_simple_power_lily_pad_simple_power_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [charger](../../navigation/board_pattern/battery/charger/README.md) / [sparkfun](../../navigation/board_pattern/battery/charger/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [charger](../../navigation/board_pattern/battery/charger/README.md) / [example_0013](../board_pattern_battery_charger/example/example_0013/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Lily Pad Simple Power modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Lily Pad Simple Power modules">](oomp_normalized/presentation/module_square.svg)
 
-[Battery](#battery-blocks) | [Connector](#connector-blocks) | [Indicator](#indicator-blocks) | [Power supply](#power-supply-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0383/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0428/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0435/README.md) |
 
-### Battery blocks
+[Charger](#circuit-1) | [Sew tabs](#circuit-2) | [Activity](#circuit-3) | [Charge program](#circuit-4) | [Power · JST](#circuit-5) | [USB](#circuit-6) | [Load switch](#circuit-7)
+
+<a name="circuit-1"></a>
+### Charger · U1 · MCP73831
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · MCP73831](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76efbe&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charger](../../navigation/functional_block/battery/charger/README.md) / [mcp73831](../../navigation/functional_block/battery/charger/mcp73831/README.md) / [example_0052](../functional_block_battery_charger_mcp73831/example/example_0052/README.md) | U1 MCP73831 (unmatched) · [C1 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) · [C2 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) |
-| [B4 · Charge program](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76efbe&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charge_program](../../navigation/functional_block/battery/charge_program/README.md) / [example_0026](../functional_block_battery_charge_program/example/example_0026/README.md) | [R4 2.0k](https://oom.lt/electronic_resistor_0603_2000_ohm) |
+| [B1 · Charger · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76efbe&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charger](../../navigation/functional_block/battery/charger/README.md) / [mcp73831](../../navigation/functional_block/battery/charger/mcp73831/README.md) / [example_0052](../functional_block_battery_charger_mcp73831/example/example_0052/README.md)<br>↳ Local bypass · C2 4.7uF · N$1 to GND | U1 MCP73831 (unmatched) · [C1 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) · [C2 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) |
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Sew tabs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76efbe&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0040](../functional_block_connector_sew_tab/example/example_0040/README.md) | JP2 SEWTAP9 (unmatched) · JP3 SEWTAP9 (unmatched) |
-| [B5 · Battery](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76efbe&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [battery](../../navigation/functional_block/connector/battery/README.md) / [example_0062](../functional_block_connector_battery/example/example_0062/README.md) | JP1 M02-JST-2MM-SMT (unmatched) |
-| [B6 · Usb](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76efbe&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0278](../functional_block_connector_usb/example/example_0278/README.md) | JP4 USB_MICROB_PLUGCONN-11752 (unmatched) |
-
-### Indicator blocks
+<a name="circuit-2"></a>
+### Sew tabs · JP2 · SEWTAP9
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76efbe&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0636](../functional_block_indicator_activity/example/example_0636/README.md) | [D1 Yellow](https://oom.lt/electronic_led_0603_yellow) · [R3 330](https://oom.lt/electronic_resistor_0603_330_ohm) |
+| [B2 · Sew tabs · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76efbe&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0040](../functional_block_connector_sew_tab/example/example_0040/README.md) | JP2 SEWTAP9 (unmatched) · JP3 SEWTAP9 (unmatched) |
 
-### Power supply blocks
+<a name="circuit-3"></a>
+### Activity · D1 · Yellow
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · Load switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76efbe&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [load_switch](../../navigation/functional_block/power_supply/load_switch/README.md) / [example_0019](../functional_block_power_supply_load_switch/example/example_0019/README.md) | S1 DPDT (unmatched) |
+| [B3 · Activity · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76efbe&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0636](../functional_block_indicator_activity/example/example_0636/README.md) | [D1 Yellow](https://oom.lt/electronic_led_0603_yellow) · [R3 330](https://oom.lt/electronic_resistor_0603_330_ohm) |
+
+<a name="circuit-4"></a>
+### Charge program · R4 · 2.0k
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Charge program · R4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76efbe&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charge_program](../../navigation/functional_block/battery/charge_program/README.md) / [example_0026](../functional_block_battery_charge_program/example/example_0026/README.md) | [R4 2.0k](https://oom.lt/electronic_resistor_0603_2000_ohm) |
+
+<a name="circuit-5"></a>
+### Power · JST · JP1 · 2 pads · 2 mm
+
+The connector carries power.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Power · JST · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76efbe&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [battery](../../navigation/functional_block/connector/battery/README.md) / [example_0062](../functional_block_connector_battery/example/example_0062/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [jst](../../navigation/functional_block/connector/power/jst/README.md) / [2_mm](../../navigation/functional_block/connector/power/jst/2_mm/README.md) | JP1 M02-JST-2MM-SMT (unmatched) |
+
+<a name="circuit-6"></a>
+### USB · JP4 · USB_MICROB_PLUGCONN-11752
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · USB · JP4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76efbe&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0278](../functional_block_connector_usb/example/example_0278/README.md) | JP4 USB_MICROB_PLUGCONN-11752 (unmatched) |
+
+<a name="circuit-7"></a>
+### Load switch · S1 · DPDT
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Load switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76efbe&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [load_switch](../../navigation/functional_block/power_supply/load_switch/README.md) / [example_0019](../functional_block_power_supply_load_switch/example/example_0019/README.md) | S1 DPDT (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

@@ -55,32 +55,51 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=38cf35) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_stemma_non_latching_mini_relay_pcb_adafruit_non_latching_relay_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [adafruit](../../navigation/board_pattern/driver/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [example_0002](../board_pattern_driver/example/example_0002/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit Non Latching Relay Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Non Latching Relay Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Drive](#drive-blocks) | [Indicator](#indicator-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0178/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0208/README.md) |
 
-### Drive blocks
+[Relay](#circuit-1) | [Activity](#circuit-2) | [Power and data header](#circuit-3) | [Power and data · JST PH](#circuit-4) | [Terminal](#circuit-5)
+
+<a name="circuit-1"></a>
+### Relay · X1 · RELAY_NONLATCHING-EE2NUH
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Relay and driver](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=38cf35&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [relay](../../navigation/functional_block/drive/relay/README.md) / [example_0001](../functional_block_drive_relay/example/example_0001/README.md) | X1 RELAY_NONLATCHING-EE2NUH (unmatched) · Q1 MMBT2222 (unmatched) · [D1 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) · [R1 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B1 · Relay · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=38cf35&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [relay](../../navigation/functional_block/drive/relay/README.md) / [example_0001](../functional_block_drive_relay/example/example_0001/README.md) | X1 RELAY_NONLATCHING-EE2NUH (unmatched) · Q1 MMBT2222 (unmatched) · [D1 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) · [R1 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
-### Indicator blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=38cf35&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0075](../functional_block_indicator_activity/example/example_0075/README.md) | [D2 RED](https://oom.lt/electronic_led_0805_red) · [R3 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · SJ1 SOLDERJUMPER_CLOSED (unmatched) |
-
-### Connector blocks
+<a name="circuit-2"></a>
+### Activity · D2 · RED
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Relay control](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=38cf35&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0677](../functional_block_connector_header/example/example_0677/README.md) | [JP1 0.1" Header](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
-| [B4 · Jst](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=38cf35&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0056](../functional_block_connector_jst/example/example_0056/README.md) | X4 JST PH 3 (unmatched) |
-| [B5 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=38cf35&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0036](../functional_block_connector_terminal/example/example_0036/README.md) | X5 2060-403/998-404 (unmatched) |
-| [B6 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=38cf35&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0037](../functional_block_connector_terminal/example/example_0037/README.md) | X3 3.5mm Terminal (unmatched) |
+| [B2 · Activity · D2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=38cf35&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0075](../functional_block_indicator_activity/example/example_0075/README.md) | [D2 RED](https://oom.lt/electronic_led_0805_red) · [R3 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · SJ1 SOLDERJUMPER_CLOSED (unmatched) |
+
+<a name="circuit-3"></a>
+### Power and data header · JP1 · 3 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Power and data header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=38cf35&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0677](../functional_block_connector_header/example/example_0677/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP1 0.1" Header](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+
+<a name="circuit-4"></a>
+### Power and data · JST PH · X4 · 3 pads · 2 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Power and data · JST PH · X4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=38cf35&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0056](../functional_block_connector_jst/example/example_0056/README.md)<br>X4 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [jst](../../navigation/functional_block/connector/power_and_data/jst/README.md) / [ph](../../navigation/functional_block/connector/power_and_data/jst/ph/README.md) / [2_mm](../../navigation/functional_block/connector/power_and_data/jst/ph/2_mm/README.md) | X4 JST PH 3 (unmatched) |
+
+<a name="circuit-5"></a>
+### Terminal · 2060-403/998-404 · 3.5mm Terminal
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Terminal · X5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=38cf35&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0036](../functional_block_connector_terminal/example/example_0036/README.md) | X5 2060-403/998-404 (unmatched) |
+| [B6 · Terminal · X3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=38cf35&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0037](../functional_block_connector_terminal/example/example_0037/README.md) | X3 3.5mm Terminal (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

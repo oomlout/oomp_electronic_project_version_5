@@ -8,14 +8,28 @@ function:
 function_source: inferred
 complexity: moderate
 interface:
-- I2C
-- SPI
-- UART
+- interface_digital_i2c
+- interface_digital_spi
+- interface_digital_uart
 form_factor:
-- shield
-- Portrait
-block_part_id: []
-functional_blocks: pending
+- form_factor_arduino_uno
+block_part_id:
+- functional_block_analog_diode
+- functional_block_connector_arduino
+- functional_block_connector_header
+- functional_block_connector_i2c_qwiic
+- functional_block_connector_usb
+- functional_block_connector_xbee
+- functional_block_indicator_activity
+- functional_block_indicator_status_power
+- functional_block_input_switch
+- functional_block_level_translation_integrated_74hc4050
+- functional_block_level_translation_integrated_pca9306
+- functional_block_memory_removable
+- functional_block_power_supply_bypass
+- functional_block_power_supply_switching_converter_buck_tps62065
+- functional_block_test_contact
+functional_blocks: available
 width: 53.34
 height: 59.69
 components: 34
@@ -83,14 +97,17 @@ status:
     - parts/oomp_project_github_sparkfun_pioneer_io_t_kit_shield_pioneer_kit_shield_current/oomp_normalized/mcp_assets/routing.json
     next_action: Resolve blank pin nets against the schematic.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_sparkfun_pioneer_io_t_kit_shield_pioneer_kit_shield_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_sparkfun_pioneer_io_t_kit_shield_pioneer_kit_shield_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_sparkfun_pioneer_io_t_kit_shield_pioneer_kit_shield_current/oomp_normalized/presentation/previews/survey.webp
     - parts/oomp_project_github_sparkfun_pioneer_io_t_kit_shield_pioneer_kit_shield_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_sparkfun_pioneer_io_t_kit_shield_pioneer_kit_shield_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -99,3 +116,16 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Portrait
+connector_standard:
+- connector_standard_expansion_arduino_uno
+- connector_standard_i2c_qwiic
+component_role:
+- component_role_communication_i2c_bus_pull_up_resistor
+- component_role_indicator_current_limiting_resistor
+- component_role_indicator_led
+- component_role_power_supply_local_bypass_capacitor
+- component_role_power_supply_regulating_element
+board_pattern:
+- board_pattern_shield

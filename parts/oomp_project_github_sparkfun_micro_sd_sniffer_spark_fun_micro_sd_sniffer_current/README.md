@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **1 of 3 eligible references (33.3%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 12 other references. The PCB contains 9 footprints. The last render placed 1 component models.
+OOMP matched **1 of 3 eligible references (33.3%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 12 other references. The PCB contains 9 footprints. The last render placed 1 component model. Check model coverage for U2, U1.
 
 ### Matched parts
 
@@ -62,19 +62,32 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d20234) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_micro_sd_sniffer_spark_fun_micro_sd_sniffer_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [sd](../../navigation/board_pattern/passive_adapter/sd/README.md) / [sparkfun](../../navigation/board_pattern/passive_adapter/sd/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [sd](../../navigation/board_pattern/passive_adapter/sd/README.md) / [example_0003](../board_pattern_passive_adapter_sd/example/example_0003/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Micro SD Sniffer modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Micro SD Sniffer modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks)
+[Power and data header](#circuit-1) | [Microsd card edge](#circuit-2) | [Microsd socket](#circuit-3)
 
-### Connector blocks
+<a name="circuit-1"></a>
+### Power and data header · JP1 · 8 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d20234&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2706](../functional_block_connector_header/example/example_2706/README.md) | [JP1 M08](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
-| [B2 · Microsd card edge](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d20234&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [microsd_card_edge](../../navigation/functional_block/connector/microsd_card_edge/README.md) / [example_0001](../functional_block_connector_microsd_card_edge/example/example_0001/README.md) | U1 MICRO-SDCARD (unmatched) |
-| [B3 · Microsd socket](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d20234&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [microsd_socket](../../navigation/functional_block/connector/microsd_socket/README.md) / [example_0006](../functional_block_connector_microsd_socket/example/example_0006/README.md) | U2 microSD Socket (unmatched) |
+| [B1 · Power and data header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d20234&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2706](../functional_block_connector_header/example/example_2706/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP1 M08](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+
+<a name="circuit-2"></a>
+### Microsd card edge · U1 · MICRO-SDCARD
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Microsd card edge · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d20234&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [microsd_card_edge](../../navigation/functional_block/connector/microsd_card_edge/README.md) / [example_0001](../functional_block_connector_microsd_card_edge/example/example_0001/README.md) | U1 MICRO-SDCARD (unmatched) |
+
+<a name="circuit-3"></a>
+### Microsd socket · U2 · microSD Socket
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Microsd socket · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d20234&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [microsd_socket](../../navigation/functional_block/connector/microsd_socket/README.md) / [example_0006](../functional_block_connector_microsd_socket/example/example_0006/README.md) | U2 microSD Socket (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

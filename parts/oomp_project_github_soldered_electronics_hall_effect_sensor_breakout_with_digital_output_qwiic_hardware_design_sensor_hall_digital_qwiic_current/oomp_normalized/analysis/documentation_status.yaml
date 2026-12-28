@@ -9,12 +9,17 @@ function:
 function_source: inferred
 complexity: simple
 interface:
-- I2C
-form_factor:
-- Qwiic
-- Near square bounds
-block_part_id: []
-functional_blocks: pending
+- interface_digital_i2c
+- interface_programming_updi
+form_factor: []
+block_part_id:
+- functional_block_communication_i2c_pullups
+- functional_block_configuration_address
+- functional_block_connector_i2c_easyc
+- functional_block_controller_microcontroller_attiny404
+- functional_block_programming_updi
+- functional_block_sensor_magnetic_si7201
+functional_blocks: available
 width: 22.0
 height: 22.0
 components: 10
@@ -65,14 +70,17 @@ status:
     - parts/oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_digital_output_qwiic_hardware_design_sensor_hall_digital_qwiic_current/oomp_normalized/mcp_assets/routing.json
     next_action: Cross-check connector numbering, signal roles and supplies against schematic pins.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_digital_output_qwiic_hardware_design_sensor_hall_digital_qwiic_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_digital_output_qwiic_hardware_design_sensor_hall_digital_qwiic_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_digital_output_qwiic_hardware_design_sensor_hall_digital_qwiic_current/oomp_normalized/presentation/previews/board.webp
     - parts/oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_digital_output_qwiic_hardware_design_sensor_hall_digital_qwiic_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_digital_output_qwiic_hardware_design_sensor_hall_digital_qwiic_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -81,3 +89,12 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Near square bounds
+connector_standard:
+- connector_standard_i2c_easyc
+component_role:
+- component_role_communication_i2c_bus_pull_up_resistor
+- component_role_power_supply_local_bypass_capacitor
+board_pattern:
+- board_pattern_sensor_breakout_i2c

@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **18 of 26 eligible references (69.2%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 25 other references. The PCB contains 35 footprints. The last render placed 13 component models.
+OOMP matched **18 of 26 eligible references (69.2%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 25 other references. The PCB contains 35 footprints. The last render placed 13 component models. Check model coverage for U1, R7, D1, S1, SJ1, R5, J2, R4, U2. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -77,62 +77,86 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=994c76) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_open_pir_spark_fun_open_pir_ncs36000_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [analog](../../navigation/board_pattern/sensor_breakout/analog/README.md) / [sparkfun](../../navigation/board_pattern/sensor_breakout/analog/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [analog](../../navigation/board_pattern/sensor_breakout/analog/README.md) / [example_0006](../board_pattern_sensor_breakout_analog/example/example_0006/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Open PIR NCS36000 modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Open PIR NCS36000 modules">](oomp_normalized/presentation/module_square.svg)
 
-[Sensor](#sensor-blocks) | [Analog](#analog-blocks) | [Clock](#clock-blocks) | [Indicator](#indicator-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks) | [Input](#input-blocks) | [Test](#test-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0495/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0554/README.md) |
 
-### Sensor blocks
+[Motion sensor](#circuit-1) | [Motion sensor](#circuit-2) | [RC filter](#circuit-3) | [Oscillator](#circuit-4) | [Activity](#circuit-5) | [Enable](#circuit-6) | [Power and data header](#circuit-7) | [Power and data · JST](#circuit-8) | [Switch](#circuit-9) | [Test contacts](#circuit-10)
+
+<a name="circuit-1"></a>
+### Motion sensor · U2 · PIR
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · PIR element](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=994c76&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [pir](../../navigation/functional_block/sensor/motion/pir/README.md) / [example_0001](../functional_block_sensor_motion_pir/example/example_0001/README.md) | U2 PIR (unmatched) · [R5 43k](https://oom.lt/electronic_resistor_0603_43000_ohm) (candidate) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C6 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
-| [B2 · PIR signal processing](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=994c76&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [ncs36000](../../navigation/functional_block/sensor/motion/ncs36000/README.md) / [example_0001](../functional_block_sensor_motion_ncs36000/example/example_0001/README.md) | U1 NCS36000 (unmatched) · [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C1 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [R2 560k](https://oom.lt/electronic_resistor_0603_560000_ohm) · [C2 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) |
+| [B1 · Motion sensor · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=994c76&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [pir](../../navigation/functional_block/sensor/motion/pir/README.md) / [example_0001](../functional_block_sensor_motion_pir/example/example_0001/README.md) | U2 PIR (unmatched) · R5 43k (unmatched) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C6 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
-### Analog blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B3 · Second stage](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=994c76&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rc_filter](../../navigation/functional_block/analog/rc_filter/README.md) / [example_0011](../functional_block_analog_rc_filter/example/example_0011/README.md) | R4 1M (unmatched) · [C4 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [R3 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C3 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) |
-
-### Clock blocks
+<a name="circuit-2"></a>
+### Motion sensor · U1 · NCS36000
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · OSC timing](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=994c76&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [oscillator](../../navigation/functional_block/clock/oscillator/README.md) / [rc](../../navigation/functional_block/clock/oscillator/rc/README.md) / [example_0001](../functional_block_clock_oscillator_rc/example/example_0001/README.md) | R7 1M (unmatched) · [R6 51k](https://oom.lt/electronic_resistor_0603_51000_ohm) · [C7 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B2 · Motion sensor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=994c76&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [ncs36000](../../navigation/functional_block/sensor/motion/ncs36000/README.md) / [example_0001](../functional_block_sensor_motion_ncs36000/example/example_0001/README.md) | U1 NCS36000 (unmatched) · [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C1 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [R2 560k](https://oom.lt/electronic_resistor_0603_560000_ohm) · [C2 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) |
 
-### Indicator blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B5 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=994c76&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0735](../functional_block_indicator_activity/example/example_0735/README.md) | [D1 Green](https://oom.lt/electronic_led_1206_bottom_green) · [R8 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) |
-
-### Configuration blocks
+<a name="circuit-3"></a>
+### RC filter · R4 · 1M
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Enable](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=994c76&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [enable](../../navigation/functional_block/configuration/enable/README.md) / [example_0009](../functional_block_configuration_enable/example/example_0009/README.md) | SJ1 LED-EN (unmatched) |
+| [B3 · RC filter · R4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=994c76&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rc_filter](../../navigation/functional_block/analog/rc_filter/README.md) / [example_0011](../functional_block_analog_rc_filter/example/example_0011/README.md) | R4 1M (unmatched) · [C4 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [R3 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C3 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) |
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B7 · PIR analog and motion outputs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=994c76&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2419](../functional_block_connector_header/example/example_2419/README.md) | [J8 CONN_04NO_SILK_ALL_ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
-| [B8 · Jst](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=994c76&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0113](../functional_block_connector_jst/example/example_0113/README.md) | J2 CONN_04JST-PTH-VERT-NS (unmatched) |
-
-### Input blocks
+<a name="circuit-4"></a>
+### Oscillator · R7 · 1M
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B9 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=994c76&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0623](../functional_block_input_switch/example/example_0623/README.md) | S1 SWITCH-SPDT-SMD-A (unmatched) |
+| [B4 · Oscillator · R7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=994c76&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [oscillator](../../navigation/functional_block/clock/oscillator/README.md) / [rc](../../navigation/functional_block/clock/oscillator/rc/README.md) / [example_0001](../functional_block_clock_oscillator_rc/example/example_0001/README.md) | R7 1M (unmatched) · [R6 51k](https://oom.lt/electronic_resistor_0603_51000_ohm) · [C7 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
-### Test blocks
+<a name="circuit-5"></a>
+### Activity · D1 · Green
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B10 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=994c76&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0870](../functional_block_test_contact/example/example_0870/README.md) | TP1 TEST-POINT3X5 (unmatched) |
-| [B11 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=994c76&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0688](../functional_block_test_contact/example/example_0688/README.md) | TP2 TEST-POINT3X5 (unmatched) |
+| [B5 · Activity · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=994c76&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0735](../functional_block_indicator_activity/example/example_0735/README.md) | [D1 Green](https://oom.lt/electronic_led_1206_bottom_green) · [R8 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+
+<a name="circuit-6"></a>
+### Enable · SJ1 · LED-EN
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Enable · SJ1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=994c76&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [enable](../../navigation/functional_block/configuration/enable/README.md) / [example_0009](../functional_block_configuration_enable/example/example_0009/README.md) | SJ1 LED-EN (unmatched) |
+
+<a name="circuit-7"></a>
+### Power and data header · J8 · 4 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Power and data header · J8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=994c76&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2419](../functional_block_connector_header/example/example_2419/README.md)<br>J8 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [J8 CONN_04NO_SILK_ALL_ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+
+<a name="circuit-8"></a>
+### Power and data · JST · J2 · 4 pads · 2 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Power and data · JST · J2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=994c76&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0113](../functional_block_connector_jst/example/example_0113/README.md)<br>J2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [jst](../../navigation/functional_block/connector/power_and_data/jst/README.md) / [2_mm](../../navigation/functional_block/connector/power_and_data/jst/2_mm/README.md) | J2 CONN_04JST-PTH-VERT-NS (unmatched) |
+
+<a name="circuit-9"></a>
+### Switch · S1 · SWITCH-SPDT-SMD-A
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=994c76&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0623](../functional_block_input_switch/example/example_0623/README.md) | S1 SWITCH-SPDT-SMD-A (unmatched) |
+
+<a name="circuit-10"></a>
+### Test contacts · 2 × TEST-POINT3X5
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · Test contacts · TP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=994c76&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0870](../functional_block_test_contact/example/example_0870/README.md) | TP1 TEST-POINT3X5 (unmatched) |
+| [B11 · Test contacts · TP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=994c76&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0688](../functional_block_test_contact/example/example_0688/README.md) | TP2 TEST-POINT3X5 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

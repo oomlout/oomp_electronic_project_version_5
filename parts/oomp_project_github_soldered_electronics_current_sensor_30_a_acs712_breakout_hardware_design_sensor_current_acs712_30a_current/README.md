@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **20 of 20 eligible references (100.0%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 35 other references. The PCB contains 41 footprints. The last render placed 16 component models.
+OOMP matched **20 of 20 eligible references (100.0%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 35 other references. The PCB contains 41 footprints. The last render placed 16 component models. Check model coverage for K3, K1. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -78,31 +78,50 @@ The last fabrication report lists **68 DRC violations** (9 errors and 59 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=12c54e) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_soldered_electronics_current_sensor_30_a_acs712_breakout_hardware_design_sensor_current_acs712_30a_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [analog](../../navigation/board_pattern/sensor_breakout/analog/README.md) / [soldered_electronics](../../navigation/board_pattern/sensor_breakout/analog/soldered_electronics/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [analog](../../navigation/board_pattern/sensor_breakout/analog/README.md) / [example_0002](../board_pattern_sensor_breakout_analog/example/example_0002/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="ACS712 30A modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="ACS712 30A modules">](oomp_normalized/presentation/module_square.svg)
 
-[Sensor](#sensor-blocks) | [Analog](#analog-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0066/README.md) |
 
-### Sensor blocks
+[Current sensor](#circuit-1) | [Amplifier](#circuit-2) | [Reference filter](#circuit-3) | [Power and data header](#circuit-4) | [Terminal](#circuit-5)
+
+<a name="circuit-1"></a>
+### Current sensor · U1 · ACS712
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Hall current sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=12c54e&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [current](../../navigation/functional_block/sensor/current/README.md) / [acs712](../../navigation/functional_block/sensor/current/acs712/README.md) / [example_0001](../functional_block_sensor_current_acs712/example/example_0001/README.md) | [U1 ACS712](https://oom.lt/electronic_ic_sensor_hall_effect_current_sensor_soic_8_allegro_acs712) · [C2 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C1 10n](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · JP1 SMD_JUMPER (unmatched) · [C3 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B1 · Current sensor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=12c54e&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [current](../../navigation/functional_block/sensor/current/README.md) / [acs712](../../navigation/functional_block/sensor/current/acs712/README.md) / [example_0001](../functional_block_sensor_current_acs712/example/example_0001/README.md)<br>↳ Local bypass · C2 100n · VCC to GND | [U1 ACS712](https://oom.lt/electronic_ic_sensor_hall_effect_current_sensor_soic_8_allegro_acs712) · [C2 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C1 10n](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · JP1 SMD_JUMPER (unmatched) · [C3 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
-### Analog blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Current output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=12c54e&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [opa344](../../navigation/functional_block/analog/amplifier/opa344/README.md) / [example_0001](../functional_block_analog_amplifier_opa344/example/example_0001/README.md) | [U2 OPA344](https://oom.lt/electronic_ic_amplifier_operational_amplifier_sot_23_5_texas_instruments_opa344) · [R2 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [K3 DSHP03TS-S](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_dshp03ts_s) (candidate) · [R4 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R5 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · [R6 200k](https://oom.lt/electronic_resistor_0603_200000_ohm) · [C5 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
-| [B3 · Buffered reference](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=12c54e&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [reference_filter](../../navigation/functional_block/analog/reference_filter/README.md) / [example_0005](../functional_block_analog_reference_filter/example/example_0005/README.md) | [U3 OPA344](https://oom.lt/electronic_ic_amplifier_operational_amplifier_sot_23_5_texas_instruments_opa344) · [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R3 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C4 2u2](https://oom.lt/electronic_capacitor_0603_2_2_micro_farad) · [C6 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
-
-### Connector blocks
+<a name="circuit-2"></a>
+### Amplifier · U2 · OPA344
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Current signal and reference](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=12c54e&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1298](../functional_block_connector_header/example/example_1298/README.md) | [K2 HEADER_MALE_4X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
-| [B5 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=12c54e&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0152](../functional_block_connector_terminal/example/example_0152/README.md) | [K1 TERMINAL_KF235-5.0-2P](https://oom.lt/electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin_kf235_5_0_2p) |
+| [B2 · Amplifier · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=12c54e&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [opa344](../../navigation/functional_block/analog/amplifier/opa344/README.md) / [example_0001](../functional_block_analog_amplifier_opa344/example/example_0001/README.md) | [U2 OPA344](https://oom.lt/electronic_ic_amplifier_operational_amplifier_sot_23_5_texas_instruments_opa344) · [R2 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [K3 DSHP03TS-S](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_dshp03ts_s) · [R4 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R5 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · [R6 200k](https://oom.lt/electronic_resistor_0603_200000_ohm) · [C5 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+<a name="circuit-3"></a>
+### Reference filter · U3 · OPA344
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Reference filter · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=12c54e&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [reference_filter](../../navigation/functional_block/analog/reference_filter/README.md) / [example_0005](../functional_block_analog_reference_filter/example/example_0005/README.md) | [U3 OPA344](https://oom.lt/electronic_ic_amplifier_operational_amplifier_sot_23_5_texas_instruments_opa344) · [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R3 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C4 2u2](https://oom.lt/electronic_capacitor_0603_2_2_micro_farad) · [C6 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+<a name="circuit-4"></a>
+### Power and data header · K2 · 4 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Power and data header · K2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=12c54e&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1298](../functional_block_connector_header/example/example_1298/README.md)<br>K2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [K2 HEADER_MALE_4X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+
+<a name="circuit-5"></a>
+### Terminal · K1 · TERMINAL_KF235-5.0-2P
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Terminal · K1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=12c54e&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0152](../functional_block_connector_terminal/example/example_0152/README.md) | [K1 TERMINAL_KF235-5.0-2P](https://oom.lt/electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin_kf235_5_0_2p) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

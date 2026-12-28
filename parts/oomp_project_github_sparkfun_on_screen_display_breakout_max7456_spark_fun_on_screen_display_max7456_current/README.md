@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **13 of 19 eligible references (68.4%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 23 other references. The PCB contains 24 footprints. The last render placed 9 component models.
+OOMP matched **13 of 19 eligible references (68.4%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 23 other references. The PCB contains 24 footprints. The last render placed 9 component models. Check model coverage for U3, C7, J2, J1, Y2, C6. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -70,38 +70,52 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f6adaf) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_on_screen_display_breakout_max7456_spark_fun_on_screen_display_max7456_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_driver](../../navigation/board_pattern/display_driver/README.md) / [video_overlay](../../navigation/board_pattern/display_driver/video_overlay/README.md) / [sparkfun](../../navigation/board_pattern/display_driver/video_overlay/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_driver](../../navigation/board_pattern/display_driver/README.md) / [video_overlay](../../navigation/board_pattern/display_driver/video_overlay/README.md) / [example_0001](../board_pattern_display_driver_video_overlay/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun On Screen Display MAX7456 modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun On Screen Display MAX7456 modules">](oomp_normalized/presentation/module_square.svg)
 
-[Clock](#clock-blocks) | [Connector](#connector-blocks) | [Display](#display-blocks) | [Test](#test-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0884/README.md) |
 
-### Clock blocks
+[Crystal](#circuit-1) | [Video input](#circuit-2) | [Video overlay](#circuit-3) | [SPI header](#circuit-4) | [Test contacts](#circuit-5)
+
+<a name="circuit-1"></a>
+### Crystal · Y2 · 27MHz
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Crystal and loads](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f6adaf&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [crystal](../../navigation/functional_block/clock/crystal/README.md) / [example_0194](../functional_block_clock_crystal/example/example_0194/README.md) | Y2 27MHz (unmatched) · [C4 22pf](https://oom.lt/electronic_capacitor_0402_22_pico_farad) · [C5 22pf](https://oom.lt/electronic_capacitor_0402_22_pico_farad) |
+| [B1 · Crystal · Y2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f6adaf&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [crystal](../../navigation/functional_block/clock/crystal/README.md) / [example_0194](../functional_block_clock_crystal/example/example_0194/README.md) | Y2 27MHz (unmatched) · [C4 22pf](https://oom.lt/electronic_capacitor_0402_22_pico_farad) · [C5 22pf](https://oom.lt/electronic_capacitor_0402_22_pico_farad) |
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Video input](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f6adaf&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0451](../functional_block_connector_contact/example/example_0451/README.md) | J2 POWER_JACKRCA_LOCK (unmatched) · [R2 75](https://oom.lt/electronic_resistor_0402_75_ohm) · [C8 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
-| [B3 · Video output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f6adaf&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0452](../functional_block_connector_contact/example/example_0452/README.md) | J1 POWER_JACKRCA_LOCK (unmatched) · [R1 75](https://oom.lt/electronic_resistor_0402_75_ohm) · C6 47uF (unmatched) · C7 47uF (unmatched) |
-| [B5 · Video overlay SPI](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f6adaf&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2939](../functional_block_connector_header/example/example_2939/README.md) | [JP1 M11PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_11_pin) |
-
-### Display blocks
+<a name="circuit-2"></a>
+### Video input · 2 × POWER_JACKRCA_LOCK
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · MAX7456](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f6adaf&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [video_overlay](../../navigation/functional_block/display/video_overlay/README.md) / [max7456](../../navigation/functional_block/display/video_overlay/max7456/README.md) / [example_0001](../functional_block_display_video_overlay_max7456/example/example_0001/README.md) | U3 MAX7456 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
+| [B2 · Video input · J2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f6adaf&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0451](../functional_block_connector_contact/example/example_0451/README.md) | J2 POWER_JACKRCA_LOCK (unmatched) · [R2 75](https://oom.lt/electronic_resistor_0402_75_ohm) · [C8 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
+| [B3 · Video output · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f6adaf&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0452](../functional_block_connector_contact/example/example_0452/README.md) | J1 POWER_JACKRCA_LOCK (unmatched) · [R1 75](https://oom.lt/electronic_resistor_0402_75_ohm) · C6 47uF (unmatched) · C7 47uF (unmatched) |
 
-### Test blocks
+<a name="circuit-3"></a>
+### Video overlay · U3 · MAX7456
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f6adaf&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_1162](../functional_block_test_contact/example/example_1162/README.md) | V_IN0 TEST-POINT3X5 (unmatched) |
-| [B7 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f6adaf&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_1163](../functional_block_test_contact/example/example_1163/README.md) | V_OUT0 TEST-POINT3X5 (unmatched) |
+| [B4 · Video overlay · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f6adaf&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [video_overlay](../../navigation/functional_block/display/video_overlay/README.md) / [max7456](../../navigation/functional_block/display/video_overlay/max7456/README.md) / [example_0001](../functional_block_display_video_overlay_max7456/example/example_0001/README.md)<br>↳ Local bypass · C1 0.1uF · 5V to GND<br>↳ Local bypass · C2 0.1uF · 5V to GND<br>↳ Local bypass · C3 0.1uF · 5V to GND | U3 MAX7456 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
+
+<a name="circuit-4"></a>
+### SPI header · JP1 · 11 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · SPI header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f6adaf&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2939](../functional_block_connector_header/example/example_2939/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [spi](../../navigation/functional_block/connector/spi/README.md) / [header](../../navigation/functional_block/connector/spi/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/spi/header/2_54_mm/README.md) | [JP1 M11PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_11_pin) |
+
+<a name="circuit-5"></a>
+### Test contacts · 2 × TEST-POINT3X5
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Test contacts · V_IN0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f6adaf&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_1162](../functional_block_test_contact/example/example_1162/README.md) | V_IN0 TEST-POINT3X5 (unmatched) |
+| [B7 · Test contacts · V_OUT0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f6adaf&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_1163](../functional_block_test_contact/example/example_1163/README.md) | V_OUT0 TEST-POINT3X5 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

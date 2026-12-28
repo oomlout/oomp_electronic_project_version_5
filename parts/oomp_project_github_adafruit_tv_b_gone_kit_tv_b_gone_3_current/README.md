@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **3 of 23 eligible references (13.0%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 22 other references. The PCB contains 23 footprints. The last render placed 0 component models.
+OOMP matched **3 of 23 eligible references (13.0%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 22 other references. The PCB contains 23 footprints. The last render placed 0 component models. Check model coverage for IC1, R2, HYPHEN0, Q2, Q1, LED5, Q3, +0, R1, Q4, LED4, LED1, ICSP0, S1, C2, R3, LED2, Q5, R5, LED3, C1.
 
 ### Matched parts
 
@@ -89,62 +89,93 @@ The last fabrication report lists **140 DRC violations** (76 errors and 64 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=99532e) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_tv_b_gone_kit_tv_b_gone_3_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [remote_control](../../navigation/board_pattern/remote_control/README.md) / [infrared](../../navigation/board_pattern/remote_control/infrared/README.md) / [adafruit](../../navigation/board_pattern/remote_control/infrared/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [remote_control](../../navigation/board_pattern/remote_control/README.md) / [infrared](../../navigation/board_pattern/remote_control/infrared/README.md) / [example_0002](../board_pattern_remote_control_infrared/example/example_0002/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="TV-B-Gone 3 modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="TV-B-Gone 3 modules">](oomp_normalized/presentation/module_square.svg)
 
-[Drive](#drive-blocks) | [Indicator](#indicator-blocks) | [Controller](#controller-blocks) | [Analog](#analog-blocks) | [Clock](#clock-blocks) | [Connector](#connector-blocks) | [Power supply](#power-supply-blocks) | [Programming](#programming-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [SPI](../interface_digital_spi/example/example_0265/README.md) |
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0496/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0555/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0555/README.md) |
 
-### Drive blocks
+**Still to verify** · missing pad -0.1 &#124; split or absent net GND at -0.1 &#124; terminal difference GND &#91;('-0', '1'), ('HYPHEN0', '1')&#93; &#124; Binary Eagle source. Exported schematic and copper only, original terminal groups unverified. &#124; PCB electrical contacts without schematic membership &#124; Binary Eagle. Verify HYPHEN0 and -0 ground references and original terminal sets.
+
+[Illumination](#circuit-1) | [Activity](#circuit-2) | [Microcontroller](#circuit-3) | [Rail bias](#circuit-4) | [Resonator](#circuit-5) | [Return only header](#circuit-6) | [Power header](#circuit-7) | [VCC rail bypass](#circuit-8) | [Isp](#circuit-9) | [Reset](#circuit-10)
+
+<a name="circuit-1"></a>
+### Illumination · Q5 · MPS2907A
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Four emitters](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=99532e&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [illumination](../../navigation/functional_block/drive/illumination/README.md) / [example_0001](../functional_block_drive_illumination/example/example_0001/README.md) | Q5 MPS2907A (unmatched) · R1 1.0 K (unmatched) · R2 10K (opt) (unmatched) · Q1 2N3904 (unmatched) · LED1 LED (unmatched) · Q2 2N3904 (unmatched) · LED2 LED (unmatched) · Q3 2N3904 (unmatched) · LED3 LED (unmatched) · Q4 2N3904 (unmatched) · LED4 LED (unmatched) |
+| [B1 · Illumination · Q5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=99532e&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [illumination](../../navigation/functional_block/drive/illumination/README.md) / [example_0001](../functional_block_drive_illumination/example/example_0001/README.md) | Q5 MPS2907A (unmatched) · R1 1.0 K (unmatched) · R2 10K (opt) (unmatched) · Q1 2N3904 (unmatched) · LED1 LED (unmatched) · Q2 2N3904 (unmatched) · LED2 LED (unmatched) · Q3 2N3904 (unmatched) · LED3 LED (unmatched) · Q4 2N3904 (unmatched) · LED4 LED (unmatched) |
 
-### Indicator blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=99532e&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0219](../functional_block_indicator_activity/example/example_0219/README.md) | LED5 RED (unmatched) · R5 1K (unmatched) |
-
-### Controller blocks
+<a name="circuit-2"></a>
+### Activity · LED5 · RED
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · ATTINY85V-10P](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=99532e&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny85](../../navigation/functional_block/controller/microcontroller/attiny85/README.md) / [example_0003](../functional_block_controller_microcontroller_attiny85/example/example_0003/README.md) | IC1 ATTINY85V-10P (unmatched) · C1 0.1uF (unmatched) |
+| [B2 · Activity · LED5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=99532e&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0219](../functional_block_indicator_activity/example/example_0219/README.md) | LED5 RED (unmatched) · R5 1K (unmatched) |
 
-### Analog blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B4 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=99532e&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0436](../functional_block_analog_rail_bias/example/example_0436/README.md) | R3 10K (unmatched) |
-
-### Clock blocks
+<a name="circuit-3"></a>
+### Microcontroller · IC1 · ATTINY85V-10P
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Resonator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=99532e&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [resonator](../../navigation/functional_block/clock/resonator/README.md) / [example_0009](../functional_block_clock_resonator/example/example_0009/README.md) | XTL1 8.0MHz (unmatched) |
+| [B3 · Microcontroller · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=99532e&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny85](../../navigation/functional_block/controller/microcontroller/attiny85/README.md) / [example_0003](../functional_block_controller_microcontroller_attiny85/example/example_0003/README.md)<br>↳ Local bypass · C1 0.1uF · VCC to GND | IC1 ATTINY85V-10P (unmatched) · C1 0.1uF (unmatched) |
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B6 · Ground access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=99532e&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0746](../functional_block_connector_header/example/example_0746/README.md) | [HYPHEN0 ](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
-| [B7 · Power rails](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=99532e&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0747](../functional_block_connector_header/example/example_0747/README.md) | [+0 PINHD-1X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
-| [B8 · Ground access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=99532e&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0748](../functional_block_connector_header/example/example_0748/README.md) | -0 PINHD-1X1 (unmatched) |
-
-### Power supply blocks
+<a name="circuit-4"></a>
+### Rail bias · R3 · 10K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B9 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=99532e&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0547](../functional_block_power_supply_bypass/example/example_0547/README.md) | C2 100uF (unmatched) |
+| [B4 · Rail bias · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=99532e&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0436](../functional_block_analog_rail_bias/example/example_0436/README.md) | R3 10K (unmatched) |
 
-### Programming blocks
+<a name="circuit-5"></a>
+### Resonator · XTL1 · 8.0MHz
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B10 · Isp](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=99532e&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [isp](../../navigation/functional_block/programming/isp/README.md) / [example_0002](../functional_block_programming_isp/example/example_0002/README.md) | ICSP0 PINHD-2X3THM (unmatched) |
-| [B11 · Reset](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=99532e&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0057](../functional_block_programming_reset/example/example_0057/README.md) | S1 10-XX (unmatched) |
+| [B5 · Resonator · XTL1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=99532e&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [resonator](../../navigation/functional_block/clock/resonator/README.md) / [example_0009](../functional_block_clock_resonator/example/example_0009/README.md) | XTL1 8.0MHz (unmatched) |
+
+<a name="circuit-6"></a>
+### Return only header · 1 pads · PINHD-1X1
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Return only header · HYPHEN0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=99532e&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0746](../functional_block_connector_header/example/example_0746/README.md)<br>HYPHEN0 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [ground](../../navigation/functional_block/connector/ground/README.md) / [header](../../navigation/functional_block/connector/ground/header/README.md) | [HYPHEN0 ](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+| [B8 · Return only header · -0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=99532e&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0748](../functional_block_connector_header/example/example_0748/README.md)<br>-0 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [ground](../../navigation/functional_block/connector/ground/README.md) / [header](../../navigation/functional_block/connector/ground/header/README.md) | [-0 PINHD-1X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+
+<a name="circuit-7"></a>
+### Power header · +0 · 1 pads
+
+The connector carries power.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Power header · +0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=99532e&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0747](../functional_block_connector_header/example/example_0747/README.md)<br>+0 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [header](../../navigation/functional_block/connector/power/header/README.md) | [+0 PINHD-1X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+
+<a name="circuit-8"></a>
+### VCC rail bypass · C2 · 100uF
+
+A bypass capacitor sits between a rail and its return.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · VCC rail bypass · C2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=99532e&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0547](../functional_block_power_supply_bypass/example/example_0547/README.md) | C2 100uF (unmatched) |
+
+<a name="circuit-9"></a>
+### Isp · ICSP0 · PINHD-2X3THM
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · Isp · ICSP0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=99532e&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [isp](../../navigation/functional_block/programming/isp/README.md) / [example_0002](../functional_block_programming_isp/example/example_0002/README.md) | ICSP0 PINHD-2X3THM (unmatched) |
+
+<a name="circuit-10"></a>
+### Reset · S1 · 10-XX
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B11 · Reset · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=99532e&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0057](../functional_block_programming_reset/example/example_0057/README.md) | S1 10-XX (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

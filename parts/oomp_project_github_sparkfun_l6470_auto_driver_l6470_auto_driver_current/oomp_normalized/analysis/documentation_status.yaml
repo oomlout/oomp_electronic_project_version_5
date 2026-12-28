@@ -7,13 +7,24 @@ function:
 function_source: inferred
 complexity: moderate
 interface: []
-form_factor:
-- Landscape
-block_part_id: []
-functional_blocks: pending
+form_factor: []
+block_part_id:
+- functional_block_analog_capacitor
+- functional_block_analog_resistor
+- functional_block_configuration_signal_link
+- functional_block_configuration_strap
+- functional_block_configuration_supply_select
+- functional_block_connector_header
+- functional_block_connector_terminal
+- functional_block_drive_motor_l6470
+- functional_block_power_supply_bypass
+- functional_block_power_supply_charge_pump
+- functional_block_power_supply_voltage_divider
+- functional_block_test_contact
+functional_blocks: available
 width: 73.66
 height: 49.53
-components: 27
+components: 28
 pins: 42
 layers: 4
 tracks: 336
@@ -58,14 +69,17 @@ status:
     - parts/oomp_project_github_sparkfun_l6470_auto_driver_l6470_auto_driver_current/oomp_normalized/mcp_assets/routing.json
     next_action: Resolve blank pin nets against the schematic.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_sparkfun_l6470_auto_driver_l6470_auto_driver_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_sparkfun_l6470_auto_driver_l6470_auto_driver_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_sparkfun_l6470_auto_driver_l6470_auto_driver_current/oomp_normalized/presentation/previews/board.webp
     - parts/oomp_project_github_sparkfun_l6470_auto_driver_l6470_auto_driver_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_sparkfun_l6470_auto_driver_l6470_auto_driver_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -74,3 +88,9 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Landscape
+connector_standard: []
+component_role: []
+board_pattern:
+- board_pattern_driver_stepper

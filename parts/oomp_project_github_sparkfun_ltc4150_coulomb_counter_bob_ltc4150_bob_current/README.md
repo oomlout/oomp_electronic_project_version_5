@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **12 of 17 eligible references (70.6%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 14 other references. The PCB contains 25 footprints. The last render placed 12 component models.
+OOMP matched **12 of 17 eligible references (70.6%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 14 other references. The PCB contains 25 footprints. The last render placed 12 component models. Check model coverage for JP1, R1, SJ1, U1.
 
 ### Matched parts
 
@@ -70,39 +70,69 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdc24b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_ltc4150_coulomb_counter_bob_ltc4150_bob_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [coulomb_counter](../../navigation/board_pattern/battery/coulomb_counter/README.md) / [sparkfun](../../navigation/board_pattern/battery/coulomb_counter/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [coulomb_counter](../../navigation/board_pattern/battery/coulomb_counter/README.md) / [example_0001](../board_pattern_battery_coulomb_counter/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="LTC4150 BOB modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="LTC4150 BOB modules">](oomp_normalized/presentation/module_square.svg)
 
-[Battery](#battery-blocks) | [Configuration](#configuration-blocks) | [Power supply](#power-supply-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0696/README.md) |
 
-### Battery blocks
+[Coulomb counter](#circuit-1) | [Clear](#circuit-2) | [Shutdown](#circuit-3) | [Pullup](#circuit-4) | [Power · JST](#circuit-5) | [Power header](#circuit-6) | [Power and data header](#circuit-7)
+
+<a name="circuit-1"></a>
+### Coulomb counter · U1 · LTC4150
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · LTC4150](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdc24b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coulomb_counter](../../navigation/functional_block/battery/coulomb_counter/README.md) / [ltc4150](../../navigation/functional_block/battery/coulomb_counter/ltc4150/README.md) / [example_0001](../functional_block_battery_coulomb_counter_ltc4150/example/example_0001/README.md) | U1 LTC4150 (unmatched) · [R1 0.05](https://oom.lt/electronic_resistor_1206_0_05_ohm) (candidate) · R2 DNP (unmatched) · [C2 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) · [C1 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) |
+| [B1 · Coulomb counter · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdc24b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coulomb_counter](../../navigation/functional_block/battery/coulomb_counter/README.md) / [ltc4150](../../navigation/functional_block/battery/coulomb_counter/ltc4150/README.md) / [example_0001](../functional_block_battery_coulomb_counter_ltc4150/example/example_0001/README.md)<br>↳ Local bypass · C1 4.7uF · OUT to GND | U1 LTC4150 (unmatched) · R1 0.05 (unmatched) · R2 DNP (unmatched) · [C2 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) · [C1 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) |
 
-### Configuration blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Clear network](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdc24b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [clear](../../navigation/functional_block/configuration/clear/README.md) / [example_0001](../functional_block_configuration_clear/example/example_0001/README.md) | SJ1 SOLDERJUMPERNC (unmatched) · [R4 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) · [R3 75K](https://oom.lt/electronic_resistor_0603_75000_ohm) · SJ2 SOLDERJUMPERNO (unmatched) |
-| [B4 · INT and POL](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdc24b&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [pullup](../../navigation/functional_block/configuration/pullup/README.md) / [example_0050](../functional_block_configuration_pullup/example/example_0050/README.md) | [R5 3.3K](https://oom.lt/electronic_resistor_0603_3300_ohm) · [R7 3.3K](https://oom.lt/electronic_resistor_0603_3300_ohm) |
-
-### Power supply blocks
+<a name="circuit-2"></a>
+### Clear · SJ1 · SOLDERJUMPERNC
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Shutdown](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdc24b&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [shutdown](../../navigation/functional_block/power_supply/shutdown/README.md) / [example_0002](../functional_block_power_supply_shutdown/example/example_0002/README.md) | [R8 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) · [R6 75K](https://oom.lt/electronic_resistor_0603_75000_ohm) · [R9 3.3K](https://oom.lt/electronic_resistor_0603_3300_ohm) · SJ3 SOLDERJUMPERNO (unmatched) |
+| [B2 · Clear · SJ1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdc24b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [clear](../../navigation/functional_block/configuration/clear/README.md) / [example_0001](../functional_block_configuration_clear/example/example_0001/README.md) | SJ1 SOLDERJUMPERNC (unmatched) · [R4 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) · [R3 75K](https://oom.lt/electronic_resistor_0603_75000_ohm) · SJ2 SOLDERJUMPERNO (unmatched) |
 
-### Connector blocks
+<a name="circuit-3"></a>
+### Shutdown · R8 · 47K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Battery](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdc24b&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [battery](../../navigation/functional_block/connector/battery/README.md) / [example_0073](../functional_block_connector_battery/example/example_0073/README.md) | JP1 JST (unmatched) |
-| [B6 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdc24b&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2606](../functional_block_connector_header/example/example_2606/README.md) | [JP2 IN](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
-| [B7 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdc24b&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2607](../functional_block_connector_header/example/example_2607/README.md) | [JP4 M06SIP](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
-| [B8 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdc24b&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2608](../functional_block_connector_header/example/example_2608/README.md) | [JP3 OUT](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+| [B3 · Shutdown · R8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdc24b&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [shutdown](../../navigation/functional_block/power_supply/shutdown/README.md) / [example_0002](../functional_block_power_supply_shutdown/example/example_0002/README.md) | [R8 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) · [R6 75K](https://oom.lt/electronic_resistor_0603_75000_ohm) · [R9 3.3K](https://oom.lt/electronic_resistor_0603_3300_ohm) · SJ3 SOLDERJUMPERNO (unmatched) |
+
+<a name="circuit-4"></a>
+### Pullup · R5 · 3.3K
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Pullup · R5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdc24b&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [pullup](../../navigation/functional_block/configuration/pullup/README.md) / [example_0050](../functional_block_configuration_pullup/example/example_0050/README.md) | [R5 3.3K](https://oom.lt/electronic_resistor_0603_3300_ohm) · [R7 3.3K](https://oom.lt/electronic_resistor_0603_3300_ohm) |
+
+<a name="circuit-5"></a>
+### Power · JST · JP1 · 2 pads · 2 mm
+
+The connector carries power.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Power · JST · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdc24b&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [battery](../../navigation/functional_block/connector/battery/README.md) / [example_0073](../functional_block_connector_battery/example/example_0073/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [jst](../../navigation/functional_block/connector/power/jst/README.md) / [2_mm](../../navigation/functional_block/connector/power/jst/2_mm/README.md) | JP1 JST (unmatched) |
+
+<a name="circuit-6"></a>
+### Power header · 2 × 2 pads · 2.54 mm
+
+The connector carries power.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Power header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdc24b&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2606](../functional_block_connector_header/example/example_2606/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [header](../../navigation/functional_block/connector/power/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power/header/2_54_mm/README.md) | [JP2 IN](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+| [B8 · Power header · JP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdc24b&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2608](../functional_block_connector_header/example/example_2608/README.md)<br>JP3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [header](../../navigation/functional_block/connector/power/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power/header/2_54_mm/README.md) | [JP3 OUT](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+
+<a name="circuit-7"></a>
+### Power and data header · JP4 · 6 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Power and data header · JP4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdc24b&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2607](../functional_block_connector_header/example/example_2607/README.md)<br>JP4 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP4 M06SIP](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

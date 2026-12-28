@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **10 of 13 eligible references (76.9%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 19 other references. The PCB contains 18 footprints. The last render placed 9 component models.
+OOMP matched **10 of 13 eligible references (76.9%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 19 other references. The PCB contains 18 footprints. The last render placed 9 component models. Check model coverage for IC2, L1, R2. The match total includes 1 mounting hole. The component BOM excludes them.
 
 ### Matched parts
 
@@ -77,30 +77,47 @@ The last fabrication report lists **73 DRC violations** (22 errors and 51 warnin
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=35ae98) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_tps62827_pcb_tps62827_3_3_v_buck_converter_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [adafruit](../../navigation/board_pattern/power_converter/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [example_0001](../board_pattern_power_converter/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit TPS62827 3.3 V Buck Converter modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit TPS62827 3.3 V Buck Converter modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks) | [Power supply](#power-supply-blocks) | [Indicator](#indicator-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Indicator LED](../component_role_indicator_led/example/example_0196/README.md) · [Input bypass capacitor](../component_role_power_supply_input_bypass_capacitor/example/example_0132/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0176/README.md) |
 
-### Connector blocks
+[Power and data header](#circuit-1) | [Switching converter](#circuit-2) | [Feedback](#circuit-3) | [PGOOD light](#circuit-4)
+
+<a name="circuit-1"></a>
+### Power and data header · JP1 · 4 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Power header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=35ae98&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [power_enable](../../navigation/functional_block/connector/header/power_enable/README.md) / [example_0001](../functional_block_connector_header_power_enable/example/example_0001/README.md) | [JP1 HEADER-1X4ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B1 · Power and data header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=35ae98&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [power_enable](../../navigation/functional_block/connector/header/power_enable/README.md) / [example_0001](../functional_block_connector_header_power_enable/example/example_0001/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP1 HEADER-1X4ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
 
-### Power supply blocks
+<a name="circuit-2"></a>
+### Switching converter · IC2 · TPS6282X
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · TPS6282X](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=35ae98&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [buck](../../navigation/functional_block/power_supply/switching_converter/buck/README.md) / [tps6282x](../../navigation/functional_block/power_supply/switching_converter/buck/tps6282x/README.md) / [example_0001](../functional_block_power_supply_switching_converter_buck_tps6282x/example/example_0001/README.md) | IC2 TPS6282X (unmatched) · L1 SDER041H-2R2MS (unmatched) · [C2 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C1 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C3 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [R1 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) |
-| [B3 · Feedback](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=35ae98&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [feedback](../../navigation/functional_block/power_supply/feedback/README.md) / [divider](../../navigation/functional_block/power_supply/feedback/divider/README.md) / [feedforward](../../navigation/functional_block/power_supply/feedback/divider/feedforward/README.md) / [example_0001](../functional_block_power_supply_feedback_divider_feedforward/example/example_0001/README.md) | [R2 450K](https://oom.lt/electronic_resistor_0603_450000_ohm) (candidate) · [R3 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) · [C4 120pF](https://oom.lt/electronic_capacitor_0603_120_pico_farad) |
-
-### Indicator blocks
+A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · PGOOD light](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=35ae98&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power_good](../../navigation/functional_block/indicator/status/power_good/README.md) / [example_0003](../functional_block_indicator_status_power_good/example/example_0003/README.md) | [D1 green](https://oom.lt/electronic_led_0603_green) · [R4 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B2 · Switching converter · IC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=35ae98&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [buck](../../navigation/functional_block/power_supply/switching_converter/buck/README.md) / [tps6282x](../../navigation/functional_block/power_supply/switching_converter/buck/tps6282x/README.md) / [example_0001](../functional_block_power_supply_switching_converter_buck_tps6282x/example/example_0001/README.md)<br>↳ Input bypass · C2 22uF · VIN to GND | IC2 TPS6282X (unmatched) · L1 SDER041H-2R2MS (unmatched) · [C2 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C1 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C3 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [R1 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+
+<a name="circuit-3"></a>
+### Feedback · R2 · 450K
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Feedback · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=35ae98&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [feedback](../../navigation/functional_block/power_supply/feedback/README.md) / [divider](../../navigation/functional_block/power_supply/feedback/divider/README.md) / [feedforward](../../navigation/functional_block/power_supply/feedback/divider/feedforward/README.md) / [example_0001](../functional_block_power_supply_feedback_divider_feedforward/example/example_0001/README.md) | R2 450K (unmatched) · [R3 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) · [C4 120pF](https://oom.lt/electronic_capacitor_0603_120_pico_farad) |
+
+<a name="circuit-4"></a>
+### PGOOD light · D1 · green
+
+The indicator makes the state of a supply or signal visible.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · PGOOD light · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=35ae98&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power_good](../../navigation/functional_block/indicator/status/power_good/README.md) / [example_0003](../functional_block_indicator_status_power_good/example/example_0003/README.md) | [D1 green](https://oom.lt/electronic_led_0603_green) · [R4 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

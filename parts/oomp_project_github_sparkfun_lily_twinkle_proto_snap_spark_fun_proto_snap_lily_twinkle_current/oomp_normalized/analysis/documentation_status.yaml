@@ -8,10 +8,15 @@ function:
 function_source: inferred
 complexity: simple
 interface: []
-form_factor:
-- Landscape
-block_part_id: []
-functional_blocks: pending
+form_factor: []
+block_part_id:
+- functional_block_battery_coin_cell
+- functional_block_connector_sew_tab
+- functional_block_controller_microcontroller_attiny85
+- functional_block_indicator_activity
+- functional_block_power_supply_input_switch
+- functional_block_programming_reset_bias
+functional_blocks: available
 width: 72.39
 height: 58.42
 components: 13
@@ -69,14 +74,17 @@ status:
     - parts/oomp_project_github_sparkfun_lily_twinkle_proto_snap_spark_fun_proto_snap_lily_twinkle_current/oomp_normalized/mcp_assets/routing.json
     next_action: Cross-check connector numbering, signal roles and supplies against schematic pins.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_sparkfun_lily_twinkle_proto_snap_spark_fun_proto_snap_lily_twinkle_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_sparkfun_lily_twinkle_proto_snap_spark_fun_proto_snap_lily_twinkle_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_sparkfun_lily_twinkle_proto_snap_spark_fun_proto_snap_lily_twinkle_current/oomp_normalized/presentation/previews/survey.webp
     - parts/oomp_project_github_sparkfun_lily_twinkle_proto_snap_spark_fun_proto_snap_lily_twinkle_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_sparkfun_lily_twinkle_proto_snap_spark_fun_proto_snap_lily_twinkle_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -85,3 +93,13 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Landscape
+connector_standard: []
+component_role:
+- component_role_indicator_current_limiting_resistor
+- component_role_indicator_led
+- component_role_power_supply_local_bypass_capacitor
+- component_role_programming_reset_bias_resistor
+board_pattern:
+- board_pattern_wearable_indicator

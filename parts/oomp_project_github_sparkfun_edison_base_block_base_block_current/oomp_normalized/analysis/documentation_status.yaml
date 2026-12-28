@@ -6,11 +6,26 @@ function:
 - other
 function_source: inferred
 complexity: complex
-interface: []
-form_factor:
-- Portrait
-block_part_id: []
-functional_blocks: pending
+interface:
+- interface_digital_i2c
+- interface_digital_uart
+- interface_digital_usb
+form_factor: []
+block_part_id:
+- functional_block_analog_diode
+- functional_block_analog_rail_bias
+- functional_block_analog_resistor
+- functional_block_analog_transistor
+- functional_block_communication_usb_uart
+- functional_block_connector_header_edison
+- functional_block_connector_host_edison
+- functional_block_connector_usb
+- functional_block_indicator_activity
+- functional_block_input_switch
+- functional_block_power_supply_bypass
+- functional_block_power_supply_load_switch
+- functional_block_power_supply_switching_converter_buck_tps62065
+functional_blocks: available
 width: 30.48
 height: 44.45
 components: 37
@@ -68,14 +83,17 @@ status:
     - parts/oomp_project_github_sparkfun_edison_base_block_base_block_current/oomp_normalized/mcp_assets/routing.json
     next_action: Resolve blank pin nets against the schematic.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_sparkfun_edison_base_block_base_block_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_sparkfun_edison_base_block_base_block_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_sparkfun_edison_base_block_base_block_current/oomp_normalized/presentation/previews/survey.webp
     - parts/oomp_project_github_sparkfun_edison_base_block_base_block_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_sparkfun_edison_base_block_base_block_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -84,3 +102,14 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Portrait
+connector_standard: []
+component_role:
+- component_role_connector_usb_receptacle
+- component_role_indicator_current_limiting_resistor
+- component_role_indicator_led
+- component_role_power_supply_local_bypass_capacitor
+- component_role_power_supply_regulating_element
+board_pattern:
+- board_pattern_interface_usb_uart

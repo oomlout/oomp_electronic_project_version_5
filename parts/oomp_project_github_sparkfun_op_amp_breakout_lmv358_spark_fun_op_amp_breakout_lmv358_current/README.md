@@ -51,23 +51,25 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f718d0) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_op_amp_breakout_lmv358_spark_fun_op_amp_breakout_lmv358_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [analog](../../navigation/board_pattern/analog/README.md) / [amplifier](../../navigation/board_pattern/analog/amplifier/README.md) / [sparkfun](../../navigation/board_pattern/analog/amplifier/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [analog](../../navigation/board_pattern/analog/README.md) / [amplifier](../../navigation/board_pattern/analog/amplifier/README.md) / [example_0002](../board_pattern_analog_amplifier/example/example_0002/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Op Amp Breakout LMV358 modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Op Amp Breakout LMV358 modules">](oomp_normalized/presentation/module_square.svg)
 
-[Analog](#analog-blocks) | [Connector](#connector-blocks)
+[Amplifier](#circuit-1) | [Power and data header](#circuit-2)
 
-### Analog blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Two gain stages](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f718d0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [lmv358](../../navigation/functional_block/analog/amplifier/lmv358/README.md) / [example_0002](../functional_block_analog_amplifier_lmv358/example/example_0002/README.md) | IC1 LMV358 (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C5 1uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [R2 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R1 100K](https://oom.lt/electronic_resistor_0402_100000_ohm) · [C1 100pF](https://oom.lt/electronic_capacitor_0402_100_pico_farad) · [R3 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R8 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · R7 100K (unmatched) · [C6 1uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [R5 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R4 100K](https://oom.lt/electronic_resistor_0402_100000_ohm) · [C3 100pF](https://oom.lt/electronic_capacitor_0402_100_pico_farad) · [R6 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R9 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) |
-
-### Connector blocks
+<a name="circuit-1"></a>
+### Amplifier · IC1 · LMV358
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Amplifier I/O](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f718d0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2942](../functional_block_connector_header/example/example_2942/README.md) | [JP1 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B1 · Amplifier · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f718d0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [lmv358](../../navigation/functional_block/analog/amplifier/lmv358/README.md) / [example_0002](../functional_block_analog_amplifier_lmv358/example/example_0002/README.md) | IC1 LMV358 (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C5 1uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [R2 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R1 100K](https://oom.lt/electronic_resistor_0402_100000_ohm) · [C1 100pF](https://oom.lt/electronic_capacitor_0402_100_pico_farad) · [R3 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R8 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · R7 100K (unmatched) · [C6 1uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [R5 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R4 100K](https://oom.lt/electronic_resistor_0402_100000_ohm) · [C3 100pF](https://oom.lt/electronic_capacitor_0402_100_pico_farad) · [R6 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R9 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) |
+
+<a name="circuit-2"></a>
+### Power and data header · JP1 · 4 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Power and data header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f718d0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2942](../functional_block_connector_header/example/example_2942/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP1 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

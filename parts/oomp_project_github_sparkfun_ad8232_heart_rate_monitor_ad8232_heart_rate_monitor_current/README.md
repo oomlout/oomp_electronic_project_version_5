@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **30 of 34 eligible references (88.2%)**. Those matches cover 16 distinct catalogue entries. The matcher excluded 18 other references. The PCB contains 42 footprints. The last render placed 26 component models.
+OOMP matched **30 of 34 eligible references (88.2%)**. Those matches cover 16 distinct catalogue entries. The matcher excluded 18 other references. The PCB contains 42 footprints. The last render placed 26 component models. Check model coverage for R12, U1, JP2, R5. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -79,40 +79,72 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3062dd) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_ad8232_heart_rate_monitor_ad8232_heart_rate_monitor_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [analog](../../navigation/board_pattern/sensor_breakout/analog/README.md) / [sparkfun](../../navigation/board_pattern/sensor_breakout/analog/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [analog](../../navigation/board_pattern/sensor_breakout/analog/README.md) / [example_0003](../board_pattern_sensor_breakout_analog/example/example_0003/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="AD8232 Heart Rate Monitor modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="AD8232 Heart Rate Monitor modules">](oomp_normalized/presentation/module_square.svg)
 
-[Analog](#analog-blocks) | [Configuration](#configuration-blocks) | [Indicator](#indicator-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0148/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0173/README.md) |
 
-### Analog blocks
+[Amplifier](#circuit-1) | [Mode](#circuit-2) | [Reference filter](#circuit-3) | [RC filter](#circuit-4) | [Activity](#circuit-5) | [Audio](#circuit-6) | [Data only header](#circuit-7) | [Power and data header](#circuit-8)
+
+<a name="circuit-1"></a>
+### Amplifier · U1 · AD8232
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · AD8232 front end](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3062dd&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [ad8232](../../navigation/functional_block/analog/amplifier/ad8232/README.md) / [example_0001](../functional_block_analog_amplifier_ad8232/example/example_0001/README.md) | U1 AD8232 (unmatched) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R3 180k](https://oom.lt/electronic_resistor_0603_180000_ohm) · [R4 180k](https://oom.lt/electronic_resistor_0603_180000_ohm) · [R5 360k](https://oom.lt/electronic_resistor_0603_360000_ohm) (candidate) · [C2 1nF](https://oom.lt/electronic_capacitor_0603_1_nano_farad) · [R15 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
-| [B3 · Reference divider](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3062dd&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [reference_filter](../../navigation/functional_block/analog/reference_filter/README.md) / [example_0009](../functional_block_analog_reference_filter/example/example_0009/README.md) | [R10 10M](https://oom.lt/electronic_resistor_0603_10000000_ohm) · [R14 10M](https://oom.lt/electronic_resistor_0603_10000000_ohm) · [C7 0.1uf](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
-| [B4 · High-pass network](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3062dd&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rc_filter](../../navigation/functional_block/analog/rc_filter/README.md) / [example_0005](../functional_block_analog_rc_filter/example/example_0005/README.md) | [C4 0.33uF](https://oom.lt/electronic_capacitor_0805_330_nano_farad) · [R11 10M](https://oom.lt/electronic_resistor_0603_10000000_ohm) · [R12 1.4M](https://oom.lt/electronic_resistor_0603_1400000_ohm) (candidate) · [R13 10M](https://oom.lt/electronic_resistor_0603_10000000_ohm) · [C6 0.33uF](https://oom.lt/electronic_capacitor_0805_330_nano_farad) |
-| [B5 · Output filter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3062dd&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rc_filter](../../navigation/functional_block/analog/rc_filter/README.md) / [example_0006](../functional_block_analog_rc_filter/example/example_0006/README.md) | [R6 1M](https://oom.lt/electronic_resistor_0603_1000000_ohm) · [R7 1M](https://oom.lt/electronic_resistor_0603_1000000_ohm) · [C1 1.5nF](https://oom.lt/electronic_capacitor_0603_1_5_nano_farad) · [C3 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [R8 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · [R9 1M](https://oom.lt/electronic_resistor_0603_1000000_ohm) |
+| [B1 · Amplifier · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3062dd&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [ad8232](../../navigation/functional_block/analog/amplifier/ad8232/README.md) / [example_0001](../functional_block_analog_amplifier_ad8232/example/example_0001/README.md) | U1 AD8232 (unmatched) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R3 180k](https://oom.lt/electronic_resistor_0603_180000_ohm) · [R4 180k](https://oom.lt/electronic_resistor_0603_180000_ohm) · R5 360k (unmatched) · [C2 1nF](https://oom.lt/electronic_capacitor_0603_1_nano_farad) · [R15 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
 
-### Configuration blocks
+<a name="circuit-2"></a>
+### Mode · R17 · 0
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Input bias options](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3062dd&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode](../../navigation/functional_block/configuration/mode/README.md) / [example_0047](../functional_block_configuration_mode/example/example_0047/README.md) | [R17 0](https://oom.lt/electronic_resistor_0603_0_ohm) · [R1 10M](https://oom.lt/electronic_resistor_0603_10000000_ohm) · [R2 10M](https://oom.lt/electronic_resistor_0603_10000000_ohm) · R18 DNP (unmatched) · [R19 0](https://oom.lt/electronic_resistor_0603_0_ohm) · R20 DNP (unmatched) |
+| [B2 · Mode · R17](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3062dd&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode](../../navigation/functional_block/configuration/mode/README.md) / [example_0047](../functional_block_configuration_mode/example/example_0047/README.md) | [R17 0](https://oom.lt/electronic_resistor_0603_0_ohm) · [R1 10M](https://oom.lt/electronic_resistor_0603_10000000_ohm) · [R2 10M](https://oom.lt/electronic_resistor_0603_10000000_ohm) · R18 DNP (unmatched) · [R19 0](https://oom.lt/electronic_resistor_0603_0_ohm) · R20 DNP (unmatched) |
 
-### Indicator blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B6 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3062dd&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0449](../functional_block_indicator_activity/example/example_0449/README.md) | [D1 RED](https://oom.lt/electronic_led_0603_red) · [R16 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) · SJ4 LED DISABLE (unmatched) |
-
-### Connector blocks
+<a name="circuit-3"></a>
+### Reference filter · R10 · 10M
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · Audio](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3062dd&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [audio](../../navigation/functional_block/connector/audio/README.md) / [example_0032](../functional_block_connector_audio/example/example_0032/README.md) | JP2 AUDIO-JACKSMD2 (unmatched) |
-| [B8 · AD8232 electrode contacts](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3062dd&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1616](../functional_block_connector_header/example/example_1616/README.md) | [JP1 M03PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
-| [B9 · AD8232 output and lead status](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3062dd&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1617](../functional_block_connector_header/example/example_1617/README.md) | [JP3 M06SIP](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B3 · Reference filter · R10](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3062dd&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [reference_filter](../../navigation/functional_block/analog/reference_filter/README.md) / [example_0009](../functional_block_analog_reference_filter/example/example_0009/README.md) | [R10 10M](https://oom.lt/electronic_resistor_0603_10000000_ohm) · [R14 10M](https://oom.lt/electronic_resistor_0603_10000000_ohm) · [C7 0.1uf](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+<a name="circuit-4"></a>
+### RC filter · 0.33uF · 1M
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · RC filter · C4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3062dd&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rc_filter](../../navigation/functional_block/analog/rc_filter/README.md) / [example_0005](../functional_block_analog_rc_filter/example/example_0005/README.md) | [C4 0.33uF](https://oom.lt/electronic_capacitor_0805_330_nano_farad) · [R11 10M](https://oom.lt/electronic_resistor_0603_10000000_ohm) · R12 1.4M (unmatched) · [R13 10M](https://oom.lt/electronic_resistor_0603_10000000_ohm) · [C6 0.33uF](https://oom.lt/electronic_capacitor_0805_330_nano_farad) |
+| [B5 · RC filter · R6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3062dd&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rc_filter](../../navigation/functional_block/analog/rc_filter/README.md) / [example_0006](../functional_block_analog_rc_filter/example/example_0006/README.md) | [R6 1M](https://oom.lt/electronic_resistor_0603_1000000_ohm) · [R7 1M](https://oom.lt/electronic_resistor_0603_1000000_ohm) · [C1 1.5nF](https://oom.lt/electronic_capacitor_0603_1_5_nano_farad) · [C3 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [R8 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · [R9 1M](https://oom.lt/electronic_resistor_0603_1000000_ohm) |
+
+<a name="circuit-5"></a>
+### Activity · D1 · RED
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Activity · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3062dd&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0449](../functional_block_indicator_activity/example/example_0449/README.md) | [D1 RED](https://oom.lt/electronic_led_0603_red) · [R16 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) · SJ4 LED DISABLE (unmatched) |
+
+<a name="circuit-6"></a>
+### Audio · JP2 · AUDIO-JACKSMD2
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Audio · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3062dd&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [audio](../../navigation/functional_block/connector/audio/README.md) / [example_0032](../functional_block_connector_audio/example/example_0032/README.md) | JP2 AUDIO-JACKSMD2 (unmatched) |
+
+<a name="circuit-7"></a>
+### Data only header · JP1 · 3 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Data only header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3062dd&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1616](../functional_block_connector_header/example/example_1616/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/data/header/2_54_mm/README.md) | [JP1 M03PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+
+<a name="circuit-8"></a>
+### Power and data header · JP3 · 6 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · Power and data header · JP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3062dd&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1617](../functional_block_connector_header/example/example_1617/README.md)<br>JP3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP3 M06SIP](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

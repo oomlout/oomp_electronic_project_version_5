@@ -46,31 +46,34 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2838d1) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_lily_pad_tri_color_led_spark_fun_lily_pad_tricolor_led_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [sparkfun](../../navigation/board_pattern/lighting/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [example_0001](../board_pattern_lighting/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Lily Pad Tricolor LED modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Lily Pad Tricolor LED modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks) | [Analog](#analog-blocks) | [Indicator](#indicator-blocks)
+[Sew tabs](#circuit-1) | [Resistor](#circuit-2) | [Rgb led](#circuit-3)
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Sew tabs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2838d1&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0031](../functional_block_connector_sew_tab/example/example_0031/README.md) | U$10 SEWTAP6 (unmatched) · U$7 SEWTAP6 (unmatched) · U$8 SEWTAP6 (unmatched) · U$9 SEWTAP6 (unmatched) |
-
-### Analog blocks
+<a name="circuit-1"></a>
+### Sew tabs · U$10 · SEWTAP6
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2838d1&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0616](../functional_block_analog_resistor/example/example_0616/README.md) | [R2 100](https://oom.lt/electronic_resistor_0603_100_ohm) |
-| [B3 · Resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2838d1&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0617](../functional_block_analog_resistor/example/example_0617/README.md) | [R3 100](https://oom.lt/electronic_resistor_0603_100_ohm) |
-| [B4 · Resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2838d1&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0618](../functional_block_analog_resistor/example/example_0618/README.md) | [R1 200](https://oom.lt/electronic_resistor_0603_200_ohm) |
+| [B1 · Sew tabs · U$10](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2838d1&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0031](../functional_block_connector_sew_tab/example/example_0031/README.md) | U$10 SEWTAP6 (unmatched) · U$7 SEWTAP6 (unmatched) · U$8 SEWTAP6 (unmatched) · U$9 SEWTAP6 (unmatched) |
 
-### Indicator blocks
+<a name="circuit-2"></a>
+### Resistor · 2 × 100 · 200
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Rgb led](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2838d1&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [rgb_led](../../navigation/functional_block/indicator/rgb_led/README.md) / [example_0002](../functional_block_indicator_rgb_led/example/example_0002/README.md) | D2 XZM2CRKM2DGFBB45SCCB (unmatched) |
+| [B2 · Resistor · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2838d1&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0616](../functional_block_analog_resistor/example/example_0616/README.md) | [R2 100](https://oom.lt/electronic_resistor_0603_100_ohm) |
+| [B3 · Resistor · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2838d1&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0617](../functional_block_analog_resistor/example/example_0617/README.md) | [R3 100](https://oom.lt/electronic_resistor_0603_100_ohm) |
+| [B4 · Resistor · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2838d1&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0618](../functional_block_analog_resistor/example/example_0618/README.md) | [R1 200](https://oom.lt/electronic_resistor_0603_200_ohm) |
+
+<a name="circuit-3"></a>
+### Rgb led · D2 · XZM2CRKM2DGFBB45SCCB
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Rgb led · D2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2838d1&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [rgb_led](../../navigation/functional_block/indicator/rgb_led/README.md) / [example_0002](../functional_block_indicator_rgb_led/example/example_0002/README.md) | D2 XZM2CRKM2DGFBB45SCCB (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

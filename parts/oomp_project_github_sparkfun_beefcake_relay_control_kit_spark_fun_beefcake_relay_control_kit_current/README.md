@@ -53,30 +53,37 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d41792) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_beefcake_relay_control_kit_spark_fun_beefcake_relay_control_kit_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [sparkfun](../../navigation/board_pattern/driver/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [example_0009](../board_pattern_driver/example/example_0009/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Beefcake Relay Control Kit modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Beefcake Relay Control Kit modules">](oomp_normalized/presentation/module_square.svg)
 
-[Drive](#drive-blocks) | [Indicator](#indicator-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0687/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0765/README.md) |
 
-### Drive blocks
+[Relay](#circuit-1) | [Activity](#circuit-2) | [Terminal](#circuit-3)
+
+<a name="circuit-1"></a>
+### Relay · K1 · JQX-15F
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Relay driver](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d41792&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [relay](../../navigation/functional_block/drive/relay/README.md) / [example_0007](../functional_block_drive_relay/example/example_0007/README.md) | K1 JQX-15F (unmatched) · Q1 2N3904 (unmatched) · R2 1K (unmatched) · D1 1N4148 (unmatched) · D2 Zener (unmatched) · JP1 JUMPER-PAD-2-NOYES_SILK (unmatched) |
+| [B1 · Relay · K1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d41792&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [relay](../../navigation/functional_block/drive/relay/README.md) / [example_0007](../functional_block_drive_relay/example/example_0007/README.md) | K1 JQX-15F (unmatched) · Q1 2N3904 (unmatched) · R2 1K (unmatched) · D1 1N4148 (unmatched) · D2 Zener (unmatched) · JP1 JUMPER-PAD-2-NOYES_SILK (unmatched) |
 
-### Indicator blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d41792&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0869](../functional_block_indicator_activity/example/example_0869/README.md) | LED1 LED5MM-KIT (unmatched) · R1 1K (unmatched) |
-
-### Connector blocks
+<a name="circuit-2"></a>
+### Activity · LED1 · LED5MM-KIT
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d41792&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0234](../functional_block_connector_terminal/example/example_0234/README.md) | J1 M03-SCREW-5MM (unmatched) |
-| [B4 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d41792&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0235](../functional_block_connector_terminal/example/example_0235/README.md) | J2 M03SCREW (unmatched) |
+| [B2 · Activity · LED1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d41792&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0869](../functional_block_indicator_activity/example/example_0869/README.md) | LED1 LED5MM-KIT (unmatched) · R1 1K (unmatched) |
+
+<a name="circuit-3"></a>
+### Terminal · M03-SCREW-5MM · M03SCREW
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Terminal · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d41792&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0234](../functional_block_connector_terminal/example/example_0234/README.md) | J1 M03-SCREW-5MM (unmatched) |
+| [B4 · Terminal · J2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d41792&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0235](../functional_block_connector_terminal/example/example_0235/README.md) | J2 M03SCREW (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **26 of 33 eligible references (78.8%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 33 other references. The PCB contains 38 footprints. The last render placed 22 component models.
+OOMP matched **26 of 33 eligible references (78.8%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 33 other references. The PCB contains 38 footprints. The last render placed 22 component models. Check model coverage for X2, U2, C10, U1, FB1, FB2, C6. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -83,41 +83,75 @@ The last fabrication report lists **150 DRC violations** (9 errors and 141 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=702cc9) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_uda1334_a_i2_s_stereo_dac_pcb_adafruit_uda1334_i2_s_dac_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [adafruit](../../navigation/board_pattern/audio/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0024](../board_pattern_audio/example/example_0024/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit UDA1334 I2 S DAC modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit UDA1334 I2 S DAC modules">](oomp_normalized/presentation/module_square.svg)
 
-[Audio](#audio-blocks) | [Configuration](#configuration-blocks) | [Power supply](#power-supply-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Input bypass capacitor](../component_role_power_supply_input_bypass_capacitor/example/example_0258/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0406/README.md) · [Output bypass capacitor](../component_role_power_supply_output_bypass_capacitor/example/example_0271/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0352/README.md) |
 
-### Audio blocks
+[DAC](#circuit-1) | [Filter](#circuit-2) | [Mode](#circuit-3) | [Linear regulator](#circuit-4) | [Audio](#circuit-5) | [Data only header](#circuit-6) | [I²S header](#circuit-7) | [Ferrite](#circuit-8)
+
+<a name="circuit-1"></a>
+### DAC · U1 · UDA1334ATS
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · UDA1334 DAC](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=702cc9&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [dac](../../navigation/functional_block/audio/dac/README.md) / [example_0004](../functional_block_audio_dac/example/example_0004/README.md) | U1 UDA1334ATS (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C4 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C5 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C9 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
-| [B2 · Left coupling](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=702cc9&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [filter](../../navigation/functional_block/audio/filter/README.md) / [example_0005](../functional_block_audio_filter/example/example_0005/README.md) | C6 47uF (unmatched) · [R3 220k](https://oom.lt/electronic_resistor_0805_220000_ohm) · [R4 100](https://oom.lt/electronic_resistor_0805_100_ohm) · [C7 0.01uF](https://oom.lt/electronic_capacitor_0805_10_nano_farad) |
-| [B3 · Right coupling](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=702cc9&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [filter](../../navigation/functional_block/audio/filter/README.md) / [example_0006](../functional_block_audio_filter/example/example_0006/README.md) | C10 47uF (unmatched) · [R5 220k](https://oom.lt/electronic_resistor_0805_220000_ohm) · [R6 100](https://oom.lt/electronic_resistor_0805_100_ohm) · [C8 0.01uF](https://oom.lt/electronic_capacitor_0805_10_nano_farad) |
+| [B1 · DAC · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=702cc9&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [dac](../../navigation/functional_block/audio/dac/README.md) / [example_0004](../functional_block_audio_dac/example/example_0004/README.md)<br>↳ Local bypass · C1 0.1uF · Net-(FB1-P$1) to AGND<br>↳ Local bypass · C2 10uF · Net-(FB1-P$1) to AGND<br>↳ Local bypass · C3 0.1uF · 3.3V to GND<br>↳ Local bypass · C4 10uF · 3.3V to GND | U1 UDA1334ATS (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C4 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C5 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C9 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
 
-### Configuration blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B4 · DAC controls](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=702cc9&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode](../../navigation/functional_block/configuration/mode/README.md) / [example_0015](../functional_block_configuration_mode/example/example_0015/README.md) | [R7 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R2 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R9 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R10 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R8 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
-
-### Power supply blocks
+<a name="circuit-2"></a>
+### Filter · 2 × 47uF
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · MIC5225-3.3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=702cc9&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic522533](../../navigation/functional_block/power_supply/linear_regulator/mic522533/README.md) / [example_0003](../functional_block_power_supply_linear_regulator_mic522533/example/example_0003/README.md) | U2 MIC5225-3.3 (unmatched) · [C11 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C12 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
-| [B9 · Ferrite](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=702cc9&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [ferrite](../../navigation/functional_block/power_supply/ferrite/README.md) / [example_0041](../functional_block_power_supply_ferrite/example/example_0041/README.md) | FB1 Ferrite (unmatched) |
-| [B10 · Ferrite](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=702cc9&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [ferrite](../../navigation/functional_block/power_supply/ferrite/README.md) / [example_0042](../functional_block_power_supply_ferrite/example/example_0042/README.md) | FB2 Ferrite (unmatched) |
+| [B2 · Filter · C6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=702cc9&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [filter](../../navigation/functional_block/audio/filter/README.md) / [example_0005](../functional_block_audio_filter/example/example_0005/README.md) | C6 47uF (unmatched) · [R3 220k](https://oom.lt/electronic_resistor_0805_220000_ohm) · [R4 100](https://oom.lt/electronic_resistor_0805_100_ohm) · [C7 0.01uF](https://oom.lt/electronic_capacitor_0805_10_nano_farad) |
+| [B3 · Filter · C10](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=702cc9&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [filter](../../navigation/functional_block/audio/filter/README.md) / [example_0006](../functional_block_audio_filter/example/example_0006/README.md) | C10 47uF (unmatched) · [R5 220k](https://oom.lt/electronic_resistor_0805_220000_ohm) · [R6 100](https://oom.lt/electronic_resistor_0805_100_ohm) · [C8 0.01uF](https://oom.lt/electronic_capacitor_0805_10_nano_farad) |
 
-### Connector blocks
+<a name="circuit-3"></a>
+### Mode · R7 · 10k
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Audio](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=702cc9&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [audio](../../navigation/functional_block/connector/audio/README.md) / [example_0010](../functional_block_connector_audio/example/example_0010/README.md) | X2 19269 (unmatched) |
-| [B7 · DAC control and clock](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=702cc9&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0550](../functional_block_connector_header/example/example_0550/README.md) | [JP1 HEADER-1X670MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
-| [B8 · I²S and stereo out](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=702cc9&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0551](../functional_block_connector_header/example/example_0551/README.md) | [JP3 HEADER-1X970MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_9_pin) |
+| [B4 · Mode · R7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=702cc9&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode](../../navigation/functional_block/configuration/mode/README.md) / [example_0015](../functional_block_configuration_mode/example/example_0015/README.md) | [R7 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R2 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R9 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R10 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R8 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+<a name="circuit-4"></a>
+### Linear regulator · U2 · MIC5225-3.3
+
+A linear regulator reduces an input voltage to a regulated output.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=702cc9&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic522533](../../navigation/functional_block/power_supply/linear_regulator/mic522533/README.md) / [example_0003](../functional_block_power_supply_linear_regulator_mic522533/example/example_0003/README.md)<br>↳ Input bypass · C11 10uF · VIN to GND<br>↳ Output bypass · C12 10uF · 3.3V to GND | U2 MIC5225-3.3 (unmatched) · [C11 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C12 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+<a name="circuit-5"></a>
+### Audio · X2 · 19269
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Audio · X2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=702cc9&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [audio](../../navigation/functional_block/connector/audio/README.md) / [example_0010](../functional_block_connector_audio/example/example_0010/README.md) | X2 19269 (unmatched) |
+
+<a name="circuit-6"></a>
+### Data only header · JP1 · 6 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Data only header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=702cc9&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0550](../functional_block_connector_header/example/example_0550/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/data/header/2_54_mm/README.md) | [JP1 HEADER-1X670MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+
+<a name="circuit-7"></a>
+### I²S header · JP3 · 9 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · I²S header · JP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=702cc9&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0551](../functional_block_connector_header/example/example_0551/README.md)<br>JP3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2s](../../navigation/functional_block/connector/i2s/README.md) / [header](../../navigation/functional_block/connector/i2s/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/i2s/header/2_54_mm/README.md) | [JP3 HEADER-1X970MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_9_pin) |
+
+<a name="circuit-8"></a>
+### Ferrite · 2 × Ferrite
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · Ferrite · FB1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=702cc9&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [ferrite](../../navigation/functional_block/power_supply/ferrite/README.md) / [example_0041](../functional_block_power_supply_ferrite/example/example_0041/README.md) | FB1 Ferrite (unmatched) |
+| [B10 · Ferrite · FB2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=702cc9&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [ferrite](../../navigation/functional_block/power_supply/ferrite/README.md) / [example_0042](../functional_block_power_supply_ferrite/example/example_0042/README.md) | FB2 Ferrite (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

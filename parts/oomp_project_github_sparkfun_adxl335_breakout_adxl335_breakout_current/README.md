@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **5 of 6 eligible references (83.3%)**. Those matches cover 2 distinct catalogue entries. The matcher excluded 14 other references. The PCB contains 12 footprints. The last render placed 5 component models.
+OOMP matched **5 of 6 eligible references (83.3%)**. Those matches cover 2 distinct catalogue entries. The matcher excluded 14 other references. The PCB contains 12 footprints. The last render placed 5 component models. Check model coverage for U$4.
 
 ### Matched parts
 
@@ -62,23 +62,25 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cfe2b9) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_adxl335_breakout_adxl335_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [sparkfun](../../navigation/board_pattern/sensor_breakout/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [example_0060](../board_pattern_sensor_breakout/example/example_0060/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="ADXL335 Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="ADXL335 Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Sensor](#sensor-blocks) | [Connector](#connector-blocks)
+[Motion sensor](#circuit-1) | [Power and data header](#circuit-2)
 
-### Sensor blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Axis filters](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cfe2b9&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [accelerometer](../../navigation/functional_block/sensor/motion/accelerometer/README.md) / [adxl33x](../../navigation/functional_block/sensor/motion/accelerometer/adxl33x/README.md) / [example_0003](../functional_block_sensor_motion_accelerometer_adxl33x/example/example_0003/README.md) | U$4 ADXL335-PATRICK"" (unmatched) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
-
-### Connector blocks
+<a name="circuit-1"></a>
+### Motion sensor · U$4 · ADXL335-PATRICK""
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Acceleration and self-test](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cfe2b9&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2700](../functional_block_connector_header/example/example_2700/README.md) | [SL1 M06SIP](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B1 · Motion sensor · U$4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cfe2b9&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [accelerometer](../../navigation/functional_block/sensor/motion/accelerometer/README.md) / [adxl33x](../../navigation/functional_block/sensor/motion/accelerometer/adxl33x/README.md) / [example_0003](../functional_block_sensor_motion_accelerometer_adxl33x/example/example_0003/README.md) | U$4 ADXL335-PATRICK"" (unmatched) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+<a name="circuit-2"></a>
+### Power and data header · SL1 · 6 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Power and data header · SL1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cfe2b9&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2700](../functional_block_connector_header/example/example_2700/README.md)<br>SL1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [SL1 M06SIP](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

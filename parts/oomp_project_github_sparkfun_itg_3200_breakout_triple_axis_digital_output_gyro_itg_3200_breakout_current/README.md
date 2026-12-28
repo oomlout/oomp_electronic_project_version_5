@@ -49,44 +49,68 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b69e0c) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_itg_3200_breakout_triple_axis_digital_output_gyro_itg_3200_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [sparkfun](../../navigation/board_pattern/sensor_breakout/i2c/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0243](../board_pattern_sensor_breakout_i2c/example/example_0243/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Triple axis digital output gyro ITG 3200 Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Triple axis digital output gyro ITG 3200 Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Communication](#communication-blocks) | [Sensor](#sensor-blocks) | [Analog](#analog-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0743/README.md) |
+| [Component role](../component_role/README.md) | [I²C bus pull-up resistor](../component_role_communication_i2c_bus_pull_up_resistor/example/example_0352/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0670/README.md) |
 
-### Communication blocks
+[Pullups · I²C](#circuit-1) | [Motion sensor](#circuit-2) | [Capacitor](#circuit-3) | [Address](#circuit-4) | [Address bias](#circuit-5) | [Strap](#circuit-6) | [I²C header](#circuit-7)
+
+<a name="circuit-1"></a>
+### Pullups · I²C · R1 · DNP
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b69e0c&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0280](../functional_block_communication_i2c_pullups/example/example_0280/README.md) | R1 DNP (unmatched) · R2 DNP (unmatched) |
+| [B1 · Pullups · I²C · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b69e0c&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0280](../functional_block_communication_i2c_pullups/example/example_0280/README.md) | R1 DNP (unmatched) · R2 DNP (unmatched) |
 
-### Sensor blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · ITG-32001:1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b69e0c&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [itg3200](../../navigation/functional_block/sensor/motion/itg3200/README.md) / [example_0001](../functional_block_sensor_motion_itg3200/example/example_0001/README.md) | U1 ITG-32001:1 (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C4 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) |
-
-### Analog blocks
+<a name="circuit-2"></a>
+### Motion sensor · U1 · ITG-32001:1
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b69e0c&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0791](../functional_block_analog_capacitor/example/example_0791/README.md) | [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
-| [B4 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b69e0c&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0793](../functional_block_analog_capacitor/example/example_0793/README.md) | [C1 2.2nF](https://oom.lt/electronic_capacitor_0603_2_2_nano_farad) |
+| [B2 · Motion sensor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b69e0c&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [itg3200](../../navigation/functional_block/sensor/motion/itg3200/README.md) / [example_0001](../functional_block_sensor_motion_itg3200/example/example_0001/README.md)<br>↳ Local bypass · C2 0.1uF · VCC to GND | U1 ITG-32001:1 (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C4 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) |
 
-### Configuration blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B5 · Address](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b69e0c&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0235](../functional_block_configuration_address/example/example_0235/README.md) | SJ1 SOLDERJUMPER_2WAYPASTE1&amp;2 (unmatched) |
-| [B6 · Address bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b69e0c&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address_bias](../../navigation/functional_block/configuration/address_bias/README.md) / [example_0083](../functional_block_configuration_address_bias/example/example_0083/README.md) | [R3 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
-| [B7 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b69e0c&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0897](../functional_block_configuration_strap/example/example_0897/README.md) | JP6 JUMPER-2SMD-NO (unmatched) |
-
-### Connector blocks
+<a name="circuit-3"></a>
+### Capacitor · 0.1uF · 2.2nF
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B8 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b69e0c&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2554](../functional_block_connector_header/example/example_2554/README.md) | [JP2 M07](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+| [B3 · Capacitor · C3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b69e0c&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0791](../functional_block_analog_capacitor/example/example_0791/README.md) | [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B4 · Capacitor · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b69e0c&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0793](../functional_block_analog_capacitor/example/example_0793/README.md) | [C1 2.2nF](https://oom.lt/electronic_capacitor_0603_2_2_nano_farad) |
+
+<a name="circuit-4"></a>
+### Address · SJ1 · SOLDERJUMPER_2WAYPASTE1&amp;2
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Address · SJ1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b69e0c&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0235](../functional_block_configuration_address/example/example_0235/README.md) | SJ1 SOLDERJUMPER_2WAYPASTE1&amp;2 (unmatched) |
+
+<a name="circuit-5"></a>
+### Address bias · R3 · 10K
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Address bias · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b69e0c&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address_bias](../../navigation/functional_block/configuration/address_bias/README.md) / [example_0083](../functional_block_configuration_address_bias/example/example_0083/README.md) | [R3 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+<a name="circuit-6"></a>
+### Strap · JP6 · JUMPER-2SMD-NO
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Strap · JP6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b69e0c&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0897](../functional_block_configuration_strap/example/example_0897/README.md) | JP6 JUMPER-2SMD-NO (unmatched) |
+
+<a name="circuit-7"></a>
+### I²C header · JP2 · 7 pads · 2.54 mm
+
+This connector exposes the I²C clock and data lines.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · I²C header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b69e0c&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2554](../functional_block_connector_header/example/example_2554/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [header](../../navigation/functional_block/connector/i2c/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/i2c/header/2_54_mm/README.md) | [JP2 M07](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

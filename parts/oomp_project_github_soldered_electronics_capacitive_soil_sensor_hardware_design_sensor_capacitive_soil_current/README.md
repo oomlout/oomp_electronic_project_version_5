@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **22 of 23 eligible references (95.7%)**. Those matches cover 15 distinct catalogue entries. The matcher excluded 28 other references. The PCB contains 40 footprints. The last render placed 19 component models.
+OOMP matched **22 of 23 eligible references (95.7%)**. Those matches cover 15 distinct catalogue entries. The matcher excluded 28 other references. The PCB contains 40 footprints. The last render placed 19 component models. Check model coverage for U2, R8. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -83,36 +83,50 @@ The last fabrication report lists **64 DRC violations** (9 errors and 55 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef5a9d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_soldered_electronics_capacitive_soil_sensor_hardware_design_sensor_capacitive_soil_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [analog](../../navigation/board_pattern/sensor_breakout/analog/README.md) / [soldered_electronics](../../navigation/board_pattern/sensor_breakout/analog/soldered_electronics/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [analog](../../navigation/board_pattern/sensor_breakout/analog/README.md) / [example_0009](../board_pattern_sensor_breakout_analog/example/example_0009/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Capacitive Soil Sensor modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Capacitive Soil Sensor modules">](oomp_normalized/presentation/module_square.svg)
 
-[Clock](#clock-blocks) | [Sensor](#sensor-blocks) | [Analog](#analog-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0851/README.md) |
 
-### Clock blocks
+[Timer](#circuit-1) | [Capacitive sensor](#circuit-2) | [Amplifier](#circuit-3) | [Reference filter](#circuit-4) | [Power and data header](#circuit-5)
+
+<a name="circuit-1"></a>
+### Timer · U1 · TLC555CD
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Sensor oscillator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef5a9d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [timer](../../navigation/functional_block/clock/timer/README.md) / [tlc555](../../navigation/functional_block/clock/timer/tlc555/README.md) / [example_0002](../functional_block_clock_timer_tlc555/example/example_0002/README.md) | [U1 TLC555CD](https://oom.lt/electronic_ic_timer_555_timer_soic_8_texas_instruments_tlc555cd) · [R3 330R](https://oom.lt/electronic_resistor_0603_330_ohm) · [R4 1K6](https://oom.lt/electronic_resistor_0603_1600_ohm) · [C4 470p](https://oom.lt/electronic_capacitor_0603_470_pico_farad) · [C2 10n](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [C3 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B1 · Timer · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef5a9d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [timer](../../navigation/functional_block/clock/timer/README.md) / [tlc555](../../navigation/functional_block/clock/timer/tlc555/README.md) / [example_0002](../functional_block_clock_timer_tlc555/example/example_0002/README.md)<br>↳ Local bypass · C3 100n · VCC to GND | [U1 TLC555CD](https://oom.lt/electronic_ic_timer_555_timer_soic_8_texas_instruments_tlc555cd) · [R3 330R](https://oom.lt/electronic_resistor_0603_330_ohm) · [R4 1K6](https://oom.lt/electronic_resistor_0603_1600_ohm) · [C4 470p](https://oom.lt/electronic_capacitor_0603_470_pico_farad) · [C2 10n](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [C3 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
-### Sensor blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Probe and detector](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef5a9d&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [capacitive](../../navigation/functional_block/sensor/capacitive/README.md) / [soil](../../navigation/functional_block/sensor/capacitive/soil/README.md) / [example_0001](../functional_block_sensor_capacitive_soil/example/example_0001/README.md) | PAD1 PAD_2x1.5 (unmatched) · PAD2 PAD_2x1.5 (unmatched) · [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [D1 BAT20J](https://oom.lt/electronic_diode_schottky_sod_323_infineon_bat20j) · [R1 1M](https://oom.lt/electronic_resistor_0603_1000000_ohm) · [C1 1u](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
-
-### Analog blocks
+<a name="circuit-2"></a>
+### Capacitive sensor · PAD1 · PAD_2x1.5
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Differential stage](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef5a9d&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [sgm358](../../navigation/functional_block/analog/amplifier/sgm358/README.md) / [example_0001](../functional_block_analog_amplifier_sgm358/example/example_0001/README.md) | [U2 SGM358YMS/TR](https://oom.lt/electronic_ic_amplifier_operational_amplifier_msop_8_sg_micro_sgm358yms_tr) · [R5 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R6 47k](https://oom.lt/electronic_resistor_0603_47000_ohm) · [R7 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · [R9 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R10 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · [R11 47k](https://oom.lt/electronic_resistor_0603_47000_ohm) · [C8 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
-| [B4 · Offset trimmer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef5a9d&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [reference_filter](../../navigation/functional_block/analog/reference_filter/README.md) / [example_0006](../functional_block_analog_reference_filter/example/example_0006/README.md) | R8 tc33x-2-103e (unmatched) · [C7 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B2 · Capacitive sensor · PAD1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef5a9d&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [capacitive](../../navigation/functional_block/sensor/capacitive/README.md) / [soil](../../navigation/functional_block/sensor/capacitive/soil/README.md) / [example_0001](../functional_block_sensor_capacitive_soil/example/example_0001/README.md) | PAD1 PAD_2x1.5 (unmatched) · PAD2 PAD_2x1.5 (unmatched) · [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [D1 BAT20J](https://oom.lt/electronic_diode_schottky_sod_323_infineon_bat20j) · [R1 1M](https://oom.lt/electronic_resistor_0603_1000000_ohm) · [C1 1u](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
-### Connector blocks
+<a name="circuit-3"></a>
+### Amplifier · U2 · SGM358YMS/TR
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Soil sensor analog output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef5a9d&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1317](../functional_block_connector_header/example/example_1317/README.md) | [K1 HEADER_MALE_3X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B3 · Amplifier · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef5a9d&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [sgm358](../../navigation/functional_block/analog/amplifier/sgm358/README.md) / [example_0001](../functional_block_analog_amplifier_sgm358/example/example_0001/README.md)<br>↳ Local bypass · C8 100n · VCC to GND | [U2 SGM358YMS/TR](https://oom.lt/electronic_ic_amplifier_operational_amplifier_msop_8_sg_micro_sgm358yms_tr) · [R5 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R6 47k](https://oom.lt/electronic_resistor_0603_47000_ohm) · [R7 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · [R9 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R10 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · [R11 47k](https://oom.lt/electronic_resistor_0603_47000_ohm) · [C8 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+<a name="circuit-4"></a>
+### Reference filter · R8 · tc33x-2-103e
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Reference filter · R8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef5a9d&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [reference_filter](../../navigation/functional_block/analog/reference_filter/README.md) / [example_0006](../functional_block_analog_reference_filter/example/example_0006/README.md) | R8 tc33x-2-103e (unmatched) · [C7 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+<a name="circuit-5"></a>
+### Power and data header · K1 · 3 pads
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Power and data header · K1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef5a9d&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1317](../functional_block_connector_header/example/example_1317/README.md)<br>K1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) | [K1 HEADER_MALE_3X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

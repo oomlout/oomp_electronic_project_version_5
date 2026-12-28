@@ -46,36 +46,47 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1330e4) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_lily_tiny_lily_twinkle_lily_tiny_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [wearable](../../navigation/board_pattern/wearable/README.md) / [avr](../../navigation/board_pattern/wearable/avr/README.md) / [sparkfun](../../navigation/board_pattern/wearable/avr/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [wearable](../../navigation/board_pattern/wearable/README.md) / [avr](../../navigation/board_pattern/wearable/avr/README.md) / [example_0001](../board_pattern_wearable_avr/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Lily Tiny modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Lily Tiny modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks) | [Controller](#controller-blocks) | [Power supply](#power-supply-blocks) | [Programming](#programming-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [SPI](../interface_digital_spi/example/example_0028/README.md) |
+| [Component role](../component_role/README.md) | [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0069/README.md) · [Reset bias resistor](../component_role_programming_reset_bias_resistor/example/example_0022/README.md) |
 
-### Connector blocks
+Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement suggests the pairing.
+
+[Sew tabs](#circuit-1) | [Microcontroller](#circuit-2) | [Debug port](#circuit-3) | [Reset bias](#circuit-4)
+
+<a name="circuit-1"></a>
+### Sew tabs · U$2 · SEWTAP6
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Sew tabs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1330e4&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0029](../functional_block_connector_sew_tab/example/example_0029/README.md) | U$2 SEWTAP6 (unmatched) · U$3 SEWTAP6 (unmatched) · U$4 SEWTAP6 (unmatched) · U$5 SEWTAP6 (unmatched) · U$6 SEWTAP6 (unmatched) · U$7 SEWTAP6 (unmatched) |
+| [B1 · Sew tabs · U$2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1330e4&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0029](../functional_block_connector_sew_tab/example/example_0029/README.md) | U$2 SEWTAP6 (unmatched) · U$3 SEWTAP6 (unmatched) · U$4 SEWTAP6 (unmatched) · U$5 SEWTAP6 (unmatched) · U$6 SEWTAP6 (unmatched) · U$7 SEWTAP6 (unmatched) |
 
-### Controller blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · ATTINY85](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1330e4&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny85](../../navigation/functional_block/controller/microcontroller/attiny85/README.md) / [example_0007](../functional_block_controller_microcontroller_attiny85/example/example_0007/README.md) | U1 ATTINY85 (unmatched) |
-
-### Power supply blocks
+<a name="circuit-2"></a>
+### Microcontroller · U1 · ATTINY85
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1330e4&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1122](../functional_block_power_supply_bypass/example/example_1122/README.md) | [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B2 · Microcontroller · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1330e4&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny85](../../navigation/functional_block/controller/microcontroller/attiny85/README.md) / [example_0007](../functional_block_controller_microcontroller_attiny85/example/example_0007/README.md)<br>↳ Local bypass · C1 0.1uF · VCC to GND (inferred, 3.08 mm) | U1 ATTINY85 (unmatched) |
+| [B3 · Local bypass for U1 (inferred) · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1330e4&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1122](../functional_block_power_supply_bypass/example/example_1122/README.md) | [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
-### Programming blocks
+<a name="circuit-3"></a>
+### Debug port · J1 · AVR_SPI_PRG_6TESTPOINTS
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Debug port](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1330e4&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [debug_port](../../navigation/functional_block/programming/debug_port/README.md) / [example_0018](../functional_block_programming_debug_port/example/example_0018/README.md) | J1 AVR_SPI_PRG_6TESTPOINTS (unmatched) |
-| [B5 · Reset bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1330e4&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset_bias](../../navigation/functional_block/programming/reset_bias/README.md) / [example_0083](../functional_block_programming_reset_bias/example/example_0083/README.md) | [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B4 · Debug port · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1330e4&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [debug_port](../../navigation/functional_block/programming/debug_port/README.md) / [example_0018](../functional_block_programming_debug_port/example/example_0018/README.md) | J1 AVR_SPI_PRG_6TESTPOINTS (unmatched) |
+
+<a name="circuit-4"></a>
+### Reset bias · R1 · 10k
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Reset bias · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1330e4&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset_bias](../../navigation/functional_block/programming/reset_bias/README.md) / [example_0083](../functional_block_programming_reset_bias/example/example_0083/README.md) | [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

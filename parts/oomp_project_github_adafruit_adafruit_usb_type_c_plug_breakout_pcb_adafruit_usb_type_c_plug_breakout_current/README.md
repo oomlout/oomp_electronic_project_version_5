@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **4 of 5 eligible references (80.0%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 9 other references. The PCB contains 10 footprints. The last render placed 2 component models.
+OOMP matched **4 of 5 eligible references (80.0%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 9 other references. The PCB contains 10 footprints. The last render placed 2 component models. Check model coverage for X1. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -71,24 +71,36 @@ The last fabrication report lists **266 DRC violations** (23 errors and 243 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5c502f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_usb_type_c_plug_breakout_pcb_adafruit_usb_type_c_plug_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [usb](../../navigation/board_pattern/passive_adapter/usb/README.md) / [adafruit](../../navigation/board_pattern/passive_adapter/usb/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [usb](../../navigation/board_pattern/passive_adapter/usb/README.md) / [example_0003](../board_pattern_passive_adapter_usb/example/example_0003/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit USB Type C Plug Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit USB Type C Plug Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Communication](#communication-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [USB data](../interface_digital_usb/example/example_0135/README.md) |
 
-### Communication blocks
+[USB](#circuit-1) | [USB header](#circuit-2) | [USB](#circuit-3)
+
+<a name="circuit-1"></a>
+### USB · R2 · 5.1K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · CC1 link](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5c502f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb](../../navigation/functional_block/communication/usb/README.md) / [cc_pulldown](../../navigation/functional_block/communication/usb/cc_pulldown/README.md) / [example_0003](../functional_block_communication_usb_cc_pulldown/example/example_0003/README.md) | [R2 5.1K](https://oom.lt/electronic_resistor_0603_5100_ohm) · SJ1 SOLDERJUMPERCLOSED (unmatched) |
+| [B1 · USB · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5c502f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb](../../navigation/functional_block/communication/usb/README.md) / [cc_pulldown](../../navigation/functional_block/communication/usb/cc_pulldown/README.md) / [example_0003](../functional_block_communication_usb_cc_pulldown/example/example_0003/README.md) | [R2 5.1K](https://oom.lt/electronic_resistor_0603_5100_ohm) · SJ1 SOLDERJUMPERCLOSED (unmatched) |
 
-### Connector blocks
+<a name="circuit-2"></a>
+### USB header · JP2 · 5 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5c502f&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0473](../functional_block_connector_header/example/example_0473/README.md) | [JP2 HEADER-1X576MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
-| [B3 · Usb](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5c502f&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0069](../functional_block_connector_usb/example/example_0069/README.md) | [X1 USB Type C Plug](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin) (candidate) |
+| [B2 · USB header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5c502f&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0473](../functional_block_connector_header/example/example_0473/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [header](../../navigation/functional_block/connector/usb/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/usb/header/2_54_mm/README.md) | [JP2 HEADER-1X576MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+
+<a name="circuit-3"></a>
+### USB · X1 · USB Type C Plug
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · USB · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5c502f&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0069](../functional_block_connector_usb/example/example_0069/README.md) | X1 USB Type C Plug (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

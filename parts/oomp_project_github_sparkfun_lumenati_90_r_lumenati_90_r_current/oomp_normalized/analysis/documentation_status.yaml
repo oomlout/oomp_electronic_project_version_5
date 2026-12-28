@@ -7,10 +7,12 @@ function:
 function_source: inferred
 complexity: simple
 interface: []
-form_factor:
-- Near square bounds
-block_part_id: []
-functional_blocks: pending
+form_factor: []
+block_part_id:
+- functional_block_configuration_strap
+- functional_block_connector_header
+- functional_block_indicator_addressable_led
+functional_blocks: available
 width: 25.4133
 height: 25.4
 components: 8
@@ -64,14 +66,17 @@ status:
     - parts/oomp_project_github_sparkfun_lumenati_90_r_lumenati_90_r_current/oomp_normalized/mcp_assets/routing.json
     next_action: Locate the parent schematic and check the terminal export.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_sparkfun_lumenati_90_r_lumenati_90_r_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_sparkfun_lumenati_90_r_lumenati_90_r_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_sparkfun_lumenati_90_r_lumenati_90_r_current/oomp_normalized/presentation/previews/survey.webp
     - parts/oomp_project_github_sparkfun_lumenati_90_r_lumenati_90_r_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_sparkfun_lumenati_90_r_lumenati_90_r_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -80,3 +85,9 @@ status:
 applicability:
   sheet_annotations: not applicable
   outline_overlay: pending
+orientation:
+- Near square bounds
+connector_standard: []
+component_role: []
+board_pattern:
+- board_pattern_lighting_addressable_led

@@ -9,12 +9,20 @@ function:
 function_source: inferred
 complexity: moderate
 interface:
-- I2C
-form_factor:
-- easyC
-- Landscape
-block_part_id: []
-functional_blocks: pending
+- interface_digital_i2c
+- interface_programming_updi
+form_factor: []
+block_part_id:
+- functional_block_analog_converter_hx711
+- functional_block_analog_rc_filter
+- functional_block_communication_i2c_pullups
+- functional_block_configuration_address_switch
+- functional_block_connector_header
+- functional_block_connector_i2c_easyc
+- functional_block_controller_microcontroller_avr_attiny404
+- functional_block_power_supply_bypass
+- functional_block_programming_updi
+functional_blocks: available
 width: 38.0
 height: 22.0
 components: 23
@@ -65,14 +73,17 @@ status:
     - parts/oomp_project_github_soldered_electronics_load_cell_ampfilier_hx711_board_with_easy_c_hardware_design_sensor_load_cell_hx711_easyc_current/oomp_normalized/mcp_assets/routing.json
     next_action: Cross-check connector numbering, signal roles and supplies against schematic pins.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_soldered_electronics_load_cell_ampfilier_hx711_board_with_easy_c_hardware_design_sensor_load_cell_hx711_easyc_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_soldered_electronics_load_cell_ampfilier_hx711_board_with_easy_c_hardware_design_sensor_load_cell_hx711_easyc_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_soldered_electronics_load_cell_ampfilier_hx711_board_with_easy_c_hardware_design_sensor_load_cell_hx711_easyc_current/oomp_normalized/presentation/previews/board.webp
     - parts/oomp_project_github_soldered_electronics_load_cell_ampfilier_hx711_board_with_easy_c_hardware_design_sensor_load_cell_hx711_easyc_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_soldered_electronics_load_cell_ampfilier_hx711_board_with_easy_c_hardware_design_sensor_load_cell_hx711_easyc_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -81,3 +92,12 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Landscape
+connector_standard:
+- connector_standard_i2c_easyc
+component_role:
+- component_role_communication_i2c_bus_pull_up_resistor
+- component_role_power_supply_local_bypass_capacitor
+board_pattern:
+- board_pattern_sensor_interface_load_cell

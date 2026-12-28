@@ -9,18 +9,33 @@ function:
 function_source: inferred
 complexity: moderate
 interface:
-- SPI
-- UART
-- CAN
+- interface_digital_spi
+- interface_digital_uart
+- interface_industrial_can
 form_factor:
-- shield
-- Portrait
-block_part_id: []
-functional_blocks: pending
+- form_factor_arduino_uno
+block_part_id:
+- functional_block_clock_crystal
+- functional_block_communication_can_bus_mcp2515
+- functional_block_communication_can_bus_mcp2551
+- functional_block_configuration_strap
+- functional_block_connector_arduino
+- functional_block_connector_d_sub
+- functional_block_connector_header
+- functional_block_connector_jst
+- functional_block_indicator_activity
+- functional_block_indicator_status_power
+- functional_block_input_joystick
+- functional_block_memory_removable
+- functional_block_power_supply_bypass
+- functional_block_power_supply_input
+- functional_block_programming_reset
+- functional_block_test_contact
+functional_blocks: available
 width: 53.34
 height: 59.69
 components: 31
-pins: 28
+pins: 56
 layers: 2
 tracks: 375
 vias: 41
@@ -74,14 +89,17 @@ status:
     - parts/oomp_project_github_sparkfun_can_bus_shield_spark_fun_can_bus_shield_current/oomp_normalized/mcp_assets/routing.json
     next_action: Resolve blank pin nets against the schematic.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_sparkfun_can_bus_shield_spark_fun_can_bus_shield_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_sparkfun_can_bus_shield_spark_fun_can_bus_shield_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_sparkfun_can_bus_shield_spark_fun_can_bus_shield_current/oomp_normalized/presentation/previews/board.webp
     - parts/oomp_project_github_sparkfun_can_bus_shield_spark_fun_can_bus_shield_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_sparkfun_can_bus_shield_spark_fun_can_bus_shield_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -90,3 +108,13 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Portrait
+connector_standard:
+- connector_standard_expansion_arduino_uno
+component_role:
+- component_role_indicator_current_limiting_resistor
+- component_role_indicator_led
+- component_role_power_supply_local_bypass_capacitor
+board_pattern:
+- board_pattern_shield_can_bus

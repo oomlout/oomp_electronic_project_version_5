@@ -48,31 +48,36 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b855dc) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_gator_soil_spark_fun_soil_moisture_sensor_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [sparkfun](../../navigation/board_pattern/sensor_breakout/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [example_0056](../board_pattern_sensor_breakout/example/example_0056/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Soil Moisture Sensor modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Soil Moisture Sensor modules">](oomp_normalized/presentation/module_square.svg)
 
-[Sensor](#sensor-blocks) | [Connector](#connector-blocks) | [Protection](#protection-blocks)
+[Environmental sensor](#circuit-1) | [Contact](#circuit-2) | [Zener](#circuit-3)
 
-### Sensor blocks
+<a name="circuit-1"></a>
+### Environmental sensor · Q1 · 2N3904
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Soil readout](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b855dc&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [soil_moisture](../../navigation/functional_block/sensor/environmental/soil_moisture/README.md) / [example_0003](../functional_block_sensor_environmental_soil_moisture/example/example_0003/README.md) | Q1 2N3904 (unmatched) · [R2 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
-
-### Connector blocks
+The sensor measures environmental conditions and makes the readings available to the host.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b855dc&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0378](../functional_block_connector_contact/example/example_0378/README.md) | J1 GATORGATOR_MINI (unmatched) |
-| [B3 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b855dc&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0398](../functional_block_connector_contact/example/example_0398/README.md) | J2 GATORGATOR_MINI (unmatched) |
-| [B4 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b855dc&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0379](../functional_block_connector_contact/example/example_0379/README.md) | J3 GATORGATOR_MINI (unmatched) |
+| [B1 · Environmental sensor · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b855dc&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [soil_moisture](../../navigation/functional_block/sensor/environmental/soil_moisture/README.md) / [example_0003](../functional_block_sensor_environmental_soil_moisture/example/example_0003/README.md) | Q1 2N3904 (unmatched) · [R2 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
 
-### Protection blocks
+<a name="circuit-2"></a>
+### Contact · 3 × GATORGATOR_MINI
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Zener](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b855dc&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [zener](../../navigation/functional_block/protection/zener/README.md) / [example_0007](../functional_block_protection_zener/example/example_0007/README.md) | [D2 3.6V](https://oom.lt/electronic_diode_zener_sod_323) (candidate) |
+| [B2 · Contact · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b855dc&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0378](../functional_block_connector_contact/example/example_0378/README.md) | J1 GATORGATOR_MINI (unmatched) |
+| [B3 · Contact · J2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b855dc&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0398](../functional_block_connector_contact/example/example_0398/README.md) | J2 GATORGATOR_MINI (unmatched) |
+| [B4 · Contact · J3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b855dc&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0379](../functional_block_connector_contact/example/example_0379/README.md) | J3 GATORGATOR_MINI (unmatched) |
+
+<a name="circuit-3"></a>
+### Zener · D2 · 3.6V
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Zener · D2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b855dc&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [zener](../../navigation/functional_block/protection/zener/README.md) / [example_0007](../functional_block_protection_zener/example/example_0007/README.md) | D2 3.6V (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

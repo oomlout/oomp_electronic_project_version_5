@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **19 of 22 eligible references (86.4%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 27 other references. The PCB contains 30 footprints. The last render placed 13 component models.
+OOMP matched **19 of 22 eligible references (86.4%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 27 other references. The PCB contains 30 footprints. The last render placed 13 component models. Check model coverage for Q1, U1, C6, L1, C7. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -72,38 +72,60 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5959c7) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_hx711_load_cell_amplifier_spark_fun_hx711_load_cell_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [sparkfun](../../navigation/board_pattern/sensor_breakout/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [example_0023](../board_pattern_sensor_breakout/example/example_0023/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun HX711 Load Cell modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun HX711 Load Cell modules">](oomp_normalized/presentation/module_square.svg)
 
-[Analog](#analog-blocks) | [Power supply](#power-supply-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0326/README.md) |
 
-### Analog blocks
+[Converter](#circuit-1) | [RC filter](#circuit-2) | [Linear regulator](#circuit-3) | [Mode](#circuit-4) | [Data only header](#circuit-5) | [Power and data header](#circuit-6)
+
+<a name="circuit-1"></a>
+### Converter · U1 · HX711
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Load cell ADC](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5959c7&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [converter](../../navigation/functional_block/analog/converter/README.md) / [hx711](../../navigation/functional_block/analog/converter/hx711/README.md) / [example_0004](../functional_block_analog_converter_hx711/example/example_0004/README.md) | [U1 HX711](https://oom.lt/electronic_ic_converter_load_cell_amplifier_sop_16_avia_semiconductor_hx711) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C6 10uF](https://oom.lt/electronic_capacitor_1210_10_micro_farad) (candidate) |
-| [B2 · Channel A filter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5959c7&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rc_filter](../../navigation/functional_block/analog/rc_filter/README.md) / [differential](../../navigation/functional_block/analog/rc_filter/differential/README.md) / [example_0007](../functional_block_analog_rc_filter_differential/example/example_0007/README.md) | [R4 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [R3 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B1 · Converter · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5959c7&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [converter](../../navigation/functional_block/analog/converter/README.md) / [hx711](../../navigation/functional_block/analog/converter/hx711/README.md) / [example_0004](../functional_block_analog_converter_hx711/example/example_0004/README.md)<br>↳ Local bypass · C4 0.1uF · VDD to GND | [U1 HX711](https://oom.lt/electronic_ic_converter_load_cell_amplifier_sop_16_avia_semiconductor_hx711) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · C6 10uF (unmatched) |
 
-### Power supply blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B3 · Bridge excitation](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5959c7&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [example_0072](../functional_block_power_supply_linear_regulator/example/example_0072/README.md) | [Q1 MMBT4403](https://oom.lt/electronic_transistor_sot_23_bipolar_pnp_40_volt_600_milliamp_onsemi_mmbt4403) · [R1 20k](https://oom.lt/electronic_resistor_0603_20000_ohm) · [R2 8.2K](https://oom.lt/electronic_resistor_0603_8200_ohm) · [L1 3.3uH](https://oom.lt/electronic_inductor_0805_3_3_micro_henry) (candidate) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C7 10uF](https://oom.lt/electronic_capacitor_1210_10_micro_farad) (candidate) |
-
-### Configuration blocks
+<a name="circuit-2"></a>
+### RC filter · R4 · 100
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Sample rate](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5959c7&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode](../../navigation/functional_block/configuration/mode/README.md) / [example_0052](../functional_block_configuration_mode/example/example_0052/README.md) | SJ2 JUMPER-PAD-2-NC_BY_TRACE (unmatched) · [R5 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B2 · RC filter · R4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5959c7&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rc_filter](../../navigation/functional_block/analog/rc_filter/README.md) / [differential](../../navigation/functional_block/analog/rc_filter/differential/README.md) / [example_0007](../functional_block_analog_rc_filter_differential/example/example_0007/README.md) | [R4 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [R3 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
-### Connector blocks
+<a name="circuit-3"></a>
+### Linear regulator · Q1 · MMBT4403
+
+A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Bridge channel B](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5959c7&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1900](../functional_block_connector_header/example/example_1900/README.md) | [JP2 M02PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
-| [B6 · HX711 data and clock](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5959c7&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1901](../functional_block_connector_header/example/example_1901/README.md) | [J1 M05PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
-| [B7 · Bridge A and excitation](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5959c7&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1902](../functional_block_connector_header/example/example_1902/README.md) | [JP4 M05PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+| [B3 · Linear regulator · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5959c7&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [example_0072](../functional_block_power_supply_linear_regulator/example/example_0072/README.md) | [Q1 MMBT4403](https://oom.lt/electronic_transistor_sot_23_bipolar_pnp_40_volt_600_milliamp_onsemi_mmbt4403) · [R1 20k](https://oom.lt/electronic_resistor_0603_20000_ohm) · [R2 8.2K](https://oom.lt/electronic_resistor_0603_8200_ohm) · L1 3.3uH (unmatched) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · C7 10uF (unmatched) |
+
+<a name="circuit-4"></a>
+### Mode · SJ2 · JUMPER-PAD-2-NC_BY_TRACE
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Mode · SJ2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5959c7&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode](../../navigation/functional_block/configuration/mode/README.md) / [example_0052](../functional_block_configuration_mode/example/example_0052/README.md) | SJ2 JUMPER-PAD-2-NC_BY_TRACE (unmatched) · [R5 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+<a name="circuit-5"></a>
+### Data only header · JP2 · 2 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Data only header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5959c7&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1900](../functional_block_connector_header/example/example_1900/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/data/header/2_54_mm/README.md) | [JP2 M02PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+
+<a name="circuit-6"></a>
+### Power and data header · 2 × 5 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Power and data header · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5959c7&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1901](../functional_block_connector_header/example/example_1901/README.md)<br>J1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [J1 M05PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+| [B7 · Power and data header · JP4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5959c7&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1902](../functional_block_connector_header/example/example_1902/README.md)<br>JP4 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP4 M05PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

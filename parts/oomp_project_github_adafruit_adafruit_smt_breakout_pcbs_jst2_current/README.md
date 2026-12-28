@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **0 of 2 eligible references (0.0%)**. Those matches cover 0 distinct catalogue entries. The matcher excluded 4 other references. The PCB contains 6 footprints. The last render placed 0 component models.
+OOMP matched **0 of 2 eligible references (0.0%)**. Those matches cover 0 distinct catalogue entries. The matcher excluded 4 other references. The PCB contains 6 footprints. The last render placed 0 component models. Check model coverage for JP1, X1.
 
 ### Matched parts
 
@@ -66,18 +66,25 @@ The last fabrication report lists **7 DRC violations** (6 errors and 1 warnings)
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8160a1) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_jst2_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [adafruit](../../navigation/board_pattern/passive_adapter/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [example_0027](../board_pattern_passive_adapter/example/example_0027/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="JST2 modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="JST2 modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks)
+[Contact](#circuit-1) | [Contact](#circuit-2)
 
-### Connector blocks
+<a name="circuit-1"></a>
+### Contact · X1 · 2 pads · 2 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8160a1&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0046](../functional_block_connector_contact/example/example_0046/README.md) | X1 CON_JST_PH_2PIN (unmatched) |
-| [B2 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8160a1&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0047](../functional_block_connector_contact/example/example_0047/README.md) | JP1 PADS-4 (unmatched) |
+| [B1 · Contact · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8160a1&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0046](../functional_block_connector_contact/example/example_0046/README.md)<br>X1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [jst](../../navigation/functional_block/connector/unclassified/jst/README.md) / [ph](../../navigation/functional_block/connector/unclassified/jst/ph/README.md) / [2_mm](../../navigation/functional_block/connector/unclassified/jst/ph/2_mm/README.md) | X1 CON_JST_PH_2PIN (unmatched) |
+
+<a name="circuit-2"></a>
+### Contact · JP1 · PADS-4
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Contact · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8160a1&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0047](../functional_block_connector_contact/example/example_0047/README.md) | JP1 PADS-4 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

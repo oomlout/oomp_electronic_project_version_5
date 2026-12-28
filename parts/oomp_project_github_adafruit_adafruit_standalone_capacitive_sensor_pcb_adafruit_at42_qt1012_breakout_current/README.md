@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **11 of 13 eligible references (84.6%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 16 other references. The PCB contains 19 footprints. The last render placed 7 component models.
+OOMP matched **11 of 13 eligible references (84.6%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 16 other references. The PCB contains 19 footprints. The last render placed 7 component models. Check model coverage for U1, LED1. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -77,35 +77,43 @@ The last fabrication report lists **92 DRC violations** (50 errors and 42 warnin
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd334a) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_standalone_capacitive_sensor_pcb_adafruit_at42_qt1012_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [adafruit](../../navigation/board_pattern/input/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [example_0023](../board_pattern_input/example/example_0023/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit AT42 QT1012 Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit AT42 QT1012 Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Input](#input-blocks) | [Indicator](#indicator-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0621/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0694/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0692/README.md) |
 
-### Input blocks
+[Touch](#circuit-1) | [Activity](#circuit-2) | [Timing](#circuit-3) | [GPIO header](#circuit-4)
+
+<a name="circuit-1"></a>
+### Touch · U1 · AT42QT1012
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Touch sensing](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd334a&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [touch](../../navigation/functional_block/input/touch/README.md) / [at42qt1012](../../navigation/functional_block/input/touch/at42qt1012/README.md) / [example_0001](../functional_block_input_touch_at42qt1012/example/example_0001/README.md) | U1 AT42QT1012 (unmatched) · SW1 Cap pad (unmatched) · [R1 4.7K](https://oom.lt/electronic_resistor_0805_4700_ohm) · [C1 6.8nF](https://oom.lt/electronic_capacitor_0805_6_8_nano_farad) · [C3 0.1µF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [R4 1M](https://oom.lt/electronic_resistor_0805_1000000_ohm) · [R3 100K](https://oom.lt/electronic_resistor_0805_100000_ohm) |
+| [B1 · Touch · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd334a&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [touch](../../navigation/functional_block/input/touch/README.md) / [at42qt1012](../../navigation/functional_block/input/touch/at42qt1012/README.md) / [example_0001](../functional_block_input_touch_at42qt1012/example/example_0001/README.md)<br>↳ Local bypass · C3 0.1µF · VDD to GND | U1 AT42QT1012 (unmatched) · SW1 Cap pad (unmatched) · [R1 4.7K](https://oom.lt/electronic_resistor_0805_4700_ohm) · [C1 6.8nF](https://oom.lt/electronic_capacitor_0805_6_8_nano_farad) · [C3 0.1µF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [R4 1M](https://oom.lt/electronic_resistor_0805_1000000_ohm) · [R3 100K](https://oom.lt/electronic_resistor_0805_100000_ohm) |
 
-### Indicator blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Touch LED](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd334a&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0292](../functional_block_indicator_activity/example/example_0292/README.md) | LED1 LS T77K-J1L2-1-0-2-R18-Z (unmatched) · [R2 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) · SJ1 LED (unmatched) |
-
-### Configuration blocks
+<a name="circuit-2"></a>
+### Activity · LED1 · LS T77K-J1L2-1-0-2-R18-Z
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Timing](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd334a&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [timing](../../navigation/functional_block/configuration/timing/README.md) / [example_0003](../functional_block_configuration_timing/example/example_0003/README.md) | SJ2 TIME (unmatched) |
+| [B2 · Activity · LED1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd334a&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0292](../functional_block_indicator_activity/example/example_0292/README.md) | LED1 LS T77K-J1L2-1-0-2-R18-Z (unmatched) · [R2 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) · SJ1 LED (unmatched) |
 
-### Connector blocks
+<a name="circuit-3"></a>
+### Timing · SJ2 · TIME
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Touch output and LED](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd334a&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0972](../functional_block_connector_header/example/example_0972/README.md) | [JP1 HEADER-1X570MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+| [B3 · Timing · SJ2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd334a&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [timing](../../navigation/functional_block/configuration/timing/README.md) / [example_0003](../functional_block_configuration_timing/example/example_0003/README.md) | SJ2 TIME (unmatched) |
+
+<a name="circuit-4"></a>
+### GPIO header · JP1 · 5 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · GPIO header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd334a&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0972](../functional_block_connector_header/example/example_0972/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/gpio/header/2_54_mm/README.md) | [JP1 HEADER-1X570MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

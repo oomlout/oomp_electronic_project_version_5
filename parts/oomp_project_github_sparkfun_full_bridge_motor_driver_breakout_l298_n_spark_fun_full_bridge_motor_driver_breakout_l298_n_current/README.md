@@ -46,23 +46,25 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e9a12b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_full_bridge_motor_driver_breakout_l298_n_spark_fun_full_bridge_motor_driver_breakout_l298_n_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [sparkfun](../../navigation/board_pattern/driver/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [example_0013](../board_pattern_driver/example/example_0013/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Full Bridge Motor Driver Breakout L298 N modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Full Bridge Motor Driver Breakout L298 N modules">](oomp_normalized/presentation/module_square.svg)
 
-[Drive](#drive-blocks) | [Connector](#connector-blocks)
+[Motor](#circuit-1) | [Dual bridge breakout header](#circuit-2)
 
-### Drive blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · L298HEATSINK](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e9a12b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [l298](../../navigation/functional_block/drive/motor/l298/README.md) / [example_0002](../functional_block_drive_motor_l298/example/example_0002/README.md) | L298N0 L298HEATSINK (unmatched) |
-
-### Connector blocks
+<a name="circuit-1"></a>
+### Motor · L298N0 · L298HEATSINK
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Dual bridge breakout](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e9a12b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2850](../functional_block_connector_header/example/example_2850/README.md) | [JP1 M15](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_15_pin) |
+| [B1 · Motor · L298N0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e9a12b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [l298](../../navigation/functional_block/drive/motor/l298/README.md) / [example_0002](../functional_block_drive_motor_l298/example/example_0002/README.md) | L298N0 L298HEATSINK (unmatched) |
+
+<a name="circuit-2"></a>
+### Dual bridge breakout header · JP1 · 15 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Dual bridge breakout header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e9a12b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2850](../functional_block_connector_header/example/example_2850/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/unclassified/header/2_54_mm/README.md) | [JP1 M15](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_15_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

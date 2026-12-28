@@ -55,38 +55,68 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eefb8e) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_lily_pad_li_power_lily_pad_li_power_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [boost](../../navigation/board_pattern/power_converter/boost/README.md) / [sparkfun](../../navigation/board_pattern/power_converter/boost/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [boost](../../navigation/board_pattern/power_converter/boost/README.md) / [example_0009](../board_pattern_power_converter_boost/example/example_0009/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Lily Pad Li Power modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Lily Pad Li Power modules">](oomp_normalized/presentation/module_square.svg)
 
-[Power supply](#power-supply-blocks) | [Connector](#connector-blocks) | [Indicator](#indicator-blocks) | [Protection](#protection-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0774/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0859/README.md) · [Output bypass capacitor](../component_role_power_supply_output_bypass_capacitor/example/example_0581/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0758/README.md) |
 
-### Power supply blocks
+[Switching converter](#circuit-1) | [Sew tabs](#circuit-2) | [Activity](#circuit-3) | [Power · JST](#circuit-4) | [Input switch](#circuit-5) | [Overcurrent](#circuit-6) | [Series diode](#circuit-7)
+
+<a name="circuit-1"></a>
+### Switching converter · U1 · NCP1400-5V
+
+A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · 5V boost](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eefb8e&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [ncp1400](../../navigation/functional_block/power_supply/switching_converter/boost/ncp1400/README.md) / [example_0002](../functional_block_power_supply_switching_converter_boost_ncp1400/example/example_0002/README.md) | U1 NCP1400-5V (unmatched) · L1 22uH (unmatched) · D2 MBRA140 (unmatched) · [C11 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · C10 47uF (unmatched) |
-| [B5 · Input switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eefb8e&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [input_switch](../../navigation/functional_block/power_supply/input_switch/README.md) / [example_0039](../functional_block_power_supply_input_switch/example/example_0039/README.md) | S1 AYZ0202 (unmatched) |
+| [B1 · Switching converter · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eefb8e&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [ncp1400](../../navigation/functional_block/power_supply/switching_converter/boost/ncp1400/README.md) / [example_0002](../functional_block_power_supply_switching_converter_boost_ncp1400/example/example_0002/README.md)<br>↳ Output bypass · C10 47uF · Net-(C10-+) to GND<br>↳ Output bypass · C2 0.1uF · Net-(C10-+) to GND | U1 NCP1400-5V (unmatched) · L1 22uH (unmatched) · D2 MBRA140 (unmatched) · [C11 10uF](https://oom.lt/electronic_capacitor_1206_10_micro_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · C10 47uF (unmatched) |
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Sew tabs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eefb8e&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0054](../functional_block_connector_sew_tab/example/example_0054/README.md) | U$1 SEWTAP10 (unmatched) · U$2 SEWTAP10 (unmatched) · U$3 SEWTAP10 (unmatched) · U$4 SEWTAP10 (unmatched) · U$5 SEWTAP10 (unmatched) |
-| [B4 · Battery](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eefb8e&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [battery](../../navigation/functional_block/connector/battery/README.md) / [example_0078](../functional_block_connector_battery/example/example_0078/README.md) | JP1 LiPo (unmatched) |
-
-### Indicator blocks
+<a name="circuit-2"></a>
+### Sew tabs · U$1 · SEWTAP10
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eefb8e&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0928](../functional_block_indicator_activity/example/example_0928/README.md) | [LED1 Red](https://oom.lt/electronic_led_1206_red) · [R1 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+| [B2 · Sew tabs · U$1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eefb8e&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0054](../functional_block_connector_sew_tab/example/example_0054/README.md) | U$1 SEWTAP10 (unmatched) · U$2 SEWTAP10 (unmatched) · U$3 SEWTAP10 (unmatched) · U$4 SEWTAP10 (unmatched) · U$5 SEWTAP10 (unmatched) |
 
-### Protection blocks
+<a name="circuit-3"></a>
+### Activity · LED1 · Red
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Overcurrent](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eefb8e&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [overcurrent](../../navigation/functional_block/protection/overcurrent/README.md) / [example_0081](../functional_block_protection_overcurrent/example/example_0081/README.md) | UNK100MA0 PTC (unmatched) |
-| [B7 · Series diode](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eefb8e&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [series_diode](../../navigation/functional_block/protection/series_diode/README.md) / [example_0009](../functional_block_protection_series_diode/example/example_0009/README.md) | D1 MBRA140 (unmatched) |
+| [B3 · Activity · LED1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eefb8e&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0928](../functional_block_indicator_activity/example/example_0928/README.md) | [LED1 Red](https://oom.lt/electronic_led_1206_red) · [R1 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+
+<a name="circuit-4"></a>
+### Power · JST · JP1 · 2 pads · 2 mm
+
+The connector carries power.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Power · JST · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eefb8e&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [battery](../../navigation/functional_block/connector/battery/README.md) / [example_0078](../functional_block_connector_battery/example/example_0078/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [jst](../../navigation/functional_block/connector/power/jst/README.md) / [2_mm](../../navigation/functional_block/connector/power/jst/2_mm/README.md) | JP1 LiPo (unmatched) |
+
+<a name="circuit-5"></a>
+### Input switch · S1 · AYZ0202
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Input switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eefb8e&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [input_switch](../../navigation/functional_block/power_supply/input_switch/README.md) / [example_0039](../functional_block_power_supply_input_switch/example/example_0039/README.md) | S1 AYZ0202 (unmatched) |
+
+<a name="circuit-6"></a>
+### Overcurrent · UNK100MA0 · PTC
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Overcurrent · UNK100MA0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eefb8e&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [overcurrent](../../navigation/functional_block/protection/overcurrent/README.md) / [example_0081](../functional_block_protection_overcurrent/example/example_0081/README.md) | UNK100MA0 PTC (unmatched) |
+
+<a name="circuit-7"></a>
+### Series diode · D1 · MBRA140
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Series diode · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eefb8e&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [series_diode](../../navigation/functional_block/protection/series_diode/README.md) / [example_0009](../functional_block_protection_series_diode/example/example_0009/README.md) | D1 MBRA140 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **16 of 18 eligible references (88.9%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 34 other references. The PCB contains 43 footprints. The last render placed 10 component models.
+OOMP matched **16 of 18 eligible references (88.9%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 34 other references. The PCB contains 43 footprints. The last render placed 10 component models. Check model coverage for Q2, C5, R1, Q1, U1, K2. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -75,47 +75,59 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69b36d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_soldered_electronics_pir_movement_sensor_board_hardware_design_sensor_pir_movement_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [soldered_electronics](../../navigation/board_pattern/sensor_breakout/soldered_electronics/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [example_0029](../board_pattern_sensor_breakout/example/example_0029/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="PIR Movement Sensor modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="PIR Movement Sensor modules">](oomp_normalized/presentation/module_square.svg)
 
-[Power supply](#power-supply-blocks) | [Analog](#analog-blocks) | [Clock](#clock-blocks) | [Sensor](#sensor-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Input bypass capacitor](../component_role_power_supply_input_bypass_capacitor/example/example_0240/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0381/README.md) · [Output bypass capacitor](../component_role_power_supply_output_bypass_capacitor/example/example_0249/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0326/README.md) |
 
-### Power supply blocks
+[Linear regulator](#circuit-1) | [Transistor](#circuit-2) | [Timer](#circuit-3) | [Motion sensor](#circuit-4) | [Strap](#circuit-5) | [Power and data header](#circuit-6)
+
+<a name="circuit-1"></a>
+### Linear regulator · U2 · SE5218
+
+A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · PIR supply](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69b36d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [se5218](../../navigation/functional_block/power_supply/linear_regulator/se5218/README.md) / [example_0001](../functional_block_power_supply_linear_regulator_se5218/example/example_0001/README.md) | [U2 SE5218](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_se5218) · [C1 2u2](https://oom.lt/electronic_capacitor_0603_2_2_micro_farad) · [C2 2u2](https://oom.lt/electronic_capacitor_0603_2_2_micro_farad) · JP1 SMD-JUMPER-CONNECTED_TRACE_SLODERMASK (unmatched) |
+| [B1 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69b36d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [se5218](../../navigation/functional_block/power_supply/linear_regulator/se5218/README.md) / [example_0001](../functional_block_power_supply_linear_regulator_se5218/example/example_0001/README.md)<br>↳ Input bypass · C1 2u2 · Net-(U2-EN) to GND<br>↳ Output bypass · C2 2u2 · 3V3 to GND | [U2 SE5218](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_se5218) · [C1 2u2](https://oom.lt/electronic_capacitor_0603_2_2_micro_farad) · [C2 2u2](https://oom.lt/electronic_capacitor_0603_2_2_micro_farad) · JP1 SMD-JUMPER-CONNECTED_TRACE_SLODERMASK (unmatched) |
 
-### Analog blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Trigger stage](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69b36d&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0126](../functional_block_analog_transistor/example/example_0126/README.md) | [Q1 NMOS](https://oom.lt/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode) · [R2 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [Q2 PNP](https://oom.lt/electronic_transistor_sot_23_bipolar_pnp) · [R4 10R](https://oom.lt/electronic_resistor_0603_10_ohm) |
-
-### Clock blocks
+<a name="circuit-2"></a>
+### Transistor · Q1 · NMOS
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Delay circuit](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69b36d&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [timer](../../navigation/functional_block/clock/timer/README.md) / [ne555](../../navigation/functional_block/clock/timer/ne555/README.md) / [example_0001](../functional_block_clock_timer_ne555/example/example_0001/README.md) | [U3 NE555DR](https://oom.lt/electronic_ic_timer_555_timer_soic_8_texas_instruments_ne555dr) · R1 TC33X-2-105E (unmatched) · [R3 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) · [C5 EMZR160ARA681MHA0G](https://oom.lt/electronic_capacitor_8_mm_diameter_14_5_mm_tall_electrolytic_680_micro_farad_16_volt) · [C4 10n](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [C3 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B2 · Transistor · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69b36d&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0126](../functional_block_analog_transistor/example/example_0126/README.md) | [Q1 NMOS](https://oom.lt/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode) · [R2 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [Q2 PNP](https://oom.lt/electronic_transistor_sot_23_bipolar_pnp) · [R4 10R](https://oom.lt/electronic_resistor_0603_10_ohm) |
 
-### Sensor blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B4 · AM312](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69b36d&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [am312](../../navigation/functional_block/sensor/motion/am312/README.md) / [example_0001](../functional_block_sensor_motion_am312/example/example_0001/README.md) | [U1 AM312](https://oom.lt/electronic_sensor_pir_3_pin_am312) |
-
-### Configuration blocks
+<a name="circuit-3"></a>
+### Timer · U3 · NE555DR
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69b36d&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0414](../functional_block_configuration_strap/example/example_0414/README.md) | JP2 SMD_JUMPER (unmatched) |
+| [B3 · Timer · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69b36d&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [timer](../../navigation/functional_block/clock/timer/README.md) / [ne555](../../navigation/functional_block/clock/timer/ne555/README.md) / [example_0001](../functional_block_clock_timer_ne555/example/example_0001/README.md)<br>↳ Local bypass · C3 100n · 5V to GND | [U3 NE555DR](https://oom.lt/electronic_ic_timer_555_timer_soic_8_texas_instruments_ne555dr) · R1 TC33X-2-105E (unmatched) · [R3 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) · [C5 EMZR160ARA681MHA0G](https://oom.lt/electronic_capacitor_8_mm_diameter_14_5_mm_tall_electrolytic_680_micro_farad_16_volt) · [C4 10n](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [C3 100n](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
-### Connector blocks
+<a name="circuit-4"></a>
+### Motion sensor · U1 · AM312
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · PIR direct and timed outputs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69b36d&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1309](../functional_block_connector_header/example/example_1309/README.md) | [K1 HEADER_MALE_4X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B4 · Motion sensor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69b36d&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [am312](../../navigation/functional_block/sensor/motion/am312/README.md) / [example_0001](../functional_block_sensor_motion_am312/example/example_0001/README.md) | [U1 AM312](https://oom.lt/electronic_sensor_pir_3_pin_am312) |
+
+<a name="circuit-5"></a>
+### Strap · JP2 · SMD_JUMPER
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Strap · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69b36d&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0414](../functional_block_configuration_strap/example/example_0414/README.md) | JP2 SMD_JUMPER (unmatched) |
+
+<a name="circuit-6"></a>
+### Power and data header · K1 · 4 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Power and data header · K1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69b36d&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1309](../functional_block_connector_header/example/example_1309/README.md)<br>K1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [K1 HEADER_MALE_4X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

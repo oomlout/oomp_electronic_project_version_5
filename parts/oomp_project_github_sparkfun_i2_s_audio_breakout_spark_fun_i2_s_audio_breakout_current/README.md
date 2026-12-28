@@ -52,30 +52,44 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=56df63) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_i2_s_audio_breakout_spark_fun_i2_s_audio_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [sparkfun](../../navigation/board_pattern/audio/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0020](../board_pattern_audio/example/example_0020/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun I2 S Audio Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun I2 S Audio Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Audio](#audio-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²S](../interface_audio_i2s/example/example_0011/README.md) |
+| [Component role](../component_role/README.md) | [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0317/README.md) |
 
-### Audio blocks
+[Amplifier](#circuit-1) | [Mode](#circuit-2) | [I²S header](#circuit-3) | [Terminal](#circuit-4)
+
+<a name="circuit-1"></a>
+### Amplifier · IC1 · MAX98357A
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · MAX98357A](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=56df63&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [example_0044](../functional_block_audio_amplifier/example/example_0044/README.md) | IC1 MAX98357A (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B1 · Amplifier · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=56df63&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [example_0044](../functional_block_audio_amplifier/example/example_0044/README.md)<br>↳ Local bypass · C1 10uF · VDD to GND<br>↳ Local bypass · C2 0.1uF · VDD to GND | IC1 MAX98357A (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
-### Configuration blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · SD options](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=56df63&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode](../../navigation/functional_block/configuration/mode/README.md) / [example_0051](../functional_block_configuration_mode/example/example_0051/README.md) | JP1 JUMPER-SMT_3_NO_NO-SILK (unmatched) · [R1 300k](https://oom.lt/electronic_resistor_0603_300000_ohm) · JP2 JUMPER-SMT_2_NC_TRACE_NO-SILK (unmatched) · [R2 1M](https://oom.lt/electronic_resistor_0603_1000000_ohm) |
-
-### Connector blocks
+<a name="circuit-2"></a>
+### Mode · JP1 · JUMPER-SMT_3_NO_NO-SILK
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · I²S speaker driver](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=56df63&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1873](../functional_block_connector_header/example/example_1873/README.md) | [J2 CONN_07NO_SILK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
-| [B4 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=56df63&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0192](../functional_block_connector_terminal/example/example_0192/README.md) | J1 CONN_023.5MM-NO_SILK (unmatched) |
+| [B2 · Mode · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=56df63&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode](../../navigation/functional_block/configuration/mode/README.md) / [example_0051](../functional_block_configuration_mode/example/example_0051/README.md) | JP1 JUMPER-SMT_3_NO_NO-SILK (unmatched) · [R1 300k](https://oom.lt/electronic_resistor_0603_300000_ohm) · JP2 JUMPER-SMT_2_NC_TRACE_NO-SILK (unmatched) · [R2 1M](https://oom.lt/electronic_resistor_0603_1000000_ohm) |
+
+<a name="circuit-3"></a>
+### I²S header · J2 · 7 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · I²S header · J2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=56df63&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1873](../functional_block_connector_header/example/example_1873/README.md)<br>J2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2s](../../navigation/functional_block/connector/i2s/README.md) / [header](../../navigation/functional_block/connector/i2s/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/i2s/header/2_54_mm/README.md) | [J2 CONN_07NO_SILK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+
+<a name="circuit-4"></a>
+### Terminal · J1 · CONN_023.5MM-NO_SILK
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Terminal · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=56df63&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0192](../functional_block_connector_terminal/example/example_0192/README.md) | J1 CONN_023.5MM-NO_SILK (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

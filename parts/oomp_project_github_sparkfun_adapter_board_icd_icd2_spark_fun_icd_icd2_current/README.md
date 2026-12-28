@@ -46,18 +46,25 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a86dd) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_adapter_board_icd_icd2_spark_fun_icd_icd2_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [sparkfun](../../navigation/board_pattern/passive_adapter/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [example_0025](../board_pattern_passive_adapter/example/example_0025/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun ICD ICD2 modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun ICD ICD2 modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks)
+[Header](#circuit-1) | [Modular](#circuit-2)
 
-### Connector blocks
+<a name="circuit-1"></a>
+### Header · HEADERS0 · 6 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a86dd&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2153](../functional_block_connector_header/example/example_2153/README.md) | HEADERS0 M06POLAR (unmatched) |
-| [B2 · Modular](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a86dd&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [modular](../../navigation/functional_block/connector/modular/README.md) / [example_0023](../functional_block_connector_modular/example/example_0023/README.md) | RJ11 RJ11-6PTH (unmatched) |
+| [B1 · Header · HEADERS0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a86dd&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2153](../functional_block_connector_header/example/example_2153/README.md)<br>HEADERS0 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/unclassified/header/2_54_mm/README.md) | HEADERS0 M06POLAR (unmatched) |
+
+<a name="circuit-2"></a>
+### Modular · RJ11 · RJ11-6PTH
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Modular · RJ11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a86dd&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [modular](../../navigation/functional_block/connector/modular/README.md) / [example_0023](../functional_block_connector_modular/example/example_0023/README.md) | RJ11 RJ11-6PTH (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

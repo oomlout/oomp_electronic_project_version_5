@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **13 of 19 eligible references (68.4%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 22 other references. The PCB contains 28 footprints. The last render placed 7 component models.
+OOMP matched **13 of 19 eligible references (68.4%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 22 other references. The PCB contains 28 footprints. The last render placed 7 component models. Check model coverage for JP7, LED1, JP6, JP8, JP9, U1, JP5, Q1. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -74,39 +74,65 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff5647) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_at42_qt1010_capacitive_touch_breakout_at42_qt1010_capacitive_touch_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [touch](../../navigation/board_pattern/input/touch/README.md) / [sparkfun](../../navigation/board_pattern/input/touch/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [touch](../../navigation/board_pattern/input/touch/README.md) / [example_0007](../board_pattern_input_touch/example/example_0007/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="AT42 QT1010 Capacitive Touch Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="AT42 QT1010 Capacitive Touch Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Input](#input-blocks) | [Indicator](#indicator-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0833/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0930/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0922/README.md) |
 
-### Input blocks
+[Touch](#circuit-1) | [Activity](#circuit-2) | [Mode](#circuit-3) | [Signal link](#circuit-4) | [Contact](#circuit-5) | [Data only header](#circuit-6) | [Power and data header](#circuit-7)
+
+<a name="circuit-1"></a>
+### Touch · U1 · AT42QT1010 - UDFN
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Touch sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff5647&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [touch](../../navigation/functional_block/input/touch/README.md) / [at42qt1010](../../navigation/functional_block/input/touch/at42qt1010/README.md) / [example_0002](../functional_block_input_touch_at42qt1010/example/example_0002/README.md) | U1 AT42QT1010 - UDFN (unmatched) · [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C2 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B1 · Touch · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff5647&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [touch](../../navigation/functional_block/input/touch/README.md) / [at42qt1010](../../navigation/functional_block/input/touch/at42qt1010/README.md) / [example_0002](../functional_block_input_touch_at42qt1010/example/example_0002/README.md)<br>↳ Local bypass · C1 0.1uF · VCC to GND | U1 AT42QT1010 - UDFN (unmatched) · [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C2 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
-### Indicator blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · LED sink](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff5647&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0993](../functional_block_indicator_activity/example/example_0993/README.md) | [LED1 Green](https://oom.lt/electronic_led_1206_bottom_green) · [R3 200](https://oom.lt/electronic_resistor_0603_200_ohm) · Q1 600mA/40V (unmatched) · [R2 2.2k](https://oom.lt/electronic_resistor_0603_2200_ohm) · [C3 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) |
-
-### Configuration blocks
+<a name="circuit-2"></a>
+### Activity · LED1 · Green
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Mode](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff5647&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode](../../navigation/functional_block/configuration/mode/README.md) / [example_0066](../functional_block_configuration_mode/example/example_0066/README.md) | JP8 JUMPER-SMT_3_1-NC_PASTE_SILK (unmatched) |
-| [B4 · Signal link](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff5647&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [signal_link](../../navigation/functional_block/configuration/signal_link/README.md) / [example_0036](../functional_block_configuration_signal_link/example/example_0036/README.md) | JP7 JUMPER-SMT_2_NC_PASTE_SILK (unmatched) |
+| [B2 · Activity · LED1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff5647&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0993](../functional_block_indicator_activity/example/example_0993/README.md) | [LED1 Green](https://oom.lt/electronic_led_1206_bottom_green) · [R3 200](https://oom.lt/electronic_resistor_0603_200_ohm) · Q1 600mA/40V (unmatched) · [R2 2.2k](https://oom.lt/electronic_resistor_0603_2200_ohm) · [C3 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) |
 
-### Connector blocks
+<a name="circuit-3"></a>
+### Mode · JP8 · JUMPER-SMT_3_1-NC_PASTE_SILK
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff5647&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0457](../functional_block_connector_contact/example/example_0457/README.md) | JP9 M01SMD-4.5X1.5 (unmatched) |
-| [B6 · Sensor plate](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff5647&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_3042](../functional_block_connector_header/example/example_3042/README.md) | [JP5 CONN_01](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
-| [B7 · Touch output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff5647&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_3043](../functional_block_connector_header/example/example_3043/README.md) | [J1 CONN_04](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
-| [B8 · Touch output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff5647&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_3044](../functional_block_connector_header/example/example_3044/README.md) | JP6 SMD (unmatched) |
+| [B3 · Mode · JP8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff5647&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode](../../navigation/functional_block/configuration/mode/README.md) / [example_0066](../functional_block_configuration_mode/example/example_0066/README.md) | JP8 JUMPER-SMT_3_1-NC_PASTE_SILK (unmatched) |
+
+<a name="circuit-4"></a>
+### Signal link · JP7 · JUMPER-SMT_2_NC_PASTE_SILK
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Signal link · JP7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff5647&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [signal_link](../../navigation/functional_block/configuration/signal_link/README.md) / [example_0036](../functional_block_configuration_signal_link/example/example_0036/README.md) | JP7 JUMPER-SMT_2_NC_PASTE_SILK (unmatched) |
+
+<a name="circuit-5"></a>
+### Contact · JP9 · M01SMD-4.5X1.5
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Contact · JP9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff5647&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0457](../functional_block_connector_contact/example/example_0457/README.md) | JP9 M01SMD-4.5X1.5 (unmatched) |
+
+<a name="circuit-6"></a>
+### Data only header · JP5 · 1 pads
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Data only header · JP5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff5647&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_3042](../functional_block_connector_header/example/example_3042/README.md)<br>JP5 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) | [JP5 CONN_01](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+
+<a name="circuit-7"></a>
+### Power and data header · 2 × 4 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Power and data header · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff5647&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_3043](../functional_block_connector_header/example/example_3043/README.md)<br>J1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [J1 CONN_04](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B8 · Power and data header · JP6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff5647&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_3044](../functional_block_connector_header/example/example_3044/README.md)<br>JP6 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | JP6 SMD (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

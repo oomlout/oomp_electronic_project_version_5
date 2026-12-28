@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **1 of 7 eligible references (14.3%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 12 other references. The PCB contains 10 footprints. The last render placed 1 component models.
+OOMP matched **1 of 7 eligible references (14.3%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 12 other references. The PCB contains 10 footprints. The last render placed 1 component model. Check model coverage for R2, Q1, BAT0, IC3, R1, C1.
 
 ### Matched parts
 
@@ -74,42 +74,62 @@ The last fabrication report lists **58 DRC violations** (1 errors and 57 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fbea0) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_ds1307_breakout_board_ds1307_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [clock](../../navigation/board_pattern/clock/README.md) / [realtime](../../navigation/board_pattern/clock/realtime/README.md) / [i2c](../../navigation/board_pattern/clock/realtime/i2c/README.md) / [adafruit](../../navigation/board_pattern/clock/realtime/i2c/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [clock](../../navigation/board_pattern/clock/README.md) / [realtime](../../navigation/board_pattern/clock/realtime/README.md) / [i2c](../../navigation/board_pattern/clock/realtime/i2c/README.md) / [example_0001](../board_pattern_clock_realtime_i2c/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="DS1307 modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="DS1307 modules">](oomp_normalized/presentation/module_square.svg)
 
-[Communication](#communication-blocks) | [Clock](#clock-blocks) | [Battery](#battery-blocks) | [Connector](#connector-blocks) | [Power supply](#power-supply-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0069/README.md) |
+| [Component role](../component_role/README.md) | [I²C bus pull-up resistor](../component_role_communication_i2c_bus_pull_up_resistor/example/example_0033/README.md) |
 
-### Communication blocks
+[Pullups · I²C](#circuit-1) | [Realtime](#circuit-2) | [Coin cell](#circuit-3) | [Crystal](#circuit-4) | [I²C header](#circuit-5) | [VCC rail bypass](#circuit-6)
+
+<a name="circuit-1"></a>
+### Pullups · I²C · R2 · 2.2K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fbea0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0006](../functional_block_communication_i2c_pullups/example/example_0006/README.md) | R2 2.2K (unmatched) · R1 2.2k (unmatched) |
+| [B1 · Pullups · I²C · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fbea0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0006](../functional_block_communication_i2c_pullups/example/example_0006/README.md) | R2 2.2K (unmatched) · R1 2.2k (unmatched) |
 
-### Clock blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · DS1307](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fbea0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [realtime](../../navigation/functional_block/clock/realtime/README.md) / [ds1307](../../navigation/functional_block/clock/realtime/ds1307/README.md) / [example_0001](../functional_block_clock_realtime_ds1307/example/example_0001/README.md) | IC3 DS1307 (unmatched) |
-| [B4 · Crystal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fbea0&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [crystal](../../navigation/functional_block/clock/crystal/README.md) / [example_0007](../functional_block_clock_crystal/example/example_0007/README.md) | Q1 32.768 (unmatched) |
-
-### Battery blocks
+<a name="circuit-2"></a>
+### Realtime · IC3 · DS1307
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Coin cell](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fbea0&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [example_0002](../functional_block_battery_coin_cell/example/example_0002/README.md) | BAT0 CR1220 (unmatched) |
+| [B2 · Realtime · IC3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fbea0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [realtime](../../navigation/functional_block/clock/realtime/README.md) / [ds1307](../../navigation/functional_block/clock/realtime/ds1307/README.md) / [example_0001](../functional_block_clock_realtime_ds1307/example/example_0001/README.md) | IC3 DS1307 (unmatched) |
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B5 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fbea0&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0084](../functional_block_connector_header/example/example_0084/README.md) | [JP2 PINHD-1X5](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
-
-### Power supply blocks
+<a name="circuit-3"></a>
+### Coin cell · BAT0 · CR1220
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fbea0&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0052](../functional_block_power_supply_bypass/example/example_0052/README.md) | C1 0.1uF (unmatched) |
+| [B3 · Coin cell · BAT0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fbea0&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [example_0002](../functional_block_battery_coin_cell/example/example_0002/README.md) | BAT0 CR1220 (unmatched) |
+
+<a name="circuit-4"></a>
+### Crystal · Q1 · 32.768
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Crystal · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fbea0&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [crystal](../../navigation/functional_block/clock/crystal/README.md) / [example_0007](../functional_block_clock_crystal/example/example_0007/README.md) | Q1 32.768 (unmatched) |
+
+<a name="circuit-5"></a>
+### I²C header · JP2 · 5 pads · 2.54 mm
+
+This connector exposes the I²C clock and data lines.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · I²C header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fbea0&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0084](../functional_block_connector_header/example/example_0084/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [header](../../navigation/functional_block/connector/i2c/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/i2c/header/2_54_mm/README.md) | [JP2 PINHD-1X5](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+
+<a name="circuit-6"></a>
+### VCC rail bypass · C1 · 0.1uF
+
+A bypass capacitor sits between a rail and its return.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · VCC rail bypass · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fbea0&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0052](../functional_block_power_supply_bypass/example/example_0052/README.md) | C1 0.1uF (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

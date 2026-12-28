@@ -45,23 +45,25 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=301799) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_lily_pad_coin_cell_battery_holder_20mm_spark_fun_lily_pad_coincell_battery_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [coin_cell](../../navigation/board_pattern/battery/coin_cell/README.md) / [sparkfun](../../navigation/board_pattern/battery/coin_cell/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [coin_cell](../../navigation/board_pattern/battery/coin_cell/README.md) / [example_0002](../board_pattern_battery_coin_cell/example/example_0002/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Lily Pad Coincell Battery modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Lily Pad Coincell Battery modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks) | [Battery](#battery-blocks)
+[Sew tabs](#circuit-1) | [Coin cell](#circuit-2)
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Sew tabs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=301799&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0033](../functional_block_connector_sew_tab/example/example_0033/README.md) | U$1 SEWTAP6 (unmatched) · U$2 SEWTAP6 (unmatched) · U$3 SEWTAP6 (unmatched) · U$4 SEWTAP6 (unmatched) |
-
-### Battery blocks
+<a name="circuit-1"></a>
+### Sew tabs · U$1 · SEWTAP6
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Coin cell](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=301799&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [example_0021](../functional_block_battery_coin_cell/example/example_0021/README.md) | BAT1 20mm coincell (unmatched) |
+| [B1 · Sew tabs · U$1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=301799&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0033](../functional_block_connector_sew_tab/example/example_0033/README.md) | U$1 SEWTAP6 (unmatched) · U$2 SEWTAP6 (unmatched) · U$3 SEWTAP6 (unmatched) · U$4 SEWTAP6 (unmatched) |
+
+<a name="circuit-2"></a>
+### Coin cell · BAT1 · 20mm coincell
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Coin cell · BAT1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=301799&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [example_0021](../functional_block_battery_coin_cell/example/example_0021/README.md) | BAT1 20mm coincell (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

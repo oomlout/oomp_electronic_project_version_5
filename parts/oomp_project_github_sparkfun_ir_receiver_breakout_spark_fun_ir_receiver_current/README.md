@@ -49,31 +49,46 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0cdff) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_ir_receiver_breakout_spark_fun_ir_receiver_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [sparkfun](../../navigation/board_pattern/sensor_breakout/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [example_0054](../board_pattern_sensor_breakout/example/example_0054/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun IR Receiver modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun IR Receiver modules">](oomp_normalized/presentation/module_square.svg)
 
-[Sensor](#sensor-blocks) | [Analog](#analog-blocks) | [Connector](#connector-blocks)
+[Optical sensor](#circuit-1) | [Capacitor](#circuit-2) | [Rail bias](#circuit-3) | [Series resistor](#circuit-4) | [Power and data header](#circuit-5)
 
-### Sensor blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · IRRECEIVERSMD](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0cdff&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [ir_receiver](../../navigation/functional_block/sensor/optical/ir_receiver/README.md) / [example_0001](../functional_block_sensor_optical_ir_receiver/example/example_0001/README.md) | U1 IRRECEIVERSMD (unmatched) · [C1 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
-
-### Analog blocks
+<a name="circuit-1"></a>
+### Optical sensor · U1 · IRRECEIVERSMD
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0cdff&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_1453](../functional_block_analog_capacitor/example/example_1453/README.md) | [C2 47nF](https://oom.lt/electronic_capacitor_0603_47_nano_farad) |
-| [B3 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0cdff&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1700](../functional_block_analog_rail_bias/example/example_1700/README.md) | [R2 2.2k](https://oom.lt/electronic_resistor_0603_2200_ohm) |
-| [B4 · Series resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0cdff&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [series_resistor](../../navigation/functional_block/analog/series_resistor/README.md) / [example_0044](../functional_block_analog_series_resistor/example/example_0044/README.md) | [R1 100](https://oom.lt/electronic_resistor_0603_100_ohm) |
+| [B1 · Optical sensor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0cdff&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [ir_receiver](../../navigation/functional_block/sensor/optical/ir_receiver/README.md) / [example_0001](../functional_block_sensor_optical_ir_receiver/example/example_0001/README.md) | U1 IRRECEIVERSMD (unmatched) · [C1 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
-### Connector blocks
+<a name="circuit-2"></a>
+### Capacitor · C2 · 47nF
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0cdff&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2499](../functional_block_connector_header/example/example_2499/README.md) | [JP1 M03PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B2 · Capacitor · C2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0cdff&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_1453](../functional_block_analog_capacitor/example/example_1453/README.md) | [C2 47nF](https://oom.lt/electronic_capacitor_0603_47_nano_farad) |
+
+<a name="circuit-3"></a>
+### Rail bias · R2 · 2.2k
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Rail bias · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0cdff&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1700](../functional_block_analog_rail_bias/example/example_1700/README.md) | [R2 2.2k](https://oom.lt/electronic_resistor_0603_2200_ohm) |
+
+<a name="circuit-4"></a>
+### Series resistor · R1 · 100
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Series resistor · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0cdff&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [series_resistor](../../navigation/functional_block/analog/series_resistor/README.md) / [example_0044](../functional_block_analog_series_resistor/example/example_0044/README.md) | [R1 100](https://oom.lt/electronic_resistor_0603_100_ohm) |
+
+<a name="circuit-5"></a>
+### Power and data header · JP1 · 3 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Power and data header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0cdff&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2499](../functional_block_connector_header/example/example_2499/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP1 M03PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

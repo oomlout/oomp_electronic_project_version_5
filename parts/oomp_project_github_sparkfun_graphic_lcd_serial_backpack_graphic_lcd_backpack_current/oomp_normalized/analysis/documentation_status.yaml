@@ -9,12 +9,22 @@ function:
 function_source: inferred
 complexity: moderate
 interface:
-- SPI
-- UART
-form_factor:
-- Landscape
-block_part_id: []
-functional_blocks: pending
+- interface_digital_spi
+- interface_digital_uart
+form_factor: []
+block_part_id:
+- functional_block_clock_resonator
+- functional_block_configuration_pulldown
+- functional_block_connector_display
+- functional_block_connector_uart
+- functional_block_controller_microcontroller_atmega168
+- functional_block_drive_backlight
+- functional_block_input_potentiometer
+- functional_block_power_supply_linear_regulator
+- functional_block_programming_debug_port
+- functional_block_programming_reset_bias
+- functional_block_test_contact
+functional_blocks: available
 width: 51.3842
 height: 28.194
 components: 16
@@ -77,14 +87,17 @@ status:
     - parts/oomp_project_github_sparkfun_graphic_lcd_serial_backpack_graphic_lcd_backpack_current/oomp_normalized/mcp_assets/routing.json
     next_action: Resolve blank pin nets against the schematic.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_sparkfun_graphic_lcd_serial_backpack_graphic_lcd_backpack_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_sparkfun_graphic_lcd_serial_backpack_graphic_lcd_backpack_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_sparkfun_graphic_lcd_serial_backpack_graphic_lcd_backpack_current/oomp_normalized/presentation/previews/survey.webp
     - parts/oomp_project_github_sparkfun_graphic_lcd_serial_backpack_graphic_lcd_backpack_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_sparkfun_graphic_lcd_serial_backpack_graphic_lcd_backpack_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -93,3 +106,13 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Landscape
+connector_standard: []
+component_role:
+- component_role_power_supply_local_bypass_capacitor
+- component_role_power_supply_output_bypass_capacitor
+- component_role_power_supply_regulating_element
+- component_role_programming_reset_bias_resistor
+board_pattern:
+- board_pattern_display_breakout_uart

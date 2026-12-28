@@ -51,25 +51,43 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=89e5b9) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_stemma_speaker_pcb_adafruit_stemma_speaker_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [adafruit](../../navigation/board_pattern/audio/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0027](../board_pattern_audio/example/example_0027/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit STEMMA Speaker modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit STEMMA Speaker modules">](oomp_normalized/presentation/module_square.svg)
 
-[Audio](#audio-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0496/README.md) |
 
-### Audio blocks
+[Amplifier](#circuit-1) | [Sew tabs](#circuit-2) | [Audio](#circuit-3) | [Power and data · JST PH](#circuit-4)
+
+<a name="circuit-1"></a>
+### Amplifier · U5 · PAM8302AASCR
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · PAM8302 input](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=89e5b9&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [example_0020](../functional_block_audio_amplifier/example/example_0020/README.md) | U5 PAM8302AASCR (unmatched) · VR2 10K trim (unmatched) · [C13 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C9 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [R13 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [R12 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [C15 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B1 · Amplifier · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=89e5b9&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [example_0020](../functional_block_audio_amplifier/example/example_0020/README.md)<br>↳ Local bypass · C15 10uF · VDD to GND | U5 PAM8302AASCR (unmatched) · VR2 10K trim (unmatched) · [C13 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C9 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [R13 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [R12 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [C15 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
-### Connector blocks
+<a name="circuit-2"></a>
+### Sew tabs · TP1 · SEWTAPPCB_ALLIGATOR
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Sew tabs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=89e5b9&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0010](../functional_block_connector_sew_tab/example/example_0010/README.md) | TP1 SEWTAPPCB_ALLIGATOR (unmatched) · TP2 SEWTAPPCB_ALLIGATOR (unmatched) · TP3 SEWTAPPCB_ALLIGATOR (unmatched) |
-| [B3 · Audio](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=89e5b9&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [audio](../../navigation/functional_block/connector/audio/README.md) / [example_0018](../functional_block_connector_audio/example/example_0018/README.md) | U$13 CON_MOLEX_2P (unmatched) |
-| [B4 · Jst](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=89e5b9&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0034](../functional_block_connector_jst/example/example_0034/README.md) | SENSE0 JST PH 3 (unmatched) |
+| [B2 · Sew tabs · TP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=89e5b9&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0010](../functional_block_connector_sew_tab/example/example_0010/README.md) | TP1 SEWTAPPCB_ALLIGATOR (unmatched) · TP2 SEWTAPPCB_ALLIGATOR (unmatched) · TP3 SEWTAPPCB_ALLIGATOR (unmatched) |
+
+<a name="circuit-3"></a>
+### Audio · U$13 · CON_MOLEX_2P
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Audio · U$13](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=89e5b9&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [audio](../../navigation/functional_block/connector/audio/README.md) / [example_0018](../functional_block_connector_audio/example/example_0018/README.md) | U$13 CON_MOLEX_2P (unmatched) |
+
+<a name="circuit-4"></a>
+### Power and data · JST PH · SENSE0 · 3 pads · 2 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Power and data · JST PH · SENSE0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=89e5b9&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0034](../functional_block_connector_jst/example/example_0034/README.md)<br>SENSE0 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [jst](../../navigation/functional_block/connector/power_and_data/jst/README.md) / [ph](../../navigation/functional_block/connector/power_and_data/jst/ph/README.md) / [2_mm](../../navigation/functional_block/connector/power_and_data/jst/ph/2_mm/README.md) | SENSE0 JST PH 3 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

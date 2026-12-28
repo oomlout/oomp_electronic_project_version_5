@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **15 of 19 eligible references (78.9%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 89 other references. The PCB contains 96 footprints. The last render placed 11 component models.
+OOMP matched **15 of 19 eligible references (78.9%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 89 other references. The PCB contains 96 footprints. The last render placed 11 component models. Check model coverage for U3, D2, X2, X1. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -78,41 +78,79 @@ The last fabrication report lists **149 DRC violations** (66 errors and 83 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5586cc) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_terminal_block_bff_pcb_adafruit_terminal_block_bff_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [charger](../../navigation/board_pattern/battery/charger/README.md) / [terminal_breakout](../../navigation/board_pattern/battery/charger/terminal_breakout/README.md) / [adafruit](../../navigation/board_pattern/battery/charger/terminal_breakout/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [charger](../../navigation/board_pattern/battery/charger/README.md) / [terminal_breakout](../../navigation/board_pattern/battery/charger/terminal_breakout/README.md) / [example_0001](../board_pattern_battery_charger_terminal_breakout/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit Terminal Block BFF modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Terminal Block BFF modules">](oomp_normalized/presentation/module_square.svg)
 
-[Battery](#battery-blocks) | [Connector](#connector-blocks) | [Indicator](#indicator-blocks) | [Power supply](#power-supply-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0354/README.md) · [SPI](../interface_digital_spi/example/example_0159/README.md) · [UART](../interface_digital_uart/example/example_0184/README.md) |
+| [Connector standard](../connector_standard/README.md) | [STEMMA QT](../connector_standard_i2c_stemma_qt/example/example_0092/README.md) |
+| [Component role](../component_role/README.md) | [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0312/README.md) |
 
-### Battery blocks
+[Charger](#circuit-1) | [Charge program](#circuit-2) | [I²C · JST SH](#circuit-3) | [Activity](#circuit-4) | [Power · JST PH](#circuit-5) | [Socket](#circuit-6) | [Terminal](#circuit-7) | [Rail isolation](#circuit-8)
+
+<a name="circuit-1"></a>
+### Charger · U3 · MCP73831T-2ACI/OT
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · MCP73831](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5586cc&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charger](../../navigation/functional_block/battery/charger/README.md) / [mcp73831](../../navigation/functional_block/battery/charger/mcp73831/README.md) / [example_0011](../functional_block_battery_charger_mcp73831/example/example_0011/README.md) | U3 MCP73831T-2ACI/OT (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C20 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · SJ2 SOLDERJUMPER_CLOSED (unmatched) |
-| [B2 · PROG network](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5586cc&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charge_program](../../navigation/functional_block/battery/charge_program/README.md) / [example_0007](../functional_block_battery_charge_program/example/example_0007/README.md) | [R8 5.1K](https://oom.lt/electronic_resistor_0402_5100_ohm) · [R1 5.1K](https://oom.lt/electronic_resistor_0402_5100_ohm) · SJ1 SOLDERJUMPER (unmatched) |
+| [B1 · Charger · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5586cc&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charger](../../navigation/functional_block/battery/charger/README.md) / [mcp73831](../../navigation/functional_block/battery/charger/mcp73831/README.md) / [example_0011](../functional_block_battery_charger_mcp73831/example/example_0011/README.md)<br>↳ Local bypass · C20 10uF · VBAT to GND | U3 MCP73831T-2ACI/OT (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C20 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · SJ2 SOLDERJUMPER_CLOSED (unmatched) |
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B3 · I2C access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5586cc&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [stemma_qt](../../navigation/functional_block/connector/i2c/stemma_qt/README.md) / [example_0179](../functional_block_connector_i2c_stemma_qt/example/example_0179/README.md) | [CONN1 STEMMA_I2C_QT](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) |
-| [B6 · Battery](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5586cc&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [battery](../../navigation/functional_block/connector/battery/README.md) / [example_0014](../functional_block_connector_battery/example/example_0014/README.md) | X2 JSTPH (unmatched) |
-| [B7 · Socket](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5586cc&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [socket](../../navigation/functional_block/connector/socket/README.md) / [example_0001](../functional_block_connector_socket/example/example_0001/README.md) | X1 QTPY_SOCKET_DUAL_SMT (unmatched) |
-| [B8 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5586cc&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0051](../functional_block_connector_terminal/example/example_0051/README.md) | [JP1 Terminal](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) (candidate) |
-| [B9 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5586cc&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0052](../functional_block_connector_terminal/example/example_0052/README.md) | [JP2 Terminal](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) (candidate) |
-
-### Indicator blocks
+<a name="circuit-2"></a>
+### Charge program · R8 · 5.1K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5586cc&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0128](../functional_block_indicator_activity/example/example_0128/README.md) | [DONE0 GREEN](https://oom.lt/electronic_led_0603_green) · [R3 5.1K](https://oom.lt/electronic_resistor_0402_5100_ohm) |
-| [B5 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5586cc&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0129](../functional_block_indicator_activity/example/example_0129/README.md) | [CHG0 ORANGE](https://oom.lt/electronic_led_0603) · [R2 5.1K](https://oom.lt/electronic_resistor_0402_5100_ohm) |
+| [B2 · Charge program · R8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5586cc&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charge_program](../../navigation/functional_block/battery/charge_program/README.md) / [example_0007](../functional_block_battery_charge_program/example/example_0007/README.md) | [R8 5.1K](https://oom.lt/electronic_resistor_0402_5100_ohm) · [R1 5.1K](https://oom.lt/electronic_resistor_0402_5100_ohm) · SJ1 SOLDERJUMPER (unmatched) |
 
-### Power supply blocks
+<a name="circuit-3"></a>
+### I²C · JST SH · CONN1 · 4 pads · 1 mm
+
+This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B10 · Rail isolation](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5586cc&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [rail_isolation](../../navigation/functional_block/power_supply/rail_isolation/README.md) / [example_0002](../functional_block_power_supply_rail_isolation/example/example_0002/README.md) | [D2 PMEG2020](https://oom.lt/electronic_diode_schottky_sod_123) (candidate) |
+| [B3 · I²C · JST SH · CONN1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5586cc&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [stemma_qt](../../navigation/functional_block/connector/i2c/stemma_qt/README.md) / [example_0179](../functional_block_connector_i2c_stemma_qt/example/example_0179/README.md)<br>CONN1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [jst](../../navigation/functional_block/connector/i2c/jst/README.md) / [sh](../../navigation/functional_block/connector/i2c/jst/sh/README.md) / [1_mm](../../navigation/functional_block/connector/i2c/jst/sh/1_mm/README.md) | [CONN1 STEMMA_I2C_QT](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) |
+
+<a name="circuit-4"></a>
+### Activity · GREEN · ORANGE
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Activity · DONE0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5586cc&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0128](../functional_block_indicator_activity/example/example_0128/README.md) | [DONE0 GREEN](https://oom.lt/electronic_led_0603_green) · [R3 5.1K](https://oom.lt/electronic_resistor_0402_5100_ohm) |
+| [B5 · Activity · CHG0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5586cc&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0129](../functional_block_indicator_activity/example/example_0129/README.md) | [CHG0 ORANGE](https://oom.lt/electronic_led_0603) · [R2 5.1K](https://oom.lt/electronic_resistor_0402_5100_ohm) |
+
+<a name="circuit-5"></a>
+### Power · JST PH · X2 · 2 pads · 2 mm
+
+The connector carries power.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Power · JST PH · X2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5586cc&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [battery](../../navigation/functional_block/connector/battery/README.md) / [example_0014](../functional_block_connector_battery/example/example_0014/README.md)<br>X2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [jst](../../navigation/functional_block/connector/power/jst/README.md) / [ph](../../navigation/functional_block/connector/power/jst/ph/README.md) / [2_mm](../../navigation/functional_block/connector/power/jst/ph/2_mm/README.md) | X2 JSTPH (unmatched) |
+
+<a name="circuit-6"></a>
+### Socket · X1 · QTPY_SOCKET_DUAL_SMT
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Socket · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5586cc&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [socket](../../navigation/functional_block/connector/socket/README.md) / [example_0001](../functional_block_connector_socket/example/example_0001/README.md) | X1 QTPY_SOCKET_DUAL_SMT (unmatched) |
+
+<a name="circuit-7"></a>
+### Terminal · 2 × Terminal
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Terminal · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5586cc&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0051](../functional_block_connector_terminal/example/example_0051/README.md) | [JP1 Terminal](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+| [B9 · Terminal · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5586cc&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0052](../functional_block_connector_terminal/example/example_0052/README.md) | [JP2 Terminal](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+
+<a name="circuit-8"></a>
+### Rail isolation · D2 · PMEG2020
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · Rail isolation · D2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5586cc&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [rail_isolation](../../navigation/functional_block/power_supply/rail_isolation/README.md) / [example_0002](../functional_block_power_supply_rail_isolation/example/example_0002/README.md) | D2 PMEG2020 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

@@ -8,17 +8,27 @@ function:
 function_source: inferred
 complexity: moderate
 interface:
-- I2C
-- UART
+- interface_digital_i2c
+- interface_digital_spi
+- interface_digital_uart
 form_factor:
-- bonnet
-- Landscape
-block_part_id: []
-functional_blocks: pending
+- form_factor_raspberry_pi_bonnet
+block_part_id:
+- functional_block_configuration_resistor_network
+- functional_block_connector_barrel
+- functional_block_connector_header
+- functional_block_connector_host_raspberry_pi
+- functional_block_connector_terminal
+- functional_block_controller_pwm_pca9685
+- functional_block_indicator_status_power
+- functional_block_power_supply_bypass
+- functional_block_power_supply_reverse_polarity
+- functional_block_test_contact
+functional_blocks: available
 width: 65.0
 height: 30.6604
 components: 27
-pins: 79
+pins: 159
 layers: 2
 tracks: 612
 vias: 25
@@ -68,14 +78,17 @@ status:
     - parts/oomp_project_github_adafruit_adafruit_servo_hat_bonnet_pcb_servo_bonnet_current/oomp_normalized/mcp_assets/routing.json
     next_action: Cross-check connector numbering, signal roles and supplies against schematic pins.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_adafruit_adafruit_servo_hat_bonnet_pcb_servo_bonnet_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_adafruit_adafruit_servo_hat_bonnet_pcb_servo_bonnet_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_adafruit_adafruit_servo_hat_bonnet_pcb_servo_bonnet_current/oomp_normalized/presentation/previews/board.webp
     - parts/oomp_project_github_adafruit_adafruit_servo_hat_bonnet_pcb_servo_bonnet_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_adafruit_adafruit_servo_hat_bonnet_pcb_servo_bonnet_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -84,3 +97,12 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Landscape
+connector_standard: []
+component_role:
+- component_role_indicator_current_limiting_resistor
+- component_role_indicator_led
+- component_role_power_supply_local_bypass_capacitor
+board_pattern:
+- board_pattern_driver_i2c

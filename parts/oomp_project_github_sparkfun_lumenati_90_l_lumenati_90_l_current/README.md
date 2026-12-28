@@ -51,33 +51,38 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fd6705) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_lumenati_90_l_lumenati_90_l_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [addressable_led](../../navigation/board_pattern/lighting/addressable_led/README.md) / [sparkfun](../../navigation/board_pattern/lighting/addressable_led/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [addressable_led](../../navigation/board_pattern/lighting/addressable_led/README.md) / [example_0015](../board_pattern_lighting_addressable_led/example/example_0015/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Lumenati 90 L modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Lumenati 90 L modules">](oomp_normalized/presentation/module_square.svg)
 
-[Indicator](#indicator-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+[Addressable LED](#circuit-1) | [Strap](#circuit-2) | [Power and data header](#circuit-3)
 
-### Indicator blocks
+<a name="circuit-1"></a>
+### Addressable LED · 3 × APA102
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · APA102 U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fd6705&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [addressable_led](../../navigation/functional_block/indicator/addressable_led/README.md) / [example_0204](../functional_block_indicator_addressable_led/example/example_0204/README.md) | U1 APA102 (unmatched) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
-| [B2 · APA102 U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fd6705&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [addressable_led](../../navigation/functional_block/indicator/addressable_led/README.md) / [example_0205](../functional_block_indicator_addressable_led/example/example_0205/README.md) | U2 APA102 (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
-| [B3 · APA102 U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fd6705&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [addressable_led](../../navigation/functional_block/indicator/addressable_led/README.md) / [example_0206](../functional_block_indicator_addressable_led/example/example_0206/README.md) | U3 APA102 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
-
-### Configuration blocks
+The LED receives colour and brightness data through its control input.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fd6705&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_1195](../functional_block_configuration_strap/example/example_1195/README.md) | JP1 JUMPER-SMT_2_NC_TRACE_SILK (unmatched) |
-| [B5 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fd6705&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_1196](../functional_block_configuration_strap/example/example_1196/README.md) | JP2 JUMPER-SMT_2_NC_TRACE_SILK (unmatched) |
+| [B1 · Addressable LED · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fd6705&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [addressable_led](../../navigation/functional_block/indicator/addressable_led/README.md) / [example_0204](../functional_block_indicator_addressable_led/example/example_0204/README.md) | U1 APA102 (unmatched) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B2 · Addressable LED · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fd6705&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [addressable_led](../../navigation/functional_block/indicator/addressable_led/README.md) / [example_0205](../functional_block_indicator_addressable_led/example/example_0205/README.md) | U2 APA102 (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B3 · Addressable LED · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fd6705&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [addressable_led](../../navigation/functional_block/indicator/addressable_led/README.md) / [example_0206](../functional_block_indicator_addressable_led/example/example_0206/README.md) | U3 APA102 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
-### Connector blocks
+<a name="circuit-2"></a>
+### Strap · 2 × JUMPER-SMT_2_NC_TRACE_SILK
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · LED chain input](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fd6705&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_3032](../functional_block_connector_header/example/example_3032/README.md) | J1 CONN_041X04_NO_SILK (unmatched) |
-| [B7 · LED chain output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fd6705&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_3033](../functional_block_connector_header/example/example_3033/README.md) | J2 CONN_041X04_NO_SILK (unmatched) |
+| [B4 · Strap · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fd6705&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_1195](../functional_block_configuration_strap/example/example_1195/README.md) | JP1 JUMPER-SMT_2_NC_TRACE_SILK (unmatched) |
+| [B5 · Strap · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fd6705&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_1196](../functional_block_configuration_strap/example/example_1196/README.md) | JP2 JUMPER-SMT_2_NC_TRACE_SILK (unmatched) |
+
+<a name="circuit-3"></a>
+### Power and data header · 2 × 4 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Power and data header · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fd6705&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_3032](../functional_block_connector_header/example/example_3032/README.md)<br>J1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | J1 CONN_041X04_NO_SILK (unmatched) |
+| [B7 · Power and data header · J2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fd6705&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_3033](../functional_block_connector_header/example/example_3033/README.md)<br>J2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | J2 CONN_041X04_NO_SILK (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

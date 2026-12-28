@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **7 of 11 eligible references (63.6%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 24 other references. The PCB contains 19 footprints. The last render placed 3 component models.
+OOMP matched **7 of 11 eligible references (63.6%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 24 other references. The PCB contains 19 footprints. The last render placed 3 component models. Check model coverage for U2, X1, U3, Q3. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -74,43 +74,71 @@ The last fabrication report lists **67 DRC violations** (52 errors and 15 warnin
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a02a5f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_stemma_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [adafruit](../../navigation/board_pattern/sensor_breakout/i2c/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0206](../board_pattern_sensor_breakout_i2c/example/example_0206/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="TSL2561 STEMMA modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="TSL2561 STEMMA modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks) | [Configuration](#configuration-blocks) | [Level translation](#level-translation-blocks) | [Power supply](#power-supply-blocks) | [Sensor](#sensor-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0642/README.md) |
+| [Component role](../component_role/README.md) | [Input bypass capacitor](../component_role_power_supply_input_bypass_capacitor/example/example_0360/README.md) · [Output bypass capacitor](../component_role_power_supply_output_bypass_capacitor/example/example_0383/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0504/README.md) |
 
-### Connector blocks
+[Sew tabs](#circuit-1) | [Resistor network](#circuit-2) | [I²C level shift](#circuit-3) | [Linear regulator](#circuit-4) | [Optical sensor](#circuit-5) | [Address](#circuit-6) | [I²C · JST PH](#circuit-7)
+
+<a name="circuit-1"></a>
+### Sew tabs · GND_PAD0 · SEWTAP-ALLIGATOR
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Sew tabs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a02a5f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0013](../functional_block_connector_sew_tab/example/example_0013/README.md) | GND_PAD0 SEWTAP-ALLIGATOR (unmatched) · SCL_PAD0 SEWTAP-ALLIGATOR (unmatched) · SDA_PAD0 SEWTAP-ALLIGATOR (unmatched) · VIN_PAD0 SEWTAP-ALLIGATOR (unmatched) |
-| [B7 · I2c](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a02a5f&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [example_0008](../functional_block_connector_i2c/example/example_0008/README.md) | X1 STEMMA_I2C_RASMT (unmatched) |
+| [B1 · Sew tabs · GND_PAD0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a02a5f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0013](../functional_block_connector_sew_tab/example/example_0013/README.md) | [GND_PAD0 SEWTAP-ALLIGATOR](https://oom.lt/mechanical_mounting_hole_3_2_mm_round_plated) · [SCL_PAD0 SEWTAP-ALLIGATOR](https://oom.lt/mechanical_mounting_hole_3_2_mm_round_plated) · [SDA_PAD0 SEWTAP-ALLIGATOR](https://oom.lt/mechanical_mounting_hole_3_2_mm_round_plated) · [VIN_PAD0 SEWTAP-ALLIGATOR](https://oom.lt/mechanical_mounting_hole_3_2_mm_round_plated) |
 
-### Configuration blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Resistor array](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a02a5f&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0196](../functional_block_configuration_resistor_network/example/example_0196/README.md) | [R1 10K](https://oom.lt/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin) |
-| [B6 · Address](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a02a5f&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0072](../functional_block_configuration_address/example/example_0072/README.md) | SJ1 SOLDERJUMPER_2WAY (unmatched) |
-
-### Level translation blocks
+<a name="circuit-2"></a>
+### Resistor network · R1 · 10K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Bus translation](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a02a5f&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [mosfet](../../navigation/functional_block/level_translation/mosfet/README.md) / [dual_i2c](../../navigation/functional_block/level_translation/mosfet/dual_i2c/README.md) / [example_0010](../functional_block_level_translation_mosfet_dual_i2c/example/example_0010/README.md) | Q3 2N7002D (unmatched) |
+| [B2 · Resistor network · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a02a5f&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0196](../functional_block_configuration_resistor_network/example/example_0196/README.md) | [R1 10K](https://oom.lt/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin) |
 
-### Power supply blocks
+<a name="circuit-3"></a>
+### I²C level shift · Q3 · 2N7002D
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B4 · MIC5225-3.3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a02a5f&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic522533](../../navigation/functional_block/power_supply/linear_regulator/mic522533/README.md) / [example_0018](../functional_block_power_supply_linear_regulator_mic522533/example/example_0018/README.md) | U2 MIC5225-3.3 (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
-
-### Sensor blocks
+The MOSFET circuit connects signals that use different logic voltages.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · TSL2561](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a02a5f&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [tsl2561](../../navigation/functional_block/sensor/optical/tsl2561/README.md) / [example_0004](../functional_block_sensor_optical_tsl2561/example/example_0004/README.md) | U3 TSL2561 (unmatched) |
+| [B3 · I²C level shift · Q3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a02a5f&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [mosfet](../../navigation/functional_block/level_translation/mosfet/README.md) / [dual_i2c](../../navigation/functional_block/level_translation/mosfet/dual_i2c/README.md) / [example_0010](../functional_block_level_translation_mosfet_dual_i2c/example/example_0010/README.md) | Q3 2N7002D (unmatched) |
+
+<a name="circuit-4"></a>
+### Linear regulator · U2 · MIC5225-3.3
+
+A linear regulator reduces an input voltage to a regulated output.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a02a5f&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic522533](../../navigation/functional_block/power_supply/linear_regulator/mic522533/README.md) / [example_0018](../functional_block_power_supply_linear_regulator_mic522533/example/example_0018/README.md)<br>↳ Input bypass · C2 10uF · VIN to GND<br>↳ Output bypass · C1 10uF · 3.3V to GND | U2 MIC5225-3.3 (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+<a name="circuit-5"></a>
+### Optical sensor · U3 · TSL2561
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Optical sensor · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a02a5f&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [tsl2561](../../navigation/functional_block/sensor/optical/tsl2561/README.md) / [example_0004](../functional_block_sensor_optical_tsl2561/example/example_0004/README.md) | U3 TSL2561 (unmatched) |
+
+<a name="circuit-6"></a>
+### Address · SJ1 · SOLDERJUMPER_2WAY
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Address · SJ1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a02a5f&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0072](../functional_block_configuration_address/example/example_0072/README.md) | SJ1 SOLDERJUMPER_2WAY (unmatched) |
+
+<a name="circuit-7"></a>
+### I²C · JST PH · X1 · 4 pads · 2 mm
+
+This connector exposes the I²C clock and data lines.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · I²C · JST PH · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a02a5f&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [example_0008](../functional_block_connector_i2c/example/example_0008/README.md)<br>X1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [jst](../../navigation/functional_block/connector/i2c/jst/README.md) / [ph](../../navigation/functional_block/connector/i2c/jst/ph/README.md) / [2_mm](../../navigation/functional_block/connector/i2c/jst/ph/2_mm/README.md) | X1 STEMMA_I2C_RASMT (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

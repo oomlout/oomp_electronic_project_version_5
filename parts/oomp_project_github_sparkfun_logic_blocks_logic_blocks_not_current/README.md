@@ -51,43 +51,54 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9aeeef) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_not_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [logic](../../navigation/board_pattern/logic/README.md) / [sparkfun](../../navigation/board_pattern/logic/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [logic](../../navigation/board_pattern/logic/README.md) / [example_0001](../board_pattern_logic/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="logic Blocks NOT modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="logic Blocks NOT modules">](oomp_normalized/presentation/module_square.svg)
 
-[Indicator](#indicator-blocks) | [Analog](#analog-blocks) | [Connector](#connector-blocks) | [Logic](#logic-blocks) | [Power supply](#power-supply-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0500/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0559/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0561/README.md) |
 
-### Indicator blocks
+Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement suggests the pairing.
+
+[Activity](#circuit-1) | [Capacitor](#circuit-2) | [Resistor](#circuit-3) | [Contact](#circuit-4) | [Inverter](#circuit-5)
+
+<a name="circuit-1"></a>
+### Activity · LED1 · RED
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9aeeef&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0745](../functional_block_indicator_activity/example/example_0745/README.md) | [LED1 RED](https://oom.lt/electronic_led_1206_red) · [R1 200](https://oom.lt/electronic_resistor_0402_200_ohm) |
+| [B1 · Activity · LED1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9aeeef&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0745](../functional_block_indicator_activity/example/example_0745/README.md) | [LED1 RED](https://oom.lt/electronic_led_1206_red) · [R1 200](https://oom.lt/electronic_resistor_0402_200_ohm) |
 
-### Analog blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9aeeef&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_1370](../functional_block_analog_capacitor/example/example_1370/README.md) | [C2 1uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) |
-| [B3 · Resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9aeeef&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0993](../functional_block_analog_resistor/example/example_0993/README.md) | [R2 499k](https://oom.lt/electronic_resistor_0402_499000_ohm) |
-
-### Connector blocks
+<a name="circuit-2"></a>
+### Capacitor · C2 · 1uF
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9aeeef&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0349](../functional_block_connector_contact/example/example_0349/README.md) | JP1 INPUT (unmatched) |
-| [B5 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9aeeef&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0350](../functional_block_connector_contact/example/example_0350/README.md) | JP8 OUTPUT (unmatched) |
+| [B2 · Capacitor · C2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9aeeef&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_1370](../functional_block_analog_capacitor/example/example_1370/README.md) | [C2 1uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) |
 
-### Logic blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B6 · Inverter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9aeeef&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [inverter](../../navigation/functional_block/logic/inverter/README.md) / [example_0010](../functional_block_logic_inverter/example/example_0010/README.md) | U1 INVERTER"" (unmatched) |
-
-### Power supply blocks
+<a name="circuit-3"></a>
+### Resistor · R2 · 499k
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9aeeef&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1388](../functional_block_power_supply_bypass/example/example_1388/README.md) | [C1 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
+| [B3 · Resistor · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9aeeef&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0993](../functional_block_analog_resistor/example/example_0993/README.md) | [R2 499k](https://oom.lt/electronic_resistor_0402_499000_ohm) |
+
+<a name="circuit-4"></a>
+### Contact · INPUT · OUTPUT
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Contact · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9aeeef&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0349](../functional_block_connector_contact/example/example_0349/README.md) | JP1 INPUT (unmatched) |
+| [B5 · Contact · JP8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9aeeef&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0350](../functional_block_connector_contact/example/example_0350/README.md) | JP8 OUTPUT (unmatched) |
+
+<a name="circuit-5"></a>
+### Inverter · U1 · INVERTER""
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Inverter · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9aeeef&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [inverter](../../navigation/functional_block/logic/inverter/README.md) / [example_0010](../functional_block_logic_inverter/example/example_0010/README.md)<br>↳ Local bypass · C1 0.1uF · VCC to GND (inferred, 1.90 mm) | U1 INVERTER"" (unmatched) |
+| [B7 · Local bypass for U1 (inferred) · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9aeeef&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1388](../functional_block_power_supply_bypass/example/example_1388/README.md) | [C1 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **0 of 1 eligible references (0.0%)**. Those matches cover 0 distinct catalogue entries. The matcher excluded 0 other references. The PCB contains 1 footprints. The last render placed 0 component models.
+OOMP matched **0 of 1 eligible references (0.0%)**. Those matches cover 0 distinct catalogue entries. The matcher excluded 0 other references. The PCB contains 1 footprints. The last render placed 0 component models. Check model coverage for REF**.
 
 ### Matched parts
 
@@ -65,17 +65,20 @@ The last fabrication report lists **598 DRC violations** (163 errors and 435 war
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=164d24) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_mcume_teensyextender_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [unclassified](../../navigation/board_pattern/unclassified/README.md) / [pcb_only](../../navigation/board_pattern/unclassified/pcb_only/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [unclassified](../../navigation/board_pattern/unclassified/README.md) / [pcb_only](../../navigation/board_pattern/unclassified/pcb_only/README.md) / [example_0007](../board_pattern_unclassified_pcb_only/example/example_0007/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="teensyextender modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="teensyextender modules">](oomp_normalized/presentation/module_square.svg)
 
-[Memory](#memory-blocks)
+**Still to verify** · Recover the exact design with terminal and net identities.
 
-### Memory blocks
+[Removable](#circuit-1)
+
+<a name="circuit-1"></a>
+### Removable · REF** · microSD_HC_Hirose_DM3D-SF
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Removable](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=164d24&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [removable](../../navigation/functional_block/memory/removable/README.md) / [example_0007](../functional_block_memory_removable/example/example_0007/README.md) | REF** microSD_HC_Hirose_DM3D-SF (unmatched) |
+| [B1 · Removable · REF**](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=164d24&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [removable](../../navigation/functional_block/memory/removable/README.md) / [example_0007](../functional_block_memory_removable/example/example_0007/README.md) | REF** microSD_HC_Hirose_DM3D-SF (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

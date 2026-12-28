@@ -53,43 +53,62 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f4a3ff) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_audio_sound_breakout_wtv020_sd_audio_sound_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [sparkfun](../../navigation/board_pattern/audio/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0050](../board_pattern_audio/example/example_0050/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Audio Sound Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Audio Sound Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Audio](#audio-blocks) | [Control](#control-blocks) | [Power supply](#power-supply-blocks) | [Connector](#connector-blocks) | [Memory](#memory-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0873/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0781/README.md) |
 
-### Audio blocks
+[Playback](#circuit-1) | [Reset](#circuit-2) | [Linear regulator](#circuit-3) | [Playback controls header](#circuit-4) | [Power · JST](#circuit-5) | [Removable](#circuit-6)
+
+<a name="circuit-1"></a>
+### Playback · IC1 · WTV020SD-20S
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Audio playback](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f4a3ff&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [playback](../../navigation/functional_block/audio/playback/README.md) / [example_0003](../functional_block_audio_playback/example/example_0003/README.md) | IC1 WTV020SD-20S (unmatched) · [R1 150](https://oom.lt/electronic_resistor_0402_150_ohm) · [R2 15k](https://oom.lt/electronic_resistor_0402_15000_ohm) · [C1 100nF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C3 1nF](https://oom.lt/electronic_capacitor_0402_1_nano_farad) |
+| [B1 · Playback · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f4a3ff&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [playback](../../navigation/functional_block/audio/playback/README.md) / [example_0003](../functional_block_audio_playback/example/example_0003/README.md)<br>↳ Local bypass · C1 100nF · 3.3V to GND | IC1 WTV020SD-20S (unmatched) · [R1 150](https://oom.lt/electronic_resistor_0402_150_ohm) · [R2 15k](https://oom.lt/electronic_resistor_0402_15000_ohm) · [C1 100nF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C3 1nF](https://oom.lt/electronic_capacitor_0402_1_nano_farad) |
 
-### Control blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Reset network](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f4a3ff&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [control](../../navigation/functional_block/control/README.md) / [reset](../../navigation/functional_block/control/reset/README.md) / [example_0005](../functional_block_control_reset/example/example_0005/README.md) | Q1 MMBT2222A (unmatched) · [C2 100nF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
-
-### Power supply blocks
+<a name="circuit-2"></a>
+### Reset · Q1 · MMBT2222A
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · MIC5219-3.3YM5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f4a3ff&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic521933](../../navigation/functional_block/power_supply/linear_regulator/mic521933/README.md) / [example_0004](../functional_block_power_supply_linear_regulator_mic521933/example/example_0004/README.md) | U2 MIC5219-3.3YM5 (unmatched) |
+| [B2 · Reset · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f4a3ff&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [control](../../navigation/functional_block/control/README.md) / [reset](../../navigation/functional_block/control/reset/README.md) / [example_0005](../functional_block_control_reset/example/example_0005/README.md) | Q1 MMBT2222A (unmatched) · [C2 100nF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
 
-### Connector blocks
+<a name="circuit-3"></a>
+### Linear regulator · U2 · MIC5219-3.3YM5
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B4 · Playback controls](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f4a3ff&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2928](../functional_block_connector_header/example/example_2928/README.md) | [JP1 M07](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
-| [B5 · Speaker and PWM](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f4a3ff&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2929](../functional_block_connector_header/example/example_2929/README.md) | [JP2 M07](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
-| [B6 · Jst](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f4a3ff&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0137](../functional_block_connector_jst/example/example_0137/README.md) | JP3 M02-JST-2MM-SMT (unmatched) |
-
-### Memory blocks
+A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · Removable](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f4a3ff&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [removable](../../navigation/functional_block/memory/removable/README.md) / [example_0108](../functional_block_memory_removable/example/example_0108/README.md) | U1 microSD socket (unmatched) |
+| [B3 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f4a3ff&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic521933](../../navigation/functional_block/power_supply/linear_regulator/mic521933/README.md) / [example_0004](../functional_block_power_supply_linear_regulator_mic521933/example/example_0004/README.md) | U2 MIC5219-3.3YM5 (unmatched) |
+
+<a name="circuit-4"></a>
+### Playback controls header · 2 × 7 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Playback controls header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f4a3ff&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2928](../functional_block_connector_header/example/example_2928/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/unclassified/header/2_54_mm/README.md) | [JP1 M07](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+| [B5 · Speaker and PWM header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f4a3ff&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2929](../functional_block_connector_header/example/example_2929/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/unclassified/header/2_54_mm/README.md) | [JP2 M07](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+
+<a name="circuit-5"></a>
+### Power · JST · JP3 · 2 pads · 2 mm
+
+The connector carries power.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Power · JST · JP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f4a3ff&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0137](../functional_block_connector_jst/example/example_0137/README.md)<br>JP3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [jst](../../navigation/functional_block/connector/power/jst/README.md) / [2_mm](../../navigation/functional_block/connector/power/jst/2_mm/README.md) | JP3 M02-JST-2MM-SMT (unmatched) |
+
+<a name="circuit-6"></a>
+### Removable · U1 · microSD socket
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Removable · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f4a3ff&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [removable](../../navigation/functional_block/memory/removable/README.md) / [example_0108](../functional_block_memory_removable/example/example_0108/README.md) | U1 microSD socket (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

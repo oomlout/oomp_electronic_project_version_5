@@ -63,25 +63,33 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d2d359) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_hall_effect_current_sensor_breakout_acs712_spark_fun_acs712_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [sparkfun](../../navigation/board_pattern/sensor_breakout/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [example_0062](../board_pattern_sensor_breakout/example/example_0062/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun ACS712 Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun ACS712 Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Sensor](#sensor-blocks) | [Connector](#connector-blocks)
+[Current sensor](#circuit-1) | [Electrical standoff](#circuit-2) | [Power and data header](#circuit-3)
 
-### Sensor blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · ACS712](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d2d359&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [current](../../navigation/functional_block/sensor/current/README.md) / [acs712](../../navigation/functional_block/sensor/current/acs712/README.md) / [example_0003](../functional_block_sensor_current_acs712/example/example_0003/README.md) | [U$1 ACS712](https://oom.lt/electronic_ic_sensor_hall_effect_current_sensor_soic_8_allegro_acs712) |
-
-### Connector blocks
+<a name="circuit-1"></a>
+### Current sensor · U$1 · ACS712
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Electrical standoff](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d2d359&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [electrical_standoff](../../navigation/functional_block/connector/electrical_standoff/README.md) / [example_0024](../functional_block_connector_electrical_standoff/example/example_0024/README.md) | JP1 M01-SMTSO-256-ET (unmatched) |
-| [B3 · Electrical standoff](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d2d359&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [electrical_standoff](../../navigation/functional_block/connector/electrical_standoff/README.md) / [example_0025](../functional_block_connector_electrical_standoff/example/example_0025/README.md) | JP2 M01-SMTSO-256-ET (unmatched) |
-| [B4 · Current signal and filter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d2d359&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2710](../functional_block_connector_header/example/example_2710/README.md) | [JP3 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B1 · Current sensor · U$1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d2d359&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [current](../../navigation/functional_block/sensor/current/README.md) / [acs712](../../navigation/functional_block/sensor/current/acs712/README.md) / [example_0003](../functional_block_sensor_current_acs712/example/example_0003/README.md) | [U$1 ACS712](https://oom.lt/electronic_ic_sensor_hall_effect_current_sensor_soic_8_allegro_acs712) |
+
+<a name="circuit-2"></a>
+### Electrical standoff · 2 × M01-SMTSO-256-ET
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Electrical standoff · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d2d359&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [electrical_standoff](../../navigation/functional_block/connector/electrical_standoff/README.md) / [example_0024](../functional_block_connector_electrical_standoff/example/example_0024/README.md) | JP1 M01-SMTSO-256-ET (unmatched) |
+| [B3 · Electrical standoff · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d2d359&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [electrical_standoff](../../navigation/functional_block/connector/electrical_standoff/README.md) / [example_0025](../functional_block_connector_electrical_standoff/example/example_0025/README.md) | JP2 M01-SMTSO-256-ET (unmatched) |
+
+<a name="circuit-3"></a>
+### Power and data header · JP3 · 4 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Power and data header · JP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d2d359&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2710](../functional_block_connector_header/example/example_2710/README.md)<br>JP3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP3 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

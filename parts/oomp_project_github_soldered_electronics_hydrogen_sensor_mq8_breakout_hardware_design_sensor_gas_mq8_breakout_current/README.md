@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **11 of 12 eligible references (91.7%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 37 other references. The PCB contains 39 footprints. The last render placed 8 component models.
+OOMP matched **11 of 12 eligible references (91.7%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 37 other references. The PCB contains 39 footprints. The last render placed 8 component models. Check model coverage for —, U1, —, —, —, —, R2, —, —, —, —, —, —, —, —, —, —, —, —, —, —, —, —. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -76,35 +76,45 @@ The last fabrication report lists **50 DRC violations** (17 errors and 33 warnin
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8af079) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_soldered_electronics_hydrogen_sensor_mq8_breakout_hardware_design_sensor_gas_mq8_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [soldered_electronics](../../navigation/board_pattern/sensor_breakout/soldered_electronics/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [example_0040](../board_pattern_sensor_breakout/example/example_0040/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="MQ8 Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="MQ8 Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks) | [Sensor](#sensor-blocks) | [Analog](#analog-blocks) | [Indicator](#indicator-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0449/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0499/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0499/README.md) |
 
-### Connector blocks
+[Power and data header](#circuit-1) | [Gas sensor](#circuit-2) | [Comparator](#circuit-3) | [D0 indicator](#circuit-4)
+
+<a name="circuit-1"></a>
+### Power and data header · K1 · 4 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Signal header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8af079&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1312](../functional_block_connector_header/example/example_1312/README.md) | [K1 HEADER_MALE_4X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B1 · Power and data header · K1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8af079&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1312](../functional_block_connector_header/example/example_1312/README.md)<br>K1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [K1 HEADER_MALE_4X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
 
-### Sensor blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · MQ sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8af079&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [gas](../../navigation/functional_block/sensor/gas/README.md) / [mq_series](../../navigation/functional_block/sensor/gas/mq_series/README.md) / [example_0001](../functional_block_sensor_gas_mq_series/example/example_0001/README.md) | [U1 MQ-X](https://oom.lt/electronic_sensor_mq_6_pin) · [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
-
-### Analog blocks
+<a name="circuit-2"></a>
+### Gas sensor · U1 · MQ-X
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · LM393](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8af079&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [comparator](../../navigation/functional_block/analog/comparator/README.md) / [adjustable](../../navigation/functional_block/analog/comparator/adjustable/README.md) / [lm393](../../navigation/functional_block/analog/comparator/adjustable/lm393/README.md) / [example_0002](../functional_block_analog_comparator_adjustable_lm393/example/example_0002/README.md) | [U2 LM393](https://oom.lt/electronic_ic_logic_comparator_soic_8_lm393) · R2 TC33X-2-103E (unmatched) · [R3 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B2 · Gas sensor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8af079&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [gas](../../navigation/functional_block/sensor/gas/README.md) / [mq_series](../../navigation/functional_block/sensor/gas/mq_series/README.md) / [example_0001](../functional_block_sensor_gas_mq_series/example/example_0001/README.md) | [U1 MQ-X](https://oom.lt/electronic_sensor_mq_6_pin) · [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
 
-### Indicator blocks
+<a name="circuit-3"></a>
+### Comparator · U2 · LM393
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · D0 indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8af079&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [output](../../navigation/functional_block/indicator/status/output/README.md) / [example_0001](../functional_block_indicator_status_output/example/example_0001/README.md) | [D1 purple](https://oom.lt/electronic_led_0402) · [R4 2k2](https://oom.lt/electronic_resistor_0402_2200_ohm) |
+| [B3 · Comparator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8af079&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [comparator](../../navigation/functional_block/analog/comparator/README.md) / [adjustable](../../navigation/functional_block/analog/comparator/adjustable/README.md) / [lm393](../../navigation/functional_block/analog/comparator/adjustable/lm393/README.md) / [example_0002](../functional_block_analog_comparator_adjustable_lm393/example/example_0002/README.md)<br>↳ Local bypass · C2 0.1uF · 5V to GND | [U2 LM393](https://oom.lt/electronic_ic_logic_comparator_soic_8_lm393) · R2 TC33X-2-103E (unmatched) · [R3 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+<a name="circuit-4"></a>
+### D0 indicator · D1 · purple
+
+The indicator makes the state of a supply or signal visible.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · D0 indicator · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8af079&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [output](../../navigation/functional_block/indicator/status/output/README.md) / [example_0001](../functional_block_indicator_status_output/example/example_0001/README.md) | [D1 purple](https://oom.lt/electronic_led_0402) · [R4 2k2](https://oom.lt/electronic_resistor_0402_2200_ohm) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

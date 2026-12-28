@@ -7,10 +7,15 @@ function:
 function_source: inferred
 complexity: simple
 interface: []
-form_factor:
-- Portrait
-block_part_id: []
-functional_blocks: pending
+form_factor: []
+block_part_id:
+- functional_block_analog_capacitor
+- functional_block_analog_resistor
+- functional_block_connector_contact
+- functional_block_indicator_activity
+- functional_block_logic_inverter
+- functional_block_power_supply_bypass
+functional_blocks: available
 width: 15.24
 height: 23.368
 components: 8
@@ -66,14 +71,17 @@ status:
     - parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_not_current/oomp_normalized/mcp_assets/routing.json
     next_action: Cross-check connector numbering, signal roles and supplies against schematic pins.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_not_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_not_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_not_current/oomp_normalized/presentation/previews/survey.webp
     - parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_not_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_not_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -82,3 +90,12 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Portrait
+connector_standard: []
+component_role:
+- component_role_indicator_current_limiting_resistor
+- component_role_indicator_led
+- component_role_power_supply_local_bypass_capacitor
+board_pattern:
+- board_pattern_logic

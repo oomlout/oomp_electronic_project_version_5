@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **8 of 12 eligible references (66.7%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 6 other references. The PCB contains 18 footprints. The last render placed 5 component models.
+OOMP matched **8 of 12 eligible references (66.7%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 6 other references. The PCB contains 18 footprints. The last render placed 5 component models. Check model coverage for SJ2, U1, C1, JP1, SJ1. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -68,48 +68,73 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_apds_9960_rgb_and_gesture_sensor_spark_fun_apds_9960_rgb_and_gesture_sensor_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [unclassified](../../navigation/board_pattern/unclassified/README.md) / [pcb_only](../../navigation/board_pattern/unclassified/pcb_only/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [unclassified](../../navigation/board_pattern/unclassified/README.md) / [pcb_only](../../navigation/board_pattern/unclassified/pcb_only/README.md) / [example_0012](../board_pattern_unclassified_pcb_only/example/example_0012/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun APDS 9960 RGB and Gesture Sensor modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun APDS 9960 RGB and Gesture Sensor modules">](oomp_normalized/presentation/module_square.svg)
 
-[Analog](#analog-blocks) | [Mechanical](#mechanical-blocks) | [Connector](#connector-blocks) | [Configuration](#configuration-blocks) | [Sensor](#sensor-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0232/README.md) |
 
-### Analog blocks
+**Still to verify** · Obtain the matching schematic for the recorded upstream design and compare every terminal group.
+
+[Capacitor](#circuit-1) | [Fiducial](#circuit-2) | [I²C header](#circuit-3) | [Rail bias](#circuit-4) | [Resistor](#circuit-5) | [Strap](#circuit-6) | [Optical](#circuit-7)
+
+<a name="circuit-1"></a>
+### Capacitor · 100uF · 1uF
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0941](../functional_block_analog_capacitor/example/example_0941/README.md) | C1 100uF (unmatched) |
-| [B2 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0942](../functional_block_analog_capacitor/example/example_0942/README.md) | [C2 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
-| [B6 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1096](../functional_block_analog_rail_bias/example/example_1096/README.md) | [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
-| [B7 · Resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0646](../functional_block_analog_resistor/example/example_0646/README.md) | [R2 4.7k](https://oom.lt/electronic_resistor_0603_4700_ohm) |
-| [B8 · Resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0647](../functional_block_analog_resistor/example/example_0647/README.md) | [R3 4.7k](https://oom.lt/electronic_resistor_0603_4700_ohm) |
-| [B9 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1097](../functional_block_analog_rail_bias/example/example_1097/README.md) | R4  (unmatched) |
+| [B1 · Capacitor · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0941](../functional_block_analog_capacitor/example/example_0941/README.md) | C1 100uF (unmatched) |
+| [B2 · Capacitor · C2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0942](../functional_block_analog_capacitor/example/example_0942/README.md) | [C2 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
-### Mechanical blocks
+<a name="circuit-2"></a>
+### Fiducial · 2 × 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Fiducial](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [mechanical](../../navigation/functional_block/mechanical/README.md) / [fiducial](../../navigation/functional_block/mechanical/fiducial/README.md) / [example_0001](../functional_block_mechanical_fiducial/example/example_0001/README.md) | FID1  (unmatched) |
-| [B4 · Fiducial](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [mechanical](../../navigation/functional_block/mechanical/README.md) / [fiducial](../../navigation/functional_block/mechanical/fiducial/README.md) / [example_0002](../functional_block_mechanical_fiducial/example/example_0002/README.md) | FID2  (unmatched) |
+| [B3 · Fiducial · FID1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [mechanical](../../navigation/functional_block/mechanical/README.md) / [fiducial](../../navigation/functional_block/mechanical/fiducial/README.md) / [example_0001](../functional_block_mechanical_fiducial/example/example_0001/README.md) | FID1  (unmatched) |
+| [B4 · Fiducial · FID2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [mechanical](../../navigation/functional_block/mechanical/README.md) / [fiducial](../../navigation/functional_block/mechanical/fiducial/README.md) / [example_0002](../functional_block_mechanical_fiducial/example/example_0002/README.md) | FID2  (unmatched) |
 
-### Connector blocks
+<a name="circuit-3"></a>
+### I²C header · JP1 · 6 pads · 2.54 mm
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B5 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1646](../functional_block_connector_header/example/example_1646/README.md) | JP1 M06SIP (unmatched) |
-
-### Configuration blocks
+This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B10 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0579](../functional_block_configuration_strap/example/example_0579/README.md) | SJ1 SOLDERJUMPER_2WAYPASTE1&amp;2&amp;3 (unmatched) |
-| [B11 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0580](../functional_block_configuration_strap/example/example_0580/README.md) | SJ2 SOLDERJUMPERNC (unmatched) |
+| [B5 · I²C header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1646](../functional_block_connector_header/example/example_1646/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [header](../../navigation/functional_block/connector/i2c/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/i2c/header/2_54_mm/README.md) | JP1 M06SIP (unmatched) |
 
-### Sensor blocks
+<a name="circuit-4"></a>
+### Rail bias · 10k · 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B12 · Optical](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [example_0002](../functional_block_sensor_optical/example/example_0002/README.md) | [U1 APDS-9960](https://oom.lt/electronic_sensor_apds_9960_broadcom_apds_9960) · [C3 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B6 · Rail bias · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1096](../functional_block_analog_rail_bias/example/example_1096/README.md) | [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B9 · Rail bias · R4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1097](../functional_block_analog_rail_bias/example/example_1097/README.md) | R4  (unmatched) |
+
+<a name="circuit-5"></a>
+### Resistor · 2 × 4.7k
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Resistor · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0646](../functional_block_analog_resistor/example/example_0646/README.md) | [R2 4.7k](https://oom.lt/electronic_resistor_0603_4700_ohm) |
+| [B8 · Resistor · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0647](../functional_block_analog_resistor/example/example_0647/README.md) | [R3 4.7k](https://oom.lt/electronic_resistor_0603_4700_ohm) |
+
+<a name="circuit-6"></a>
+### Strap · SOLDERJUMPER_2WAYPASTE1&amp;2&amp;3 · SOLDERJUMPERNC
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · Strap · SJ1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0579](../functional_block_configuration_strap/example/example_0579/README.md) | SJ1 SOLDERJUMPER_2WAYPASTE1&amp;2&amp;3 (unmatched) |
+| [B11 · Strap · SJ2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0580](../functional_block_configuration_strap/example/example_0580/README.md) | SJ2 SOLDERJUMPERNC (unmatched) |
+
+<a name="circuit-7"></a>
+### Optical · U1 · APDS-9960
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B12 · Optical · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=365ef9&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [example_0002](../functional_block_sensor_optical/example/example_0002/README.md) | [U1 APDS-9960](https://oom.lt/electronic_sensor_apds_9960_broadcom_apds_9960) · [C3 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

@@ -7,10 +7,9 @@ function:
 function_source: inferred
 complexity: moderate
 interface: []
-form_factor:
-- Portrait
+form_factor: []
 block_part_id: []
-functional_blocks: pending
+functional_blocks: available
 width: 78.74
 height: 99.06
 components: 0
@@ -81,14 +80,17 @@ status:
     next_action: Locate the parent schematic and check the terminal export. Inspect both faces for edge contacts and custom connectors.
       Check the component list against PCB footprints.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_sparkfun_proto_board_wombat_pth_spark_fun_protoboard_pth_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_sparkfun_proto_board_wombat_pth_spark_fun_protoboard_pth_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_sparkfun_proto_board_wombat_pth_spark_fun_protoboard_pth_current/oomp_normalized/presentation/previews/survey.webp
     - parts/oomp_project_github_sparkfun_proto_board_wombat_pth_spark_fun_protoboard_pth_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_sparkfun_proto_board_wombat_pth_spark_fun_protoboard_pth_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -97,3 +99,9 @@ status:
 applicability:
   sheet_annotations: not applicable
   outline_overlay: pending
+orientation:
+- Portrait
+connector_standard: []
+component_role: []
+board_pattern:
+- board_pattern_unclassified

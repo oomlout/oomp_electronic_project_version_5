@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **24 of 30 eligible references (80.0%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 27 other references. The PCB contains 35 footprints. The last render placed 20 component models.
+OOMP matched **24 of 30 eligible references (80.0%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 27 other references. The PCB contains 35 footprints. The last render placed 20 component models. Check model coverage for U4, S1, U3, U2, U1. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -75,49 +75,70 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_blackberry_trackballer_breakout_spark_fun_blackberry_trackballer_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [trackball](../../navigation/board_pattern/input/trackball/README.md) / [sparkfun](../../navigation/board_pattern/input/trackball/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [trackball](../../navigation/board_pattern/input/trackball/README.md) / [example_0001](../board_pattern_input_trackball/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Blackberry Trackballer Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Blackberry Trackballer Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Sensor](#sensor-blocks) | [Indicator](#indicator-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks) | [Input](#input-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0835/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0932/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0924/README.md) |
 
-### Sensor blocks
+[Magnetic sensor](#circuit-1) | [Activity](#circuit-2) | [Pullup](#circuit-3) | [Power and data header](#circuit-4) | [Lighting control header](#circuit-5) | [Data only header](#circuit-6) | [Switch](#circuit-7)
+
+<a name="circuit-1"></a>
+### Magnetic sensor · 4 × HALL-EFFECTSMD
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · UP sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [magnetic](../../navigation/functional_block/sensor/magnetic/README.md) / [hall](../../navigation/functional_block/sensor/magnetic/hall/README.md) / [example_0001](../functional_block_sensor_magnetic_hall/example/example_0001/README.md) | U1 HALL-EFFECTSMD (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R6 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
-| [B2 · DWN sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [magnetic](../../navigation/functional_block/sensor/magnetic/README.md) / [hall](../../navigation/functional_block/sensor/magnetic/hall/README.md) / [example_0002](../functional_block_sensor_magnetic_hall/example/example_0002/README.md) | U2 HALL-EFFECTSMD (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R7 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
-| [B3 · LFT sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [magnetic](../../navigation/functional_block/sensor/magnetic/README.md) / [hall](../../navigation/functional_block/sensor/magnetic/hall/README.md) / [example_0003](../functional_block_sensor_magnetic_hall/example/example_0003/README.md) | U3 HALL-EFFECTSMD (unmatched) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R8 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
-| [B4 · RHT sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [magnetic](../../navigation/functional_block/sensor/magnetic/README.md) / [hall](../../navigation/functional_block/sensor/magnetic/hall/README.md) / [example_0004](../functional_block_sensor_magnetic_hall/example/example_0004/README.md) | U4 HALL-EFFECTSMD (unmatched) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R9 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B1 · Magnetic sensor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [magnetic](../../navigation/functional_block/sensor/magnetic/README.md) / [hall](../../navigation/functional_block/sensor/magnetic/hall/README.md) / [example_0001](../functional_block_sensor_magnetic_hall/example/example_0001/README.md)<br>↳ Local bypass · C1 0.1uF · VCC to GND | U1 HALL-EFFECTSMD (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R6 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B2 · Magnetic sensor · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [magnetic](../../navigation/functional_block/sensor/magnetic/README.md) / [hall](../../navigation/functional_block/sensor/magnetic/hall/README.md) / [example_0002](../functional_block_sensor_magnetic_hall/example/example_0002/README.md)<br>↳ Local bypass · C2 0.1uF · VCC to GND | U2 HALL-EFFECTSMD (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R7 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B3 · Magnetic sensor · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [magnetic](../../navigation/functional_block/sensor/magnetic/README.md) / [hall](../../navigation/functional_block/sensor/magnetic/hall/README.md) / [example_0003](../functional_block_sensor_magnetic_hall/example/example_0003/README.md)<br>↳ Local bypass · C3 0.1uF · VCC to GND | U3 HALL-EFFECTSMD (unmatched) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R8 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B4 · Magnetic sensor · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [magnetic](../../navigation/functional_block/sensor/magnetic/README.md) / [hall](../../navigation/functional_block/sensor/magnetic/hall/README.md) / [example_0004](../functional_block_sensor_magnetic_hall/example/example_0004/README.md)<br>↳ Local bypass · C4 0.1uF · VCC to GND | U4 HALL-EFFECTSMD (unmatched) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R9 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
 
-### Indicator blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B5 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0997](../functional_block_indicator_activity/example/example_0997/README.md) | [D1 BLU](https://oom.lt/electronic_led_0603_blue) · [R4 180](https://oom.lt/electronic_resistor_0603_180_ohm) |
-| [B6 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0998](../functional_block_indicator_activity/example/example_0998/README.md) | [D3 GRN](https://oom.lt/electronic_led_0603_green) · [R2 180](https://oom.lt/electronic_resistor_0603_180_ohm) |
-| [B7 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0999](../functional_block_indicator_activity/example/example_0999/README.md) | [D2 RED](https://oom.lt/electronic_led_0603_red) · [R3 180](https://oom.lt/electronic_resistor_0603_180_ohm) |
-| [B8 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_1000](../functional_block_indicator_activity/example/example_1000/README.md) | [D4 WHT](https://oom.lt/electronic_led_0603_white) · [R1 180](https://oom.lt/electronic_resistor_0603_180_ohm) |
-
-### Configuration blocks
+<a name="circuit-2"></a>
+### Activity · BLU · GRN + 2 more
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B9 · Pullup](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [pullup](../../navigation/functional_block/configuration/pullup/README.md) / [example_0052](../functional_block_configuration_pullup/example/example_0052/README.md) | [R5 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B5 · Activity · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0997](../functional_block_indicator_activity/example/example_0997/README.md) | [D1 BLU](https://oom.lt/electronic_led_0603_blue) · [R4 180](https://oom.lt/electronic_resistor_0603_180_ohm) |
+| [B6 · Activity · D3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0998](../functional_block_indicator_activity/example/example_0998/README.md) | [D3 GRN](https://oom.lt/electronic_led_0603_green) · [R2 180](https://oom.lt/electronic_resistor_0603_180_ohm) |
+| [B7 · Activity · D2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0999](../functional_block_indicator_activity/example/example_0999/README.md) | [D2 RED](https://oom.lt/electronic_led_0603_red) · [R3 180](https://oom.lt/electronic_resistor_0603_180_ohm) |
+| [B8 · Activity · D4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_1000](../functional_block_indicator_activity/example/example_1000/README.md) | [D4 WHT](https://oom.lt/electronic_led_0603_white) · [R1 180](https://oom.lt/electronic_resistor_0603_180_ohm) |
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B10 · Trackball switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_3045](../functional_block_connector_header/example/example_3045/README.md) | [JP1 M03PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
-| [B11 · Lighting control](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_3046](../functional_block_connector_header/example/example_3046/README.md) | [JP2 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
-| [B12 · Direction outputs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_3047](../functional_block_connector_header/example/example_3047/README.md) | [JP3 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
-
-### Input blocks
+<a name="circuit-3"></a>
+### Pullup · R5 · 10K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B13 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0750](../functional_block_input_switch/example/example_0750/README.md) | S1 SWITCH-MOMENTARY-2SMD-2 (unmatched) |
+| [B9 · Pullup · R5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [pullup](../../navigation/functional_block/configuration/pullup/README.md) / [example_0052](../functional_block_configuration_pullup/example/example_0052/README.md) | [R5 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+<a name="circuit-4"></a>
+### Power and data header · JP1 · 3 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · Power and data header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_3045](../functional_block_connector_header/example/example_3045/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP1 M03PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+
+<a name="circuit-5"></a>
+### Lighting control header · JP2 · 4 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B11 · Lighting control header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_3046](../functional_block_connector_header/example/example_3046/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/unclassified/header/2_54_mm/README.md) | [JP2 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+
+<a name="circuit-6"></a>
+### Data only header · JP3 · 4 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B12 · Data only header · JP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_3047](../functional_block_connector_header/example/example_3047/README.md)<br>JP3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/data/header/2_54_mm/README.md) | [JP3 M04PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+
+<a name="circuit-7"></a>
+### Switch · S1 · SWITCH-MOMENTARY-2SMD-2
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B13 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff6def&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0750](../functional_block_input_switch/example/example_0750/README.md) | S1 SWITCH-MOMENTARY-2SMD-2 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

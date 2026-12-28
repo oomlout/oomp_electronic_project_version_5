@@ -49,21 +49,38 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ebc133) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_atx_power_connector_breakout_atx_power_connector_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [sparkfun](../../navigation/board_pattern/passive_adapter/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [example_0053](../board_pattern_passive_adapter/example/example_0053/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="ATX Power Connector Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="ATX Power Connector Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks)
+[Power header](#circuit-1) | [Power](#circuit-2) | [Terminal](#circuit-3)
 
-### Connector blocks
+<a name="circuit-1"></a>
+### Power header · 2 × 4 pads · 2.54 mm
+
+The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ebc133&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2857](../functional_block_connector_header/example/example_2857/README.md) | [J3 CONN_04](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
-| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ebc133&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2858](../functional_block_connector_header/example/example_2858/README.md) | J4 CONN_04SMD (unmatched) |
-| [B3 · Power](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ebc133&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [example_0035](../functional_block_connector_power/example/example_0035/README.md) | ATX_POWER_CONNECTOR0 COMPUTER_PERIPHERAL_POWERRA-VT (unmatched) |
-| [B4 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ebc133&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0245](../functional_block_connector_terminal/example/example_0245/README.md) | J1 CONN_025MM (unmatched) |
-| [B5 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ebc133&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0246](../functional_block_connector_terminal/example/example_0246/README.md) | J2 CONN_025MM (unmatched) |
+| [B1 · Power header · J3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ebc133&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2857](../functional_block_connector_header/example/example_2857/README.md)<br>J3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [header](../../navigation/functional_block/connector/power/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power/header/2_54_mm/README.md) | [J3 CONN_04](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B2 · Power header · J4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ebc133&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2858](../functional_block_connector_header/example/example_2858/README.md)<br>J4 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [header](../../navigation/functional_block/connector/power/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power/header/2_54_mm/README.md) | J4 CONN_04SMD (unmatched) |
+
+<a name="circuit-2"></a>
+### Power · ATX_POWER_CONNECTOR0 · COMPUTER_PERIPHERAL_POWERRA-VT
+
+The connector carries power.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Power · ATX_POWER_CONNECTOR0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ebc133&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [example_0035](../functional_block_connector_power/example/example_0035/README.md) | ATX_POWER_CONNECTOR0 COMPUTER_PERIPHERAL_POWERRA-VT (unmatched) |
+
+<a name="circuit-3"></a>
+### Terminal · 2 × CONN_025MM
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Terminal · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ebc133&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0245](../functional_block_connector_terminal/example/example_0245/README.md) | J1 CONN_025MM (unmatched) |
+| [B5 · Terminal · J2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ebc133&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0246](../functional_block_connector_terminal/example/example_0246/README.md) | J2 CONN_025MM (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

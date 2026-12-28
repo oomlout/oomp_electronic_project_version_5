@@ -46,24 +46,30 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b73066) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_avr_programming_adapter_spark_fun_avr_programming_adapter_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [sparkfun](../../navigation/board_pattern/passive_adapter/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [example_0041](../board_pattern_passive_adapter/example/example_0041/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun AVR Programming Adapter modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun AVR Programming Adapter modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks) | [Programming](#programming-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [SPI](../interface_digital_spi/example/example_0324/README.md) |
 
-### Connector blocks
+[ISP header](#circuit-1) | [Debug port](#circuit-2)
+
+<a name="circuit-1"></a>
+### ISP header · SL1 · 6 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b73066&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2558](../functional_block_connector_header/example/example_2558/README.md) | [SL1 M06SIP](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B1 · ISP header · SL1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b73066&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2558](../functional_block_connector_header/example/example_2558/README.md)<br>SL1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [isp](../../navigation/functional_block/connector/isp/README.md) / [header](../../navigation/functional_block/connector/isp/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/isp/header/2_54_mm/README.md) | [SL1 M06SIP](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
 
-### Programming blocks
+<a name="circuit-2"></a>
+### Debug port · AVR_SPI_PRG_6PTH · AVR_SPI_PROG
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Debug port](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b73066&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [debug_port](../../navigation/functional_block/programming/debug_port/README.md) / [example_0045](../functional_block_programming_debug_port/example/example_0045/README.md) | U$2 AVR_SPI_PRG_6PTH (unmatched) |
-| [B3 · Debug port](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b73066&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [debug_port](../../navigation/functional_block/programming/debug_port/README.md) / [example_0046](../functional_block_programming_debug_port/example/example_0046/README.md) | U$1 AVR_SPI_PROG (unmatched) |
+| [B2 · Debug port · U$2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b73066&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [debug_port](../../navigation/functional_block/programming/debug_port/README.md) / [example_0045](../functional_block_programming_debug_port/example/example_0045/README.md) | U$2 AVR_SPI_PRG_6PTH (unmatched) |
+| [B3 · Debug port · U$1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b73066&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [debug_port](../../navigation/functional_block/programming/debug_port/README.md) / [example_0046](../functional_block_programming_debug_port/example/example_0046/README.md) | U$1 AVR_SPI_PROG (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

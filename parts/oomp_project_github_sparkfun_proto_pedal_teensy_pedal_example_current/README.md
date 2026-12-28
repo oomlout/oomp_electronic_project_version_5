@@ -65,39 +65,51 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a16cb4) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_proto_pedal_teensy_pedal_example_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [pedal](../../navigation/board_pattern/audio/pedal/README.md) / [sparkfun](../../navigation/board_pattern/audio/pedal/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [pedal](../../navigation/board_pattern/audio/pedal/README.md) / [example_0001](../board_pattern_audio_pedal/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="teensy pedal example modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="teensy pedal example modules">](oomp_normalized/presentation/module_square.svg)
 
-[Audio](#audio-blocks) | [Power supply](#power-supply-blocks) | [Analog](#analog-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Input bypass capacitor](../component_role_power_supply_input_bypass_capacitor/example/example_0364/README.md) · [Output bypass capacitor](../component_role_power_supply_output_bypass_capacitor/example/example_0386/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0509/README.md) |
 
-### Audio blocks
+**Still to verify** · Original layer 20 spans x 0 to 160 mm. RV1 to RV5 lie outside at negative x. The Teensy placeholder is also outside. Verify intended placement before reuse. Verify the enclosure outline before using these placements.
+
+[Amplifier](#circuit-1) | [Linear regulator](#circuit-2) | [Potentiometer](#circuit-3) | [Teensy](#circuit-4)
+
+<a name="circuit-1"></a>
+### Amplifier · IC1 · LM358
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Amplifier](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a16cb4&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [example_0048](../functional_block_audio_amplifier/example/example_0048/README.md) | IC1 LM358 (unmatched) · R1 1M (unmatched) · R2 1M (unmatched) · C2 10uf (unmatched) · [J1 input](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) · R3 22k (unmatched) · R4 10k (unmatched) · R5 100K (unmatched) · R6 100K (unmatched) · R7 10k (unmatched) · R8 22k (unmatched) · C4 10uf (unmatched) · C5 1uf (unmatched) · [J2 output](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+| [B1 · Amplifier · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a16cb4&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [example_0048](../functional_block_audio_amplifier/example/example_0048/README.md)<br>J1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md)<br>J2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) | IC1 LM358 (unmatched) · R1 1M (unmatched) · R2 1M (unmatched) · C2 10uf (unmatched) · [J1 input](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) · R3 22k (unmatched) · R4 10k (unmatched) · R5 100K (unmatched) · R6 100K (unmatched) · R7 10k (unmatched) · R8 22k (unmatched) · C4 10uf (unmatched) · C5 1uf (unmatched) · [J2 output](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
 
-### Power supply blocks
+<a name="circuit-2"></a>
+### Linear regulator · U1 · lm7805
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Lm7805](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a16cb4&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [lm7805](../../navigation/functional_block/power_supply/linear_regulator/lm7805/README.md) / [example_0004](../functional_block_power_supply_linear_regulator_lm7805/example/example_0004/README.md) | U1 lm7805 (unmatched) · C1 10uf (unmatched) · C3 10uf (unmatched) |
-
-### Analog blocks
+A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Potentiometer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a16cb4&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [potentiometer](../../navigation/functional_block/analog/potentiometer/README.md) / [example_0023](../functional_block_analog_potentiometer/example/example_0023/README.md) | RV1 10k (unmatched) |
-| [B4 · Potentiometer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a16cb4&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [potentiometer](../../navigation/functional_block/analog/potentiometer/README.md) / [example_0024](../functional_block_analog_potentiometer/example/example_0024/README.md) | RV2 10k (unmatched) |
-| [B5 · Potentiometer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a16cb4&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [potentiometer](../../navigation/functional_block/analog/potentiometer/README.md) / [example_0025](../functional_block_analog_potentiometer/example/example_0025/README.md) | RV3 10k (unmatched) |
-| [B6 · Potentiometer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a16cb4&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [potentiometer](../../navigation/functional_block/analog/potentiometer/README.md) / [example_0026](../functional_block_analog_potentiometer/example/example_0026/README.md) | RV4 10k (unmatched) |
-| [B7 · Potentiometer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a16cb4&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [potentiometer](../../navigation/functional_block/analog/potentiometer/README.md) / [example_0027](../functional_block_analog_potentiometer/example/example_0027/README.md) | RV5 10k (unmatched) |
+| [B2 · Linear regulator · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a16cb4&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [lm7805](../../navigation/functional_block/power_supply/linear_regulator/lm7805/README.md) / [example_0004](../functional_block_power_supply_linear_regulator_lm7805/example/example_0004/README.md)<br>↳ Input bypass · C1 10uf · VCC to GND<br>↳ Output bypass · C3 10uf · 5V to GND | U1 lm7805 (unmatched) · C1 10uf (unmatched) · C3 10uf (unmatched) |
 
-### Connector blocks
+<a name="circuit-3"></a>
+### Potentiometer · 5 × 10k
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B8 · Teensy](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a16cb4&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [teensy](../../navigation/functional_block/connector/teensy/README.md) / [example_0003](../functional_block_connector_teensy/example/example_0003/README.md) | U$1 TEENSY-PLACEHOLDER (unmatched) |
+| [B3 · Potentiometer · RV1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a16cb4&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [potentiometer](../../navigation/functional_block/analog/potentiometer/README.md) / [example_0023](../functional_block_analog_potentiometer/example/example_0023/README.md) | RV1 10k (unmatched) |
+| [B4 · Potentiometer · RV2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a16cb4&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [potentiometer](../../navigation/functional_block/analog/potentiometer/README.md) / [example_0024](../functional_block_analog_potentiometer/example/example_0024/README.md) | RV2 10k (unmatched) |
+| [B5 · Potentiometer · RV3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a16cb4&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [potentiometer](../../navigation/functional_block/analog/potentiometer/README.md) / [example_0025](../functional_block_analog_potentiometer/example/example_0025/README.md) | RV3 10k (unmatched) |
+| [B6 · Potentiometer · RV4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a16cb4&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [potentiometer](../../navigation/functional_block/analog/potentiometer/README.md) / [example_0026](../functional_block_analog_potentiometer/example/example_0026/README.md) | RV4 10k (unmatched) |
+| [B7 · Potentiometer · RV5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a16cb4&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [potentiometer](../../navigation/functional_block/analog/potentiometer/README.md) / [example_0027](../functional_block_analog_potentiometer/example/example_0027/README.md) | RV5 10k (unmatched) |
+
+<a name="circuit-4"></a>
+### Teensy · U$1 · TEENSY-PLACEHOLDER
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Teensy · U$1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a16cb4&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [teensy](../../navigation/functional_block/connector/teensy/README.md) / [example_0003](../functional_block_connector_teensy/example/example_0003/README.md) | U$1 TEENSY-PLACEHOLDER (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

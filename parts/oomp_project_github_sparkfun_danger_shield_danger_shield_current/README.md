@@ -75,80 +75,124 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_danger_shield_danger_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [shield](../../navigation/board_pattern/input/shield/README.md) / [sparkfun](../../navigation/board_pattern/input/shield/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [shield](../../navigation/board_pattern/input/shield/README.md) / [example_0002](../board_pattern_input_shield/example/example_0002/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Danger Shield modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Danger Shield modules">](oomp_normalized/presentation/module_square.svg)
 
-[Display](#display-blocks) | [Sensor](#sensor-blocks) | [Indicator](#indicator-blocks) | [Analog](#analog-blocks) | [Audio](#audio-blocks) | [Connector](#connector-blocks) | [Input](#input-blocks) | [Logic](#logic-blocks) | [Power supply](#power-supply-blocks) | [Programming](#programming-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0490/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0549/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0552/README.md) |
 
-### Display blocks
+[Seven segment](#circuit-1) | [Light sensor](#circuit-2) | [Indicator](#circuit-3) | [Activity](#circuit-4) | [Environmental sensor](#circuit-5) | [Resistor](#circuit-6) | [Buzzer](#circuit-7) | [Power and data header](#circuit-8) | [Arduino shield](#circuit-9) | [Slider potentiometer](#circuit-10) | [Switch](#circuit-11) | [Shift register](#circuit-12) | [VCC rail bypass](#circuit-13) | [Reset](#circuit-14)
+
+<a name="circuit-1"></a>
+### Seven segment · U6 · 7-SEGMENT-DISPLAY-1"-RED
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Seven segment](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [seven_segment](../../navigation/functional_block/display/seven_segment/README.md) / [example_0005](../functional_block_display_seven_segment/example/example_0005/README.md) | U6 7-SEGMENT-DISPLAY-1"-RED (unmatched) · R9 330 (unmatched) · R10 330 (unmatched) · R11 330 (unmatched) · R12 330 (unmatched) · R13 330 (unmatched) · R14 330 (unmatched) · R15 330 (unmatched) · R16 330 (unmatched) |
+| [B1 · Seven segment · U6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [seven_segment](../../navigation/functional_block/display/seven_segment/README.md) / [example_0005](../functional_block_display_seven_segment/example/example_0005/README.md) | U6 7-SEGMENT-DISPLAY-1"-RED (unmatched) · R9 330 (unmatched) · R10 330 (unmatched) · R11 330 (unmatched) · R12 330 (unmatched) · R13 330 (unmatched) · R14 330 (unmatched) · R15 330 (unmatched) · R16 330 (unmatched) |
 
-### Sensor blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Light divider](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [light](../../navigation/functional_block/sensor/light/README.md) / [photoresistor](../../navigation/functional_block/sensor/light/photoresistor/README.md) / [example_0002](../functional_block_sensor_light_photoresistor/example/example_0002/README.md) | R5 CdS (unmatched) · R30 10K (unmatched) |
-| [B6 · TMP36](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [tmp36](../../navigation/functional_block/sensor/environmental/tmp36/README.md) / [example_0002](../functional_block_sensor_environmental_tmp36/example/example_0002/README.md) | U4 TMP36 (unmatched) · C1 0.1uF (unmatched) |
-
-### Indicator blocks
+<a name="circuit-2"></a>
+### Light sensor · R5 · CdS
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0287](../functional_block_indicator_status_power/example/example_0287/README.md) | LED1 Red (unmatched) · R1 330 (unmatched) |
-| [B4 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0729](../functional_block_indicator_activity/example/example_0729/README.md) | LED2 Yellow (unmatched) · R3 330 (unmatched) |
-| [B5 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0730](../functional_block_indicator_activity/example/example_0730/README.md) | LED3 Yellow (unmatched) · R2 330 (unmatched) |
+| [B2 · Light sensor · R5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [light](../../navigation/functional_block/sensor/light/README.md) / [photoresistor](../../navigation/functional_block/sensor/light/photoresistor/README.md) / [example_0002](../functional_block_sensor_light_photoresistor/example/example_0002/README.md) | R5 CdS (unmatched) · R30 10K (unmatched) |
 
-### Analog blocks
+<a name="circuit-3"></a>
+### Indicator · LED1 · Red
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B7 · Resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0991](../functional_block_analog_resistor/example/example_0991/README.md) | R4 1M (unmatched) |
-
-### Audio blocks
+The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B8 · Buzzer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [buzzer](../../navigation/functional_block/audio/buzzer/README.md) / [example_0017](../functional_block_audio_buzzer/example/example_0017/README.md) | SG1 BUZZER (unmatched) |
+| [B3 · Indicator · LED1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0287](../functional_block_indicator_status_power/example/example_0287/README.md) | LED1 Red (unmatched) · R1 330 (unmatched) |
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B9 · Serial cascade](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2416](../functional_block_connector_header/example/example_2416/README.md) | [JP1 M05PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
-| [B10 · Arduino](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [arduino](../../navigation/functional_block/connector/header/arduino/README.md) / [example_0028](../functional_block_connector_header_arduino/example/example_0028/README.md) | U1 ARDUINO_SHIELD (unmatched) |
-
-### Input blocks
+<a name="circuit-4"></a>
+### Activity · 2 × Yellow
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B11 · Slider potentiometer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [slider_potentiometer](../../navigation/functional_block/input/slider_potentiometer/README.md) / [example_0003](../functional_block_input_slider_potentiometer/example/example_0003/README.md) | R8 Slider1 (unmatched) |
-| [B12 · Slider potentiometer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [slider_potentiometer](../../navigation/functional_block/input/slider_potentiometer/README.md) / [example_0004](../functional_block_input_slider_potentiometer/example/example_0004/README.md) | R7 Slider2 (unmatched) |
-| [B13 · Slider potentiometer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [slider_potentiometer](../../navigation/functional_block/input/slider_potentiometer/README.md) / [example_0005](../functional_block_input_slider_potentiometer/example/example_0005/README.md) | R6 Slider3 (unmatched) |
-| [B14 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0616](../functional_block_input_switch/example/example_0616/README.md) | S1 Button1 (unmatched) |
-| [B15 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0617](../functional_block_input_switch/example/example_0617/README.md) | S2 Button2 (unmatched) |
-| [B16 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0618](../functional_block_input_switch/example/example_0618/README.md) | S3 Button3 (unmatched) |
+| [B4 · Activity · LED2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0729](../functional_block_indicator_activity/example/example_0729/README.md) | LED2 Yellow (unmatched) · R3 330 (unmatched) |
+| [B5 · Activity · LED3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0730](../functional_block_indicator_activity/example/example_0730/README.md) | LED3 Yellow (unmatched) · R2 330 (unmatched) |
 
-### Logic blocks
+<a name="circuit-5"></a>
+### Environmental sensor · U4 · TMP36
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B17 · 74ls595](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [shift_register](../../navigation/functional_block/logic/shift_register/README.md) / [74ls595](../../navigation/functional_block/logic/shift_register/74ls595/README.md) / [example_0005](../functional_block_logic_shift_register_74ls595/example/example_0005/README.md) | U2 74LS595N (unmatched) |
-
-### Power supply blocks
+The sensor measures environmental conditions and makes the readings available to the host.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B18 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B18)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1233](../functional_block_power_supply_bypass/example/example_1233/README.md) | C2 0.1uF (unmatched) |
+| [B6 · Environmental sensor · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [tmp36](../../navigation/functional_block/sensor/environmental/tmp36/README.md) / [example_0002](../functional_block_sensor_environmental_tmp36/example/example_0002/README.md)<br>↳ Local bypass · C1 0.1uF · VCC to GND | U4 TMP36 (unmatched) · C1 0.1uF (unmatched) |
 
-### Programming blocks
+<a name="circuit-6"></a>
+### Resistor · R4 · 1M
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B19 · Reset](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0180](../functional_block_programming_reset/example/example_0180/README.md) | S4 Reset (unmatched) |
+| [B7 · Resistor · R4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0991](../functional_block_analog_resistor/example/example_0991/README.md) | R4 1M (unmatched) |
+
+<a name="circuit-7"></a>
+### Buzzer · SG1 · BUZZER
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Buzzer · SG1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [buzzer](../../navigation/functional_block/audio/buzzer/README.md) / [example_0017](../functional_block_audio_buzzer/example/example_0017/README.md) | SG1 BUZZER (unmatched) |
+
+<a name="circuit-8"></a>
+### Power and data header · JP1 · 5 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · Power and data header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2416](../functional_block_connector_header/example/example_2416/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP1 M05PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+
+<a name="circuit-9"></a>
+### Arduino shield · U1 · 28 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · Arduino shield · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [arduino](../../navigation/functional_block/connector/header/arduino/README.md) / [example_0028](../functional_block_connector_header_arduino/example/example_0028/README.md)<br>U1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [arduino_shield](../../navigation/functional_block/connector/arduino_shield/README.md) / [header](../../navigation/functional_block/connector/arduino_shield/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/arduino_shield/header/2_54_mm/README.md) / [multi_bank](../../navigation/functional_block/connector/arduino_shield/header/2_54_mm/multi_bank/README.md) | U1 ARDUINO_SHIELD (unmatched) |
+
+<a name="circuit-10"></a>
+### Slider potentiometer · Slider1 · Slider2 + 1 more
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B11 · Slider potentiometer · R8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [slider_potentiometer](../../navigation/functional_block/input/slider_potentiometer/README.md) / [example_0003](../functional_block_input_slider_potentiometer/example/example_0003/README.md) | R8 Slider1 (unmatched) |
+| [B12 · Slider potentiometer · R7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [slider_potentiometer](../../navigation/functional_block/input/slider_potentiometer/README.md) / [example_0004](../functional_block_input_slider_potentiometer/example/example_0004/README.md) | R7 Slider2 (unmatched) |
+| [B13 · Slider potentiometer · R6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [slider_potentiometer](../../navigation/functional_block/input/slider_potentiometer/README.md) / [example_0005](../functional_block_input_slider_potentiometer/example/example_0005/README.md) | R6 Slider3 (unmatched) |
+
+<a name="circuit-11"></a>
+### Switch · Button1 · Button2 + 1 more
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B14 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0616](../functional_block_input_switch/example/example_0616/README.md) | S1 Button1 (unmatched) |
+| [B15 · Switch · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0617](../functional_block_input_switch/example/example_0617/README.md) | S2 Button2 (unmatched) |
+| [B16 · Switch · S3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0618](../functional_block_input_switch/example/example_0618/README.md) | S3 Button3 (unmatched) |
+
+<a name="circuit-12"></a>
+### Shift register · U2 · 74LS595N
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B17 · Shift register · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [shift_register](../../navigation/functional_block/logic/shift_register/README.md) / [74ls595](../../navigation/functional_block/logic/shift_register/74ls595/README.md) / [example_0005](../functional_block_logic_shift_register_74ls595/example/example_0005/README.md) | U2 74LS595N (unmatched) |
+
+<a name="circuit-13"></a>
+### VCC rail bypass · C2 · 0.1uF
+
+A bypass capacitor sits between a rail and its return.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B18 · VCC rail bypass · C2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B18)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1233](../functional_block_power_supply_bypass/example/example_1233/README.md) | C2 0.1uF (unmatched) |
+
+<a name="circuit-14"></a>
+### Reset · S4 · Reset
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B19 · Reset · S4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0180](../functional_block_programming_reset/example/example_0180/README.md) | S4 Reset (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

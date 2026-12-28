@@ -45,23 +45,25 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b4dc42) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_lily_pad_buzzer_spark_fun_lily_pad_buzzer_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [sparkfun](../../navigation/board_pattern/audio/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0036](../board_pattern_audio/example/example_0036/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun Lily Pad Buzzer modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Lily Pad Buzzer modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks) | [Audio](#audio-blocks)
+[Sew tabs](#circuit-1) | [Buzzer](#circuit-2)
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Sew tabs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b4dc42&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0045](../functional_block_connector_sew_tab/example/example_0045/README.md) | U$8 SEWTAP6 (unmatched) · U$9 SEWTAP6 (unmatched) |
-
-### Audio blocks
+<a name="circuit-1"></a>
+### Sew tabs · U$8 · SEWTAP6
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Buzzer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b4dc42&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [buzzer](../../navigation/functional_block/audio/buzzer/README.md) / [example_0019](../functional_block_audio_buzzer/example/example_0019/README.md) | B1 Buzzer (unmatched) |
+| [B1 · Sew tabs · U$8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b4dc42&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0045](../functional_block_connector_sew_tab/example/example_0045/README.md) | U$8 SEWTAP6 (unmatched) · U$9 SEWTAP6 (unmatched) |
+
+<a name="circuit-2"></a>
+### Buzzer · B1 · Buzzer
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Buzzer · B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b4dc42&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [buzzer](../../navigation/functional_block/audio/buzzer/README.md) / [example_0019](../functional_block_audio_buzzer/example/example_0019/README.md) | B1 Buzzer (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

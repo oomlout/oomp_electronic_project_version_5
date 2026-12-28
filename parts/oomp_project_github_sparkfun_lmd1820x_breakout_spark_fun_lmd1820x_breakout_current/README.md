@@ -46,23 +46,25 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca7233) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_lmd1820x_breakout_spark_fun_lmd1820x_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [motor_driver](../../navigation/board_pattern/motor_driver/README.md) / [sparkfun](../../navigation/board_pattern/motor_driver/sparkfun/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [motor_driver](../../navigation/board_pattern/motor_driver/README.md) / [example_0002](../board_pattern_motor_driver/example/example_0002/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Spark Fun LMD1820x Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun LMD1820x Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Drive](#drive-blocks) | [Connector](#connector-blocks)
+[Motor](#circuit-1) | [Header](#circuit-2)
 
-### Drive blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · LMD1820X](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca7233&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [lmd1820x](../../navigation/functional_block/drive/motor/lmd1820x/README.md) / [example_0001](../functional_block_drive_motor_lmd1820x/example/example_0001/README.md) | U$1 LMD1820X (unmatched) |
-
-### Connector blocks
+<a name="circuit-1"></a>
+### Motor · U$1 · LMD1820X
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca7233&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2685](../functional_block_connector_header/example/example_2685/README.md) | [JP1 M11PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_11_pin) |
+| [B1 · Motor · U$1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca7233&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [lmd1820x](../../navigation/functional_block/drive/motor/lmd1820x/README.md) / [example_0001](../functional_block_drive_motor_lmd1820x/example/example_0001/README.md) | U$1 LMD1820X (unmatched) |
+
+<a name="circuit-2"></a>
+### Header · JP1 · 11 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca7233&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2685](../functional_block_connector_header/example/example_2685/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/unclassified/header/2_54_mm/README.md) | [JP1 M11PTH](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_11_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->
