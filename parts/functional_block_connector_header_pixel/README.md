@@ -1,23 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Pixel
 
-**1 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [header](../functional_block_connector_header/README.md) / [pixel](../functional_block_connector_header_pixel/README.md)
 
-[functional_block_connector_header_pixel](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 7d7007](../oomp_project_github_adafruit_pixie_3_w_smart_led_pcb_pixie_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_pixie_3_w_smart_led_pcb_pixie_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/connector/header/README.md)
+- [example_0001](example/example_0001/README.md) · Pixie · B6
+- [example_0002](example/example_0002/README.md) · Pixie · B7
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/connector/header/pixel/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Pixie · 7d7007](../oomp_project_github_adafruit_pixie_3_w_smart_led_pcb_pixie_current/README.md) | [B6](../oomp_project_github_adafruit_pixie_3_w_smart_led_pcb_pixie_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

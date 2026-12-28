@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Power
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [header](../functional_block_connector_header/README.md) / [power](../functional_block_connector_header_power/README.md)
 
-[functional_block_connector_header_power](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 1ea811](../oomp_project_github_sparkfun_purpletooth_jamboree_purpletooth_jamboree_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_purpletooth_jamboree_purpletooth_jamboree_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/connector/header/README.md)
+- [example_0001](example/example_0001/README.md) · Purpletooth Jamboree · B77
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/connector/header/power/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Purpletooth Jamboree · 1ea811](../oomp_project_github_sparkfun_purpletooth_jamboree_purpletooth_jamboree_current/README.md) | [B77](../oomp_project_github_sparkfun_purpletooth_jamboree_purpletooth_jamboree_current/oomp_normalized/presentation/functional_blocks.html#B77) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

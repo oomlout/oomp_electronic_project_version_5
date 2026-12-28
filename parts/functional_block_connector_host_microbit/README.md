@@ -1,27 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Microbit
 
-**4 boards** · 4 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [host](../functional_block_connector_host/README.md) / [microbit](../functional_block_connector_host_microbit/README.md)
 
-[functional_block_connector_host_microbit](README.md)
+**4 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 489b92](../oomp_project_github_sparkfun_micro_bit_weather_bit_weather_bit_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_micro_bit_weather_bit_weather_bit_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/connector/host/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Bonsai Buckaroo · B5
+- [example_0002](example/example_0002/README.md) · weather bit · B43
+- [example_0003](example/example_0003/README.md) · gator bit · B30
+- [example_0004](example/example_0004/README.md) · Micro Bit Controller Bit · B18
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/connector/host/microbit/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/connector/host/microbit/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [weather bit · 489b92](../oomp_project_github_sparkfun_micro_bit_weather_bit_weather_bit_current/README.md) | [B43](../oomp_project_github_sparkfun_micro_bit_weather_bit_weather_bit_current/oomp_normalized/presentation/functional_blocks.html#B43) | layout_001 | proposed |
-| [Adafruit Bonsai Buckaroo · 802a07](../oomp_project_github_adafruit_adafruit_bonsai_buckaroo_pcb_adafruit_bonsai_buckaroo_current/README.md) | [B5](../oomp_project_github_adafruit_adafruit_bonsai_buckaroo_pcb_adafruit_bonsai_buckaroo_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Micro Bit Controller Bit · f7795e](../oomp_project_github_sparkfun_micro_bit_controller_bit_micro_bit_controller_bit_current/README.md) | [B18](../oomp_project_github_sparkfun_micro_bit_controller_bit_micro_bit_controller_bit_current/oomp_normalized/presentation/functional_blocks.html#B18) | layout_001 | proposed |
-| [gator bit · 5d778d](../oomp_project_github_sparkfun_gator_bit_gator_bit_current/README.md) | [B30](../oomp_project_github_sparkfun_gator_bit_gator_bit_current/oomp_normalized/presentation/functional_blocks.html#B30) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

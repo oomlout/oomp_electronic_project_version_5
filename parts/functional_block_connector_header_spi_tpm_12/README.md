@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Spi tpm 12
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [header](../functional_block_connector_header/README.md) / [spi_tpm_12](../functional_block_connector_header_spi_tpm_12/README.md)
 
-[functional_block_connector_header_spi_tpm_12](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from af098b](../oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/connector/header/README.md)
+- [example_0001](example/example_0001/README.md) · Electrolama 12-pin SPI TPM A1 · B1
 
-### Subcategories
-
-- [electrolama](../../navigation/functional_block/connector/header/spi_tpm_12/electrolama/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Electrolama 12-pin SPI TPM A1 · af098b](../oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/README.md) | [B1](../oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

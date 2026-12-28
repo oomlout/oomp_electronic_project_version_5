@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Picowbell
 
-**1 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [header](../functional_block_connector_header/README.md) / [picowbell](../functional_block_connector_header_picowbell/README.md)
 
-[functional_block_connector_header_picowbell](README.md)
+**1 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 14819a](../oomp_project_github_adafruit_adafruit_proto_tripler_pi_cowbell_pcb_adafruit_proto_tripler_pi_cowbell_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_proto_tripler_pi_cowbell_pcb_adafruit_proto_tripler_pi_cowbell_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/connector/header/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Proto Tripler Pi Cowbell · B19
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/connector/header/picowbell/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Proto Tripler Pi Cowbell · 14819a](../oomp_project_github_adafruit_adafruit_proto_tripler_pi_cowbell_pcb_adafruit_proto_tripler_pi_cowbell_current/README.md) | [B19](../oomp_project_github_adafruit_adafruit_proto_tripler_pi_cowbell_pcb_adafruit_proto_tripler_pi_cowbell_current/oomp_normalized/presentation/functional_blocks.html#B19) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

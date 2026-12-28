@@ -1,22 +1,16 @@
-<!-- functional-block:start -->
-# Connector header uart six
+<!-- block-examples:start -->
+# Uart six
 
-Specification · 2 boards · 2 occurrences
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [header](../functional_block_connector_header/README.md) / [uart_six](../functional_block_connector_header_uart_six/README.md)
 
-**Physical** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[connector](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector)\_[header](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/header)\_[uart_six](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/header/uart_six)
+**4 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
 
-[Parent module](../functional_block_connector_header/README.md) · [All functional blocks](../functional_block/README.md)
+## Examples
 
-**Example** · [Serial Basic CH340G · Serial header · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_connector_header_uart_six_sparkfun_serial_basic_spar_14050/index.html#dac161/B3)
+- [example_0001](example/example_0001/README.md) · Adafruit CP2102N Friend · B3
+- [example_0002](example/example_0002/README.md) · Serial Basic CH340G · B3
+- [example_0003](example/example_0003/README.md) · Serial Basic CH340C · B3
+- [example_0004](example/example_0004/README.md) · SparkFun Arduino Pro Mini 328 · B3
 
-[<img src="../functional_block_connector_header_uart_six_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" width="520" alt="Serial Basic CH340G · Serial header · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_connector_header_uart_six_sparkfun_serial_basic_spar_14050/index.html#dac161/B3)
-
-## Explore
-
-| [Sparkfun](../functional_block_connector_header_uart_six_sparkfun/README.md) · Physical · 2 |
-| :---: |
-| [<img width="245" src="../functional_block_connector_header_uart_six_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" alt="Serial Basic CH340G">](../functional_block_connector_header_uart_six_sparkfun/README.md) |
-
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

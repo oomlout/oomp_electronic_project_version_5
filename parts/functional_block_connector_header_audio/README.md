@@ -1,25 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Audio
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [header](../functional_block_connector_header/README.md) / [audio](../functional_block_connector_header_audio/README.md)
 
-[functional_block_connector_header_audio](README.md)
+**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 85914d](../oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/connector/header/README.md)
+- [example_0001](example/example_0001/README.md) · Purpletooth Jamboree · B75
+- [example_0002](example/example_0002/README.md) · tsunami · B104
+- [example_0003](example/example_0003/README.md) · Spark Fun Tsunami Qwiic · B139
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/connector/header/audio/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Tsunami Qwiic · 85914d](../oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current/README.md) | [B139](../oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B139) | layout_001 | partial |
-| [tsunami · 66fd32](../oomp_project_github_sparkfun_tsunami_tsunami_current/README.md) | [B104](../oomp_project_github_sparkfun_tsunami_tsunami_current/oomp_normalized/presentation/functional_blocks.html#B104) | layout_001 | proposed |
-| [Purpletooth Jamboree · 1ea811](../oomp_project_github_sparkfun_purpletooth_jamboree_purpletooth_jamboree_current/README.md) | [B75](../oomp_project_github_sparkfun_purpletooth_jamboree_purpletooth_jamboree_current/oomp_normalized/presentation/functional_blocks.html#B75) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

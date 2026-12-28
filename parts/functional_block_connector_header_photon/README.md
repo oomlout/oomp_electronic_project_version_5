@@ -1,25 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Photon
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [header](../functional_block_connector_header/README.md) / [photon](../functional_block_connector_header_photon/README.md)
 
-[functional_block_connector_header_photon](README.md)
+**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from bccd8e](../oomp_project_github_sparkfun_photon_oled_shield_photon_micro_oled_shield_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_photon_oled_shield_photon_micro_oled_shield_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/connector/header/README.md)
+- [example_0001](example/example_0001/README.md) · Qwiic Shield for Photon · B10
+- [example_0002](example/example_0002/README.md) · Photon Proto Shield · B10
+- [example_0003](example/example_0003/README.md) · Photon Micro OLED Shield · B11
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/connector/header/photon/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Photon Micro OLED Shield · bccd8e](../oomp_project_github_sparkfun_photon_oled_shield_photon_micro_oled_shield_current/README.md) | [B11](../oomp_project_github_sparkfun_photon_oled_shield_photon_micro_oled_shield_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-| [Photon Proto Shield · 4d15a5](../oomp_project_github_sparkfun_photon_proto_shield_photon_proto_shield_current/README.md) | [B10](../oomp_project_github_sparkfun_photon_proto_shield_photon_proto_shield_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [Qwiic Shield for Photon · 0ae113](../oomp_project_github_sparkfun_qwiic_shield_for_photon_qwiic_shield_for_photon_current/README.md) | [B10](../oomp_project_github_sparkfun_qwiic_shield_for_photon_qwiic_shield_for_photon_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

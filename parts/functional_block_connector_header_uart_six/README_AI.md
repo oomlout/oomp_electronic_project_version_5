@@ -1,12 +1,5 @@
-<!-- functional-block:start -->
-# Connector header uart six
+<!-- block-examples:start -->
+# functional_block_connector_header_uart_six
 
-`functional_block_connector_header_uart_six`
-
-[Library record](../../functional_block_parts/functional_block_connector_header_uart_six/working.yaml) · [Guide](../../boards/functional_blocks/AGENTS.md)
-
-Generated from the local functional block library. Edit the membership packet and rerun `python -m boards.functional_blocks.working`. Component groupings are inferred. Inspect assigned units and terminal membership in the source analysis before reusing them.
-
-- [dac161 B3](../oomp_project_github_sparkfun_serial_basic_breakout_ch340_g_serial_basic_current/oomp_normalized/analysis/functional_blocks.yaml) · connector/header/uart_six
-- [d44969 B3](../oomp_project_github_sparkfun_serial_basic_breakout_ch340_c_serial_basic_ch340_c_current/oomp_normalized/analysis/functional_blocks.yaml) · connector/header/uart_six
-<!-- functional-block:end -->
+Read [working.yaml](working.yaml) for child functions. Example numbers are local to their parent and permanent. Each example record lists its source identity, layout signatures, board IDs, block references and analysis paths. Count a board once per query. A reviewed circuit does not imply tested hardware.
+<!-- block-examples:end -->

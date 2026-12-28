@@ -1,23 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Led
 
-**1 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [header](../functional_block_connector_header/README.md) / [led](../functional_block_connector_header_led/README.md)
 
-[functional_block_connector_header_led](README.md)
+**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 40c0ec](../oomp_project_github_sparkfun_lp55231_breakout_lp55231_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_lp55231_breakout_lp55231_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/connector/header/README.md)
+- [example_0001](example/example_0001/README.md) · LP55231 breakout · B12
+- [example_0002](example/example_0002/README.md) · LP55231 breakout · B13
+- [example_0003](example/example_0003/README.md) · LP55231 breakout · B14
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/connector/header/led/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [LP55231 breakout · 40c0ec](../oomp_project_github_sparkfun_lp55231_breakout_lp55231_breakout_current/README.md) | [B12](../oomp_project_github_sparkfun_lp55231_breakout_lp55231_breakout_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

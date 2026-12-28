@@ -1,26 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Esp32
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [host](../functional_block_connector_host/README.md) / [esp32](../functional_block_connector_host_esp32/README.md)
 
-[functional_block_connector_host_esp32](README.md)
+**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 713a8d](../oomp_project_github_sparkfun_esp32_motion_shield_esp32_gps_motion_shield_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_esp32_motion_shield_esp32_gps_motion_shield_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/connector/host/README.md)
+- [example_0001](example/example_0001/README.md) · ESP32 · B12
+- [example_0002](example/example_0002/README.md) · sparkfun esp32 environment sensor shield · B30
+- [example_0003](example/example_0003/README.md) · ESP32 GPS Motion Shield · B18
 
-### Subcategories
-
-- [hanqaqa](../../navigation/functional_block/connector/host/esp32/hanqaqa/README.md)
-- [sparkfun](../../navigation/functional_block/connector/host/esp32/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ESP32 GPS Motion Shield · 713a8d](../oomp_project_github_sparkfun_esp32_motion_shield_esp32_gps_motion_shield_current/README.md) | [B18](../oomp_project_github_sparkfun_esp32_motion_shield_esp32_gps_motion_shield_current/oomp_normalized/presentation/functional_blocks.html#B18) | layout_001 | proposed |
-| [sparkfun esp32 environment sensor shield · 0322ac](../oomp_project_github_sparkfun_esp32_environment_sensor_shield_sparkfun_esp32_environment_sensor_shield_current/README.md) | [B30](../oomp_project_github_sparkfun_esp32_environment_sensor_shield_sparkfun_esp32_environment_sensor_shield_current/oomp_normalized/presentation/functional_blocks.html#B30) | layout_001 | proposed |
-| [ESP32 · 63cfd7](../oomp_project_github_hanqaqa_easyduino_esp32_current/README.md) | [B12](../oomp_project_github_hanqaqa_easyduino_esp32_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

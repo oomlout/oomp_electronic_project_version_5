@@ -1,25 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Esp32
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [header](../functional_block_connector_header/README.md) / [esp32](../functional_block_connector_header_esp32/README.md)
 
-[functional_block_connector_header_esp32](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 739098](../oomp_project_github_sparkfun_esp32_power_control_shield_spark_fun_esp32_power_control_shield_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_esp32_power_control_shield_spark_fun_esp32_power_control_shield_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/connector/header/README.md)
+- [example_0001](example/example_0001/README.md) · ESP32S3 · B21
+- [example_0002](example/example_0002/README.md) · Spark Fun ESP32 Power Control Shield · B43
 
-### Subcategories
-
-- [hanqaqa](../../navigation/functional_block/connector/header/esp32/hanqaqa/README.md)
-- [sparkfun](../../navigation/functional_block/connector/header/esp32/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun ESP32 Power Control Shield · 739098](../oomp_project_github_sparkfun_esp32_power_control_shield_spark_fun_esp32_power_control_shield_current/README.md) | [B43](../oomp_project_github_sparkfun_esp32_power_control_shield_spark_fun_esp32_power_control_shield_current/oomp_normalized/presentation/functional_blocks.html#B43) | layout_001 | proposed |
-| [ESP32S3 · b2b6b3](../oomp_project_github_hanqaqa_easyduino_esp32s3_current/README.md) | [B21](../oomp_project_github_hanqaqa_easyduino_esp32s3_current/oomp_normalized/presentation/functional_blocks.html#B21) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

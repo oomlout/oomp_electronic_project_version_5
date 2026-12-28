@@ -1,23 +1,13 @@
+<!-- block-examples:start -->
+# USB
 
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [header](../functional_block_connector_header/README.md) / [usb](../functional_block_connector_header_usb/README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-**1 boards** · 1 examples · No ideal selected
+## Examples
 
-[functional_block_connector_header_usb](README.md)
+- [example_0001](example/example_0001/README.md) · Micro Mod Asset Tracker · B124
 
-[![Example from f72512](../oomp_project_github_sparkfun_micro_mod_asset_tracker_micro_mod_asset_tracker_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_micro_mod_asset_tracker_micro_mod_asset_tracker_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../../navigation/functional_block/connector/header/README.md)
-
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/connector/header/usb/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Micro Mod Asset Tracker · f72512](../oomp_project_github_sparkfun_micro_mod_asset_tracker_micro_mod_asset_tracker_current/README.md) | [B124](../oomp_project_github_sparkfun_micro_mod_asset_tracker_micro_mod_asset_tracker_current/oomp_normalized/presentation/functional_blocks.html#B124) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

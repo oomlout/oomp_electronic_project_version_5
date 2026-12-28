@@ -1,22 +1,19 @@
-<!-- functional-block:start -->
-# Connector i2c qwiic
+<!-- block-examples:start -->
+# Qwiic
 
-Specification · 4 boards · 4 occurrences
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [i2c](../functional_block_connector_i2c/README.md) / [qwiic](../functional_block_connector_i2c_qwiic/README.md)
 
-**Physical** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[connector](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector)\_[i2c](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/i2c)\_[qwiic](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/i2c/qwiic)
+**203 designs** · 283 block occurrences · [Browse numbered examples](example/README.md)
 
-[Parent module](../functional_block_connector_i2c/README.md) · [All functional blocks](../functional_block/README.md)
+## Examples
 
-**Example** · [SparkFun BME680 · Bus access · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_connector_i2c_qwiic_sparkfun_qwiic_spar_16466/index.html#a1aca7/B1)
+- [example_0001](example/example_0001/README.md) · SparkFun BME680 · B1
+- [example_0002](example/example_0002/README.md) · SparkFun BMP384 · B1
+- [example_0003](example/example_0003/README.md) · SparkFun Micro BMP384 · B1
+- [example_0004](example/example_0004/README.md) · Spark Fun RTK EVK · B7
+- [example_0005](example/example_0005/README.md) · Qwiic FM Transceiver Si4721 · B18
 
-[<img src="../functional_block_connector_i2c_qwiic_sparkfun_qwiic_spar_16466/oomp_normalized/presentation/layout_001_a1aca7.webp" width="520" alt="SparkFun BME680 · Bus access · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_connector_i2c_qwiic_sparkfun_qwiic_spar_16466/index.html#a1aca7/B1)
+[All 203 examples](example/README.md)
 
-## Explore
-
-| [Sparkfun](../functional_block_connector_i2c_qwiic_sparkfun/README.md) · Physical · 4 |
-| :---: |
-| [<img width="245" src="../functional_block_connector_i2c_qwiic_sparkfun_qwiic_spar_16466/oomp_normalized/presentation/layout_001_a1aca7.webp" alt="SparkFun BME680">](../functional_block_connector_i2c_qwiic_sparkfun/README.md) |
-
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

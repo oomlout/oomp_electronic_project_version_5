@@ -1,24 +1,13 @@
+<!-- block-examples:start -->
+# I²C spi seven
 
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [header](../functional_block_connector_header/README.md) / [i2c_spi_seven](../functional_block_connector_header_i2c_spi_seven/README.md)
 
-<!-- catalogue-blocks:start -->
-# I2c spi seven
+**1 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-**2 boards** · 2 examples · No ideal selected
+## Examples
 
-[functional_block_connector_header_i2c_spi_seven](README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit BMP280 · B1
 
-[![Example from abac98](../oomp_project_github_adafruit_adafruit_bmp280_breakout_pcb_adafruit_bmp280_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_bmp280_breakout_pcb_adafruit_bmp280_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../../navigation/functional_block/connector/header/README.md)
-
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/connector/header/i2c_spi_seven/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit BMP280 · abac98](../oomp_project_github_adafruit_adafruit_bmp280_breakout_pcb_adafruit_bmp280_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_bmp280_breakout_pcb_adafruit_bmp280_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit BME280 · 9a9482](../oomp_project_github_adafruit_adafruit_bme280_breakout_pcb_adafruit_bme280_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_bme280_breakout_pcb_adafruit_bme280_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

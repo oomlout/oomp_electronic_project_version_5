@@ -1,25 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Header
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [i2c](../functional_block_connector_i2c/README.md) / [header](../functional_block_connector_i2c_header/README.md)
 
-[functional_block_connector_i2c_header](README.md)
+**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from e59407](../oomp_project_github_sparkfun_si7021_breakout_spark_fun_si7021_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_si7021_breakout_spark_fun_si7021_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/connector/i2c/README.md)
+- [example_0001](example/example_0001/README.md) · sparkfun battery babysitter · B12
+- [example_0002](example/example_0002/README.md) · RFD77402 To F Sensor · B3
+- [example_0003](example/example_0003/README.md) · SparkFun Si7021 Breakout · B1
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/connector/i2c/header/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Si7021 Breakout · e59407](../oomp_project_github_sparkfun_si7021_breakout_spark_fun_si7021_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_si7021_breakout_spark_fun_si7021_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [sparkfun battery babysitter · 72d352](../oomp_project_github_sparkfun_battery_babysitter_sparkfun_battery_babysitter_current/README.md) | [B12](../oomp_project_github_sparkfun_battery_babysitter_sparkfun_battery_babysitter_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-| [RFD77402 To F Sensor · 95e860](../oomp_project_github_sparkfun_qwiic_distance_rfd77402_rfd77402_to_f_sensor_current/README.md) | [B3](../oomp_project_github_sparkfun_qwiic_distance_rfd77402_rfd77402_to_f_sensor_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

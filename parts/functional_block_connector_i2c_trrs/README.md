@@ -1,23 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Trrs
 
-**1 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [i2c](../functional_block_connector_i2c/README.md) / [trrs](../functional_block_connector_i2c_trrs/README.md)
 
-[functional_block_connector_i2c_trrs](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from e46747](../oomp_project_github_sparkfun_spectacle_audio_output_board_spectacle_audio_output_board_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spectacle_audio_output_board_spectacle_audio_output_board_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/connector/i2c/README.md)
+- [example_0001](example/example_0001/README.md) · Spectacle Audio Output Board · B5
+- [example_0002](example/example_0002/README.md) · Spectacle Audio Output Board · B6
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/connector/i2c/trrs/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spectacle Audio Output Board · e46747](../oomp_project_github_sparkfun_spectacle_audio_output_board_spectacle_audio_output_board_current/README.md) | [B5](../oomp_project_github_sparkfun_spectacle_audio_output_board_spectacle_audio_output_board_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

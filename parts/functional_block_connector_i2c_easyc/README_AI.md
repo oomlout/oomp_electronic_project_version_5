@@ -1,7 +1,5 @@
+<!-- block-examples:start -->
+# functional_block_connector_i2c_easyc
 
-
-<!-- catalogue-blocks:start -->
-## Catalogue evidence
-
-[functional_block_connector_i2c_easyc](working.yaml) has 51 local examples. Look up each board and block with `search_functional_blocks`. Each placement belongs to the same design only when its binding agrees. Compare schematic positions and whole-net routing separately. Keep inferred roles and unknown hardware explicit.
-<!-- catalogue-blocks:end -->
+Read [working.yaml](working.yaml) for child functions. Example numbers are local to their parent and permanent. Each example record lists its source identity, layout signatures, board IDs, block references and analysis paths. Count a board once per query. A reviewed circuit does not imply tested hardware.
+<!-- block-examples:end -->

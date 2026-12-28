@@ -1,24 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Logic
 
-**2 boards** · 6 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [header](../functional_block_connector_header/README.md) / [logic](../functional_block_connector_header_logic/README.md)
 
-[functional_block_connector_header_logic](README.md)
+**6 designs** · 6 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 9d4c8a](../oomp_project_github_sparkfun_logic_blocks_logic_blocks_and_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_logic_blocks_logic_blocks_and_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/connector/header/README.md)
+- [example_0001](example/example_0001/README.md) · logic Blocks AND · B4
+- [example_0002](example/example_0002/README.md) · logic Blocks AND · B5
+- [example_0003](example/example_0003/README.md) · logic Blocks AND · B6
+- [example_0004](example/example_0004/README.md) · logic Blocks OR · B4
+- [example_0005](example/example_0005/README.md) · logic Blocks OR · B5
 
-### Subcategories
+[All 6 examples](example/README.md)
 
-- [sparkfun](../../navigation/functional_block/connector/header/logic/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [logic Blocks AND · 9d4c8a](../oomp_project_github_sparkfun_logic_blocks_logic_blocks_and_current/README.md) | [B4](../oomp_project_github_sparkfun_logic_blocks_logic_blocks_and_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [logic Blocks OR · e7b816](../oomp_project_github_sparkfun_logic_blocks_logic_blocks_or_current/README.md) | [B4](../oomp_project_github_sparkfun_logic_blocks_logic_blocks_or_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

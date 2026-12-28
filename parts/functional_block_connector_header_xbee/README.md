@@ -1,22 +1,19 @@
-<!-- functional-block:start -->
-# Connector header xbee
+<!-- block-examples:start -->
+# Xbee
 
-Specification · 2 boards · 2 occurrences
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [header](../functional_block_connector_header/README.md) / [xbee](../functional_block_connector_header_xbee/README.md)
 
-**Physical** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[connector](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector)\_[header](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/header)\_[xbee](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/header/xbee)
+**6 designs** · 8 block occurrences · [Browse numbered examples](example/README.md)
 
-[Parent module](../functional_block_connector_header/README.md) · [All functional blocks](../functional_block/README.md)
+## Examples
 
-**Example** · [XBee Explorer USB · Breakout · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_connector_header_xbee_sparkfun_xbee_explorer_spar_11812/index.html#ab2406/B8)
+- [example_0001](example/example_0001/README.md) · Spark Fun Digi XBee Arduino Shield Qwiic · B33
+- [example_0002](example/example_0002/README.md) · Wireless Motor Driver Shield · B60
+- [example_0003](example/example_0003/README.md) · Spark Fun Digi XBee Explorer USB C · B16
+- [example_0004](example/example_0004/README.md) · Red Bot · B39
+- [example_0005](example/example_0005/README.md) · Spark Fun Digi XBee Development Board · B35
 
-[<img src="../functional_block_connector_header_xbee_sparkfun_xbee_explorer_spar_11812/oomp_normalized/presentation/layout_001_ab2406.webp" width="520" alt="XBee Explorer USB · Breakout · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_connector_header_xbee_sparkfun_xbee_explorer_spar_11812/index.html#ab2406/B8)
+[All 6 examples](example/README.md)
 
-## Explore
-
-| [Sparkfun](../functional_block_connector_header_xbee_sparkfun/README.md) · Physical · 2 |
-| :---: |
-| [<img width="245" src="../functional_block_connector_header_xbee_sparkfun_xbee_explorer_spar_11812/oomp_normalized/presentation/layout_001_ab2406.webp" alt="XBee Explorer USB">](../functional_block_connector_header_xbee_sparkfun/README.md) |
-
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

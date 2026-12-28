@@ -1,22 +1,14 @@
-<!-- functional-block:start -->
-# Connector header mode
+<!-- block-examples:start -->
+# Mode
 
-Specification · 1 boards · 1 occurrences
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [header](../functional_block_connector_header/README.md) / [mode](../functional_block_connector_header_mode/README.md)
 
-**Physical** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[connector](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector)\_[header](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/header)\_[mode](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/header/mode)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[Parent module](../functional_block_connector_header/README.md) · [All functional blocks](../functional_block/README.md)
+## Examples
 
-**Example** · [ADXL345 STEMMA QT · Mode pins · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_connector_header_mode_adafruit_stemma_qt_adaf_1231/index.html#6afc22/B6)
+- [example_0001](example/example_0001/README.md) · Adafruit LIS3MDL + LSM6DS33 · B4
+- [example_0002](example/example_0002/README.md) · ADXL345 STEMMA QT · B6
 
-[<img src="../functional_block_connector_header_mode_adafruit_stemma_qt_adaf_1231/oomp_normalized/presentation/layout_001_6afc22.webp" width="520" alt="ADXL345 STEMMA QT · Mode pins · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_connector_header_mode_adafruit_stemma_qt_adaf_1231/index.html#6afc22/B6)
-
-## Explore
-
-| [Adafruit](../functional_block_connector_header_mode_adafruit/README.md) · Physical · 1 |
-| :---: |
-| [<img width="245" src="../functional_block_connector_header_mode_adafruit_stemma_qt_adaf_1231/oomp_normalized/presentation/layout_001_6afc22.webp" alt="ADXL345 STEMMA QT">](../functional_block_connector_header_mode_adafruit/README.md) |
-
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

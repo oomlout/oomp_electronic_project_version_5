@@ -1,12 +1,5 @@
-<!-- functional-block:start -->
-# Connector i2c stemma qt
+<!-- block-examples:start -->
+# functional_block_connector_i2c_stemma_qt
 
-`functional_block_connector_i2c_stemma_qt`
-
-[Library record](../../functional_block_parts/functional_block_connector_i2c_stemma_qt/working.yaml) · [Guide](../../boards/functional_blocks/AGENTS.md)
-
-Generated from the local functional block library. Edit the membership packet and rerun `python -m boards.functional_blocks.working`. Component groupings are inferred. Inspect assigned units and terminal membership in the source analysis before reusing them.
-
-- [6afc22 B1](../oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/analysis/functional_blocks.yaml) · connector/i2c/stemma_qt
-- [d42e21 B1](../oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current/oomp_normalized/analysis/functional_blocks.yaml) · connector/i2c/stemma_qt
-<!-- functional-block:end -->
+Read [working.yaml](working.yaml) for child functions. Example numbers are local to their parent and permanent. Each example record lists its source identity, layout signatures, board IDs, block references and analysis paths. Count a board once per query. A reviewed circuit does not imply tested hardware.
+<!-- block-examples:end -->

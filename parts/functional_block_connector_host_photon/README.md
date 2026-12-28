@@ -1,25 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Photon
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [host](../functional_block_connector_host/README.md) / [photon](../functional_block_connector_host_photon/README.md)
 
-[functional_block_connector_host_photon](README.md)
+**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 3523b4](../oomp_project_github_sparkfun_photon_battery_shield_photon_battery_shield_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_photon_battery_shield_photon_battery_shield_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/connector/host/README.md)
+- [example_0001](example/example_0001/README.md) · Photon IMU Shield · B16
+- [example_0002](example/example_0002/README.md) · Photon Battery Shield · B11
+- [example_0003](example/example_0003/README.md) · Spark Fun Photon Weather Shield · B23
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/connector/host/photon/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Photon Battery Shield · 3523b4](../oomp_project_github_sparkfun_photon_battery_shield_photon_battery_shield_current/README.md) | [B11](../oomp_project_github_sparkfun_photon_battery_shield_photon_battery_shield_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-| [Photon IMU Shield · 04c8a8](../oomp_project_github_sparkfun_photon_imu_shield_photon_imu_shield_current/README.md) | [B16](../oomp_project_github_sparkfun_photon_imu_shield_photon_imu_shield_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | proposed |
-| [Spark Fun Photon Weather Shield · 6d244f](../oomp_project_github_sparkfun_photon_weather_shield_spark_fun_photon_weather_shield_current/README.md) | [B23](../oomp_project_github_sparkfun_photon_weather_shield_spark_fun_photon_weather_shield_current/oomp_normalized/presentation/functional_blocks.html#B23) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->
