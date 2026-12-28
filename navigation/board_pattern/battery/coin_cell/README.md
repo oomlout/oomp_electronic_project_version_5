@@ -1,28 +1,31 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Coin cell
 
-**5 boards** · 5 examples · No ideal selected
+[board_pattern](../../README.md) / [battery](../README.md) / [coin_cell](README.md)
 
-[board_pattern_battery_coin_cell](../../../../parts/board_pattern_battery_coin_cell/README.md)
+<!-- square:start -->
+[5 boards in this branch](../../../../parts/board_pattern_battery_coin_cell/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_battery_coin_cell/README_AI.md)
 
-[![Example from 92a7c4](../../../../parts/oomp_project_github_sparkfun_coin_cell_battery_holder_breakout_24_5mm_spark_fun_coin_cell_battery_holder_24_5mm_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_coin_cell_battery_holder_breakout_24_5mm_spark_fun_coin_cell_battery_holder_24_5mm_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_battery_coin_cell/pattern.svg" width="390" alt="Coin cell observed module frequencies">](../../../../parts/board_pattern_battery_coin_cell/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_battery_current/oomp_normalized/presentation/module_square.svg" width="390" alt="0fc64a board example">](../../../../parts/board_pattern_battery_coin_cell/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [sparkfun](sparkfun/README.md)
-- [switched](switched/README.md)
+Most frequent functions across 3 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Battery](../../../functional_block/battery/README.md) | 3 | 100% |
+| [Connector](../../../functional_block/connector/README.md) | 3 | 100% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Coin Cell Battery Holder 24.5mm · 92a7c4](../../../../parts/oomp_project_github_sparkfun_coin_cell_battery_holder_breakout_24_5mm_spark_fun_coin_cell_battery_holder_24_5mm_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_coin_cell_battery_holder_breakout_24_5mm_spark_fun_coin_cell_battery_holder_24_5mm_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Spark Fun Lily Pad Coincell Battery · 301799](../../../../parts/oomp_project_github_sparkfun_lily_pad_coin_cell_battery_holder_20mm_spark_fun_lily_pad_coincell_battery_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_lily_pad_coin_cell_battery_holder_20mm_spark_fun_lily_pad_coincell_battery_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Lily Pad Switched Battery · 4d845a](../../../../parts/oomp_project_github_sparkfun_lily_pad_coin_cell_battery_holder_switched_spark_fun_lily_pad_switched_battery_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_lily_pad_coin_cell_battery_holder_switched_spark_fun_lily_pad_switched_battery_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Sparkfun Lily Pad Switched Battery · 2f085c](../../../../parts/oomp_project_github_sparkfun_lily_pad_coin_cell_battery_holder_switched_sparkfun_lily_pad_switched_battery_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_lily_pad_coin_cell_battery_holder_switched_sparkfun_lily_pad_switched_battery_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [logic Blocks Battery · 0fc64a](../../../../parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_battery_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_battery_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 3](../../../../parts/board_pattern_battery_coin_cell/example/README.md)
+
+- [example_0001](../../../../parts/board_pattern_battery_coin_cell/example/example_0001/README.md) · logic Blocks Battery · 0fc64a
+- [example_0002](../../../../parts/board_pattern_battery_coin_cell/example/example_0002/README.md) · Spark Fun Lily Pad Coincell Battery · 301799
+- [example_0003](../../../../parts/board_pattern_battery_coin_cell/example/example_0003/README.md) · Spark Fun Coin Cell Battery Holder 24.5mm · 92a7c4
+
+## More specific patterns
+
+- [Switched](switched/README.md) · 2
+<!-- pattern-examples:end -->

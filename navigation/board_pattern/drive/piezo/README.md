@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Piezo
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [drive](../README.md) / [piezo](README.md)
 
-[board_pattern_drive_piezo](../../../../parts/board_pattern_drive_piezo/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_drive_piezo/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_drive_piezo/README_AI.md)
 
-[![Example from 1ec6c2](../../../../parts/oomp_project_github_adafruit_adafruit_stemma_piezo_driver_amp_pcb_adafruit_stemma_piezo_driver_amp_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_stemma_piezo_driver_amp_pcb_adafruit_stemma_piezo_driver_amp_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_drive_piezo/pattern.svg" width="390" alt="Piezo observed module frequencies">](../../../../parts/board_pattern_drive_piezo/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_stemma_piezo_driver_amp_pcb_adafruit_stemma_piezo_driver_amp_current/oomp_normalized/presentation/module_square.svg" width="390" alt="1ec6c2 board example">](../../../../parts/board_pattern_drive_piezo/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_drive_piezo/example/README.md)
 
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit STEMMA Piezo Driver Amp · 1ec6c2](../../../../parts/oomp_project_github_adafruit_adafruit_stemma_piezo_driver_amp_pcb_adafruit_stemma_piezo_driver_amp_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_stemma_piezo_driver_amp_pcb_adafruit_stemma_piezo_driver_amp_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_drive_piezo/example/example_0001/README.md) · Adafruit STEMMA Piezo Driver Amp · 1ec6c2
+<!-- pattern-examples:end -->

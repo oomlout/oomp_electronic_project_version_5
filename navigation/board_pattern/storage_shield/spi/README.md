@@ -1,23 +1,16 @@
+<!-- pattern-examples:start -->
+# SPI
 
+[board_pattern](../../README.md) / [storage_shield](../README.md) / [spi](README.md)
 
-<!-- catalogue-blocks:start -->
-# Spi
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_storage_shield_spi/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_storage_shield_spi/README_AI.md)
 
-**1 boards** · 1 examples · No ideal selected
+[<img src="../../../../parts/board_pattern_storage_shield_spi/pattern.svg" width="390" alt="SPI observed module frequencies">](../../../../parts/board_pattern_storage_shield_spi/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_micro_sd_shield_micro_sd_shield_current/oomp_normalized/presentation/module_square.svg" width="390" alt="85d77b board example">](../../../../parts/board_pattern_storage_shield_spi/example/example_0001/README.md)
 
-[board_pattern_storage_shield_spi](../../../../parts/board_pattern_storage_shield_spi/README.md)
+<!-- square:end -->
 
-[![Example from 85d77b](../../../../parts/oomp_project_github_sparkfun_micro_sd_shield_micro_sd_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_micro_sd_shield_micro_sd_shield_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/board_pattern_storage_shield_spi/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [micro SD Shield · 85d77b](../../../../parts/oomp_project_github_sparkfun_micro_sd_shield_micro_sd_shield_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_micro_sd_shield_micro_sd_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_storage_shield_spi/example/example_0001/README.md) · micro SD Shield · 85d77b
+<!-- pattern-examples:end -->

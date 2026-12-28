@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Stepper
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [motor_driver](../README.md) / [stepper](README.md)
 
-[board_pattern_motor_driver_stepper](../../../../parts/board_pattern_motor_driver_stepper/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_motor_driver_stepper/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_motor_driver_stepper/README_AI.md)
 
-[![Example from 89dc16](../../../../parts/oomp_project_github_sparkfun_spark_fun_pro_driver_tc78_h670_ftg_spark_fun_pro_driver_tc78_h670_ftg_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_spark_fun_pro_driver_tc78_h670_ftg_spark_fun_pro_driver_tc78_h670_ftg_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_motor_driver_stepper/pattern.svg" width="390" alt="Stepper observed module frequencies">](../../../../parts/board_pattern_motor_driver_stepper/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_spark_fun_pro_driver_tc78_h670_ftg_spark_fun_pro_driver_tc78_h670_ftg_current/oomp_normalized/presentation/module_square.svg" width="390" alt="89dc16 board example">](../../../../parts/board_pattern_motor_driver_stepper/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_motor_driver_stepper/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Pro Driver TC78 H670 FTG · 89dc16](../../../../parts/oomp_project_github_sparkfun_spark_fun_pro_driver_tc78_h670_ftg_spark_fun_pro_driver_tc78_h670_ftg_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_spark_fun_pro_driver_tc78_h670_ftg_spark_fun_pro_driver_tc78_h670_ftg_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_motor_driver_stepper/example/example_0001/README.md) · Spark Fun Pro Driver TC78 H670 FTG · 89dc16
+<!-- pattern-examples:end -->

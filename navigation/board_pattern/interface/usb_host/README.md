@@ -1,25 +1,30 @@
+<!-- pattern-examples:start -->
+# USB host
 
+[board_pattern](../../README.md) / [interface](../README.md) / [usb_host](README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb host
+<!-- square:start -->
+[2 boards in this branch](../../../../parts/board_pattern_interface_usb_host/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_interface_usb_host/README_AI.md)
 
-**2 boards** · 2 examples · No ideal selected
+[<img src="../../../../parts/board_pattern_interface_usb_host/pattern.svg" width="390" alt="USB host observed module frequencies">](../../../../parts/board_pattern_interface_usb_host/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_spark_fun_usb_c_host_shield_usb_c_host_shield_current/oomp_normalized/presentation/module_square.svg" width="390" alt="b037fb board example">](../../../../parts/board_pattern_interface_usb_host/example/example_0001/README.md)
 
-[board_pattern_interface_usb_host](../../../../parts/board_pattern_interface_usb_host/README.md)
+<!-- square:end -->
 
-[![Example from b037fb](../../../../parts/oomp_project_github_sparkfun_spark_fun_usb_c_host_shield_usb_c_host_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_spark_fun_usb_c_host_shield_usb_c_host_shield_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Clock](../../../functional_block/clock/README.md) | 2 | 100% |
+| [Communication](../../../functional_block/communication/README.md) | 2 | 100% |
+| [Connector](../../../functional_block/connector/README.md) | 2 | 100% |
+| [Indicator](../../../functional_block/indicator/README.md) | 2 | 100% |
+| [Power circuits](../../../functional_block/power_supply/README.md) | 2 | 100% |
+| [Programming](../../../functional_block/programming/README.md) | 2 | 100% |
 
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
+## [Examples · 2](../../../../parts/board_pattern_interface_usb_host/example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [USB C Host Shield · b037fb](../../../../parts/oomp_project_github_sparkfun_spark_fun_usb_c_host_shield_usb_c_host_shield_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_spark_fun_usb_c_host_shield_usb_c_host_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit USB Host Feather Wing · fa5936](../../../../parts/oomp_project_github_adafruit_adafruit_usb_host_feather_wing_pcb_adafruit_usb_host_feather_wing_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_usb_host_feather_wing_pcb_adafruit_usb_host_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_interface_usb_host/example/example_0001/README.md) · USB C Host Shield · b037fb
+- [example_0002](../../../../parts/board_pattern_interface_usb_host/example/example_0002/README.md) · Adafruit USB Host Feather Wing · fa5936
+<!-- pattern-examples:end -->

@@ -126,6 +126,8 @@ def link(src, dest):
 
 
 def title(s):
+    if s in ("adc", "dac", "gpio", "jst", "spi", "swd", "uart", "isp", "jtag", "rf"):
+        return s.upper()
     return (
         s.replace("_", " ")
         .capitalize()
@@ -235,11 +237,16 @@ def md(body):
 
 
 def entry(data, name):
+    from ..circuits.working import REGULATORS, description, published
+
+    circuits = published()
+    notes = []
     hits, paths, families, children, direct, nums = data
     family, _, ex = nums[name].split("/")
     path = paths[name]
     rows = hits[name]
     parent = families[family]
+    converter = parent[1] == "power_supply" and parent[2] in REGULATORS
     original = path[len(parent) :]
     layouts = group_layouts(rows)
     record = dict(
@@ -276,6 +283,38 @@ def entry(data, name):
                     analysis=h["analysis"],
                 )
             )
+            circuit = circuits.get(board, {})
+            caps = circuit.get("support", {}).get(bid, [])
+            if caps or (converter and bid in circuit.get("names", {})):
+                identity = circuit["names"][bid]
+                occurrences[-1].update(circuit=identity, bypass=caps)
+                if caps:
+                    record["bypass_family"] = "functional_block_power_supply_bypass"
+                if not notes:
+                    lines[0] = (
+                        f"# {clean(identity['name'])} · {clean(identity['model'])} · Example {int(ex[8:])}"
+                    )
+                    notes.extend(
+                        [
+                            "",
+                            "## Bypass capacitors",
+                            "",
+                            f'[<img src="circuit.svg" width="540" alt="Circuit on {board} {bid}">](circuit.svg)',
+                            "",
+                            f"Diagram from {board} · {bid}. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.",
+                            "",
+                            "| Board | Owner and pin | Connection | Source block |",
+                            "|---|---|---|---|",
+                        ]
+                    )
+                if not caps:
+                    notes.append(
+                        f"| {board} | {clean(identity['ref'])} | No bypass capacitor assigned from the available evidence | {bid} |"
+                    )
+                for c in caps:
+                    notes.append(
+                        f"| {board} | {clean(c['owner'])} · {clean(c['supply_pin'])} | {clean(description(c))} | [{c['source_block']}]({PAGES_URL}/functional_blocks/squares/?board={board}&block={c['source_block']}) |"
+                    )
             where = f"[{label}]({label}/README.md)" if len(layouts) > 1 else label
             lines.append(
                 f"| [{clean(h['title'])} · {board}](../../../{h['project']}/README.md#inside-the-board) | [{bid}]({PAGES_URL}/functional_blocks/squares/?board={board}&block={bid}) | {where} | {', '.join(clean(r) for r in h['references'])} | {clean(h['review'])} |"
@@ -283,6 +322,7 @@ def entry(data, name):
         record["layouts"].append(
             dict(name=label, placement=sig, occurrences=occurrences)
         )
+    lines += notes
     lines += [
         "",
         "## Components",
@@ -303,6 +343,9 @@ def entry(data, name):
 
 
 def family_files(data, name):
+    from ..reading.working import explanation
+    from ..circuits.working import published
+
     hits, paths, families, children, direct, nums = data
     parent = families[name]
     designs = direct.get(name, [])
@@ -317,11 +360,39 @@ def family_files(data, name):
         ),
         "",
     ]
+    if explanation(parent):
+        lines.extend([explanation(parent), ""])
+    if parent[:2] == ("functional_block", "connector"):
+        lines.extend(
+            [
+                f"[Browse connectors by use, pitch and rows]({link(PARTS / name, NAV / 'functional_block/connector/README.md')})",
+                "",
+            ]
+        )
     if designs:
         lines += [
-            f"**{len(designs):,} designs** · {count:,} block occurrences · [Browse numbered examples](example/README.md)",
+            f"**{len(designs):,} {'design' if len(designs) == 1 else 'designs'}** · {count:,} {'use' if count == 1 else 'uses'} · [Browse numbered examples](example/README.md)",
             "",
         ]
+        first = next(
+            (
+                k
+                for k in designs
+                if any(
+                    row["block"] in published().get(row["board"], {}).get("support", {})
+                    for row in hits[k]
+                )
+            ),
+            None,
+        )
+        if first:
+            ex = nums[first].split("/")[-1]
+            lines.extend(
+                [
+                    f'[<img width="500" src="example/{ex}/circuit.svg" alt="Circuit from {ex}">](example/{ex}/README.md)',
+                    "",
+                ]
+            )
     if child:
         lines += ["## More specific functions", ""]
         for n in child:
@@ -407,6 +478,10 @@ def family_files(data, name):
 
 
 def publish(data, root, verify=False, selected=None, workers=12):
+    from ..circuits.working import published
+    from ..circuits.diagram import example_svg
+
+    published()
     hits, paths, families, children, direct, nums = data
     subset = set(selected) if selected else set(families)
     require(subset <= families.keys(), subset - families.keys())
@@ -422,6 +497,20 @@ def publish(data, root, verify=False, selected=None, workers=12):
         changed = write(out / "working.yaml", encode(rec), verify) + write(
             out / "README.md", doc, verify
         )
+        first = next(
+            (
+                hit
+                for layout in rec["layouts"]
+                for hit in layout["occurrences"]
+                if hit.get("circuit")
+            ),
+            None,
+        )
+        if first:
+            image = example_svg(
+                canonical(paths[name]), first["circuit"], first["bypass"]
+            )
+            changed += write(out / "circuit.svg", image, verify)
         if len(rec["layouts"]) > 1:
             for layout in rec["layouts"]:
                 key = layout["name"]

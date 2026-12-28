@@ -1,24 +1,28 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Analog multiplexer
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../README.md) / [analog_multiplexer](README.md)
 
-[board_pattern_analog_multiplexer](../../../parts/board_pattern_analog_multiplexer/README.md)
+<!-- square:start -->
+[2 boards in this branch](../../../parts/board_pattern_analog_multiplexer/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_analog_multiplexer/README_AI.md)
 
-[![Example from 371e1d](../../../parts/oomp_project_github_sparkfun_analog_digital_mux_breakout_analog_digital_mux_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../parts/oomp_project_github_sparkfun_analog_digital_mux_breakout_analog_digital_mux_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../parts/board_pattern_analog_multiplexer/pattern.svg" width="390" alt="Analog multiplexer observed module frequencies">](../../../parts/board_pattern_analog_multiplexer/pattern.svg) [<img src="../../../parts/oomp_project_github_sparkfun_analog_digital_mux_breakout_analog_digital_mux_breakout_current/oomp_normalized/presentation/module_square.svg" width="390" alt="371e1d board example">](../../../parts/board_pattern_analog_multiplexer/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [sparkfun](sparkfun/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../functional_block/analog/README.md) | 2 | 100% |
+| [Connector](../../functional_block/connector/README.md) | 2 | 100% |
+| [Rail bypass](../../functional_block/power_supply/bypass/README.md) | 1 | 50% |
+| [Configuration](../../functional_block/configuration/README.md) | 1 | 50% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Analog Digital Mux Breakout · 371e1d](../../../parts/oomp_project_github_sparkfun_analog_digital_mux_breakout_analog_digital_mux_breakout_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_analog_digital_mux_breakout_analog_digital_mux_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun 74 HC4051 8 Channel Mux Breakout · 88112e](../../../parts/oomp_project_github_sparkfun_74_hc4051_8_channel_mux_breakout_spark_fun_74_hc4051_8_channel_mux_breakout_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_74_hc4051_8_channel_mux_breakout_spark_fun_74_hc4051_8_channel_mux_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 2](../../../parts/board_pattern_analog_multiplexer/example/README.md)
+
+- [example_0001](../../../parts/board_pattern_analog_multiplexer/example/example_0001/README.md) · Analog Digital Mux Breakout · 371e1d
+- [example_0002](../../../parts/board_pattern_analog_multiplexer/example/example_0002/README.md) · Spark Fun 74 HC4051 8 Channel Mux Breakout · 88112e
+<!-- pattern-examples:end -->

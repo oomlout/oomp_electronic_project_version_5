@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: b64f396c22237f05a57d6f87557b2b9e8378e0fc234166ead364884a9afe0474
+  input_sha256: 76380977973e6afa299b23e63742534520468de8968213b4f72b02897a01560c
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 4d8dd4f50e8031b71e80a235686645789cc933cd29c3997f038c8443910fcf22
   units: mm
@@ -783,6 +783,326 @@ cad:
     drill_y: 1.8
     plating: unplated
   pins:
+  - reference: RPI1
+    pin: '1'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 8.37
+    y: 5.27
+  - reference: RPI1
+    pin: '2'
+    name: 5.0V
+    net: 5.0V
+    description: PCB net, function unverified
+    side: front
+    x: 8.37
+    y: 2.73
+  - reference: RPI1
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 10.91
+    y: 5.27
+  - reference: RPI1
+    pin: '4'
+    name: 5.0V
+    net: 5.0V
+    description: PCB net, function unverified
+    side: front
+    x: 10.91
+    y: 2.73
+  - reference: RPI1
+    pin: '5'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 13.45
+    y: 5.27
+  - reference: RPI1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.45
+    y: 2.73
+  - reference: RPI1
+    pin: '7'
+    name: GPIO4
+    net: GPIO4
+    description: PCB net, function unverified
+    side: front
+    x: 15.99
+    y: 5.27
+  - reference: RPI1
+    pin: '8'
+    name: TXD
+    net: TXD
+    description: PCB net, function unverified
+    side: front
+    x: 15.99
+    y: 2.73
+  - reference: RPI1
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 18.53
+    y: 5.27
+  - reference: RPI1
+    pin: '10'
+    name: RXD
+    net: RXD
+    description: PCB net, function unverified
+    side: front
+    x: 18.53
+    y: 2.73
+  - reference: RPI1
+    pin: '11'
+    name: GPIO17
+    net: GPIO17
+    description: PCB net, function unverified
+    side: front
+    x: 21.07
+    y: 5.27
+  - reference: RPI1
+    pin: '12'
+    name: GPIO18
+    net: GPIO18
+    description: PCB net, function unverified
+    side: front
+    x: 21.07
+    y: 2.73
+  - reference: RPI1
+    pin: '13'
+    name: GPIO27
+    net: GPIO27
+    description: PCB net, function unverified
+    side: front
+    x: 23.61
+    y: 5.27
+  - reference: RPI1
+    pin: '14'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 23.61
+    y: 2.73
+  - reference: RPI1
+    pin: '15'
+    name: GPIO22
+    net: GPIO22
+    description: PCB net, function unverified
+    side: front
+    x: 26.15
+    y: 5.27
+  - reference: RPI1
+    pin: '16'
+    name: GPIO23
+    net: GPIO23
+    description: PCB net, function unverified
+    side: front
+    x: 26.15
+    y: 2.73
+  - reference: RPI1
+    pin: '17'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 28.69
+    y: 5.27
+  - reference: RPI1
+    pin: '18'
+    name: GPIO24
+    net: GPIO24
+    description: PCB net, function unverified
+    side: front
+    x: 28.69
+    y: 2.73
+  - reference: RPI1
+    pin: '19'
+    name: SPI_MOSI
+    net: SPI_MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 31.23
+    y: 5.27
+  - reference: RPI1
+    pin: '20'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 31.23
+    y: 2.73
+  - reference: RPI1
+    pin: '21'
+    name: SPI_MISO
+    net: SPI_MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 33.77
+    y: 5.27
+  - reference: RPI1
+    pin: '22'
+    name: GPIO25
+    net: GPIO25
+    description: PCB net, function unverified
+    side: front
+    x: 33.77
+    y: 2.73
+  - reference: RPI1
+    pin: '23'
+    name: SPI_SCLK
+    net: SPI_SCLK
+    description: PCB net, function unverified
+    side: front
+    x: 36.31
+    y: 5.27
+  - reference: RPI1
+    pin: '24'
+    name: SPI_CE0
+    net: SPI_CE0
+    description: PCB net, function unverified
+    side: front
+    x: 36.31
+    y: 2.73
+  - reference: RPI1
+    pin: '25'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 38.85
+    y: 5.27
+  - reference: RPI1
+    pin: '26'
+    name: SPI_CE1
+    net: SPI_CE1
+    description: PCB net, function unverified
+    side: front
+    x: 38.85
+    y: 2.73
+  - reference: RPI1
+    pin: '27'
+    name: EEDATA
+    net: EEDATA
+    description: PCB net, function unverified
+    side: front
+    x: 41.39
+    y: 5.27
+  - reference: RPI1
+    pin: '28'
+    name: EECLK
+    net: EECLK
+    description: PCB net, function unverified
+    side: front
+    x: 41.39
+    y: 2.73
+  - reference: RPI1
+    pin: '29'
+    name: GPIO5
+    net: GPIO5
+    description: PCB net, function unverified
+    side: front
+    x: 43.93
+    y: 5.27
+  - reference: RPI1
+    pin: '30'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 43.93
+    y: 2.73
+  - reference: RPI1
+    pin: '31'
+    name: GPIO6
+    net: GPIO6
+    description: PCB net, function unverified
+    side: front
+    x: 46.47
+    y: 5.27
+  - reference: RPI1
+    pin: '32'
+    name: GPIO12
+    net: GPIO12
+    description: PCB net, function unverified
+    side: front
+    x: 46.47
+    y: 2.73
+  - reference: RPI1
+    pin: '33'
+    name: GPIO13
+    net: GPIO13
+    description: PCB net, function unverified
+    side: front
+    x: 49.01
+    y: 5.27
+  - reference: RPI1
+    pin: '34'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 49.01
+    y: 2.73
+  - reference: RPI1
+    pin: '35'
+    name: GPIO19
+    net: GPIO19
+    description: PCB net, function unverified
+    side: front
+    x: 51.55
+    y: 5.27
+  - reference: RPI1
+    pin: '36'
+    name: GPIO16
+    net: GPIO16
+    description: PCB net, function unverified
+    side: front
+    x: 51.55
+    y: 2.73
+  - reference: RPI1
+    pin: '37'
+    name: GPIO26
+    net: GPIO26
+    description: PCB net, function unverified
+    side: front
+    x: 54.09
+    y: 5.27
+  - reference: RPI1
+    pin: '38'
+    name: GPIO20
+    net: GPIO20
+    description: PCB net, function unverified
+    side: front
+    x: 54.09
+    y: 2.73
+  - reference: RPI1
+    pin: '39'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 56.63
+    y: 5.27
+  - reference: RPI1
+    pin: '40'
+    name: GPIO21
+    net: GPIO21
+    description: PCB net, function unverified
+    side: front
+    x: 56.63
+    y: 2.73
   - reference: X1
     pin: GND
     name: GND

@@ -1,23 +1,16 @@
+<!-- pattern-examples:start -->
+# UART
 
+[board_pattern](../../README.md) / [sensor_adapter](../README.md) / [uart](README.md)
 
-<!-- catalogue-blocks:start -->
-# Uart
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_sensor_adapter_uart/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_sensor_adapter_uart/README_AI.md)
 
-**1 boards** · 1 examples · No ideal selected
+[<img src="../../../../parts/board_pattern_sensor_adapter_uart/pattern.svg" width="390" alt="UART observed module frequencies">](../../../../parts/board_pattern_sensor_adapter_uart/pattern.svg) [<img src="../../../../parts/oomp_project_github_soldered_electronics_pms7003_sensor_adapter_hardware_design_sensor_pms7003_adapter_current/oomp_normalized/presentation/module_square.svg" width="390" alt="2e25e9 board example">](../../../../parts/board_pattern_sensor_adapter_uart/example/example_0001/README.md)
 
-[board_pattern_sensor_adapter_uart](../../../../parts/board_pattern_sensor_adapter_uart/README.md)
+<!-- square:end -->
 
-[![Example from 2e25e9](../../../../parts/oomp_project_github_soldered_electronics_pms7003_sensor_adapter_hardware_design_sensor_pms7003_adapter_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_soldered_electronics_pms7003_sensor_adapter_hardware_design_sensor_pms7003_adapter_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/board_pattern_sensor_adapter_uart/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [soldered_electronics](soldered_electronics/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [PMS7003 Adapter · 2e25e9](../../../../parts/oomp_project_github_soldered_electronics_pms7003_sensor_adapter_hardware_design_sensor_pms7003_adapter_current/README.md) | [B1](../../../../parts/oomp_project_github_soldered_electronics_pms7003_sensor_adapter_hardware_design_sensor_pms7003_adapter_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_sensor_adapter_uart/example/example_0001/README.md) · PMS7003 Adapter · 2e25e9
+<!-- pattern-examples:end -->

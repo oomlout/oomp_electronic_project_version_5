@@ -1,25 +1,31 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Timer
 
-**3 boards** · 3 examples · No ideal selected
+[board_pattern](../../README.md) / [clock](../README.md) / [timer](README.md)
 
-[board_pattern_clock_timer](../../../../parts/board_pattern_clock_timer/README.md)
+<!-- square:start -->
+[3 boards in this branch](../../../../parts/board_pattern_clock_timer/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_clock_timer/README_AI.md)
 
-[![Example from 594594](../../../../parts/oomp_project_github_adafruit_adafruit_tpl5111_reset_enable_timer_pcb_adafruit_tpl5111_reset_enable_timer_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_tpl5111_reset_enable_timer_pcb_adafruit_tpl5111_reset_enable_timer_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_clock_timer/pattern.svg" width="390" alt="Timer observed module frequencies">](../../../../parts/board_pattern_clock_timer/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_tpl5111_reset_enable_timer_pcb_adafruit_tpl5111_reset_enable_timer_current/oomp_normalized/presentation/module_square.svg" width="390" alt="594594 board example">](../../../../parts/board_pattern_clock_timer/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](adafruit/README.md)
+Most frequent functions across 3 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Clock](../../../functional_block/clock/README.md) | 3 | 100% |
+| [Connector](../../../functional_block/connector/README.md) | 3 | 100% |
+| [Indicator](../../../functional_block/indicator/README.md) | 3 | 100% |
+| [Configuration](../../../functional_block/configuration/README.md) | 2 | 67% |
+| [Analog](../../../functional_block/analog/README.md) | 1 | 33% |
+| [Drive](../../../functional_block/drive/README.md) | 1 | 33% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TPL5111 Reset Enable Timer · 594594](../../../../parts/oomp_project_github_adafruit_adafruit_tpl5111_reset_enable_timer_pcb_adafruit_tpl5111_reset_enable_timer_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_tpl5111_reset_enable_timer_pcb_adafruit_tpl5111_reset_enable_timer_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit 555 PWM Output STEMMA · a99137](../../../../parts/oomp_project_github_adafruit_adafruit_555_pwm_output_stemma_pcb_adafruit_555_pwm_output_stemma_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_555_pwm_output_stemma_pcb_adafruit_555_pwm_output_stemma_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit S 35710 Breakout · 8f0e80](../../../../parts/oomp_project_github_adafruit_adafruit_s_35710_breakout_pcb_adafruit_s_35710_breakout_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_s_35710_breakout_pcb_adafruit_s_35710_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 3](../../../../parts/board_pattern_clock_timer/example/README.md)
+
+- [example_0001](../../../../parts/board_pattern_clock_timer/example/example_0001/README.md) · Adafruit TPL5111 Reset Enable Timer · 594594
+- [example_0002](../../../../parts/board_pattern_clock_timer/example/example_0002/README.md) · Adafruit S 35710 Breakout · 8f0e80
+- [example_0003](../../../../parts/board_pattern_clock_timer/example/example_0003/README.md) · Adafruit 555 PWM Output STEMMA · a99137
+<!-- pattern-examples:end -->

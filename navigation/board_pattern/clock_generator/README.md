@@ -1,24 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Clock generator
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../README.md) / [clock_generator](README.md)
 
-[board_pattern_clock_generator](../../../parts/board_pattern_clock_generator/README.md)
+<!-- square:start -->
+[2 boards in this branch](../../../parts/board_pattern_clock_generator/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_clock_generator/README_AI.md)
 
-[![Example from ef6f1a](../../../parts/oomp_project_github_adafruit_adafruit_si5351_a_clock_generator_breakout_pcb_adafruit_si5351_a_current/oomp_normalized/presentation/functional_blocks.png)](../../../parts/oomp_project_github_adafruit_adafruit_si5351_a_clock_generator_breakout_pcb_adafruit_si5351_a_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../parts/board_pattern_clock_generator/pattern.svg" width="390" alt="Clock generator observed module frequencies">](../../../parts/board_pattern_clock_generator/pattern.svg) [<img src="../../../parts/oomp_project_github_sparkfun_spark_fun_clock_generator_5_p49_v60_spark_fun_clock_generator_5_pv49_v60_current/oomp_normalized/presentation/module_square.svg" width="390" alt="5d777c board example">](../../../parts/board_pattern_clock_generator_i2c/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## More specific patterns
 
-- [i2c](i2c/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Si5351 A · ef6f1a](../../../parts/oomp_project_github_adafruit_adafruit_si5351_a_clock_generator_breakout_pcb_adafruit_si5351_a_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_si5351_a_clock_generator_breakout_pcb_adafruit_si5351_a_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Spark Fun Clock Generator 5 PV49 V60 · 5d777c](../../../parts/oomp_project_github_sparkfun_spark_fun_clock_generator_5_p49_v60_spark_fun_clock_generator_5_pv49_v60_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_spark_fun_clock_generator_5_p49_v60_spark_fun_clock_generator_5_pv49_v60_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [I²C](i2c/README.md) · 2
+<!-- pattern-examples:end -->

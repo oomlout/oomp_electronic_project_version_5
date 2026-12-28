@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 39f78f9a58abe90238fe94783bec2a7d7e3173c97bbbec4b8d94465d42bb3f78
+  input_sha256: 8bd2187f11e0b384ed1f26dac5903da88080a909562c204e2c8276457a900932
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 1d87251f807e0dedc8a223e4c6c6eb13ca3c31f0c5d8bdd423fc320b8d056c00
   units: mm
@@ -256,21 +256,7 @@ cad:
       - 17.634
     - - 33.2601
       - 11.1176
-  holes:
-  - reference: X1
-    role: shield_mount
-    x: 23.2791
-    y: 2.3148
-    drill_x: 2.286
-    drill_y: 2.286
-    plating: plated
-  - reference: X1
-    role: shield_mount
-    x: 10.0711
-    y: 2.3148
-    drill_x: 2.286
-    drill_y: 2.286
-    plating: plated
+  holes: []
   pins:
   - reference: '+0'
     pin: '1'
@@ -320,4 +306,20 @@ cad:
     side: front
     x: 13.1751
     y: 5.0248
+  - reference: X1
+    pin: P$1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 23.2791
+    y: 2.3148
+  - reference: X1
+    pin: P$2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 10.0711
+    y: 2.3148
 # END generated CAD

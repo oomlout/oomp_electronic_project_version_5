@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 906f19b00fae3c6f319e377f6cc8d49efb18d462a1bca24f68c9bc1febb4e0a3
+  input_sha256: e38c2b5c398edabe3c61f55573477b6dc5b82db3d132aba5647da2dbf7289baa
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: f7e7e8c6d370710b40fa736bcb5ee49f3f393e4a4fbb60fc01a60e52bea5a236
   units: mm
@@ -57,12 +57,26 @@ cad:
     status: unmatched
     oomp_id: null
     candidate: null
+  - reference: B0
+    value: SEWTAP-ALLIGATOR
+    footprint: working-import-fps:SEWALLI
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+    candidate: null
   - reference: U1
     value: AP2112K-3.3
     footprint: working-import-fps:SOT23-5
     side: front
     status: matched
     oomp_id: electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3
+    candidate: null
+  - reference: B2
+    value: SEWTAP-ALLIGATOR
+    footprint: working-import-fps:SEWALLI
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
     candidate: null
   - reference: CN1
     value: JST-PH
@@ -99,6 +113,13 @@ cad:
     status: unmatched
     oomp_id: null
     candidate: electronic_diode_schottky_sod_123
+  - reference: VBAT0
+    value: SEWTAP-ALLIGATOR
+    footprint: working-import-fps:SEWALLI
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+    candidate: null
   - reference: C3
     value: 1uF
     footprint: working-import-fps:0603-NO
@@ -106,12 +127,26 @@ cad:
     status: matched
     oomp_id: electronic_capacitor_0603_1_micro_farad
     candidate: null
+  - reference: GND0
+    value: SEWTAP-ALLIGATOR
+    footprint: working-import-fps:SEWALLI
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+    candidate: null
   - reference: C2
     value: 1uF
     footprint: working-import-fps:0603-NO
     side: front
     status: matched
     oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: B1
+    value: SEWTAP-ALLIGATOR
+    footprint: working-import-fps:SEWALLI
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
     candidate: null
   - reference: PWR0
     value: red
@@ -133,6 +168,13 @@ cad:
     side: front
     status: matched
     oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: UNK3V3
+    value: SEWTAP-ALLIGATOR
+    footprint: working-import-fps:SEWALLI
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
     candidate: null
   - reference: R5
     value: 1K
@@ -684,20 +726,6 @@ cad:
     drill_x: 0.7
     drill_y: 0.7
     plating: unplated
-  - reference: B0
-    role: shield_mount
-    x: 2.1819
-    y: 13.462
-    drill_x: 3.2
-    drill_y: 3.2
-    plating: plated
-  - reference: B2
-    role: shield_mount
-    x: 5.6327
-    y: 5.1018
-    drill_x: 3.2
-    drill_y: 3.2
-    plating: plated
   - reference: SW1
     role: locating
     x: 19.3269
@@ -712,51 +740,7 @@ cad:
     drill_x: 1.0
     drill_y: 1.0
     plating: unplated
-  - reference: VBAT0
-    role: shield_mount
-    x: 22.3531
-    y: 21.8222
-    drill_x: 3.2
-    drill_y: 3.2
-    plating: plated
-  - reference: GND0
-    role: shield_mount
-    x: 22.3531
-    y: 5.1018
-    drill_x: 3.2
-    drill_y: 3.2
-    plating: plated
-  - reference: B1
-    role: shield_mount
-    x: 25.8039
-    y: 13.462
-    drill_x: 3.2
-    drill_y: 3.2
-    plating: plated
-  - reference: UNK3V3
-    role: shield_mount
-    x: 5.6327
-    y: 21.8222
-    drill_x: 3.2
-    drill_y: 3.2
-    plating: plated
   pins:
-  - reference: X2
-    pin: BASE@1
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 14.7429
-    y: 2.318
-  - reference: X2
-    pin: BASE@2
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 13.2429
-    y: 2.318
   - reference: X2
     pin: D+
     name: D+
@@ -790,38 +774,6 @@ cad:
     x: 13.3429
     y: 5.093
   - reference: X2
-    pin: SPRT@1
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 17.2929
-    y: 5.218
-  - reference: X2
-    pin: SPRT@2
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 10.6929
-    y: 5.218
-  - reference: X2
-    pin: SPRT@3
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 17.5929
-    y: 2.418
-  - reference: X2
-    pin: SPRT@4
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 10.3929
-    y: 2.418
-  - reference: X2
     pin: VBUS
     name: VBUS
     net: VBUS
@@ -829,6 +781,22 @@ cad:
     side: front
     x: 15.2929
     y: 5.093
+  - reference: B0
+    pin: P$1
+    name: D0_SDA_TX
+    net: D0_SDA_TX
+    description: I2C data (inferred)
+    side: front
+    x: 2.1819
+    y: 13.462
+  - reference: B2
+    pin: P$1
+    name: D2_SCL_RX
+    net: D2_SCL_RX
+    description: I2C clock (inferred)
+    side: front
+    x: 5.6327
+    y: 5.1018
   - reference: CN1
     pin: '1'
     name: GND
@@ -845,20 +813,36 @@ cad:
     side: front
     x: 12.9929
     y: 19.795
-  - reference: CN1
-    pin: NC1
-    name: —
-    net: ''
-    description: No named connection in PCB
+  - reference: VBAT0
+    pin: P$1
+    name: VOUT
+    net: VOUT
+    description: Supply rail, verify voltage and direction
     side: front
-    x: 17.3929
-    y: 24.995
-  - reference: CN1
-    pin: NC2
-    name: —
-    net: ''
-    description: No named connection in PCB
+    x: 22.3531
+    y: 21.8222
+  - reference: GND0
+    pin: P$1
+    name: GND
+    net: GND
+    description: Ground reference
     side: front
-    x: 10.5929
-    y: 24.995
+    x: 22.3531
+    y: 5.1018
+  - reference: B1
+    pin: P$1
+    name: D1_A0
+    net: D1_A0
+    description: PCB net, function unverified
+    side: front
+    x: 25.8039
+    y: 13.462
+  - reference: UNK3V3
+    pin: P$1
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 5.6327
+    y: 21.8222
 # END generated CAD

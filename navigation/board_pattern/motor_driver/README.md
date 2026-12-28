@@ -1,26 +1,31 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Motor driver
 
-**3 boards** · 3 examples · No ideal selected
+[board_pattern](../README.md) / [motor_driver](README.md)
 
-[board_pattern_motor_driver](../../../parts/board_pattern_motor_driver/README.md)
+<!-- square:start -->
+[3 boards in this branch](../../../parts/board_pattern_motor_driver/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_motor_driver/README_AI.md)
 
-[![Example from 69ca77](../../../parts/oomp_project_github_sparkfun_motor_driver_dual_tb6612_fng_spark_fun_motor_driver_tb6612_fng_current/oomp_normalized/presentation/functional_blocks.png)](../../../parts/oomp_project_github_sparkfun_motor_driver_dual_tb6612_fng_spark_fun_motor_driver_tb6612_fng_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../parts/board_pattern_motor_driver/pattern.svg" width="390" alt="Motor driver observed module frequencies">](../../../parts/board_pattern_motor_driver/pattern.svg) [<img src="../../../parts/oomp_project_github_sparkfun_motor_driver_dual_tb6612_fng_spark_fun_motor_driver_tb6612_fng_current/oomp_normalized/presentation/module_square.svg" width="390" alt="69ca77 board example">](../../../parts/board_pattern_motor_driver/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [sparkfun](sparkfun/README.md)
-- [stepper](stepper/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../functional_block/connector/README.md) | 2 | 100% |
+| [Drive](../../functional_block/drive/README.md) | 2 | 100% |
+| [Rail bypass](../../functional_block/power_supply/bypass/README.md) | 1 | 50% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun TB6612FNG v11 · 69ca77](../../../parts/oomp_project_github_sparkfun_motor_driver_dual_tb6612_fng_spark_fun_motor_driver_tb6612_fng_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_motor_driver_dual_tb6612_fng_spark_fun_motor_driver_tb6612_fng_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun LMD1820x Breakout · ca7233](../../../parts/oomp_project_github_sparkfun_lmd1820x_breakout_spark_fun_lmd1820x_breakout_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_lmd1820x_breakout_spark_fun_lmd1820x_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Pro Driver TC78 H670 FTG · 89dc16](../../../parts/oomp_project_github_sparkfun_spark_fun_pro_driver_tc78_h670_ftg_spark_fun_pro_driver_tc78_h670_ftg_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_spark_fun_pro_driver_tc78_h670_ftg_spark_fun_pro_driver_tc78_h670_ftg_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 2](../../../parts/board_pattern_motor_driver/example/README.md)
+
+- [example_0001](../../../parts/board_pattern_motor_driver/example/example_0001/README.md) · SparkFun TB6612FNG v11 · 69ca77
+- [example_0002](../../../parts/board_pattern_motor_driver/example/example_0002/README.md) · Spark Fun LMD1820x Breakout · ca7233
+
+## More specific patterns
+
+- [Stepper](stepper/README.md) · 1
+<!-- pattern-examples:end -->

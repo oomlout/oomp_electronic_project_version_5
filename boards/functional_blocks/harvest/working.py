@@ -46,7 +46,8 @@ def publish_harvest(results, selected, write=True):
             terminals=route['terminals'],netted=route['terminals']-len(route['unassigned_net']),
             nets=len(route['routes']),track_mm=round(sum(v['length_mm'] for v in route['routes'].values()),2),
             vias=sum(v['vias'] for v in route['routes'].values())))
-        pattern=data['board_pattern']
+        from ..circuits.working import published
+        pattern=published()[short]["pattern_example"]
         section=['## Functional blocks','',
                  f'[Board pattern](../{pattern}/README.md) · [Interactive comparison]({PAGES_URL.rstrip("/")}/parts/{data["project_id"]}/functional_blocks.html) · [Component details](oomp_normalized/presentation/functional_block_details.pdf)','',
                  '[<img src="oomp_normalized/presentation/functional_blocks.png" width="680" alt="Functional block diagram">](oomp_normalized/presentation/functional_blocks.pdf)','',

@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Split rail
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [power_converter](../README.md) / [split_rail](README.md)
 
-[board_pattern_power_converter_split_rail](../../../../parts/board_pattern_power_converter_split_rail/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_power_converter_split_rail/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_power_converter_split_rail/README_AI.md)
 
-[![Example from e3d0a2](../../../../parts/oomp_project_github_adafruit_adafruit_tps65131_split_power_supply_pcb_adafruit_tps65131_split_power_supply_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_tps65131_split_power_supply_pcb_adafruit_tps65131_split_power_supply_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_power_converter_split_rail/pattern.svg" width="390" alt="Split rail observed module frequencies">](../../../../parts/board_pattern_power_converter_split_rail/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_tps65131_split_power_supply_pcb_adafruit_tps65131_split_power_supply_current/oomp_normalized/presentation/module_square.svg" width="390" alt="e3d0a2 board example">](../../../../parts/board_pattern_power_converter_split_rail/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_power_converter_split_rail/example/README.md)
 
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TPS65131 Split Power Supply · e3d0a2](../../../../parts/oomp_project_github_adafruit_adafruit_tps65131_split_power_supply_pcb_adafruit_tps65131_split_power_supply_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_tps65131_split_power_supply_pcb_adafruit_tps65131_split_power_supply_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_power_converter_split_rail/example/example_0001/README.md) · Adafruit TPS65131 Split Power Supply · e3d0a2
+<!-- pattern-examples:end -->

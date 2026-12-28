@@ -190,7 +190,17 @@ if __name__ == "__main__":
         return PROJECT_URL + "/tree/main/navigation/" + "/".join(p)
 
     def pathdata(p):
-        return [dict(name=v, url=nav(p[: i + 1])) for i, v in enumerate(p)]
+        from ..examples.working import canonical, lookup
+        from ..patterns.identity import technical
+        address = lookup().get("_".join(p))
+        if address:
+            p = list(canonical(p))
+        elif p[0] == "board_pattern":
+            p = technical(p)
+        links = [dict(name=v, url=nav(p[: i + 1])) for i, v in enumerate(p)]
+        if address:
+            links.append(dict(name=address.split("/")[-1],url=PROJECT_URL+"/tree/main/parts/"+address))
+        return links
 
     schemes = {
         one: [

@@ -303,6 +303,9 @@ Install the packages in `requirements.txt`. The following actions do not checkpo
 | Command | Work performed |
 | --- | --- |
 | `make.bat <id>` | Populate one project from its definition, convert, match and refresh the board README and printable assets |
+| `make.bat all` | Run the local project build for every definition, then rebuild the shared catalogue and verify it |
+| `make.bat all --assets-only` | Regenerate the presentation, diagrams, illustrated part families and documentation from saved boards and matches |
+| `make.bat all --catalogue-only` | Resume the shared diagrams, pages, contact sheets, navigation and validation after the individual projects are ready |
 | `make.bat <id> --fetch` | First recover the configured GitHub files if the original set is missing |
 | `make.bat <id> --full` | Run the complete normalized workflow including Blender and KiCad exports |
 | `make.bat <id> --assets-only --cad-exports` | Add KiCad STEP, DRC, ERC, missing render views and schematic previews to saved outputs |

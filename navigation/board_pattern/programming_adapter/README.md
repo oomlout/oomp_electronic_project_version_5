@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Programming adapter
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../README.md) / [programming_adapter](README.md)
 
-[board_pattern_programming_adapter](../../../parts/board_pattern_programming_adapter/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../parts/board_pattern_programming_adapter/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_programming_adapter/README_AI.md)
 
-[![Example from d278ad](../../../parts/oomp_project_github_sparkfun_isp_pogo_board_isp_pogo_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../parts/oomp_project_github_sparkfun_isp_pogo_board_isp_pogo_board_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../parts/board_pattern_programming_adapter/pattern.svg" width="390" alt="Programming adapter observed module frequencies">](../../../parts/board_pattern_programming_adapter/pattern.svg) [<img src="../../../parts/oomp_project_github_sparkfun_isp_pogo_board_isp_pogo_board_current/oomp_normalized/presentation/module_square.svg" width="390" alt="d278ad board example">](../../../parts/board_pattern_programming_adapter/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../parts/board_pattern_programming_adapter/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ISP Pogo Board · d278ad](../../../parts/oomp_project_github_sparkfun_isp_pogo_board_isp_pogo_board_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_isp_pogo_board_isp_pogo_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../parts/board_pattern_programming_adapter/example/example_0001/README.md) · ISP Pogo Board · d278ad
+<!-- pattern-examples:end -->

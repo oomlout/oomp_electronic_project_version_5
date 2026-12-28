@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: ec24f3a603b8f45515e0696be62e011e38ade6d565f82e1358b9bbca22afaf46
+  input_sha256: d44446192dce79839305a257cfa8afb15ae2b93b81740d883ca341c6e44be727
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 34aa65b44367c178de78f91f366e37ca4370d681874dee43ab36aafe69d37615
   units: mm
@@ -310,5 +310,53 @@ cad:
     - - 15.24
       - 7.62
   holes: []
-  pins: []
+  pins:
+  - reference: TP6
+    pin: TAP
+    name: SCL_3V
+    net: SCL_3V
+    description: I2C clock (inferred)
+    side: front
+    x: 13.208
+    y: 4.445
+  - reference: TP4
+    pin: TAP
+    name: SDA_3V
+    net: SDA_3V
+    description: I2C data (inferred)
+    side: front
+    x: 13.208
+    y: 10.795
+  - reference: TP5
+    pin: TAP
+    name: SCL_3V
+    net: SCL_3V
+    description: I2C clock (inferred)
+    side: front
+    x: 2.032
+    y: 4.445
+  - reference: TP3
+    pin: TAP
+    name: SDA_3V
+    net: SDA_3V
+    description: I2C data (inferred)
+    side: front
+    x: 2.032
+    y: 10.795
+  - reference: TP2
+    pin: TAP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 1.27
+  - reference: TP1
+    pin: TAP
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 7.62
+    y: 13.97
 # END generated CAD

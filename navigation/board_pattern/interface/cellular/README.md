@@ -1,24 +1,30 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Cellular
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../../README.md) / [interface](../README.md) / [cellular](README.md)
 
-[board_pattern_interface_cellular](../../../../parts/board_pattern_interface_cellular/README.md)
+<!-- square:start -->
+[2 boards in this branch](../../../../parts/board_pattern_interface_cellular/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_interface_cellular/README_AI.md)
 
-[![Example from ae0c58](../../../../parts/oomp_project_github_adafruit_adafruit_fona_800_gsm_breakout_pcb_adafruit_fona_800_gsm_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_fona_800_gsm_breakout_pcb_adafruit_fona_800_gsm_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_interface_cellular/pattern.svg" width="390" alt="Cellular observed module frequencies">](../../../../parts/board_pattern_interface_cellular/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_fona_simcom_3_g_breakout_pcb_adafruit_fona_sim5320_3_g_breakout_current/oomp_normalized/presentation/module_square.svg" width="390" alt="6963e5 board example">](../../../../parts/board_pattern_interface_cellular/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](adafruit/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../../functional_block/analog/README.md) | 2 | 100% |
+| [Battery](../../../functional_block/battery/README.md) | 2 | 100% |
+| [Communication](../../../functional_block/communication/README.md) | 2 | 100% |
+| [Connector](../../../functional_block/connector/README.md) | 2 | 100% |
+| [Indicator](../../../functional_block/indicator/README.md) | 2 | 100% |
+| [Input](../../../functional_block/input/README.md) | 2 | 100% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit FONA 800 GSM Breakout · ae0c58](../../../../parts/oomp_project_github_adafruit_adafruit_fona_800_gsm_breakout_pcb_adafruit_fona_800_gsm_breakout_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_fona_800_gsm_breakout_pcb_adafruit_fona_800_gsm_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit FONA SIM5320 3 G Breakout · 6963e5](../../../../parts/oomp_project_github_adafruit_adafruit_fona_simcom_3_g_breakout_pcb_adafruit_fona_sim5320_3_g_breakout_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_fona_simcom_3_g_breakout_pcb_adafruit_fona_sim5320_3_g_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 2](../../../../parts/board_pattern_interface_cellular/example/README.md)
+
+- [example_0001](../../../../parts/board_pattern_interface_cellular/example/example_0001/README.md) · Adafruit FONA SIM5320 3 G Breakout · 6963e5
+- [example_0002](../../../../parts/board_pattern_interface_cellular/example/example_0002/README.md) · Adafruit FONA 800 GSM Breakout · ae0c58
+<!-- pattern-examples:end -->

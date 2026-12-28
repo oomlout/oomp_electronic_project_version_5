@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Flex
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [passive_adapter](../README.md) / [flex](README.md)
 
-[board_pattern_passive_adapter_flex](../../../../parts/board_pattern_passive_adapter_flex/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_passive_adapter_flex/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_passive_adapter_flex/README_AI.md)
 
-[![Example from d66e53](../../../../parts/oomp_project_github_adafruit_adafruit_fpc_breakout_pcb_adafruit_fpc_breakout_pi_5_dsi_rp2350_hstx_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_fpc_breakout_pcb_adafruit_fpc_breakout_pi_5_dsi_rp2350_hstx_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_passive_adapter_flex/pattern.svg" width="390" alt="Flex observed module frequencies">](../../../../parts/board_pattern_passive_adapter_flex/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_fpc_breakout_pcb_adafruit_fpc_breakout_pi_5_dsi_rp2350_hstx_current/oomp_normalized/presentation/module_square.svg" width="390" alt="d66e53 board example">](../../../../parts/board_pattern_passive_adapter_flex/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_passive_adapter_flex/example/README.md)
 
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit FPC Breakout Pi 5 DSI RP2350 HSTX · d66e53](../../../../parts/oomp_project_github_adafruit_adafruit_fpc_breakout_pcb_adafruit_fpc_breakout_pi_5_dsi_rp2350_hstx_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_fpc_breakout_pcb_adafruit_fpc_breakout_pi_5_dsi_rp2350_hstx_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_passive_adapter_flex/example/example_0001/README.md) · Adafruit FPC Breakout Pi 5 DSI RP2350 HSTX · d66e53
+<!-- pattern-examples:end -->

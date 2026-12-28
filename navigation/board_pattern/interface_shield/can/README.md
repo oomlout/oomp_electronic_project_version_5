@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Can
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [interface_shield](../README.md) / [can](README.md)
 
-[board_pattern_interface_shield_can](../../../../parts/board_pattern_interface_shield_can/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_interface_shield_can/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_interface_shield_can/README_AI.md)
 
-[![Example from 772258](../../../../parts/oomp_project_github_adafruit_adafruit_can_bus_feather_wing_pcb_adafruit_can_bus_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_can_bus_feather_wing_pcb_adafruit_can_bus_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_interface_shield_can/pattern.svg" width="390" alt="Can observed module frequencies">](../../../../parts/board_pattern_interface_shield_can/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_can_bus_feather_wing_pcb_adafruit_can_bus_feather_wing_current/oomp_normalized/presentation/module_square.svg" width="390" alt="772258 board example">](../../../../parts/board_pattern_interface_shield_can/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_interface_shield_can/example/README.md)
 
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit CAN Bus Feather Wing · 772258](../../../../parts/oomp_project_github_adafruit_adafruit_can_bus_feather_wing_pcb_adafruit_can_bus_feather_wing_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_can_bus_feather_wing_pcb_adafruit_can_bus_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_interface_shield_can/example/example_0001/README.md) · Adafruit CAN Bus Feather Wing · 772258
+<!-- pattern-examples:end -->

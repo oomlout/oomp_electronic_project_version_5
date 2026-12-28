@@ -1,27 +1,32 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Dvi
 
-**4 boards** · 4 examples · No ideal selected
+[board_pattern](../../README.md) / [interface](../README.md) / [dvi](README.md)
 
-[board_pattern_interface_dvi](../../../../parts/board_pattern_interface_dvi/README.md)
+<!-- square:start -->
+[4 boards in this branch](../../../../parts/board_pattern_interface_dvi/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_interface_dvi/README_AI.md)
 
-[![Example from 6f4016](../../../../parts/oomp_project_github_adafruit_adafruit_dvi_breakout_board_pcb_adafruit_dvi_breakout_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_dvi_breakout_board_pcb_adafruit_dvi_breakout_board_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_interface_dvi/pattern.svg" width="390" alt="Dvi observed module frequencies">](../../../../parts/board_pattern_interface_dvi/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_dvi_sock_for_pico_pcb_adafruit_dvi_sock_for_pico_current/oomp_normalized/presentation/module_square.svg" width="390" alt="00ebb6 board example">](../../../../parts/board_pattern_interface_dvi/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
+Most frequent functions across 4 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../../functional_block/connector/README.md) | 4 | 100% |
+| [Communication](../../../functional_block/communication/README.md) | 3 | 75% |
+| [Configuration](../../../functional_block/configuration/README.md) | 3 | 75% |
+| [Rail bypass](../../../functional_block/power_supply/bypass/README.md) | 2 | 50% |
+| [Memory](../../../functional_block/memory/README.md) | 2 | 50% |
+| [Test](../../../functional_block/test/README.md) | 1 | 25% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit DVI Breakout Board · 6f4016](../../../../parts/oomp_project_github_adafruit_adafruit_dvi_breakout_board_pcb_adafruit_dvi_breakout_board_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_dvi_breakout_board_pcb_adafruit_dvi_breakout_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit DVI Sock for Pico · 00ebb6](../../../../parts/oomp_project_github_adafruit_adafruit_dvi_sock_for_pico_pcb_adafruit_dvi_sock_for_pico_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_dvi_sock_for_pico_pcb_adafruit_dvi_sock_for_pico_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [DVI · 4e1154](../../../../parts/oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_dvi_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_dvi_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [SparkFun HSTX to DVI Breakout · dcd7eb](../../../../parts/oomp_project_github_sparkfun_spark_fun_hstx_to_dvi_breakout_spark_fun_hstx_to_dvi_breakout_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_spark_fun_hstx_to_dvi_breakout_spark_fun_hstx_to_dvi_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 4](../../../../parts/board_pattern_interface_dvi/example/README.md)
+
+- [example_0001](../../../../parts/board_pattern_interface_dvi/example/example_0001/README.md) · Adafruit DVI Sock for Pico · 00ebb6
+- [example_0002](../../../../parts/board_pattern_interface_dvi/example/example_0002/README.md) · DVI · 4e1154
+- [example_0003](../../../../parts/board_pattern_interface_dvi/example/example_0003/README.md) · Adafruit DVI Breakout Board · 6f4016
+- [example_0004](../../../../parts/board_pattern_interface_dvi/example/example_0004/README.md) · SparkFun HSTX to DVI Breakout · dcd7eb
+<!-- pattern-examples:end -->

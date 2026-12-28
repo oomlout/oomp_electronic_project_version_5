@@ -1,33 +1,34 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Analog
 
-**9 boards** · 9 examples · No ideal selected
+[board_pattern](../../README.md) / [sensor_breakout](../README.md) / [analog](README.md)
 
-[board_pattern_sensor_breakout_analog](../../../../parts/board_pattern_sensor_breakout_analog/README.md)
+<!-- square:start -->
+[9 boards in this branch](../../../../parts/board_pattern_sensor_breakout_analog/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_sensor_breakout_analog/README_AI.md)
 
-[![Example from abd0ec](../../../../parts/oomp_project_github_soldered_electronics_obstacle_sensor_tcrt5000_breakout_hardware_design_sensor_obstacle_tcrt5000_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_soldered_electronics_obstacle_sensor_tcrt5000_breakout_hardware_design_sensor_obstacle_tcrt5000_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_sensor_breakout_analog/pattern.svg" width="390" alt="Analog observed module frequencies">](../../../../parts/board_pattern_sensor_breakout_analog/pattern.svg) [<img src="../../../../parts/oomp_project_github_soldered_electronics_simple_light_sensor_board_hardware_design_sensor_light_simple_current/oomp_normalized/presentation/module_square.svg" width="390" alt="0924a4 board example">](../../../../parts/board_pattern_sensor_breakout_analog/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](adafruit/README.md)
-- [soldered_electronics](soldered_electronics/README.md)
-- [sparkfun](sparkfun/README.md)
+Most frequent functions across 9 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../../functional_block/analog/README.md) | 9 | 100% |
+| [Connector](../../../functional_block/connector/README.md) | 9 | 100% |
+| [Sensor](../../../functional_block/sensor/README.md) | 6 | 67% |
+| [Configuration](../../../functional_block/configuration/README.md) | 5 | 56% |
+| [Indicator](../../../functional_block/indicator/README.md) | 5 | 56% |
+| [Clock](../../../functional_block/clock/README.md) | 2 | 22% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Obstacle Sensor TCRT5000 · abd0ec](../../../../parts/oomp_project_github_soldered_electronics_obstacle_sensor_tcrt5000_breakout_hardware_design_sensor_obstacle_tcrt5000_current/README.md) | [B1](../../../../parts/oomp_project_github_soldered_electronics_obstacle_sensor_tcrt5000_breakout_hardware_design_sensor_obstacle_tcrt5000_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Simple Fire Sensor · 5a084e](../../../../parts/oomp_project_github_soldered_electronics_simple_fire_sensor_board_hardware_design_sensor_fire_simple_current/README.md) | [B1](../../../../parts/oomp_project_github_soldered_electronics_simple_fire_sensor_board_hardware_design_sensor_fire_simple_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Simple Light Sensor · 0924a4](../../../../parts/oomp_project_github_soldered_electronics_simple_light_sensor_board_hardware_design_sensor_light_simple_current/README.md) | [B1](../../../../parts/oomp_project_github_soldered_electronics_simple_light_sensor_board_hardware_design_sensor_light_simple_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [AD8232 Heart Rate Monitor · 3062dd](../../../../parts/oomp_project_github_sparkfun_ad8232_heart_rate_monitor_ad8232_heart_rate_monitor_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_ad8232_heart_rate_monitor_ad8232_heart_rate_monitor_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Open PIR NCS36000 · 994c76](../../../../parts/oomp_project_github_sparkfun_open_pir_spark_fun_open_pir_ncs36000_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_open_pir_spark_fun_open_pir_ncs36000_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [ACS712 30A · 12c54e](../../../../parts/oomp_project_github_soldered_electronics_current_sensor_30_a_acs712_breakout_hardware_design_sensor_current_acs712_30a_current/README.md) | [B1](../../../../parts/oomp_project_github_soldered_electronics_current_sensor_30_a_acs712_breakout_hardware_design_sensor_current_acs712_30a_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Capacitive Soil Sensor · ef5a9d](../../../../parts/oomp_project_github_soldered_electronics_capacitive_soil_sensor_hardware_design_sensor_capacitive_soil_current/README.md) | [B1](../../../../parts/oomp_project_github_soldered_electronics_capacitive_soil_sensor_hardware_design_sensor_capacitive_soil_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit AD849x Thermo · 9e6547](../../../../parts/oomp_project_github_adafruit_adafruit_ad8495_breakout_pcb_adafruit_ad849x_thermo_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_ad8495_breakout_pcb_adafruit_ad849x_thermo_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Gyro Breakout LPY503 AL · 42e4be](../../../../parts/oomp_project_github_sparkfun_gyro_breakout_lpy503_al_spark_fun_gyro_breakout_lpy503_al_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_gyro_breakout_lpy503_al_spark_fun_gyro_breakout_lpy503_al_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 9](../../../../parts/board_pattern_sensor_breakout_analog/example/README.md)
+
+- [example_0001](../../../../parts/board_pattern_sensor_breakout_analog/example/example_0001/README.md) · Simple Light Sensor · 0924a4
+- [example_0002](../../../../parts/board_pattern_sensor_breakout_analog/example/example_0002/README.md) · ACS712 30A · 12c54e
+- [example_0003](../../../../parts/board_pattern_sensor_breakout_analog/example/example_0003/README.md) · AD8232 Heart Rate Monitor · 3062dd
+- [example_0004](../../../../parts/board_pattern_sensor_breakout_analog/example/example_0004/README.md) · Spark Fun Gyro Breakout LPY503 AL · 42e4be
+- [example_0005](../../../../parts/board_pattern_sensor_breakout_analog/example/example_0005/README.md) · Simple Fire Sensor · 5a084e
+- [example_0006](../../../../parts/board_pattern_sensor_breakout_analog/example/example_0006/README.md) · Spark Fun Open PIR NCS36000 · 994c76
+<!-- pattern-examples:end -->

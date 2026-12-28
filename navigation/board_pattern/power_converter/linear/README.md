@@ -1,25 +1,30 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Linear
 
-**3 boards** · 3 examples · No ideal selected
+[board_pattern](../../README.md) / [power_converter](../README.md) / [linear](README.md)
 
-[board_pattern_power_converter_linear](../../../../parts/board_pattern_power_converter_linear/README.md)
+<!-- square:start -->
+[3 boards in this branch](../../../../parts/board_pattern_power_converter_linear/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_power_converter_linear/README_AI.md)
 
-[![Example from 037203](../../../../parts/oomp_project_github_sparkfun_breadboard_power_supply_stick_3_3_v_1_8_v_spark_fun_breadboard_power_supply_3_3_1_8_smd_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_breadboard_power_supply_stick_3_3_v_1_8_v_spark_fun_breadboard_power_supply_3_3_1_8_smd_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_power_converter_linear/pattern.svg" width="390" alt="Linear observed module frequencies">](../../../../parts/board_pattern_power_converter_linear/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_breadboard_power_supply_stick_3_3_v_1_8_v_spark_fun_breadboard_power_supply_3_3_1_8_smd_current/oomp_normalized/presentation/module_square.svg" width="390" alt="037203 board example">](../../../../parts/board_pattern_power_converter_linear/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [sparkfun](sparkfun/README.md)
+Most frequent functions across 3 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../../functional_block/connector/README.md) | 3 | 100% |
+| [Indicator](../../../functional_block/indicator/README.md) | 3 | 100% |
+| [Power circuits](../../../functional_block/power_supply/README.md) | 3 | 100% |
+| [Protection](../../../functional_block/protection/README.md) | 3 | 100% |
+| [Analog](../../../functional_block/analog/README.md) | 1 | 33% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Breadboard Power Supply 3.3 1.8 SMD · 037203](../../../../parts/oomp_project_github_sparkfun_breadboard_power_supply_stick_3_3_v_1_8_v_spark_fun_breadboard_power_supply_3_3_1_8_smd_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_breadboard_power_supply_stick_3_3_v_1_8_v_spark_fun_breadboard_power_supply_3_3_1_8_smd_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Breadboard Power Supply 5 3.3 V · 2c11ac](../../../../parts/oomp_project_github_sparkfun_breadboard_power_supply_5_v_3_3_v_spark_fun_breadboard_power_supply_5_3_3_v_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_breadboard_power_supply_5_v_3_3_v_spark_fun_breadboard_power_supply_5_3_3_v_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Breadboard Power Supply 5v 3 V SMD · 15c374](../../../../parts/oomp_project_github_sparkfun_breadboard_power_supply_stick_5_v_3_3_v_spark_fun_breadboard_power_supply_5v_3_v_smd_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_breadboard_power_supply_stick_5_v_3_3_v_spark_fun_breadboard_power_supply_5v_3_v_smd_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 3](../../../../parts/board_pattern_power_converter_linear/example/README.md)
+
+- [example_0001](../../../../parts/board_pattern_power_converter_linear/example/example_0001/README.md) · Spark Fun Breadboard Power Supply 3.3 1.8 SMD · 037203
+- [example_0002](../../../../parts/board_pattern_power_converter_linear/example/example_0002/README.md) · Spark Fun Breadboard Power Supply 5v 3 V SMD · 15c374
+- [example_0003](../../../../parts/board_pattern_power_converter_linear/example/example_0003/README.md) · Spark Fun Breadboard Power Supply 5 3.3 V · 2c11ac
+<!-- pattern-examples:end -->

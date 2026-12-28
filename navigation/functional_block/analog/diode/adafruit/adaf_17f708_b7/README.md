@@ -1,9 +1,0 @@
-<!-- block-examples:start -->
-# Analog diode
-
-[Parent function](../../../../../../parts/functional_block_analog_diode/README.md) · [All examples](../../../../../../parts/functional_block_analog_diode/example/README.md)
-
-[example_0052 · Adafruit LIS331](../../../../../../parts/functional_block_analog_diode/example/example_0052/README.md)
-
-Former path · `functional_block_analog_diode_adafruit_adaf_17f708_b7`
-<!-- block-examples:end -->

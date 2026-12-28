@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Test fixture
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [programmer](../README.md) / [test_fixture](README.md)
 
-[board_pattern_programmer_test_fixture](../../../../parts/board_pattern_programmer_test_fixture/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_programmer_test_fixture/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_programmer_test_fixture/README_AI.md)
 
-[![Example from 2b4cf7](../../../../parts/oomp_project_github_adafruit_rp2040_based_tester_brains_pcb_adafruit_rp2040_tester_brains_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_rp2040_based_tester_brains_pcb_adafruit_rp2040_tester_brains_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_programmer_test_fixture/pattern.svg" width="390" alt="Test fixture observed module frequencies">](../../../../parts/board_pattern_programmer_test_fixture/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_rp2040_based_tester_brains_pcb_adafruit_rp2040_tester_brains_current/oomp_normalized/presentation/module_square.svg" width="390" alt="2b4cf7 board example">](../../../../parts/board_pattern_programmer_test_fixture/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_programmer_test_fixture/example/README.md)
 
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit RP2040 Tester Brains · 2b4cf7](../../../../parts/oomp_project_github_adafruit_rp2040_based_tester_brains_pcb_adafruit_rp2040_tester_brains_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_rp2040_based_tester_brains_pcb_adafruit_rp2040_tester_brains_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_programmer_test_fixture/example/example_0001/README.md) · Adafruit RP2040 Tester Brains · 2b4cf7
+<!-- pattern-examples:end -->

@@ -1,26 +1,31 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Avr
 
-**3 boards** · 3 examples · No ideal selected
+[board_pattern](../../README.md) / [programmer](../README.md) / [avr](README.md)
 
-[board_pattern_programmer_avr](../../../../parts/board_pattern_programmer_avr/README.md)
+<!-- square:start -->
+[3 boards in this branch](../../../../parts/board_pattern_programmer_avr/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_programmer_avr/README_AI.md)
 
-[![Example from b8852d](../../../../parts/oomp_project_github_sparkfun_tiny_avr_programmer_tiny_programmer_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_tiny_avr_programmer_tiny_programmer_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_programmer_avr/pattern.svg" width="390" alt="Avr observed module frequencies">](../../../../parts/board_pattern_programmer_avr/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_pocket_avr_programmer_avr_pocket_programmer_current/oomp_normalized/presentation/module_square.svg" width="390" alt="65e460 board example">](../../../../parts/board_pattern_programmer_avr/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
+Most frequent functions across 3 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Communication](../../../functional_block/communication/README.md) | 3 | 100% |
+| [Controller](../../../functional_block/controller/README.md) | 3 | 100% |
+| [Indicator](../../../functional_block/indicator/README.md) | 3 | 100% |
+| [Programming](../../../functional_block/programming/README.md) | 3 | 100% |
+| [Analog](../../../functional_block/analog/README.md) | 2 | 67% |
+| [Clock](../../../functional_block/clock/README.md) | 2 | 67% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Tiny Programmer · b8852d](../../../../parts/oomp_project_github_sparkfun_tiny_avr_programmer_tiny_programmer_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_tiny_avr_programmer_tiny_programmer_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Little Wire ISP · b6d224](../../../../parts/oomp_project_github_adafruit_little_wire_isp_little_wire_isp_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_little_wire_isp_little_wire_isp_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [AVR Pocket Programmer · 65e460](../../../../parts/oomp_project_github_sparkfun_pocket_avr_programmer_avr_pocket_programmer_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_pocket_avr_programmer_avr_pocket_programmer_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 3](../../../../parts/board_pattern_programmer_avr/example/README.md)
+
+- [example_0001](../../../../parts/board_pattern_programmer_avr/example/example_0001/README.md) · AVR Pocket Programmer · 65e460
+- [example_0002](../../../../parts/board_pattern_programmer_avr/example/example_0002/README.md) · Little Wire ISP · b6d224
+- [example_0003](../../../../parts/board_pattern_programmer_avr/example/example_0003/README.md) · Tiny Programmer · b8852d
+<!-- pattern-examples:end -->

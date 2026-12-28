@@ -5,7 +5,7 @@ from mcp_server.images.working import image_with_metadata
 
 
 def working(identifier: str, layer: str="F.Cu", net: str|None=None) -> CallToolResult:
-    """Return a native MCP PNG, generating the layer on demand. Use F.Cu, B.Cu, In1.Cu, F.Silkscreen, F.Mask, Edge.Cuts or an image key from get_board. Optionally highlight one exact net's tracks, pads and vias. Layer plots use front projection, including the back."""
+    """Return a native MCP PNG. Use functional_blocks for the saved circuit diagram, F.Cu, B.Cu, In1.Cu, F.Silkscreen, F.Mask, Edge.Cuts or an image key from get_board. Copper layers optionally highlight one exact net's tracks, pads and vias. Layer plots use front projection, including the back."""
     row,base = identify(identifier)
     image, meta = image_with_metadata(base,layer,net)
     caption = f"{row['title']} | {row['id']} | {layer}"

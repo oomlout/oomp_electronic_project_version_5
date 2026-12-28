@@ -1,27 +1,32 @@
+<!-- pattern-examples:start -->
+# USB
 
+[board_pattern](../../README.md) / [controller](../README.md) / [usb](README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb
+<!-- square:start -->
+[4 boards in this branch](../../../../parts/board_pattern_controller_usb/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_controller_usb/README_AI.md)
 
-**4 boards** · 4 examples · No ideal selected
+[<img src="../../../../parts/board_pattern_controller_usb/pattern.svg" width="390" alt="USB observed module frequencies">](../../../../parts/board_pattern_controller_usb/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_ch55xduino_simple_ch552_type_a_current/oomp_normalized/presentation/module_square.svg" width="390" alt="5c3298 board example">](../../../../parts/board_pattern_controller_usb/example/example_0002/README.md)
 
-[board_pattern_controller_usb](../../../../parts/board_pattern_controller_usb/README.md)
+<!-- square:end -->
 
-[![Example from 46bc39](../../../../parts/oomp_project_github_sparkfun_usb_bit_whacker_18_f2553_usb_bit_whacker_18_f2553_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_usb_bit_whacker_18_f2553_usb_bit_whacker_18_f2553_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../README.md)
+Most frequent functions across 4 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../../functional_block/connector/README.md) | 4 | 100% |
+| [Controller](../../../functional_block/controller/README.md) | 4 | 100% |
+| [Indicator](../../../functional_block/indicator/README.md) | 4 | 100% |
+| [Programming](../../../functional_block/programming/README.md) | 4 | 100% |
+| [Protection](../../../functional_block/protection/README.md) | 3 | 75% |
+| [Test](../../../functional_block/test/README.md) | 2 | 50% |
 
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
+## [Examples · 4](../../../../parts/board_pattern_controller_usb/example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [USB Bit Whacker 18 F2553 · 46bc39](../../../../parts/oomp_project_github_sparkfun_usb_bit_whacker_18_f2553_usb_bit_whacker_18_f2553_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_usb_bit_whacker_18_f2553_usb_bit_whacker_18_f2553_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [simple CH552 · 8efbda](../../../../parts/oomp_project_github_adafruit_ch55xduino_simple_ch552_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_ch55xduino_simple_ch552_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [simple CH552 shell · dd6d01](../../../../parts/oomp_project_github_adafruit_ch55xduino_simple_ch552_shell_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_ch55xduino_simple_ch552_shell_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [simple CH552 type A · 5c3298](../../../../parts/oomp_project_github_adafruit_ch55xduino_simple_ch552_type_a_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_ch55xduino_simple_ch552_type_a_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_controller_usb/example/example_0001/README.md) · USB Bit Whacker 18 F2553 · 46bc39
+- [example_0002](../../../../parts/board_pattern_controller_usb/example/example_0002/README.md) · simple CH552 type A · 5c3298
+- [example_0003](../../../../parts/board_pattern_controller_usb/example/example_0003/README.md) · simple CH552 · 8efbda
+- [example_0004](../../../../parts/board_pattern_controller_usb/example/example_0004/README.md) · simple CH552 shell · dd6d01
+<!-- pattern-examples:end -->

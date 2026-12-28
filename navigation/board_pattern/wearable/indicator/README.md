@@ -1,25 +1,30 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Indicator
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../../README.md) / [wearable](../README.md) / [indicator](README.md)
 
-[board_pattern_wearable_indicator](../../../../parts/board_pattern_wearable_indicator/README.md)
+<!-- square:start -->
+[2 boards in this branch](../../../../parts/board_pattern_wearable_indicator/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_wearable_indicator/README_AI.md)
 
-[![Example from 7fafdc](../../../../parts/oomp_project_github_adafruit_adafruit_i_cufflinks_icufflinks_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_i_cufflinks_icufflinks_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_wearable_indicator/pattern.svg" width="390" alt="Indicator observed module frequencies">](../../../../parts/board_pattern_wearable_indicator/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_lily_twinkle_proto_snap_spark_fun_proto_snap_lily_twinkle_current/oomp_normalized/presentation/module_square.svg" width="390" alt="c6a3c4 board example">](../../../../parts/board_pattern_wearable_indicator/example/example_0002/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Controller](../../../functional_block/controller/README.md) | 2 | 100% |
+| [Indicator](../../../functional_block/indicator/README.md) | 2 | 100% |
+| [Test](../../../functional_block/test/README.md) | 1 | 50% |
+| [Battery](../../../functional_block/battery/README.md) | 1 | 50% |
+| [Connector](../../../functional_block/connector/README.md) | 1 | 50% |
+| [Power circuits](../../../functional_block/power_supply/README.md) | 1 | 50% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [iCufflinks · 7fafdc](../../../../parts/oomp_project_github_adafruit_adafruit_i_cufflinks_icufflinks_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_i_cufflinks_icufflinks_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Spark Fun Proto Snap Lily Twinkle · c6a3c4](../../../../parts/oomp_project_github_sparkfun_lily_twinkle_proto_snap_spark_fun_proto_snap_lily_twinkle_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_lily_twinkle_proto_snap_spark_fun_proto_snap_lily_twinkle_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 2](../../../../parts/board_pattern_wearable_indicator/example/README.md)
+
+- [example_0001](../../../../parts/board_pattern_wearable_indicator/example/example_0001/README.md) · iCufflinks · 7fafdc
+- [example_0002](../../../../parts/board_pattern_wearable_indicator/example/example_0002/README.md) · Spark Fun Proto Snap Lily Twinkle · c6a3c4
+<!-- pattern-examples:end -->

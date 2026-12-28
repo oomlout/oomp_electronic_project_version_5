@@ -1,27 +1,32 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Wifi
 
-**4 boards** · 4 examples · No ideal selected
+[board_pattern](../../README.md) / [mcu_breakout](../README.md) / [wifi](README.md)
 
-[board_pattern_mcu_breakout_wifi](../../../../parts/board_pattern_mcu_breakout_wifi/README.md)
+<!-- square:start -->
+[4 boards in this branch](../../../../parts/board_pattern_mcu_breakout_wifi/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_mcu_breakout_wifi/README_AI.md)
 
-[![Example from 761f00](../../../../parts/oomp_project_github_adafruit_adafruit_wiced_wi_fi_feather_pcb_adafruit_wiced_wi_fi_feather_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_wiced_wi_fi_feather_pcb_adafruit_wiced_wi_fi_feather_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_mcu_breakout_wifi/pattern.svg" width="390" alt="Wifi observed module frequencies">](../../../../parts/board_pattern_mcu_breakout_wifi/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_pocket_dev_board_esp32_c6_qwiic_pocket_dev_esp32_c6_current/oomp_normalized/presentation/module_square.svg" width="390" alt="341865 board example">](../../../../parts/board_pattern_mcu_breakout_wifi/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
+Most frequent functions across 4 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../../functional_block/connector/README.md) | 4 | 100% |
+| [Controller](../../../functional_block/controller/README.md) | 4 | 100% |
+| [Indicator](../../../functional_block/indicator/README.md) | 4 | 100% |
+| [Power circuits](../../../functional_block/power_supply/README.md) | 4 | 100% |
+| [Programming](../../../functional_block/programming/README.md) | 4 | 100% |
+| [Analog](../../../functional_block/analog/README.md) | 3 | 75% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit WICED Wi Fi Feather · 761f00](../../../../parts/oomp_project_github_adafruit_adafruit_wiced_wi_fi_feather_pcb_adafruit_wiced_wi_fi_feather_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_wiced_wi_fi_feather_pcb_adafruit_wiced_wi_fi_feather_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic Pocket Dev ESP32 C6 · 341865](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_pocket_dev_board_esp32_c6_qwiic_pocket_dev_esp32_c6_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_pocket_dev_board_esp32_c6_qwiic_pocket_dev_esp32_c6_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [sparkfun photon redboard · fe0019](../../../../parts/oomp_project_github_sparkfun_photon_red_board_sparkfun_photon_redboard_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_photon_red_board_sparkfun_photon_redboard_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [SparkFun Qwiic Pro Mini - ESP32 · 7c6de6](../../../../parts/oomp_project_github_sparkfun_spark_fun_esp32_qwiic_pro_mini_spark_fun_esp32_qwiic_pro_mini_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_spark_fun_esp32_qwiic_pro_mini_spark_fun_esp32_qwiic_pro_mini_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 4](../../../../parts/board_pattern_mcu_breakout_wifi/example/README.md)
+
+- [example_0001](../../../../parts/board_pattern_mcu_breakout_wifi/example/example_0001/README.md) · Qwiic Pocket Dev ESP32 C6 · 341865
+- [example_0002](../../../../parts/board_pattern_mcu_breakout_wifi/example/example_0002/README.md) · Adafruit WICED Wi Fi Feather · 761f00
+- [example_0003](../../../../parts/board_pattern_mcu_breakout_wifi/example/example_0003/README.md) · SparkFun Qwiic Pro Mini - ESP32 · 7c6de6
+- [example_0004](../../../../parts/board_pattern_mcu_breakout_wifi/example/example_0004/README.md) · sparkfun photon redboard · fe0019
+<!-- pattern-examples:end -->

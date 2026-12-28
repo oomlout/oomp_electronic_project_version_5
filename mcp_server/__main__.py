@@ -2,6 +2,7 @@
 import argparse
 import asyncio
 import json
+import logging
 import sys
 
 from mcp.server.mcpserver.exceptions import ResourceError, ToolError
@@ -11,7 +12,11 @@ from mcp_server.storage.working import ROOT
 
 async def serve_local(app,host,port,signal):
     import uvicorn
-    server = uvicorn.Server(uvicorn.Config(app,host=host,port=port,proxy_headers=False,ws="none"))
+    from boards.mcp_logging.working import logger
+    # Keep HTTP access lines on stdout. Stdio MCP uses the SDK's stderr logging.
+    logger.handlers = [logging.StreamHandler(sys.stdout)]
+    logger.propagate = False
+    server = uvicorn.Server(uvicorn.Config(app,host=host,port=port,proxy_headers=False,ws="none",access_log=False))
     signal.unlink(missing_ok=True)
     async def monitor():
         while not server.should_exit:

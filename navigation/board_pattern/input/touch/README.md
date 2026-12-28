@@ -1,30 +1,34 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Touch
 
-**7 boards** · 7 examples · No ideal selected
+[board_pattern](../../README.md) / [input](../README.md) / [touch](README.md)
 
-[board_pattern_input_touch](../../../../parts/board_pattern_input_touch/README.md)
+<!-- square:start -->
+[7 boards in this branch](../../../../parts/board_pattern_input_touch/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_input_touch/README_AI.md)
 
-[![Example from ff5647](../../../../parts/oomp_project_github_sparkfun_at42_qt1010_capacitive_touch_breakout_at42_qt1010_capacitive_touch_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_at42_qt1010_capacitive_touch_breakout_at42_qt1010_capacitive_touch_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_input_touch/pattern.svg" width="390" alt="Touch observed module frequencies">](../../../../parts/board_pattern_input_touch/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_mpr121_pcb_adafruit_mpr121_q_qt_gator_breakout_current/oomp_normalized/presentation/module_square.svg" width="390" alt="05e55d board example">](../../../../parts/board_pattern_input_touch/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
+Most frequent functions across 7 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Configuration](../../../functional_block/configuration/README.md) | 7 | 100% |
+| [Connector](../../../functional_block/connector/README.md) | 7 | 100% |
+| [Indicator](../../../functional_block/indicator/README.md) | 6 | 86% |
+| [Input](../../../functional_block/input/README.md) | 6 | 86% |
+| [Level translation](../../../functional_block/level_translation/README.md) | 4 | 57% |
+| [Power circuits](../../../functional_block/power_supply/README.md) | 4 | 57% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [AT42 QT1010 Capacitive Touch Breakout · ff5647](../../../../parts/oomp_project_github_sparkfun_at42_qt1010_capacitive_touch_breakout_at42_qt1010_capacitive_touch_breakout_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_at42_qt1010_capacitive_touch_breakout_at42_qt1010_capacitive_touch_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit MPR121 Breakout · d87c7e](../../../../parts/oomp_project_github_adafruit_adafruit_mpr121_pcb_adafruit_mpr121_breakout_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_mpr121_pcb_adafruit_mpr121_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit MPR121 Q QT · e253fa](../../../../parts/oomp_project_github_adafruit_adafruit_mpr121_pcb_adafruit_mpr121_q_qt_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_mpr121_pcb_adafruit_mpr121_q_qt_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit MPR121 Q QT Gator Breakout · 05e55d](../../../../parts/oomp_project_github_adafruit_adafruit_mpr121_pcb_adafruit_mpr121_q_qt_gator_breakout_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_mpr121_pcb_adafruit_mpr121_q_qt_gator_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Adafruit STMPE610 · 2a641e](../../../../parts/oomp_project_github_adafruit_adafruit_stmpe610_breakout_pcb_adafruit_stmpe610_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_stmpe610_breakout_pcb_adafruit_stmpe610_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [CAP1203 · 25b6d0](../../../../parts/oomp_project_github_sparkfun_qwiic_capacitive_touch_slider_cap1203_cap1203_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_qwiic_capacitive_touch_slider_cap1203_cap1203_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [makey makey · b245f0](../../../../parts/oomp_project_github_sparkfun_ma_key_ma_key_makey_makey_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_ma_key_ma_key_makey_makey_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 7](../../../../parts/board_pattern_input_touch/example/README.md)
+
+- [example_0001](../../../../parts/board_pattern_input_touch/example/example_0001/README.md) · Adafruit MPR121 Q QT Gator Breakout · 05e55d
+- [example_0002](../../../../parts/board_pattern_input_touch/example/example_0002/README.md) · CAP1203 · 25b6d0
+- [example_0003](../../../../parts/board_pattern_input_touch/example/example_0003/README.md) · Adafruit STMPE610 · 2a641e
+- [example_0004](../../../../parts/board_pattern_input_touch/example/example_0004/README.md) · makey makey · b245f0
+- [example_0005](../../../../parts/board_pattern_input_touch/example/example_0005/README.md) · Adafruit MPR121 Breakout · d87c7e
+- [example_0006](../../../../parts/board_pattern_input_touch/example/example_0006/README.md) · Adafruit MPR121 Q QT · e253fa
+<!-- pattern-examples:end -->

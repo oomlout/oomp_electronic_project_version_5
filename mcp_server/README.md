@@ -24,6 +24,14 @@ The default launcher binds all IPv4 interfaces on port 8900. Open the [board ins
 
 Stop with Ctrl+C or `action_stop_server_mcp.bat`. For loopback only use `action_start_server_mcp.bat serve --host 127.0.0.1`. For another LAN port use `serve --host 0.0.0.0 --port 8901` on the start script and `--port 8901` on the stop script.
 
+The server console shows one summary per request. For example, a search that returns two of five matches might show
+
+```text
+127.0.0.1 POST /mcp tools/call search_boards query=ADXL345 limit=2 | 2/5 items | 200 | 14 ms
+```
+
+Look for `tool error` even when HTTP returns `200`. Summaries include selected arguments such as search text and board IDs, shorten long values and omit response bodies. Stdio clients receive the summaries on stderr.
+
 For **stdio**, let your client start the process directly. Adjust the paths for other checkouts. No separate HTTP process is required.
 
 ```json
@@ -44,6 +52,10 @@ For **stdio**, let your client start the process directly. Adjust the paths for 
 
 | Task | Tools |
 | --- | --- |
+| Find patterns across vendors or boards containing several functions | `search_board_patterns` |
+| Locate a numbered example, design, net or header role | `search_functional_blocks` |
+| Inspect a board's pattern evidence, nested modules and individual pins | `get_board_blocks`, `get_board_image` with layer `functional_blocks` |
+| Identify circuit and layout differences between two blocks | `compare_functional_blocks` |
 | Inspect logical circuits, sheets, labels and notes | `get_schematic`, `get_schematic_sheet` |
 | Follow pin assignments and nearby parts | `get_schematic_symbols`, `get_schematic_net`, `get_schematic_circuit` |
 | Inspect a page or component and compare it with the physical board | `get_schematic_image`, `compare_schematic_pcb` |
@@ -53,6 +65,8 @@ For **stdio**, let your client start the process directly. Adjust the paths for 
 | Measure saved tracks and inspect geometry | `get_routing`, `get_net_route`, `measure_route` |
 | Prepare images and get native PNG content | `generate_mcp_assets`, `get_board_image` |
 | Reload definitions and saved routing summaries | `refresh_catalog` |
+
+Try asking the agent to compare block B3 on SparkFun BMP384 boards `0c4fe4` and `fc6419`. They share a numbered example and circuit signature, but the component placements differ. The [agent walkthrough](AI.md#find-and-compare-circuits) also covers the BME680 across vendors. These tools read the saved harvest and require no CAD regeneration.
 
 Call `search_boards` with the following arguments to generate or reuse both copper images for each result. Up to three results can be prepared in one search. Use their returned resource URIs or call `get_board_image` to retrieve pixels.
 

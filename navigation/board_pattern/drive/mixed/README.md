@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Mixed
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [drive](../README.md) / [mixed](README.md)
 
-[board_pattern_drive_mixed](../../../../parts/board_pattern_drive_mixed/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_drive_mixed/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_drive_mixed/README_AI.md)
 
-[![Example from 802a07](../../../../parts/oomp_project_github_adafruit_adafruit_bonsai_buckaroo_pcb_adafruit_bonsai_buckaroo_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_bonsai_buckaroo_pcb_adafruit_bonsai_buckaroo_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_drive_mixed/pattern.svg" width="390" alt="Mixed observed module frequencies">](../../../../parts/board_pattern_drive_mixed/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_bonsai_buckaroo_pcb_adafruit_bonsai_buckaroo_current/oomp_normalized/presentation/module_square.svg" width="390" alt="802a07 board example">](../../../../parts/board_pattern_drive_mixed/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_drive_mixed/example/README.md)
 
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Bonsai Buckaroo · 802a07](../../../../parts/oomp_project_github_adafruit_adafruit_bonsai_buckaroo_pcb_adafruit_bonsai_buckaroo_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_bonsai_buckaroo_pcb_adafruit_bonsai_buckaroo_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_drive_mixed/example/example_0001/README.md) · Adafruit Bonsai Buckaroo · 802a07
+<!-- pattern-examples:end -->

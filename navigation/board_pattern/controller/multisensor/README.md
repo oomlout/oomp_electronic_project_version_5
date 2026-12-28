@@ -1,24 +1,30 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Multisensor
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../../README.md) / [controller](../README.md) / [multisensor](README.md)
 
-[board_pattern_controller_multisensor](../../../../parts/board_pattern_controller_multisensor/README.md)
+<!-- square:start -->
+[2 boards in this branch](../../../../parts/board_pattern_controller_multisensor/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_controller_multisensor/README_AI.md)
 
-[![Example from 60de65](../../../../parts/oomp_project_github_adafruit_adafruit_clue_pcb_adafruit_clue_n_rf52840_express_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_clue_pcb_adafruit_clue_n_rf52840_express_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_controller_multisensor/pattern.svg" width="390" alt="Multisensor observed module frequencies">](../../../../parts/board_pattern_controller_multisensor/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_clue_pcb_adafruit_clue_n_rf52840_express_current/oomp_normalized/presentation/module_square.svg" width="390" alt="60de65 board example">](../../../../parts/board_pattern_controller_multisensor/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](adafruit/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../../functional_block/analog/README.md) | 2 | 100% |
+| [Audio](../../../functional_block/audio/README.md) | 2 | 100% |
+| [Communication](../../../functional_block/communication/README.md) | 2 | 100% |
+| [Connector](../../../functional_block/connector/README.md) | 2 | 100% |
+| [Controller](../../../functional_block/controller/README.md) | 2 | 100% |
+| [Display](../../../functional_block/display/README.md) | 2 | 100% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit CLUE n RF52840 Express · 60de65](../../../../parts/oomp_project_github_adafruit_adafruit_clue_pcb_adafruit_clue_n_rf52840_express_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_clue_pcb_adafruit_clue_n_rf52840_express_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Fun House · b0b20e](../../../../parts/oomp_project_github_adafruit_adafruit_fun_house_pcb_adafruit_fun_house_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_fun_house_pcb_adafruit_fun_house_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+## [Examples · 2](../../../../parts/board_pattern_controller_multisensor/example/README.md)
+
+- [example_0001](../../../../parts/board_pattern_controller_multisensor/example/example_0001/README.md) · Adafruit CLUE n RF52840 Express · 60de65
+- [example_0002](../../../../parts/board_pattern_controller_multisensor/example/example_0002/README.md) · Adafruit Fun House · b0b20e
+<!-- pattern-examples:end -->

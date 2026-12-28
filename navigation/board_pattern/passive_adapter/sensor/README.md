@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Sensor
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [passive_adapter](../README.md) / [sensor](README.md)
 
-[board_pattern_passive_adapter_sensor](../../../../parts/board_pattern_passive_adapter_sensor/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_passive_adapter_sensor/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_passive_adapter_sensor/README_AI.md)
 
-[![Example from a62afa](../../../../parts/oomp_project_github_sparkfun_myo_ware_cable_shield_myo_ware_cable_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_myo_ware_cable_shield_myo_ware_cable_shield_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_passive_adapter_sensor/pattern.svg" width="390" alt="Sensor observed module frequencies">](../../../../parts/board_pattern_passive_adapter_sensor/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_myo_ware_cable_shield_myo_ware_cable_shield_current/oomp_normalized/presentation/module_square.svg" width="390" alt="a62afa board example">](../../../../parts/board_pattern_passive_adapter_sensor/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_passive_adapter_sensor/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Myo Ware Cable Shield · a62afa](../../../../parts/oomp_project_github_sparkfun_myo_ware_cable_shield_myo_ware_cable_shield_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_myo_ware_cable_shield_myo_ware_cable_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_passive_adapter_sensor/example/example_0001/README.md) · Myo Ware Cable Shield · a62afa
+<!-- pattern-examples:end -->

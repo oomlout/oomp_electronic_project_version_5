@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Teensy
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [host_shield](../README.md) / [teensy](README.md)
 
-[board_pattern_host_shield_teensy](../../../../parts/board_pattern_host_shield_teensy/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_host_shield_teensy/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_host_shield_teensy/README_AI.md)
 
-[![Example from 499383](../../../../parts/oomp_project_github_sparkfun_teensy_3_1_xbee_adapter_teensy_3_1_xbee_adapter_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_teensy_3_1_xbee_adapter_teensy_3_1_xbee_adapter_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_host_shield_teensy/pattern.svg" width="390" alt="Teensy observed module frequencies">](../../../../parts/board_pattern_host_shield_teensy/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_teensy_3_1_xbee_adapter_teensy_3_1_xbee_adapter_current/oomp_normalized/presentation/module_square.svg" width="390" alt="499383 board example">](../../../../parts/board_pattern_host_shield_teensy_xbee/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## More specific patterns
 
-- [xbee](xbee/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Teensy 3 1 XBee Adapter · 499383](../../../../parts/oomp_project_github_sparkfun_teensy_3_1_xbee_adapter_teensy_3_1_xbee_adapter_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_teensy_3_1_xbee_adapter_teensy_3_1_xbee_adapter_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [Xbee](xbee/README.md) · 1
+<!-- pattern-examples:end -->

@@ -1,24 +1,30 @@
+<!-- pattern-examples:start -->
+# I²C
 
+[board_pattern](../../README.md) / [motor_shield](../README.md) / [i2c](README.md)
 
-<!-- catalogue-blocks:start -->
-# I2c
+<!-- square:start -->
+[2 boards in this branch](../../../../parts/board_pattern_motor_shield_i2c/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_motor_shield_i2c/README_AI.md)
 
-**2 boards** · 2 examples · No ideal selected
+[<img src="../../../../parts/board_pattern_motor_shield_i2c/pattern.svg" width="390" alt="I²C observed module frequencies">](../../../../parts/board_pattern_motor_shield_i2c/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_dc_stepper_motor_hat_pcb_adafruit_motor_bonnet_current/oomp_normalized/presentation/module_square.svg" width="390" alt="1d5247 board example">](../../../../parts/board_pattern_motor_shield_i2c/example/example_0001/README.md)
 
-[board_pattern_motor_shield_i2c](../../../../parts/board_pattern_motor_shield_i2c/README.md)
+<!-- square:end -->
 
-[![Example from d6f34a](../../../../parts/oomp_project_github_adafruit_adafruit_dc_stepper_motor_feather_wing_pcb_adafruit_dc_stepper_wing_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_dc_stepper_motor_feather_wing_pcb_adafruit_dc_stepper_wing_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Configuration](../../../functional_block/configuration/README.md) | 2 | 100% |
+| [Connector](../../../functional_block/connector/README.md) | 2 | 100% |
+| [Drive](../../../functional_block/drive/README.md) | 2 | 100% |
+| [Indicator](../../../functional_block/indicator/README.md) | 2 | 100% |
+| [Power circuits](../../../functional_block/power_supply/README.md) | 2 | 100% |
+| [Rail bypass](../../../functional_block/power_supply/bypass/README.md) | 2 | 100% |
 
-- [adafruit](adafruit/README.md)
+## [Examples · 2](../../../../parts/board_pattern_motor_shield_i2c/example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit DC+Stepper Wing · d6f34a](../../../../parts/oomp_project_github_adafruit_adafruit_dc_stepper_motor_feather_wing_pcb_adafruit_dc_stepper_wing_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_dc_stepper_motor_feather_wing_pcb_adafruit_dc_stepper_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Motor Bonnet · 1d5247](../../../../parts/oomp_project_github_adafruit_adafruit_dc_stepper_motor_hat_pcb_adafruit_motor_bonnet_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_dc_stepper_motor_hat_pcb_adafruit_motor_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_motor_shield_i2c/example/example_0001/README.md) · Adafruit Motor Bonnet · 1d5247
+- [example_0002](../../../../parts/board_pattern_motor_shield_i2c/example/example_0002/README.md) · Adafruit DC+Stepper Wing · d6f34a
+<!-- pattern-examples:end -->

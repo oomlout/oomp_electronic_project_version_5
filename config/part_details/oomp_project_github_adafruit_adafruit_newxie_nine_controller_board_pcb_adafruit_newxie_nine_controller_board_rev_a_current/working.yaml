@@ -57,7 +57,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 083dde22120feca3b37810a9921615d5d41028659228a20ae978296c53144716
+  input_sha256: 3466b6d79ee3bf3e29fee0c555340da60395b29aa19a9249280fc91eceef001d
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 2a03d34550184b67da27f6ec26cdb3e04f66d51487e9b4021236bf81beff7af8
   units: mm
@@ -784,14 +784,14 @@ cad:
       - 31.75
   holes:
   - reference: MH3
-    role: shield_mount
+    role: mounting
     x: 3.81
     y: 27.94
     drill_x: 4.25
     drill_y: 4.25
     plating: plated
   - reference: MH1
-    role: shield_mount
+    role: mounting
     x: 3.81
     y: 3.81
     drill_x: 4.25
@@ -840,7 +840,7 @@ cad:
     drill_y: 1.0
     plating: unplated
   - reference: MH4
-    role: shield_mount
+    role: mounting
     x: 224.79
     y: 27.94
     drill_x: 4.25
@@ -861,7 +861,7 @@ cad:
     drill_y: 0.65
     plating: unplated
   - reference: MH2
-    role: shield_mount
+    role: mounting
     x: 224.79
     y: 3.81
     drill_x: 4.25
@@ -900,22 +900,6 @@ cad:
     side: front
     x: 223.419
     y: 15.137
-  - reference: CONN1
-    pin: MT1
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 227.319
-    y: 19.437
-  - reference: CONN1
-    pin: MT2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 227.319
-    y: 13.837
   - reference: USB0
     pin: A1B12
     name: GND

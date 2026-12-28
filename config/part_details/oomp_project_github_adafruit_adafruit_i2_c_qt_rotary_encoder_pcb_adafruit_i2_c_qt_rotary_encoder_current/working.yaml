@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 71deea25317dc8b7dae96c9bcca72e5e758ae30c024ef41bce872b6ea2666944
+  input_sha256: 70bea7906b3f7fd8959a003fb3cef68ea5854721e9fc2e2f9788701c606ecea0
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: de8258fcf72cd87f3efea928fc5bc708c8d028856a4de489eba3516688346f21
   units: mm
@@ -161,6 +161,13 @@ cad:
     side: back
     status: unmatched
     oomp_id: null
+    candidate: null
+  - reference: SW1
+    value: ''
+    footprint: working-import-fps:PEC11+SWITCH
+    side: back
+    status: matched
+    oomp_id: mechanical_mounting_hole_1_mm_round_plated
     candidate: null
   status: ready
   width: 25.4
@@ -375,55 +382,6 @@ cad:
     drill_x: 2.5
     drill_y: 2.5
     plating: plated
-  - reference: SW1
-    role: shield_mount
-    x: 16.2921
-    y: 19.8842
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: SW1
-    role: shield_mount
-    x: 19.8842
-    y: 16.2921
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: SW1
-    role: shield_mount
-    x: 5.5158
-    y: 9.1079
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: SW1
-    role: shield_mount
-    x: 9.1079
-    y: 5.5158
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: SW1
-    role: shield_mount
-    x: 7.3118
-    y: 7.3118
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: SW1
-    role: shield_mount
-    x: 8.2099
-    y: 17.1901
-    drill_x: 1.8
-    drill_y: 1.8
-    plating: plated
-  - reference: SW1
-    role: shield_mount
-    x: 17.1901
-    y: 8.2099
-    drill_x: 1.8
-    drill_y: 1.8
-    plating: plated
   pins:
   - reference: CONN3
     pin: '1'
@@ -457,22 +415,6 @@ cad:
     side: front
     x: 20.346
     y: 11.2
-  - reference: CONN3
-    pin: MT1
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 24.246
-    y: 15.5
-  - reference: CONN3
-    pin: MT2
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 24.246
-    y: 9.9
   - reference: CONN4
     pin: '1'
     name: GND
@@ -505,22 +447,6 @@ cad:
     side: front
     x: 5.054
     y: 14.2
-  - reference: CONN4
-    pin: MT1
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 1.154
-    y: 9.9
-  - reference: CONN4
-    pin: MT2
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 1.154
-    y: 15.5
   - reference: JP2
     pin: '1'
     name: VCC

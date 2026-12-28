@@ -1,23 +1,16 @@
+<!-- pattern-examples:start -->
+# I²C uart
 
+[board_pattern](../../README.md) / [sensor_breakout](../README.md) / [i2c_uart](README.md)
 
-<!-- catalogue-blocks:start -->
-# I2c uart
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_sensor_breakout_i2c_uart/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_sensor_breakout_i2c_uart/README_AI.md)
 
-**1 boards** · 1 examples · No ideal selected
+[<img src="../../../../parts/board_pattern_sensor_breakout_i2c_uart/pattern.svg" width="390" alt="I²C uart observed module frequencies">](../../../../parts/board_pattern_sensor_breakout_i2c_uart/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_as7262_breakout_pcb_as726x_spectral_current/oomp_normalized/presentation/module_square.svg" width="390" alt="f4dbc1 board example">](../../../../parts/board_pattern_sensor_breakout_i2c_uart/example/example_0001/README.md)
 
-[board_pattern_sensor_breakout_i2c_uart](../../../../parts/board_pattern_sensor_breakout_i2c_uart/README.md)
+<!-- square:end -->
 
-[![Example from f4dbc1](../../../../parts/oomp_project_github_adafruit_adafruit_as7262_breakout_pcb_as726x_spectral_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_as7262_breakout_pcb_as726x_spectral_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/board_pattern_sensor_breakout_i2c_uart/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [AS726x Spectral · f4dbc1](../../../../parts/oomp_project_github_adafruit_adafruit_as7262_breakout_pcb_as726x_spectral_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_as7262_breakout_pcb_as726x_spectral_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_sensor_breakout_i2c_uart/example/example_0001/README.md) · AS726x Spectral · f4dbc1
+<!-- pattern-examples:end -->

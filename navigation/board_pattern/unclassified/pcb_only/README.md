@@ -1,53 +1,34 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Pcb only
 
-**35 boards** · 35 examples · No ideal selected
+[board_pattern](../../README.md) / [unclassified](../README.md) / [pcb_only](README.md)
 
-[board_pattern_unclassified_pcb_only](../../../../parts/board_pattern_unclassified_pcb_only/README.md)
+<!-- square:start -->
+[35 boards in this branch](../../../../parts/board_pattern_unclassified_pcb_only/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_unclassified_pcb_only/README_AI.md)
 
-[![Example from ca8884](../../../../parts/oomp_project_github_adafruit_pico_dvi_picodvi_pmod_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_pico_dvi_picodvi_pmod_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_unclassified_pcb_only/pattern.svg" width="390" alt="Pcb only observed module frequencies">](../../../../parts/board_pattern_unclassified_pcb_only/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_pico_dvi_pmod_qspi_psram_current/oomp_normalized/presentation/module_square.svg" width="390" alt="033b43 board example">](../../../../parts/board_pattern_unclassified_pcb_only/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Compare boards
+## What the boards share
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [picodvi pmod · ca8884](../../../../parts/oomp_project_github_adafruit_pico_dvi_picodvi_pmod_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_pico_dvi_picodvi_pmod_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [pico dev · 308c4f](../../../../parts/oomp_project_github_adafruit_u2if_pico_dev_pico_dev_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_u2if_pico_dev_pico_dev_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [pico hub75 · b5f219](../../../../parts/oomp_project_github_adafruit_u2if_pico_hub75_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_u2if_pico_hub75_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [NAND Cat · 4512f5](../../../../parts/oomp_project_github_electrolama_nandcat_nand_cat_current/README.md) | [B1](../../../../parts/oomp_project_github_electrolama_nandcat_nand_cat_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Spark Fun APDS 9960 RGB and Gesture Sensor · 365ef9](../../../../parts/oomp_project_github_sparkfun_apds_9960_rgb_and_gesture_sensor_spark_fun_apds_9960_rgb_and_gesture_sensor_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_apds_9960_rgb_and_gesture_sensor_spark_fun_apds_9960_rgb_and_gesture_sensor_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Spark Fun APDS 9960 RGB and Gesture Sensor 2 · 7ca623](../../../../parts/oomp_project_github_sparkfun_apds_9960_rgb_and_gesture_sensor_spark_fun_apds_9960_rgb_and_gesture_sensor_2_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_apds_9960_rgb_and_gesture_sensor_spark_fun_apds_9960_rgb_and_gesture_sensor_2_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Shield Card · ce97f9](../../../../parts/oomp_project_github_sparkfun_stupid_arduinos_shield_card_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_stupid_arduinos_shield_card_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [pmod hyperram · b77063](../../../../parts/oomp_project_github_adafruit_pico_dvi_pmod_hyperram_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_pico_dvi_pmod_hyperram_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [pmod qspi psram · 033b43](../../../../parts/oomp_project_github_adafruit_pico_dvi_pmod_qspi_psram_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_pico_dvi_pmod_qspi_psram_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [mcumev4minkeys7789 · 88761c](../../../../parts/oomp_project_github_adafruit_mcume_mcumev4minkeys7789_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_mcume_mcumev4minkeys7789_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [mcumev4minkeys9341 · 0e8ea7](../../../../parts/oomp_project_github_adafruit_mcume_mcumev4minkeys9341_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_mcume_mcumev4minkeys9341_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [pico dev · e556e4](../../../../parts/oomp_project_github_adafruit_u2if_pico_dev_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_u2if_pico_dev_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [teensyextender · 164d24](../../../../parts/oomp_project_github_adafruit_mcume_teensyextender_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_mcume_teensyextender_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [calculator2 · 0cdb2d](../../../../parts/oomp_project_github_adafruit_adafruit_learning_system_guides_calculator2_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_learning_system_guides_calculator2_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [calculator2 rounded · 845569](../../../../parts/oomp_project_github_adafruit_adafruit_learning_system_guides_calculator2_rounded_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_learning_system_guides_calculator2_rounded_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [picodvi · 0d6455](../../../../parts/oomp_project_github_adafruit_pico_dvi_picodvi_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_pico_dvi_picodvi_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [feather five · 03505a](../../../../parts/oomp_project_github_adafruit_feather_risc_v_pcb_feather_five_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_feather_risc_v_pcb_feather_five_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [feather ice40 · 26a310](../../../../parts/oomp_project_github_adafruit_feather_ice40_pcb_feather_ice40_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_feather_ice40_pcb_feather_ice40_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Micro ATX · db9253](../../../../parts/oomp_project_github_sparkfun_stupid_arduinos_micro_atx_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_stupid_arduinos_micro_atx_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Red Board Edge · 80114c](../../../../parts/oomp_project_github_sparkfun_red_board_edge_red_board_edge_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_red_board_edge_red_board_edge_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Big Red Box Proto Board · b7ed25](../../../../parts/oomp_project_github_sparkfun_sparkfun_big_red_box_proto_board_big_red_box_proto_board_current/README.md) | [Overview](../../../../parts/oomp_project_github_sparkfun_sparkfun_big_red_box_proto_board_big_red_box_proto_board_current/oomp_normalized/presentation/functional_blocks.html) | n/a | partial |
-| [joystick · 14e497](../../../../parts/oomp_project_github_adafruit_mcume_joystick_current/README.md) | [Overview](../../../../parts/oomp_project_github_adafruit_mcume_joystick_current/oomp_normalized/presentation/functional_blocks.html) | n/a | partial |
-| [mcume · 3d80c3](../../../../parts/oomp_project_github_adafruit_mcume_pcb_wrover_mcume_current/README.md) | [Overview](../../../../parts/oomp_project_github_adafruit_mcume_pcb_wrover_mcume_current/oomp_normalized/presentation/functional_blocks.html) | n/a | partial |
-| [mcume · e74f67](../../../../parts/oomp_project_github_adafruit_mcume_mcume_current/README.md) | [Overview](../../../../parts/oomp_project_github_adafruit_mcume_mcume_current/oomp_normalized/presentation/functional_blocks.html) | n/a | partial |
-| [mcume2 · cf7833](../../../../parts/oomp_project_github_adafruit_mcume_mcume2_current/README.md) | [Overview](../../../../parts/oomp_project_github_adafruit_mcume_mcume2_current/oomp_normalized/presentation/functional_blocks.html) | n/a | partial |
-| [mcume4 · 25918a](../../../../parts/oomp_project_github_adafruit_mcume_mcume4_current/README.md) | [Overview](../../../../parts/oomp_project_github_adafruit_mcume_mcume4_current/oomp_normalized/presentation/functional_blocks.html) | n/a | partial |
-| [mcume5 · f75619](../../../../parts/oomp_project_github_adafruit_mcume_mcume5_current/README.md) | [Overview](../../../../parts/oomp_project_github_adafruit_mcume_mcume5_current/oomp_normalized/presentation/functional_blocks.html) | n/a | partial |
-| [mcumev1 · 697b7d](../../../../parts/oomp_project_github_adafruit_mcume_mcumev1_current/README.md) | [Overview](../../../../parts/oomp_project_github_adafruit_mcume_mcumev1_current/oomp_normalized/presentation/functional_blocks.html) | n/a | partial |
-| [mcumev3mini · 579af2](../../../../parts/oomp_project_github_adafruit_mcume_mcumev3mini_current/README.md) | [Overview](../../../../parts/oomp_project_github_adafruit_mcume_mcumev3mini_current/oomp_normalized/presentation/functional_blocks.html) | n/a | partial |
-| [mcumev5 VGA · d4caf4](../../../../parts/oomp_project_github_adafruit_mcume_mcumev5_vga_current/README.md) | [Overview](../../../../parts/oomp_project_github_adafruit_mcume_mcumev5_vga_current/oomp_normalized/presentation/functional_blocks.html) | n/a | partial |
-| [mcumevall · 2b4819](../../../../parts/oomp_project_github_adafruit_mcume_mcumevall_current/README.md) | [Overview](../../../../parts/oomp_project_github_adafruit_mcume_mcumevall_current/oomp_normalized/presentation/functional_blocks.html) | n/a | partial |
-| [teensyextenderv2 · f3ceae](../../../../parts/oomp_project_github_adafruit_mcume_teensyextenderv2_current/README.md) | [Overview](../../../../parts/oomp_project_github_adafruit_mcume_teensyextenderv2_current/oomp_normalized/presentation/functional_blocks.html) | n/a | partial |
-| [mcumev2psram · b3d9ec](../../../../parts/oomp_project_github_adafruit_mcume_mcumev2psram_current/README.md) | [Overview](../../../../parts/oomp_project_github_adafruit_mcume_mcumev2psram_current/oomp_normalized/presentation/functional_blocks.html) | n/a | partial |
-| [mcume1 · b3c4cc](../../../../parts/oomp_project_github_adafruit_mcume_mcume1_current/README.md) | [Overview](../../../../parts/oomp_project_github_adafruit_mcume_mcume1_current/oomp_normalized/presentation/functional_blocks.html) | n/a | partial |
-| [mcume3 · b6ddc3](../../../../parts/oomp_project_github_adafruit_mcume_mcume3_current/README.md) | [Overview](../../../../parts/oomp_project_github_adafruit_mcume_mcume3_current/oomp_normalized/presentation/functional_blocks.html) | n/a | partial |
-<!-- catalogue-blocks:end -->
+Most frequent functions across 35 examples at this level. Each board counts once per function. These counts describe the saved designs.
+
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../../functional_block/analog/README.md) | 15 | 43% |
+| [Connector](../../../functional_block/connector/README.md) | 14 | 40% |
+| [Unresolved](../../../functional_block/unresolved/README.md) | 13 | 37% |
+| [Input](../../../functional_block/input/README.md) | 11 | 31% |
+| [Rail bypass](../../../functional_block/power_supply/bypass/README.md) | 10 | 29% |
+| [Indicator](../../../functional_block/indicator/README.md) | 8 | 23% |
+
+## [Examples · 35](../../../../parts/board_pattern_unclassified_pcb_only/example/README.md)
+
+- [example_0001](../../../../parts/board_pattern_unclassified_pcb_only/example/example_0001/README.md) · pmod qspi psram · 033b43
+- [example_0002](../../../../parts/board_pattern_unclassified_pcb_only/example/example_0002/README.md) · feather five · 03505a
+- [example_0003](../../../../parts/board_pattern_unclassified_pcb_only/example/example_0003/README.md) · calculator2 · 0cdb2d
+- [example_0004](../../../../parts/board_pattern_unclassified_pcb_only/example/example_0004/README.md) · picodvi · 0d6455
+- [example_0005](../../../../parts/board_pattern_unclassified_pcb_only/example/example_0005/README.md) · mcumev4minkeys9341 · 0e8ea7
+- [example_0006](../../../../parts/board_pattern_unclassified_pcb_only/example/example_0006/README.md) · joystick · 14e497
+<!-- pattern-examples:end -->

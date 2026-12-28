@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Dvi
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [display_controller](../README.md) / [dvi](README.md)
 
-[board_pattern_display_controller_dvi](../../../../parts/board_pattern_display_controller_dvi/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_display_controller_dvi/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_display_controller_dvi/README_AI.md)
 
-[![Example from caf987](../../../../parts/oomp_project_github_adafruit_pico_dvi_mini_board_picodvi_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_pico_dvi_mini_board_picodvi_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_display_controller_dvi/pattern.svg" width="390" alt="Dvi observed module frequencies">](../../../../parts/board_pattern_display_controller_dvi/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_pico_dvi_mini_board_picodvi_current/oomp_normalized/presentation/module_square.svg" width="390" alt="caf987 board example">](../../../../parts/board_pattern_display_controller_dvi/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_display_controller_dvi/example/README.md)
 
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [picodvi · caf987](../../../../parts/oomp_project_github_adafruit_pico_dvi_mini_board_picodvi_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_pico_dvi_mini_board_picodvi_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_display_controller_dvi/example/example_0001/README.md) · picodvi · caf987
+<!-- pattern-examples:end -->

@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Serial
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [passive_adapter](../README.md) / [serial](README.md)
 
-[board_pattern_passive_adapter_serial](../../../../parts/board_pattern_passive_adapter_serial/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_passive_adapter_serial/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_passive_adapter_serial/README_AI.md)
 
-[![Example from 4c593d](../../../../parts/oomp_project_github_sparkfun_serial_db9_breakout_spark_fun_serial_db9_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_serial_db9_breakout_spark_fun_serial_db9_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_passive_adapter_serial/pattern.svg" width="390" alt="Serial observed module frequencies">](../../../../parts/board_pattern_passive_adapter_serial/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_serial_db9_breakout_spark_fun_serial_db9_breakout_current/oomp_normalized/presentation/module_square.svg" width="390" alt="4c593d board example">](../../../../parts/board_pattern_passive_adapter_serial/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_passive_adapter_serial/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Serial DB9 Breakout · 4c593d](../../../../parts/oomp_project_github_sparkfun_serial_db9_breakout_spark_fun_serial_db9_breakout_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_serial_db9_breakout_spark_fun_serial_db9_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_passive_adapter_serial/example/example_0001/README.md) · Spark Fun Serial DB9 Breakout · 4c593d
+<!-- pattern-examples:end -->

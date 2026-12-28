@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Bluetooth
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [audio](../README.md) / [bluetooth](README.md)
 
-[board_pattern_audio_bluetooth](../../../../parts/board_pattern_audio_bluetooth/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_audio_bluetooth/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_audio_bluetooth/README_AI.md)
 
-[![Example from 1ea811](../../../../parts/oomp_project_github_sparkfun_purpletooth_jamboree_purpletooth_jamboree_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_purpletooth_jamboree_purpletooth_jamboree_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_audio_bluetooth/pattern.svg" width="390" alt="Bluetooth observed module frequencies">](../../../../parts/board_pattern_audio_bluetooth/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_purpletooth_jamboree_purpletooth_jamboree_current/oomp_normalized/presentation/module_square.svg" width="390" alt="1ea811 board example">](../../../../parts/board_pattern_audio_bluetooth/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_audio_bluetooth/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Purpletooth Jamboree · 1ea811](../../../../parts/oomp_project_github_sparkfun_purpletooth_jamboree_purpletooth_jamboree_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_purpletooth_jamboree_purpletooth_jamboree_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_audio_bluetooth/example/example_0001/README.md) · Purpletooth Jamboree · 1ea811
+<!-- pattern-examples:end -->

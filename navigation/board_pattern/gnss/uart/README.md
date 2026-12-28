@@ -1,28 +1,32 @@
+<!-- pattern-examples:start -->
+# UART
 
+[board_pattern](../../README.md) / [gnss](../README.md) / [uart](README.md)
 
-<!-- catalogue-blocks:start -->
-# Uart
+<!-- square:start -->
+[4 boards in this branch](../../../../parts/board_pattern_gnss_uart/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_gnss_uart/README_AI.md)
 
-**4 boards** · 4 examples · No ideal selected
+[<img src="../../../../parts/board_pattern_gnss_uart/pattern.svg" width="390" alt="UART observed module frequencies">](../../../../parts/board_pattern_gnss_uart/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_gps_evaluation_board_gp_2106_spark_fun_gps_evaluation_board_gp_2106_current/oomp_normalized/presentation/module_square.svg" width="390" alt="55b93e board example">](../../../../parts/board_pattern_gnss_uart/example/example_0001/README.md)
 
-[board_pattern_gnss_uart](../../../../parts/board_pattern_gnss_uart/README.md)
+<!-- square:end -->
 
-[![Example from f05798](../../../../parts/oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../README.md)
+Most frequent functions across 4 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Communication](../../../functional_block/communication/README.md) | 4 | 100% |
+| [Connector](../../../functional_block/connector/README.md) | 4 | 100% |
+| [Indicator](../../../functional_block/indicator/README.md) | 4 | 100% |
+| [Power circuits](../../../functional_block/power_supply/README.md) | 3 | 75% |
+| [Analog](../../../functional_block/analog/README.md) | 3 | 75% |
+| [Rail bypass](../../../functional_block/power_supply/bypass/README.md) | 3 | 75% |
 
-- [adafruit](adafruit/README.md)
-- [soldered_electronics](soldered_electronics/README.md)
-- [sparkfun](sparkfun/README.md)
+## [Examples · 4](../../../../parts/board_pattern_gnss_uart/example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Ultimate GPS · f05798](../../../../parts/oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun GPS Evaluation Board GP 2106 · 55b93e](../../../../parts/oomp_project_github_sparkfun_gps_evaluation_board_gp_2106_spark_fun_gps_evaluation_board_gp_2106_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_gps_evaluation_board_gp_2106_spark_fun_gps_evaluation_board_gp_2106_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Venus GPS SMA Connector · 565307](../../../../parts/oomp_project_github_sparkfun_venus_gps_sma_connector_spark_fun_venus_gps_sma_connector_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_venus_gps_sma_connector_spark_fun_venus_gps_sma_connector_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [L86-M33 GNSS · f7d9d3](../../../../parts/oomp_project_github_soldered_electronics_gnss_gps_l86_m33_breakout_hardware_design_sensor_gnss_l86m33_current/README.md) | [B1](../../../../parts/oomp_project_github_soldered_electronics_gnss_gps_l86_m33_breakout_hardware_design_sensor_gnss_l86m33_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_gnss_uart/example/example_0001/README.md) · Spark Fun GPS Evaluation Board GP 2106 · 55b93e
+- [example_0002](../../../../parts/board_pattern_gnss_uart/example/example_0002/README.md) · Spark Fun Venus GPS SMA Connector · 565307
+- [example_0003](../../../../parts/board_pattern_gnss_uart/example/example_0003/README.md) · Adafruit Ultimate GPS · f05798
+- [example_0004](../../../../parts/board_pattern_gnss_uart/example/example_0004/README.md) · L86-M33 GNSS · f7d9d3
+<!-- pattern-examples:end -->

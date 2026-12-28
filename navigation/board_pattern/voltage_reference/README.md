@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Voltage reference
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../README.md) / [voltage_reference](README.md)
 
-[board_pattern_voltage_reference](../../../parts/board_pattern_voltage_reference/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../parts/board_pattern_voltage_reference/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_voltage_reference/README_AI.md)
 
-[![Example from 68b190](../../../parts/oomp_project_github_adafruit_adafruit_lm4040_voltage_reference_pcb_adafruit_lm4040_current/oomp_normalized/presentation/functional_blocks.png)](../../../parts/oomp_project_github_adafruit_adafruit_lm4040_voltage_reference_pcb_adafruit_lm4040_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../parts/board_pattern_voltage_reference/pattern.svg" width="390" alt="Voltage reference observed module frequencies">](../../../parts/board_pattern_voltage_reference/pattern.svg) [<img src="../../../parts/oomp_project_github_adafruit_adafruit_lm4040_voltage_reference_pcb_adafruit_lm4040_current/oomp_normalized/presentation/module_square.svg" width="390" alt="68b190 board example">](../../../parts/board_pattern_voltage_reference/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../parts/board_pattern_voltage_reference/example/README.md)
 
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit LM4040 · 68b190](../../../parts/oomp_project_github_adafruit_adafruit_lm4040_voltage_reference_pcb_adafruit_lm4040_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_lm4040_voltage_reference_pcb_adafruit_lm4040_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../parts/board_pattern_voltage_reference/example/example_0001/README.md) · Adafruit LM4040 · 68b190
+<!-- pattern-examples:end -->

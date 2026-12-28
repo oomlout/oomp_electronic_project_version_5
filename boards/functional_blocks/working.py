@@ -28,7 +28,7 @@ def load():
         board,=[row for row in index if row['short']==short]
         results.append(analyze(board,specs[short]))
     annotate(results,WAVE_A)
-    patterns={ex['board']:'_'.join(row['path']) for row in read(CONFIG/'board_patterns.yaml')
+    patterns={ex['board']:ex.get('source_pattern','_'.join(row['path'])) for row in read(CONFIG/'board_patterns.yaml')
               for ex in row.get('examples',[])}
     for d,*_ in results:
         if d['short'] in WAVE_A:

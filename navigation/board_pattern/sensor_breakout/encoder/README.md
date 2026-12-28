@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Encoder
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [sensor_breakout](../README.md) / [encoder](README.md)
 
-[board_pattern_sensor_breakout_encoder](../../../../parts/board_pattern_sensor_breakout_encoder/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_sensor_breakout_encoder/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_sensor_breakout_encoder/README_AI.md)
 
-[![Example from 906b14](../../../../parts/oomp_project_github_sparkfun_magician_encoder_magician_encoder_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_magician_encoder_magician_encoder_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_sensor_breakout_encoder/pattern.svg" width="390" alt="Encoder observed module frequencies">](../../../../parts/board_pattern_sensor_breakout_encoder/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_magician_encoder_magician_encoder_current/oomp_normalized/presentation/module_square.svg" width="390" alt="906b14 board example">](../../../../parts/board_pattern_sensor_breakout_encoder/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_sensor_breakout_encoder/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Magician encoder · 906b14](../../../../parts/oomp_project_github_sparkfun_magician_encoder_magician_encoder_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_magician_encoder_magician_encoder_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_sensor_breakout_encoder/example/example_0001/README.md) · Magician encoder · 906b14
+<!-- pattern-examples:end -->

@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Load
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [analog](../README.md) / [load](README.md)
 
-[board_pattern_analog_load](../../../../parts/board_pattern_analog_load/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_analog_load/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_analog_load/README_AI.md)
 
-[![Example from 414fb5](../../../../parts/oomp_project_github_sparkfun_digital_load_spark_fun_free_so_c2_load_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_digital_load_spark_fun_free_so_c2_load_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_analog_load/pattern.svg" width="390" alt="Load observed module frequencies">](../../../../parts/board_pattern_analog_load/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_digital_load_spark_fun_free_so_c2_load_current/oomp_normalized/presentation/module_square.svg" width="390" alt="414fb5 board example">](../../../../parts/board_pattern_analog_load/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_analog_load/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Free So C2 load · 414fb5](../../../../parts/oomp_project_github_sparkfun_digital_load_spark_fun_free_so_c2_load_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_digital_load_spark_fun_free_so_c2_load_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_analog_load/example/example_0001/README.md) · Spark Fun Free So C2 load · 414fb5
+<!-- pattern-examples:end -->

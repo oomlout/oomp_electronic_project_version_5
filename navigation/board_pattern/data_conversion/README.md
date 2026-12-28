@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Data conversion
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../README.md) / [data_conversion](README.md)
 
-[board_pattern_data_conversion](../../../parts/board_pattern_data_conversion/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../parts/board_pattern_data_conversion/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_data_conversion/README_AI.md)
 
-[![Example from 89d6be](../../../parts/oomp_project_github_sparkfun_edison_adc_block_adc_block_current/oomp_normalized/presentation/functional_blocks.png)](../../../parts/oomp_project_github_sparkfun_edison_adc_block_adc_block_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../parts/board_pattern_data_conversion/pattern.svg" width="390" alt="Data conversion observed module frequencies">](../../../parts/board_pattern_data_conversion/pattern.svg) [<img src="../../../parts/oomp_project_github_sparkfun_edison_adc_block_adc_block_current/oomp_normalized/presentation/module_square.svg" width="390" alt="89d6be board example">](../../../parts/board_pattern_data_conversion_adc/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## More specific patterns
 
-- [adc](adc/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ADC Block · 89d6be](../../../parts/oomp_project_github_sparkfun_edison_adc_block_adc_block_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_edison_adc_block_adc_block_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [ADC](adc/README.md) · 1
+<!-- pattern-examples:end -->

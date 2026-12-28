@@ -42,7 +42,8 @@ Function tags use the saved MCP classification. Connector counts include heurist
 <script type="application/json" id="data">__DATA__</script>
 <script>
 const $=id=>document.getElementById(id), rows=JSON.parse($('data').textContent);
-const labels={manufacturer:'Manufacturer',function:'Function',interface:'Interface',complexity:'Complexity',
+const labels={manufacturer:'Source owner',board_pattern:'Board pattern',function:'MCP function hint',interface:'Interface',complexity:'Complexity',
+ connector_standard:'Connector standard',component_role:'Component role',orientation:'Orientation',
  form_factor:'Form factor',component:'Component',gaps:'Documentation gap',block_part_id:'Block part ID'};
 const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const list=(r,k)=>[].concat(r[k]||[]), pretty=s=>String(s).replaceAll('_',' ');
@@ -66,7 +67,8 @@ function card(r,i){
  '<button aria-pressed="'+selected+'" data-id="'+i+'">'+(selected?'Remove':'Compare')+'</button></div>'+
  '<a href="'+escape(path(r,r.assets.atlas?'atlas':'page'))+'"><img loading="lazy" alt="'+escape(r.title)+' preview" src="'+escape(path(r,r.assets.preview?'preview':'thumbnail'))+'"></a>'+
  '<h3>'+link(r,'page',r.title)+'</h3><p class="tags">'+escape(pretty(r.function.join(' · ')))+' ('+escape(r.function_source)+')<br>'+
- escape(r.interface.join(' · ')||'Interface unresolved')+' · '+escape(r.complexity)+' · '+escape(r.form_factor.join(' · '))+' (inferred)</p>'+
+ escape(r.complexity)+' · '+escape(r.orientation.join(' · '))+'</p><p>'+
+ ['board_pattern','interface','form_factor','connector_standard','component_role'].flatMap(k=>r[k].map(v=>'<a href="../../parts/'+escape(v)+'/README.md">'+escape(pretty(v.replace(k+'_','')))+'</a>')).join(' · ')+'</p>'+
  '<p class="stats">'+dimensions(r)+' · '+r.components+' parts · '+r.pins+' pads · '+(r.layers??'?')+' layers</p>'+
  '<details><summary>Documentation &amp; components</summary><p>'+escape(r.gaps.join(' / '))+'</p><p>'+escape(r.values.join(', '))+'</p></details>'+
  '<nav>'+Object.entries({atlas:'Atlas PDF',reference:'Reference',sheets:'Schematic',bom:'BOM',pinout:'Pins',diagram:'Blocks',status:'Status'}).map(([k,t])=>link(r,k,t)).join('')+'</nav></article>';

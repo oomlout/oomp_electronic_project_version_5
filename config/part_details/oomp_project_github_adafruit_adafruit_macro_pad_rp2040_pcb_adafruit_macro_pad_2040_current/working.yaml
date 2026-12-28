@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 7f7640746498f3e8a397ed560ab8de6237d40d32f48d40355510281b009b0b9e
+  input_sha256: 0ade6146af70ca9440c90da3d7061e402c9720d1d740a7c0e3818109a80efd01
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 6474105215ad06545725f50597776197745364278e7cbae36b27c8840b97573b
   units: mm
@@ -435,6 +435,13 @@ cad:
     status: matched
     oomp_id: electronic_resistor_0603_1000_ohm
     candidate: null
+  - reference: SW1
+    value: PEC11
+    footprint: working-import-fps:PEC11+SWITCH
+    side: back
+    status: matched
+    oomp_id: mechanical_mounting_hole_1_mm_round_plated
+    candidate: null
   - reference: U$5
     value: SOCKET
     footprint: working-import-fps:KAILH_SOCKET
@@ -824,81 +831,32 @@ cad:
     drill_y: 1.0
     plating: unplated
   - reference: TP1
-    role: shield_mount
+    role: mounting
     x: 3.81
     y: 85.09
     drill_x: 4.25
     drill_y: 4.25
     plating: plated
   - reference: TP3
-    role: shield_mount
+    role: mounting
     x: 3.81
     y: 3.81
     drill_x: 4.25
     drill_y: 4.25
     plating: plated
   - reference: TP2
-    role: shield_mount
+    role: mounting
     x: 55.88
     y: 85.09
     drill_x: 4.25
     drill_y: 4.25
     plating: plated
   - reference: TP4
-    role: shield_mount
+    role: mounting
     x: 55.88
     y: 3.81
     drill_x: 4.25
     drill_y: 4.25
-    plating: plated
-  - reference: SW1
-    role: shield_mount
-    x: 18.6142
-    y: 10.3779
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: SW1
-    role: shield_mount
-    x: 15.0221
-    y: 6.7858
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: SW1
-    role: shield_mount
-    x: 7.8379
-    y: 21.1542
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: SW1
-    role: shield_mount
-    x: 4.2458
-    y: 17.5621
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: SW1
-    role: shield_mount
-    x: 6.0418
-    y: 19.3582
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: SW1
-    role: shield_mount
-    x: 15.9201
-    y: 18.4601
-    drill_x: 1.8
-    drill_y: 1.8
-    plating: plated
-  - reference: SW1
-    role: shield_mount
-    x: 6.9399
-    y: 9.4799
-    drill_x: 1.8
-    drill_y: 1.8
     plating: plated
   - reference: U$5
     role: locating
@@ -1481,28 +1439,12 @@ cad:
     side: front
     x: 54.636
     y: 9.93
-  - reference: CONN1
-    pin: MT1
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 58.536
-    y: 14.23
-  - reference: CONN1
-    pin: MT2
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 58.536
-    y: 8.63
   - reference: X2
     pin: '1'
     name: N$24
     net: N$24
     description: PCB net, function unverified
-    side: back
+    side: front
     x: 45.406
     y: 4.0035
   - reference: X2
@@ -1510,7 +1452,7 @@ cad:
     name: N$23
     net: N$23
     description: PCB net, function unverified
-    side: back
+    side: front
     x: 44.906
     y: 4.0035
   - reference: X2
@@ -1518,7 +1460,7 @@ cad:
     name: N$26
     net: N$26
     description: PCB net, function unverified
-    side: back
+    side: front
     x: 44.406
     y: 4.0035
   - reference: X2
@@ -1526,7 +1468,7 @@ cad:
     name: N$25
     net: N$25
     description: PCB net, function unverified
-    side: back
+    side: front
     x: 43.906
     y: 4.0035
   - reference: X2
@@ -1534,7 +1476,7 @@ cad:
     name: 3.3V
     net: 3.3V
     description: PCB net, function unverified
-    side: back
+    side: front
     x: 43.406
     y: 4.0035
   - reference: X2
@@ -1542,7 +1484,7 @@ cad:
     name: GND
     net: GND
     description: Ground reference
-    side: back
+    side: front
     x: 42.906
     y: 4.0035
   - reference: X2
@@ -1550,7 +1492,7 @@ cad:
     name: 3.3V
     net: 3.3V
     description: PCB net, function unverified
-    side: back
+    side: front
     x: 42.406
     y: 4.0035
   - reference: X2
@@ -1558,7 +1500,7 @@ cad:
     name: OLED_CS
     net: OLED_CS
     description: Chip select (inferred)
-    side: back
+    side: front
     x: 41.906
     y: 4.0035
   - reference: X2
@@ -1566,7 +1508,7 @@ cad:
     name: OLED_RST
     net: OLED_RST
     description: Reset (inferred)
-    side: back
+    side: front
     x: 41.406
     y: 4.0035
   - reference: X2
@@ -1574,7 +1516,7 @@ cad:
     name: OLED_DC
     net: OLED_DC
     description: PCB net, function unverified
-    side: back
+    side: front
     x: 40.906
     y: 4.0035
   - reference: X2
@@ -1582,7 +1524,7 @@ cad:
     name: SCK
     net: SCK
     description: Serial clock (inferred)
-    side: back
+    side: front
     x: 40.406
     y: 4.0035
   - reference: X2
@@ -1590,7 +1532,7 @@ cad:
     name: MOSI
     net: MOSI
     description: SPI controller data out (inferred)
-    side: back
+    side: front
     x: 39.906
     y: 4.0035
   - reference: X2
@@ -1598,7 +1540,7 @@ cad:
     name: N$21
     net: N$21
     description: PCB net, function unverified
-    side: back
+    side: front
     x: 39.406
     y: 4.0035
   - reference: X2
@@ -1606,7 +1548,7 @@ cad:
     name: VCOMH
     net: VCOMH
     description: PCB net, function unverified
-    side: back
+    side: front
     x: 38.906
     y: 4.0035
   - reference: X2
@@ -1614,7 +1556,7 @@ cad:
     name: VCC
     net: VCC
     description: Supply rail, verify voltage and direction
-    side: back
+    side: front
     x: 38.406
     y: 4.0035
   - reference: X2
@@ -1622,7 +1564,7 @@ cad:
     name: GND
     net: GND
     description: Ground reference
-    side: back
+    side: front
     x: 37.906
     y: 4.0035
   - reference: X2
@@ -1630,7 +1572,7 @@ cad:
     name: GND
     net: GND
     description: Ground reference
-    side: back
+    side: front
     x: 35.956
     y: 6.6315
   - reference: X2
@@ -1638,7 +1580,7 @@ cad:
     name: GND
     net: GND
     description: Ground reference
-    side: back
+    side: front
     x: 47.356
     y: 6.6315
 # END generated CAD

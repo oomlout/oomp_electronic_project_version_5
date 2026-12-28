@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Dac
+# DAC
 
 [functional_block](../../README.md) / [audio](../README.md) / [dac](README.md)
 

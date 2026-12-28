@@ -7,12 +7,12 @@
 
 ## More specific functions
 
-- [Adc](adc/README.md)
+- [ADC](adc/README.md)
 - [Amplifier](amplifier/README.md)
 - [Buzzer](buzzer/README.md)
 - [Codec](codec/README.md)
 - [Coupling](coupling/README.md)
-- [Dac](dac/README.md)
+- [DAC](dac/README.md)
 - [Decoder](decoder/README.md)
 - [Filter](filter/README.md)
 - [Input](input/README.md)

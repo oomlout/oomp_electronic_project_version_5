@@ -1,65 +1,57 @@
-<!-- board-pattern:start -->
+<!-- pattern-examples:start -->
 # Sensor breakout
 
-[board_pattern](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/board_pattern)\_[sensor_breakout](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/board_pattern/sensor_breakout)
+[board_pattern](../README.md) / [sensor_breakout](README.md)
 
 Makes a sensor accessible to a host through an external connection.
-
-[Up one level](../README.md) · [Part record](../../../parts/board_pattern_sensor_breakout/README.md)
-
-[I²C sensor breakout](i2c/README.md)
 
 **Required** · [sensor](../../../parts/functional_block_sensor/README.md) · [connector](../../../parts/functional_block_connector/README.md)
 
 **Optional** · [power supply](../../../parts/functional_block_power_supply/README.md) · [level translation](../../../parts/functional_block_level_translation/README.md) · [indicator](../../../parts/functional_block_indicator/README.md)
 
-## Examples
+<!-- square:start -->
+[434 boards in this branch](../../../parts/board_pattern_sensor_breakout/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_sensor_breakout/README_AI.md)
 
-### [SparkFun BME680](../../../parts/oomp_project_github_sparkfun_spark_fun_environmental_sensor_breakout_bme680_qwiic_environmental_bme680_current/README.md)
+[<img src="../../../parts/board_pattern_sensor_breakout/pattern.svg" width="390" alt="Sensor breakout observed module frequencies">](../../../parts/board_pattern_sensor_breakout/pattern.svg) [<img src="../../../parts/oomp_project_github_sparkfun_lily_pad_temperature_sensor_lily_pad_temperature_sensor_current/oomp_normalized/presentation/module_square.svg" width="390" alt="10c6e0 board example">](../../../parts/board_pattern_sensor_breakout/example/example_0001/README.md)
 
-U1 shares clock and data with J5 and J7. J2 exposes chip select. Check the pull-up jumpers before chaining boards.
+<!-- square:end -->
 
-[<img src="../../../parts/oomp_project_github_sparkfun_spark_fun_environmental_sensor_breakout_bme680_qwiic_environmental_bme680_current/oomp_normalized/presentation/images/dimensions_a4.png" width="400" alt="SparkFun BME680 dimensional drawing">](../../../parts/oomp_project_github_sparkfun_spark_fun_environmental_sensor_breakout_bme680_qwiic_environmental_bme680_current/oomp_normalized/presentation/images/dimensions_a4.png)
+## What the boards share
 
-[Schematic](../../../parts/oomp_project_github_sparkfun_spark_fun_environmental_sensor_breakout_bme680_qwiic_environmental_bme680_current/oomp_normalized/mcp_assets/schematic/sheets.pdf) · [Block diagram](../../../parts/oomp_project_github_sparkfun_spark_fun_environmental_sensor_breakout_bme680_qwiic_environmental_bme680_current/oomp_normalized/presentation/functional_blocks.pdf)
+Most frequent functions across 73 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### [SparkFun BMP384](../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current/README.md)
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../functional_block/connector/README.md) | 73 | 100% |
+| [Sensor](../../functional_block/sensor/README.md) | 71 | 97% |
+| [Analog](../../functional_block/analog/README.md) | 33 | 45% |
+| [Indicator](../../functional_block/indicator/README.md) | 26 | 36% |
+| [Power circuits](../../functional_block/power_supply/README.md) | 13 | 18% |
+| [Configuration](../../functional_block/configuration/README.md) | 12 | 16% |
 
-Both Qwiic sockets share the bus. J3 exposes interrupt, address and chip select.
+## [Examples · 73](../../../parts/board_pattern_sensor_breakout/example/README.md)
 
-[<img src="../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current/oomp_normalized/presentation/images/dimensions_a4.png" width="400" alt="SparkFun BMP384 dimensional drawing">](../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current/oomp_normalized/presentation/images/dimensions_a4.png)
+- [example_0001](../../../parts/board_pattern_sensor_breakout/example/example_0001/README.md) · Lily Pad Temperature Sensor · 10c6e0
+- [example_0002](../../../parts/board_pattern_sensor_breakout/example/example_0002/README.md) · INA169 Breakout · 13a568
+- [example_0003](../../../parts/board_pattern_sensor_breakout/example/example_0003/README.md) · Sensor Board · 161694
+- [example_0004](../../../parts/board_pattern_sensor_breakout/example/example_0004/README.md) · Adafruit INA169 Cur Power Monitor · 1d317c
+- [example_0005](../../../parts/board_pattern_sensor_breakout/example/example_0005/README.md) · ADXL362 BOB · 1ee3a8
+- [example_0006](../../../parts/board_pattern_sensor_breakout/example/example_0006/README.md) · Adafruit TSMP96000 Code Learning IR Breakout · 204662
 
-[Schematic](../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current/oomp_normalized/mcp_assets/schematic/sheets.pdf) · [Block diagram](../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current/oomp_normalized/presentation/functional_blocks.pdf)
+## More specific patterns
 
-### [SparkFun Micro BMP384](../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_qwiic_micro_bmp384_breakout_current/README.md)
-
-A single Qwiic socket carries the bus. Chip select is tied to VDD and J2 exposes the interrupt.
-
-[<img src="../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_qwiic_micro_bmp384_breakout_current/oomp_normalized/presentation/images/dimensions_a4.png" width="400" alt="SparkFun Micro BMP384 dimensional drawing">](../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_qwiic_micro_bmp384_breakout_current/oomp_normalized/presentation/images/dimensions_a4.png)
-
-[Schematic](../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_qwiic_micro_bmp384_breakout_current/oomp_normalized/mcp_assets/schematic/sheets.pdf) · [Block diagram](../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_qwiic_micro_bmp384_breakout_current/oomp_normalized/presentation/functional_blocks.pdf)
-
-### [SparkFun Qwiic BME280](../../../parts/oomp_project_github_sparkfun_qwiic_atmospheric_sensor_breakout_bme280_qwiic_atmospheric_sensor_current/README.md)
-
-U1 shares both bus lines with J1 and J2. The same signals also reach J3.
-
-[<img src="../../../parts/oomp_project_github_sparkfun_qwiic_atmospheric_sensor_breakout_bme280_qwiic_atmospheric_sensor_current/oomp_normalized/presentation/images/dimensions_a4.png" width="400" alt="SparkFun Qwiic BME280 dimensional drawing">](../../../parts/oomp_project_github_sparkfun_qwiic_atmospheric_sensor_breakout_bme280_qwiic_atmospheric_sensor_current/oomp_normalized/presentation/images/dimensions_a4.png)
-
-[Schematic](../../../parts/oomp_project_github_sparkfun_qwiic_atmospheric_sensor_breakout_bme280_qwiic_atmospheric_sensor_current/oomp_normalized/mcp_assets/schematic/sheets.pdf) · [Block diagram](../../../parts/oomp_project_github_sparkfun_qwiic_atmospheric_sensor_breakout_bme280_qwiic_atmospheric_sensor_current/oomp_normalized/presentation/functional_blocks.pdf)
-
-### [Adafruit BME680](../../../parts/oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current/README.md)
-
-U2 regulates the sensor rail. Q2 connects the two QT sockets to the sensor bus on the 3.3 V side.
-
-[<img src="../../../parts/oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current/oomp_normalized/presentation/images/dimensions_a4.png" width="400" alt="Adafruit BME680 dimensional drawing">](../../../parts/oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current/oomp_normalized/presentation/images/dimensions_a4.png)
-
-[Schematic](../../../parts/oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current/oomp_normalized/mcp_assets/schematic/sheets.pdf) · [Block diagram](../../../parts/oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current/oomp_normalized/presentation/functional_blocks.pdf)
-
-### [Adafruit ADXL345 STEMMA QT](../../../parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/README.md)
-
-Both QT sockets connect through Q2. The board name says ADXL345 while the schematic and BOM identify U1 as ADXL343. Verify the fitted device.
-
-[<img src="../../../parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/presentation/images/dimensions_a4.png" width="400" alt="Adafruit ADXL345 STEMMA QT dimensional drawing">](../../../parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/presentation/images/dimensions_a4.png)
-
-[Schematic](../../../parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/mcp_assets/schematic/sheets.pdf) · [Block diagram](../../../parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/presentation/functional_blocks.pdf)
-<!-- board-pattern:end -->
+- [Analog](analog/README.md) · 9
+- [Current](current/README.md) · 2
+- [Encoder](encoder/README.md) · 1
+- [I²C](i2c/README.md) · 331
+- [I²C spi](i2c_spi/README.md) · 5
+- [I²C uart](i2c_uart/README.md) · 1
+- [Inertial](inertial/README.md) · 1
+- [Load cell](load_cell/README.md) · 2
+- [SPI](spi/README.md) · 3
+- [Spi i2c](spi_i2c/README.md) · 2
+- [Touch](touch/README.md) · 1
+- [UART](uart/README.md) · 1
+- [USB](usb/README.md) · 1
+- [Water](water/README.md) · 1
+<!-- pattern-examples:end -->

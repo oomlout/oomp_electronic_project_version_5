@@ -1,23 +1,16 @@
+<!-- pattern-examples:start -->
+# USB
 
+[board_pattern](../../README.md) / [sensor_breakout](../README.md) / [usb](README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_sensor_breakout_usb/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_sensor_breakout_usb/README_AI.md)
 
-**1 boards** · 1 examples · No ideal selected
+[<img src="../../../../parts/board_pattern_sensor_breakout_usb/pattern.svg" width="390" alt="USB observed module frequencies">](../../../../parts/board_pattern_sensor_breakout_usb/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_sht4x_trinkey_pcb_adafruit_sht4x_trinkey_current/oomp_normalized/presentation/module_square.svg" width="390" alt="31c2ca board example">](../../../../parts/board_pattern_sensor_breakout_usb/example/example_0001/README.md)
 
-[board_pattern_sensor_breakout_usb](../../../../parts/board_pattern_sensor_breakout_usb/README.md)
+<!-- square:end -->
 
-[![Example from 31c2ca](../../../../parts/oomp_project_github_adafruit_adafruit_sht4x_trinkey_pcb_adafruit_sht4x_trinkey_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_sht4x_trinkey_pcb_adafruit_sht4x_trinkey_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/board_pattern_sensor_breakout_usb/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit SHT4x Trinkey · 31c2ca](../../../../parts/oomp_project_github_adafruit_adafruit_sht4x_trinkey_pcb_adafruit_sht4x_trinkey_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_sht4x_trinkey_pcb_adafruit_sht4x_trinkey_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_sensor_breakout_usb/example/example_0001/README.md) · Adafruit SHT4x Trinkey · 31c2ca
+<!-- pattern-examples:end -->

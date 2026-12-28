@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Scanner
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [interface](../README.md) / [scanner](README.md)
 
-[board_pattern_interface_scanner](../../../../parts/board_pattern_interface_scanner/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_interface_scanner/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_interface_scanner/README_AI.md)
 
-[![Example from 5e9350](../../../../parts/oomp_project_github_sparkfun_2_d_barcode_scanner_breakout_2_dbarcode_scanner_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_2_d_barcode_scanner_breakout_2_dbarcode_scanner_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_interface_scanner/pattern.svg" width="390" alt="Scanner observed module frequencies">](../../../../parts/board_pattern_interface_scanner/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_2_d_barcode_scanner_breakout_2_dbarcode_scanner_current/oomp_normalized/presentation/module_square.svg" width="390" alt="5e9350 board example">](../../../../parts/board_pattern_interface_scanner/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_interface_scanner/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [2 DBarcode Scanner · 5e9350](../../../../parts/oomp_project_github_sparkfun_2_d_barcode_scanner_breakout_2_dbarcode_scanner_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_2_d_barcode_scanner_breakout_2_dbarcode_scanner_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_interface_scanner/example/example_0001/README.md) · 2 DBarcode Scanner · 5e9350
+<!-- pattern-examples:end -->

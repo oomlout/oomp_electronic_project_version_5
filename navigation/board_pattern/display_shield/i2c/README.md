@@ -1,30 +1,34 @@
+<!-- pattern-examples:start -->
+# I²C
 
+[board_pattern](../../README.md) / [display_shield](../README.md) / [i2c](README.md)
 
-<!-- catalogue-blocks:start -->
-# I2c
+<!-- square:start -->
+[8 boards in this branch](../../../../parts/board_pattern_display_shield_i2c/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_display_shield_i2c/README_AI.md)
 
-**8 boards** · 8 examples · No ideal selected
+[<img src="../../../../parts/board_pattern_display_shield_i2c/pattern.svg" width="390" alt="I²C observed module frequencies">](../../../../parts/board_pattern_display_shield_i2c/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_oled_feather_wing_pcb_adafruit_oled_feather_wing_current/oomp_normalized/presentation/module_square.svg" width="390" alt="39d4fe board example">](../../../../parts/board_pattern_display_shield_i2c/example/example_0001/README.md)
 
-[board_pattern_display_shield_i2c](../../../../parts/board_pattern_display_shield_i2c/README.md)
+<!-- square:end -->
 
-[![Example from e718e4](../../../../parts/oomp_project_github_adafruit_adafruit_led_backpack_feather_wing_pcb_16x8_mono_led_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_led_backpack_feather_wing_pcb_16x8_mono_led_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../README.md)
+Most frequent functions across 8 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../../functional_block/connector/README.md) | 8 | 100% |
+| [Display](../../../functional_block/display/README.md) | 8 | 100% |
+| [Communication](../../../functional_block/communication/README.md) | 6 | 75% |
+| [Rail bypass](../../../functional_block/power_supply/bypass/README.md) | 6 | 75% |
+| [Configuration](../../../functional_block/configuration/README.md) | 6 | 75% |
+| [Input](../../../functional_block/input/README.md) | 5 | 62% |
 
-- [adafruit](adafruit/README.md)
+## [Examples · 8](../../../../parts/board_pattern_display_shield_i2c/example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [16x8 mono LED Feather Wing · e718e4](../../../../parts/oomp_project_github_adafruit_adafruit_led_backpack_feather_wing_pcb_16x8_mono_led_feather_wing_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_led_backpack_feather_wing_pcb_16x8_mono_led_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit 128x64 OLED Bonnet · f9ed87](../../../../parts/oomp_project_github_adafruit_adafruit_128x64_oled_bonnet_for_raspberry_pi_pcb_adafruit_128x64_oled_bonnet_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_128x64_oled_bonnet_for_raspberry_pi_pcb_adafruit_128x64_oled_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit 128x64 OLED Feather Wing · b35e43](../../../../parts/oomp_project_github_adafruit_adafruit_oled_feather_wing_pcb_adafruit_128x64_oled_feather_wing_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_oled_feather_wing_pcb_adafruit_128x64_oled_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit 2.23 inch Monochrome OLED Bonnet · 619d3d](../../../../parts/oomp_project_github_adafruit_adafruit_2_23_inch_monochrome_oled_bonnet_pcb_adafruit_2_23_inch_monochrome_oled_bonnet_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_2_23_inch_monochrome_oled_bonnet_pcb_adafruit_2_23_inch_monochrome_oled_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit OLED Feather Wing · 39d4fe](../../../../parts/oomp_project_github_adafruit_adafruit_oled_feather_wing_pcb_adafruit_oled_feather_wing_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_oled_feather_wing_pcb_adafruit_oled_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Alpha Numeric Featherwing · 7a1585](../../../../parts/oomp_project_github_adafruit_adafruit_led_backpack_feather_wing_pcb_alpha_numeric_featherwing_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_led_backpack_feather_wing_pcb_alpha_numeric_featherwing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [RGB LCD Shield · c12fa0](../../../../parts/oomp_project_github_adafruit_adafruit_rgb_lcd_shield_pcb_rgb_lcd_shield_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_rgb_lcd_shield_pcb_rgb_lcd_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [RGB LCD Shield Rev B · 9e2667](../../../../parts/oomp_project_github_adafruit_adafruit_rgb_lcd_shield_pcb_rgb_lcd_shield_rev_b_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_rgb_lcd_shield_pcb_rgb_lcd_shield_rev_b_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_display_shield_i2c/example/example_0001/README.md) · Adafruit OLED Feather Wing · 39d4fe
+- [example_0002](../../../../parts/board_pattern_display_shield_i2c/example/example_0002/README.md) · Adafruit 2.23 inch Monochrome OLED Bonnet · 619d3d
+- [example_0003](../../../../parts/board_pattern_display_shield_i2c/example/example_0003/README.md) · Alpha Numeric Featherwing · 7a1585
+- [example_0004](../../../../parts/board_pattern_display_shield_i2c/example/example_0004/README.md) · RGB LCD Shield Rev B · 9e2667
+- [example_0005](../../../../parts/board_pattern_display_shield_i2c/example/example_0005/README.md) · Adafruit 128x64 OLED Feather Wing · b35e43
+- [example_0006](../../../../parts/board_pattern_display_shield_i2c/example/example_0006/README.md) · RGB LCD Shield · c12fa0
+<!-- pattern-examples:end -->

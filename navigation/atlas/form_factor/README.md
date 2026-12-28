@@ -4,19 +4,16 @@
 
 Function provenance follows MCP. Interface, form and complexity are inferred. Manufacturer uses repository ownership. Component groups prefer matched IDs, then values or footprints.
 
-- [bonnet](001.md#group-1) · 1–21 of 21
-- [breakout](001.md#group-2) · 1–350 of 350
-- [easyC](001.md#group-3) · 1–25 of 25
-- [Feather](002.md#group-1) · 1–80 of 80
-- [FeatherWing](002.md#group-2) · 1–7 of 7
-- [HAT](002.md#group-3) · 1–17 of 17
-- [Landscape](003.md#group-1) · 1–400 of 985
-- [Landscape](004.md#group-1) · 401–800 of 985
-- [Landscape](005.md#group-1) · 801–985 of 985
-- [Near square bounds](006.md#group-1) · 1–398 of 398
-- [Portrait](007.md#group-1) · 1–400 of 496
-- [Portrait](008.md#group-1) · 401–496 of 496
-- [Qwiic](008.md#group-2) · 1–156 of 156
-- [shield](008.md#group-3) · 1–92 of 92
-- [STEMMA QT](008.md#group-4) · 1–35 of 35
-- [Unresolved](008.md#group-5) · 1–4 of 4
+- [form_factor_arduino_nano](001.md#group-1) · 1–1 of 1 · [Definition and examples](../../../parts/form_factor_arduino_nano/README.md)
+- [form_factor_arduino_uno](001.md#group-2) · 1–34 of 34 · [Definition and examples](../../../parts/form_factor_arduino_uno/README.md)
+- [form_factor_feather_controller](001.md#group-3) · 1–40 of 40 · [Definition and examples](../../../parts/form_factor_feather_controller/README.md)
+- [form_factor_feather_wing](001.md#group-4) · 1–43 of 43 · [Definition and examples](../../../parts/form_factor_feather_wing/README.md)
+- [form_factor_micromod_carrier](001.md#group-5) · 1–12 of 12 · [Definition and examples](../../../parts/form_factor_micromod_carrier/README.md)
+- [form_factor_micromod_processor](001.md#group-6) · 1–6 of 6 · [Definition and examples](../../../parts/form_factor_micromod_processor/README.md)
+- [form_factor_raspberry_pi_bonnet](001.md#group-7) · 1–21 of 21 · [Definition and examples](../../../parts/form_factor_raspberry_pi_bonnet/README.md)
+- [form_factor_raspberry_pi_hat](001.md#group-8) · 1–17 of 17 · [Definition and examples](../../../parts/form_factor_raspberry_pi_hat/README.md)
+- [Unresolved](002.md#group-1) · 1–400 of 1709
+- [Unresolved](003.md#group-1) · 401–800 of 1709
+- [Unresolved](004.md#group-1) · 801–1200 of 1709
+- [Unresolved](005.md#group-1) · 1201–1600 of 1709
+- [Unresolved](006.md#group-1) · 1601–1709 of 1709

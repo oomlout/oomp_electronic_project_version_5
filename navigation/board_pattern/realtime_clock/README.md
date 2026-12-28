@@ -1,31 +1,18 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Realtime clock
 
-**7 boards** · 7 examples · No ideal selected
+[board_pattern](../README.md) / [realtime_clock](README.md)
 
-[board_pattern_realtime_clock](../../../parts/board_pattern_realtime_clock/README.md)
+<!-- square:start -->
+[7 boards in this branch](../../../parts/board_pattern_realtime_clock/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_realtime_clock/README_AI.md)
 
-[![Example from 4afe56](../../../parts/oomp_project_github_adafruit_adafruit_ds3231_precision_rtc_breakout_pcb_adafruit_ds3231_stemma_qt_current/oomp_normalized/presentation/functional_blocks.png)](../../../parts/oomp_project_github_adafruit_adafruit_ds3231_precision_rtc_breakout_pcb_adafruit_ds3231_stemma_qt_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../parts/board_pattern_realtime_clock/pattern.svg" width="390" alt="Realtime clock observed module frequencies">](../../../parts/board_pattern_realtime_clock/pattern.svg) [<img src="../../../parts/oomp_project_github_sparkfun_qwiic_rtc_module_rtc_module_current/oomp_normalized/presentation/module_square.svg" width="390" alt="041ec4 board example">](../../../parts/board_pattern_realtime_clock_i2c/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## More specific patterns
 
-- [i2c](i2c/README.md)
-- [matrix](matrix/README.md)
-- [segment](segment/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit DS3231 STEMMA QT · 4afe56](../../../parts/oomp_project_github_adafruit_adafruit_ds3231_precision_rtc_breakout_pcb_adafruit_ds3231_stemma_qt_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_ds3231_precision_rtc_breakout_pcb_adafruit_ds3231_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafrruit PCF8523 QT · 9af218](../../../parts/oomp_project_github_adafruit_adafruit_pcf8523_rtc_breakout_pcb_adafrruit_pcf8523_qt_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_pcf8523_rtc_breakout_pcb_adafrruit_pcf8523_qt_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Gator rtc · eb1a4c](../../../parts/oomp_project_github_sparkfun_gator_rtc_gator_rtc_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_gator_rtc_gator_rtc_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic RTC RV8803 · ae8db1](../../../parts/oomp_project_github_sparkfun_spark_fun_real_time_clock_module_rv_8803_qwiic_rtc_rv8803_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_spark_fun_real_time_clock_module_rv_8803_qwiic_rtc_rv8803_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [RTC Module · 041ec4](../../../parts/oomp_project_github_sparkfun_qwiic_rtc_module_rtc_module_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_qwiic_rtc_module_rtc_module_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit TIMESQUARE · 573d45](../../../parts/oomp_project_github_adafruit_timesquare_diy_watch_kit_adafruit_timesquare_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_timesquare_diy_watch_kit_adafruit_timesquare_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Big Time · e7ebc1](../../../parts/oomp_project_github_sparkfun_big_time_big_time_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_big_time_big_time_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [I²C](i2c/README.md) · 5
+- [Matrix](matrix/README.md) · 1
+- [Segment](segment/README.md) · 1
+<!-- pattern-examples:end -->

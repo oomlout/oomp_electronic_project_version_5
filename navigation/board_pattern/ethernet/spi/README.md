@@ -1,23 +1,16 @@
+<!-- pattern-examples:start -->
+# SPI
 
+[board_pattern](../../README.md) / [ethernet](../README.md) / [spi](README.md)
 
-<!-- catalogue-blocks:start -->
-# Spi
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_ethernet_spi/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_ethernet_spi/README_AI.md)
 
-**1 boards** · 1 examples · No ideal selected
+[<img src="../../../../parts/board_pattern_ethernet_spi/pattern.svg" width="390" alt="SPI observed module frequencies">](../../../../parts/board_pattern_ethernet_spi/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_wiz5500_ethernet_co_processor_breakout_board_pcb_adafruit_wiz5500_ethernet_co_processor_breakout_board_current/oomp_normalized/presentation/module_square.svg" width="390" alt="e20dae board example">](../../../../parts/board_pattern_ethernet_spi/example/example_0001/README.md)
 
-[board_pattern_ethernet_spi](../../../../parts/board_pattern_ethernet_spi/README.md)
+<!-- square:end -->
 
-[![Example from e20dae](../../../../parts/oomp_project_github_adafruit_adafruit_wiz5500_ethernet_co_processor_breakout_board_pcb_adafruit_wiz5500_ethernet_co_processor_breakout_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_wiz5500_ethernet_co_processor_breakout_board_pcb_adafruit_wiz5500_ethernet_co_processor_breakout_board_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/board_pattern_ethernet_spi/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Wiz5500 Ethernet Co Processor Breakout Board · e20dae](../../../../parts/oomp_project_github_adafruit_adafruit_wiz5500_ethernet_co_processor_breakout_board_pcb_adafruit_wiz5500_ethernet_co_processor_breakout_board_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_wiz5500_ethernet_co_processor_breakout_board_pcb_adafruit_wiz5500_ethernet_co_processor_breakout_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_ethernet_spi/example/example_0001/README.md) · Adafruit Wiz5500 Ethernet Co Processor Breakout Board · e20dae
+<!-- pattern-examples:end -->

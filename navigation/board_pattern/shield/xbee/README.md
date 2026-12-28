@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Xbee
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [shield](../README.md) / [xbee](README.md)
 
-[board_pattern_shield_xbee](../../../../parts/board_pattern_shield_xbee/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_shield_xbee/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_shield_xbee/README_AI.md)
 
-[![Example from 1ac96f](../../../../parts/oomp_project_github_sparkfun_spark_fun_digi_xbee_arduino_shield_usb_c_spark_fun_digi_xbee_arduino_shield_qwiic_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_spark_fun_digi_xbee_arduino_shield_usb_c_spark_fun_digi_xbee_arduino_shield_qwiic_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_shield_xbee/pattern.svg" width="390" alt="Xbee observed module frequencies">](../../../../parts/board_pattern_shield_xbee/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_spark_fun_digi_xbee_arduino_shield_usb_c_spark_fun_digi_xbee_arduino_shield_qwiic_current/oomp_normalized/presentation/module_square.svg" width="390" alt="1ac96f board example">](../../../../parts/board_pattern_shield_xbee/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_shield_xbee/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Digi XBee Arduino Shield Qwiic · 1ac96f](../../../../parts/oomp_project_github_sparkfun_spark_fun_digi_xbee_arduino_shield_usb_c_spark_fun_digi_xbee_arduino_shield_qwiic_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_spark_fun_digi_xbee_arduino_shield_usb_c_spark_fun_digi_xbee_arduino_shield_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_shield_xbee/example/example_0001/README.md) · Spark Fun Digi XBee Arduino Shield Qwiic · 1ac96f
+<!-- pattern-examples:end -->

@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Spi i2c
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [display_adapter](../README.md) / [spi_i2c](README.md)
 
-[board_pattern_display_adapter_spi_i2c](../../../../parts/board_pattern_display_adapter_spi_i2c/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_display_adapter_spi_i2c/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_display_adapter_spi_i2c/README_AI.md)
 
-[![Example from 9ffbca](../../../../parts/oomp_project_github_adafruit_adafruit_i2_c_spi_lcd_backpack_pcb_i2c_spi_lcd_stemma_backpack_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_i2_c_spi_lcd_backpack_pcb_i2c_spi_lcd_stemma_backpack_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_display_adapter_spi_i2c/pattern.svg" width="390" alt="Spi i2c observed module frequencies">](../../../../parts/board_pattern_display_adapter_spi_i2c/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_i2_c_spi_lcd_backpack_pcb_i2c_spi_lcd_stemma_backpack_current/oomp_normalized/presentation/module_square.svg" width="390" alt="9ffbca board example">](../../../../parts/board_pattern_display_adapter_spi_i2c/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_display_adapter_spi_i2c/example/README.md)
 
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [I2C SPI LCD STEMMA Backpack · 9ffbca](../../../../parts/oomp_project_github_adafruit_adafruit_i2_c_spi_lcd_backpack_pcb_i2c_spi_lcd_stemma_backpack_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_i2_c_spi_lcd_backpack_pcb_i2c_spi_lcd_stemma_backpack_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_display_adapter_spi_i2c/example/example_0001/README.md) · I2C SPI LCD STEMMA Backpack · 9ffbca
+<!-- pattern-examples:end -->

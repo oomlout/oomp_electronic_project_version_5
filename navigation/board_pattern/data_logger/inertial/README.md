@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Inertial
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [data_logger](../README.md) / [inertial](README.md)
 
-[board_pattern_data_logger_inertial](../../../../parts/board_pattern_data_logger_inertial/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_data_logger_inertial/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_data_logger_inertial/README_AI.md)
 
-[![Example from e43454](../../../../parts/oomp_project_github_sparkfun_9_dof_razor_imu_sparkfun_9dof_razor_imu_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_9_dof_razor_imu_sparkfun_9dof_razor_imu_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_data_logger_inertial/pattern.svg" width="390" alt="Inertial observed module frequencies">](../../../../parts/board_pattern_data_logger_inertial/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_9_dof_razor_imu_sparkfun_9dof_razor_imu_current/oomp_normalized/presentation/module_square.svg" width="390" alt="e43454 board example">](../../../../parts/board_pattern_data_logger_inertial/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_data_logger_inertial/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [sparkfun 9dof razor imu · e43454](../../../../parts/oomp_project_github_sparkfun_9_dof_razor_imu_sparkfun_9dof_razor_imu_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_9_dof_razor_imu_sparkfun_9dof_razor_imu_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_data_logger_inertial/example/example_0001/README.md) · sparkfun 9dof razor imu · e43454
+<!-- pattern-examples:end -->

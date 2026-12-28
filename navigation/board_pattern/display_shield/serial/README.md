@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Serial
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [display_shield](../README.md) / [serial](README.md)
 
-[board_pattern_display_shield_serial](../../../../parts/board_pattern_display_shield_serial/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_display_shield_serial/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_display_shield_serial/README_AI.md)
 
-[![Example from 4bd26a](../../../../parts/oomp_project_github_sparkfun_serial_7_segment_shield_serial_7_segment_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_serial_7_segment_shield_serial_7_segment_shield_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_display_shield_serial/pattern.svg" width="390" alt="Serial observed module frequencies">](../../../../parts/board_pattern_display_shield_serial/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_serial_7_segment_shield_serial_7_segment_shield_current/oomp_normalized/presentation/module_square.svg" width="390" alt="4bd26a board example">](../../../../parts/board_pattern_display_shield_serial/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_display_shield_serial/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Serial 7 Segment Shield · 4bd26a](../../../../parts/oomp_project_github_sparkfun_serial_7_segment_shield_serial_7_segment_shield_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_serial_7_segment_shield_serial_7_segment_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_display_shield_serial/example/example_0001/README.md) · Serial 7 Segment Shield · 4bd26a
+<!-- pattern-examples:end -->

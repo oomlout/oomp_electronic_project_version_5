@@ -1,27 +1,32 @@
+<!-- pattern-examples:start -->
+# I²C
 
+[board_pattern](../../README.md) / [touch_shield](../README.md) / [i2c](README.md)
 
-<!-- catalogue-blocks:start -->
-# I2c
+<!-- square:start -->
+[4 boards in this branch](../../../../parts/board_pattern_touch_shield_i2c/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_touch_shield_i2c/README_AI.md)
 
-**4 boards** · 4 examples · No ideal selected
+[<img src="../../../../parts/board_pattern_touch_shield_i2c/pattern.svg" width="390" alt="I²C observed module frequencies">](../../../../parts/board_pattern_touch_shield_i2c/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_mpr121_capacitive_touch_shield_pcb_adafruit_mpr121_capacitive_touch_shield_original_current/oomp_normalized/presentation/module_square.svg" width="390" alt="598fea board example">](../../../../parts/board_pattern_touch_shield_i2c/example/example_0001/README.md)
 
-[board_pattern_touch_shield_i2c](../../../../parts/board_pattern_touch_shield_i2c/README.md)
+<!-- square:end -->
 
-[![Example from 5f9cc6](../../../../parts/oomp_project_github_adafruit_adafruit_capacitive_touch_hat_pcb_adafruit_capacitive_touch_hat_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_capacitive_touch_hat_pcb_adafruit_capacitive_touch_hat_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../README.md)
+Most frequent functions across 4 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../../functional_block/analog/README.md) | 4 | 100% |
+| [Configuration](../../../functional_block/configuration/README.md) | 4 | 100% |
+| [Connector](../../../functional_block/connector/README.md) | 4 | 100% |
+| [Input](../../../functional_block/input/README.md) | 4 | 100% |
+| [Indicator](../../../functional_block/indicator/README.md) | 3 | 75% |
+| [Level translation](../../../functional_block/level_translation/README.md) | 3 | 75% |
 
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
+## [Examples · 4](../../../../parts/board_pattern_touch_shield_i2c/example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Capacitive Touch HAT · 5f9cc6](../../../../parts/oomp_project_github_adafruit_adafruit_capacitive_touch_hat_pcb_adafruit_capacitive_touch_hat_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_capacitive_touch_hat_pcb_adafruit_capacitive_touch_hat_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_004 | proposed |
-| [Adafruit MPR121 Capacitive Touch Shield · e347ff](../../../../parts/oomp_project_github_adafruit_adafruit_mpr121_capacitive_touch_shield_pcb_adafruit_mpr121_capacitive_touch_shield_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_mpr121_capacitive_touch_shield_pcb_adafruit_mpr121_capacitive_touch_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit MPR121 Capacitive Touch Shield Original · 598fea](../../../../parts/oomp_project_github_adafruit_adafruit_mpr121_capacitive_touch_shield_pcb_adafruit_mpr121_capacitive_touch_shield_original_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_mpr121_capacitive_touch_shield_pcb_adafruit_mpr121_capacitive_touch_shield_original_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Touch Shield · 897d5d](../../../../parts/oomp_project_github_sparkfun_touch_shield_touch_shield_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_touch_shield_touch_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_touch_shield_i2c/example/example_0001/README.md) · Adafruit MPR121 Capacitive Touch Shield Original · 598fea
+- [example_0002](../../../../parts/board_pattern_touch_shield_i2c/example/example_0002/README.md) · Adafruit Capacitive Touch HAT · 5f9cc6
+- [example_0003](../../../../parts/board_pattern_touch_shield_i2c/example/example_0003/README.md) · Touch Shield · 897d5d
+- [example_0004](../../../../parts/board_pattern_touch_shield_i2c/example/example_0004/README.md) · Adafruit MPR121 Capacitive Touch Shield · e347ff
+<!-- pattern-examples:end -->

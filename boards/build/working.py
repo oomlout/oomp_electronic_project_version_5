@@ -1,6 +1,8 @@
 """Build one board or all configured boards locally. No commits or pushes."""
 from argparse import ArgumentParser
 from datetime import datetime
+from concurrent.futures import ProcessPoolExecutor
+from contextlib import nullcontext
 import re
 
 from boards.definitions.working import definition_path, identifier, read
@@ -44,7 +46,7 @@ def build(root, key, *, fetch=False, full=False, assets_only=False, cad_exports=
     # Harvest pages can contain authored material and independent managed sections.
     # Keep them in place when refreshing match evidence on a local reference build.
     page = existing.read_text(encoding="utf8") if existing.is_file() else ""
-    in_place = (not full and not assets_only and "## Component matching" in page
+    in_place = (not full and "## Component matching" in page
                 and "<!-- square:start -->" in page)
     if not in_place and ((not assets_only and not full) or export_changed):
         log("    Publishing board README and reference sheets")
@@ -55,8 +57,11 @@ def build(root, key, *, fetch=False, full=False, assets_only=False, cad_exports=
     with queue_lock(board/"data_not_in_git", wait=True):
         record = refresh(board, force=force)
         result = generate(board, record, force=force)
+        if result == "current":
+            from boards.build.catalogue.working import refresh_notes
+            refresh_notes(board, record)
         status = result if record["cad"]["status"] == "ready" else record["cad"]["status"]
-        if in_place:
+        if in_place and (board/"oomp_normalized/oomp/matches.json").is_file():
             from boards.build.matches.working import refresh_matches
             refresh_matches(board)
         update(board)
@@ -64,31 +69,45 @@ def build(root, key, *, fetch=False, full=False, assets_only=False, cad_exports=
     return status
 
 
-def build_all(root, **options):
+def _one(job):
+    root, key, options = job
+    try:
+        return key, build(root, key, **options)
+    except Exception as error:
+        return key, f"{type(error).__name__} {error}"
+
+
+def build_all(root, *, catalogue_only=False, **options):
     """Use the single-board path so each match is published before its BOM and reference files."""
     definitions = sorted((root / "config/part_details").glob("oomp_project_github_*/working.yaml"))
     if not definitions:
         raise ValueError("No configured board definitions found")
-    if not options.get("assets_only"):
+    if not catalogue_only and not options.get("assets_only"):
         from action_sync_component_catalog import matching_index
         from project_config import COMPONENT_PARTS
         log(f"Checking live component records in {COMPONENT_PARTS}")
         index = matching_index()
         log(f"    {len(index['part_ids']):,} parts indexed. Checking saved match inputs for each board.")
     failed = []
-    for number, definition in enumerate(definitions, 1):
-        key = definition.parent.name
-        log(f"[{number}/{len(definitions)}] {key}")
-        try:
-            status = build(root, key, **options)
-            if status not in ("current", "ready"):
-                failed.append((key, status))
-        except Exception as error:
-            log(f"    Failed {type(error).__name__} {error}")
-            failed.append((key, str(error)))
-    log(f"Finished {len(definitions)} boards, {len(failed)} need attention")
+    if not catalogue_only:
+        # Separate processes keep PDF renderers isolated. Match and conversion
+        # retain the single-process component cache and sequential logging.
+        parallel = options.get("assets_only") and not options.get("cad_exports") and len(definitions)>3
+        jobs = ((root, p.parent.name, options) for p in definitions)
+        with (ProcessPoolExecutor(3) if parallel else nullcontext()) as pool:
+            results = pool.map(_one, jobs) if pool else map(_one, jobs)
+            for number, (key,status) in enumerate(results, 1):
+                log(f"[{number}/{len(definitions)}] {key} | {status}")
+                if status not in ("current", "ready"):
+                    failed.append((key, status))
+        log(f"Finished {len(definitions)} boards, {len(failed)} need attention")
     for key, reason in failed:
         log(f"    {key} | {reason}")
+    if any(reason != "missing_outline" for _,reason in failed):
+        log("Shared publication paused. Repair failed board builds and rerun make.bat all.")
+        return 1
+    from boards.build.catalogue.working import generate_catalogue
+    generate_catalogue(root, log)
     return int(bool(failed))
 
 
@@ -98,16 +117,20 @@ def main():
     modes = parser.add_mutually_exclusive_group()
     modes.add_argument("--full", action="store_true", help="Run the full pipeline including Blender and KiCad exports")
     modes.add_argument("--assets-only", action="store_true", help="Use saved conversion and match data")
+    modes.add_argument("--catalogue-only", action="store_true", help="Resume the shared diagrams, navigation, documentation and checks for all boards")
     parser.add_argument("--cad-exports", action="store_true", help="Also export STEP models, checks and KiCad views")
     parser.add_argument("--fetch", action="store_true", help="Retrieve an absent source set from its declared GitHub ref")
     parser.add_argument("--force", action="store_true", help="Rebuild reference files, optional exports and matching")
     args = parser.parse_args()
+    if args.catalogue_only and (args.board.lower()!="all" or args.cad_exports or args.fetch or args.force):
+        parser.error("--catalogue-only is for make.bat all with saved board outputs")
     if args.fetch and args.assets_only:
         parser.error("Fetching inputs requires conversion. Omit --assets-only.")
     options = vars(args)
     key = options.pop("board")
     if key.lower() == "all":
         return build_all(ROOT, **options)
+    options.pop("catalogue_only")
     status = build(ROOT, key, **options)
     return int(status not in ("current", "ready"))
 

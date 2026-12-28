@@ -1,23 +1,16 @@
+<!-- pattern-examples:start -->
+# SPI
 
+[board_pattern](../../README.md) / [security_module](../README.md) / [spi](README.md)
 
-<!-- catalogue-blocks:start -->
-# Spi
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_security_module_spi/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_security_module_spi/README_AI.md)
 
-**1 boards** · 1 examples · No ideal selected
+[<img src="../../../../parts/board_pattern_security_module_spi/pattern.svg" width="390" alt="SPI observed module frequencies">](../../../../parts/board_pattern_security_module_spi/pattern.svg) [<img src="../../../../parts/oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/oomp_normalized/presentation/module_square.svg" width="390" alt="af098b board example">](../../../../parts/board_pattern_security_module_spi/example/example_0001/README.md)
 
-[board_pattern_security_module_spi](../../../../parts/board_pattern_security_module_spi/README.md)
+<!-- square:end -->
 
-[![Example from af098b](../../../../parts/oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/board_pattern_security_module_spi/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [electrolama](electrolama/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Electrolama 12-pin SPI TPM A1 · af098b](../../../../parts/oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/README.md) | [B1](../../../../parts/oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_security_module_spi/example/example_0001/README.md) · Electrolama 12-pin SPI TPM A1 · af098b
+<!-- pattern-examples:end -->

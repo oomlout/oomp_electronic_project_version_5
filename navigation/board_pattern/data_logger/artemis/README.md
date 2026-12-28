@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Artemis
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [data_logger](../README.md) / [artemis](README.md)
 
-[board_pattern_data_logger_artemis](../../../../parts/board_pattern_data_logger_artemis/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_data_logger_artemis/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_data_logger_artemis/README_AI.md)
 
-[![Example from 3b0b72](../../../../parts/oomp_project_github_sparkfun_open_log_artemis_spark_fun_artemis_open_log_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_open_log_artemis_spark_fun_artemis_open_log_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_data_logger_artemis/pattern.svg" width="390" alt="Artemis observed module frequencies">](../../../../parts/board_pattern_data_logger_artemis/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_open_log_artemis_spark_fun_artemis_open_log_current/oomp_normalized/presentation/module_square.svg" width="390" alt="3b0b72 board example">](../../../../parts/board_pattern_data_logger_artemis/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_data_logger_artemis/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Artemis Open Log · 3b0b72](../../../../parts/oomp_project_github_sparkfun_open_log_artemis_spark_fun_artemis_open_log_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_open_log_artemis_spark_fun_artemis_open_log_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_data_logger_artemis/example/example_0001/README.md) · Spark Fun Artemis Open Log · 3b0b72
+<!-- pattern-examples:end -->

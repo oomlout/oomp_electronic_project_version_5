@@ -1,26 +1,31 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Rgb
 
-**3 boards** · 3 examples · No ideal selected
+[board_pattern](../../README.md) / [lighting](../README.md) / [rgb](README.md)
 
-[board_pattern_lighting_rgb](../../../../parts/board_pattern_lighting_rgb/README.md)
+<!-- square:start -->
+[3 boards in this branch](../../../../parts/board_pattern_lighting_rgb/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_lighting_rgb/README_AI.md)
 
-[![Example from e683d8](../../../../parts/oomp_project_github_sparkfun_tri_color_breakout_tri_color_led_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_tri_color_breakout_tri_color_led_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_lighting_rgb/pattern.svg" width="390" alt="Rgb observed module frequencies">](../../../../parts/board_pattern_lighting_rgb/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_pixie_3_w_smart_led_pcb_pixie_current/oomp_normalized/presentation/module_square.svg" width="390" alt="7d7007 board example">](../../../../parts/board_pattern_lighting_rgb/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
+Most frequent functions across 3 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../../functional_block/connector/README.md) | 3 | 100% |
+| [Drive](../../../functional_block/drive/README.md) | 2 | 67% |
+| [Indicator](../../../functional_block/indicator/README.md) | 2 | 67% |
+| [Rail bypass](../../../functional_block/power_supply/bypass/README.md) | 2 | 67% |
+| [Controller](../../../functional_block/controller/README.md) | 1 | 33% |
+| [Test](../../../functional_block/test/README.md) | 1 | 33% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Tri color LED Breakout · e683d8](../../../../parts/oomp_project_github_sparkfun_tri_color_breakout_tri_color_led_breakout_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_tri_color_breakout_tri_color_led_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Pixie · 7d7007](../../../../parts/oomp_project_github_adafruit_pixie_3_w_smart_led_pcb_pixie_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_pixie_3_w_smart_led_pcb_pixie_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Neo RGB Stemma · d56100](../../../../parts/oomp_project_github_adafruit_adafruit_neo_rgb_stemma_pcb_adafruit_neo_rgb_stemma_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_neo_rgb_stemma_pcb_adafruit_neo_rgb_stemma_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 3](../../../../parts/board_pattern_lighting_rgb/example/README.md)
+
+- [example_0001](../../../../parts/board_pattern_lighting_rgb/example/example_0001/README.md) · Pixie · 7d7007
+- [example_0002](../../../../parts/board_pattern_lighting_rgb/example/example_0002/README.md) · Adafruit Neo RGB Stemma · d56100
+- [example_0003](../../../../parts/board_pattern_lighting_rgb/example/example_0003/README.md) · Tri color LED Breakout · e683d8
+<!-- pattern-examples:end -->

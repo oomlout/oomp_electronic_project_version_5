@@ -1,25 +1,30 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Midi
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../../README.md) / [interface](../README.md) / [midi](README.md)
 
-[board_pattern_interface_midi](../../../../parts/board_pattern_interface_midi/README.md)
+<!-- square:start -->
+[2 boards in this branch](../../../../parts/board_pattern_interface_midi/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_interface_midi/README_AI.md)
 
-[![Example from 85c7ea](../../../../parts/oomp_project_github_adafruit_adafruit_midi_feather_wing_pcb_adafruit_midi_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_midi_feather_wing_pcb_adafruit_midi_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_interface_midi/pattern.svg" width="390" alt="Midi observed module frequencies">](../../../../parts/board_pattern_interface_midi/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_midi_shield_spark_fun_midi_shield_current/oomp_normalized/presentation/module_square.svg" width="390" alt="2528e1 board example">](../../../../parts/board_pattern_interface_midi/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Communication](../../../functional_block/communication/README.md) | 2 | 100% |
+| [Connector](../../../functional_block/connector/README.md) | 2 | 100% |
+| [Indicator](../../../functional_block/indicator/README.md) | 2 | 100% |
+| [Isolation](../../../functional_block/isolation/README.md) | 2 | 100% |
+| [Analog](../../../functional_block/analog/README.md) | 1 | 50% |
+| [Configuration](../../../functional_block/configuration/README.md) | 1 | 50% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MIDI Feather Wing · 85c7ea](../../../../parts/oomp_project_github_adafruit_adafruit_midi_feather_wing_pcb_adafruit_midi_feather_wing_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_midi_feather_wing_pcb_adafruit_midi_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun MIDI Shield · 2528e1](../../../../parts/oomp_project_github_sparkfun_midi_shield_spark_fun_midi_shield_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_midi_shield_spark_fun_midi_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 2](../../../../parts/board_pattern_interface_midi/example/README.md)
+
+- [example_0001](../../../../parts/board_pattern_interface_midi/example/example_0001/README.md) · Spark Fun MIDI Shield · 2528e1
+- [example_0002](../../../../parts/board_pattern_interface_midi/example/example_0002/README.md) · Adafruit MIDI Feather Wing · 85c7ea
+<!-- pattern-examples:end -->

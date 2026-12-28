@@ -1,23 +1,16 @@
+<!-- pattern-examples:start -->
+# USB interface
 
+[board_pattern](../README.md) / [usb_interface](README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb interface
+<!-- square:start -->
+[1 boards in this branch](../../../parts/board_pattern_usb_interface/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_usb_interface/README_AI.md)
 
-**1 boards** · 1 examples · No ideal selected
+[<img src="../../../parts/board_pattern_usb_interface/pattern.svg" width="390" alt="USB interface observed module frequencies">](../../../parts/board_pattern_usb_interface/pattern.svg) [<img src="../../../parts/oomp_project_github_sparkfun_spi_shortcut_spishortcut_current/oomp_normalized/presentation/module_square.svg" width="390" alt="530b6d board example">](../../../parts/board_pattern_usb_interface_spi/example/example_0001/README.md)
 
-[board_pattern_usb_interface](../../../parts/board_pattern_usb_interface/README.md)
+<!-- square:end -->
 
-[![Example from 530b6d](../../../parts/oomp_project_github_sparkfun_spi_shortcut_spishortcut_current/oomp_normalized/presentation/functional_blocks.png)](../../../parts/oomp_project_github_sparkfun_spi_shortcut_spishortcut_current/oomp_normalized/presentation/functional_blocks.png)
+## More specific patterns
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [spi](spi/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SPIShortcut · 530b6d](../../../parts/oomp_project_github_sparkfun_spi_shortcut_spishortcut_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_spi_shortcut_spishortcut_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [SPI](spi/README.md) · 1
+<!-- pattern-examples:end -->

@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Sdio
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [memory](../README.md) / [sdio](README.md)
 
-[board_pattern_memory_sdio](../../../../parts/board_pattern_memory_sdio/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_memory_sdio/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_memory_sdio/README_AI.md)
 
-[![Example from 01cf49](../../../../parts/oomp_project_github_adafruit_adafruit_micro_sd_spi_or_sdio_card_breakout_pcb_adafruit_sdio_micro_sd_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_micro_sd_spi_or_sdio_card_breakout_pcb_adafruit_sdio_micro_sd_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_memory_sdio/pattern.svg" width="390" alt="Sdio observed module frequencies">](../../../../parts/board_pattern_memory_sdio/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_micro_sd_spi_or_sdio_card_breakout_pcb_adafruit_sdio_micro_sd_current/oomp_normalized/presentation/module_square.svg" width="390" alt="01cf49 board example">](../../../../parts/board_pattern_memory_sdio/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_memory_sdio/example/README.md)
 
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit SDIO micro SD · 01cf49](../../../../parts/oomp_project_github_adafruit_adafruit_micro_sd_spi_or_sdio_card_breakout_pcb_adafruit_sdio_micro_sd_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_micro_sd_spi_or_sdio_card_breakout_pcb_adafruit_sdio_micro_sd_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_memory_sdio/example/example_0001/README.md) · Adafruit SDIO micro SD · 01cf49
+<!-- pattern-examples:end -->

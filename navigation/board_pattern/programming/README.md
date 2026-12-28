@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Programming
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../README.md) / [programming](README.md)
 
-[board_pattern_programming](../../../parts/board_pattern_programming/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../parts/board_pattern_programming/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_programming/README_AI.md)
 
-[![Example from 52b35e](../../../parts/oomp_project_github_sparkfun_avr_isp_shield_avr_isp_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../parts/oomp_project_github_sparkfun_avr_isp_shield_avr_isp_shield_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../parts/board_pattern_programming/pattern.svg" width="390" alt="Programming observed module frequencies">](../../../parts/board_pattern_programming/pattern.svg) [<img src="../../../parts/oomp_project_github_sparkfun_avr_isp_shield_avr_isp_shield_current/oomp_normalized/presentation/module_square.svg" width="390" alt="52b35e board example">](../../../parts/board_pattern_programming_isp/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## More specific patterns
 
-- [isp](isp/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [AVR ISP Shield · 52b35e](../../../parts/oomp_project_github_sparkfun_avr_isp_shield_avr_isp_shield_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_avr_isp_shield_avr_isp_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [ISP](isp/README.md) · 1
+<!-- pattern-examples:end -->

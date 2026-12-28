@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Accelerometer
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [sensor_evaluation](../README.md) / [accelerometer](README.md)
 
-[board_pattern_sensor_evaluation_accelerometer](../../../../parts/board_pattern_sensor_evaluation_accelerometer/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_sensor_evaluation_accelerometer/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_sensor_evaluation_accelerometer/README_AI.md)
 
-[![Example from ca26dd](../../../../parts/oomp_project_github_sparkfun_adxl345_eval_adxl345_eval_board_v11_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_adxl345_eval_adxl345_eval_board_v11_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_sensor_evaluation_accelerometer/pattern.svg" width="390" alt="Accelerometer observed module frequencies">](../../../../parts/board_pattern_sensor_evaluation_accelerometer/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_adxl345_eval_adxl345_eval_board_v11_current/oomp_normalized/presentation/module_square.svg" width="390" alt="ca26dd board example">](../../../../parts/board_pattern_sensor_evaluation_accelerometer/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_sensor_evaluation_accelerometer/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ADXL345 Eval Board v11 · ca26dd](../../../../parts/oomp_project_github_sparkfun_adxl345_eval_adxl345_eval_board_v11_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_adxl345_eval_adxl345_eval_board_v11_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_sensor_evaluation_accelerometer/example/example_0001/README.md) · ADXL345 Eval Board v11 · ca26dd
+<!-- pattern-examples:end -->

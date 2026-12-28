@@ -1,30 +1,34 @@
+<!-- pattern-examples:start -->
+# ADC
 
+[board_pattern](../../README.md) / [analog](../README.md) / [adc](README.md)
 
-<!-- catalogue-blocks:start -->
-# Adc
+<!-- square:start -->
+[7 boards in this branch](../../../../parts/board_pattern_analog_adc/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_analog_adc/README_AI.md)
 
-**7 boards** · 7 examples · No ideal selected
+[<img src="../../../../parts/board_pattern_analog_adc/pattern.svg" width="390" alt="ADC observed module frequencies">](../../../../parts/board_pattern_analog_adc/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_mcp3421_18_bit_adc_pcb_adafruit_mcp3421_adc_current/oomp_normalized/presentation/module_square.svg" width="390" alt="037c7e board example">](../../../../parts/board_pattern_analog_adc/example/example_0001/README.md)
 
-[board_pattern_analog_adc](../../../../parts/board_pattern_analog_adc/README.md)
+<!-- square:end -->
 
-[![Example from 037c7e](../../../../parts/oomp_project_github_adafruit_adafruit_mcp3421_18_bit_adc_pcb_adafruit_mcp3421_adc_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_mcp3421_18_bit_adc_pcb_adafruit_mcp3421_adc_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../README.md)
+Most frequent functions across 7 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../../functional_block/analog/README.md) | 7 | 100% |
+| [Configuration](../../../functional_block/configuration/README.md) | 7 | 100% |
+| [Connector](../../../functional_block/connector/README.md) | 7 | 100% |
+| [Indicator](../../../functional_block/indicator/README.md) | 6 | 86% |
+| [Rail bypass](../../../functional_block/power_supply/bypass/README.md) | 5 | 71% |
+| [Power circuits](../../../functional_block/power_supply/README.md) | 2 | 29% |
 
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
+## [Examples · 7](../../../../parts/board_pattern_analog_adc/example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MCP3421 ADC · 037c7e](../../../../parts/oomp_project_github_adafruit_adafruit_mcp3421_18_bit_adc_pcb_adafruit_mcp3421_adc_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_mcp3421_18_bit_adc_pcb_adafruit_mcp3421_adc_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit ADS1015 ADC STEMMA QT · 04b716](../../../../parts/oomp_project_github_adafruit_ads1_x15_breakout_board_pcbs_adafruit_ads1015_adc_stemma_qt_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_ads1_x15_breakout_board_pcbs_adafruit_ads1015_adc_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit ADS1115 ADC STEMMA QT · 5e1955](../../../../parts/oomp_project_github_adafruit_ads1_x15_breakout_board_pcbs_adafruit_ads1115_adc_stemma_qt_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_ads1_x15_breakout_board_pcbs_adafruit_ads1115_adc_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit ADS7830 Breakout PCB · 0ad2ba](../../../../parts/oomp_project_github_adafruit_adafruit_ads7830_pcb_adafruit_ads7830_breakout_pcb_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_ads7830_pcb_adafruit_ads7830_breakout_pcb_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit HX711 ADC Breakout · 63ac24](../../../../parts/oomp_project_github_adafruit_adafruit_hx711_24_bit_adc_pcb_adafruit_hx711_adc_breakout_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_hx711_24_bit_adc_pcb_adafruit_hx711_adc_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit NAU7802 Breakout · 8afcd2](../../../../parts/oomp_project_github_adafruit_adafruit_nau7802_pcb_adafruit_nau7802_breakout_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_nau7802_pcb_adafruit_nau7802_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic Scale · 53c111](../../../../parts/oomp_project_github_sparkfun_qwiic_scale_qwiic_scale_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_qwiic_scale_qwiic_scale_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_analog_adc/example/example_0001/README.md) · Adafruit MCP3421 ADC · 037c7e
+- [example_0002](../../../../parts/board_pattern_analog_adc/example/example_0002/README.md) · Adafruit ADS1015 ADC STEMMA QT · 04b716
+- [example_0003](../../../../parts/board_pattern_analog_adc/example/example_0003/README.md) · Adafruit ADS7830 Breakout PCB · 0ad2ba
+- [example_0004](../../../../parts/board_pattern_analog_adc/example/example_0004/README.md) · Qwiic Scale · 53c111
+- [example_0005](../../../../parts/board_pattern_analog_adc/example/example_0005/README.md) · Adafruit ADS1115 ADC STEMMA QT · 5e1955
+- [example_0006](../../../../parts/board_pattern_analog_adc/example/example_0006/README.md) · Adafruit HX711 ADC Breakout · 63ac24
+<!-- pattern-examples:end -->

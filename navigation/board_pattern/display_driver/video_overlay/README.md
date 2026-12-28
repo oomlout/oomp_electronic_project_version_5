@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Video overlay
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [display_driver](../README.md) / [video_overlay](README.md)
 
-[board_pattern_display_driver_video_overlay](../../../../parts/board_pattern_display_driver_video_overlay/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_display_driver_video_overlay/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_display_driver_video_overlay/README_AI.md)
 
-[![Example from f6adaf](../../../../parts/oomp_project_github_sparkfun_on_screen_display_breakout_max7456_spark_fun_on_screen_display_max7456_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_on_screen_display_breakout_max7456_spark_fun_on_screen_display_max7456_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_display_driver_video_overlay/pattern.svg" width="390" alt="Video overlay observed module frequencies">](../../../../parts/board_pattern_display_driver_video_overlay/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_on_screen_display_breakout_max7456_spark_fun_on_screen_display_max7456_current/oomp_normalized/presentation/module_square.svg" width="390" alt="f6adaf board example">](../../../../parts/board_pattern_display_driver_video_overlay/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_display_driver_video_overlay/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun On Screen Display MAX7456 · f6adaf](../../../../parts/oomp_project_github_sparkfun_on_screen_display_breakout_max7456_spark_fun_on_screen_display_max7456_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_on_screen_display_breakout_max7456_spark_fun_on_screen_display_max7456_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_display_driver_video_overlay/example/example_0001/README.md) · Spark Fun On Screen Display MAX7456 · f6adaf
+<!-- pattern-examples:end -->

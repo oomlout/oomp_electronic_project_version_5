@@ -1,23 +1,16 @@
+<!-- pattern-examples:start -->
+# UART
 
+[board_pattern](../../README.md) / [interface](../README.md) / [uart](README.md)
 
-<!-- catalogue-blocks:start -->
-# Uart
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_interface_uart/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_interface_uart/README_AI.md)
 
-**1 boards** · 1 examples · No ideal selected
+[<img src="../../../../parts/board_pattern_interface_uart/pattern.svg" width="390" alt="UART observed module frequencies">](../../../../parts/board_pattern_interface_uart/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_edison_uart_block_uart_block_current/oomp_normalized/presentation/module_square.svg" width="390" alt="754d32 board example">](../../../../parts/board_pattern_interface_uart/example/example_0001/README.md)
 
-[board_pattern_interface_uart](../../../../parts/board_pattern_interface_uart/README.md)
+<!-- square:end -->
 
-[![Example from 754d32](../../../../parts/oomp_project_github_sparkfun_edison_uart_block_uart_block_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_edison_uart_block_uart_block_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/board_pattern_interface_uart/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [UART Block · 754d32](../../../../parts/oomp_project_github_sparkfun_edison_uart_block_uart_block_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_edison_uart_block_uart_block_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_interface_uart/example/example_0001/README.md) · UART Block · 754d32
+<!-- pattern-examples:end -->

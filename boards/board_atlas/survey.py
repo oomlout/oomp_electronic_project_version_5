@@ -48,7 +48,7 @@ def blocks(data):
             yield from blocks(item)
 
 
-def inspect(entry):
+def inspect(entry, *, raw=False):
     key = entry["id"]
     b = base(key)
     info, manifest, sources = definitions(key)
@@ -95,7 +95,8 @@ def inspect(entry):
             assets["thumbnail"] = path
             break
     block_file = "analysis/functional_blocks.yaml"
-    data = load(b/block_file) if (b/block_file).is_file() else {}
+    payload = (b/block_file).read_bytes() if (b/block_file).is_file() else b""
+    data = json.loads(payload) if payload.lstrip().startswith(b"{") else (load(b/block_file) if payload else {})
     if data:
         assets["blocks"] = block_file
     part_ids = sorted(set(blocks(data)))
@@ -174,6 +175,15 @@ def inspect(entry):
                             "outline_overlay": "pending" if cad.get("outline") else "not applicable"}
     if "atlas" in assets:
         row["applicability"] = record("guide_index", ATLAS+"/evidence.json").get("views", row["applicability"])
+    if raw:
+        return row
+    from .categories.working import enrich
+    return store(enrich(row))
+
+
+def store(row):
+    key=row["id"]
+    b=base(key)
     status = {k: v for k, v in row.items() if k not in ("component", "assets", "gaps")}
     payload = yaml.dump(status, Dumper=getattr(yaml, "CSafeDumper", yaml.SafeDumper),
                         sort_keys=False, allow_unicode=True, width=130)

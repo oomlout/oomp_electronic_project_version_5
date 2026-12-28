@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Displayport
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [display](../README.md) / [displayport](README.md)
 
-[board_pattern_display_displayport](../../../../parts/board_pattern_display_displayport/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_display_displayport/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_display_displayport/README_AI.md)
 
-[![Example from f8eb08](../../../../parts/oomp_project_github_adafruit_adafruit_qualia_driver_pcb_adafruit_qualia_driver_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_qualia_driver_pcb_adafruit_qualia_driver_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_display_displayport/pattern.svg" width="390" alt="Displayport observed module frequencies">](../../../../parts/board_pattern_display_displayport/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_qualia_driver_pcb_adafruit_qualia_driver_current/oomp_normalized/presentation/module_square.svg" width="390" alt="f8eb08 board example">](../../../../parts/board_pattern_display_displayport/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_display_displayport/example/README.md)
 
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Qualia Driver · f8eb08](../../../../parts/oomp_project_github_adafruit_adafruit_qualia_driver_pcb_adafruit_qualia_driver_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_qualia_driver_pcb_adafruit_qualia_driver_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_display_displayport/example/example_0001/README.md) · Adafruit Qualia Driver · f8eb08
+<!-- pattern-examples:end -->

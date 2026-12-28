@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Gnss
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [carrier](../README.md) / [gnss](README.md)
 
-[board_pattern_carrier_gnss](../../../../parts/board_pattern_carrier_gnss/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_carrier_gnss/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_carrier_gnss/README_AI.md)
 
-[![Example from c66d18](../../../../parts/oomp_project_github_sparkfun_micro_mod_gnss_f9_p_carrier_board_f9_p_carrier_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_micro_mod_gnss_f9_p_carrier_board_f9_p_carrier_board_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_carrier_gnss/pattern.svg" width="390" alt="Gnss observed module frequencies">](../../../../parts/board_pattern_carrier_gnss/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_micro_mod_gnss_f9_p_carrier_board_f9_p_carrier_board_current/oomp_normalized/presentation/module_square.svg" width="390" alt="c66d18 board example">](../../../../parts/board_pattern_carrier_gnss/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_carrier_gnss/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [F9 P Carrier Board · c66d18](../../../../parts/oomp_project_github_sparkfun_micro_mod_gnss_f9_p_carrier_board_f9_p_carrier_board_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_micro_mod_gnss_f9_p_carrier_board_f9_p_carrier_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_carrier_gnss/example/example_0001/README.md) · F9 P Carrier Board · c66d18
+<!-- pattern-examples:end -->

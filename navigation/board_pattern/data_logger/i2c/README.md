@@ -1,23 +1,16 @@
+<!-- pattern-examples:start -->
+# I²C
 
+[board_pattern](../../README.md) / [data_logger](../README.md) / [i2c](README.md)
 
-<!-- catalogue-blocks:start -->
-# I2c
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_data_logger_i2c/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_data_logger_i2c/README_AI.md)
 
-**1 boards** · 1 examples · No ideal selected
+[<img src="../../../../parts/board_pattern_data_logger_i2c/pattern.svg" width="390" alt="I²C observed module frequencies">](../../../../parts/board_pattern_data_logger_i2c/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_qwiic_open_log_qwiic_open_log_current/oomp_normalized/presentation/module_square.svg" width="390" alt="eb0a75 board example">](../../../../parts/board_pattern_data_logger_i2c/example/example_0001/README.md)
 
-[board_pattern_data_logger_i2c](../../../../parts/board_pattern_data_logger_i2c/README.md)
+<!-- square:end -->
 
-[![Example from eb0a75](../../../../parts/oomp_project_github_sparkfun_qwiic_open_log_qwiic_open_log_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_qwiic_open_log_qwiic_open_log_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/board_pattern_data_logger_i2c/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic Open Log · eb0a75](../../../../parts/oomp_project_github_sparkfun_qwiic_open_log_qwiic_open_log_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_qwiic_open_log_qwiic_open_log_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_data_logger_i2c/example/example_0001/README.md) · Qwiic Open Log · eb0a75
+<!-- pattern-examples:end -->

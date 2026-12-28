@@ -1,23 +1,16 @@
+<!-- pattern-examples:start -->
+# USB cc
 
+[board_pattern](../../README.md) / [interface](../README.md) / [usb_cc](README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb cc
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_interface_usb_cc/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_interface_usb_cc/README_AI.md)
 
-**1 boards** · 1 examples · No ideal selected
+[<img src="../../../../parts/board_pattern_interface_usb_cc/pattern.svg" width="390" alt="USB cc observed module frequencies">](../../../../parts/board_pattern_interface_usb_cc/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_usb_type_c_cc_resistor_fixer_pcb_adafruit_usb_type_c_cc_resistor_fixer_current/oomp_normalized/presentation/module_square.svg" width="390" alt="2bd33e board example">](../../../../parts/board_pattern_interface_usb_cc/example/example_0001/README.md)
 
-[board_pattern_interface_usb_cc](../../../../parts/board_pattern_interface_usb_cc/README.md)
+<!-- square:end -->
 
-[![Example from 2bd33e](../../../../parts/oomp_project_github_adafruit_adafruit_usb_type_c_cc_resistor_fixer_pcb_adafruit_usb_type_c_cc_resistor_fixer_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_usb_type_c_cc_resistor_fixer_pcb_adafruit_usb_type_c_cc_resistor_fixer_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/board_pattern_interface_usb_cc/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit USB Type C CC Resistor Fixer · 2bd33e](../../../../parts/oomp_project_github_adafruit_adafruit_usb_type_c_cc_resistor_fixer_pcb_adafruit_usb_type_c_cc_resistor_fixer_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_usb_type_c_cc_resistor_fixer_pcb_adafruit_usb_type_c_cc_resistor_fixer_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_interface_usb_cc/example/example_0001/README.md) · Adafruit USB Type C CC Resistor Fixer · 2bd33e
+<!-- pattern-examples:end -->

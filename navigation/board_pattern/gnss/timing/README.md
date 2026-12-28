@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Timing
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [gnss](../README.md) / [timing](README.md)
 
-[board_pattern_gnss_timing](../../../../parts/board_pattern_gnss_timing/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_gnss_timing/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_gnss_timing/README_AI.md)
 
-[![Example from fbd999](../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_mosaic_t_spark_fun_gnss_mosaic_t_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_mosaic_t_spark_fun_gnss_mosaic_t_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_gnss_timing/pattern.svg" width="390" alt="Timing observed module frequencies">](../../../../parts/board_pattern_gnss_timing/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_mosaic_t_spark_fun_gnss_mosaic_t_current/oomp_normalized/presentation/module_square.svg" width="390" alt="fbd999 board example">](../../../../parts/board_pattern_gnss_timing/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_gnss_timing/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Timing GNSS Breakout - mosaic-T · fbd999](../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_mosaic_t_spark_fun_gnss_mosaic_t_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_mosaic_t_spark_fun_gnss_mosaic_t_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_gnss_timing/example/example_0001/README.md) · SparkFun Timing GNSS Breakout - mosaic-T · fbd999
+<!-- pattern-examples:end -->

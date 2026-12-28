@@ -1,24 +1,30 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Fm
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../../README.md) / [radio](../README.md) / [fm](README.md)
 
-[board_pattern_radio_fm](../../../../parts/board_pattern_radio_fm/README.md)
+<!-- square:start -->
+[2 boards in this branch](../../../../parts/board_pattern_radio_fm/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_radio_fm/README_AI.md)
 
-[![Example from 01fa45](../../../../parts/oomp_project_github_sparkfun_qwiic_fm_transceiver_si4721_qwiic_fm_transceiver_si4721_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_qwiic_fm_transceiver_si4721_qwiic_fm_transceiver_si4721_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_radio_fm/pattern.svg" width="390" alt="Fm observed module frequencies">](../../../../parts/board_pattern_radio_fm/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_qwiic_fm_transceiver_si4721_qwiic_fm_transceiver_si4721_current/oomp_normalized/presentation/module_square.svg" width="390" alt="01fa45 board example">](../../../../parts/board_pattern_radio_fm/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [sparkfun](sparkfun/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Audio](../../../functional_block/audio/README.md) | 2 | 100% |
+| [Configuration](../../../functional_block/configuration/README.md) | 2 | 100% |
+| [Connector](../../../functional_block/connector/README.md) | 2 | 100% |
+| [Indicator](../../../functional_block/indicator/README.md) | 2 | 100% |
+| [Rail bypass](../../../functional_block/power_supply/bypass/README.md) | 2 | 100% |
+| [Analog](../../../functional_block/analog/README.md) | 1 | 50% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic FM Transceiver Si4721 · 01fa45](../../../../parts/oomp_project_github_sparkfun_qwiic_fm_transceiver_si4721_qwiic_fm_transceiver_si4721_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_qwiic_fm_transceiver_si4721_qwiic_fm_transceiver_si4721_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [fabfm · b5deec](../../../../parts/oomp_project_github_sparkfun_fab_fm_kit_fabfm_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_fab_fm_kit_fabfm_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 2](../../../../parts/board_pattern_radio_fm/example/README.md)
+
+- [example_0001](../../../../parts/board_pattern_radio_fm/example/example_0001/README.md) · Qwiic FM Transceiver Si4721 · 01fa45
+- [example_0002](../../../../parts/board_pattern_radio_fm/example/example_0002/README.md) · fabfm · b5deec
+<!-- pattern-examples:end -->

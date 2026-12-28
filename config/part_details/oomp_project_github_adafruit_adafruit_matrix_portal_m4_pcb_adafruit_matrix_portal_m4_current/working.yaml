@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 471fbd1411e220429a900e9eaa336e7d6eafc671bca81d0790223cf6acd45adc
+  input_sha256: 2289a04514db4c9dce370a2e4eaa3dbe2e0528ecaaf4abea33f1b46d47cd5ee0
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 6fc21fc4085bbe2bd90891cb1a8eeb805db917a5c83db97d9dc7347db256eea9
   units: mm
@@ -609,7 +609,7 @@ cad:
       - 44.45
   holes:
   - reference: TP1
-    role: shield_mount
+    role: mounting
     x: 58.42
     y: 40.005
     drill_x: 4.25
@@ -658,7 +658,7 @@ cad:
     drill_y: 1.0
     plating: unplated
   - reference: TP2
-    role: shield_mount
+    role: mounting
     x: 58.42
     y: 4.318
     drill_x: 4.25
@@ -745,334 +745,6 @@ cad:
     side: front
     x: 46.895
     y: 37.2415
-  - reference: SENSE0
-    pin: NC1
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 53.295
-    y: 42.4415
-  - reference: SENSE0
-    pin: NC2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 44.495
-    y: 42.4415
-  - reference: X6
-    pin: '1'
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 17.7144
-    y: 7.7508
-  - reference: X6
-    pin: '2'
-    name: 3.3V
-    net: 3.3V
-    description: PCB net, function unverified
-    side: front
-    x: 17.7144
-    y: 9.0208
-  - reference: X6
-    pin: '3'
-    name: ESP_RESET
-    net: ESP_RESET
-    description: Reset (inferred)
-    side: front
-    x: 17.7144
-    y: 10.2908
-  - reference: X6
-    pin: '4'
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 17.7144
-    y: 11.5608
-  - reference: X6
-    pin: '5'
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 17.7144
-    y: 12.8308
-  - reference: X6
-    pin: '6'
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 17.7144
-    y: 14.1008
-  - reference: X6
-    pin: '7'
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 17.7144
-    y: 15.3708
-  - reference: X6
-    pin: '8'
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 17.7144
-    y: 16.6408
-  - reference: X6
-    pin: '9'
-    name: ESP_BUSY
-    net: ESP_BUSY
-    description: PCB net, function unverified
-    side: front
-    x: 17.7144
-    y: 17.9108
-  - reference: X6
-    pin: '10'
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 17.7144
-    y: 19.1808
-  - reference: X6
-    pin: '11'
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 17.7144
-    y: 20.4508
-  - reference: X6
-    pin: '12'
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 17.7144
-    y: 21.7208
-  - reference: X6
-    pin: '13'
-    name: MOSI
-    net: MOSI
-    description: SPI controller data out (inferred)
-    side: front
-    x: 17.7144
-    y: 22.9908
-  - reference: X6
-    pin: '14'
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 17.7144
-    y: 24.2608
-  - reference: X6
-    pin: '15'
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 20.6144
-    y: 25.6508
-  - reference: X6
-    pin: '16'
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 21.8844
-    y: 25.6508
-  - reference: X6
-    pin: '17'
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 23.1544
-    y: 25.6508
-  - reference: X6
-    pin: '18'
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 24.4244
-    y: 25.6508
-  - reference: X6
-    pin: '19'
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 25.6944
-    y: 25.6508
-  - reference: X6
-    pin: '20'
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 26.9644
-    y: 25.6508
-  - reference: X6
-    pin: '21'
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 28.2344
-    y: 25.6508
-  - reference: X6
-    pin: '22'
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 29.5044
-    y: 25.6508
-  - reference: X6
-    pin: '23'
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 30.7744
-    y: 25.6508
-  - reference: X6
-    pin: '24'
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 32.0444
-    y: 25.6508
-  - reference: X6
-    pin: '25'
-    name: ESP_GPIO0
-    net: ESP_GPIO0
-    description: PCB net, function unverified
-    side: front
-    x: 34.9144
-    y: 24.2608
-  - reference: X6
-    pin: '26'
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 34.9144
-    y: 22.9908
-  - reference: X6
-    pin: '27'
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 34.9144
-    y: 21.7208
-  - reference: X6
-    pin: '28'
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 34.9144
-    y: 20.4508
-  - reference: X6
-    pin: '29'
-    name: ESP_CS
-    net: ESP_CS
-    description: Chip select (inferred)
-    side: front
-    x: 34.9144
-    y: 19.1808
-  - reference: X6
-    pin: '30'
-    name: SCK
-    net: SCK
-    description: Serial clock (inferred)
-    side: front
-    x: 34.9144
-    y: 17.9108
-  - reference: X6
-    pin: '31'
-    name: ESP_RTS
-    net: ESP_RTS
-    description: PCB net, function unverified
-    side: front
-    x: 34.9144
-    y: 16.6408
-  - reference: X6
-    pin: '32'
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 34.9144
-    y: 15.3708
-  - reference: X6
-    pin: '33'
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 34.9144
-    y: 14.1008
-  - reference: X6
-    pin: '34'
-    name: ESP_TXD
-    net: ESP_TXD
-    description: PCB net, function unverified
-    side: front
-    x: 34.9144
-    y: 12.8308
-  - reference: X6
-    pin: '35'
-    name: ESP_RXD
-    net: ESP_RXD
-    description: PCB net, function unverified
-    side: front
-    x: 34.9144
-    y: 11.5608
-  - reference: X6
-    pin: '36'
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 34.9144
-    y: 10.2908
-  - reference: X6
-    pin: '37'
-    name: MISO
-    net: MISO
-    description: SPI controller data in (inferred)
-    side: front
-    x: 34.9144
-    y: 9.0208
-  - reference: X6
-    pin: '38'
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 34.9144
-    y: 7.7508
-  - reference: X6
-    pin: P$1
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 26.6544
-    y: 15.4508
   - reference: X5
     pin: A1B12
     name: GND
@@ -1214,7 +886,7 @@ cad:
     name: M1_R1
     net: M1_R1
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 53.65
     y: 13.335
   - reference: X1
@@ -1230,7 +902,7 @@ cad:
     name: M1_G1
     net: M1_G1
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 60.65
     y: 13.335
   - reference: X1
@@ -1246,7 +918,7 @@ cad:
     name: M1_B1
     net: M1_B1
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 53.65
     y: 15.875
   - reference: X1
@@ -1262,7 +934,7 @@ cad:
     name: GND
     net: GND
     description: Ground reference
-    side: front
+    side: back
     x: 60.65
     y: 15.875
   - reference: X1
@@ -1278,7 +950,7 @@ cad:
     name: M1_R2
     net: M1_R2
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 53.65
     y: 18.415
   - reference: X1
@@ -1294,7 +966,7 @@ cad:
     name: M1_G2
     net: M1_G2
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 60.65
     y: 18.415
   - reference: X1
@@ -1310,7 +982,7 @@ cad:
     name: M1_B2
     net: M1_B2
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 53.65
     y: 20.955
   - reference: X1
@@ -1326,7 +998,7 @@ cad:
     name: M1_E8
     net: M1_E8
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 60.65
     y: 20.955
   - reference: X1
@@ -1342,7 +1014,7 @@ cad:
     name: M1_A
     net: M1_A
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 53.65
     y: 23.495
   - reference: X1
@@ -1358,7 +1030,7 @@ cad:
     name: M1_B
     net: M1_B
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 60.65
     y: 23.495
   - reference: X1
@@ -1374,7 +1046,7 @@ cad:
     name: M1_C
     net: M1_C
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 53.65
     y: 26.035
   - reference: X1
@@ -1390,7 +1062,7 @@ cad:
     name: M1_D
     net: M1_D
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 60.65
     y: 26.035
   - reference: X1
@@ -1406,7 +1078,7 @@ cad:
     name: CLK
     net: CLK
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 53.65
     y: 28.575
   - reference: X1
@@ -1422,7 +1094,7 @@ cad:
     name: LAT
     net: LAT
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 60.65
     y: 28.575
   - reference: X1
@@ -1438,7 +1110,7 @@ cad:
     name: OE
     net: OE
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 53.65
     y: 31.115
   - reference: X1
@@ -1454,7 +1126,7 @@ cad:
     name: M1_E16
     net: M1_E16
     description: PCB net, function unverified
-    side: front
+    side: back
     x: 60.65
     y: 31.115
   - reference: X1
@@ -1462,7 +1134,7 @@ cad:
     name: —
     net: ''
     description: No named connection in PCB
-    side: front
+    side: back
     x: 60.65
     y: 10.795
   - reference: X1
@@ -1470,7 +1142,7 @@ cad:
     name: —
     net: ''
     description: No named connection in PCB
-    side: front
+    side: back
     x: 53.65
     y: 10.795
   - reference: X1
@@ -1478,7 +1150,7 @@ cad:
     name: —
     net: ''
     description: No named connection in PCB
-    side: front
+    side: back
     x: 60.65
     y: 33.655
   - reference: X1
@@ -1486,7 +1158,7 @@ cad:
     name: —
     net: ''
     description: No named connection in PCB
-    side: front
+    side: back
     x: 53.65
     y: 33.655
   - reference: CONN1
@@ -1521,22 +1193,6 @@ cad:
     side: front
     x: 12.93
     y: 39.396
-  - reference: CONN1
-    pin: MT1
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 8.63
-    y: 43.296
-  - reference: CONN1
-    pin: MT2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 14.23
-    y: 43.296
   - reference: JP1
     pin: '1'
     name: GND

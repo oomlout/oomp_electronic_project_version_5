@@ -1,9 +1,0 @@
-<!-- block-examples:start -->
-# Analog capacitor
-
-[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
-
-[example_0504 · Adafruit Si471x PCB](../../../../../../parts/functional_block_analog_capacitor/example/example_0504/README.md)
-
-Former path · `functional_block_analog_capacitor_adafruit_adaf_e15d81`
-<!-- block-examples:end -->

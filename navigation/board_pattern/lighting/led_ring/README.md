@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Led ring
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [lighting](../README.md) / [led_ring](README.md)
 
-[board_pattern_lighting_led_ring](../../../../parts/board_pattern_lighting_led_ring/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_lighting_led_ring/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_lighting_led_ring/README_AI.md)
 
-[![Example from 45de4d](../../../../parts/oomp_project_github_sparkfun_led_ring_coder_breakout_led_ring_coder_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_led_ring_coder_breakout_led_ring_coder_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_lighting_led_ring/pattern.svg" width="390" alt="Led ring observed module frequencies">](../../../../parts/board_pattern_lighting_led_ring/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_led_ring_coder_breakout_led_ring_coder_current/oomp_normalized/presentation/module_square.svg" width="390" alt="45de4d board example">](../../../../parts/board_pattern_lighting_led_ring/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_lighting_led_ring/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [LED Ring Coder · 45de4d](../../../../parts/oomp_project_github_sparkfun_led_ring_coder_breakout_led_ring_coder_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_led_ring_coder_breakout_led_ring_coder_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_lighting_led_ring/example/example_0001/README.md) · LED Ring Coder · 45de4d
+<!-- pattern-examples:end -->

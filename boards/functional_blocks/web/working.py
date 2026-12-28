@@ -153,6 +153,7 @@ def pack(result):
 
 
 def pages(results):
+    from ..examples.working import lookup, canonical
     templates=[(HERE/n).read_text(encoding='utf-8') for n in ('page.html','style.css','app.js')]
     template=templates[0].replace('/*STYLE*/',templates[1]).replace('/*APP*/',templates[2])
     aliases=numbers(results)
@@ -163,6 +164,9 @@ def pages(results):
         board,examples=pack(result)
         boards[board['id']]=board
         for b in examples:
+            if b['part']:
+                b['address']=lookup()[b['part']]
+                b['family']=list(canonical(b['levels']))
             b['alias']=f"{aliases[b['part']]} / {b['layout']}" if b['part'] else None
             blocks.append(b)
             groups[b['group']].append(b)

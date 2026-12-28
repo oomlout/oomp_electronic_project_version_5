@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Camera
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../README.md) / [camera](README.md)
 
-[board_pattern_camera](../../../parts/board_pattern_camera/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../parts/board_pattern_camera/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_camera/README_AI.md)
 
-[![Example from 85c8a3](../../../parts/oomp_project_github_adafruit_adafruit_memento_pcb_adafruit_memento_camera_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../parts/oomp_project_github_adafruit_adafruit_memento_pcb_adafruit_memento_camera_board_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../parts/board_pattern_camera/pattern.svg" width="390" alt="Camera observed module frequencies">](../../../parts/board_pattern_camera/pattern.svg) [<img src="../../../parts/oomp_project_github_adafruit_adafruit_memento_pcb_adafruit_memento_camera_board_current/oomp_normalized/presentation/module_square.svg" width="390" alt="85c8a3 board example">](../../../parts/board_pattern_camera_digital/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## More specific patterns
 
-- [digital](digital/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MEMENTO Camera Board · 85c8a3](../../../parts/oomp_project_github_adafruit_adafruit_memento_pcb_adafruit_memento_camera_board_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_memento_pcb_adafruit_memento_camera_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [Digital](digital/README.md) · 1
+<!-- pattern-examples:end -->

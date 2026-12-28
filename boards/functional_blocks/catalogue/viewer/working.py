@@ -16,6 +16,7 @@ def script(data):
 
 
 def payload(d):
+    from ...examples.working import lookup
     parts=d['components']
     cells=[]
     for b in d['blocks']:
@@ -39,7 +40,7 @@ def payload(d):
             r=d.get('routing',{'routes':{}})
             info=r['routes'].get(r.get('aliases',{}).get(n,n),{})
             nets.append([n,b['ports'].get(n,[]),info.get('length_mm'),info.get('vias')])
-        cells.append(dict(id=b['id'],title=b['label'],description=b['description'],path=path,role=b['category_path'],
+        cells.append(dict(id=b['id'],title=b['label'],description=b['description'],path=path,role=b['category_path'],address=lookup().get(b['part_id']),
             color=b['color'],items=items,nets=nets,layout=b['layout'],signature=b['signatures']['circuit'],
             nested=b.get('children',b.get('nested',[]))))
     return dict(title=d['title'],short=d['short'],id=d['project_id'],pattern=d.get('pattern_path',[]),

@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Inertial
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [sensor_breakout](../README.md) / [inertial](README.md)
 
-[board_pattern_sensor_breakout_inertial](../../../../parts/board_pattern_sensor_breakout_inertial/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_sensor_breakout_inertial/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_sensor_breakout_inertial/README_AI.md)
 
-[![Example from d213b9](../../../../parts/oomp_project_github_sparkfun_spark_fun_im19_imu_breakout_spark_fun_im19_imu_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_spark_fun_im19_imu_breakout_spark_fun_im19_imu_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_sensor_breakout_inertial/pattern.svg" width="390" alt="Inertial observed module frequencies">](../../../../parts/board_pattern_sensor_breakout_inertial/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_spark_fun_im19_imu_breakout_spark_fun_im19_imu_breakout_current/oomp_normalized/presentation/module_square.svg" width="390" alt="d213b9 board example">](../../../../parts/board_pattern_sensor_breakout_inertial/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_sensor_breakout_inertial/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun 9DoF IMU Breakout - IM19 · d213b9](../../../../parts/oomp_project_github_sparkfun_spark_fun_im19_imu_breakout_spark_fun_im19_imu_breakout_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_spark_fun_im19_imu_breakout_spark_fun_im19_imu_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_sensor_breakout_inertial/example/example_0001/README.md) · SparkFun 9DoF IMU Breakout - IM19 · d213b9
+<!-- pattern-examples:end -->

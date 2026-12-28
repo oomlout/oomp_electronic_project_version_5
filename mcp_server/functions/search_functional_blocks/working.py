@@ -41,6 +41,7 @@ def working(query: str="", board: str="", pattern: str="", category: str="",
             part: str="", offset: int=0, limit: int=10, status: str="", header_type: str="") -> dict:
     """Find published circuit examples by words, board ID, pattern prefix, role category, function ID or legacy design ID.
     Use functional_block and example_path to find the parent and its numbered example.
+    Pass board and block to get_board_blocks for pins or compare_functional_blocks for differences.
     Returns references, nets, layout, analysis path and catalogue_status. Filter status by complete,
     partial, staged or pilot. board_review can report non-electrical or blocked even with no blocks.
     Set header_type to an exact function such as i2c, spi, uart, supply_control, gpio or unresolved.
@@ -115,5 +116,6 @@ def working(query: str="", board: str="", pattern: str="", category: str="",
             if not all(term in text for term in tokens):
                 continue
         matches.append((row,phase))
-    return dict(total=len(matches),offset=offset,items=[dict(row,catalogue_status=phase)
+    return dict(total=len(matches),offset=offset,next_offset=offset+limit if offset+limit<len(matches) else None,
+            items=[dict(row,catalogue_status=phase)
             for row,phase in matches[offset:offset+limit]],board_review=selected)

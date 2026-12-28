@@ -1,29 +1,34 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Spi i2c
 
-**6 boards** · 6 examples · No ideal selected
+[board_pattern](../../README.md) / [display_breakout](../README.md) / [spi_i2c](README.md)
 
-[board_pattern_display_breakout_spi_i2c](../../../../parts/board_pattern_display_breakout_spi_i2c/README.md)
+<!-- square:start -->
+[6 boards in this branch](../../../../parts/board_pattern_display_breakout_spi_i2c/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_display_breakout_spi_i2c/README_AI.md)
 
-[![Example from af6edc](../../../../parts/oomp_project_github_adafruit_adafruit_1_3inch_128x64_mono_oled_pcb_adafruit_1_3_128x64_oled_original_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_1_3inch_128x64_mono_oled_pcb_adafruit_1_3_128x64_oled_original_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_display_breakout_spi_i2c/pattern.svg" width="390" alt="Spi i2c observed module frequencies">](../../../../parts/board_pattern_display_breakout_spi_i2c/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_qwiic_transparent_graphical_oled_spark_fun_transparent_graphical_oled_breakout_current/oomp_normalized/presentation/module_square.svg" width="390" alt="0cb288 board example">](../../../../parts/board_pattern_display_breakout_spi_i2c/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
+Most frequent functions across 6 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Configuration](../../../functional_block/configuration/README.md) | 6 | 100% |
+| [Connector](../../../functional_block/connector/README.md) | 6 | 100% |
+| [Power circuits](../../../functional_block/power_supply/README.md) | 6 | 100% |
+| [Rail bypass](../../../functional_block/power_supply/bypass/README.md) | 6 | 100% |
+| [Display](../../../functional_block/display/README.md) | 5 | 83% |
+| [Indicator](../../../functional_block/indicator/README.md) | 5 | 83% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit 1.3 128x64 OLED Original · af6edc](../../../../parts/oomp_project_github_adafruit_adafruit_1_3inch_128x64_mono_oled_pcb_adafruit_1_3_128x64_oled_original_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_1_3inch_128x64_mono_oled_pcb_adafruit_1_3_128x64_oled_original_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit 1.3in 128x64 OLED STEMMA QT · f2a7ab](../../../../parts/oomp_project_github_adafruit_adafruit_1_3inch_128x64_mono_oled_pcb_adafruit_1_3in_128x64_oled_stemma_qt_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_1_3inch_128x64_mono_oled_pcb_adafruit_1_3in_128x64_oled_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Grayscale 1.5 inch 128x128 OLED · 480c7c](../../../../parts/oomp_project_github_adafruit_adafruit_grayscale_1_5_inch_128x128_oled_pcb_adafruit_grayscale_1_5_inch_128x128_oled_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_grayscale_1_5_inch_128x128_oled_pcb_adafruit_grayscale_1_5_inch_128x128_oled_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Monochrome 1.12in 128x128 OLED · ee9b72](../../../../parts/oomp_project_github_adafruit_adafruit_1_12in_128x128_oled_pcb_adafruit_monochrome_1_12in_128x128_oled_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_1_12in_128x128_oled_pcb_adafruit_monochrome_1_12in_128x128_oled_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Transparent Graphical OLED Breakout · 0cb288](../../../../parts/oomp_project_github_sparkfun_qwiic_transparent_graphical_oled_spark_fun_transparent_graphical_oled_breakout_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_qwiic_transparent_graphical_oled_spark_fun_transparent_graphical_oled_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [SparkFun Qwiic OLED Display (1.5 in., 128x128) · e95960](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_oled_1_5in_spark_fun_qwiic_oled_1_5in_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_oled_1_5in_spark_fun_qwiic_oled_1_5in_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 6](../../../../parts/board_pattern_display_breakout_spi_i2c/example/README.md)
+
+- [example_0001](../../../../parts/board_pattern_display_breakout_spi_i2c/example/example_0001/README.md) · Spark Fun Transparent Graphical OLED Breakout · 0cb288
+- [example_0002](../../../../parts/board_pattern_display_breakout_spi_i2c/example/example_0002/README.md) · Adafruit Grayscale 1.5 inch 128x128 OLED · 480c7c
+- [example_0003](../../../../parts/board_pattern_display_breakout_spi_i2c/example/example_0003/README.md) · Adafruit 1.3 128x64 OLED Original · af6edc
+- [example_0004](../../../../parts/board_pattern_display_breakout_spi_i2c/example/example_0004/README.md) · SparkFun Qwiic OLED Display (1.5 in., 128x128) · e95960
+- [example_0005](../../../../parts/board_pattern_display_breakout_spi_i2c/example/example_0005/README.md) · Adafruit Monochrome 1.12in 128x128 OLED · ee9b72
+- [example_0006](../../../../parts/board_pattern_display_breakout_spi_i2c/example/example_0006/README.md) · Adafruit 1.3in 128x64 OLED STEMMA QT · f2a7ab
+<!-- pattern-examples:end -->

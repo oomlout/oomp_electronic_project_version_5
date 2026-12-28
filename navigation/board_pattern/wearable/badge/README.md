@@ -1,25 +1,30 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Badge
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../../README.md) / [wearable](../README.md) / [badge](README.md)
 
-[board_pattern_wearable_badge](../../../../parts/board_pattern_wearable_badge/README.md)
+<!-- square:start -->
+[2 boards in this branch](../../../../parts/board_pattern_wearable_badge/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_wearable_badge/README_AI.md)
 
-[![Example from e2dc2f](../../../../parts/oomp_project_github_adafruit_blm_badge_pcb_blm_badge_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_blm_badge_pcb_blm_badge_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_wearable_badge/pattern.svg" width="390" alt="Badge observed module frequencies">](../../../../parts/board_pattern_wearable_badge/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_interactive_badges_interactive_spark_fun_badge_current/oomp_normalized/presentation/module_square.svg" width="390" alt="6b1106 board example">](../../../../parts/board_pattern_wearable_badge/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Audio](../../../functional_block/audio/README.md) | 2 | 100% |
+| [Connector](../../../functional_block/connector/README.md) | 2 | 100% |
+| [Controller](../../../functional_block/controller/README.md) | 2 | 100% |
+| [Indicator](../../../functional_block/indicator/README.md) | 2 | 100% |
+| [Input](../../../functional_block/input/README.md) | 2 | 100% |
+| [Power circuits](../../../functional_block/power_supply/README.md) | 2 | 100% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [BLM Badge · e2dc2f](../../../../parts/oomp_project_github_adafruit_blm_badge_pcb_blm_badge_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_blm_badge_pcb_blm_badge_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Interactive Spark Fun Badge · 6b1106](../../../../parts/oomp_project_github_sparkfun_interactive_badges_interactive_spark_fun_badge_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_interactive_badges_interactive_spark_fun_badge_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 2](../../../../parts/board_pattern_wearable_badge/example/README.md)
+
+- [example_0001](../../../../parts/board_pattern_wearable_badge/example/example_0001/README.md) · Interactive Spark Fun Badge · 6b1106
+- [example_0002](../../../../parts/board_pattern_wearable_badge/example/example_0002/README.md) · BLM Badge · e2dc2f
+<!-- pattern-examples:end -->

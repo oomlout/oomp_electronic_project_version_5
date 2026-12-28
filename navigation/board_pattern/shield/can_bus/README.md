@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Can bus
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [shield](../README.md) / [can_bus](README.md)
 
-[board_pattern_shield_can_bus](../../../../parts/board_pattern_shield_can_bus/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_shield_can_bus/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_shield_can_bus/README_AI.md)
 
-[![Example from fbb75d](../../../../parts/oomp_project_github_sparkfun_can_bus_shield_spark_fun_can_bus_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_can_bus_shield_spark_fun_can_bus_shield_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_shield_can_bus/pattern.svg" width="390" alt="Can bus observed module frequencies">](../../../../parts/board_pattern_shield_can_bus/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_can_bus_shield_spark_fun_can_bus_shield_current/oomp_normalized/presentation/module_square.svg" width="390" alt="fbb75d board example">](../../../../parts/board_pattern_shield_can_bus/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_shield_can_bus/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun CAN Bus Shield · fbb75d](../../../../parts/oomp_project_github_sparkfun_can_bus_shield_spark_fun_can_bus_shield_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_can_bus_shield_spark_fun_can_bus_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_shield_can_bus/example/example_0001/README.md) · Spark Fun CAN Bus Shield · fbb75d
+<!-- pattern-examples:end -->

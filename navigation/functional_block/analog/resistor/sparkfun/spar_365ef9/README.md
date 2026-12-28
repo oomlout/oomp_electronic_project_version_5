@@ -1,9 +1,0 @@
-<!-- block-examples:start -->
-# Analog resistor
-
-[Parent function](../../../../../../parts/functional_block_analog_resistor/README.md) · [All examples](../../../../../../parts/functional_block_analog_resistor/example/README.md)
-
-[example_0646 · Spark Fun APDS 9960 RGB and Gesture Sensor](../../../../../../parts/functional_block_analog_resistor/example/example_0646/README.md)
-
-Former path · `functional_block_analog_resistor_sparkfun_spar_365ef9`
-<!-- block-examples:end -->

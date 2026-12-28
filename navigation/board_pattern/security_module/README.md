@@ -1,26 +1,32 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Security module
 
-**3 boards** · 3 examples · No ideal selected
+[board_pattern](../README.md) / [security_module](README.md)
 
-[board_pattern_security_module](../../../parts/board_pattern_security_module/README.md)
+<!-- square:start -->
+[3 boards in this branch](../../../parts/board_pattern_security_module/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_security_module/README_AI.md)
 
-[![Example from af098b](../../../parts/oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/oomp_normalized/presentation/functional_blocks.png)](../../../parts/oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../parts/board_pattern_security_module/pattern.svg" width="390" alt="Security module observed module frequencies">](../../../parts/board_pattern_security_module/pattern.svg) [<img src="../../../parts/oomp_project_github_sparkfun_spark_fun_cryptographic_co_processor_breakout_atecc508_a_qwiic_spark_fun_cryptographic_co_processor_atecc508_a_current/oomp_normalized/presentation/module_square.svg" width="390" alt="4a065c board example">](../../../parts/board_pattern_security_module/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [sparkfun](sparkfun/README.md)
-- [spi](spi/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Communication](../../functional_block/communication/README.md) | 2 | 100% |
+| [Connector](../../functional_block/connector/README.md) | 2 | 100% |
+| [Indicator](../../functional_block/indicator/README.md) | 2 | 100% |
+| [Security](../../functional_block/security/README.md) | 2 | 100% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Electrolama 12-pin SPI TPM A1 · af098b](../../../parts/oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/README.md) | [B1](../../../parts/oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Cryptographic Co processor ATECC508 A · 4a065c](../../../parts/oomp_project_github_sparkfun_spark_fun_cryptographic_co_processor_breakout_atecc508_a_qwiic_spark_fun_cryptographic_co_processor_atecc508_a_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_spark_fun_cryptographic_co_processor_breakout_atecc508_a_qwiic_spark_fun_cryptographic_co_processor_atecc508_a_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Cryptographic Co processor ATECC608 A · d2f3f0](../../../parts/oomp_project_github_sparkfun_spark_fun_cryptographic_co_processor_breakout_atecc608_a_qwiic_spark_fun_cryptographic_co_processor_atecc608_a_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_spark_fun_cryptographic_co_processor_breakout_atecc608_a_qwiic_spark_fun_cryptographic_co_processor_atecc608_a_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 2](../../../parts/board_pattern_security_module/example/README.md)
+
+- [example_0001](../../../parts/board_pattern_security_module/example/example_0001/README.md) · Spark Fun Cryptographic Co processor ATECC508 A · 4a065c
+- [example_0002](../../../parts/board_pattern_security_module/example/example_0002/README.md) · Spark Fun Cryptographic Co processor ATECC608 A · d2f3f0
+
+## More specific patterns
+
+- [SPI](spi/README.md) · 1
+<!-- pattern-examples:end -->

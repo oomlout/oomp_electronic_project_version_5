@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Bus adapter
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [interface](../README.md) / [bus_adapter](README.md)
 
-[board_pattern_interface_bus_adapter](../../../../parts/board_pattern_interface_bus_adapter/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_interface_bus_adapter/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_interface_bus_adapter/README_AI.md)
 
-[![Example from 347e59](../../../../parts/oomp_project_github_sparkfun_bus_pirate_bus_piratea_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_bus_pirate_bus_piratea_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_interface_bus_adapter/pattern.svg" width="390" alt="Bus adapter observed module frequencies">](../../../../parts/board_pattern_interface_bus_adapter/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_bus_pirate_bus_piratea_current/oomp_normalized/presentation/module_square.svg" width="390" alt="347e59 board example">](../../../../parts/board_pattern_interface_bus_adapter/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_interface_bus_adapter/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Bus Piratea · 347e59](../../../../parts/oomp_project_github_sparkfun_bus_pirate_bus_piratea_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_bus_pirate_bus_piratea_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_interface_bus_adapter/example/example_0001/README.md) · Bus Piratea · 347e59
+<!-- pattern-examples:end -->

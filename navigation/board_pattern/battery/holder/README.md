@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Holder
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [battery](../README.md) / [holder](README.md)
 
-[board_pattern_battery_holder](../../../../parts/board_pattern_battery_holder/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_battery_holder/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_battery_holder/README_AI.md)
 
-[![Example from 0b5f7d](../../../../parts/oomp_project_github_sparkfun_myo_ware_power_shield_myo_ware_power_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_myo_ware_power_shield_myo_ware_power_shield_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_battery_holder/pattern.svg" width="390" alt="Holder observed module frequencies">](../../../../parts/board_pattern_battery_holder/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_myo_ware_power_shield_myo_ware_power_shield_current/oomp_normalized/presentation/module_square.svg" width="390" alt="0b5f7d board example">](../../../../parts/board_pattern_battery_holder/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_battery_holder/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Myo Ware Power Shield · 0b5f7d](../../../../parts/oomp_project_github_sparkfun_myo_ware_power_shield_myo_ware_power_shield_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_myo_ware_power_shield_myo_ware_power_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_battery_holder/example/example_0001/README.md) · Myo Ware Power Shield · 0b5f7d
+<!-- pattern-examples:end -->

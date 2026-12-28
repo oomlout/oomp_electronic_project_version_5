@@ -1,34 +1,36 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Analog converter
 
-**9 boards** · 9 examples · No ideal selected
+[board_pattern](../README.md) / [analog_converter](README.md)
 
-[board_pattern_analog_converter](../../../parts/board_pattern_analog_converter/README.md)
+<!-- square:start -->
+[9 boards in this branch](../../../parts/board_pattern_analog_converter/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_analog_converter/README_AI.md)
 
-[![Example from edd1bf](../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_12_bit_adc_4_channel_ads1015_spark_fun_qwiic_12_bit_adc_4_channel_ads1015_current/oomp_normalized/presentation/functional_blocks.png)](../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_12_bit_adc_4_channel_ads1015_spark_fun_qwiic_12_bit_adc_4_channel_ads1015_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../parts/board_pattern_analog_converter/pattern.svg" width="390" alt="Analog converter observed module frequencies">](../../../parts/board_pattern_analog_converter/pattern.svg) [<img src="../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_dac_mcp4725_mcp4725_breakout_qwiic_current/oomp_normalized/presentation/module_square.svg" width="390" alt="2494f5 board example">](../../../parts/board_pattern_analog_converter/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](adafruit/README.md)
-- [dac](dac/README.md)
-- [i2c](i2c/README.md)
-- [sparkfun](sparkfun/README.md)
+Most frequent functions across 3 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../functional_block/analog/README.md) | 3 | 100% |
+| [Communication](../../functional_block/communication/README.md) | 3 | 100% |
+| [Configuration](../../functional_block/configuration/README.md) | 3 | 100% |
+| [Connector](../../functional_block/connector/README.md) | 3 | 100% |
+| [Indicator](../../functional_block/indicator/README.md) | 2 | 67% |
+| [Rail bypass](../../functional_block/power_supply/bypass/README.md) | 2 | 67% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Qwiic 12 Bit ADC 4 Channel ADS1015 · edd1bf](../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_12_bit_adc_4_channel_ads1015_spark_fun_qwiic_12_bit_adc_4_channel_ads1015_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_12_bit_adc_4_channel_ads1015_spark_fun_qwiic_12_bit_adc_4_channel_ads1015_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit MCP4725 Original · 57b293](../../../parts/oomp_project_github_adafruit_adafruit_mcp4725_pcb_adafruit_mcp4725_original_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_mcp4725_pcb_adafruit_mcp4725_original_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [SparkFun 12-Bit Digital-to-Analog Converter Breakout - MCP4725 (Qwiic) · 2494f5](../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_dac_mcp4725_mcp4725_breakout_qwiic_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_dac_mcp4725_mcp4725_breakout_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit PCF8591 · ede1f3](../../../parts/oomp_project_github_adafruit_adafruit_pcf8591_pcb_adafruit_pcf8591_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_pcf8591_pcb_adafruit_pcf8591_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit GP8403 Breakout Board · 7f8f78](../../../parts/oomp_project_github_adafruit_adafruit_gp8403_breakout_board_pcb_adafruit_gp8403_breakout_board_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_gp8403_breakout_board_pcb_adafruit_gp8403_breakout_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit ADS122 C04 24 Bit ADC · 993167](../../../parts/oomp_project_github_adafruit_adafruit_ads122_c04_24_bit_adc_pcb_adafruit_ads122_c04_24_bit_adc_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_ads122_c04_24_bit_adc_pcb_adafruit_ads122_c04_24_bit_adc_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit ADS7128 8 Channel ADC and GPIO Expander · 362da6](../../../parts/oomp_project_github_adafruit_adafruit_ads7128_8_channel_adc_and_gpio_expander_pcb_adafruit_ads7128_8_channel_adc_and_gpio_expander_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_ads7128_8_channel_adc_and_gpio_expander_pcb_adafruit_ads7128_8_channel_adc_and_gpio_expander_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic ADC ADS1219 · 214b07](../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_adc_ads1219_qwiic_adc_ads1219_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_adc_ads1219_qwiic_adc_ads1219_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [SparkFun Qwiic 24 Bit ADC - 4 Channel (ADS1219) · 6b40b5](../../../parts/oomp_project_github_sparkfun_x_spark_x_adc_ads1219_spark_x_adc_ads1219_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_x_spark_x_adc_ads1219_spark_x_adc_ads1219_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 3](../../../parts/board_pattern_analog_converter/example/README.md)
+
+- [example_0001](../../../parts/board_pattern_analog_converter/example/example_0001/README.md) · SparkFun 12-Bit Digital-to-Analog Converter Breakout - MCP4725 (Qwiic) · 2494f5
+- [example_0002](../../../parts/board_pattern_analog_converter/example/example_0002/README.md) · Adafruit MCP4725 Original · 57b293
+- [example_0003](../../../parts/board_pattern_analog_converter/example/example_0003/README.md) · Spark Fun Qwiic 12 Bit ADC 4 Channel ADS1015 · edd1bf
+
+## More specific patterns
+
+- [DAC](dac/README.md) · 1
+- [I²C](i2c/README.md) · 5
+<!-- pattern-examples:end -->

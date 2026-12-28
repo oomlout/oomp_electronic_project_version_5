@@ -2,6 +2,7 @@
 import hashlib
 import json
 import os
+import time
 from pathlib import Path
 import yaml
 
@@ -44,7 +45,14 @@ def publish(path, data):
     path.parent.mkdir(exist_ok=True, parents=True)
     tmp = path.with_name(path.name + f".{os.getpid()}.tmp")
     tmp.write_bytes(data)
-    tmp.replace(path)
+    for attempt in range(7):
+        try:
+            tmp.replace(path)
+            break
+        except PermissionError:
+            if attempt == 6:
+                raise
+            time.sleep(.05 * 2**attempt)
     return True
 
 

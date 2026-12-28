@@ -10,10 +10,18 @@ const here=location.pathname.includes("/parts/")?"../../":"../";
 const boardURL=b=>full?"#"+b.id:(local?"#"+start:here+"parts/"+b.project+"/functional_blocks.html");
 const link=a=>!local&&hosted&&a.part&&full?here+"parts/"+a.part+"/index.html#"+a.key:"#"+a.key;
 const external=(href,text,cls="")=>`<a class="${cls}" target="_blank" rel="noopener" href="${e(href)}">${e(text)}</a>`;
-const github=path=>navigation+path.join("/");
+const addresses=new Map(blocks.filter(a=>a.address).map(a=>[a.levels.join("_"),a]));
+const github=path=>{
+ const entry=addresses.get(path.join("_"));
+ if(entry)return projectURL+"/tree/main/parts/"+entry.address;
+ const stop=path.findIndex(v=>["sparkfun","adafruit","sparkfun_x","soldered_electronics","dangerousprototypes","electrolama","hanqaqa","jedp"].includes(v));
+ return navigation+(stop<0?path:path.slice(0,stop)).join("/");
+};
 const color=a=>a.color;
 const role=a=>`<strong class="role" style="--role:${color(a)}">${e(a.category)}</strong>`;
 function identity(path){
+ const entry=addresses.get(path.join("_"));
+ if(entry)return identity(entry.family)+" / "+external(github(path),entry.address.split("/").pop());
  return '<span class="identity">'+path.map((name,k)=>external(github(path.slice(0,k+1)),name)).join('_<wbr>')+'</span>'
 }
 const bom=a=>projectURL+"/blob/main/parts/"+boards[a.board].project+"/oomp_normalized/presentation/bom.csv";

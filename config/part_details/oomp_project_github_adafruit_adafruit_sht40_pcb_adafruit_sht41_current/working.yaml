@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 26524a656092050bce78ac31eb406affb0b22b062acb614c486de95e05cdcc2d
+  input_sha256: 76b1c679f7c43f6f5f7e61a2904aea14a9807ba59b3d82274f6e7a03013b5c31
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 3b8f30016e2119293d98c59790aedb73c79f81743bdd39db283693295b49ade6
   units: mm
@@ -392,22 +392,6 @@ cad:
     side: front
     x: 5.181
     y: 10.39
-  - reference: CONN4
-    pin: MT1
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 1.281
-    y: 6.09
-  - reference: CONN4
-    pin: MT2
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 1.281
-    y: 11.69
   - reference: JP2
     pin: '1'
     name: VCC
@@ -448,38 +432,6 @@ cad:
     side: front
     x: 17.78
     y: 15.24
-  - reference: X1
-    pin: '1'
-    name: SDA_3V
-    net: SDA_3V
-    description: I2C data (inferred)
-    side: front
-    x: 13.4
-    y: 9.29
-  - reference: X1
-    pin: '2'
-    name: SCL_3V
-    net: SCL_3V
-    description: I2C clock (inferred)
-    side: front
-    x: 13.4
-    y: 8.49
-  - reference: X1
-    pin: '3'
-    name: 3.3V
-    net: 3.3V
-    description: PCB net, function unverified
-    side: front
-    x: 12.0
-    y: 8.49
-  - reference: X1
-    pin: '4'
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 12.0
-    y: 9.29
   - reference: CONN3
     pin: '1'
     name: GND
@@ -512,20 +464,4 @@ cad:
     side: front
     x: 20.219
     y: 7.39
-  - reference: CONN3
-    pin: MT1
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 24.119
-    y: 11.69
-  - reference: CONN3
-    pin: MT2
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 24.119
-    y: 6.09
 # END generated CAD

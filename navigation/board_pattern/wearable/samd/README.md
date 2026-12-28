@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Samd
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [wearable](../README.md) / [samd](README.md)
 
-[board_pattern_wearable_samd](../../../../parts/board_pattern_wearable_samd/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_wearable_samd/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_wearable_samd/README_AI.md)
 
-[![Example from e47843](../../../../parts/oomp_project_github_adafruit_adafruit_gemma_m0_pcb_adafruit_gemma_m0_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_gemma_m0_pcb_adafruit_gemma_m0_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_wearable_samd/pattern.svg" width="390" alt="Samd observed module frequencies">](../../../../parts/board_pattern_wearable_samd/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_gemma_m0_pcb_adafruit_gemma_m0_current/oomp_normalized/presentation/module_square.svg" width="390" alt="e47843 board example">](../../../../parts/board_pattern_wearable_samd/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_wearable_samd/example/README.md)
 
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Gemma M0 · e47843](../../../../parts/oomp_project_github_adafruit_adafruit_gemma_m0_pcb_adafruit_gemma_m0_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_gemma_m0_pcb_adafruit_gemma_m0_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_wearable_samd/example/example_0001/README.md) · Adafruit Gemma M0 · e47843
+<!-- pattern-examples:end -->

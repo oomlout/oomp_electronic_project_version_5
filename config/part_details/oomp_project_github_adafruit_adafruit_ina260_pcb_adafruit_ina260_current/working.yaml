@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 038ecf88d546cc1a2eccc5fe663ddd99e91d0d40b9dd4fc3639ade4d79870ebe
+  input_sha256: 2db5eeb2003440360638aa0271f06ed8bb3e87d57a258a9741993421ad6b5aa7
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 8d7724d451a1b0265e740a7ebd2239111a00ea92b27e7110434f723ff8491757
   units: mm
@@ -71,6 +71,13 @@ cad:
     status: unmatched
     oomp_id: null
     candidate: null
+  - reference: X1
+    value: 5.08mm Term
+    footprint: working-import-fps:TERMBLOCK_508_1X2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: mechanical_mounting_hole_1_1_mm_round_plated
   - reference: JP2
     value: ''
     footprint: working-import-fps:1X08_ROUND_70
@@ -306,21 +313,23 @@ cad:
     drill_x: 2.5
     drill_y: 2.5
     plating: plated
+  pins:
   - reference: X1
-    role: shield_mount
+    pin: P$3
+    name: IN+
+    net: IN+
+    description: PCB net, function unverified
+    side: front
     x: 8.893
     y: 3.81
-    drill_x: 1.1
-    drill_y: 1.1
-    plating: plated
   - reference: X1
-    role: shield_mount
+    pin: P$4
+    name: IN-
+    net: IN-
+    description: PCB net, function unverified
+    side: front
     x: 13.973
     y: 3.81
-    drill_x: 1.1
-    drill_y: 1.1
-    plating: plated
-  pins:
   - reference: JP2
     pin: '1'
     name: VCC

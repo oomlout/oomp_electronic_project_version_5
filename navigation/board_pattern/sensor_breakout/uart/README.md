@@ -1,23 +1,16 @@
+<!-- pattern-examples:start -->
+# UART
 
+[board_pattern](../../README.md) / [sensor_breakout](../README.md) / [uart](README.md)
 
-<!-- catalogue-blocks:start -->
-# Uart
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_sensor_breakout_uart/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_sensor_breakout_uart/README_AI.md)
 
-**1 boards** · 1 examples · No ideal selected
+[<img src="../../../../parts/board_pattern_sensor_breakout_uart/pattern.svg" width="390" alt="UART observed module frequencies">](../../../../parts/board_pattern_sensor_breakout_uart/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_polar_heart_rate_monitor_interface_spark_fun_polar_heart_rate_current/oomp_normalized/presentation/module_square.svg" width="390" alt="4ed183 board example">](../../../../parts/board_pattern_sensor_breakout_uart/example/example_0001/README.md)
 
-[board_pattern_sensor_breakout_uart](../../../../parts/board_pattern_sensor_breakout_uart/README.md)
+<!-- square:end -->
 
-[![Example from 4ed183](../../../../parts/oomp_project_github_sparkfun_polar_heart_rate_monitor_interface_spark_fun_polar_heart_rate_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_polar_heart_rate_monitor_interface_spark_fun_polar_heart_rate_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/board_pattern_sensor_breakout_uart/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Polar Heart Rate · 4ed183](../../../../parts/oomp_project_github_sparkfun_polar_heart_rate_monitor_interface_spark_fun_polar_heart_rate_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_polar_heart_rate_monitor_interface_spark_fun_polar_heart_rate_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_sensor_breakout_uart/example/example_0001/README.md) · Spark Fun Polar Heart Rate · 4ed183
+<!-- pattern-examples:end -->

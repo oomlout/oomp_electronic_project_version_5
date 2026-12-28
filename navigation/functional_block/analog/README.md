@@ -7,7 +7,7 @@
 
 ## More specific functions
 
-- [Adc](adc/README.md)
+- [ADC](adc/README.md)
 - [Amplifier](amplifier/README.md)
 - [Capacitor](capacitor/README.md)
 - [Comparator](comparator/README.md)

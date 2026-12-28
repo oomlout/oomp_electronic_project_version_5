@@ -8,9 +8,8 @@ from pathlib import Path
 from .files import INDEX, NAV, REPORT, STATUS, encode, publish
 from .survey import AXES, STATES
 
-FIELDS = ("manufacturer", "function", "interface", "complexity", "component", "form_factor", "gaps", "block_part_id")
-LABELS = ("Manufacturer", "Function", "Interface", "Complexity", "Component",
-          "Form factor", "Documentation gaps", "Block part ID")
+FIELDS = ("manufacturer", "board_pattern", "block_part_id", "interface", "connector_standard", "form_factor", "component_role", "component", "function", "orientation", "complexity", "gaps")
+LABELS = ("Source owner", "Board pattern", "Functional block", "Interface", "Connector standard", "Form factor", "Component role", "Component", "MCP function hint", "Orientation", "Complexity", "Documentation gaps")
 
 
 def md(value):
@@ -88,7 +87,12 @@ def browse(rows, field, title):
             size += len(subset)
             anchor = f"group-{len(batches[-1])+1}"
             batches[-1].append((anchor, name, subset))
-            index.append(f"- [{md(name)}]({len(batches):03}.md#{anchor}) · {start+1}–{start+len(subset)} of {len(members)}")
+            more = ""
+            if name != "Unresolved" and field in {"board_pattern","block_part_id","interface","connector_standard","form_factor","component_role"}:
+                more = f" · [Definition and examples](../../../parts/{name}/README.md)"
+            if field == "component" and name.startswith("electronic_") and name.replace("_","").isalnum():
+                more = f" · [OOMP part](https://oom.lt/{name})"
+            index.append(f"- [{md(name)}]({len(batches):03}.md#{anchor}) · {start+1}–{start+len(subset)} of {len(members)}"+more)
     for i, batch in enumerate(batches, 1):
         lines = [f"# {title}", "", "[All groups](README.md) · [Atlas](../README.md)", "",
                  "Interface, form and complexity are inferred. Manufacturer is the repository owner.", ""]
@@ -112,7 +116,16 @@ def catalogue(rows):
              "[Documentation coverage](../../report/board_atlas/README.md) · [Terra guide](../../boards/board_atlas/README.md)",
              "", "Open index.html in a local checkout. Search includes component IDs and board revisions. "
              "Manufacturer uses the source owner. Function tags retain MCP provenance. Interfaces, complexity and form factors are inferred.",
-             "", "## Browse", ""]
+             "", "## Browse by design question", "",
+             "| Question | Part family | Example |","|---|---|---|",
+             "| What kind of board is this? | [Board pattern](../board_pattern/README.md) | [I²C sensor breakout](../../parts/board_pattern_sensor_breakout_i2c/README.md) |",
+             "| Which circuit does the work? | [Functional block](../functional_block/README.md) | [Linear regulator](../../parts/functional_block_power_supply_linear_regulator/README.md) |",
+             "| How does it communicate? | [Interface](../interface/README.md) | [I²C](../../parts/interface_digital_i2c/README.md) |",
+             "| Which footprint does it fit? | [Form factor](../form_factor/README.md) | [Arduino Uno](../../parts/form_factor_arduino_uno/README.md) |",
+             "| How are the contacts arranged? | [Connector standard](../connector_standard/README.md) | [Qwiic](../../parts/connector_standard_i2c_qwiic/README.md) |",
+             "| Why is this component here? | [Component role](../component_role/README.md) | [Input bypass](../../parts/component_role_power_supply_input_bypass_capacitor/README.md) |",
+             "", "[![Examples of the four part families](../../report/board_atlas/categories.png)](../../report/board_atlas/categories.png)",
+             "", "## Board lists and filters", ""]
     for field, label in zip(FIELDS, LABELS):
         n = browse(rows, field, label)
         lines.append(f"- [{label}]({field}/README.md) · {n:,} groups")

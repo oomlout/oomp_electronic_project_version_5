@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Artemis
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [mcu_breakout](../README.md) / [artemis](README.md)
 
-[board_pattern_mcu_breakout_artemis](../../../../parts/board_pattern_mcu_breakout_artemis/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_mcu_breakout_artemis/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_mcu_breakout_artemis/README_AI.md)
 
-[![Example from a081ce](../../../../parts/oomp_project_github_sparkfun_artemis_dev_kit_artemis_dev_kit_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_artemis_dev_kit_artemis_dev_kit_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_mcu_breakout_artemis/pattern.svg" width="390" alt="Artemis observed module frequencies">](../../../../parts/board_pattern_mcu_breakout_artemis/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_artemis_dev_kit_artemis_dev_kit_current/oomp_normalized/presentation/module_square.svg" width="390" alt="a081ce board example">](../../../../parts/board_pattern_mcu_breakout_artemis/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_mcu_breakout_artemis/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Artemis Dev Kit · a081ce](../../../../parts/oomp_project_github_sparkfun_artemis_dev_kit_artemis_dev_kit_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_artemis_dev_kit_artemis_dev_kit_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_mcu_breakout_artemis/example/example_0001/README.md) · Artemis Dev Kit · a081ce
+<!-- pattern-examples:end -->

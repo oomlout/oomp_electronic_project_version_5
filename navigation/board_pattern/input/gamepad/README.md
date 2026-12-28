@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Gamepad
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [input](../README.md) / [gamepad](README.md)
 
-[board_pattern_input_gamepad](../../../../parts/board_pattern_input_gamepad/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_input_gamepad/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_input_gamepad/README_AI.md)
 
-[![Example from 26d0b0](../../../../parts/oomp_project_github_adafruit_adafruit_mini_i2_c_gamepad_pcb_gamepad_seesaw_qt_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_mini_i2_c_gamepad_pcb_gamepad_seesaw_qt_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_input_gamepad/pattern.svg" width="390" alt="Gamepad observed module frequencies">](../../../../parts/board_pattern_input_gamepad/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_mini_i2_c_gamepad_pcb_gamepad_seesaw_qt_current/oomp_normalized/presentation/module_square.svg" width="390" alt="26d0b0 board example">](../../../../parts/board_pattern_input_gamepad_i2c/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## More specific patterns
 
-- [i2c](i2c/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Gamepad Seesaw QT · 26d0b0](../../../../parts/oomp_project_github_adafruit_adafruit_mini_i2_c_gamepad_pcb_gamepad_seesaw_qt_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_mini_i2_c_gamepad_pcb_gamepad_seesaw_qt_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [I²C](i2c/README.md) · 1
+<!-- pattern-examples:end -->

@@ -1,24 +1,30 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Codec
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../../README.md) / [audio](../README.md) / [codec](README.md)
 
-[board_pattern_audio_codec](../../../../parts/board_pattern_audio_codec/README.md)
+<!-- square:start -->
+[2 boards in this branch](../../../../parts/board_pattern_audio_codec/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_audio_codec/README_AI.md)
 
-[![Example from e029f8](../../../../parts/oomp_project_github_adafruit_adafruit_vs1053_breakout_pcb_adafruit_vs1053_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_vs1053_breakout_pcb_adafruit_vs1053_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_audio_codec/pattern.svg" width="390" alt="Codec observed module frequencies">](../../../../parts/board_pattern_audio_codec/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_vs1053_breakout_pcb_adafruit_vs1053_breakout_current/oomp_normalized/presentation/module_square.svg" width="390" alt="e029f8 board example">](../../../../parts/board_pattern_audio_codec/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](adafruit/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../../functional_block/analog/README.md) | 2 | 100% |
+| [Audio](../../../functional_block/audio/README.md) | 2 | 100% |
+| [Clock](../../../functional_block/clock/README.md) | 2 | 100% |
+| [Configuration](../../../functional_block/configuration/README.md) | 2 | 100% |
+| [Connector](../../../functional_block/connector/README.md) | 2 | 100% |
+| [Power circuits](../../../functional_block/power_supply/README.md) | 2 | 100% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit VS1053 Breakout · e029f8](../../../../parts/oomp_project_github_adafruit_adafruit_vs1053_breakout_pcb_adafruit_vs1053_breakout_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_vs1053_breakout_pcb_adafruit_vs1053_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Voice Bonnet · e32465](../../../../parts/oomp_project_github_adafruit_adafruit_voice_bonnet_pcb_adafruit_voice_bonnet_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_voice_bonnet_pcb_adafruit_voice_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_003 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 2](../../../../parts/board_pattern_audio_codec/example/README.md)
+
+- [example_0001](../../../../parts/board_pattern_audio_codec/example/example_0001/README.md) · Adafruit VS1053 Breakout · e029f8
+- [example_0002](../../../../parts/board_pattern_audio_codec/example/example_0002/README.md) · Adafruit Voice Bonnet · e32465
+<!-- pattern-examples:end -->

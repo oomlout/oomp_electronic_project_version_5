@@ -1,70 +1,45 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Driver
 
-**39 boards** · 39 examples · No ideal selected
+[board_pattern](../README.md) / [driver](README.md)
 
-[board_pattern_driver](../../../parts/board_pattern_driver/README.md)
+<!-- square:start -->
+[39 boards in this branch](../../../parts/board_pattern_driver/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_driver/README_AI.md)
 
-[![Example from 136941](../../../parts/oomp_project_github_adafruit_adafruit_drv2605_pcb_adafruit_drv2605_l_stemma_qt_current/oomp_normalized/presentation/functional_blocks.png)](../../../parts/oomp_project_github_adafruit_adafruit_drv2605_pcb_adafruit_drv2605_l_stemma_qt_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../parts/board_pattern_driver/pattern.svg" width="390" alt="Driver observed module frequencies">](../../../parts/board_pattern_driver/pattern.svg) [<img src="../../../parts/oomp_project_github_sparkfun_raspi_robot_raspi_robot_board_current/oomp_normalized/presentation/module_square.svg" width="390" alt="089c8d board example">](../../../parts/board_pattern_driver/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](adafruit/README.md)
-- [bldc](bldc/README.md)
-- [i2c](i2c/README.md)
-- [motor](motor/README.md)
-- [motor_shield](motor_shield/README.md)
-- [pwm](pwm/README.md)
-- [servo](servo/README.md)
-- [solenoid](solenoid/README.md)
-- [sparkfun](sparkfun/README.md)
-- [stepper](stepper/README.md)
+Most frequent functions across 14 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../functional_block/connector/README.md) | 14 | 100% |
+| [Drive](../../functional_block/drive/README.md) | 12 | 86% |
+| [Analog](../../functional_block/analog/README.md) | 8 | 57% |
+| [Indicator](../../functional_block/indicator/README.md) | 5 | 36% |
+| [Communication](../../functional_block/communication/README.md) | 3 | 21% |
+| [Rail bypass](../../functional_block/power_supply/bypass/README.md) | 2 | 14% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit DRV2605 L STEMMA QT · 136941](../../../parts/oomp_project_github_adafruit_adafruit_drv2605_pcb_adafruit_drv2605_l_stemma_qt_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_drv2605_pcb_adafruit_drv2605_l_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit MOSFET Driver STEMMA Breakout · 805be8](../../../parts/oomp_project_github_adafruit_adafruit_mosfet_driver_stemma_pcb_adafruit_mosfet_driver_stemma_breakout_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_mosfet_driver_stemma_pcb_adafruit_mosfet_driver_stemma_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit DRV2605 L · 8684d9](../../../parts/oomp_project_github_adafruit_adafruit_drv2605_pcb_adafruit_drv2605_l_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_drv2605_pcb_adafruit_drv2605_l_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [CP Solenoid3 · 8697da](../../../parts/oomp_project_github_adafruit_adafruit_learning_system_guides_cp_solenoid3_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_learning_system_guides_cp_solenoid3_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Lily Pad Vibe Board · e05a59](../../../parts/oomp_project_github_sparkfun_lily_pad_vibe_board_spark_fun_lily_pad_vibe_board_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_lily_pad_vibe_board_spark_fun_lily_pad_vibe_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Spark Fun MOSFET Power Control Kit · d751e2](../../../parts/oomp_project_github_sparkfun_mosfet_power_control_kit_spark_fun_mosfet_power_control_kit_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_mosfet_power_control_kit_spark_fun_mosfet_power_control_kit_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Non Latching Relay Breakout · 38cf35](../../../parts/oomp_project_github_adafruit_adafruit_stemma_non_latching_mini_relay_pcb_adafruit_non_latching_relay_breakout_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_stemma_non_latching_mini_relay_pcb_adafruit_non_latching_relay_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit DRV8871 · 77c2a0](../../../parts/oomp_project_github_adafruit_adafruit_drv8871_breakout_pcb_adafruit_drv8871_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_drv8871_breakout_pcb_adafruit_drv8871_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit TB6612 · 8069ac](../../../parts/oomp_project_github_adafruit_adafruit_tb6612_motor_driver_breakout_pcb_adafruit_tb6612_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_tb6612_motor_driver_breakout_pcb_adafruit_tb6612_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [TMC2209 Camera Slider PCB · a60d16](../../../parts/oomp_project_github_adafruit_adafruit_learning_system_guides_tmc2209_camera_slider_pcb_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_learning_system_guides_tmc2209_camera_slider_pcb_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Haptic Motor Driver DRV2605 L · a6bc7e](../../../parts/oomp_project_github_sparkfun_haptic_motor_driver_haptic_motor_driver_drv2605_l_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_haptic_motor_driver_haptic_motor_driver_drv2605_l_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Full Bridge Motor Driver Breakout L298 N · e9a12b](../../../parts/oomp_project_github_sparkfun_full_bridge_motor_driver_breakout_l298_n_spark_fun_full_bridge_motor_driver_breakout_l298_n_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_full_bridge_motor_driver_breakout_l298_n_spark_fun_full_bridge_motor_driver_breakout_l298_n_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Mini Moto · d5fb5a](../../../parts/oomp_project_github_sparkfun_mini_moto_spark_fun_mini_moto_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_mini_moto_spark_fun_mini_moto_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Raspi Robot Board · 089c8d](../../../parts/oomp_project_github_sparkfun_raspi_robot_raspi_robot_board_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_raspi_robot_raspi_robot_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Beefcake Relay Control Kit · d41792](../../../parts/oomp_project_github_sparkfun_beefcake_relay_control_kit_spark_fun_beefcake_relay_control_kit_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_beefcake_relay_control_kit_spark_fun_beefcake_relay_control_kit_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit A4988 Breakout · f91a07](../../../parts/oomp_project_github_adafruit_adafruit_a4988_breakout_pcb_adafruit_a4988_breakout_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_a4988_breakout_pcb_adafruit_a4988_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit DRV8833 · d66ad8](../../../parts/oomp_project_github_adafruit_adafruit_drv8833_motor_driver_breakout_pcb_adafruit_drv8833_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_drv8833_motor_driver_breakout_pcb_adafruit_drv8833_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit PCA9685 · 741595](../../../parts/oomp_project_github_adafruit_adafruit_16_channel_pwm_servo_driver_pcb_adafruit_pca9685_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_16_channel_pwm_servo_driver_pcb_adafruit_pca9685_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit STSPIN220 Stepper Motor Driver · 6a1dc0](../../../parts/oomp_project_github_adafruit_adafruit_stspin220_stepper_motor_driver_breakout_board_pcb_adafruit_stspin220_stepper_motor_driver_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_stspin220_stepper_motor_driver_breakout_board_pcb_adafruit_stspin220_stepper_motor_driver_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit TMC2209 Stepper Motor Driver · 8fbb61](../../../parts/oomp_project_github_adafruit_adafruit_tmc2209_breakout_pcb_adafruit_tmc2209_stepper_motor_driver_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_tmc2209_breakout_pcb_adafruit_tmc2209_stepper_motor_driver_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Big Easy Driver · 6aaae5](../../../parts/oomp_project_github_sparkfun_big_easy_driver_big_easy_driver_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_big_easy_driver_big_easy_driver_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Easy Driver · 2b196a](../../../parts/oomp_project_github_sparkfun_easy_driver_easy_driver_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_easy_driver_easy_driver_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [L6470 Auto Driver · 3f2b60](../../../parts/oomp_project_github_sparkfun_l6470_auto_driver_l6470_auto_driver_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_l6470_auto_driver_l6470_auto_driver_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Serial Controlled Motor Driver · c0ff5d](../../../parts/oomp_project_github_sparkfun_serial_controlled_motor_driver_serial_controlled_motor_driver_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_serial_controlled_motor_driver_serial_controlled_motor_driver_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Micro Bit Moto Bit · 45b3d3](../../../parts/oomp_project_github_sparkfun_micro_bit_moto_bit_spark_fun_micro_bit_moto_bit_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_micro_bit_moto_bit_spark_fun_micro_bit_moto_bit_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Qwiic Motor Driver · c90630](../../../parts/oomp_project_github_sparkfun_qwiic_motor_driver_spark_fun_qwiic_motor_driver_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_qwiic_motor_driver_spark_fun_qwiic_motor_driver_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun TMC6300 Breakout · a13824](../../../parts/oomp_project_github_sparkfun_spark_fun_three_phase_motor_driver_tmc6300_spark_fun_tmc6300_breakout_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_spark_fun_three_phase_motor_driver_tmc6300_spark_fun_tmc6300_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit I2 C to 8 Channel Solenoid Driver · 8e789c](../../../parts/oomp_project_github_adafruit_adafruit_i2_c_to_8_channel_solenoid_driver_pcb_adafruit_i2_c_to_8_channel_solenoid_driver_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_i2_c_to_8_channel_solenoid_driver_pcb_adafruit_i2_c_to_8_channel_solenoid_driver_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit Motor Shield · 1af156](../../../parts/oomp_project_github_adafruit_adafruit_motor_shield_v2_pcb_adafruit_motor_shield_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_motor_shield_v2_pcb_adafruit_motor_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Pi Servo p HAT · 0a0dcc](../../../parts/oomp_project_github_sparkfun_pi_servo_hat_pi_servo_p_hat_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_pi_servo_hat_pi_servo_p_hat_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Wireless Motor Driver Shield · 2315f0](../../../parts/oomp_project_github_sparkfun_wireless_motor_driver_shield_wireless_motor_driver_shield_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_wireless_motor_driver_shield_wireless_motor_driver_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Ei Bot Board · 3f9f33](../../../parts/oomp_project_github_sparkfun_ei_bot_board_ei_bot_board_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_ei_bot_board_ei_bot_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [ESP32 BLDC Motor Driver · 2ae693](../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_brushless_motor_driver_esp32_bldc_motor_driver_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_brushless_motor_driver_esp32_bldc_motor_driver_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Motor HAT · 2cb754](../../../parts/oomp_project_github_adafruit_adafruit_dc_stepper_motor_hat_pcb_adafruit_motor_hat_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_dc_stepper_motor_hat_pcb_adafruit_motor_hat_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_006 | proposed |
-| [Adafruit Servo HAT · 382da2](../../../parts/oomp_project_github_adafruit_adafruit_servo_hat_bonnet_pcb_adafruit_servo_hat_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_servo_hat_bonnet_pcb_adafruit_servo_hat_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_007 | proposed |
-| [Servo Bonnet · 171381](../../../parts/oomp_project_github_adafruit_adafruit_servo_hat_bonnet_pcb_servo_bonnet_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_servo_hat_bonnet_pcb_servo_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Dual H Bridge Block · 168772](../../../parts/oomp_project_github_sparkfun_edison_h_bridge_block_dual_h_bridge_block_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_edison_h_bridge_block_dual_h_bridge_block_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [PWM Block · 0fade8](../../../parts/oomp_project_github_sparkfun_edison_pwm_block_pwm_block_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_edison_pwm_block_pwm_block_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Ardumoto · 6efdcc](../../../parts/oomp_project_github_sparkfun_ardumoto_motor_driver_shield_spark_fun_ardumoto_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_ardumoto_motor_driver_shield_spark_fun_ardumoto_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 14](../../../parts/board_pattern_driver/example/README.md)
+
+- [example_0001](../../../parts/board_pattern_driver/example/example_0001/README.md) · Raspi Robot Board · 089c8d
+- [example_0002](../../../parts/board_pattern_driver/example/example_0002/README.md) · Adafruit Non Latching Relay Breakout · 38cf35
+- [example_0003](../../../parts/board_pattern_driver/example/example_0003/README.md) · Adafruit DRV8871 · 77c2a0
+- [example_0004](../../../parts/board_pattern_driver/example/example_0004/README.md) · Adafruit MOSFET Driver STEMMA Breakout · 805be8
+- [example_0005](../../../parts/board_pattern_driver/example/example_0005/README.md) · Adafruit TB6612 · 8069ac
+- [example_0006](../../../parts/board_pattern_driver/example/example_0006/README.md) · CP Solenoid3 · 8697da
+
+## More specific patterns
+
+- [Bldc](bldc/README.md) · 1
+- [I²C](i2c/README.md) · 6
+- [Motor](motor/README.md) · 7
+- [Motor shield](motor_shield/README.md) · 2
+- [Pwm](pwm/README.md) · 1
+- [Servo](servo/README.md) · 1
+- [Solenoid](solenoid/README.md) · 1
+- [Stepper](stepper/README.md) · 6
+<!-- pattern-examples:end -->

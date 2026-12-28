@@ -1,26 +1,31 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Cellular
 
-**3 boards** · 3 examples · No ideal selected
+[board_pattern](../../README.md) / [shield](../README.md) / [cellular](README.md)
 
-[board_pattern_shield_cellular](../../../../parts/board_pattern_shield_cellular/README.md)
+<!-- square:start -->
+[3 boards in this branch](../../../../parts/board_pattern_shield_cellular/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_shield_cellular/README_AI.md)
 
-[![Example from a8b1af](../../../../parts/oomp_project_github_adafruit_adafruit_fona_800_shield_pcb_adafruit_fona_800_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_fona_800_shield_pcb_adafruit_fona_800_shield_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_shield_cellular/pattern.svg" width="390" alt="Cellular observed module frequencies">](../../../../parts/board_pattern_shield_cellular/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_mg2639_cellular_shield_mg2639_cellular_shield_current/oomp_normalized/presentation/module_square.svg" width="390" alt="f40de6 board example">](../../../../parts/board_pattern_shield_cellular/example/example_0003/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
+Most frequent functions across 3 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../../functional_block/analog/README.md) | 3 | 100% |
+| [Battery](../../../functional_block/battery/README.md) | 3 | 100% |
+| [Communication](../../../functional_block/communication/README.md) | 3 | 100% |
+| [Configuration](../../../functional_block/configuration/README.md) | 3 | 100% |
+| [Connector](../../../functional_block/connector/README.md) | 3 | 100% |
+| [Indicator](../../../functional_block/indicator/README.md) | 3 | 100% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit FONA 800 Shield · a8b1af](../../../../parts/oomp_project_github_adafruit_adafruit_fona_800_shield_pcb_adafruit_fona_800_shield_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_fona_800_shield_pcb_adafruit_fona_800_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit SIM808 Shield · 10b229](../../../../parts/oomp_project_github_adafruit_adafruit_fona808_shield_pcb_adafruit_sim808_shield_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_fona808_shield_pcb_adafruit_sim808_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [MG2639 Cellular Shield · f40de6](../../../../parts/oomp_project_github_sparkfun_mg2639_cellular_shield_mg2639_cellular_shield_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_mg2639_cellular_shield_mg2639_cellular_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 3](../../../../parts/board_pattern_shield_cellular/example/README.md)
+
+- [example_0001](../../../../parts/board_pattern_shield_cellular/example/example_0001/README.md) · Adafruit SIM808 Shield · 10b229
+- [example_0002](../../../../parts/board_pattern_shield_cellular/example/example_0002/README.md) · Adafruit FONA 800 Shield · a8b1af
+- [example_0003](../../../../parts/board_pattern_shield_cellular/example/example_0003/README.md) · MG2639 Cellular Shield · f40de6
+<!-- pattern-examples:end -->

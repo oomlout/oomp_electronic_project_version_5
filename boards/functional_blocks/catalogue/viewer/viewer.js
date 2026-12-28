@@ -21,7 +21,14 @@ td,th{border-bottom:1px solid #dedfd9;text-align:left;padding:5px 3px}select,but
 @media(max-width:780px){.grid{grid-template-columns:1fr}.list{max-height:37vh}article{padding:9px}}
 `;
 document.head.append(style);
-const trail=path=>path.map((s,i)=>`<a href="${esc(data.nav+path.slice(0,i+1).join('/'))}">${esc(s)}</a>`).join('_');
+const trail=path=>{
+ if(path[0]==='board_pattern' && ['adafruit','sparkfun','sparkfun_x','soldered_electronics','electrolama','jedp','dangerousprototypes','hanqaqa'].includes(path.at(-1)))path=path.slice(0,-1);
+ const b=path[0]==='functional_block' && Object.values(pages).flatMap(d=>d.blocks).find(b=>b.path===path);
+ const stop=b ? b.role.split('/').length+1 : path.length;
+ const family=path.slice(0,stop);
+ const dest=b && b.address ? data.repo+b.address : data.nav+family.join('/');
+ return path.map((s,i)=>`<a href="${esc(i>=stop?dest:data.nav+path.slice(0,i+1).join('/'))}">${esc(s)}</a>`).join('_');
+};
 function bounds(pts,margin){
  if(!pts.length)return [0,0,1,1];
  const l=pts.reduce(([x,y,X,Y],[a,b])=>[Math.min(a,x),Math.min(b,y),Math.max(a,X),Math.max(b,Y)],[Infinity,Infinity,-Infinity,-Infinity]);

@@ -1,27 +1,32 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Wifi
 
-**4 boards** · 4 examples · No ideal selected
+[board_pattern](../../README.md) / [shield](../README.md) / [wifi](README.md)
 
-[board_pattern_shield_wifi](../../../../parts/board_pattern_shield_wifi/README.md)
+<!-- square:start -->
+[4 boards in this branch](../../../../parts/board_pattern_shield_wifi/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_shield_wifi/README_AI.md)
 
-[![Example from c14ced](../../../../parts/oomp_project_github_adafruit_adafruit_airlift_shield_pcb_adafruit_air_lift_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_airlift_shield_pcb_adafruit_air_lift_shield_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_shield_wifi/pattern.svg" width="390" alt="Wifi observed module frequencies">](../../../../parts/board_pattern_shield_wifi/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_wi_fi_shield_da16200_spark_fun_wi_fi_shield_da16200_current/oomp_normalized/presentation/module_square.svg" width="390" alt="19650e board example">](../../../../parts/board_pattern_shield_wifi/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
+Most frequent functions across 4 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../../functional_block/analog/README.md) | 4 | 100% |
+| [Communication](../../../functional_block/communication/README.md) | 4 | 100% |
+| [Configuration](../../../functional_block/configuration/README.md) | 4 | 100% |
+| [Connector](../../../functional_block/connector/README.md) | 4 | 100% |
+| [Indicator](../../../functional_block/indicator/README.md) | 4 | 100% |
+| [Rail bypass](../../../functional_block/power_supply/bypass/README.md) | 4 | 100% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Air Lift Shield · c14ced](../../../../parts/oomp_project_github_adafruit_adafruit_airlift_shield_pcb_adafruit_air_lift_shield_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_airlift_shield_pcb_adafruit_air_lift_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Winc1500 Shield · 3449bf](../../../../parts/oomp_project_github_adafruit_adafruit_winc1500_shield_pcb_adafruit_winc1500_shield_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_winc1500_shield_pcb_adafruit_winc1500_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [CC3000 Wi Fi Shield · d93c28](../../../../parts/oomp_project_github_sparkfun_cc3000_wi_fi_shield_cc3000_wi_fi_shield_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_cc3000_wi_fi_shield_cc3000_wi_fi_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Spark Fun Wi Fi Shield DA16200 · 19650e](../../../../parts/oomp_project_github_sparkfun_wi_fi_shield_da16200_spark_fun_wi_fi_shield_da16200_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_wi_fi_shield_da16200_spark_fun_wi_fi_shield_da16200_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 4](../../../../parts/board_pattern_shield_wifi/example/README.md)
+
+- [example_0001](../../../../parts/board_pattern_shield_wifi/example/example_0001/README.md) · Spark Fun Wi Fi Shield DA16200 · 19650e
+- [example_0002](../../../../parts/board_pattern_shield_wifi/example/example_0002/README.md) · Adafruit Winc1500 Shield · 3449bf
+- [example_0003](../../../../parts/board_pattern_shield_wifi/example/example_0003/README.md) · Adafruit Air Lift Shield · c14ced
+- [example_0004](../../../../parts/board_pattern_shield_wifi/example/example_0004/README.md) · CC3000 Wi Fi Shield · d93c28
+<!-- pattern-examples:end -->

@@ -1,32 +1,31 @@
+<!-- pattern-examples:start -->
+# USB
 
+[board_pattern](../../README.md) / [passive_adapter](../README.md) / [usb](README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb
+<!-- square:start -->
+[9 boards in this branch](../../../../parts/board_pattern_passive_adapter_usb/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_passive_adapter_usb/README_AI.md)
 
-**9 boards** · 9 examples · No ideal selected
+[<img src="../../../../parts/board_pattern_passive_adapter_usb/pattern.svg" width="390" alt="USB observed module frequencies">](../../../../parts/board_pattern_passive_adapter_usb/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_usb_c_breakout_usb_c_breakout_current/oomp_normalized/presentation/module_square.svg" width="390" alt="200d87 board example">](../../../../parts/board_pattern_passive_adapter_usb/example/example_0001/README.md)
 
-[board_pattern_passive_adapter_usb](../../../../parts/board_pattern_passive_adapter_usb/README.md)
+<!-- square:end -->
 
-[![Example from 86e26b](../../../../parts/oomp_project_github_adafruit_adafruit_sunken_usb_type_c_breakout_pcb_adafruit_sunken_usb_type_c_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_sunken_usb_type_c_breakout_pcb_adafruit_sunken_usb_type_c_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../README.md)
+Most frequent functions across 9 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../../functional_block/connector/README.md) | 9 | 100% |
+| [Communication](../../../functional_block/communication/README.md) | 5 | 56% |
+| [Configuration](../../../functional_block/configuration/README.md) | 1 | 11% |
 
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
+## [Examples · 9](../../../../parts/board_pattern_passive_adapter_usb/example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Sunken USB Type C Breakout · 86e26b](../../../../parts/oomp_project_github_adafruit_adafruit_sunken_usb_type_c_breakout_pcb_adafruit_sunken_usb_type_c_breakout_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_sunken_usb_type_c_breakout_pcb_adafruit_sunken_usb_type_c_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit USB Type C Downstream Breakout · 6ac7f5](../../../../parts/oomp_project_github_adafruit_adafruit_usb_c_downstream_breakout_adafruit_usb_type_c_downstream_breakout_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_usb_c_downstream_breakout_adafruit_usb_type_c_downstream_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit USB Type C Plug Breakout · 5c502f](../../../../parts/oomp_project_github_adafruit_adafruit_usb_type_c_plug_breakout_pcb_adafruit_usb_type_c_plug_breakout_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_usb_type_c_plug_breakout_pcb_adafruit_usb_type_c_plug_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit USB Type C Vertical Breakout · 4f370a](../../../../parts/oomp_project_github_adafruit_adafruit_usb_type_c_vertical_breakout_pcb_adafruit_usb_type_c_vertical_breakout_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_usb_type_c_vertical_breakout_pcb_adafruit_usb_type_c_vertical_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruitrsible USB Type A Plug Connector Breakout · fcfd4b](../../../../parts/oomp_project_github_adafruit_adafruit_reversible_usb_type_a_plug_connector_breakout_pcb_adafruitrsible_usb_type_a_plug_connector_breakout_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_reversible_usb_type_a_plug_connector_breakout_pcb_adafruitrsible_usb_type_a_plug_connector_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Breakout Board for USB micro B · b4374c](../../../../parts/oomp_project_github_sparkfun_usb_micro_b_breakout_board_breakout_board_for_usb_micro_b_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_usb_micro_b_breakout_board_breakout_board_for_usb_micro_b_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun USB Micro B Plug Breakout · fb5503](../../../../parts/oomp_project_github_sparkfun_usb_micro_b_plug_breakout_spark_fun_usb_micro_b_plug_breakout_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_usb_micro_b_plug_breakout_spark_fun_usb_micro_b_plug_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [USB C Breakout · 200d87](../../../../parts/oomp_project_github_sparkfun_usb_c_breakout_usb_c_breakout_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_usb_c_breakout_usb_c_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [USB Type A Female Breakout · 6980f6](../../../../parts/oomp_project_github_sparkfun_usb_type_a_female_breakout_usb_type_a_female_breakout_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_usb_type_a_female_breakout_usb_type_a_female_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_passive_adapter_usb/example/example_0001/README.md) · USB C Breakout · 200d87
+- [example_0002](../../../../parts/board_pattern_passive_adapter_usb/example/example_0002/README.md) · Adafruit USB Type C Vertical Breakout · 4f370a
+- [example_0003](../../../../parts/board_pattern_passive_adapter_usb/example/example_0003/README.md) · Adafruit USB Type C Plug Breakout · 5c502f
+- [example_0004](../../../../parts/board_pattern_passive_adapter_usb/example/example_0004/README.md) · USB Type A Female Breakout · 6980f6
+- [example_0005](../../../../parts/board_pattern_passive_adapter_usb/example/example_0005/README.md) · Adafruit USB Type C Downstream Breakout · 6ac7f5
+- [example_0006](../../../../parts/board_pattern_passive_adapter_usb/example/example_0006/README.md) · Adafruit Sunken USB Type C Breakout · 86e26b
+<!-- pattern-examples:end -->

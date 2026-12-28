@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Security
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [shield](../README.md) / [security](README.md)
 
-[board_pattern_shield_security](../../../../parts/board_pattern_shield_security/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_shield_security/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_shield_security/README_AI.md)
 
-[![Example from 5ced6c](../../../../parts/oomp_project_github_sparkfun_crypto_cape_cryptocape_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_crypto_cape_cryptocape_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_shield_security/pattern.svg" width="390" alt="Security observed module frequencies">](../../../../parts/board_pattern_shield_security/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_crypto_cape_cryptocape_current/oomp_normalized/presentation/module_square.svg" width="390" alt="5ced6c board example">](../../../../parts/board_pattern_shield_security/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_shield_security/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [cryptocape · 5ced6c](../../../../parts/oomp_project_github_sparkfun_crypto_cape_cryptocape_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_crypto_cape_cryptocape_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_shield_security/example/example_0001/README.md) · cryptocape · 5ced6c
+<!-- pattern-examples:end -->

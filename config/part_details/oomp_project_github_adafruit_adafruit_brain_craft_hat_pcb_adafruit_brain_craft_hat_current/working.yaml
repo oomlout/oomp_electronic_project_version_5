@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 9246d8ac171edd123cc40ff0f178c50b0552b26685bbb092d68b72d320c03c31
+  input_sha256: a88250999862258fd714d030caec16a30984936b0cc316bac4011ccecbe123dd
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 05f8e8b71b6eb0becdc23ca2076f00d3f2d57abce3839bbbcca8698dff048558
   units: mm
@@ -1168,28 +1168,28 @@ cad:
     drill_y: 2.8
     plating: unplated
   - reference: TP4
-    role: shield_mount
+    role: mounting
     x: 38.512
     y: 38.198
     drill_x: 4.25
     drill_y: 4.25
     plating: plated
   - reference: TP3
-    role: shield_mount
+    role: mounting
     x: 14.512
     y: 38.198
     drill_x: 4.25
     drill_y: 4.25
     plating: plated
   - reference: TP2
-    role: shield_mount
+    role: mounting
     x: 14.512
     y: 14.198
     drill_x: 4.25
     drill_y: 4.25
     plating: plated
   - reference: TP1
-    role: shield_mount
+    role: mounting
     x: 38.512
     y: 14.198
     drill_x: 4.25
@@ -1236,22 +1236,6 @@ cad:
     side: front
     x: 24.4
     y: 49.1805
-  - reference: X1
-    pin: NC1
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 28.8
-    y: 54.3805
-  - reference: X1
-    pin: NC2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 22.0
-    y: 54.3805
   - reference: SENSE0
     pin: '1'
     name: GND
@@ -1276,22 +1260,6 @@ cad:
     side: front
     x: 57.752
     y: 45.8
-  - reference: SENSE0
-    pin: NC1
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 62.952
-    y: 39.4
-  - reference: SENSE0
-    pin: NC2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 62.952
-    y: 48.2
   - reference: X5
     pin: '1'
     name: SPK_RN
@@ -1308,22 +1276,6 @@ cad:
     side: front
     x: 37.1
     y: 49.244
-  - reference: X5
-    pin: NC1
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 41.5
-    y: 54.444
-  - reference: X5
-    pin: NC2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 34.7
-    y: 54.444
   - reference: JP4
     pin: '1'
     name: GND
@@ -1380,22 +1332,646 @@ cad:
     side: front
     x: 14.2
     y: 51.065
-  - reference: CONN3
-    pin: MT1
-    name: —
-    net: ''
-    description: No named connection in PCB
+  - reference: RPI1
+    pin: '1'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
     side: front
-    x: 9.9
-    y: 54.965
-  - reference: CONN3
-    pin: MT2
-    name: —
-    net: ''
-    description: No named connection in PCB
+    x: 8.37
+    y: 5.27
+  - reference: RPI1
+    pin: '2'
+    name: 5.0V
+    net: 5.0V
+    description: PCB net, function unverified
     side: front
-    x: 15.5
-    y: 54.965
+    x: 8.37
+    y: 2.73
+  - reference: RPI1
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 10.91
+    y: 5.27
+  - reference: RPI1
+    pin: '4'
+    name: 5.0V
+    net: 5.0V
+    description: PCB net, function unverified
+    side: front
+    x: 10.91
+    y: 2.73
+  - reference: RPI1
+    pin: '5'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 13.45
+    y: 5.27
+  - reference: RPI1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.45
+    y: 2.73
+  - reference: RPI1
+    pin: '7'
+    name: FAN
+    net: FAN
+    description: PCB net, function unverified
+    side: front
+    x: 15.99
+    y: 5.27
+  - reference: RPI1
+    pin: '8'
+    name: TXD
+    net: TXD
+    description: PCB net, function unverified
+    side: front
+    x: 15.99
+    y: 2.73
+  - reference: RPI1
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 18.53
+    y: 5.27
+  - reference: RPI1
+    pin: '10'
+    name: RXD
+    net: RXD
+    description: PCB net, function unverified
+    side: front
+    x: 18.53
+    y: 2.73
+  - reference: RPI1
+    pin: '11'
+    name: BUTTON
+    net: BUTTON
+    description: PCB net, function unverified
+    side: front
+    x: 21.07
+    y: 5.27
+  - reference: RPI1
+    pin: '12'
+    name: I2S_BCLK
+    net: I2S_BCLK
+    description: PCB net, function unverified
+    side: front
+    x: 21.07
+    y: 2.73
+  - reference: RPI1
+    pin: '13'
+    name: JOY_D
+    net: JOY_D
+    description: PCB net, function unverified
+    side: front
+    x: 23.61
+    y: 5.27
+  - reference: RPI1
+    pin: '14'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 23.61
+    y: 2.73
+  - reference: RPI1
+    pin: '15'
+    name: JOY_L
+    net: JOY_L
+    description: PCB net, function unverified
+    side: front
+    x: 26.15
+    y: 5.27
+  - reference: RPI1
+    pin: '16'
+    name: JOY_U
+    net: JOY_U
+    description: PCB net, function unverified
+    side: front
+    x: 26.15
+    y: 2.73
+  - reference: RPI1
+    pin: '17'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 28.69
+    y: 5.27
+  - reference: RPI1
+    pin: '18'
+    name: JOY_R
+    net: JOY_R
+    description: PCB net, function unverified
+    side: front
+    x: 28.69
+    y: 2.73
+  - reference: RPI1
+    pin: '19'
+    name: TFT_MOSI
+    net: TFT_MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 31.23
+    y: 5.27
+  - reference: RPI1
+    pin: '20'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 31.23
+    y: 2.73
+  - reference: RPI1
+    pin: '21'
+    name: SPI_MISO
+    net: SPI_MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 33.77
+    y: 5.27
+  - reference: RPI1
+    pin: '22'
+    name: TFT_DC
+    net: TFT_DC
+    description: PCB net, function unverified
+    side: front
+    x: 33.77
+    y: 2.73
+  - reference: RPI1
+    pin: '23'
+    name: TFT_SCLK
+    net: TFT_SCLK
+    description: PCB net, function unverified
+    side: front
+    x: 36.31
+    y: 5.27
+  - reference: RPI1
+    pin: '24'
+    name: TFT_CS
+    net: TFT_CS
+    description: Chip select (inferred)
+    side: front
+    x: 36.31
+    y: 2.73
+  - reference: RPI1
+    pin: '25'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 38.85
+    y: 5.27
+  - reference: RPI1
+    pin: '26'
+    name: SPI_CE1
+    net: SPI_CE1
+    description: PCB net, function unverified
+    side: front
+    x: 38.85
+    y: 2.73
+  - reference: RPI1
+    pin: '27'
+    name: EEDATA
+    net: EEDATA
+    description: PCB net, function unverified
+    side: front
+    x: 41.39
+    y: 5.27
+  - reference: RPI1
+    pin: '28'
+    name: EECLK
+    net: EECLK
+    description: PCB net, function unverified
+    side: front
+    x: 41.39
+    y: 2.73
+  - reference: RPI1
+    pin: '29'
+    name: LEDD
+    net: LEDD
+    description: PCB net, function unverified
+    side: front
+    x: 43.93
+    y: 5.27
+  - reference: RPI1
+    pin: '30'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 43.93
+    y: 2.73
+  - reference: RPI1
+    pin: '31'
+    name: LEDC
+    net: LEDC
+    description: PCB net, function unverified
+    side: front
+    x: 46.47
+    y: 5.27
+  - reference: RPI1
+    pin: '32'
+    name: PWM0
+    net: PWM0
+    description: PCB net, function unverified
+    side: front
+    x: 46.47
+    y: 2.73
+  - reference: RPI1
+    pin: '33'
+    name: PWM1
+    net: PWM1
+    description: PCB net, function unverified
+    side: front
+    x: 49.01
+    y: 5.27
+  - reference: RPI1
+    pin: '34'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 49.01
+    y: 2.73
+  - reference: RPI1
+    pin: '35'
+    name: I2S_LRCLK
+    net: I2S_LRCLK
+    description: PCB net, function unverified
+    side: front
+    x: 51.55
+    y: 5.27
+  - reference: RPI1
+    pin: '36'
+    name: JOY_IN
+    net: JOY_IN
+    description: PCB net, function unverified
+    side: front
+    x: 51.55
+    y: 2.73
+  - reference: RPI1
+    pin: '37'
+    name: LITE
+    net: LITE
+    description: PCB net, function unverified
+    side: front
+    x: 54.09
+    y: 5.27
+  - reference: RPI1
+    pin: '38'
+    name: I2S_DIN
+    net: I2S_DIN
+    description: PCB net, function unverified
+    side: front
+    x: 54.09
+    y: 2.73
+  - reference: RPI1
+    pin: '39'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 56.63
+    y: 5.27
+  - reference: RPI1
+    pin: '40'
+    name: I2S_DOUT
+    net: I2S_DOUT
+    description: PCB net, function unverified
+    side: front
+    x: 56.63
+    y: 2.73
+  - reference: RPI1
+    pin: S1
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: back
+    x: 8.3696
+    y: 6.151
+  - reference: RPI1
+    pin: S2
+    name: 5.0V
+    net: 5.0V
+    description: PCB net, function unverified
+    side: back
+    x: 8.3696
+    y: 1.833
+  - reference: RPI1
+    pin: S3
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: back
+    x: 10.9096
+    y: 6.151
+  - reference: RPI1
+    pin: S4
+    name: 5.0V
+    net: 5.0V
+    description: PCB net, function unverified
+    side: back
+    x: 10.9096
+    y: 1.833
+  - reference: RPI1
+    pin: S5
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: back
+    x: 13.4496
+    y: 6.151
+  - reference: RPI1
+    pin: S6
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 13.4496
+    y: 1.833
+  - reference: RPI1
+    pin: S7
+    name: FAN
+    net: FAN
+    description: PCB net, function unverified
+    side: back
+    x: 15.9896
+    y: 6.151
+  - reference: RPI1
+    pin: S8
+    name: TXD
+    net: TXD
+    description: PCB net, function unverified
+    side: back
+    x: 15.9896
+    y: 1.833
+  - reference: RPI1
+    pin: S9
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 18.5296
+    y: 6.151
+  - reference: RPI1
+    pin: S10
+    name: RXD
+    net: RXD
+    description: PCB net, function unverified
+    side: back
+    x: 18.5296
+    y: 1.833
+  - reference: RPI1
+    pin: S11
+    name: BUTTON
+    net: BUTTON
+    description: PCB net, function unverified
+    side: back
+    x: 21.0696
+    y: 6.151
+  - reference: RPI1
+    pin: S12
+    name: I2S_BCLK
+    net: I2S_BCLK
+    description: PCB net, function unverified
+    side: back
+    x: 21.0696
+    y: 1.833
+  - reference: RPI1
+    pin: S13
+    name: JOY_D
+    net: JOY_D
+    description: PCB net, function unverified
+    side: back
+    x: 23.6096
+    y: 6.151
+  - reference: RPI1
+    pin: S14
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 23.6096
+    y: 1.833
+  - reference: RPI1
+    pin: S15
+    name: JOY_L
+    net: JOY_L
+    description: PCB net, function unverified
+    side: back
+    x: 26.1496
+    y: 6.151
+  - reference: RPI1
+    pin: S16
+    name: JOY_U
+    net: JOY_U
+    description: PCB net, function unverified
+    side: back
+    x: 26.1496
+    y: 1.833
+  - reference: RPI1
+    pin: S17
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: back
+    x: 28.6896
+    y: 6.151
+  - reference: RPI1
+    pin: S18
+    name: JOY_R
+    net: JOY_R
+    description: PCB net, function unverified
+    side: back
+    x: 28.6896
+    y: 1.833
+  - reference: RPI1
+    pin: S19
+    name: TFT_MOSI
+    net: TFT_MOSI
+    description: SPI controller data out (inferred)
+    side: back
+    x: 31.2296
+    y: 6.151
+  - reference: RPI1
+    pin: S20
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 31.2296
+    y: 1.833
+  - reference: RPI1
+    pin: S21
+    name: SPI_MISO
+    net: SPI_MISO
+    description: SPI controller data in (inferred)
+    side: back
+    x: 33.7696
+    y: 6.151
+  - reference: RPI1
+    pin: S22
+    name: TFT_DC
+    net: TFT_DC
+    description: PCB net, function unverified
+    side: back
+    x: 33.7696
+    y: 1.833
+  - reference: RPI1
+    pin: S23
+    name: TFT_SCLK
+    net: TFT_SCLK
+    description: PCB net, function unverified
+    side: back
+    x: 36.3096
+    y: 6.151
+  - reference: RPI1
+    pin: S24
+    name: TFT_CS
+    net: TFT_CS
+    description: Chip select (inferred)
+    side: back
+    x: 36.3096
+    y: 1.833
+  - reference: RPI1
+    pin: S25
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 38.8496
+    y: 6.151
+  - reference: RPI1
+    pin: S26
+    name: SPI_CE1
+    net: SPI_CE1
+    description: PCB net, function unverified
+    side: back
+    x: 38.8496
+    y: 1.833
+  - reference: RPI1
+    pin: S27
+    name: EEDATA
+    net: EEDATA
+    description: PCB net, function unverified
+    side: back
+    x: 41.3896
+    y: 6.151
+  - reference: RPI1
+    pin: S28
+    name: EECLK
+    net: EECLK
+    description: PCB net, function unverified
+    side: back
+    x: 41.3896
+    y: 1.833
+  - reference: RPI1
+    pin: S29
+    name: LEDD
+    net: LEDD
+    description: PCB net, function unverified
+    side: back
+    x: 43.9296
+    y: 6.151
+  - reference: RPI1
+    pin: S30
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 43.9296
+    y: 1.833
+  - reference: RPI1
+    pin: S31
+    name: LEDC
+    net: LEDC
+    description: PCB net, function unverified
+    side: back
+    x: 46.4696
+    y: 6.151
+  - reference: RPI1
+    pin: S32
+    name: PWM0
+    net: PWM0
+    description: PCB net, function unverified
+    side: back
+    x: 46.4696
+    y: 1.833
+  - reference: RPI1
+    pin: S33
+    name: PWM1
+    net: PWM1
+    description: PCB net, function unverified
+    side: back
+    x: 49.0096
+    y: 6.151
+  - reference: RPI1
+    pin: S34
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 49.0096
+    y: 1.833
+  - reference: RPI1
+    pin: S35
+    name: I2S_LRCLK
+    net: I2S_LRCLK
+    description: PCB net, function unverified
+    side: back
+    x: 51.5496
+    y: 6.151
+  - reference: RPI1
+    pin: S36
+    name: JOY_IN
+    net: JOY_IN
+    description: PCB net, function unverified
+    side: back
+    x: 51.5496
+    y: 1.833
+  - reference: RPI1
+    pin: S37
+    name: LITE
+    net: LITE
+    description: PCB net, function unverified
+    side: back
+    x: 54.0896
+    y: 6.151
+  - reference: RPI1
+    pin: S38
+    name: I2S_DIN
+    net: I2S_DIN
+    description: PCB net, function unverified
+    side: back
+    x: 54.0896
+    y: 1.833
+  - reference: RPI1
+    pin: S39
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 56.6296
+    y: 6.151
+  - reference: RPI1
+    pin: S40
+    name: I2S_DOUT
+    net: I2S_DOUT
+    description: PCB net, function unverified
+    side: back
+    x: 56.6296
+    y: 1.833
   - reference: NEOPIX0
     pin: '1'
     name: GND
@@ -1420,22 +1996,6 @@ cad:
     side: front
     x: 7.399
     y: 41.8
-  - reference: NEOPIX0
-    pin: NC1
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 2.199
-    y: 48.2
-  - reference: NEOPIX0
-    pin: NC2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 2.199
-    y: 39.4
   - reference: CONN1
     pin: '1'
     name: SDA

@@ -12,6 +12,7 @@ Run from the project root with the project Python environment and a local electr
 python -m boards.functional_blocks.pattern_preview.working
 python -m unittest boards.functional_blocks.pattern_preview.test_membership
 python -m boards.functional_blocks.squares.working
+python -m boards.functional_blocks.examples.navigation build
 python -m boards.functional_blocks.squares.readmes
 python -m boards.functional_blocks.squares.navigation
 python -m boards.functional_blocks.squares.check
@@ -19,7 +20,7 @@ python -m boards.functional_blocks.squares.check
 
 The index reads the saved reconciliation rows, design paths, component IDs and component web manifests. Run after a catalogue refresh. The Markdown generator replaces only the square section on existing board pages. The function index groups all occurrences by their stored taxonomy and includes direct board links. Larger categories split into smaller Markdown tables. Featured paths and category roots include an example square on the existing navigation and part pages.
 
-Three examples have reviewed role bindings in the prototype. The other boards use their original assignments and group modules by the first functional category. A group represents a display choice. It makes no new claim of electrical equivalence. Preserve the catalogue status, candidates, layout differences and unresolved findings. Check aliases, primary purpose and relationships before extending qualification rules.
+Three examples have reviewed role bindings in the prototype. The square uses [circuit groups](../circuits/README.md) and [connector classifications](../connectors/README.md). Each group represents a display choice. It makes no new claim of electrical equivalence. Preserve the catalogue status, candidates, layout differences and unresolved findings. Check aliases, primary purpose and relationships before extending qualification rules.
 
 ## Preview
 

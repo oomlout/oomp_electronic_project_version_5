@@ -1,29 +1,34 @@
+<!-- pattern-examples:start -->
+# I²C
 
+[board_pattern](../../README.md) / [driver](../README.md) / [i2c](README.md)
 
-<!-- catalogue-blocks:start -->
-# I2c
+<!-- square:start -->
+[6 boards in this branch](../../../../parts/board_pattern_driver_i2c/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_driver_i2c/README_AI.md)
 
-**6 boards** · 6 examples · No ideal selected
+[<img src="../../../../parts/board_pattern_driver_i2c/pattern.svg" width="390" alt="I²C observed module frequencies">](../../../../parts/board_pattern_driver_i2c/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_edison_pwm_block_pwm_block_current/oomp_normalized/presentation/module_square.svg" width="390" alt="0fade8 board example">](../../../../parts/board_pattern_driver_i2c/example/example_0001/README.md)
 
-[board_pattern_driver_i2c](../../../../parts/board_pattern_driver_i2c/README.md)
+<!-- square:end -->
 
-[![Example from 136941](../../../../parts/oomp_project_github_adafruit_adafruit_drv2605_pcb_adafruit_drv2605_l_stemma_qt_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_drv2605_pcb_adafruit_drv2605_l_stemma_qt_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../README.md)
+Most frequent functions across 6 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../../functional_block/connector/README.md) | 6 | 100% |
+| [Test](../../../functional_block/test/README.md) | 5 | 83% |
+| [Configuration](../../../functional_block/configuration/README.md) | 4 | 67% |
+| [Controller](../../../functional_block/controller/README.md) | 4 | 67% |
+| [Indicator](../../../functional_block/indicator/README.md) | 4 | 67% |
+| [Analog](../../../functional_block/analog/README.md) | 3 | 50% |
 
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
+## [Examples · 6](../../../../parts/board_pattern_driver_i2c/example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit DRV2605 L STEMMA QT · 136941](../../../../parts/oomp_project_github_adafruit_adafruit_drv2605_pcb_adafruit_drv2605_l_stemma_qt_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_drv2605_pcb_adafruit_drv2605_l_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit DRV2605 L · 8684d9](../../../../parts/oomp_project_github_adafruit_adafruit_drv2605_pcb_adafruit_drv2605_l_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_drv2605_pcb_adafruit_drv2605_l_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Motor HAT · 2cb754](../../../../parts/oomp_project_github_adafruit_adafruit_dc_stepper_motor_hat_pcb_adafruit_motor_hat_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_dc_stepper_motor_hat_pcb_adafruit_motor_hat_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_006 | proposed |
-| [Adafruit Servo HAT · 382da2](../../../../parts/oomp_project_github_adafruit_adafruit_servo_hat_bonnet_pcb_adafruit_servo_hat_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_servo_hat_bonnet_pcb_adafruit_servo_hat_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_007 | proposed |
-| [Servo Bonnet · 171381](../../../../parts/oomp_project_github_adafruit_adafruit_servo_hat_bonnet_pcb_servo_bonnet_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_servo_hat_bonnet_pcb_servo_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [PWM Block · 0fade8](../../../../parts/oomp_project_github_sparkfun_edison_pwm_block_pwm_block_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_edison_pwm_block_pwm_block_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_driver_i2c/example/example_0001/README.md) · PWM Block · 0fade8
+- [example_0002](../../../../parts/board_pattern_driver_i2c/example/example_0002/README.md) · Adafruit DRV2605 L STEMMA QT · 136941
+- [example_0003](../../../../parts/board_pattern_driver_i2c/example/example_0003/README.md) · Servo Bonnet · 171381
+- [example_0004](../../../../parts/board_pattern_driver_i2c/example/example_0004/README.md) · Adafruit Motor HAT · 2cb754
+- [example_0005](../../../../parts/board_pattern_driver_i2c/example/example_0005/README.md) · Adafruit Servo HAT · 382da2
+- [example_0006](../../../../parts/board_pattern_driver_i2c/example/example_0006/README.md) · Adafruit DRV2605 L · 8684d9
+<!-- pattern-examples:end -->

@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Recorder
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [audio](../README.md) / [recorder](README.md)
 
-[board_pattern_audio_recorder](../../../../parts/board_pattern_audio_recorder/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_audio_recorder/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_audio_recorder/README_AI.md)
 
-[![Example from b15875](../../../../parts/oomp_project_github_sparkfun_voice_recorder_breakout_isd1932_isd1932_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_voice_recorder_breakout_isd1932_isd1932_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_audio_recorder/pattern.svg" width="390" alt="Recorder observed module frequencies">](../../../../parts/board_pattern_audio_recorder/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_voice_recorder_breakout_isd1932_isd1932_breakout_current/oomp_normalized/presentation/module_square.svg" width="390" alt="b15875 board example">](../../../../parts/board_pattern_audio_recorder/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_audio_recorder/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ISD1932 Breakout · b15875](../../../../parts/oomp_project_github_sparkfun_voice_recorder_breakout_isd1932_isd1932_breakout_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_voice_recorder_breakout_isd1932_isd1932_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_audio_recorder/example/example_0001/README.md) · ISD1932 Breakout · b15875
+<!-- pattern-examples:end -->

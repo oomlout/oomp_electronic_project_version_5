@@ -1,27 +1,32 @@
+<!-- pattern-examples:start -->
+# I²C
 
+[board_pattern](../../README.md) / [interface_shield](../README.md) / [i2c](README.md)
 
-<!-- catalogue-blocks:start -->
-# I2c
+<!-- square:start -->
+[4 boards in this branch](../../../../parts/board_pattern_interface_shield_i2c/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_interface_shield_i2c/README_AI.md)
 
-**4 boards** · 4 examples · No ideal selected
+[<img src="../../../../parts/board_pattern_interface_shield_i2c/pattern.svg" width="390" alt="I²C observed module frequencies">](../../../../parts/board_pattern_interface_shield_i2c/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_qwiic_shield_for_arduino_qwiic_shield_for_arduino_current/oomp_normalized/presentation/module_square.svg" width="390" alt="0b0dff board example">](../../../../parts/board_pattern_interface_shield_i2c/example/example_0001/README.md)
 
-[board_pattern_interface_shield_i2c](../../../../parts/board_pattern_interface_shield_i2c/README.md)
+<!-- square:end -->
 
-[![Example from a60268](../../../../parts/oomp_project_github_adafruit_adafruit_gpio_expander_bonnet_pcbs_adafruit_gpio_expander_bonnet_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_gpio_expander_bonnet_pcbs_adafruit_gpio_expander_bonnet_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../README.md)
+Most frequent functions across 4 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../../functional_block/connector/README.md) | 4 | 100% |
+| [Analog](../../../functional_block/analog/README.md) | 2 | 50% |
+| [Communication](../../../functional_block/communication/README.md) | 2 | 50% |
+| [Level translation](../../../functional_block/level_translation/README.md) | 2 | 50% |
+| [Power circuits](../../../functional_block/power_supply/README.md) | 2 | 50% |
+| [Configuration](../../../functional_block/configuration/README.md) | 1 | 25% |
 
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
+## [Examples · 4](../../../../parts/board_pattern_interface_shield_i2c/example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit GPIO Expander Bonnet · a60268](../../../../parts/oomp_project_github_adafruit_adafruit_gpio_expander_bonnet_pcbs_adafruit_gpio_expander_bonnet_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_gpio_expander_bonnet_pcbs_adafruit_gpio_expander_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic Shield for Arduino · 0b0dff](../../../../parts/oomp_project_github_sparkfun_qwiic_shield_for_arduino_qwiic_shield_for_arduino_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_qwiic_shield_for_arduino_qwiic_shield_for_arduino_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic Shield for Raspberry Pi · 3e212d](../../../../parts/oomp_project_github_sparkfun_qwiic_hat_for_raspberry_pi_qwiic_shield_for_raspberry_pi_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_qwiic_hat_for_raspberry_pi_qwiic_shield_for_raspberry_pi_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Qwiic p HAT Extension · a3bfae](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_p_hat_extension_spark_fun_qwiic_p_hat_extension_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_p_hat_extension_spark_fun_qwiic_p_hat_extension_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_interface_shield_i2c/example/example_0001/README.md) · Qwiic Shield for Arduino · 0b0dff
+- [example_0002](../../../../parts/board_pattern_interface_shield_i2c/example/example_0002/README.md) · Qwiic Shield for Raspberry Pi · 3e212d
+- [example_0003](../../../../parts/board_pattern_interface_shield_i2c/example/example_0003/README.md) · Spark Fun Qwiic p HAT Extension · a3bfae
+- [example_0004](../../../../parts/board_pattern_interface_shield_i2c/example/example_0004/README.md) · Adafruit GPIO Expander Bonnet · a60268
+<!-- pattern-examples:end -->

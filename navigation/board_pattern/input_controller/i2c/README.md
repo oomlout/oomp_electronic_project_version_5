@@ -1,25 +1,30 @@
+<!-- pattern-examples:start -->
+# I²C
 
+[board_pattern](../../README.md) / [input_controller](../README.md) / [i2c](README.md)
 
-<!-- catalogue-blocks:start -->
-# I2c
+<!-- square:start -->
+[2 boards in this branch](../../../../parts/board_pattern_input_controller_i2c/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_input_controller_i2c/README_AI.md)
 
-**2 boards** · 2 examples · No ideal selected
+[<img src="../../../../parts/board_pattern_input_controller_i2c/pattern.svg" width="390" alt="I²C observed module frequencies">](../../../../parts/board_pattern_input_controller_i2c/pattern.svg) [<img src="../../../../parts/oomp_project_github_soldered_electronics_rotary_encoder_board_with_easy_c_hardware_design_input_rotary_encoder_easyc_current/oomp_normalized/presentation/module_square.svg" width="390" alt="13f1cb board example">](../../../../parts/board_pattern_input_controller_i2c/example/example_0001/README.md)
 
-[board_pattern_input_controller_i2c](../../../../parts/board_pattern_input_controller_i2c/README.md)
+<!-- square:end -->
 
-[![Example from 787475](../../../../parts/oomp_project_github_sparkfun_qwiic_twist_qwiic_twist_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_qwiic_twist_qwiic_twist_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Communication](../../../functional_block/communication/README.md) | 2 | 100% |
+| [Configuration](../../../functional_block/configuration/README.md) | 2 | 100% |
+| [Connector](../../../functional_block/connector/README.md) | 2 | 100% |
+| [Controller](../../../functional_block/controller/README.md) | 2 | 100% |
+| [Input](../../../functional_block/input/README.md) | 2 | 100% |
+| [Programming](../../../functional_block/programming/README.md) | 2 | 100% |
 
-- [soldered_electronics](soldered_electronics/README.md)
-- [sparkfun](sparkfun/README.md)
+## [Examples · 2](../../../../parts/board_pattern_input_controller_i2c/example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic Twist · 787475](../../../../parts/oomp_project_github_sparkfun_qwiic_twist_qwiic_twist_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_qwiic_twist_qwiic_twist_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Rotary Encoder easyC · 13f1cb](../../../../parts/oomp_project_github_soldered_electronics_rotary_encoder_board_with_easy_c_hardware_design_input_rotary_encoder_easyc_current/README.md) | [B1](../../../../parts/oomp_project_github_soldered_electronics_rotary_encoder_board_with_easy_c_hardware_design_input_rotary_encoder_easyc_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_input_controller_i2c/example/example_0001/README.md) · Rotary Encoder easyC · 13f1cb
+- [example_0002](../../../../parts/board_pattern_input_controller_i2c/example/example_0002/README.md) · Qwiic Twist · 787475
+<!-- pattern-examples:end -->

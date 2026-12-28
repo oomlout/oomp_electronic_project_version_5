@@ -1,29 +1,34 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Wearable
 
-**6 boards** · 6 examples · No ideal selected
+[board_pattern](../../README.md) / [controller](../README.md) / [wearable](README.md)
 
-[board_pattern_controller_wearable](../../../../parts/board_pattern_controller_wearable/README.md)
+<!-- square:start -->
+[6 boards in this branch](../../../../parts/board_pattern_controller_wearable/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_controller_wearable/README_AI.md)
 
-[![Example from 1823f8](../../../../parts/oomp_project_github_adafruit_adafruit_hallowing_m4_pcb_adafruit_hallowing_m4_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_hallowing_m4_pcb_adafruit_hallowing_m4_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_controller_wearable/pattern.svg" width="390" alt="Wearable observed module frequencies">](../../../../parts/board_pattern_controller_wearable/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_lily_pad_proto_snap_plus_lily_pad_proto_snap_plus_current/oomp_normalized/presentation/module_square.svg" width="390" alt="30d43c board example">](../../../../parts/board_pattern_controller_wearable/example/example_0002/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
+Most frequent functions across 6 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../../functional_block/analog/README.md) | 6 | 100% |
+| [Audio](../../../functional_block/audio/README.md) | 6 | 100% |
+| [Connector](../../../functional_block/connector/README.md) | 6 | 100% |
+| [Controller](../../../functional_block/controller/README.md) | 6 | 100% |
+| [Indicator](../../../functional_block/indicator/README.md) | 6 | 100% |
+| [Input](../../../functional_block/input/README.md) | 6 | 100% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Hallowing M4 · 1823f8](../../../../parts/oomp_project_github_adafruit_adafruit_hallowing_m4_pcb_adafruit_hallowing_m4_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_hallowing_m4_pcb_adafruit_hallowing_m4_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit Hallowing M0 Express · 4d8396](../../../../parts/oomp_project_github_adafruit_adafruit_hallowing_m0_pcb_adafruit_hallowing_m0_express_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_hallowing_m0_pcb_adafruit_hallowing_m0_express_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit Py Badge · 8dc4e5](../../../../parts/oomp_project_github_adafruit_adafruit_py_badge_pcb_adafruit_py_badge_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_py_badge_pcb_adafruit_py_badge_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Lily Pad Dev · d5a61f](../../../../parts/oomp_project_github_sparkfun_proto_snap_lily_pad_development_board_lily_pad_dev_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_proto_snap_lily_pad_development_board_lily_pad_dev_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Lily Pad Proto Snap Plus · 30d43c](../../../../parts/oomp_project_github_sparkfun_lily_pad_proto_snap_plus_lily_pad_proto_snap_plus_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_lily_pad_proto_snap_plus_lily_pad_proto_snap_plus_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Circuit Playground Bluefruit · 8d11ce](../../../../parts/oomp_project_github_adafruit_adafruit_circuit_playground_bluefruit_pcb_adafruit_circuit_playground_bluefruit_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_circuit_playground_bluefruit_pcb_adafruit_circuit_playground_bluefruit_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 6](../../../../parts/board_pattern_controller_wearable/example/README.md)
+
+- [example_0001](../../../../parts/board_pattern_controller_wearable/example/example_0001/README.md) · Adafruit Hallowing M4 · 1823f8
+- [example_0002](../../../../parts/board_pattern_controller_wearable/example/example_0002/README.md) · Lily Pad Proto Snap Plus · 30d43c
+- [example_0003](../../../../parts/board_pattern_controller_wearable/example/example_0003/README.md) · Adafruit Hallowing M0 Express · 4d8396
+- [example_0004](../../../../parts/board_pattern_controller_wearable/example/example_0004/README.md) · Adafruit Circuit Playground Bluefruit · 8d11ce
+- [example_0005](../../../../parts/board_pattern_controller_wearable/example/example_0005/README.md) · Adafruit Py Badge · 8dc4e5
+- [example_0006](../../../../parts/board_pattern_controller_wearable/example/example_0006/README.md) · Lily Pad Dev · d5a61f
+<!-- pattern-examples:end -->

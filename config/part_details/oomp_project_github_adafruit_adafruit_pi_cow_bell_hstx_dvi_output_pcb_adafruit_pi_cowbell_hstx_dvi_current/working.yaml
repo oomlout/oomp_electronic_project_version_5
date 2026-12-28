@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: b21893422fa3689af2d31aa0b22a905d42e54a2e1f924774b08534dc70b19372
+  input_sha256: 2f4a3062c50c700b058e520a16b55e08732e90451beabc7a7fcdbeff01526771
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 1a549f621c23499eb1b3d2f76cfbdd9312e6c8cb1b0c87a4c613cfe84e26cb1e
   units: mm
@@ -283,22 +283,326 @@ cad:
     side: front
     x: 5.054
     y: 11.66
-  - reference: CONN1
-    pin: MT1
-    name: —
-    net: ''
-    description: No named connection in PCB
+  - reference: CB1
+    pin: '1'
+    name: IO0
+    net: IO0
+    description: PCB net, function unverified
     side: front
-    x: 1.154
-    y: 7.36
-  - reference: CONN1
-    pin: MT2
-    name: —
-    net: ''
-    description: No named connection in PCB
+    x: 1.905
+    y: 19.05
+  - reference: CB1
+    pin: '2'
+    name: IO1
+    net: IO1
+    description: PCB net, function unverified
     side: front
-    x: 1.154
-    y: 12.96
+    x: 4.445
+    y: 19.05
+  - reference: CB1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.985
+    y: 19.05
+  - reference: CB1
+    pin: '4'
+    name: IO2
+    net: IO2
+    description: PCB net, function unverified
+    side: front
+    x: 9.525
+    y: 19.05
+  - reference: CB1
+    pin: '5'
+    name: IO3
+    net: IO3
+    description: PCB net, function unverified
+    side: front
+    x: 12.065
+    y: 19.05
+  - reference: CB1
+    pin: '6'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 14.605
+    y: 19.05
+  - reference: CB1
+    pin: '7'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 17.145
+    y: 19.05
+  - reference: CB1
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.685
+    y: 19.05
+  - reference: CB1
+    pin: '9'
+    name: D+
+    net: D+
+    description: PCB net, function unverified
+    side: front
+    x: 22.225
+    y: 19.05
+  - reference: CB1
+    pin: '10'
+    name: D-
+    net: D-
+    description: PCB net, function unverified
+    side: front
+    x: 24.765
+    y: 19.05
+  - reference: CB1
+    pin: '11'
+    name: IO8
+    net: IO8
+    description: PCB net, function unverified
+    side: front
+    x: 27.305
+    y: 19.05
+  - reference: CB1
+    pin: '12'
+    name: IO9
+    net: IO9
+    description: PCB net, function unverified
+    side: front
+    x: 29.845
+    y: 19.05
+  - reference: CB1
+    pin: '13'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 32.385
+    y: 19.05
+  - reference: CB1
+    pin: '14'
+    name: IO10
+    net: IO10
+    description: PCB net, function unverified
+    side: front
+    x: 34.925
+    y: 19.05
+  - reference: CB1
+    pin: '15'
+    name: IO11
+    net: IO11
+    description: PCB net, function unverified
+    side: front
+    x: 37.465
+    y: 19.05
+  - reference: CB1
+    pin: '16'
+    name: D0P
+    net: D0P
+    description: PCB net, function unverified
+    side: front
+    x: 40.005
+    y: 19.05
+  - reference: CB1
+    pin: '17'
+    name: D0N
+    net: D0N
+    description: PCB net, function unverified
+    side: front
+    x: 42.545
+    y: 19.05
+  - reference: CB1
+    pin: '18'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 45.085
+    y: 19.05
+  - reference: CB1
+    pin: '19'
+    name: CKP
+    net: CKP
+    description: PCB net, function unverified
+    side: front
+    x: 47.625
+    y: 19.05
+  - reference: CB1
+    pin: '20'
+    name: CKN
+    net: CKN
+    description: PCB net, function unverified
+    side: front
+    x: 50.165
+    y: 19.05
+  - reference: CB1
+    pin: '21'
+    name: D2P
+    net: D2P
+    description: PCB net, function unverified
+    side: front
+    x: 50.165
+    y: 1.27
+  - reference: CB1
+    pin: '22'
+    name: D2N
+    net: D2N
+    description: PCB net, function unverified
+    side: front
+    x: 47.625
+    y: 1.27
+  - reference: CB1
+    pin: '23'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 45.085
+    y: 1.27
+  - reference: CB1
+    pin: '24'
+    name: D1P
+    net: D1P
+    description: PCB net, function unverified
+    side: front
+    x: 42.545
+    y: 1.27
+  - reference: CB1
+    pin: '25'
+    name: D1N
+    net: D1N
+    description: PCB net, function unverified
+    side: front
+    x: 40.005
+    y: 1.27
+  - reference: CB1
+    pin: '26'
+    name: IO20
+    net: IO20
+    description: PCB net, function unverified
+    side: front
+    x: 37.465
+    y: 1.27
+  - reference: CB1
+    pin: '27'
+    name: IO21
+    net: IO21
+    description: PCB net, function unverified
+    side: front
+    x: 34.925
+    y: 1.27
+  - reference: CB1
+    pin: '28'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 32.385
+    y: 1.27
+  - reference: CB1
+    pin: '29'
+    name: IO22
+    net: IO22
+    description: PCB net, function unverified
+    side: front
+    x: 29.845
+    y: 1.27
+  - reference: CB1
+    pin: '30'
+    name: ~{RESET}
+    net: ~{RESET}
+    description: Reset (inferred)
+    side: front
+    x: 27.305
+    y: 1.27
+  - reference: CB1
+    pin: '31'
+    name: AD0
+    net: AD0
+    description: PCB net, function unverified
+    side: front
+    x: 24.765
+    y: 1.27
+  - reference: CB1
+    pin: '32'
+    name: AD1
+    net: AD1
+    description: PCB net, function unverified
+    side: front
+    x: 22.225
+    y: 1.27
+  - reference: CB1
+    pin: '33'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.685
+    y: 1.27
+  - reference: CB1
+    pin: '34'
+    name: AD2
+    net: AD2
+    description: PCB net, function unverified
+    side: front
+    x: 17.145
+    y: 1.27
+  - reference: CB1
+    pin: '35'
+    name: VREF
+    net: VREF
+    description: PCB net, function unverified
+    side: front
+    x: 14.605
+    y: 1.27
+  - reference: CB1
+    pin: '36'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 12.065
+    y: 1.27
+  - reference: CB1
+    pin: '37'
+    name: ~{EN}
+    net: ~{EN}
+    description: Enable (inferred)
+    side: front
+    x: 9.525
+    y: 1.27
+  - reference: CB1
+    pin: '38'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.985
+    y: 1.27
+  - reference: CB1
+    pin: '39'
+    name: VSYS
+    net: VSYS
+    description: PCB net, function unverified
+    side: front
+    x: 4.445
+    y: 1.27
+  - reference: CB1
+    pin: '40'
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.905
+    y: 1.27
   - reference: JP3
     pin: '1'
     name: VBUS
@@ -624,7 +928,7 @@ cad:
     name: —
     net: ''
     description: No named connection in PCB
-    side: front
+    side: back
     x: 45.8921
     y: 4.735
   - reference: X2
@@ -632,7 +936,7 @@ cad:
     name: —
     net: ''
     description: No named connection in PCB
-    side: front
+    side: back
     x: 50.3921
     y: 4.735
   - reference: X2
@@ -640,7 +944,7 @@ cad:
     name: —
     net: ''
     description: No named connection in PCB
-    side: front
+    side: back
     x: 50.3921
     y: 15.585
   - reference: X2
@@ -648,7 +952,7 @@ cad:
     name: —
     net: ''
     description: No named connection in PCB
-    side: front
+    side: back
     x: 45.8921
     y: 15.585
   - reference: JP4

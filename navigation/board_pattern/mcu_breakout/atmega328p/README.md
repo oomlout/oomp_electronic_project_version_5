@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Atmega328p
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [mcu_breakout](../README.md) / [atmega328p](README.md)
 
-[board_pattern_mcu_breakout_atmega328p](../../../../parts/board_pattern_mcu_breakout_atmega328p/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_mcu_breakout_atmega328p/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_mcu_breakout_atmega328p/README_AI.md)
 
-[![Example from c82784](../../../../parts/oomp_project_github_hanqaqa_easyduino_atmega328p_arduino_uno_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_hanqaqa_easyduino_atmega328p_arduino_uno_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_mcu_breakout_atmega328p/pattern.svg" width="390" alt="Atmega328p observed module frequencies">](../../../../parts/board_pattern_mcu_breakout_atmega328p/pattern.svg) [<img src="../../../../parts/oomp_project_github_hanqaqa_easyduino_atmega328p_arduino_uno_current/oomp_normalized/presentation/module_square.svg" width="390" alt="c82784 board example">](../../../../parts/board_pattern_mcu_breakout_atmega328p/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_mcu_breakout_atmega328p/example/README.md)
 
-- [hanqaqa](hanqaqa/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ATmega328P Arduino Uno · c82784](../../../../parts/oomp_project_github_hanqaqa_easyduino_atmega328p_arduino_uno_current/README.md) | [B1](../../../../parts/oomp_project_github_hanqaqa_easyduino_atmega328p_arduino_uno_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_mcu_breakout_atmega328p/example/example_0001/README.md) · ATmega328P Arduino Uno · c82784
+<!-- pattern-examples:end -->

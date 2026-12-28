@@ -1,25 +1,17 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Touch controller
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../README.md) / [touch_controller](README.md)
 
-[board_pattern_touch_controller](../../../parts/board_pattern_touch_controller/README.md)
+<!-- square:start -->
+[2 boards in this branch](../../../parts/board_pattern_touch_controller/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_touch_controller/README_AI.md)
 
-[![Example from 7f0f0e](../../../parts/oomp_project_github_adafruit_adafruit_ar1100_resistive_touch_controller_pcb_adafruit_ar1100_current/oomp_normalized/presentation/functional_blocks.png)](../../../parts/oomp_project_github_adafruit_adafruit_ar1100_resistive_touch_controller_pcb_adafruit_ar1100_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../parts/board_pattern_touch_controller/pattern.svg" width="390" alt="Touch controller observed module frequencies">](../../../parts/board_pattern_touch_controller/pattern.svg) [<img src="../../../parts/oomp_project_github_adafruit_adafruit_ar1100_resistive_touch_controller_pcb_adafruit_ar1100_current/oomp_normalized/presentation/module_square.svg" width="390" alt="7f0f0e board example">](../../../parts/board_pattern_touch_controller_usb/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## More specific patterns
 
-- [i2c](i2c/README.md)
-- [usb](usb/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit AR1100 · 7f0f0e](../../../parts/oomp_project_github_adafruit_adafruit_ar1100_resistive_touch_controller_pcb_adafruit_ar1100_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_ar1100_resistive_touch_controller_pcb_adafruit_ar1100_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit TSC2007 · daa10f](../../../parts/oomp_project_github_adafruit_adafruit_tsc2007_pcb_adafruit_tsc2007_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_tsc2007_pcb_adafruit_tsc2007_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_005 | proposed |
-<!-- catalogue-blocks:end -->
+- [I²C](i2c/README.md) · 1
+- [USB](usb/README.md) · 1
+<!-- pattern-examples:end -->

@@ -1,24 +1,30 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Load cell
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../../README.md) / [sensor_breakout](../README.md) / [load_cell](README.md)
 
-[board_pattern_sensor_breakout_load_cell](../../../../parts/board_pattern_sensor_breakout_load_cell/README.md)
+<!-- square:start -->
+[2 boards in this branch](../../../../parts/board_pattern_sensor_breakout_load_cell/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_sensor_breakout_load_cell/README_AI.md)
 
-[![Example from 3bf145](../../../../parts/oomp_project_github_sparkfun_open_scale_spark_fun_open_scale_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_open_scale_spark_fun_open_scale_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_sensor_breakout_load_cell/pattern.svg" width="390" alt="Load cell observed module frequencies">](../../../../parts/board_pattern_sensor_breakout_load_cell/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_open_scale_spark_fun_open_scale_current/oomp_normalized/presentation/module_square.svg" width="390" alt="3bf145 board example">](../../../../parts/board_pattern_sensor_breakout_load_cell/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [sparkfun](sparkfun/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../../functional_block/analog/README.md) | 2 | 100% |
+| [Communication](../../../functional_block/communication/README.md) | 2 | 100% |
+| [Configuration](../../../functional_block/configuration/README.md) | 2 | 100% |
+| [Connector](../../../functional_block/connector/README.md) | 2 | 100% |
+| [Controller](../../../functional_block/controller/README.md) | 2 | 100% |
+| [Indicator](../../../functional_block/indicator/README.md) | 2 | 100% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun open Scale · 3bf145](../../../../parts/oomp_project_github_sparkfun_open_scale_spark_fun_open_scale_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_open_scale_spark_fun_open_scale_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [SparkFun OpenScale - IoT · b49130](../../../../parts/oomp_project_github_sparkfun_spark_fun_open_scale_io_t_spark_fun_open_scale_bt_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_spark_fun_open_scale_io_t_spark_fun_open_scale_bt_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 2](../../../../parts/board_pattern_sensor_breakout_load_cell/example/README.md)
+
+- [example_0001](../../../../parts/board_pattern_sensor_breakout_load_cell/example/example_0001/README.md) · Spark Fun open Scale · 3bf145
+- [example_0002](../../../../parts/board_pattern_sensor_breakout_load_cell/example/example_0002/README.md) · SparkFun OpenScale - IoT · b49130
+<!-- pattern-examples:end -->

@@ -1,23 +1,16 @@
+<!-- pattern-examples:start -->
+# USB isolator
 
+[board_pattern](../README.md) / [usb_isolator](README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb isolator
+<!-- square:start -->
+[1 boards in this branch](../../../parts/board_pattern_usb_isolator/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_usb_isolator/README_AI.md)
 
-**1 boards** · 1 examples · No ideal selected
+[<img src="../../../parts/board_pattern_usb_isolator/pattern.svg" width="390" alt="USB isolator observed module frequencies">](../../../parts/board_pattern_usb_isolator/pattern.svg) [<img src="../../../parts/oomp_project_github_adafruit_adafruit_usb_isolator_pcb_adafruit_usb_isolator_current/oomp_normalized/presentation/module_square.svg" width="390" alt="5b8893 board example">](../../../parts/board_pattern_usb_isolator/example/example_0001/README.md)
 
-[board_pattern_usb_isolator](../../../parts/board_pattern_usb_isolator/README.md)
+<!-- square:end -->
 
-[![Example from 5b8893](../../../parts/oomp_project_github_adafruit_adafruit_usb_isolator_pcb_adafruit_usb_isolator_current/oomp_normalized/presentation/functional_blocks.png)](../../../parts/oomp_project_github_adafruit_adafruit_usb_isolator_pcb_adafruit_usb_isolator_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../parts/board_pattern_usb_isolator/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit USB Isolator · 5b8893](../../../parts/oomp_project_github_adafruit_adafruit_usb_isolator_pcb_adafruit_usb_isolator_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_usb_isolator_pcb_adafruit_usb_isolator_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../parts/board_pattern_usb_isolator/example/example_0001/README.md) · Adafruit USB Isolator · 5b8893
+<!-- pattern-examples:end -->

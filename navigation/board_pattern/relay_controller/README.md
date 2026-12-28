@@ -1,24 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Relay controller
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../README.md) / [relay_controller](README.md)
 
-[board_pattern_relay_controller](../../../parts/board_pattern_relay_controller/README.md)
+<!-- square:start -->
+[2 boards in this branch](../../../parts/board_pattern_relay_controller/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_relay_controller/README_AI.md)
 
-[![Example from 161b11](../../../parts/oomp_project_github_sparkfun_qwiic_dual_solid_state_relay_qwiic_solid_state_relay_current/oomp_normalized/presentation/functional_blocks.png)](../../../parts/oomp_project_github_sparkfun_qwiic_dual_solid_state_relay_qwiic_solid_state_relay_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../parts/board_pattern_relay_controller/pattern.svg" width="390" alt="Relay controller observed module frequencies">](../../../parts/board_pattern_relay_controller/pattern.svg) [<img src="../../../parts/oomp_project_github_sparkfun_qwiic_dual_solid_state_relay_qwiic_solid_state_relay_current/oomp_normalized/presentation/module_square.svg" width="390" alt="161b11 board example">](../../../parts/board_pattern_relay_controller_i2c/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## More specific patterns
 
-- [i2c](i2c/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic Solid State Relay · 161b11](../../../parts/oomp_project_github_sparkfun_qwiic_dual_solid_state_relay_qwiic_solid_state_relay_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_qwiic_dual_solid_state_relay_qwiic_solid_state_relay_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic Solid State Relay · f5e937](../../../parts/oomp_project_github_sparkfun_qwiic_quad_solid_state_relay_qwiic_solid_state_relay_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_qwiic_quad_solid_state_relay_qwiic_solid_state_relay_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [I²C](i2c/README.md) · 2
+<!-- pattern-examples:end -->

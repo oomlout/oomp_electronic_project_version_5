@@ -1,25 +1,17 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Driver shield
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../README.md) / [driver_shield](README.md)
 
-[board_pattern_driver_shield](../../../parts/board_pattern_driver_shield/README.md)
+<!-- square:start -->
+[2 boards in this branch](../../../parts/board_pattern_driver_shield/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_driver_shield/README_AI.md)
 
-[![Example from 939aad](../../../parts/oomp_project_github_sparkfun_mini_fet_shield_spark_fun_mini_fet_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../parts/oomp_project_github_sparkfun_mini_fet_shield_spark_fun_mini_fet_shield_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../parts/board_pattern_driver_shield/pattern.svg" width="390" alt="Driver shield observed module frequencies">](../../../parts/board_pattern_driver_shield/pattern.svg) [<img src="../../../parts/oomp_project_github_sparkfun_mini_fet_shield_spark_fun_mini_fet_shield_current/oomp_normalized/presentation/module_square.svg" width="390" alt="939aad board example">](../../../parts/board_pattern_driver_shield_mosfet/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## More specific patterns
 
-- [mosfet](mosfet/README.md)
-- [pwm](pwm/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Mini FET Shield · 939aad](../../../parts/oomp_project_github_sparkfun_mini_fet_shield_spark_fun_mini_fet_shield_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_mini_fet_shield_spark_fun_mini_fet_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun PWM Shield · 97870e](../../../parts/oomp_project_github_sparkfun_pwm_shield_spark_fun_pwm_shield_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_pwm_shield_spark_fun_pwm_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [Mosfet](mosfet/README.md) · 1
+- [Pwm](pwm/README.md) · 1
+<!-- pattern-examples:end -->

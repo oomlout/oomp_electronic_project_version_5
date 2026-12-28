@@ -11,6 +11,7 @@ const nice = v => ({
 })[v] || v.replaceAll('_', ' ').replace(/^./, c => c.toUpperCase());
 const query = new URLSearchParams(location.search);
 const key = query.get('board') || '5fe10d';
+const circuit = L.circuits[key];
 const pageUrl = (k, b) => '?board=' + encodeURIComponent(k) + (b ? '&block=' + encodeURIComponent(b) : '');
 const palette = {
     indicator: ['#ff508d', '#180c21', '#b40b51'],
@@ -60,6 +61,12 @@ function glyph(r) {
 const nav = path => L.repo + '/tree/main/navigation/' + path.map(encodeURIComponent).join('/');
 
 function trail(path, component = false) {
+    const address = !component && L.examples[path.join('/')];
+    if (address) {
+        const [family, , number] = address.split('/');
+        const stop = path.findIndex((_, i) => path.slice(0, i + 1).join('_') === family);
+        return trail(path.slice(0, stop + 1)) + ' / ' + link(L.repo + '/tree/main/parts/' + address, number);
+    }
     return '<span class="path">' + path.map((v, i) => {
         const prefix = path.slice(0, i + 1);
         const dest = component ? (i === path.length - 1 ? 'https://oom.lt/' + path.join('_') : '#parts-' + prefix.join('_')) : nav(prefix);
@@ -85,6 +92,8 @@ function groupFor(id) {
 }
 
 function title(b) {
+    const item = circuit.names[b.id];
+    if (item) return [item.name, item.ref, item.model].filter(Boolean).join(' · ');
     return sample?.blocks[b.id]?.name || b.title || nice(b.path[2] || b.path[1])
 }
 
@@ -102,7 +111,7 @@ function tiles() {
             const index = groups.indexOf(g),
                 open = opened.has(index),
                 n = g.ids.length;
-            const role = ['functional_block', g.role];
+            const role = g.path;
             html += '<div class="module ' + (open ? '' : 'closed ') + (picked.length % cols === 1 && index === 0 || full ? 'big' : '') + '"' + style(g.role) + '>';
             if (!open) html += '<div class="symbol">' + glyph(g.role) + button('g' + index, '+', 'aria-label="Expand ' + esc(g.name) + '"') + '</div>';
             html += '<div class="row">' + button('g' + index, g.name) + (open ? button('g' + index, '−', 'aria-label="Collapse ' + esc(g.name) + '"') : '') + '</div>';
@@ -138,11 +147,20 @@ function tiles() {
 function inspect(id = '', ref = -1) {
     let s = '<small>' + esc(key) + ' · ' + esc(L.boards[key][1]) + '</small><h2>' + link(L.repo + '/tree/main/parts/' + board.id, board.title) + '</h2>' + trail(pattern);
     const g = groups[focus >= 0 ? focus : groupFor(id)];
+    s += '<p>' + link(L.repo + '/tree/main/parts/' + circuit.pattern_example, circuit.pattern_example) + '</p>';
     if (id && blocks[id]) {
         const b = blocks[id];
         s += '<h3>' + esc(id + ' · ' + title(b)) + '</h3>' + trail(b.path) + '<p>' + esc(b.description) + '</p>';
         s += link(pageUrl(key, id), 'Link to this block') + ' · ' + link(host(id), 'PCB and schematic ↗');
         s += '<p>' + esc(b.layout) + '</p>';
+        for (const c of circuit.connectors[id] || []) {
+            s += '<p>' + esc(c.ref + ' · ' + c.footprint) + '<br>' + trail(c.path) + '</p>';
+        }
+        for (const cap of circuit.support[id] || []) {
+            const basis = cap.basis === 'inferred' ? ' · inferred, ' + cap.distance_mm + ' mm' : '';
+            const text = cap.role + ' · ' + cap.reference + ' ' + cap.value + ' · ' + cap.rail + ' to ' + cap.return_net + basis;
+            s += '<p>' + (cap.source_block === id ? esc(text) : button('b' + cap.source_block, text)) + '</p>';
+        }
         if (focus < 0) s += button('z' + groupFor(id), 'Enlarge ' + g.name + ' ↗');
         for (const [i, p] of b.items.entries()) {
             s += '<details ' + (ref === i ? 'open' : '') + '><summary><b>' + esc(p.ref) + '</b> ' + esc(p.value) + '</summary>';
@@ -155,7 +173,7 @@ function inspect(id = '', ref = -1) {
         if (g) s += '<p>' + button('z' + groups.indexOf(g), 'Enlarge ' + g.name + ' ↗') + '</p>';
         s += '<p>' + esc(sample?.claim || board.note) + '</p>';
         if (sample) {
-            s += '<small>Proposed classification · ' + link(nav(board.pattern), 'Recorded pattern') + '</small>';
+            s += '<small>Proposed classification · ' + link(nav(circuit.pattern), 'Recorded pattern') + '</small>';
             for (const rule of sample.matches) {
                 s += '<details ' + (rule.qualifies ? 'open' : '') + '><summary>' + esc(rule.name) + (rule.qualifies ? ' · qualifies' : ' · incomplete') + '</summary>';
                 for (const [name, ids] of Object.entries(rule.checks)) s += '<div class="row">' + esc(nice(name)) + '<span>' + (ids.length ? ids.map(v => button('b' + v, v)).join('') : 'Unverified') + '</span></div>';
@@ -252,25 +270,8 @@ function start() {
     board = pages[key];
     sample = L.samples[key];
     blocks = Object.fromEntries(board.blocks.map(b => [b.id, b]));
-    pattern = sample ? sample.pattern.map(p => p.name) : board.pattern.length ? board.pattern : ['board_pattern'];
-    if (sample) groups = sample.modules;
-    else {
-        const map = new Map();
-        for (const b of board.blocks) {
-            const v = b.path[1];
-            if (!map.has(v)) map.set(v, {
-                name: nice(v),
-                ids: [],
-                role: v
-            });
-            map.get(v).ids.push(b.id);
-        }
-        groups = [...map.values()];
-        for (const g of groups) {
-            const a = g.ids.map(v => blocks[v]);
-            g.detail = a.length === 1 ? title(a[0]) : a.length + ' blocks · ' + refcount(a) + ' parts';
-        }
-    }
+    pattern = sample ? sample.pattern.map(p => p.name) : circuit.pattern.length ? circuit.pattern : ['board_pattern'];
+    groups = circuit.groups;
     document.title = board.title + ' · OOMP';
     $('message').hidden = true;
     $('workspace').hidden = false;
@@ -298,9 +299,9 @@ $('search').addEventListener('input', e => {
     r.hidden = !q;
     if (!q) return;
     const items = Object.entries(L.boards).filter(([k, [title, , path]]) => (k + '_' + title + '_' + path.join('_')).toLowerCase().replaceAll(' ', '_').includes(q));
-    const designs = Object.entries(L.designs).filter(([path]) => path.replaceAll('/', '_').toLowerCase().includes(q));
+    const designs = Object.entries(L.designs).filter(([path]) => (path + '/' + L.examples[path]).replaceAll('/', '_').toLowerCase().includes(q));
     r.innerHTML = '<strong>' + items.length + ' boards · ' + designs.length + ' designs</strong>' + items.slice(0, 40).map(([k, [t]]) => link(pageUrl(k), t + ' · ' + k)).join('') +
-        designs.slice(0, 60).map(([p, refs]) => link(pageUrl(...refs[0]), p.replaceAll('/', '_'))).join('');
+        designs.slice(0, 60).map(([p, refs]) => link(pageUrl(...refs[0]), L.examples[p])).join('');
 });
 if (Object.hasOwn(L.boards, key)) {
     const script = document.createElement('script');

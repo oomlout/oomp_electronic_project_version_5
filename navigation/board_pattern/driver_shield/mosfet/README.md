@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Mosfet
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [driver_shield](../README.md) / [mosfet](README.md)
 
-[board_pattern_driver_shield_mosfet](../../../../parts/board_pattern_driver_shield_mosfet/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_driver_shield_mosfet/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_driver_shield_mosfet/README_AI.md)
 
-[![Example from 939aad](../../../../parts/oomp_project_github_sparkfun_mini_fet_shield_spark_fun_mini_fet_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_mini_fet_shield_spark_fun_mini_fet_shield_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_driver_shield_mosfet/pattern.svg" width="390" alt="Mosfet observed module frequencies">](../../../../parts/board_pattern_driver_shield_mosfet/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_mini_fet_shield_spark_fun_mini_fet_shield_current/oomp_normalized/presentation/module_square.svg" width="390" alt="939aad board example">](../../../../parts/board_pattern_driver_shield_mosfet/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_driver_shield_mosfet/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Mini FET Shield · 939aad](../../../../parts/oomp_project_github_sparkfun_mini_fet_shield_spark_fun_mini_fet_shield_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_mini_fet_shield_spark_fun_mini_fet_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_driver_shield_mosfet/example/example_0001/README.md) · Spark Fun Mini FET Shield · 939aad
+<!-- pattern-examples:end -->

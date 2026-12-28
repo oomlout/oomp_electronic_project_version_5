@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Evaluation
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [antenna](../README.md) / [evaluation](README.md)
 
-[board_pattern_antenna_evaluation](../../../../parts/board_pattern_antenna_evaluation/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_antenna_evaluation/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_antenna_evaluation/README_AI.md)
 
-[![Example from bb189d](../../../../parts/oomp_project_github_sparkfun_gnss_chip_antenna_evaluation_board_gnss_chip_antenna_evaluation_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_gnss_chip_antenna_evaluation_board_gnss_chip_antenna_evaluation_board_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_antenna_evaluation/pattern.svg" width="390" alt="Evaluation observed module frequencies">](../../../../parts/board_pattern_antenna_evaluation/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_gnss_chip_antenna_evaluation_board_gnss_chip_antenna_evaluation_board_current/oomp_normalized/presentation/module_square.svg" width="390" alt="bb189d board example">](../../../../parts/board_pattern_antenna_evaluation/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_antenna_evaluation/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [GNSS Chip Antenna Evaluation Board · bb189d](../../../../parts/oomp_project_github_sparkfun_gnss_chip_antenna_evaluation_board_gnss_chip_antenna_evaluation_board_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_gnss_chip_antenna_evaluation_board_gnss_chip_antenna_evaluation_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_antenna_evaluation/example/example_0001/README.md) · GNSS Chip Antenna Evaluation Board · bb189d
+<!-- pattern-examples:end -->

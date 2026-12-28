@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Touchscreen
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [controller](../README.md) / [touchscreen](README.md)
 
-[board_pattern_controller_touchscreen](../../../../parts/board_pattern_controller_touchscreen/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_controller_touchscreen/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_controller_touchscreen/README_AI.md)
 
-[![Example from ea755f](../../../../parts/oomp_project_github_adafruit_adafruit_microtouch_microtouch_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_microtouch_microtouch_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_controller_touchscreen/pattern.svg" width="390" alt="Touchscreen observed module frequencies">](../../../../parts/board_pattern_controller_touchscreen/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_microtouch_microtouch_current/oomp_normalized/presentation/module_square.svg" width="390" alt="ea755f board example">](../../../../parts/board_pattern_controller_touchscreen/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_controller_touchscreen/example/README.md)
 
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Microtouch · ea755f](../../../../parts/oomp_project_github_adafruit_adafruit_microtouch_microtouch_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_microtouch_microtouch_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_controller_touchscreen/example/example_0001/README.md) · Microtouch · ea755f
+<!-- pattern-examples:end -->

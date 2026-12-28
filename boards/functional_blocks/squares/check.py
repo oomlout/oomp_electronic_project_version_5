@@ -8,6 +8,7 @@ from concurrent.futures import ThreadPoolExecutor
 from functools import cache
 
 from .working import CAT, OUT, ROOT
+from ..examples.working import canonical, lookup
 
 
 @cache
@@ -42,14 +43,37 @@ def main():
         ), k
         region = data.split("<!-- square:start -->")[1].split("<!-- square:end -->")[0]
         assert region.count("&block=") == expected[k], k
-        ET.parse(folder / "oomp_normalized/presentation/module_square.svg")
+        circuit = index["circuits"][k]
+        address = circuit["pattern_example"]
+        assert address.split("/")[0] == "_".join(circuit["pattern"])
+        assert address in region
+        record = json.loads((ROOT / "parts" / address / "working.yaml").read_bytes())
+        assert (record["board"], record["project"]) == (k, row["project_id"])
+        assert Counter(
+            b for group in circuit["groups"] for b in group["ids"]
+        ) == Counter(circuit["names"].keys()), k
+        for group in circuit["groups"]:
+            check_path(tuple(group["path"]))
+        for entries in circuit["connectors"].values():
+            for item in entries:
+                check_path(tuple(item["path"]))
+                check_path(tuple(item["path"][:2] + item["path"][3:]))
+        svg = ET.parse(folder / "oomp_normalized/presentation/module_square.svg")
+        text = set(svg.getroot().itertext())
+        assert {"oomp_electronic_project", "PROJECT"} <= text
         check_path(tuple(index["boards"][k][2]))
 
     with ThreadPoolExecutor(max_workers=10) as pool:
         list(pool.map(check_board, rows))
-        list(
-            pool.map(check_path, [tuple(path.split("/")) for path in index["designs"]])
-        )
+
+        def check_example(key):
+            path = key.split("/")
+            check_path(canonical(path))
+            dest = lookup()["_".join(path)]
+            assert dest == index["examples"][key]
+            assert (ROOT / "parts" / dest / "README.md").is_file(), dest
+
+        list(pool.map(check_example, index["designs"]))
     print(
         len(rows),
         "boards",

@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Rfid
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [passive_adapter](../README.md) / [rfid](README.md)
 
-[board_pattern_passive_adapter_rfid](../../../../parts/board_pattern_passive_adapter_rfid/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_passive_adapter_rfid/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_passive_adapter_rfid/README_AI.md)
 
-[![Example from 56f114](../../../../parts/oomp_project_github_sparkfun_rfid_reader_breakout_rfid_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_rfid_reader_breakout_rfid_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_passive_adapter_rfid/pattern.svg" width="390" alt="Rfid observed module frequencies">](../../../../parts/board_pattern_passive_adapter_rfid/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_rfid_reader_breakout_rfid_breakout_current/oomp_normalized/presentation/module_square.svg" width="390" alt="56f114 board example">](../../../../parts/board_pattern_passive_adapter_rfid/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_passive_adapter_rfid/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [RFID Breakout · 56f114](../../../../parts/oomp_project_github_sparkfun_rfid_reader_breakout_rfid_breakout_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_rfid_reader_breakout_rfid_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_passive_adapter_rfid/example/example_0001/README.md) · RFID Breakout · 56f114
+<!-- pattern-examples:end -->

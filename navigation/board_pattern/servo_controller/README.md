@@ -1,24 +1,30 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Servo controller
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../README.md) / [servo_controller](README.md)
 
-[board_pattern_servo_controller](../../../parts/board_pattern_servo_controller/README.md)
+<!-- square:start -->
+[2 boards in this branch](../../../parts/board_pattern_servo_controller/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_servo_controller/README_AI.md)
 
-[![Example from 9c99c2](../../../parts/oomp_project_github_sparkfun_servo_trigger_spark_fun_servo_trigger_current/oomp_normalized/presentation/functional_blocks.png)](../../../parts/oomp_project_github_sparkfun_servo_trigger_spark_fun_servo_trigger_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../parts/board_pattern_servo_controller/pattern.svg" width="390" alt="Servo controller observed module frequencies">](../../../parts/board_pattern_servo_controller/pattern.svg) [<img src="../../../parts/oomp_project_github_sparkfun_servo_trigger_spark_fun_servo_trigger_current/oomp_normalized/presentation/module_square.svg" width="390" alt="9c99c2 board example">](../../../parts/board_pattern_servo_controller/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [sparkfun](sparkfun/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../functional_block/connector/README.md) | 2 | 100% |
+| [Controller](../../functional_block/controller/README.md) | 2 | 100% |
+| [Input](../../functional_block/input/README.md) | 2 | 100% |
+| [Programming](../../functional_block/programming/README.md) | 2 | 100% |
+| [Clock](../../functional_block/clock/README.md) | 1 | 50% |
+| [Configuration](../../functional_block/configuration/README.md) | 1 | 50% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Servo Trigger · 9c99c2](../../../parts/oomp_project_github_sparkfun_servo_trigger_spark_fun_servo_trigger_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_servo_trigger_spark_fun_servo_trigger_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spectacle Motion Board · cfd3a9](../../../parts/oomp_project_github_sparkfun_spectacle_motion_board_spectacle_motion_board_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_spectacle_motion_board_spectacle_motion_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 2](../../../parts/board_pattern_servo_controller/example/README.md)
+
+- [example_0001](../../../parts/board_pattern_servo_controller/example/example_0001/README.md) · Spark Fun Servo Trigger · 9c99c2
+- [example_0002](../../../parts/board_pattern_servo_controller/example/example_0002/README.md) · Spectacle Motion Board · cfd3a9
+<!-- pattern-examples:end -->

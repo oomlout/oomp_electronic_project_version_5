@@ -20,8 +20,16 @@ def category(path):
 
 
 def levels(path):
+    from ..examples.working import MAKERS, lookup
+    if path and path[0]=="board_pattern" and path[-1] in MAKERS:
+        path=path[:-1]
+    stop = next((i for i, item in enumerate(path) if item in MAKERS), len(path)) if path[0]=='functional_block' else len(path)
+    address = lookup().get('_'.join(path)) if stop < len(path) else None
     for i, label in enumerate(path, 1):
-        yield label, NAV_URL + '/'.join(path[:i])
+        if i>stop and address:
+            yield label, PROJECT_URL.rstrip('/') + '/tree/main/parts/' + address
+        else:
+            yield label, NAV_URL + '/'.join(path[:min(i,stop)])
 
 
 def trail(record, path):

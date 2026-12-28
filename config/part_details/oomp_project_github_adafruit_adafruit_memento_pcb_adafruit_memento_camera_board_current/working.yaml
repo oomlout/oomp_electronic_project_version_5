@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 4e5fc60fc792dca86e2d7168fa91ce12c5b8d49fb321bfe3a2711266eba49464
+  input_sha256: 9057f3165581befeb0923d3d47cdbea264c47bf689a909c279a97d201f4841a7
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 619a09fc3ae97c41486a3b66a026ff2d97e59ee7717efb9e038598c78a982109
   units: mm
@@ -1038,7 +1038,7 @@ cad:
       - 34.544
   holes:
   - reference: TP5
-    role: shield_mount
+    role: mounting
     x: 4.445
     y: 4.445
     drill_x: 4.25
@@ -1059,14 +1059,14 @@ cad:
     drill_y: 0.65
     plating: unplated
   - reference: TP4
-    role: shield_mount
+    role: mounting
     x: 59.055
     y: 59.055
     drill_x: 4.25
     drill_y: 4.25
     plating: plated
   - reference: TP6
-    role: shield_mount
+    role: mounting
     x: 59.055
     y: 4.445
     drill_x: 4.25
@@ -1115,7 +1115,7 @@ cad:
     drill_y: 1.0
     plating: unplated
   - reference: TP3
-    role: shield_mount
+    role: mounting
     x: 4.445
     y: 59.055
     drill_x: 4.25
@@ -1482,22 +1482,6 @@ cad:
     side: front
     x: 7.3863
     y: 11.97
-  - reference: SENSE2
-    pin: NC1
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 2.1863
-    y: 18.37
-  - reference: SENSE2
-    pin: NC2
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 2.1863
-    y: 9.57
   - reference: X1
     pin: '1'
     name: GND
@@ -1554,22 +1538,6 @@ cad:
     side: front
     x: 7.5133
     y: 32.29
-  - reference: SENSE1
-    pin: NC1
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 2.3133
-    y: 38.69
-  - reference: SENSE1
-    pin: NC2
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 2.3133
-    y: 29.89
   - reference: CONN1
     pin: '1'
     name: GND
@@ -1602,22 +1570,6 @@ cad:
     side: front
     x: 5.6763
     y: 25.63
-  - reference: CONN1
-    pin: MT1
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 1.7763
-    y: 21.33
-  - reference: CONN1
-    pin: MT2
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 1.7763
-    y: 26.93
   - reference: X3
     pin: '1'
     name: —

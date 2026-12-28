@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Adc
+# ADC
 
 [functional_block](../../README.md) / [audio](../README.md) / [adc](README.md)
 

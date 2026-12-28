@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Lcd
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [display_controller](../README.md) / [lcd](README.md)
 
-[board_pattern_display_controller_lcd](../../../../parts/board_pattern_display_controller_lcd/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_display_controller_lcd/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_display_controller_lcd/README_AI.md)
 
-[![Example from bda88a](../../../../parts/oomp_project_github_sparkfun_mr_roboto_mr_roboto_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_mr_roboto_mr_roboto_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_display_controller_lcd/pattern.svg" width="390" alt="Lcd observed module frequencies">](../../../../parts/board_pattern_display_controller_lcd/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_mr_roboto_mr_roboto_current/oomp_normalized/presentation/module_square.svg" width="390" alt="bda88a board example">](../../../../parts/board_pattern_display_controller_lcd/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_display_controller_lcd/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Mr Roboto · bda88a](../../../../parts/oomp_project_github_sparkfun_mr_roboto_mr_roboto_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_mr_roboto_mr_roboto_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_display_controller_lcd/example/example_0001/README.md) · Mr Roboto · bda88a
+<!-- pattern-examples:end -->

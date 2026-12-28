@@ -45,7 +45,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 2a26115a78658e3bb6fbb52ca96f0fc287503e29533b7f1fbcde52a5167633cb
+  input_sha256: 46068f8d252b3b5871d5a007ad9d33d512d4c53fbc15d43c6699affdca57c499
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 12477387b0ec585bc9e8de6f7cd3e7239504d78ad0d734133631a656634999dd
   units: mm
@@ -136,6 +136,13 @@ cad:
     status: matched
     oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
     candidate: null
+  - reference: EXT_PWR0
+    value: PINHEAD
+    footprint: working-import-fps:TERMBLOCK508
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: mechanical_mounting_hole_1_1_mm_round_plated
   - reference: IC1
     value: ''
     footprint: working-import-fps:DIL16
@@ -367,20 +374,6 @@ cad:
     - - 69.1326
       - 48.2962
   holes:
-  - reference: EXT_PWR0
-    role: shield_mount
-    x: 17.1417
-    y: 48.2651
-    drill_x: 1.1
-    drill_y: 1.1
-    plating: plated
-  - reference: EXT_PWR0
-    role: shield_mount
-    x: 22.2217
-    y: 48.2651
-    drill_x: 1.1
-    drill_y: 1.1
-    plating: plated
   - reference: UNK_HOLE_0
     role: mounting
     x: 66.0367

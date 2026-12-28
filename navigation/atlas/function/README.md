@@ -1,4 +1,4 @@
-# Function
+# MCP function hint
 
 [Atlas](../README.md) · [Search](../index.html)
 

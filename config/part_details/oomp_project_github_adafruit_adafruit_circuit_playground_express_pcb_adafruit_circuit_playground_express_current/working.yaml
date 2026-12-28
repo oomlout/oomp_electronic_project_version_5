@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: cd73ed6d5dd830a90b376b9f1be29f70c1aa1feb5f2a6d08057f5f43e267f4a8
+  input_sha256: a8d8b7b17c4193a927e59842dd7e18d456d15d3fce41e56e3bfd8ba50ca7f725
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 205b1f79969c0a423794de529b17aa1581dac1438070064f0e67caf4d3e45283
   units: mm
@@ -78,6 +78,13 @@ cad:
     status: matched
     oomp_id: electronic_resistor_0603_10000_ohm
     candidate: null
+  - reference: IO12
+    value: SEWTAP-ALLIGATOR
+    footprint: working-import-fps:SEWALLI
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+    candidate: null
   - reference: LED4
     value: WS2812B3535
     footprint: working-import-fps:LED3535
@@ -98,6 +105,13 @@ cad:
     side: front
     status: matched
     oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: UNK3V3TAP2
+    value: SEWTAP-ALLIGATOR
+    footprint: working-import-fps:SEWALLI
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
     candidate: null
   - reference: SWITCH0
     value: EG1390
@@ -148,6 +162,20 @@ cad:
     status: matched
     oomp_id: electronic_capacitor_0603_1_micro_farad
     candidate: null
+  - reference: IO9
+    value: SEWTAP-ALLIGATOR
+    footprint: working-import-fps:SEWALLI
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+    candidate: null
+  - reference: GNDTAP2
+    value: SEWTAP-ALLIGATOR
+    footprint: working-import-fps:SEWALLI
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+    candidate: null
   - reference: SP1
     value: 7.5mm SPK
     footprint: working-import-fps:BUZZER_SMT_7.5MM
@@ -168,6 +196,20 @@ cad:
     side: front
     status: unmatched
     oomp_id: null
+    candidate: null
+  - reference: TX0
+    value: SEWTAP-ALLIGATOR
+    footprint: working-import-fps:SEWALLI
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+    candidate: null
+  - reference: UNK3.3VTAP0
+    value: SEWTAP-ALLIGATOR
+    footprint: working-import-fps:SEWALLI
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
     candidate: null
   - reference: D5
     value: IR TX
@@ -232,6 +274,13 @@ cad:
     status: matched
     oomp_id: electronic_fuse_1206_resettable
     candidate: null
+  - reference: RX0
+    value: SEWTAP-ALLIGATOR
+    footprint: working-import-fps:SEWALLI
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+    candidate: null
   - reference: C3
     value: 1uF
     footprint: working-import-fps:0603-NO
@@ -288,6 +337,13 @@ cad:
     status: unmatched
     oomp_id: null
     candidate: null
+  - reference: D6
+    value: SEWTAP-ALLIGATOR
+    footprint: working-import-fps:SEWALLI
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+    candidate: null
   - reference: R6
     value: 10k
     footprint: working-import-fps:0603-NO
@@ -330,6 +386,13 @@ cad:
     status: matched
     oomp_id: electronic_resistor_0603_10000_ohm
     candidate: null
+  - reference: VCC2
+    value: SEWTAP-ALLIGATOR
+    footprint: working-import-fps:SEWALLI
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+    candidate: null
   - reference: C10
     value: 1uF
     footprint: working-import-fps:0603-NO
@@ -365,12 +428,26 @@ cad:
     status: unmatched
     oomp_id: null
     candidate: null
+  - reference: SDA0
+    value: SEWTAP-ALLIGATOR
+    footprint: working-import-fps:SEWALLI
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+    candidate: null
   - reference: U2
     value: ALS-PT19-315C
     footprint: working-import-fps:ALS-PT19-315C
     side: front
     status: unmatched
     oomp_id: null
+    candidate: null
+  - reference: IO10
+    value: SEWTAP-ALLIGATOR
+    footprint: working-import-fps:SEWALLI
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
     candidate: null
   - reference: SW2
     value: EVQQ
@@ -379,12 +456,33 @@ cad:
     status: unmatched
     oomp_id: null
     candidate: null
+  - reference: GNDTAP0
+    value: SEWTAP-ALLIGATOR
+    footprint: working-import-fps:SEWALLI
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+    candidate: null
+  - reference: SCL0
+    value: SEWTAP-ALLIGATOR
+    footprint: working-import-fps:SEWALLI
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+    candidate: null
   - reference: BATT0
     value: 3-6VDC
     footprint: working-import-fps:JSTPH2
     side: front
     status: unmatched
     oomp_id: null
+    candidate: null
+  - reference: GND3TAP0
+    value: SEWTAP-ALLIGATOR
+    footprint: working-import-fps:SEWALLI
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
     candidate: null
   - reference: IC4
     value: LIS3DH
@@ -944,13 +1042,6 @@ cad:
     - - 21.8102
       - 1.768
   holes:
-  - reference: IO12
-    role: shield_mount
-    x: 43.1984
-    y: 40.0775
-    drill_x: 3.2
-    drill_y: 3.2
-    plating: plated
   - reference: CN1
     role: locating
     x: 27.3602
@@ -965,13 +1056,6 @@ cad:
     drill_x: 0.7
     drill_y: 0.7
     plating: unplated
-  - reference: UNK3V3TAP2
-    role: shield_mount
-    x: 36.9672
-    y: 5.0211
-    drill_x: 3.2
-    drill_y: 3.2
-    plating: plated
   - reference: SWITCH0
     role: locating
     x: 23.9102
@@ -986,107 +1070,15 @@ cad:
     drill_x: 1.0
     drill_y: 1.0
     plating: unplated
-  - reference: IO9
-    role: shield_mount
-    x: 47.2236
-    y: 17.2253
-    drill_x: 3.2
-    drill_y: 3.2
-    plating: plated
-  - reference: GNDTAP2
-    role: shield_mount
-    x: 13.8532
-    y: 45.2709
-    drill_x: 3.2
-    drill_y: 3.2
-    plating: plated
-  - reference: TX0
-    role: shield_mount
-    x: 7.8761
-    y: 40.3315
-    drill_x: 3.2
-    drill_y: 3.2
-    plating: plated
-  - reference: UNK3.3VTAP0
-    role: shield_mount
-    x: 2.2327
-    y: 25.146
-    drill_x: 3.2
-    drill_y: 3.2
-    plating: plated
-  - reference: RX0
-    role: shield_mount
-    x: 3.6604
-    y: 33.3207
-    drill_x: 3.2
-    drill_y: 3.2
-    plating: plated
-  - reference: D6
-    role: shield_mount
-    x: 47.2236
-    y: 33.0667
-    drill_x: 3.2
-    drill_y: 3.2
-    plating: plated
-  - reference: VCC2
-    role: shield_mount
-    x: 36.9672
-    y: 45.2709
-    drill_x: 3.2
-    drill_y: 3.2
-    plating: plated
-  - reference: SDA0
-    role: shield_mount
-    x: 3.5969
-    y: 17.2253
-    drill_x: 3.2
-    drill_y: 3.2
-    plating: plated
-  - reference: IO10
-    role: shield_mount
-    x: 43.1984
-    y: 10.2145
-    drill_x: 3.2
-    drill_y: 3.2
-    plating: plated
-  - reference: GNDTAP0
-    role: shield_mount
-    x: 48.5877
-    y: 25.146
-    drill_x: 3.2
-    drill_y: 3.2
-    plating: plated
-  - reference: SCL0
-    role: shield_mount
-    x: 7.6221
-    y: 10.278
-    drill_x: 3.2
-    drill_y: 3.2
-    plating: plated
-  - reference: GND3TAP0
-    role: shield_mount
-    x: 13.7897
-    y: 5.0846
-    drill_x: 3.2
-    drill_y: 3.2
-    plating: plated
   pins:
-  - reference: CN1
-    pin: BASE@1
-    name: GND
-    net: GND
-    description: Ground reference
+  - reference: IO12
+    pin: P$1
+    name: D12_A0_SPEAKER
+    net: D12_A0_SPEAKER
+    description: PCB net, function unverified
     side: front
-    x: 26.1602
-    y: 2.318
-  - reference: CN1
-    pin: BASE@2
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 24.6602
-    y: 2.318
+    x: 43.1984
+    y: 40.0775
   - reference: CN1
     pin: D+
     name: D+
@@ -1120,38 +1112,6 @@ cad:
     x: 24.7602
     y: 5.093
   - reference: CN1
-    pin: SPRT@1
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 28.7102
-    y: 5.218
-  - reference: CN1
-    pin: SPRT@2
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 22.1102
-    y: 5.218
-  - reference: CN1
-    pin: SPRT@3
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 29.0102
-    y: 2.418
-  - reference: CN1
-    pin: SPRT@4
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 21.8102
-    y: 2.418
-  - reference: CN1
     pin: VBUS
     name: +5V
     net: +5V
@@ -1159,6 +1119,102 @@ cad:
     side: front
     x: 26.7102
     y: 5.093
+  - reference: UNK3V3TAP2
+    pin: P$1
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 36.9672
+    y: 5.0211
+  - reference: IO9
+    pin: P$1
+    name: D9_A2
+    net: D9_A2
+    description: PCB net, function unverified
+    side: front
+    x: 47.2236
+    y: 17.2253
+  - reference: GNDTAP2
+    pin: P$1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.8532
+    y: 45.2709
+  - reference: TX0
+    pin: P$1
+    name: D1_A7_TX
+    net: D1_A7_TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 7.8761
+    y: 40.3315
+  - reference: UNK3.3VTAP0
+    pin: P$1
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 2.2327
+    y: 25.146
+  - reference: RX0
+    pin: P$1
+    name: D0_A6_RX
+    net: D0_A6_RX
+    description: Serial receive (inferred)
+    side: front
+    x: 3.6604
+    y: 33.3207
+  - reference: D6
+    pin: P$1
+    name: D6_A1
+    net: D6_A1
+    description: PCB net, function unverified
+    side: front
+    x: 47.2236
+    y: 33.0667
+  - reference: VCC2
+    pin: P$1
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 36.9672
+    y: 45.2709
+  - reference: SDA0
+    pin: P$1
+    name: D2_A5_SDA
+    net: D2_A5_SDA
+    description: I2C data (inferred)
+    side: front
+    x: 3.5969
+    y: 17.2253
+  - reference: IO10
+    pin: P$1
+    name: D10_A3
+    net: D10_A3
+    description: PCB net, function unverified
+    side: front
+    x: 43.1984
+    y: 10.2145
+  - reference: GNDTAP0
+    pin: P$1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 48.5877
+    y: 25.146
+  - reference: SCL0
+    pin: P$1
+    name: D3_A4_SCL
+    net: D3_A4_SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 7.6221
+    y: 10.278
   - reference: BATT0
     pin: '1'
     name: GND
@@ -1175,20 +1231,12 @@ cad:
     side: front
     x: 24.4102
     y: 43.036
-  - reference: BATT0
-    pin: NC1
-    name: —
-    net: ''
-    description: No named connection in PCB
+  - reference: GND3TAP0
+    pin: P$1
+    name: GND
+    net: GND
+    description: Ground reference
     side: front
-    x: 28.8102
-    y: 48.236
-  - reference: BATT0
-    pin: NC2
-    name: —
-    net: ''
-    description: No named connection in PCB
-    side: front
-    x: 22.0102
-    y: 48.236
+    x: 13.7897
+    y: 5.0846
 # END generated CAD

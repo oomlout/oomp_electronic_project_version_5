@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Rs232
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [radio](../README.md) / [rs232](README.md)
 
-[board_pattern_radio_rs232](../../../../parts/board_pattern_radio_rs232/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_radio_rs232/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_radio_rs232/README_AI.md)
 
-[![Example from e73d07](../../../../parts/oomp_project_github_sparkfun_xbee_explorer_serial_spark_fun_xbee_serial_explorer_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_xbee_explorer_serial_spark_fun_xbee_serial_explorer_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_radio_rs232/pattern.svg" width="390" alt="Rs232 observed module frequencies">](../../../../parts/board_pattern_radio_rs232/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_xbee_explorer_serial_spark_fun_xbee_serial_explorer_current/oomp_normalized/presentation/module_square.svg" width="390" alt="e73d07 board example">](../../../../parts/board_pattern_radio_rs232/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_radio_rs232/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun XBee Serial Explorer · e73d07](../../../../parts/oomp_project_github_sparkfun_xbee_explorer_serial_spark_fun_xbee_serial_explorer_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_xbee_explorer_serial_spark_fun_xbee_serial_explorer_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_radio_rs232/example/example_0001/README.md) · Spark Fun XBee Serial Explorer · e73d07
+<!-- pattern-examples:end -->

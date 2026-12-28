@@ -1,27 +1,21 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Logic
 
-**3 boards** · 3 examples · No ideal selected
+[board_pattern](../README.md) / [logic](README.md)
 
-[board_pattern_logic](../../../parts/board_pattern_logic/README.md)
+<!-- square:start -->
+[3 boards in this branch](../../../parts/board_pattern_logic/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_logic/README_AI.md)
 
-[![Example from 9aeeef](../../../parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_not_current/oomp_normalized/presentation/functional_blocks.png)](../../../parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_not_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../parts/board_pattern_logic/pattern.svg" width="390" alt="Logic observed module frequencies">](../../../parts/board_pattern_logic/pattern.svg) [<img src="../../../parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_not_current/oomp_normalized/presentation/module_square.svg" width="390" alt="9aeeef board example">](../../../parts/board_pattern_logic/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../parts/board_pattern_logic/example/README.md)
 
-- [and](and/README.md)
-- [or](or/README.md)
-- [sparkfun](sparkfun/README.md)
+- [example_0001](../../../parts/board_pattern_logic/example/example_0001/README.md) · logic Blocks NOT · 9aeeef
 
-### Compare boards
+## More specific patterns
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [logic Blocks NOT · 9aeeef](../../../parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_not_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_not_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [logic Blocks AND · 9d4c8a](../../../parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_and_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_and_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [logic Blocks OR · e7b816](../../../parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_or_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_or_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [And](and/README.md) · 1
+- [Or](or/README.md) · 1
+<!-- pattern-examples:end -->

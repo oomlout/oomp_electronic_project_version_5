@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Storage
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [data_logger](../README.md) / [storage](README.md)
 
-[board_pattern_data_logger_storage](../../../../parts/board_pattern_data_logger_storage/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_data_logger_storage/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_data_logger_storage/README_AI.md)
 
-[![Example from 510205](../../../../parts/oomp_project_github_sparkfun_logomatic_logomatic_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_logomatic_logomatic_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_data_logger_storage/pattern.svg" width="390" alt="Storage observed module frequencies">](../../../../parts/board_pattern_data_logger_storage/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_logomatic_logomatic_current/oomp_normalized/presentation/module_square.svg" width="390" alt="510205 board example">](../../../../parts/board_pattern_data_logger_storage/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_data_logger_storage/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Logomatic · 510205](../../../../parts/oomp_project_github_sparkfun_logomatic_logomatic_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_logomatic_logomatic_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_data_logger_storage/example/example_0001/README.md) · Logomatic · 510205
+<!-- pattern-examples:end -->

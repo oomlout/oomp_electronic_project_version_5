@@ -1,24 +1,26 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Terminal
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../../README.md) / [adapter](../README.md) / [terminal](README.md)
 
-[board_pattern_adapter_terminal](../../../../parts/board_pattern_adapter_terminal/README.md)
+<!-- square:start -->
+[2 boards in this branch](../../../../parts/board_pattern_adapter_terminal/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_adapter_terminal/README_AI.md)
 
-[![Example from b3aa8c](../../../../parts/oomp_project_github_adafruit_adafruit_terminal_block_feather_wing_pcb_adafruit_terminal_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_terminal_block_feather_wing_pcb_adafruit_terminal_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_adapter_terminal/pattern.svg" width="390" alt="Terminal observed module frequencies">](../../../../parts/board_pattern_adapter_terminal/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_terminal_pi_cowbell_for_pico_adafruit_terminal_pi_cowbell_for_pico_current/oomp_normalized/presentation/module_square.svg" width="390" alt="5d81ff board example">](../../../../parts/board_pattern_adapter_terminal/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](adafruit/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../../functional_block/connector/README.md) | 2 | 100% |
+| [Input](../../../functional_block/input/README.md) | 2 | 100% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Terminal Feather Wing · b3aa8c](../../../../parts/oomp_project_github_adafruit_adafruit_terminal_block_feather_wing_pcb_adafruit_terminal_feather_wing_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_terminal_block_feather_wing_pcb_adafruit_terminal_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Terminal Pi Cowbell for Pico · 5d81ff](../../../../parts/oomp_project_github_adafruit_adafruit_terminal_pi_cowbell_for_pico_adafruit_terminal_pi_cowbell_for_pico_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_terminal_pi_cowbell_for_pico_adafruit_terminal_pi_cowbell_for_pico_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 2](../../../../parts/board_pattern_adapter_terminal/example/README.md)
+
+- [example_0001](../../../../parts/board_pattern_adapter_terminal/example/example_0001/README.md) · Adafruit Terminal Pi Cowbell for Pico · 5d81ff
+- [example_0002](../../../../parts/board_pattern_adapter_terminal/example/example_0002/README.md) · Adafruit Terminal Feather Wing · b3aa8c
+<!-- pattern-examples:end -->

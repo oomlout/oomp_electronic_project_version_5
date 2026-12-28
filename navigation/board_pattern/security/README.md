@@ -1,26 +1,17 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Security
 
-**3 boards** · 3 examples · No ideal selected
+[board_pattern](../README.md) / [security](README.md)
 
-[board_pattern_security](../../../parts/board_pattern_security/README.md)
+<!-- square:start -->
+[3 boards in this branch](../../../parts/board_pattern_security/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_security/README_AI.md)
 
-[![Example from 446bc1](../../../parts/oomp_project_github_adafruit_adafruit_atecc608_pcb_adafruit_atecc608_current/oomp_normalized/presentation/functional_blocks.png)](../../../parts/oomp_project_github_adafruit_adafruit_atecc608_pcb_adafruit_atecc608_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../parts/board_pattern_security/pattern.svg" width="390" alt="Security observed module frequencies">](../../../parts/board_pattern_security/pattern.svg) [<img src="../../../parts/oomp_project_github_adafruit_adafruit_atecc608_pcb_adafruit_atecc608_current/oomp_normalized/presentation/module_square.svg" width="390" alt="446bc1 board example">](../../../parts/board_pattern_security_i2c/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## More specific patterns
 
-- [i2c](i2c/README.md)
-- [lpc](lpc/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit ATECC608 · 446bc1](../../../parts/oomp_project_github_adafruit_adafruit_atecc608_pcb_adafruit_atecc608_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_atecc608_pcb_adafruit_atecc608_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Infineon Trust M · 7380fd](../../../parts/oomp_project_github_adafruit_adafruit_infineon_trust_m_pcb_adafruit_infineon_trust_m_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_infineon_trust_m_pcb_adafruit_infineon_trust_m_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [TPM Module 14 Pin LPC · 79e3a5](../../../parts/oomp_project_github_electrolama_tpm_modules_tpm_module_14pin_lpc_current/README.md) | [B1](../../../parts/oomp_project_github_electrolama_tpm_modules_tpm_module_14pin_lpc_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [I²C](i2c/README.md) · 2
+- [Lpc](lpc/README.md) · 1
+<!-- pattern-examples:end -->

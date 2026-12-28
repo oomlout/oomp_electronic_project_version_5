@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Haptic
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [drive](../README.md) / [haptic](README.md)
 
-[board_pattern_drive_haptic](../../../../parts/board_pattern_drive_haptic/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_drive_haptic/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_drive_haptic/README_AI.md)
 
-[![Example from 1462ab](../../../../parts/oomp_project_github_sparkfun_qwiic_haptic_driver_da7280_qwiic_haptic_driver_da7280_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_qwiic_haptic_driver_da7280_qwiic_haptic_driver_da7280_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_drive_haptic/pattern.svg" width="390" alt="Haptic observed module frequencies">](../../../../parts/board_pattern_drive_haptic/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_qwiic_haptic_driver_da7280_qwiic_haptic_driver_da7280_current/oomp_normalized/presentation/module_square.svg" width="390" alt="1462ab board example">](../../../../parts/board_pattern_drive_haptic/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_drive_haptic/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic Haptic Driver DA7280 · 1462ab](../../../../parts/oomp_project_github_sparkfun_qwiic_haptic_driver_da7280_qwiic_haptic_driver_da7280_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_qwiic_haptic_driver_da7280_qwiic_haptic_driver_da7280_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_drive_haptic/example/example_0001/README.md) · Qwiic Haptic Driver DA7280 · 1462ab
+<!-- pattern-examples:end -->

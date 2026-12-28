@@ -23,7 +23,7 @@ TEMPLATE_DIR = REPOSITORY_ROOT / "source_file" / "template_jinja" / "navigation"
 def _collect_part_rows(parts_directory: Path, filter_text: str = ""):
     parts = []
     for part_directory in sorted(parts_directory.iterdir(), key=lambda path: path.name.lower()):
-        if part_directory.name.startswith("functional_block") or not part_directory.is_dir():
+        if part_directory.name.startswith(("functional_block","board_pattern","component_role","connector_standard","interface","form_factor")) or not part_directory.is_dir():
             continue
         if filter_text and filter_text not in part_directory.name:
             continue
@@ -55,7 +55,7 @@ def _render_navigation_page(navigation_data):
     return template.render(p={"navigation": navigation_data})
 
 
-def generate(filter_text=""):
+def generate(filter_text="", *, shared=True):
     parts_directory = REPOSITORY_ROOT / "parts"
     if not parts_directory.exists():
         raise FileNotFoundError(f"Missing parts directory: {parts_directory}")
@@ -63,7 +63,7 @@ def generate(filter_text=""):
     source_parts = _collect_part_rows(parts_directory, filter_text=filter_text)
     navigation_parts = working_oomp_metadata.add_navigation_parts(list(source_parts))
 
-    stale = set(NAVIGATION_ROOT.rglob("README.md")) if not filter_text else set()
+    live = set()
     NAVIGATION_ROOT.mkdir(parents=True, exist_ok=True)
 
     for part in navigation_parts:
@@ -76,16 +76,21 @@ def generate(filter_text=""):
         )
         page_path = NAVIGATION_ROOT / relative_path
         page_path.parent.mkdir(parents=True, exist_ok=True)
-        stale.discard(page_path)
+        live.add(page_path)
         text = _render_navigation_page(part["navigation"])
+        if page_path.is_file():
+            old=page_path.read_text(encoding="utf-8")
+            footer="Generated from the populated OOMP taxonomy by Roboclick and Jinja."
+            if footer in old and footer in text:
+                text=text.partition(footer)[0]+footer+old.partition(footer)[2]
         if not page_path.is_file() or page_path.read_text(encoding="utf-8") != text:
             page_path.write_text(text, encoding="utf-8")
-    for obsolete in stale:
-        if 'functional_block' not in obsolete.relative_to(NAVIGATION_ROOT).parts:
-            obsolete.unlink()
-    if (REPOSITORY_ROOT/'functional_block_parts/index.yaml').is_file():
+    if shared and (REPOSITORY_ROOT/'functional_block_parts/index.yaml').is_file():
         from boards.functional_blocks.navigation.working import publish_navigation
         publish_navigation()
+    if not filter_text and (REPOSITORY_ROOT/"report/board_atlas/categories.json").is_file():
+        from boards.build.navigation.working import reconcile
+        reconcile(live)
 
     return NAVIGATION_ROOT
 

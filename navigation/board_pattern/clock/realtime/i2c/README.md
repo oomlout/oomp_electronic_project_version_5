@@ -1,31 +1,34 @@
+<!-- pattern-examples:start -->
+# I²C
 
+[board_pattern](../../../README.md) / [clock](../../README.md) / [realtime](../README.md) / [i2c](README.md)
 
-<!-- catalogue-blocks:start -->
-# I2c
+<!-- square:start -->
+[8 boards in this branch](../../../../../parts/board_pattern_clock_realtime_i2c/README.md) · [Navigation](README.md) · [AI notes](../../../../../parts/board_pattern_clock_realtime_i2c/README_AI.md)
 
-**8 boards** · 8 examples · No ideal selected
+[<img src="../../../../../parts/board_pattern_clock_realtime_i2c/pattern.svg" width="390" alt="I²C observed module frequencies">](../../../../../parts/board_pattern_clock_realtime_i2c/pattern.svg) [<img src="../../../../../parts/oomp_project_github_adafruit_ds1307_breakout_board_ds1307_current/oomp_normalized/presentation/module_square.svg" width="390" alt="0fbea0 board example">](../../../../../parts/board_pattern_clock_realtime_i2c/example/example_0001/README.md)
 
-[board_pattern_clock_realtime_i2c](../../../../../parts/board_pattern_clock_realtime_i2c/README.md)
+<!-- square:end -->
 
-[![Example from 0fbea0](../../../../../parts/oomp_project_github_adafruit_ds1307_breakout_board_ds1307_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_ds1307_breakout_board_ds1307_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../README.md)
+Most frequent functions across 8 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Battery](../../../../functional_block/battery/README.md) | 8 | 100% |
+| [Clock](../../../../functional_block/clock/README.md) | 8 | 100% |
+| [Connector](../../../../functional_block/connector/README.md) | 8 | 100% |
+| [Communication](../../../../functional_block/communication/README.md) | 6 | 75% |
+| [Rail bypass](../../../../functional_block/power_supply/bypass/README.md) | 4 | 50% |
+| [Power circuits](../../../../functional_block/power_supply/README.md) | 3 | 38% |
 
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
+## [Examples · 8](../../../../../parts/board_pattern_clock_realtime_i2c/example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [DS1307 · 0fbea0](../../../../../parts/oomp_project_github_adafruit_ds1307_breakout_board_ds1307_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_ds1307_breakout_board_ds1307_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [DS1307 Rev B · 2ca178](../../../../../parts/oomp_project_github_adafruit_ds1307_breakout_board_ds1307_rev_b_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_ds1307_breakout_board_ds1307_rev_b_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit DS3231 Pi RTC · fc2ba5](../../../../../parts/oomp_project_github_adafruit_adafruit_pi_rtc_ds3231_pcb_adafruit_ds3231_pi_rtc_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_pi_rtc_ds3231_pcb_adafruit_ds3231_pi_rtc_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit DS3231 RTC Breakout · be6574](../../../../../parts/oomp_project_github_adafruit_adafruit_ds3231_precision_rtc_breakout_pcb_adafruit_ds3231_rtc_breakout_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_ds3231_precision_rtc_breakout_pcb_adafruit_ds3231_rtc_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit PCF8523 RTC HVSON · c93838](../../../../../parts/oomp_project_github_adafruit_adafruit_pcf8523_rtc_breakout_pcb_adafruit_pcf8523_rtc_hvson_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_pcf8523_rtc_breakout_pcb_adafruit_pcf8523_rtc_hvson_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Adafruit PCF8523 RTC SOIC 8 · 2400cf](../../../../../parts/oomp_project_github_adafruit_adafruit_pcf8523_rtc_breakout_pcb_adafruit_pcf8523_rtc_soic_8_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_pcf8523_rtc_breakout_pcb_adafruit_pcf8523_rtc_soic_8_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_003 | proposed |
-| [Adafruit Pi RTC PCF8523 · d99f8e](../../../../../parts/oomp_project_github_adafruit_adafruit_pi_rtc_rtc_for_raspberry_pi_pcb_adafruit_pi_rtc_pcf8523_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_pi_rtc_rtc_for_raspberry_pi_pcb_adafruit_pi_rtc_pcf8523_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [RTC Module · 3ed2eb](../../../../../parts/oomp_project_github_sparkfun_rtc_module_rtc_module_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_rtc_module_rtc_module_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/board_pattern_clock_realtime_i2c/example/example_0001/README.md) · DS1307 · 0fbea0
+- [example_0002](../../../../../parts/board_pattern_clock_realtime_i2c/example/example_0002/README.md) · Adafruit PCF8523 RTC SOIC 8 · 2400cf
+- [example_0003](../../../../../parts/board_pattern_clock_realtime_i2c/example/example_0003/README.md) · DS1307 Rev B · 2ca178
+- [example_0004](../../../../../parts/board_pattern_clock_realtime_i2c/example/example_0004/README.md) · RTC Module · 3ed2eb
+- [example_0005](../../../../../parts/board_pattern_clock_realtime_i2c/example/example_0005/README.md) · Adafruit DS3231 RTC Breakout · be6574
+- [example_0006](../../../../../parts/board_pattern_clock_realtime_i2c/example/example_0006/README.md) · Adafruit PCF8523 RTC HVSON · c93838
+<!-- pattern-examples:end -->

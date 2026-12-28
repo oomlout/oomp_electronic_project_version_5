@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Timer
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../README.md) / [timer](README.md)
 
-[board_pattern_timer](../../../parts/board_pattern_timer/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../parts/board_pattern_timer/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_timer/README_AI.md)
 
-[![Example from adfaa1](../../../parts/oomp_project_github_adafruit_adafruit_tpl5110_power_timer_breakout_pcb_adafruit_tpl5110_current/oomp_normalized/presentation/functional_blocks.png)](../../../parts/oomp_project_github_adafruit_adafruit_tpl5110_power_timer_breakout_pcb_adafruit_tpl5110_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../parts/board_pattern_timer/pattern.svg" width="390" alt="Timer observed module frequencies">](../../../parts/board_pattern_timer/pattern.svg) [<img src="../../../parts/oomp_project_github_adafruit_adafruit_tpl5110_power_timer_breakout_pcb_adafruit_tpl5110_current/oomp_normalized/presentation/module_square.svg" width="390" alt="adfaa1 board example">](../../../parts/board_pattern_timer/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../parts/board_pattern_timer/example/README.md)
 
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TPL5110 · adfaa1](../../../parts/oomp_project_github_adafruit_adafruit_tpl5110_power_timer_breakout_pcb_adafruit_tpl5110_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_tpl5110_power_timer_breakout_pcb_adafruit_tpl5110_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../parts/board_pattern_timer/example/example_0001/README.md) · Adafruit TPL5110 · adfaa1
+<!-- pattern-examples:end -->

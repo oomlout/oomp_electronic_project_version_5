@@ -1,106 +1,49 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Audio
 
-**71 boards** · 71 examples · No ideal selected
+[board_pattern](../README.md) / [audio](README.md)
 
-[board_pattern_audio](../../../parts/board_pattern_audio/README.md)
+<!-- square:start -->
+[71 boards in this branch](../../../parts/board_pattern_audio/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_audio/README_AI.md)
 
-[![Example from 0c8ef1](../../../parts/oomp_project_github_sparkfun_red_bot_buzzer_red_bot_buzzer_current/oomp_normalized/presentation/functional_blocks.png)](../../../parts/oomp_project_github_sparkfun_red_bot_buzzer_red_bot_buzzer_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../parts/board_pattern_audio/pattern.svg" width="390" alt="Audio observed module frequencies">](../../../parts/board_pattern_audio/pattern.svg) [<img src="../../../parts/oomp_project_github_sparkfun_red_bot_buzzer_red_bot_buzzer_current/oomp_normalized/presentation/module_square.svg" width="390" alt="0c8ef1 board example">](../../../parts/board_pattern_audio/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](adafruit/README.md)
-- [amplifier](amplifier/README.md)
-- [bluetooth](bluetooth/README.md)
-- [codec](codec/README.md)
-- [dac](dac/README.md)
-- [effects](effects/README.md)
-- [equalizer](equalizer/README.md)
-- [pedal](pedal/README.md)
-- [piano](piano/README.md)
-- [playback](playback/README.md)
-- [player](player/README.md)
-- [recorder](recorder/README.md)
-- [sequencer](sequencer/README.md)
-- [sparkfun](sparkfun/README.md)
+Most frequent functions across 53 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../functional_block/connector/README.md) | 53 | 100% |
+| [Audio](../../functional_block/audio/README.md) | 52 | 98% |
+| [Power circuits](../../functional_block/power_supply/README.md) | 28 | 53% |
+| [Configuration](../../functional_block/configuration/README.md) | 27 | 51% |
+| [Analog](../../functional_block/analog/README.md) | 21 | 40% |
+| [Rail bypass](../../functional_block/power_supply/bypass/README.md) | 21 | 40% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Red Bot Buzzer · 0c8ef1](../../../parts/oomp_project_github_sparkfun_red_bot_buzzer_red_bot_buzzer_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_red_bot_buzzer_red_bot_buzzer_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Lily Pad Buzzer · b4dc42](../../../parts/oomp_project_github_sparkfun_lily_pad_buzzer_spark_fun_lily_pad_buzzer_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_lily_pad_buzzer_spark_fun_lily_pad_buzzer_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [PCM1803 A Breakout · 47af0e](../../../parts/oomp_project_github_sparkfun_ad_stereo_converter_pcm1803_a_pcm1803_a_breakout_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_ad_stereo_converter_pcm1803_a_pcm1803_a_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit VS1053 Breakout · e029f8](../../../parts/oomp_project_github_adafruit_adafruit_vs1053_breakout_pcb_adafruit_vs1053_breakout_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_vs1053_breakout_pcb_adafruit_vs1053_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [teensy pedal · b41db7](../../../parts/oomp_project_github_sparkfun_proto_pedal_teensy_pedal_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_proto_pedal_teensy_pedal_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [teensy pedal example · a16cb4](../../../parts/oomp_project_github_sparkfun_proto_pedal_teensy_pedal_example_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_proto_pedal_teensy_pedal_example_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Gram Piano · c5c9af](../../../parts/oomp_project_github_sparkfun_gram_piano_gram_piano_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_gram_piano_gram_piano_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit I2 S MEMS Microphone Breakout ICS 43434 · 2a57cf](../../../parts/oomp_project_github_adafruit_adafruit_i2_s_mems_microphone_breakout_pcb_adafruit_i2_s_mems_microphone_breakout_ics_43434_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_i2_s_mems_microphone_breakout_pcb_adafruit_i2_s_mems_microphone_breakout_ics_43434_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit I2 S Mic SPK0415 HM4 H · d66589](../../../parts/oomp_project_github_adafruit_adafruit_i2_s_microphone_breakout_pcb_adafruit_i2_s_mic_spk0415_hm4_h_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_i2_s_microphone_breakout_pcb_adafruit_i2_s_mic_spk0415_hm4_h_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit MAX4466 Mic Amp · 6cb421](../../../parts/oomp_project_github_adafruit_adafruit_max4466_electret_mic_amplifier_pcbs_adafruit_max4466_mic_amp_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_max4466_electret_mic_amplifier_pcbs_adafruit_max4466_mic_amp_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit MAX9814 · 8b0441](../../../parts/oomp_project_github_adafruit_adafruit_max9814_agc_microphone_pcb_adafruit_max9814_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_max9814_agc_microphone_pcb_adafruit_max9814_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit PAM8302 · 73232b](../../../parts/oomp_project_github_adafruit_adafruit_pam8302_mono_amplifier_pcb_adafruit_pam8302_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_pam8302_mono_amplifier_pcb_adafruit_pam8302_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit STEMMA Audio Amp · 2e5374](../../../parts/oomp_project_github_adafruit_adafruit_stemma_audio_amp_pcb_adafruit_stemma_audio_amp_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_stemma_audio_amp_pcb_adafruit_stemma_audio_amp_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit STEMMA Speaker · 89e5b9](../../../parts/oomp_project_github_adafruit_adafruit_stemma_speaker_pcb_adafruit_stemma_speaker_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_stemma_speaker_pcb_adafruit_stemma_speaker_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [SPW2430 Silicon Mic · 9f7f76](../../../parts/oomp_project_github_adafruit_adafruit_spw2430_pcb_spw2430_silicon_mic_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_spw2430_pcb_spw2430_silicon_mic_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Audio Sound Breakout · f4a3ff](../../../parts/oomp_project_github_sparkfun_audio_sound_breakout_wtv020_sd_audio_sound_breakout_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_audio_sound_breakout_wtv020_sd_audio_sound_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Papilio Audio Wing · f00eb8](../../../parts/oomp_project_github_sparkfun_papilio_audio_wing_papilio_audio_wing_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_papilio_audio_wing_papilio_audio_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun ADMP401 Breakout · c87bc7](../../../parts/oomp_project_github_sparkfun_mems_mic_breakout_admp401_spark_fun_admp401_breakout_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_mems_mic_breakout_admp401_spark_fun_admp401_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Analog MEMS Microphone Breakout ICS40180 · eb7747](../../../parts/oomp_project_github_sparkfun_spark_fun_analog_mems_microphone_breakout_ics_40180_spark_fun_analog_mems_microphone_breakout_ics40180_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_spark_fun_analog_mems_microphone_breakout_ics_40180_spark_fun_analog_mems_microphone_breakout_ics40180_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Analog MEMS Microphone Breakout SPH8878 LR5 H 1 · 2c77ef](../../../parts/oomp_project_github_sparkfun_spark_fun_analog_mems_microphone_breakout_sph8878_lr5_h_1_spark_fun_analog_mems_microphone_breakout_sph8878_lr5_h_1_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_spark_fun_analog_mems_microphone_breakout_sph8878_lr5_h_1_spark_fun_analog_mems_microphone_breakout_sph8878_lr5_h_1_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Analog MEMS Microphone Breakout VM2020 · ca5d96](../../../parts/oomp_project_github_sparkfun_spark_fun_analog_mems_microphone_breakout_vm2020_spark_fun_analog_mems_microphone_breakout_vm2020_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_spark_fun_analog_mems_microphone_breakout_vm2020_spark_fun_analog_mems_microphone_breakout_vm2020_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun I2 S Audio Breakout · 56df63](../../../parts/oomp_project_github_sparkfun_i2_s_audio_breakout_spark_fun_i2_s_audio_breakout_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_i2_s_audio_breakout_spark_fun_i2_s_audio_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Mic Preamp · 6552fa](../../../parts/oomp_project_github_sparkfun_mic_preamp_spark_fun_mic_preamp_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_mic_preamp_spark_fun_mic_preamp_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Mono Audio Amp TPA2005 D1 · b7aa94](../../../parts/oomp_project_github_sparkfun_mono_audio_amp_breakout_tpa2005_d1_spark_fun_mono_audio_amp_tpa2005_d1_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_mono_audio_amp_breakout_tpa2005_d1_spark_fun_mono_audio_amp_tpa2005_d1_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit MAX98357 Breakout · 59bf70](../../../parts/oomp_project_github_adafruit_adafruit_max98357_i2_s_amp_breakout_adafruit_max98357_breakout_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_max98357_i2_s_amp_breakout_adafruit_max98357_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit MAX98306 · c23608](../../../parts/oomp_project_github_adafruit_adafruit_max98306_class_d_amp_pcb_adafruit_max98306_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_max98306_class_d_amp_pcb_adafruit_max98306_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Audio BFF PCB · 96af0a](../../../parts/oomp_project_github_adafruit_adafruit_audio_bff_pcb_adafruit_audio_bff_pcb_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_audio_bff_pcb_adafruit_audio_bff_pcb_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit EZ SFX Mini · ed33ff](../../../parts/oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_mini_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_mini_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit EZ SFX with Headphone · a451b6](../../../parts/oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_with_headphone_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_with_headphone_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit I2 S Amplifier BFF · 0ca2cf](../../../parts/oomp_project_github_adafruit_adafruit_i2_s_amplifier_bff_pcb_adafruit_i2_s_amplifier_bff_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_i2_s_amplifier_bff_pcb_adafruit_i2_s_amplifier_bff_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit PCM510x I2 S DAC · 16b84b](../../../parts/oomp_project_github_adafruit_adafruit_pcm510x_i2_s_dac_pcb_adafruit_pcm510x_i2_s_dac_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_pcm510x_i2_s_dac_pcb_adafruit_pcm510x_i2_s_dac_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit PCM5122 I2 S DAC · 416d50](../../../parts/oomp_project_github_adafruit_adafruit_pcm5122_i2_s_dac_pcb_adafruit_pcm5122_i2_s_dac_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_pcm5122_i2_s_dac_pcb_adafruit_pcm5122_i2_s_dac_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit TLV320 DAC3100 I2 S DAC · d9dc20](../../../parts/oomp_project_github_adafruit_adafruit_tlv320_dac3100_i2_s_dac_pcb_adafruit_tlv320_dac3100_i2_s_dac_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_tlv320_dac3100_i2_s_dac_pcb_adafruit_tlv320_dac3100_i2_s_dac_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit TS2012 TPA2012 Class D Audio Amp · f5dc78](../../../parts/oomp_project_github_adafruit_adafruit_tpa2012_or_ts2012_breakout_pcb_adafruit_ts2012_tpa2012_class_d_audio_amp_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_tpa2012_or_ts2012_breakout_pcb_adafruit_ts2012_tpa2012_class_d_audio_amp_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit UDA1334 I2 S DAC · 702cc9](../../../parts/oomp_project_github_adafruit_adafruit_uda1334_a_i2_s_stereo_dac_pcb_adafruit_uda1334_i2_s_dac_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_uda1334_a_i2_s_stereo_dac_pcb_adafruit_uda1334_i2_s_dac_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Noisy Cricket · ac7323](../../../parts/oomp_project_github_sparkfun_noisy_cricket_1_5_w_stereo_amplifier_breakout_spark_fun_noisy_cricket_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_noisy_cricket_1_5_w_stereo_amplifier_breakout_spark_fun_noisy_cricket_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Qwiic Speaker Amp · 3bd3a0](../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_speaker_amp_spark_fun_qwiic_speaker_amp_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_speaker_amp_spark_fun_qwiic_speaker_amp_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [gatormicrophone · bae3f6](../../../parts/oomp_project_github_sparkfun_gator_microphone_gatormicrophone_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_gator_microphone_gatormicrophone_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [sound detector · 39cfa9](../../../parts/oomp_project_github_sparkfun_sound_detector_sound_detector_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_sound_detector_sound_detector_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [sparkpunk · 135f0c](../../../parts/oomp_project_github_sparkfun_sparkpunk_sparkpunk_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_sparkpunk_sparkpunk_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit MAX98357 Breakout Stereo · 4b8b8d](../../../parts/oomp_project_github_adafruit_adafruit_max98357_i2_s_amp_breakout_adafruit_max98357_breakout_stereo_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_max98357_i2_s_amp_breakout_adafruit_max98357_breakout_stereo_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Audio Player Breakout MY1690X-16S · 382cdb](../../../parts/oomp_project_github_sparkfun_spark_fun_audio_player_breakout_my1690_x_16_s_audio_player_breakout_my1690x_16s_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_spark_fun_audio_player_breakout_my1690_x_16_s_audio_player_breakout_my1690x_16s_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [THAT 1646 Breakout · 3c157b](../../../parts/oomp_project_github_sparkfun_that_1646_breakout_that_1646_breakout_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_that_1646_breakout_that_1646_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [gyrator eq · ff3de6](../../../parts/oomp_project_github_sparkfun_proto_pedal_gyrator_eq_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_proto_pedal_gyrator_eq_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit I2 S Audio UDA1334 Bonnet · 3ac638](../../../parts/oomp_project_github_adafruit_adafruit_i2_s_audio_bonnet_for_raspberry_pi_pcb_adafruit_i2_s_audio_uda1334_bonnet_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_i2_s_audio_bonnet_for_raspberry_pi_pcb_adafruit_i2_s_audio_uda1334_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Speaker Bonnet · 9e0caa](../../../parts/oomp_project_github_adafruit_adafruit_stereo_speaker_bonnet_pcb_adafruit_speaker_bonnet_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_stereo_speaker_bonnet_pcb_adafruit_speaker_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Speaker Bonnet Original · 6f5c5e](../../../parts/oomp_project_github_adafruit_adafruit_stereo_speaker_bonnet_pcb_adafruit_speaker_bonnet_original_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_stereo_speaker_bonnet_pcb_adafruit_speaker_bonnet_original_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [ISD1932 Breakout · b15875](../../../parts/oomp_project_github_sparkfun_voice_recorder_breakout_isd1932_isd1932_breakout_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_voice_recorder_breakout_isd1932_isd1932_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [THAT 1206 Breakout · f73558](../../../parts/oomp_project_github_sparkfun_that_1206_breakout_that_1206_breakout_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_that_1206_breakout_that_1206_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit TPA2016 D2 · df1d59](../../../parts/oomp_project_github_adafruit_adafruit_tpa2016_pcb_adafruit_tpa2016_d2_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_tpa2016_pcb_adafruit_tpa2016_d2_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit EZ SFX with Amp · 95f0d6](../../../parts/oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_with_amp_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_with_amp_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit MAX9744 · b32588](../../../parts/oomp_project_github_adafruit_adafruit_max9744_amplifier_pcb_adafruit_max9744_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_max9744_amplifier_pcb_adafruit_max9744_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Music Maker MP3 Shield · 307847](../../../parts/oomp_project_github_adafruit_adafruit_music_maker_mp3_shield_pcb_adafruit_music_maker_mp3_shield_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_music_maker_mp3_shield_pcb_adafruit_music_maker_mp3_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Qwiic MP3 Trigger · ea41bb](../../../parts/oomp_project_github_sparkfun_qwiic_mp3_trigger_qwiic_mp3_trigger_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_qwiic_mp3_trigger_qwiic_mp3_trigger_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Lil Soundie Audio Player · 4bbca2](../../../parts/oomp_project_github_sparkfun_lil_soundie_audio_player_spark_fun_lil_soundie_audio_player_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_lil_soundie_audio_player_spark_fun_lil_soundie_audio_player_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Spark Fun MP3 Breakout VS1033 D · ffd8c6](../../../parts/oomp_project_github_sparkfun_mp3_breakout_vs1033_d_spark_fun_mp3_breakout_vs1033_d_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_mp3_breakout_vs1033_d_spark_fun_mp3_breakout_vs1033_d_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Spark Fun MP3 Breakout VS1063 · 22d015](../../../parts/oomp_project_github_sparkfun_mp3_breakout_vs1063_spark_fun_mp3_breakout_vs1063_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_mp3_breakout_vs1063_spark_fun_mp3_breakout_vs1063_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Spark Fun MP3 Shield · 4eaf0d](../../../parts/oomp_project_github_sparkfun_mp3_player_shield_spark_fun_mp3_shield_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_mp3_player_shield_spark_fun_mp3_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Stereo Audio Codec Breakout WM8960 · 1e04fb](../../../parts/oomp_project_github_sparkfun_spark_fun_audio_codec_breakout_wm8960_stereo_audio_codec_breakout_wm8960_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_spark_fun_audio_codec_breakout_wm8960_stereo_audio_codec_breakout_wm8960_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Tapestry · f1cf7e](../../../parts/oomp_project_github_sparkfun_tsunami_tapestry_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_tsunami_tapestry_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [sparkpunk sequencer · 75cf1d](../../../parts/oomp_project_github_sparkfun_sparkpunk_sequencer_sparkpunk_sequencer_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_sparkpunk_sequencer_sparkpunk_sequencer_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [wavtrigger · 68b822](../../../parts/oomp_project_github_sparkfun_wav_trigger_wavtrigger_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_wav_trigger_wavtrigger_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Proto Pedal · c56e67](../../../parts/oomp_project_github_sparkfun_proto_pedal_proto_pedal_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_proto_pedal_proto_pedal_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Lily Pad MP3a · 7b2a26](../../../parts/oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Papa Soundie · 12f2a8](../../../parts/oomp_project_github_sparkfun_papa_soundie_audio_player_papa_soundie_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_papa_soundie_audio_player_papa_soundie_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spectacle Audio Output Board · e46747](../../../parts/oomp_project_github_sparkfun_spectacle_audio_output_board_spectacle_audio_output_board_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_spectacle_audio_output_board_spectacle_audio_output_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [mp3 trigger · 92e5f0](../../../parts/oomp_project_github_sparkfun_mp3_trigger_mp3_trigger_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_mp3_trigger_mp3_trigger_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Voice Bonnet · e32465](../../../parts/oomp_project_github_adafruit_adafruit_voice_bonnet_pcb_adafruit_voice_bonnet_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_voice_bonnet_pcb_adafruit_voice_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_003 | proposed |
-| [Spark Fun Tsunami Qwiic · 85914d](../../../parts/oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [tsunami · 66fd32](../../../parts/oomp_project_github_sparkfun_tsunami_tsunami_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_tsunami_tsunami_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Purpletooth Jamboree · 1ea811](../../../parts/oomp_project_github_sparkfun_purpletooth_jamboree_purpletooth_jamboree_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_purpletooth_jamboree_purpletooth_jamboree_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+## [Examples · 53](../../../parts/board_pattern_audio/example/README.md)
+
+- [example_0001](../../../parts/board_pattern_audio/example/example_0001/README.md) · Red Bot Buzzer · 0c8ef1
+- [example_0002](../../../parts/board_pattern_audio/example/example_0002/README.md) · Adafruit I2 S Amplifier BFF · 0ca2cf
+- [example_0003](../../../parts/board_pattern_audio/example/example_0003/README.md) · Papa Soundie · 12f2a8
+- [example_0004](../../../parts/board_pattern_audio/example/example_0004/README.md) · sparkpunk · 135f0c
+- [example_0005](../../../parts/board_pattern_audio/example/example_0005/README.md) · Adafruit PCM510x I2 S DAC · 16b84b
+- [example_0006](../../../parts/board_pattern_audio/example/example_0006/README.md) · Stereo Audio Codec Breakout WM8960 · 1e04fb
+
+## More specific patterns
+
+- [Amplifier](amplifier/README.md) · 3
+- [Bluetooth](bluetooth/README.md) · 1
+- [Codec](codec/README.md) · 2
+- [DAC](dac/README.md) · 1
+- [Effects](effects/README.md) · 1
+- [Equalizer](equalizer/README.md) · 1
+- [Pedal](pedal/README.md) · 2
+- [Piano](piano/README.md) · 1
+- [Playback](playback/README.md) · 1
+- [Player](player/README.md) · 3
+- [Recorder](recorder/README.md) · 1
+- [Sequencer](sequencer/README.md) · 1
+<!-- pattern-examples:end -->

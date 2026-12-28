@@ -1,24 +1,30 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Bus analyzer
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../../README.md) / [interface](../README.md) / [bus_analyzer](README.md)
 
-[board_pattern_interface_bus_analyzer](../../../../parts/board_pattern_interface_bus_analyzer/README.md)
+<!-- square:start -->
+[2 boards in this branch](../../../../parts/board_pattern_interface_bus_analyzer/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_interface_bus_analyzer/README_AI.md)
 
-[![Example from a452a8](../../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_interface_bus_analyzer/pattern.svg" width="390" alt="Bus analyzer observed module frequencies">](../../../../parts/board_pattern_interface_bus_analyzer/pattern.svg) [<img src="../../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/oomp_normalized/presentation/module_square.svg" width="390" alt="a452a8 board example">](../../../../parts/board_pattern_interface_bus_analyzer/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [dangerousprototypes](dangerousprototypes/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../../functional_block/analog/README.md) | 2 | 100% |
+| [Clock](../../../functional_block/clock/README.md) | 2 | 100% |
+| [Configuration](../../../functional_block/configuration/README.md) | 2 | 100% |
+| [Connector](../../../functional_block/connector/README.md) | 2 | 100% |
+| [Controller](../../../functional_block/controller/README.md) | 2 | 100% |
+| [Display](../../../functional_block/display/README.md) | 2 | 100% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [buspirate5_hardware · a452a8](../../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/README.md) | [B1](../../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [buspirate5_hardware · ac0d97](../../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_current/README.md) | [B1](../../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+## [Examples · 2](../../../../parts/board_pattern_interface_bus_analyzer/example/README.md)
+
+- [example_0001](../../../../parts/board_pattern_interface_bus_analyzer/example/example_0001/README.md) · buspirate5_hardware · a452a8
+- [example_0002](../../../../parts/board_pattern_interface_bus_analyzer/example/example_0002/README.md) · buspirate5_hardware · ac0d97
+<!-- pattern-examples:end -->

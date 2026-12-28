@@ -59,6 +59,6 @@ Run the browser review after the normal build, then the package command after ve
 
 ## Board patterns
 
-[Board patterns](../../parts/board_pattern/README.md) group complete boards by function. The first branches are MCU breakout and sensor breakout. Each child inherits the required and optional functional blocks of its parent. Keep the I²C connector style independent of vendor.
+[Board patterns](../../parts/board_pattern/README.md) group boards by function. Follow [numbered examples](pattern_examples/README.md) to compare vendors. A pattern can have a reviewed definition and an observed frequency table. Keep these separate. See also [connector classification](connectors/README.md) and [bypass evidence](circuits/README.md).
 
 Edit [board_patterns.yaml](../../config/functional_blocks/board_patterns.yaml). Run `python -m boards.functional_blocks.patterns.working` to publish patterns alone or use the full pilot command. Examples must resolve to a real board and match the recorded symbols, nets and source hashes. A board can be cited without assigning all its blocks.

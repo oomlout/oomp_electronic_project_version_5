@@ -1,24 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Can bus
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../README.md) / [can_bus](README.md)
 
-[board_pattern_can_bus](../../../parts/board_pattern_can_bus/README.md)
+<!-- square:start -->
+[2 boards in this branch](../../../parts/board_pattern_can_bus/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_can_bus/README_AI.md)
 
-[![Example from d66458](../../../parts/oomp_project_github_adafruit_adafruit_can_bus_bff_pcb_adafruit_can_bus_bff_current/oomp_normalized/presentation/functional_blocks.png)](../../../parts/oomp_project_github_adafruit_adafruit_can_bus_bff_pcb_adafruit_can_bus_bff_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../parts/board_pattern_can_bus/pattern.svg" width="390" alt="Can bus observed module frequencies">](../../../parts/board_pattern_can_bus/pattern.svg) [<img src="../../../parts/oomp_project_github_adafruit_adafruit_can_bus_bff_pcb_adafruit_can_bus_bff_current/oomp_normalized/presentation/module_square.svg" width="390" alt="d66458 board example">](../../../parts/board_pattern_can_bus_spi/example/example_0002/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## More specific patterns
 
-- [spi](spi/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit CAN Bus BFF · d66458](../../../parts/oomp_project_github_adafruit_adafruit_can_bus_bff_pcb_adafruit_can_bus_bff_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_can_bus_bff_pcb_adafruit_can_bus_bff_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Pi Cowbell CAN Bus · 411239](../../../parts/oomp_project_github_adafruit_adafruit_pi_cowbell_can_bus_pcb_adafruit_pi_cowbell_can_bus_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_pi_cowbell_can_bus_pcb_adafruit_pi_cowbell_can_bus_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [SPI](spi/README.md) · 2
+<!-- pattern-examples:end -->

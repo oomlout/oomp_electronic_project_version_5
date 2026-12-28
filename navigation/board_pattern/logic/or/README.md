@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Or
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [logic](../README.md) / [or](README.md)
 
-[board_pattern_logic_or](../../../../parts/board_pattern_logic_or/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_logic_or/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_logic_or/README_AI.md)
 
-[![Example from e7b816](../../../../parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_or_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_or_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_logic_or/pattern.svg" width="390" alt="Or observed module frequencies">](../../../../parts/board_pattern_logic_or/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_or_current/oomp_normalized/presentation/module_square.svg" width="390" alt="e7b816 board example">](../../../../parts/board_pattern_logic_or/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_logic_or/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [logic Blocks OR · e7b816](../../../../parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_or_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_or_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_logic_or/example/example_0001/README.md) · logic Blocks OR · e7b816
+<!-- pattern-examples:end -->

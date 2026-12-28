@@ -1,9 +1,0 @@
-<!-- block-examples:start -->
-# Audio microphone
-
-[Parent function](../../../../../../parts/functional_block_audio_microphone/README.md) · [All examples](../../../../../../parts/functional_block_audio_microphone/example/README.md)
-
-[example_0005 · Adafruit MAX4466 Mic Amp](../../../../../../parts/functional_block_audio_microphone/example/example_0005/README.md)
-
-Former path · `functional_block_audio_microphone_adafruit_adaf_6cb421`
-<!-- block-examples:end -->

@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Feather
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [host_shield](../README.md) / [feather](README.md)
 
-[board_pattern_host_shield_feather](../../../../parts/board_pattern_host_shield_feather/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_host_shield_feather/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_host_shield_feather/README_AI.md)
 
-[![Example from 7ed2bc](../../../../parts/oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_e_ink_feather_friend_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_e_ink_feather_friend_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_host_shield_feather/pattern.svg" width="390" alt="Feather observed module frequencies">](../../../../parts/board_pattern_host_shield_feather/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_e_ink_feather_friend_current/oomp_normalized/presentation/module_square.svg" width="390" alt="7ed2bc board example">](../../../../parts/board_pattern_host_shield_feather_eink/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## More specific patterns
 
-- [eink](eink/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit e Ink Feather Friend · 7ed2bc](../../../../parts/oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_e_ink_feather_friend_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_e_ink_feather_friend_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [Eink](eink/README.md) · 1
+<!-- pattern-examples:end -->

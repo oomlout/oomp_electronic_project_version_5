@@ -1,32 +1,20 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Audio shield
 
-**6 boards** · 6 examples · No ideal selected
+[board_pattern](../README.md) / [audio_shield](README.md)
 
-[board_pattern_audio_shield](../../../parts/board_pattern_audio_shield/README.md)
+<!-- square:start -->
+[6 boards in this branch](../../../parts/board_pattern_audio_shield/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_audio_shield/README_AI.md)
 
-[![Example from a88a2d](../../../parts/oomp_project_github_adafruit_adafruit_music_maker_feather_wing_pcb_adafruit_vs1053_amp_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../../../parts/oomp_project_github_adafruit_adafruit_music_maker_feather_wing_pcb_adafruit_vs1053_amp_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../parts/board_pattern_audio_shield/pattern.svg" width="390" alt="Audio shield observed module frequencies">](../../../parts/board_pattern_audio_shield/pattern.svg) [<img src="../../../parts/oomp_project_github_sparkfun_music_instrument_shield_spark_fun_music_instrument_shield_current/oomp_normalized/presentation/module_square.svg" width="390" alt="1b296c board example">](../../../parts/board_pattern_audio_shield_midi/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## More specific patterns
 
-- [analyzer](analyzer/README.md)
-- [midi](midi/README.md)
-- [serial](serial/README.md)
-- [speech](speech/README.md)
-- [spi](spi/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit VS1053 Amp Feather Wing · a88a2d](../../../parts/oomp_project_github_adafruit_adafruit_music_maker_feather_wing_pcb_adafruit_vs1053_amp_feather_wing_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_music_maker_feather_wing_pcb_adafruit_vs1053_amp_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit VS1053 Headphone Feather Wing · f6776d](../../../parts/oomp_project_github_adafruit_adafruit_music_maker_feather_wing_pcb_adafruit_vs1053_headphone_feather_wing_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_music_maker_feather_wing_pcb_adafruit_vs1053_headphone_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Music Instrument Shield · 1b296c](../../../parts/oomp_project_github_sparkfun_music_instrument_shield_spark_fun_music_instrument_shield_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_music_instrument_shield_spark_fun_music_instrument_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Voice Box Shield · 7ba5d9](../../../parts/oomp_project_github_sparkfun_voice_box_shield_spark_fun_voice_box_shield_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_voice_box_shield_spark_fun_voice_box_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spectrum Shield · ce1ace](../../../parts/oomp_project_github_sparkfun_spectrum_shield_spectrum_shield_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_spectrum_shield_spectrum_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [SparkFun Serial MP3 Player Shield - MY1690X-16S · ef529a](../../../parts/oomp_project_github_sparkfun_spark_fun_serial_mp3_player_shield_my1690_x_spark_fun_serial_mp3_player_shield_my1690_x_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_spark_fun_serial_mp3_player_shield_my1690_x_spark_fun_serial_mp3_player_shield_my1690_x_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [Analyzer](analyzer/README.md) · 1
+- [Midi](midi/README.md) · 1
+- [Serial](serial/README.md) · 1
+- [Speech](speech/README.md) · 1
+- [SPI](spi/README.md) · 2
+<!-- pattern-examples:end -->

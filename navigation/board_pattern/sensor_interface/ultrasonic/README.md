@@ -1,24 +1,30 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Ultrasonic
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../../README.md) / [sensor_interface](../README.md) / [ultrasonic](README.md)
 
-[board_pattern_sensor_interface_ultrasonic](../../../../parts/board_pattern_sensor_interface_ultrasonic/README.md)
+<!-- square:start -->
+[2 boards in this branch](../../../../parts/board_pattern_sensor_interface_ultrasonic/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_sensor_interface_ultrasonic/README_AI.md)
 
-[![Example from 03080f](../../../../parts/oomp_project_github_soldered_electronics_ultrasonic_sensor_with_easy_c_hardware_design_sensor_ultrasonic_easyc_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_soldered_electronics_ultrasonic_sensor_with_easy_c_hardware_design_sensor_ultrasonic_easyc_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_sensor_interface_ultrasonic/pattern.svg" width="390" alt="Ultrasonic observed module frequencies">](../../../../parts/board_pattern_sensor_interface_ultrasonic/pattern.svg) [<img src="../../../../parts/oomp_project_github_soldered_electronics_ultrasonic_sensor_with_easy_c_hardware_design_sensor_ultrasonic_easyc_current/oomp_normalized/presentation/module_square.svg" width="390" alt="03080f board example">](../../../../parts/board_pattern_sensor_interface_ultrasonic/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [soldered_electronics](soldered_electronics/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Communication](../../../functional_block/communication/README.md) | 2 | 100% |
+| [Configuration](../../../functional_block/configuration/README.md) | 2 | 100% |
+| [Connector](../../../functional_block/connector/README.md) | 2 | 100% |
+| [Controller](../../../functional_block/controller/README.md) | 2 | 100% |
+| [Power circuits](../../../functional_block/power_supply/README.md) | 2 | 100% |
+| [Programming](../../../functional_block/programming/README.md) | 2 | 100% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Ultrasonic Sensor easyC · 03080f](../../../../parts/oomp_project_github_soldered_electronics_ultrasonic_sensor_with_easy_c_hardware_design_sensor_ultrasonic_easyc_current/README.md) | [B1](../../../../parts/oomp_project_github_soldered_electronics_ultrasonic_sensor_with_easy_c_hardware_design_sensor_ultrasonic_easyc_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Ultrasonic Sensor qwiic · ff2e08](../../../../parts/oomp_project_github_soldered_electronics_ultrasonic_sensor_qwiic_hardware_design_sensor_ultrasonic_qwiic_current/README.md) | [B1](../../../../parts/oomp_project_github_soldered_electronics_ultrasonic_sensor_qwiic_hardware_design_sensor_ultrasonic_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 2](../../../../parts/board_pattern_sensor_interface_ultrasonic/example/README.md)
+
+- [example_0001](../../../../parts/board_pattern_sensor_interface_ultrasonic/example/example_0001/README.md) · Ultrasonic Sensor easyC · 03080f
+- [example_0002](../../../../parts/board_pattern_sensor_interface_ultrasonic/example/example_0002/README.md) · Ultrasonic Sensor qwiic · ff2e08
+<!-- pattern-examples:end -->

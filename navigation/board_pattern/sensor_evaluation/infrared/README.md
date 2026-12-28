@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Infrared
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [sensor_evaluation](../README.md) / [infrared](README.md)
 
-[board_pattern_sensor_evaluation_infrared](../../../../parts/board_pattern_sensor_evaluation_infrared/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_sensor_evaluation_infrared/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_sensor_evaluation_infrared/README_AI.md)
 
-[![Example from d48ffd](../../../../parts/oomp_project_github_sparkfun_ir_thermometer_evaluation_board_mlx90614_spark_fun_ir_thermometer_eval_mlx90614_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_ir_thermometer_evaluation_board_mlx90614_spark_fun_ir_thermometer_eval_mlx90614_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_sensor_evaluation_infrared/pattern.svg" width="390" alt="Infrared observed module frequencies">](../../../../parts/board_pattern_sensor_evaluation_infrared/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_ir_thermometer_evaluation_board_mlx90614_spark_fun_ir_thermometer_eval_mlx90614_current/oomp_normalized/presentation/module_square.svg" width="390" alt="d48ffd board example">](../../../../parts/board_pattern_sensor_evaluation_infrared/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_sensor_evaluation_infrared/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun IR Thermometer Eval MLX90614 · d48ffd](../../../../parts/oomp_project_github_sparkfun_ir_thermometer_evaluation_board_mlx90614_spark_fun_ir_thermometer_eval_mlx90614_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_ir_thermometer_evaluation_board_mlx90614_spark_fun_ir_thermometer_eval_mlx90614_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_sensor_evaluation_infrared/example/example_0001/README.md) · Spark Fun IR Thermometer Eval MLX90614 · d48ffd
+<!-- pattern-examples:end -->

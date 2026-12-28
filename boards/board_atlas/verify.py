@@ -26,6 +26,8 @@ def verify(rows):
     targets = set()
 
     def link(folder, path):
+        if path.startswith("https://oom.lt/"):
+            return
         path, _, anchor = path.partition("#")
         target = type(ROOT)(os.path.normpath(folder/path))
         require(target.is_relative_to(ROOT), target)

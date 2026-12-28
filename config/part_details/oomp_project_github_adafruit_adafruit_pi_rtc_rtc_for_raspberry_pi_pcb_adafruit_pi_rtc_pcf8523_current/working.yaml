@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: b0a13428ca28c0815d1330a69b65802f29cd3afc0e59f0a63a7be3e2fb8f1eb3
+  input_sha256: 48a3ccb0020f5c4f1f62e3834a77bb97032606885f28975ea785565148224961
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: fd10d02e91105b4ec7dbe2f4adf727913add1051cb222f7b9915f89357c582e9
   units: mm
@@ -320,5 +320,101 @@ cad:
     drill_x: 3.0
     drill_y: 3.0
     plating: plated
-  pins: []
+  pins:
+  - reference: RPI1
+    pin: '1'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 14.7329
+    y: 8.382
+  - reference: RPI1
+    pin: 1'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: back
+    x: 13.2089
+    y: 8.382
+  - reference: RPI1
+    pin: '2'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 17.2729
+    y: 8.382
+  - reference: RPI1
+    pin: 2'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 18.7969
+    y: 8.382
+  - reference: RPI1
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 14.7329
+    y: 10.922
+  - reference: RPI1
+    pin: 3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: back
+    x: 13.2089
+    y: 10.922
+  - reference: RPI1
+    pin: '4'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 17.2729
+    y: 10.922
+  - reference: RPI1
+    pin: 4'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 18.7969
+    y: 10.922
+  - reference: RPI1
+    pin: '5'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 14.7329
+    y: 13.462
+  - reference: RPI1
+    pin: 5'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: back
+    x: 13.2089
+    y: 13.462
+  - reference: RPI1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 17.2729
+    y: 13.462
+  - reference: RPI1
+    pin: 6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 18.7969
+    y: 13.462
 # END generated CAD

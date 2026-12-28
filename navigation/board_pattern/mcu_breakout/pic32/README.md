@@ -1,24 +1,30 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Pic32
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../../README.md) / [mcu_breakout](../README.md) / [pic32](README.md)
 
-[board_pattern_mcu_breakout_pic32](../../../../parts/board_pattern_mcu_breakout_pic32/README.md)
+<!-- square:start -->
+[2 boards in this branch](../../../../parts/board_pattern_mcu_breakout_pic32/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_mcu_breakout_pic32/README_AI.md)
 
-[![Example from 5877c0](../../../../parts/oomp_project_github_sparkfun_ubw32_hardware_ubw32_mx460_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_ubw32_hardware_ubw32_mx460_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_mcu_breakout_pic32/pattern.svg" width="390" alt="Pic32 observed module frequencies">](../../../../parts/board_pattern_mcu_breakout_pic32/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_ubw32_hardware_ubw32_mx460_current/oomp_normalized/presentation/module_square.svg" width="390" alt="5877c0 board example">](../../../../parts/board_pattern_mcu_breakout_pic32/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [sparkfun](sparkfun/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../../functional_block/analog/README.md) | 2 | 100% |
+| [Clock](../../../functional_block/clock/README.md) | 2 | 100% |
+| [Connector](../../../functional_block/connector/README.md) | 2 | 100% |
+| [Controller](../../../functional_block/controller/README.md) | 2 | 100% |
+| [Indicator](../../../functional_block/indicator/README.md) | 2 | 100% |
+| [Input](../../../functional_block/input/README.md) | 2 | 100% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [UBW32 MX460 · 5877c0](../../../../parts/oomp_project_github_sparkfun_ubw32_hardware_ubw32_mx460_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_ubw32_hardware_ubw32_mx460_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [UBW32 MX460 · a32209](../../../../parts/oomp_project_github_sparkfun_ubw32_ubw32_mx460_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_ubw32_ubw32_mx460_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 2](../../../../parts/board_pattern_mcu_breakout_pic32/example/README.md)
+
+- [example_0001](../../../../parts/board_pattern_mcu_breakout_pic32/example/example_0001/README.md) · UBW32 MX460 · 5877c0
+- [example_0002](../../../../parts/board_pattern_mcu_breakout_pic32/example/example_0002/README.md) · UBW32 MX460 · a32209
+<!-- pattern-examples:end -->

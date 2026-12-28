@@ -1,30 +1,34 @@
+<!-- pattern-examples:start -->
+# USB
 
+[board_pattern](../../README.md) / [gnss](../README.md) / [usb](README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb
+<!-- square:start -->
+[7 boards in this branch](../../../../parts/board_pattern_gnss_usb/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_gnss_usb/README_AI.md)
 
-**7 boards** · 7 examples · No ideal selected
+[<img src="../../../../parts/board_pattern_gnss_usb/pattern.svg" width="390" alt="USB observed module frequencies">](../../../../parts/board_pattern_gnss_usb/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_ant_current/oomp_normalized/presentation/module_square.svg" width="390" alt="12e84b board example">](../../../../parts/board_pattern_gnss_usb/example/example_0001/README.md)
 
-[board_pattern_gnss_usb](../../../../parts/board_pattern_gnss_usb/README.md)
+<!-- square:end -->
 
-[![Example from 53b5b4](../../../../parts/oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_usb_c_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_usb_c_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../README.md)
+Most frequent functions across 7 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../../functional_block/analog/README.md) | 7 | 100% |
+| [Battery](../../../functional_block/battery/README.md) | 7 | 100% |
+| [Communication](../../../functional_block/communication/README.md) | 7 | 100% |
+| [Connector](../../../functional_block/connector/README.md) | 7 | 100% |
+| [Indicator](../../../functional_block/indicator/README.md) | 7 | 100% |
+| [Power circuits](../../../functional_block/power_supply/README.md) | 7 | 100% |
 
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
+## [Examples · 7](../../../../parts/board_pattern_gnss_usb/example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Ultimate GPS USB C · 53b5b4](../../../../parts/oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_usb_c_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_usb_c_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Adafruit Ultimate GPS USB Micro B · 300ec9](../../../../parts/oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_usb_micro_b_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_usb_micro_b_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_003 | proposed |
-| [Spark Fun GPS NEO M9 N ANT · 12e84b](../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_ant_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_ant_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun NEO M8 U · c6254f](../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m8_u_spark_fun_neo_m8_u_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m8_u_spark_fun_neo_m8_u_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [GNSS DAN-F10N · c9636b](../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_dan_f10_n_gnss_dan_f10n_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_dan_f10_n_gnss_dan_f10n_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic GNSS SAM-M8Q · 237f4c](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gnss_sam_m8_q_qwiic_gnss_sam_m8q_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gnss_sam_m8_q_qwiic_gnss_sam_m8q_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic GNSS SAM-M8Q · caa9fc](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gnss_sam_m8_q_qwiic_gnss_sam_m8q_v0_1/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gnss_sam_m8_q_qwiic_gnss_sam_m8q_v0_1/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_gnss_usb/example/example_0001/README.md) · Spark Fun GPS NEO M9 N ANT · 12e84b
+- [example_0002](../../../../parts/board_pattern_gnss_usb/example/example_0002/README.md) · Qwiic GNSS SAM-M8Q · 237f4c
+- [example_0003](../../../../parts/board_pattern_gnss_usb/example/example_0003/README.md) · Adafruit Ultimate GPS USB Micro B · 300ec9
+- [example_0004](../../../../parts/board_pattern_gnss_usb/example/example_0004/README.md) · Adafruit Ultimate GPS USB C · 53b5b4
+- [example_0005](../../../../parts/board_pattern_gnss_usb/example/example_0005/README.md) · Spark Fun NEO M8 U · c6254f
+- [example_0006](../../../../parts/board_pattern_gnss_usb/example/example_0006/README.md) · GNSS DAN-F10N · c9636b
+<!-- pattern-examples:end -->

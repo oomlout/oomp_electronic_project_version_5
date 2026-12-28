@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 9c8ac867ee0d1911e3820a8f576d759c999854a216d08044645b46a60c876d02
+  input_sha256: 05d93fdc33e9094a4bfed57984d0de7f5c67480e7f7f50926ef8403151d576a8
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 6e7375d8751c82fd56f468bb042e9358b1ad28602df59dcf5231e63ddf85e6fd
   units: mm
@@ -285,6 +285,326 @@ cad:
     drill_y: 2.8
     plating: unplated
   pins:
+  - reference: RPI1
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 8.37
+    y: 4.7342
+  - reference: RPI1
+    pin: '2'
+    name: VHI
+    net: VHI
+    description: PCB net, function unverified
+    side: front
+    x: 8.37
+    y: 2.1942
+  - reference: RPI1
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 10.91
+    y: 4.7342
+  - reference: RPI1
+    pin: '4'
+    name: VHI
+    net: VHI
+    description: PCB net, function unverified
+    side: front
+    x: 10.91
+    y: 2.1942
+  - reference: RPI1
+    pin: '5'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 13.45
+    y: 4.7342
+  - reference: RPI1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.45
+    y: 2.1942
+  - reference: RPI1
+    pin: '7'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 15.99
+    y: 4.7342
+  - reference: RPI1
+    pin: '8'
+    name: TXD
+    net: TXD
+    description: PCB net, function unverified
+    side: front
+    x: 15.99
+    y: 2.1942
+  - reference: RPI1
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 18.53
+    y: 4.7342
+  - reference: RPI1
+    pin: '10'
+    name: RXD
+    net: RXD
+    description: PCB net, function unverified
+    side: front
+    x: 18.53
+    y: 2.1942
+  - reference: RPI1
+    pin: '11'
+    name: A2
+    net: A2
+    description: PCB net, function unverified
+    side: front
+    x: 21.07
+    y: 4.7342
+  - reference: RPI1
+    pin: '12'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 21.07
+    y: 2.1942
+  - reference: RPI1
+    pin: '13'
+    name: A1
+    net: A1
+    description: PCB net, function unverified
+    side: front
+    x: 23.61
+    y: 4.7342
+  - reference: RPI1
+    pin: '14'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 23.61
+    y: 2.1942
+  - reference: RPI1
+    pin: '15'
+    name: A5
+    net: A5
+    description: PCB net, function unverified
+    side: front
+    x: 26.15
+    y: 4.7342
+  - reference: RPI1
+    pin: '16'
+    name: A0
+    net: A0
+    description: PCB net, function unverified
+    side: front
+    x: 26.15
+    y: 2.1942
+  - reference: RPI1
+    pin: '17'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 28.69
+    y: 4.7342
+  - reference: RPI1
+    pin: '18'
+    name: A4
+    net: A4
+    description: PCB net, function unverified
+    side: front
+    x: 28.69
+    y: 2.1942
+  - reference: RPI1
+    pin: '19'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 31.23
+    y: 4.7342
+  - reference: RPI1
+    pin: '20'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 31.23
+    y: 2.1942
+  - reference: RPI1
+    pin: '21'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 33.77
+    y: 4.7342
+  - reference: RPI1
+    pin: '22'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 33.77
+    y: 2.1942
+  - reference: RPI1
+    pin: '23'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 36.31
+    y: 4.7342
+  - reference: RPI1
+    pin: '24'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 36.31
+    y: 2.1942
+  - reference: RPI1
+    pin: '25'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 38.85
+    y: 4.7342
+  - reference: RPI1
+    pin: '26'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 38.85
+    y: 2.1942
+  - reference: RPI1
+    pin: '27'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 41.39
+    y: 4.7342
+  - reference: RPI1
+    pin: '28'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 41.39
+    y: 2.1942
+  - reference: RPI1
+    pin: '29'
+    name: A3
+    net: A3
+    description: PCB net, function unverified
+    side: front
+    x: 43.93
+    y: 4.7342
+  - reference: RPI1
+    pin: '30'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 43.93
+    y: 2.1942
+  - reference: RPI1
+    pin: '31'
+    name: D10
+    net: D10
+    description: PCB net, function unverified
+    side: front
+    x: 46.47
+    y: 4.7342
+  - reference: RPI1
+    pin: '32'
+    name: D9
+    net: D9
+    description: PCB net, function unverified
+    side: front
+    x: 46.47
+    y: 2.1942
+  - reference: RPI1
+    pin: '33'
+    name: D7
+    net: D7
+    description: PCB net, function unverified
+    side: front
+    x: 49.01
+    y: 4.7342
+  - reference: RPI1
+    pin: '34'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 49.01
+    y: 2.1942
+  - reference: RPI1
+    pin: '35'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 51.55
+    y: 4.7342
+  - reference: RPI1
+    pin: '36'
+    name: D12
+    net: D12
+    description: PCB net, function unverified
+    side: front
+    x: 51.55
+    y: 2.1942
+  - reference: RPI1
+    pin: '37'
+    name: D2
+    net: D2
+    description: PCB net, function unverified
+    side: front
+    x: 54.09
+    y: 4.7342
+  - reference: RPI1
+    pin: '38'
+    name: D11
+    net: D11
+    description: PCB net, function unverified
+    side: front
+    x: 54.09
+    y: 2.1942
+  - reference: RPI1
+    pin: '39'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 56.63
+    y: 4.7342
+  - reference: RPI1
+    pin: '40'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 56.63
+    y: 2.1942
   - reference: JP6
     pin: '1'
     name: VBAT

@@ -1,26 +1,32 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Rtc
 
-**4 boards** · 4 examples · No ideal selected
+[board_pattern](../../README.md) / [data_logger](../README.md) / [rtc](README.md)
 
-[board_pattern_data_logger_rtc](../../../../parts/board_pattern_data_logger_rtc/README.md)
+<!-- square:start -->
+[4 boards in this branch](../../../../parts/board_pattern_data_logger_rtc/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_data_logger_rtc/README_AI.md)
 
-[![Example from 92bf95](../../../../parts/oomp_project_github_adafruit_data_logger_shield_datalogger_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_data_logger_shield_datalogger_shield_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_data_logger_rtc/pattern.svg" width="390" alt="Rtc observed module frequencies">](../../../../parts/board_pattern_data_logger_rtc/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_data_logger_shield_smt_datalogger_shield_rev_b_current/oomp_normalized/presentation/module_square.svg" width="390" alt="20dabe board example">](../../../../parts/board_pattern_data_logger_rtc/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](adafruit/README.md)
+Most frequent functions across 4 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../../functional_block/analog/README.md) | 4 | 100% |
+| [Clock](../../../functional_block/clock/README.md) | 4 | 100% |
+| [Communication](../../../functional_block/communication/README.md) | 4 | 100% |
+| [Connector](../../../functional_block/connector/README.md) | 4 | 100% |
+| [Indicator](../../../functional_block/indicator/README.md) | 4 | 100% |
+| [Memory](../../../functional_block/memory/README.md) | 4 | 100% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Datalogger Shield · 92bf95](../../../../parts/oomp_project_github_adafruit_data_logger_shield_datalogger_shield_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_data_logger_shield_datalogger_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [SMT Datalogger Shield · e3337b](../../../../parts/oomp_project_github_adafruit_data_logger_shield_smt_datalogger_shield_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_data_logger_shield_smt_datalogger_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [SMT Datalogger Shield Rev B · 20dabe](../../../../parts/oomp_project_github_adafruit_data_logger_shield_smt_datalogger_shield_rev_b_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_data_logger_shield_smt_datalogger_shield_rev_b_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [SMT Datalogger Shield Rev C · 74b4f3](../../../../parts/oomp_project_github_adafruit_data_logger_shield_smt_datalogger_shield_rev_c_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_data_logger_shield_smt_datalogger_shield_rev_c_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 4](../../../../parts/board_pattern_data_logger_rtc/example/README.md)
+
+- [example_0001](../../../../parts/board_pattern_data_logger_rtc/example/example_0001/README.md) · SMT Datalogger Shield Rev B · 20dabe
+- [example_0002](../../../../parts/board_pattern_data_logger_rtc/example/example_0002/README.md) · SMT Datalogger Shield Rev C · 74b4f3
+- [example_0003](../../../../parts/board_pattern_data_logger_rtc/example/example_0003/README.md) · Datalogger Shield · 92bf95
+- [example_0004](../../../../parts/board_pattern_data_logger_rtc/example/example_0004/README.md) · SMT Datalogger Shield · e3337b
+<!-- pattern-examples:end -->

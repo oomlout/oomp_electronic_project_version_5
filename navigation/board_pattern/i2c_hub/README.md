@@ -1,29 +1,30 @@
+<!-- pattern-examples:start -->
+# I²C hub
 
+[board_pattern](../README.md) / [i2c_hub](README.md)
 
-<!-- catalogue-blocks:start -->
-# I2c hub
+<!-- square:start -->
+[6 boards in this branch](../../../parts/board_pattern_i2c_hub/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_i2c_hub/README_AI.md)
 
-**6 boards** · 6 examples · No ideal selected
+[<img src="../../../parts/board_pattern_i2c_hub/pattern.svg" width="390" alt="I²C hub observed module frequencies">](../../../parts/board_pattern_i2c_hub/pattern.svg) [<img src="../../../parts/oomp_project_github_adafruit_adafruit_qwiic_stemma_qt_5_port_hub_pcb_adafruit_stemma_qt_5_port_hub_current/oomp_normalized/presentation/module_square.svg" width="390" alt="32affd board example">](../../../parts/board_pattern_i2c_hub/example/example_0001/README.md)
 
-[board_pattern_i2c_hub](../../../parts/board_pattern_i2c_hub/README.md)
+<!-- square:end -->
 
-[![Example from 32affd](../../../parts/oomp_project_github_adafruit_adafruit_qwiic_stemma_qt_5_port_hub_pcb_adafruit_stemma_qt_5_port_hub_current/oomp_normalized/presentation/functional_blocks.png)](../../../parts/oomp_project_github_adafruit_adafruit_qwiic_stemma_qt_5_port_hub_pcb_adafruit_stemma_qt_5_port_hub_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../README.md)
+Most frequent functions across 6 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../functional_block/connector/README.md) | 6 | 100% |
+| [Indicator](../../functional_block/indicator/README.md) | 6 | 100% |
 
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
+## [Examples · 6](../../../parts/board_pattern_i2c_hub/example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Stemma QT 5 Port Hub · 32affd](../../../parts/oomp_project_github_adafruit_adafruit_qwiic_stemma_qt_5_port_hub_pcb_adafruit_stemma_qt_5_port_hub_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_qwiic_stemma_qt_5_port_hub_pcb_adafruit_stemma_qt_5_port_hub_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic Multi Port · ee71e1](../../../parts/oomp_project_github_sparkfun_qwiic_multi_port_qwiic_multi_port_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_qwiic_multi_port_qwiic_multi_port_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic Multi Star · 540383](../../../parts/oomp_project_github_sparkfun_qwiic_multi_star_board_promo_constellation_qwiic_multi_star_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_qwiic_multi_star_board_promo_constellation_qwiic_multi_star_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic Multi Star · 73f71d](../../../parts/oomp_project_github_sparkfun_qwiic_multi_port_qwiic_multi_star_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_qwiic_multi_port_qwiic_multi_star_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Qwiic Multi Star · 7e3bca](../../../parts/oomp_project_github_sparkfun_qwiic_multi_port_hardware_multi_star_5_points_qwiic_multi_star_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_qwiic_multi_port_hardware_multi_star_5_points_qwiic_multi_star_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Qwiic Multi Star pattern · e4112f](../../../parts/oomp_project_github_sparkfun_qwiic_multi_star_board_promo_constellation_qwiic_multi_star_pattern_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_qwiic_multi_star_board_promo_constellation_qwiic_multi_star_pattern_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_003 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../parts/board_pattern_i2c_hub/example/example_0001/README.md) · Adafruit Stemma QT 5 Port Hub · 32affd
+- [example_0002](../../../parts/board_pattern_i2c_hub/example/example_0002/README.md) · Qwiic Multi Star · 540383
+- [example_0003](../../../parts/board_pattern_i2c_hub/example/example_0003/README.md) · Qwiic Multi Star · 73f71d
+- [example_0004](../../../parts/board_pattern_i2c_hub/example/example_0004/README.md) · Qwiic Multi Star · 7e3bca
+- [example_0005](../../../parts/board_pattern_i2c_hub/example/example_0005/README.md) · Qwiic Multi Star pattern · e4112f
+- [example_0006](../../../parts/board_pattern_i2c_hub/example/example_0006/README.md) · Qwiic Multi Port · ee71e1
+<!-- pattern-examples:end -->

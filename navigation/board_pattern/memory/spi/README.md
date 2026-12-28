@@ -1,30 +1,34 @@
+<!-- pattern-examples:start -->
+# SPI
 
+[board_pattern](../../README.md) / [memory](../README.md) / [spi](README.md)
 
-<!-- catalogue-blocks:start -->
-# Spi
+<!-- square:start -->
+[7 boards in this branch](../../../../parts/board_pattern_memory_spi/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_memory_spi/README_AI.md)
 
-**7 boards** · 7 examples · No ideal selected
+[<img src="../../../../parts/board_pattern_memory_spi/pattern.svg" width="390" alt="SPI observed module frequencies">](../../../../parts/board_pattern_memory_spi/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_micro_sd_card_bff_pcb_adafruit_micro_sd_bff_current/oomp_normalized/presentation/module_square.svg" width="390" alt="85709a board example">](../../../../parts/board_pattern_memory_spi/example/example_0002/README.md)
 
-[board_pattern_memory_spi](../../../../parts/board_pattern_memory_spi/README.md)
+<!-- square:end -->
 
-[![Example from b16ac0](../../../../parts/oomp_project_github_adafruit_adafruit_fram_breakout_pcb_adafruit_spi_fram_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_fram_breakout_pcb_adafruit_spi_fram_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../README.md)
+Most frequent functions across 7 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../../functional_block/connector/README.md) | 7 | 100% |
+| [Level translation](../../../functional_block/level_translation/README.md) | 5 | 71% |
+| [Power circuits](../../../functional_block/power_supply/README.md) | 5 | 71% |
+| [Memory](../../../functional_block/memory/README.md) | 4 | 57% |
+| [Configuration](../../../functional_block/configuration/README.md) | 3 | 43% |
+| [Analog](../../../functional_block/analog/README.md) | 3 | 43% |
 
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
+## [Examples · 7](../../../../parts/board_pattern_memory_spi/example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit SPI FRAM · b16ac0](../../../../parts/oomp_project_github_adafruit_adafruit_fram_breakout_pcb_adafruit_spi_fram_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_fram_breakout_pcb_adafruit_spi_fram_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [SPI FRAM 2 and 4 Mbit · 287d72](../../../../parts/oomp_project_github_adafruit_adafruit_fram_breakout_pcb_spi_fram_2_and_4_mbit_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_fram_breakout_pcb_spi_fram_2_and_4_mbit_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [SPI Flash · 8fbeec](../../../../parts/oomp_project_github_adafruit_adafruit_spi_flash_breakout_pcb_spi_flash_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_spi_flash_breakout_pcb_spi_flash_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit SPI Flash SD Card · b5d94d](../../../../parts/oomp_project_github_adafruit_adafruit_spi_flash_sd_card_pcb_adafruit_spi_flash_sd_card_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_spi_flash_sd_card_pcb_adafruit_spi_flash_sd_card_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit micro SD BFF · 85709a](../../../../parts/oomp_project_github_adafruit_adafruit_micro_sd_card_bff_pcb_adafruit_micro_sd_bff_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_micro_sd_card_bff_pcb_adafruit_micro_sd_bff_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [MicroSD Breakout · cf81ae](../../../../parts/oomp_project_github_adafruit_micro_sd_breakout_board_microsd_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_micro_sd_breakout_board_microsd_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Shifting micro SD · dc4543](../../../../parts/oomp_project_github_sparkfun_shifting_micro_sd_shifting_micro_sd_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_shifting_micro_sd_shifting_micro_sd_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_memory_spi/example/example_0001/README.md) · SPI FRAM 2 and 4 Mbit · 287d72
+- [example_0002](../../../../parts/board_pattern_memory_spi/example/example_0002/README.md) · Adafruit micro SD BFF · 85709a
+- [example_0003](../../../../parts/board_pattern_memory_spi/example/example_0003/README.md) · SPI Flash · 8fbeec
+- [example_0004](../../../../parts/board_pattern_memory_spi/example/example_0004/README.md) · Adafruit SPI FRAM · b16ac0
+- [example_0005](../../../../parts/board_pattern_memory_spi/example/example_0005/README.md) · Adafruit SPI Flash SD Card · b5d94d
+- [example_0006](../../../../parts/board_pattern_memory_spi/example/example_0006/README.md) · MicroSD Breakout · cf81ae
+<!-- pattern-examples:end -->

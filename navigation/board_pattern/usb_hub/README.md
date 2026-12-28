@@ -1,26 +1,31 @@
+<!-- pattern-examples:start -->
+# USB hub
 
+[board_pattern](../README.md) / [usb_hub](README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb hub
+<!-- square:start -->
+[3 boards in this branch](../../../parts/board_pattern_usb_hub/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_usb_hub/README_AI.md)
 
-**3 boards** · 3 examples · No ideal selected
+[<img src="../../../parts/board_pattern_usb_hub/pattern.svg" width="390" alt="USB hub observed module frequencies">](../../../parts/board_pattern_usb_hub/pattern.svg) [<img src="../../../parts/oomp_project_github_adafruit_adafruit_ch334_f_breakout_pcb_adafruit_ch334_f_mini_4_port_usb_hub_breakout_current/oomp_normalized/presentation/module_square.svg" width="390" alt="635d73 board example">](../../../parts/board_pattern_usb_hub/example/example_0001/README.md)
 
-[board_pattern_usb_hub](../../../parts/board_pattern_usb_hub/README.md)
+<!-- square:end -->
 
-[![Example from 7b2916](../../../parts/oomp_project_github_adafruit_adafruit_ch334_f_breakout_pcb_adafruit_ch334_f_mini_2_port_usb_hub_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../parts/oomp_project_github_adafruit_adafruit_ch334_f_breakout_pcb_adafruit_ch334_f_mini_2_port_usb_hub_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../README.md)
+Most frequent functions across 3 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../functional_block/analog/README.md) | 3 | 100% |
+| [Clock](../../functional_block/clock/README.md) | 3 | 100% |
+| [Communication](../../functional_block/communication/README.md) | 3 | 100% |
+| [Connector](../../functional_block/connector/README.md) | 3 | 100% |
+| [Indicator](../../functional_block/indicator/README.md) | 3 | 100% |
+| [Rail bypass](../../functional_block/power_supply/bypass/README.md) | 3 | 100% |
 
-- [adafruit](adafruit/README.md)
-- [electrolama](electrolama/README.md)
+## [Examples · 3](../../../parts/board_pattern_usb_hub/example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit CH334 F Mini 2 Port USB Hub Breakout · 7b2916](../../../parts/oomp_project_github_adafruit_adafruit_ch334_f_breakout_pcb_adafruit_ch334_f_mini_2_port_usb_hub_breakout_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_ch334_f_breakout_pcb_adafruit_ch334_f_mini_2_port_usb_hub_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit CH334 F Mini 4 Port USB Hub Breakout · 635d73](../../../parts/oomp_project_github_adafruit_adafruit_ch334_f_breakout_pcb_adafruit_ch334_f_mini_4_port_usb_hub_breakout_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_ch334_f_breakout_pcb_adafruit_ch334_f_mini_4_port_usb_hub_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [pt1 · fad230](../../../parts/oomp_project_github_electrolama_pt1_current/README.md) | [B1](../../../parts/oomp_project_github_electrolama_pt1_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../parts/board_pattern_usb_hub/example/example_0001/README.md) · Adafruit CH334 F Mini 4 Port USB Hub Breakout · 635d73
+- [example_0002](../../../parts/board_pattern_usb_hub/example/example_0002/README.md) · Adafruit CH334 F Mini 2 Port USB Hub Breakout · 7b2916
+- [example_0003](../../../parts/board_pattern_usb_hub/example/example_0003/README.md) · pt1 · fad230
+<!-- pattern-examples:end -->

@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Optical
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [sensor](../README.md) / [optical](README.md)
 
-[board_pattern_sensor_optical](../../../../parts/board_pattern_sensor_optical/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_sensor_optical/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_sensor_optical/README_AI.md)
 
-[![Example from 2e133d](../../../../parts/oomp_project_github_sparkfun_qwiic_spectral_sensor_as7265x_qwiic_spectral_sensor_as7265x_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_qwiic_spectral_sensor_as7265x_qwiic_spectral_sensor_as7265x_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_sensor_optical/pattern.svg" width="390" alt="Optical observed module frequencies">](../../../../parts/board_pattern_sensor_optical/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_qwiic_spectral_sensor_as7265x_qwiic_spectral_sensor_as7265x_current/oomp_normalized/presentation/module_square.svg" width="390" alt="2e133d board example">](../../../../parts/board_pattern_sensor_optical/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_sensor_optical/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic Spectral Sensor AS7265x · 2e133d](../../../../parts/oomp_project_github_sparkfun_qwiic_spectral_sensor_as7265x_qwiic_spectral_sensor_as7265x_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_qwiic_spectral_sensor_as7265x_qwiic_spectral_sensor_as7265x_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_sensor_optical/example/example_0001/README.md) · Qwiic Spectral Sensor AS7265x · 2e133d
+<!-- pattern-examples:end -->

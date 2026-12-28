@@ -1,24 +1,30 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Updi
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../../README.md) / [programmer](../README.md) / [updi](README.md)
 
-[board_pattern_programmer_updi](../../../../parts/board_pattern_programmer_updi/README.md)
+<!-- square:start -->
+[2 boards in this branch](../../../../parts/board_pattern_programmer_updi/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_programmer_updi/README_AI.md)
 
-[![Example from 4261b2](../../../../parts/oomp_project_github_adafruit_adafruit_updi_friend_pcb_adafruit_updi_friend_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_updi_friend_pcb_adafruit_updi_friend_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_programmer_updi/pattern.svg" width="390" alt="Updi observed module frequencies">](../../../../parts/board_pattern_programmer_updi/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_updi_friend_pcb_adafruit_updi_friend_current/oomp_normalized/presentation/module_square.svg" width="390" alt="4261b2 board example">](../../../../parts/board_pattern_programmer_updi/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](adafruit/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Communication](../../../functional_block/communication/README.md) | 2 | 100% |
+| [Connector](../../../functional_block/connector/README.md) | 2 | 100% |
+| [Indicator](../../../functional_block/indicator/README.md) | 2 | 100% |
+| [Power circuits](../../../functional_block/power_supply/README.md) | 2 | 100% |
+| [Rail bypass](../../../functional_block/power_supply/bypass/README.md) | 2 | 100% |
+| [Programming](../../../functional_block/programming/README.md) | 2 | 100% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit UPDI Friend · 4261b2](../../../../parts/oomp_project_github_adafruit_adafruit_updi_friend_pcb_adafruit_updi_friend_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_updi_friend_pcb_adafruit_updi_friend_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit High Voltage UPDI Friend · b4da2b](../../../../parts/oomp_project_github_adafruit_adafruit_high_voltage_updi_friend_pcb_adafruit_high_voltage_updi_friend_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_high_voltage_updi_friend_pcb_adafruit_high_voltage_updi_friend_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 2](../../../../parts/board_pattern_programmer_updi/example/README.md)
+
+- [example_0001](../../../../parts/board_pattern_programmer_updi/example/example_0001/README.md) · Adafruit UPDI Friend · 4261b2
+- [example_0002](../../../../parts/board_pattern_programmer_updi/example/example_0002/README.md) · Adafruit High Voltage UPDI Friend · b4da2b
+<!-- pattern-examples:end -->

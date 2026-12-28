@@ -1,26 +1,26 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Prototype
 
-**3 boards** · 3 examples · No ideal selected
+[board_pattern](../../README.md) / [passive_adapter](../README.md) / [prototype](README.md)
 
-[board_pattern_passive_adapter_prototype](../../../../parts/board_pattern_passive_adapter_prototype/README.md)
+<!-- square:start -->
+[3 boards in this branch](../../../../parts/board_pattern_passive_adapter_prototype/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_passive_adapter_prototype/README_AI.md)
 
-[![Example from a65f63](../../../../parts/oomp_project_github_adafruit_adafruit_feather_wing_proto_doubler_tripler_and_quad_proto_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_feather_wing_proto_doubler_tripler_and_quad_proto_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_passive_adapter_prototype/pattern.svg" width="390" alt="Prototype observed module frequencies">](../../../../parts/board_pattern_passive_adapter_prototype/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_prototyping_pi_plate_pcb_adafruit_proto_pi_plate_current/oomp_normalized/presentation/module_square.svg" width="390" alt="3e327c board example">](../../../../parts/board_pattern_passive_adapter_prototype/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
+Most frequent functions across 3 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../../functional_block/connector/README.md) | 3 | 100% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Proto Feather Wing · a65f63](../../../../parts/oomp_project_github_adafruit_adafruit_feather_wing_proto_doubler_tripler_and_quad_proto_feather_wing_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_feather_wing_proto_doubler_tripler_and_quad_proto_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Myo Ware Proto Shield · 6ca02a](../../../../parts/oomp_project_github_sparkfun_myo_ware_proto_shield_myo_ware_proto_shield_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_myo_ware_proto_shield_myo_ware_proto_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit proto pi plate · 3e327c](../../../../parts/oomp_project_github_adafruit_adafruit_prototyping_pi_plate_pcb_adafruit_proto_pi_plate_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_prototyping_pi_plate_pcb_adafruit_proto_pi_plate_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 3](../../../../parts/board_pattern_passive_adapter_prototype/example/README.md)
+
+- [example_0001](../../../../parts/board_pattern_passive_adapter_prototype/example/example_0001/README.md) · Adafruit proto pi plate · 3e327c
+- [example_0002](../../../../parts/board_pattern_passive_adapter_prototype/example/example_0002/README.md) · Myo Ware Proto Shield · 6ca02a
+- [example_0003](../../../../parts/board_pattern_passive_adapter_prototype/example/example_0003/README.md) · Proto Feather Wing · a65f63
+<!-- pattern-examples:end -->

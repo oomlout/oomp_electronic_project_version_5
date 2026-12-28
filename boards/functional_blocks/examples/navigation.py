@@ -1,4 +1,4 @@
-"""Canonical navigation plus inbound compatibility pages for historical URLs."""
+"""Publish the technical hierarchy. Example numbers own the provenance links."""
 
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -6,6 +6,7 @@ from .working import (
     ROOT,
     CAT,
     PARTS,
+    MAKERS,
     NAV,
     WORK,
     NUMBERS,
@@ -31,7 +32,9 @@ def branches(data):
     return legacy
 
 
-def directory(data, path, legacy):
+def directory(data, path, connectors=None, pages=None):
+    from ..connectors.navigation import section
+
     hits, paths, families, children, direct, nums = data
     key = uid(path)
     folder = NAV.joinpath(*path)
@@ -52,6 +55,8 @@ def directory(data, path, legacy):
         ]
         if key == "functional_block_connector_header":
             lines += ["[Header functions and pins](BY_FUNCTION.md)", ""]
+        if connectors and path in connectors[0]:
+            lines += section(connectors, path, True, pages)
         if direct.get(key):
             examples = direct[key]
             lines.extend(
@@ -71,23 +76,8 @@ def directory(data, path, legacy):
             for child in sorted(children[key]):
                 part = families[child][-1]
                 lines.append(f"- [{title(part)}]({part}/README.md)")
-    elif path in legacy:
-        rel = legacy[path]
-        dest = PARTS / rel
-        parent = rel.split("/")[0]
-        lines = [
-            "# " + title(parent.removeprefix("functional_block_")),
-            "",
-            f"[Parent function]({link(folder, PARTS / parent / 'README.md')}) · [All examples]({link(folder, PARTS / parent / 'example/README.md')})",
-            "",
-        ]
-        if key in hits:
-            entry = hits[key][0]
-            lines += [
-                f"[{dest.name} · {clean(entry['title'])}]({link(folder, dest / 'README.md')})",
-                "",
-            ]
-        lines += ["Former path · " + f"\x60{key}\x60"]
+    elif connectors and path in connectors[0]:
+        lines = section(connectors, path, False, pages)
     else:
         lines = [
             "# Superseded example",
@@ -100,13 +90,14 @@ def directory(data, path, legacy):
 
 
 def navigation(data, dest=NAV, check=False):
-    legacy = branches(data)
-    retired = {
-        tuple(r["path"])
-        for r in read_json(CAT / "superseded.json").values()
-        if r["path"][0] == "functional_block"
-    }
-    paths = set(data[2].values()) | set(legacy) | retired
+    from ..connectors.navigation import index
+
+    connectors = index(data)
+    # Historic proposals remain in superseded.json, outside the live hierarchy.
+    paths = set(data[2].values()) | set(connectors[0])
+    require(
+        all(MAKERS.isdisjoint(p) for p in paths), "maker inside technical navigation"
+    )
     names = (
         read_json(WORK / "old_nav.json") if (WORK / "old_nav.json").is_file() else []
     )
@@ -116,9 +107,12 @@ def navigation(data, dest=NAV, check=False):
     catalogues.add(("functional_block",))
 
     def output(path):
-        text = directory(data, path, legacy)
+        pages = {}
+        text = directory(data, path, connectors, pages)
         base = dest.joinpath(*path)
         n = write(base / "README.md", text, check)
+        for name, lines in pages.items():
+            n += write(base / name, md("\n".join(lines)), check)
         if path in catalogues or (base / "CATALOGUE.md").is_file():
             n += write(base / "CATALOGUE.md", text, check)
         return n
@@ -152,10 +146,9 @@ if __name__ == "__main__":
         names = [n.removeprefix("navigation/") for n in names]
         write(WORK / "old_nav.json", json.dumps(names))
         for name in names:
-            if (
-                Path(name).name not in ("README.md", "CATALOGUE.md")
-                or name
-                == "functional_block/communication/usb/filter/sparkfun/README.md"
+            if MAKERS.isdisjoint(Path(name).parts) and Path(name).name not in (
+                "README.md",
+                "CATALOGUE.md",
             ):
                 dest = WORK / "nav" / name
                 dest.parent.mkdir(parents=True, exist_ok=True)

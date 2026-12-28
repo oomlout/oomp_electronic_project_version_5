@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: aa665666ed41cef712d63f28580af1910f9dd24b9bc970361f4b4790a7490626
+  input_sha256: d5eec478526c1a69c855f007d23654fde8f0e938ce4b3d1317415999e29238d3
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 7b5da21c944a13c1ab261a3509d77b11085f44810ea7244cf08c7911ecb0245a
   units: mm
@@ -602,7 +602,7 @@ cad:
     drill_y: 2.5
     plating: plated
   - reference: TP2
-    role: shield_mount
+    role: mounting
     x: 58.42
     y: 4.318
     drill_x: 4.25
@@ -623,7 +623,7 @@ cad:
     drill_y: 1.0
     plating: unplated
   - reference: TP1
-    role: shield_mount
+    role: mounting
     x: 58.42
     y: 40.005
     drill_x: 4.25
@@ -846,22 +846,6 @@ cad:
     side: front
     x: 12.93
     y: 39.396
-  - reference: CONN1
-    pin: MT1
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 8.63
-    y: 43.296
-  - reference: CONN1
-    pin: MT2
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 14.23
-    y: 43.296
   - reference: JP1
     pin: '1'
     name: GND
@@ -974,22 +958,6 @@ cad:
     side: front
     x: 46.895
     y: 37.3685
-  - reference: SENSE0
-    pin: NC1
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 53.295
-    y: 42.5685
-  - reference: SENSE0
-    pin: NC2
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 44.495
-    y: 42.5685
   - reference: X5
     pin: A1B12
     name: GND

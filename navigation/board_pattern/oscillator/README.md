@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Oscillator
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../README.md) / [oscillator](README.md)
 
-[board_pattern_oscillator](../../../parts/board_pattern_oscillator/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../parts/board_pattern_oscillator/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_oscillator/README_AI.md)
 
-[![Example from 9f963b](../../../parts/oomp_project_github_sparkfun_ds1077_breakout_ds1077_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../parts/oomp_project_github_sparkfun_ds1077_breakout_ds1077_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../parts/board_pattern_oscillator/pattern.svg" width="390" alt="Oscillator observed module frequencies">](../../../parts/board_pattern_oscillator/pattern.svg) [<img src="../../../parts/oomp_project_github_sparkfun_ds1077_breakout_ds1077_breakout_current/oomp_normalized/presentation/module_square.svg" width="390" alt="9f963b board example">](../../../parts/board_pattern_oscillator/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../parts/board_pattern_oscillator/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [DS1077 breakout · 9f963b](../../../parts/oomp_project_github_sparkfun_ds1077_breakout_ds1077_breakout_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_ds1077_breakout_ds1077_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../parts/board_pattern_oscillator/example/example_0001/README.md) · DS1077 breakout · 9f963b
+<!-- pattern-examples:end -->

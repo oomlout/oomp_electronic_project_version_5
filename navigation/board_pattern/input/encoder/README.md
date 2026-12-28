@@ -1,27 +1,17 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Encoder
 
-**4 boards** · 4 examples · No ideal selected
+[board_pattern](../../README.md) / [input](../README.md) / [encoder](README.md)
 
-[board_pattern_input_encoder](../../../../parts/board_pattern_input_encoder/README.md)
+<!-- square:start -->
+[4 boards in this branch](../../../../parts/board_pattern_input_encoder/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_input_encoder/README_AI.md)
 
-[![Example from 8499d8](../../../../parts/oomp_project_github_adafruit_adafruit_rotary_trinkey_pcb_adafruit_rotary_trinkey_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_rotary_trinkey_pcb_adafruit_rotary_trinkey_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_input_encoder/pattern.svg" width="390" alt="Encoder observed module frequencies">](../../../../parts/board_pattern_input_encoder/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_i2_c_quad_rotary_encoder_breakout_pcb_adafruit_i2_c_quad_rotary_encoder_breakout_current/oomp_normalized/presentation/module_square.svg" width="390" alt="209126 board example">](../../../../parts/board_pattern_input_encoder_i2c/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## More specific patterns
 
-- [i2c](i2c/README.md)
-- [usb](usb/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Rotary Trinkey · 8499d8](../../../../parts/oomp_project_github_adafruit_adafruit_rotary_trinkey_pcb_adafruit_rotary_trinkey_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_rotary_trinkey_pcb_adafruit_rotary_trinkey_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit ANO Rotary Encoder to I2 C · b4b4d2](../../../../parts/oomp_project_github_adafruit_adafruit_ano_rotary_navigation_encoder_to_i2_c_adafruit_ano_rotary_encoder_to_i2_c_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_ano_rotary_navigation_encoder_to_i2_c_adafruit_ano_rotary_encoder_to_i2_c_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit I2 C QT Rotary Encoder · 640186](../../../../parts/oomp_project_github_adafruit_adafruit_i2_c_qt_rotary_encoder_pcb_adafruit_i2_c_qt_rotary_encoder_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_i2_c_qt_rotary_encoder_pcb_adafruit_i2_c_qt_rotary_encoder_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_010 | proposed |
-| [Adafruit I2 C Quad Rotary Encoder Breakout · 209126](../../../../parts/oomp_project_github_adafruit_adafruit_i2_c_quad_rotary_encoder_breakout_pcb_adafruit_i2_c_quad_rotary_encoder_breakout_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_i2_c_quad_rotary_encoder_breakout_pcb_adafruit_i2_c_quad_rotary_encoder_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [I²C](i2c/README.md) · 3
+- [USB](usb/README.md) · 1
+<!-- pattern-examples:end -->

@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Environment
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [data_logger](../README.md) / [environment](README.md)
 
-[board_pattern_data_logger_environment](../../../../parts/board_pattern_data_logger_environment/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_data_logger_environment/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_data_logger_environment/README_AI.md)
 
-[![Example from 02bc7c](../../../../parts/oomp_project_github_sparkfun_spark_fun_watershed_monitor_spark_fun_watershed_monitor_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_spark_fun_watershed_monitor_spark_fun_watershed_monitor_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_data_logger_environment/pattern.svg" width="390" alt="Environment observed module frequencies">](../../../../parts/board_pattern_data_logger_environment/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_spark_fun_watershed_monitor_spark_fun_watershed_monitor_current/oomp_normalized/presentation/module_square.svg" width="390" alt="02bc7c board example">](../../../../parts/board_pattern_data_logger_environment/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_data_logger_environment/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Watershed Monitor · 02bc7c](../../../../parts/oomp_project_github_sparkfun_spark_fun_watershed_monitor_spark_fun_watershed_monitor_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_spark_fun_watershed_monitor_spark_fun_watershed_monitor_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_data_logger_environment/example/example_0001/README.md) · Spark Fun Watershed Monitor · 02bc7c
+<!-- pattern-examples:end -->

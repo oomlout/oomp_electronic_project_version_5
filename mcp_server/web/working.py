@@ -6,6 +6,7 @@ from starlette.responses import PlainTextResponse
 from mcp.server.mcpserver.exceptions import ResourceError,ToolError
 from mcp.server.transport_security import TransportSecuritySettings
 
+from boards.mcp_logging.working import arguments,item_count,log_http,resource as resource_detail
 from mcp_server.catalog.working import summary
 from mcp_server.images.working import image_bytes
 from mcp_server.registry.working import invoke,read,schemas
@@ -17,6 +18,14 @@ def web(server):
     app.config["MAX_CONTENT_LENGTH"] = 65536
     tools = schemas(server)
     names = {t["name"] for t in tools}
+
+    @app.before_request
+    def describe_query():
+        scope = request.environ.get("asgi.scope", {})
+        if request.path == "/api/resource":
+            scope["oomp.detail"] = resource_detail(request.args.get("uri"))
+        elif request.endpoint in ("image", "schematic"):
+            scope["oomp.detail"] = arguments(request.args)
 
     @app.get("/")
     def home():
@@ -70,7 +79,12 @@ def web(server):
         if name not in names:
             return jsonify(error="Unknown tool"),404
         try:
-            return jsonify(invoke(server,name,request.get_json(silent=True)))
+            values = request.get_json(silent=True)
+            scope = request.environ.get("asgi.scope", {})
+            scope["oomp.detail"] = arguments(values)
+            result = invoke(server,name,values)
+            scope["oomp.outcome"] = item_count(result)
+            return jsonify(result)
         except (ToolError,ValueError,OSError) as exc:
             return jsonify(error=str(exc)),400
 
@@ -94,4 +108,4 @@ def http_app(server,port,*,lan=False):
                     (origins and origins != ["http://"+host])):
                 return await PlainTextResponse("Forbidden",403)(scope,receive,send)
         return await app(scope,receive,send)
-    return guarded
+    return log_http(guarded)

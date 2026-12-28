@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: b472ade8683fbbe1ef59751e74141a43ede1d9483c1c899fe56fd3fcbe998f8f
+  input_sha256: c634838dd15a3225832e9c7fd35260d59f96ae303c39dbff9751aad6982d2b02
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: a7ca68120201a6792a956547597ef26c4d13766f279acabc34ef52de2f2e6735
   units: mm
@@ -120,12 +120,33 @@ cad:
     status: unmatched
     oomp_id: null
     candidate: null
+  - reference: GNDSTRIP1
+    value: 12-STRIP
+    footprint: working-import-fps:12-STRIP
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_1_2_mm_round_plated
+    candidate: null
   - reference: U$23
     value: 3-STRIP
     footprint: working-import-fps:3-STRIP
     side: front
     status: unmatched
     oomp_id: null
+    candidate: null
+  - reference: VCCSTRIP2
+    value: 12-STRIP
+    footprint: working-import-fps:12-STRIP
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_1_2_mm_round_plated
+    candidate: null
+  - reference: GNDSTRIP2
+    value: 12-STRIP
+    footprint: working-import-fps:12-STRIP
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_1_2_mm_round_plated
     candidate: null
   - reference: U$29
     value: 3-STRIP
@@ -211,6 +232,13 @@ cad:
     status: unmatched
     oomp_id: null
     candidate: null
+  - reference: U$3
+    value: 5-STRIP
+    footprint: working-import-fps:5-STRIP
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_1_mm_round_plated
+    candidate: null
   - reference: LED2
     value: ''
     footprint: working-import-fps:LED3MM
@@ -260,12 +288,33 @@ cad:
     status: unmatched
     oomp_id: null
     candidate: null
+  - reference: U$24
+    value: 5-STRIP
+    footprint: working-import-fps:5-STRIP
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_1_mm_round_plated
+    candidate: null
+  - reference: U$43
+    value: 5-STRIP
+    footprint: working-import-fps:5-STRIP
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_1_mm_round_plated
+    candidate: null
   - reference: RESET0
     value: Reset
     footprint: working-import-fps:B3F-10XX
     side: front
     status: unmatched
     oomp_id: null
+    candidate: null
+  - reference: VCCSTRIP1
+    value: 12-STRIP
+    footprint: working-import-fps:12-STRIP
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_1_2_mm_round_plated
     candidate: null
   - reference: U$10
     value: 3-STRIP
@@ -333,20 +382,6 @@ cad:
     - - 68.58
       - 15.494
   holes:
-  - reference: U$18
-    role: shield_mount
-    x: 30.9981
-    y: 30.5257
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$18
-    role: shield_mount
-    x: 30.9981
-    y: 33.0657
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
   - reference: UNK_HOLE_1
     role: mounting
     x: 66.5581
@@ -354,48 +389,6 @@ cad:
     drill_x: 2.2
     drill_y: 2.2
     plating: unplated
-  - reference: U$14
-    role: shield_mount
-    x: 51.3181
-    y: 30.5257
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$14
-    role: shield_mount
-    x: 51.3181
-    y: 33.0657
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$17
-    role: shield_mount
-    x: 28.4581
-    y: 17.8257
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$17
-    role: shield_mount
-    x: 28.4581
-    y: 20.3657
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$15
-    role: shield_mount
-    x: 43.8251
-    y: 17.8257
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$15
-    role: shield_mount
-    x: 43.8251
-    y: 20.3657
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
   - reference: UNK_HOLE_0
     role: mounting
     x: 15.7581
@@ -403,671 +396,6 @@ cad:
     drill_x: 3.2
     drill_y: 3.2
     plating: unplated
-  - reference: GNDSTRIP1
-    role: shield_mount
-    x: 56.3981
-    y: 25.4457
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: GNDSTRIP1
-    role: shield_mount
-    x: 53.8581
-    y: 25.4457
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: GNDSTRIP1
-    role: shield_mount
-    x: 51.3181
-    y: 25.4457
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: GNDSTRIP1
-    role: shield_mount
-    x: 48.7781
-    y: 25.4457
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: GNDSTRIP1
-    role: shield_mount
-    x: 46.2381
-    y: 25.4457
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: GNDSTRIP1
-    role: shield_mount
-    x: 43.6981
-    y: 25.4457
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: GNDSTRIP1
-    role: shield_mount
-    x: 41.1581
-    y: 25.4457
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: GNDSTRIP1
-    role: shield_mount
-    x: 38.6181
-    y: 25.4457
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: GNDSTRIP1
-    role: shield_mount
-    x: 36.0781
-    y: 25.4457
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: GNDSTRIP1
-    role: shield_mount
-    x: 33.5381
-    y: 25.4457
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: GNDSTRIP1
-    role: shield_mount
-    x: 28.4581
-    y: 25.4457
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: GNDSTRIP1
-    role: shield_mount
-    x: 30.9981
-    y: 25.4457
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$23
-    role: shield_mount
-    x: 38.6181
-    y: 30.5257
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$23
-    role: shield_mount
-    x: 38.6181
-    y: 33.0657
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: VCCSTRIP2
-    role: shield_mount
-    x: 56.3981
-    y: 27.9857
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: VCCSTRIP2
-    role: shield_mount
-    x: 53.8581
-    y: 27.9857
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: VCCSTRIP2
-    role: shield_mount
-    x: 51.3181
-    y: 27.9857
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: VCCSTRIP2
-    role: shield_mount
-    x: 48.7781
-    y: 27.9857
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: VCCSTRIP2
-    role: shield_mount
-    x: 46.2381
-    y: 27.9857
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: VCCSTRIP2
-    role: shield_mount
-    x: 43.6981
-    y: 27.9857
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: VCCSTRIP2
-    role: shield_mount
-    x: 41.1581
-    y: 27.9857
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: VCCSTRIP2
-    role: shield_mount
-    x: 38.6181
-    y: 27.9857
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: VCCSTRIP2
-    role: shield_mount
-    x: 36.0781
-    y: 27.9857
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: VCCSTRIP2
-    role: shield_mount
-    x: 33.5381
-    y: 27.9857
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: VCCSTRIP2
-    role: shield_mount
-    x: 28.4581
-    y: 27.9857
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: VCCSTRIP2
-    role: shield_mount
-    x: 30.9981
-    y: 27.9857
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: GNDSTRIP2
-    role: shield_mount
-    x: 58.9381
-    y: 43.2257
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: GNDSTRIP2
-    role: shield_mount
-    x: 56.3981
-    y: 43.2257
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: GNDSTRIP2
-    role: shield_mount
-    x: 53.8581
-    y: 43.2257
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: GNDSTRIP2
-    role: shield_mount
-    x: 51.3181
-    y: 43.2257
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: GNDSTRIP2
-    role: shield_mount
-    x: 48.7781
-    y: 43.2257
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: GNDSTRIP2
-    role: shield_mount
-    x: 46.2381
-    y: 43.2257
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: GNDSTRIP2
-    role: shield_mount
-    x: 43.6981
-    y: 43.2257
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: GNDSTRIP2
-    role: shield_mount
-    x: 41.1581
-    y: 43.2257
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: GNDSTRIP2
-    role: shield_mount
-    x: 38.6181
-    y: 43.2257
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: GNDSTRIP2
-    role: shield_mount
-    x: 36.0781
-    y: 43.2257
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: GNDSTRIP2
-    role: shield_mount
-    x: 30.9981
-    y: 43.2257
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: GNDSTRIP2
-    role: shield_mount
-    x: 33.5381
-    y: 43.2257
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$29
-    role: shield_mount
-    x: 30.9981
-    y: 17.8257
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$29
-    role: shield_mount
-    x: 30.9981
-    y: 20.3657
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$31
-    role: shield_mount
-    x: 33.5381
-    y: 30.5257
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$31
-    role: shield_mount
-    x: 33.5381
-    y: 33.0657
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$26
-    role: shield_mount
-    x: 28.4581
-    y: 30.5257
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$26
-    role: shield_mount
-    x: 28.4581
-    y: 33.0657
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$5
-    role: shield_mount
-    x: 48.7781
-    y: 30.5257
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$5
-    role: shield_mount
-    x: 48.7781
-    y: 33.0657
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$22
-    role: shield_mount
-    x: 36.0781
-    y: 30.5257
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$22
-    role: shield_mount
-    x: 36.0781
-    y: 33.0657
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$28
-    role: shield_mount
-    x: 41.1581
-    y: 17.8257
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$28
-    role: shield_mount
-    x: 41.1581
-    y: 20.3657
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$20
-    role: shield_mount
-    x: 33.5381
-    y: 17.8257
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$20
-    role: shield_mount
-    x: 33.5381
-    y: 20.3657
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$12
-    role: shield_mount
-    x: 48.7781
-    y: 17.8257
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$12
-    role: shield_mount
-    x: 48.7781
-    y: 20.3657
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$11
-    role: shield_mount
-    x: 46.2381
-    y: 30.5257
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$11
-    role: shield_mount
-    x: 46.2381
-    y: 33.0657
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$3
-    role: shield_mount
-    x: 66.548
-    y: 39.37
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: U$3
-    role: shield_mount
-    x: 66.548
-    y: 36.83
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: U$3
-    role: shield_mount
-    x: 66.548
-    y: 41.91
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: U$3
-    role: shield_mount
-    x: 66.548
-    y: 31.75
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: U$3
-    role: shield_mount
-    x: 66.548
-    y: 34.29
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: U$32
-    role: shield_mount
-    x: 43.6981
-    y: 30.5257
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$32
-    role: shield_mount
-    x: 43.6981
-    y: 33.0657
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$13
-    role: shield_mount
-    x: 51.1911
-    y: 17.8257
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$13
-    role: shield_mount
-    x: 51.1911
-    y: 20.3657
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$33
-    role: shield_mount
-    x: 41.1581
-    y: 30.5257
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$33
-    role: shield_mount
-    x: 41.1581
-    y: 33.0657
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$21
-    role: shield_mount
-    x: 38.6181
-    y: 17.8257
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$21
-    role: shield_mount
-    x: 38.6181
-    y: 20.3657
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$24
-    role: shield_mount
-    x: 61.468
-    y: 20.32
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: U$24
-    role: shield_mount
-    x: 61.468
-    y: 17.78
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: U$24
-    role: shield_mount
-    x: 61.468
-    y: 22.86
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: U$24
-    role: shield_mount
-    x: 61.468
-    y: 12.7
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: U$24
-    role: shield_mount
-    x: 61.468
-    y: 15.24
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: U$43
-    role: shield_mount
-    x: 61.468
-    y: 38.1
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: U$43
-    role: shield_mount
-    x: 61.468
-    y: 35.56
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: U$43
-    role: shield_mount
-    x: 61.468
-    y: 40.64
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: U$43
-    role: shield_mount
-    x: 61.468
-    y: 30.48
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: U$43
-    role: shield_mount
-    x: 61.468
-    y: 33.02
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: VCCSTRIP1
-    role: shield_mount
-    x: 58.9381
-    y: 10.2057
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: VCCSTRIP1
-    role: shield_mount
-    x: 56.3981
-    y: 10.2057
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: VCCSTRIP1
-    role: shield_mount
-    x: 53.8581
-    y: 10.2057
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: VCCSTRIP1
-    role: shield_mount
-    x: 51.3181
-    y: 10.2057
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: VCCSTRIP1
-    role: shield_mount
-    x: 48.7781
-    y: 10.2057
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: VCCSTRIP1
-    role: shield_mount
-    x: 46.2381
-    y: 10.2057
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: VCCSTRIP1
-    role: shield_mount
-    x: 43.6981
-    y: 10.2057
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: VCCSTRIP1
-    role: shield_mount
-    x: 41.1581
-    y: 10.2057
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: VCCSTRIP1
-    role: shield_mount
-    x: 38.6181
-    y: 10.2057
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: VCCSTRIP1
-    role: shield_mount
-    x: 36.0781
-    y: 10.2057
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: VCCSTRIP1
-    role: shield_mount
-    x: 30.9981
-    y: 10.2057
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: VCCSTRIP1
-    role: shield_mount
-    x: 33.5381
-    y: 10.2057
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$10
-    role: shield_mount
-    x: 46.2381
-    y: 17.8257
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$10
-    role: shield_mount
-    x: 46.2381
-    y: 20.3657
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$30
-    role: shield_mount
-    x: 36.0781
-    y: 17.8257
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
-  - reference: U$30
-    role: shield_mount
-    x: 36.0781
-    y: 20.3657
-    drill_x: 1.2
-    drill_y: 1.2
-    plating: plated
   pins:
   - reference: JP4
     pin: '1'

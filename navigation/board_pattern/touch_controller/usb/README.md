@@ -1,23 +1,16 @@
+<!-- pattern-examples:start -->
+# USB
 
+[board_pattern](../../README.md) / [touch_controller](../README.md) / [usb](README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_touch_controller_usb/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_touch_controller_usb/README_AI.md)
 
-**1 boards** · 1 examples · No ideal selected
+[<img src="../../../../parts/board_pattern_touch_controller_usb/pattern.svg" width="390" alt="USB observed module frequencies">](../../../../parts/board_pattern_touch_controller_usb/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_ar1100_resistive_touch_controller_pcb_adafruit_ar1100_current/oomp_normalized/presentation/module_square.svg" width="390" alt="7f0f0e board example">](../../../../parts/board_pattern_touch_controller_usb/example/example_0001/README.md)
 
-[board_pattern_touch_controller_usb](../../../../parts/board_pattern_touch_controller_usb/README.md)
+<!-- square:end -->
 
-[![Example from 7f0f0e](../../../../parts/oomp_project_github_adafruit_adafruit_ar1100_resistive_touch_controller_pcb_adafruit_ar1100_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_ar1100_resistive_touch_controller_pcb_adafruit_ar1100_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/board_pattern_touch_controller_usb/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit AR1100 · 7f0f0e](../../../../parts/oomp_project_github_adafruit_adafruit_ar1100_resistive_touch_controller_pcb_adafruit_ar1100_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_ar1100_resistive_touch_controller_pcb_adafruit_ar1100_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_touch_controller_usb/example/example_0001/README.md) · Adafruit AR1100 · 7f0f0e
+<!-- pattern-examples:end -->

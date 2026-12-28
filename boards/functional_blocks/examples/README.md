@@ -9,7 +9,8 @@ Only technical functions are top-level functional parts. For example, the voltag
 1. Follow a function into `parts/<functional_block_id>/example/README.md`. Large example lists are paged in groups of 200.
 2. Open a numbered folder such as `example_0001`. The number is permanent within that parent. The record carries its former ID, original maker and source, and every associated board, reference list, block and placement signature.
 3. Single placements appear directly in the example record. Multiple placements also have a directory for each existing layout number. The original board analysis is authoritative. If one layout number ever refers to different placement signatures, the signature disambiguates the directory.
-4. Resolve historical design IDs with `boards.functional_blocks.examples.working.folder(old_id)`. The GitHub navigation paths remain as compatibility pages. The 52 pilot comparison URLs are preserved when publishing. Historical direct paths under `parts/<old_id>` have moved.
+4. Resolve historical design IDs with `boards.functional_blocks.examples.working.folder(old_id)`. GitHub navigation ends at the technical function. Use numbered examples for source boards, including the [magnetic tile ADC](../../../parts/functional_block_analog_adc/example/example_0001/README.md). Old manufacturer navigation paths have been retired.
+5. See [circuit diagrams](../circuits/README.md) for the distinction between recorded and inferred bypass capacitors.
 
 ## Rebuild and check
 
@@ -17,6 +18,7 @@ From the project root, with the project Python environment, run the following af
 
 ```powershell
 python -m boards.functional_blocks.examples.working plan
+python -m boards.functional_blocks.squares.working
 python -m boards.functional_blocks.examples.working build
 python -m boards.functional_blocks.examples.navigation build
 python -m boards.functional_blocks.squares.readmes

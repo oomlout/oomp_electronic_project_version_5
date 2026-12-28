@@ -1,25 +1,31 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Player
 
-**3 boards** · 3 examples · No ideal selected
+[board_pattern](../../README.md) / [audio](../README.md) / [player](README.md)
 
-[board_pattern_audio_player](../../../../parts/board_pattern_audio_player/README.md)
+<!-- square:start -->
+[3 boards in this branch](../../../../parts/board_pattern_audio_player/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_audio_player/README_AI.md)
 
-[![Example from 382cdb](../../../../parts/oomp_project_github_sparkfun_spark_fun_audio_player_breakout_my1690_x_16_s_audio_player_breakout_my1690x_16s_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_spark_fun_audio_player_breakout_my1690_x_16_s_audio_player_breakout_my1690x_16s_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_audio_player/pattern.svg" width="390" alt="Player observed module frequencies">](../../../../parts/board_pattern_audio_player/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_spark_fun_audio_player_breakout_my1690_x_16_s_audio_player_breakout_my1690x_16s_current/oomp_normalized/presentation/module_square.svg" width="390" alt="382cdb board example">](../../../../parts/board_pattern_audio_player/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [sparkfun](sparkfun/README.md)
+Most frequent functions across 3 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../../functional_block/analog/README.md) | 3 | 100% |
+| [Audio](../../../functional_block/audio/README.md) | 3 | 100% |
+| [Configuration](../../../functional_block/configuration/README.md) | 3 | 100% |
+| [Connector](../../../functional_block/connector/README.md) | 3 | 100% |
+| [Indicator](../../../functional_block/indicator/README.md) | 3 | 100% |
+| [Memory](../../../functional_block/memory/README.md) | 3 | 100% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Audio Player Breakout MY1690X-16S · 382cdb](../../../../parts/oomp_project_github_sparkfun_spark_fun_audio_player_breakout_my1690_x_16_s_audio_player_breakout_my1690x_16s_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_spark_fun_audio_player_breakout_my1690_x_16_s_audio_player_breakout_my1690x_16s_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Tsunami Qwiic · 85914d](../../../../parts/oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [tsunami · 66fd32](../../../../parts/oomp_project_github_sparkfun_tsunami_tsunami_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_tsunami_tsunami_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 3](../../../../parts/board_pattern_audio_player/example/README.md)
+
+- [example_0001](../../../../parts/board_pattern_audio_player/example/example_0001/README.md) · Audio Player Breakout MY1690X-16S · 382cdb
+- [example_0002](../../../../parts/board_pattern_audio_player/example/example_0002/README.md) · tsunami · 66fd32
+- [example_0003](../../../../parts/board_pattern_audio_player/example/example_0003/README.md) · Spark Fun Tsunami Qwiic · 85914d
+<!-- pattern-examples:end -->

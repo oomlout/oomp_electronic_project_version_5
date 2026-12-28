@@ -1,24 +1,30 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Serial
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../../README.md) / [data_logger](../README.md) / [serial](README.md)
 
-[board_pattern_data_logger_serial](../../../../parts/board_pattern_data_logger_serial/README.md)
+<!-- square:start -->
+[2 boards in this branch](../../../../parts/board_pattern_data_logger_serial/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_data_logger_serial/README_AI.md)
 
-[![Example from 5f6f15](../../../../parts/oomp_project_github_sparkfun_gator_log_gator_log_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_gator_log_gator_log_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_data_logger_serial/pattern.svg" width="390" alt="Serial observed module frequencies">](../../../../parts/board_pattern_data_logger_serial/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_open_log_openlog_current/oomp_normalized/presentation/module_square.svg" width="390" alt="51fca1 board example">](../../../../parts/board_pattern_data_logger_serial/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [sparkfun](sparkfun/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Clock](../../../functional_block/clock/README.md) | 2 | 100% |
+| [Connector](../../../functional_block/connector/README.md) | 2 | 100% |
+| [Controller](../../../functional_block/controller/README.md) | 2 | 100% |
+| [Indicator](../../../functional_block/indicator/README.md) | 2 | 100% |
+| [Memory](../../../functional_block/memory/README.md) | 2 | 100% |
+| [Power circuits](../../../functional_block/power_supply/README.md) | 2 | 100% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Gator Log · 5f6f15](../../../../parts/oomp_project_github_sparkfun_gator_log_gator_log_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_gator_log_gator_log_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [OpenLog · 51fca1](../../../../parts/oomp_project_github_sparkfun_open_log_openlog_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_open_log_openlog_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 2](../../../../parts/board_pattern_data_logger_serial/example/README.md)
+
+- [example_0001](../../../../parts/board_pattern_data_logger_serial/example/example_0001/README.md) · OpenLog · 51fca1
+- [example_0002](../../../../parts/board_pattern_data_logger_serial/example/example_0002/README.md) · Gator Log · 5f6f15
+<!-- pattern-examples:end -->

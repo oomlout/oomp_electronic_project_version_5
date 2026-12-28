@@ -16,7 +16,8 @@ from kicad_agents.geometry import _circle_from_three_points
 from mcp_server.storage.working import assets, checked, design, digest, encode, publish, read_json, save, writing
 from mcp_server.routing.working import routing
 
-ART = {"survey":"survey.png","overview":"contact_sheet.png","dimensions":"images/dimensions_a4.png",
+ART = {"functional_blocks":"functional_blocks.png",
+       "survey":"survey.png","overview":"contact_sheet.png","dimensions":"images/dimensions_a4.png",
        "pinout":"images/pinout.png","studio":"images/pcb_studio.png","schematic":"images/schematic.png",
        "front":"images/pcb_front.png","back":"images/pcb_back.png","isometric":"images/pcb_isometric.png"}
 BG = "#101b25"

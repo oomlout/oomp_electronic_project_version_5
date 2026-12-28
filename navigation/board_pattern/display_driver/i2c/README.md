@@ -1,24 +1,29 @@
+<!-- pattern-examples:start -->
+# I²C
 
+[board_pattern](../../README.md) / [display_driver](../README.md) / [i2c](README.md)
 
-<!-- catalogue-blocks:start -->
-# I2c
+<!-- square:start -->
+[2 boards in this branch](../../../../parts/board_pattern_display_driver_i2c/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_display_driver_i2c/README_AI.md)
 
-**2 boards** · 2 examples · No ideal selected
+[<img src="../../../../parts/board_pattern_display_driver_i2c/pattern.svg" width="390" alt="I²C observed module frequencies">](../../../../parts/board_pattern_display_driver_i2c/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_is31_fl3731_charlie_plex_led_breakout_pcb_adafruit_is31_fl3731_stemma_qt_current/oomp_normalized/presentation/module_square.svg" width="390" alt="08e81e board example">](../../../../parts/board_pattern_display_driver_i2c/example/example_0001/README.md)
 
-[board_pattern_display_driver_i2c](../../../../parts/board_pattern_display_driver_i2c/README.md)
+<!-- square:end -->
 
-[![Example from 2bd9c4](../../../../parts/oomp_project_github_adafruit_adafruit_is31_fl3731_charlie_plex_led_breakout_pcb_adafruit_is31_fl3731_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_is31_fl3731_charlie_plex_led_breakout_pcb_adafruit_is31_fl3731_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Communication](../../../functional_block/communication/README.md) | 2 | 100% |
+| [Configuration](../../../functional_block/configuration/README.md) | 2 | 100% |
+| [Connector](../../../functional_block/connector/README.md) | 2 | 100% |
+| [Display](../../../functional_block/display/README.md) | 2 | 100% |
+| [Rail bypass](../../../functional_block/power_supply/bypass/README.md) | 2 | 100% |
 
-- [adafruit](adafruit/README.md)
+## [Examples · 2](../../../../parts/board_pattern_display_driver_i2c/example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit IS31 FL3731 Breakout · 2bd9c4](../../../../parts/oomp_project_github_adafruit_adafruit_is31_fl3731_charlie_plex_led_breakout_pcb_adafruit_is31_fl3731_breakout_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_is31_fl3731_charlie_plex_led_breakout_pcb_adafruit_is31_fl3731_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit IS31 FL3731 STEMMA QT · 08e81e](../../../../parts/oomp_project_github_adafruit_adafruit_is31_fl3731_charlie_plex_led_breakout_pcb_adafruit_is31_fl3731_stemma_qt_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_is31_fl3731_charlie_plex_led_breakout_pcb_adafruit_is31_fl3731_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_display_driver_i2c/example/example_0001/README.md) · Adafruit IS31 FL3731 STEMMA QT · 08e81e
+- [example_0002](../../../../parts/board_pattern_display_driver_i2c/example/example_0002/README.md) · Adafruit IS31 FL3731 Breakout · 2bd9c4
+<!-- pattern-examples:end -->

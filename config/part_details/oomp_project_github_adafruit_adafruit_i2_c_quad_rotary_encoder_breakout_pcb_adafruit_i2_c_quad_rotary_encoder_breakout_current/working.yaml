@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 819344f429f848c21792e445b655607b5be0156cb70323ef19ce516e89537efe
+  input_sha256: f5c8b3e3e1f52c02956a48744a0346ba520b8377e1854462e8037c8e9d908b9e
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 18b771b30400580cd52170bca87ba37aeb836f83f7307c081f109ad9cbf0530a
   units: mm
@@ -204,6 +204,13 @@ cad:
     status: unmatched
     oomp_id: null
     candidate: null
+  - reference: ENC1
+    value: ''
+    footprint: PEC11+SWITCH
+    side: back
+    status: matched
+    oomp_id: mechanical_mounting_hole_1_mm_round_plated
+    candidate: null
   - reference: LED3
     value: WS2812B_SK6812E
     footprint: NEO3535_REVERSE
@@ -218,6 +225,13 @@ cad:
     status: unmatched
     oomp_id: null
     candidate: null
+  - reference: ENC3
+    value: ''
+    footprint: PEC11+SWITCH
+    side: back
+    status: matched
+    oomp_id: mechanical_mounting_hole_1_mm_round_plated
+    candidate: null
   - reference: LED2
     value: WS2812B_SK6812E
     footprint: NEO3535_REVERSE
@@ -225,12 +239,26 @@ cad:
     status: unmatched
     oomp_id: null
     candidate: null
+  - reference: ENC4
+    value: ''
+    footprint: PEC11+SWITCH
+    side: back
+    status: matched
+    oomp_id: mechanical_mounting_hole_1_mm_round_plated
+    candidate: null
   - reference: JP5
     value: ''
     footprint: 1X06_ROUND_70
     side: back
     status: matched
     oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: ENC2
+    value: ''
+    footprint: PEC11+SWITCH
+    side: back
+    status: matched
+    oomp_id: mechanical_mounting_hole_1_mm_round_plated
     candidate: null
   - reference: LED4
     value: WS2812B_SK6812E
@@ -451,202 +479,6 @@ cad:
     y: 19.05
     drill_x: 2.5
     drill_y: 2.5
-    plating: plated
-  - reference: ENC1
-    role: shield_mount
-    x: 74.295
-    y: 13.335
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: ENC1
-    role: shield_mount
-    x: 74.295
-    y: 8.255
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: ENC1
-    role: shield_mount
-    x: 59.055
-    y: 13.335
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: ENC1
-    role: shield_mount
-    x: 59.055
-    y: 8.255
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: ENC1
-    role: shield_mount
-    x: 59.055
-    y: 10.795
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: ENC1
-    role: shield_mount
-    x: 66.675
-    y: 17.145
-    drill_x: 1.8
-    drill_y: 1.8
-    plating: plated
-  - reference: ENC1
-    role: shield_mount
-    x: 66.675
-    y: 4.445
-    drill_x: 1.8
-    drill_y: 1.8
-    plating: plated
-  - reference: ENC3
-    role: shield_mount
-    x: 36.195
-    y: 13.335
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: ENC3
-    role: shield_mount
-    x: 36.195
-    y: 8.255
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: ENC3
-    role: shield_mount
-    x: 20.955
-    y: 13.335
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: ENC3
-    role: shield_mount
-    x: 20.955
-    y: 8.255
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: ENC3
-    role: shield_mount
-    x: 20.955
-    y: 10.795
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: ENC3
-    role: shield_mount
-    x: 28.575
-    y: 17.145
-    drill_x: 1.8
-    drill_y: 1.8
-    plating: plated
-  - reference: ENC3
-    role: shield_mount
-    x: 28.575
-    y: 4.445
-    drill_x: 1.8
-    drill_y: 1.8
-    plating: plated
-  - reference: ENC4
-    role: shield_mount
-    x: 17.145
-    y: 13.335
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: ENC4
-    role: shield_mount
-    x: 17.145
-    y: 8.255
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: ENC4
-    role: shield_mount
-    x: 1.905
-    y: 13.335
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: ENC4
-    role: shield_mount
-    x: 1.905
-    y: 8.255
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: ENC4
-    role: shield_mount
-    x: 1.905
-    y: 10.795
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: ENC4
-    role: shield_mount
-    x: 9.525
-    y: 17.145
-    drill_x: 1.8
-    drill_y: 1.8
-    plating: plated
-  - reference: ENC4
-    role: shield_mount
-    x: 9.525
-    y: 4.445
-    drill_x: 1.8
-    drill_y: 1.8
-    plating: plated
-  - reference: ENC2
-    role: shield_mount
-    x: 55.245
-    y: 13.335
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: ENC2
-    role: shield_mount
-    x: 55.245
-    y: 8.255
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: ENC2
-    role: shield_mount
-    x: 40.005
-    y: 13.335
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: ENC2
-    role: shield_mount
-    x: 40.005
-    y: 8.255
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: ENC2
-    role: shield_mount
-    x: 40.005
-    y: 10.795
-    drill_x: 1.0
-    drill_y: 1.0
-    plating: plated
-  - reference: ENC2
-    role: shield_mount
-    x: 47.625
-    y: 17.145
-    drill_x: 1.8
-    drill_y: 1.8
-    plating: plated
-  - reference: ENC2
-    role: shield_mount
-    x: 47.625
-    y: 4.445
-    drill_x: 1.8
-    drill_y: 1.8
     plating: plated
   pins:
   - reference: JP1

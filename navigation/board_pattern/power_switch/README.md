@@ -1,28 +1,21 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Power switch
 
-**4 boards** · 4 examples · No ideal selected
+[board_pattern](../README.md) / [power_switch](README.md)
 
-[board_pattern_power_switch](../../../parts/board_pattern_power_switch/README.md)
+<!-- square:start -->
+[4 boards in this branch](../../../parts/board_pattern_power_switch/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_power_switch/README_AI.md)
 
-[![Example from 89b582](../../../parts/oomp_project_github_adafruit_adafruit_lm66200_pcb_adafruit_lm66200_ideal_diode_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../parts/oomp_project_github_adafruit_adafruit_lm66200_pcb_adafruit_lm66200_ideal_diode_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../parts/board_pattern_power_switch/pattern.svg" width="390" alt="Power switch observed module frequencies">](../../../parts/board_pattern_power_switch/pattern.svg) [<img src="../../../parts/oomp_project_github_adafruit_adafruit_push_button_power_switch_pcb_adafruit_power_switch_current/oomp_normalized/presentation/module_square.svg" width="390" alt="745911 board example">](../../../parts/board_pattern_power_switch/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../parts/board_pattern_power_switch/example/README.md)
 
-- [adafruit](adafruit/README.md)
-- [ideal_diode](ideal_diode/README.md)
-- [timer](timer/README.md)
+- [example_0001](../../../parts/board_pattern_power_switch/example/example_0001/README.md) · Adafruit Power Switch · 745911
 
-### Compare boards
+## More specific patterns
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit LM66200 Ideal Diode Breakout · 89b582](../../../parts/oomp_project_github_adafruit_adafruit_lm66200_pcb_adafruit_lm66200_ideal_diode_breakout_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_lm66200_pcb_adafruit_lm66200_ideal_diode_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Power Switch · 745911](../../../parts/oomp_project_github_adafruit_adafruit_push_button_power_switch_pcb_adafruit_power_switch_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_push_button_power_switch_pcb_adafruit_power_switch_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit LM73100 Ideal Diode Breakout · ee6433](../../../parts/oomp_project_github_adafruit_adafruit_lm73100_ideal_diode_breakout_pcb_adafruit_lm73100_ideal_diode_breakout_current/README.md) | [B1](../../../parts/oomp_project_github_adafruit_adafruit_lm73100_ideal_diode_breakout_pcb_adafruit_lm73100_ideal_diode_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun TPL5110 Nano Power Switch · 9bd48c](../../../parts/oomp_project_github_sparkfun_spark_fun_tpl5110_nano_power_timer_spark_fun_tpl5110_nano_power_switch_current/README.md) | [B1](../../../parts/oomp_project_github_sparkfun_spark_fun_tpl5110_nano_power_timer_spark_fun_tpl5110_nano_power_switch_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [Ideal diode](ideal_diode/README.md) · 2
+- [Timer](timer/README.md) · 1
+<!-- pattern-examples:end -->

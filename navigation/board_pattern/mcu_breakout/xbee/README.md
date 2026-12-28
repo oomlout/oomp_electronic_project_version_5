@@ -1,24 +1,30 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Xbee
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../../README.md) / [mcu_breakout](../README.md) / [xbee](README.md)
 
-[board_pattern_mcu_breakout_xbee](../../../../parts/board_pattern_mcu_breakout_xbee/README.md)
+<!-- square:start -->
+[2 boards in this branch](../../../../parts/board_pattern_mcu_breakout_xbee/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_mcu_breakout_xbee/README_AI.md)
 
-[![Example from 683280](../../../../parts/oomp_project_github_sparkfun_arduino_fio_arduino_fio_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_arduino_fio_arduino_fio_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_mcu_breakout_xbee/pattern.svg" width="390" alt="Xbee observed module frequencies">](../../../../parts/board_pattern_mcu_breakout_xbee/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_arduino_fio_arduino_fio_current/oomp_normalized/presentation/module_square.svg" width="390" alt="683280 board example">](../../../../parts/board_pattern_mcu_breakout_xbee/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [sparkfun](sparkfun/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../../functional_block/analog/README.md) | 2 | 100% |
+| [Battery](../../../functional_block/battery/README.md) | 2 | 100% |
+| [Communication](../../../functional_block/communication/README.md) | 2 | 100% |
+| [Connector](../../../functional_block/connector/README.md) | 2 | 100% |
+| [Indicator](../../../functional_block/indicator/README.md) | 2 | 100% |
+| [Power circuits](../../../functional_block/power_supply/README.md) | 2 | 100% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Arduino Fio · 683280](../../../../parts/oomp_project_github_sparkfun_arduino_fio_arduino_fio_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_arduino_fio_arduino_fio_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [XBEE3 Thing Plus · e4681c](../../../../parts/oomp_project_github_sparkfun_xbee3_thing_plus_xbee3_thing_plus_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_xbee3_thing_plus_xbee3_thing_plus_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 2](../../../../parts/board_pattern_mcu_breakout_xbee/example/README.md)
+
+- [example_0001](../../../../parts/board_pattern_mcu_breakout_xbee/example/example_0001/README.md) · Arduino Fio · 683280
+- [example_0002](../../../../parts/board_pattern_mcu_breakout_xbee/example/example_0002/README.md) · XBEE3 Thing Plus · e4681c
+<!-- pattern-examples:end -->

@@ -1,24 +1,30 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Rp2350
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../../README.md) / [mcu_breakout](../README.md) / [rp2350](README.md)
 
-[board_pattern_mcu_breakout_rp2350](../../../../parts/board_pattern_mcu_breakout_rp2350/README.md)
+<!-- square:start -->
+[2 boards in this branch](../../../../parts/board_pattern_mcu_breakout_rp2350/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_mcu_breakout_rp2350/README_AI.md)
 
-[![Example from b96645](../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_rp2350_spark_fun_thing_plus_rp2350_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_rp2350_spark_fun_thing_plus_rp2350_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_mcu_breakout_rp2350/pattern.svg" width="390" alt="Rp2350 observed module frequencies">](../../../../parts/board_pattern_mcu_breakout_rp2350/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_rp2350_spark_fun_io_t_red_board_rp2350_current/oomp_normalized/presentation/module_square.svg" width="390" alt="933e6f board example">](../../../../parts/board_pattern_mcu_breakout_rp2350/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [sparkfun](sparkfun/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../../functional_block/analog/README.md) | 2 | 100% |
+| [Battery](../../../functional_block/battery/README.md) | 2 | 100% |
+| [Clock](../../../functional_block/clock/README.md) | 2 | 100% |
+| [Communication](../../../functional_block/communication/README.md) | 2 | 100% |
+| [Configuration](../../../functional_block/configuration/README.md) | 2 | 100% |
+| [Connector](../../../functional_block/connector/README.md) | 2 | 100% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Thing Plus - RP2350 (Ding and Dent) · b96645](../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_rp2350_spark_fun_thing_plus_rp2350_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_rp2350_spark_fun_thing_plus_rp2350_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [SparkFun IoT RedBoard - RP2350 · 933e6f](../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_rp2350_spark_fun_io_t_red_board_rp2350_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_rp2350_spark_fun_io_t_red_board_rp2350_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 2](../../../../parts/board_pattern_mcu_breakout_rp2350/example/README.md)
+
+- [example_0001](../../../../parts/board_pattern_mcu_breakout_rp2350/example/example_0001/README.md) · SparkFun IoT RedBoard - RP2350 · 933e6f
+- [example_0002](../../../../parts/board_pattern_mcu_breakout_rp2350/example/example_0002/README.md) · SparkFun Thing Plus - RP2350 (Ding and Dent) · b96645
+<!-- pattern-examples:end -->

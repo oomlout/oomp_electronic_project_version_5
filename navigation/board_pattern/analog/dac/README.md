@@ -1,26 +1,31 @@
+<!-- pattern-examples:start -->
+# DAC
 
+[board_pattern](../../README.md) / [analog](../README.md) / [dac](README.md)
 
-<!-- catalogue-blocks:start -->
-# Dac
+<!-- square:start -->
+[4 boards in this branch](../../../../parts/board_pattern_analog_dac/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_analog_dac/README_AI.md)
 
-**4 boards** · 4 examples · No ideal selected
+[<img src="../../../../parts/board_pattern_analog_dac/pattern.svg" width="390" alt="DAC observed module frequencies">](../../../../parts/board_pattern_analog_dac/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_mcp4725_pcb_adafruit_mcp4725_qt_current/oomp_normalized/presentation/module_square.svg" width="390" alt="2ec74b board example">](../../../../parts/board_pattern_analog_dac/example/example_0001/README.md)
 
-[board_pattern_analog_dac](../../../../parts/board_pattern_analog_dac/README.md)
+<!-- square:end -->
 
-[![Example from 2ec74b](../../../../parts/oomp_project_github_adafruit_adafruit_mcp4725_pcb_adafruit_mcp4725_qt_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_mcp4725_pcb_adafruit_mcp4725_qt_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../README.md)
+Most frequent functions across 4 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../../functional_block/analog/README.md) | 4 | 100% |
+| [Configuration](../../../functional_block/configuration/README.md) | 4 | 100% |
+| [Connector](../../../functional_block/connector/README.md) | 4 | 100% |
+| [Indicator](../../../functional_block/indicator/README.md) | 4 | 100% |
+| [Power circuits](../../../functional_block/power_supply/README.md) | 1 | 25% |
 
-- [adafruit](adafruit/README.md)
+## [Examples · 4](../../../../parts/board_pattern_analog_dac/example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MCP4725 QT · 2ec74b](../../../../parts/oomp_project_github_adafruit_adafruit_mcp4725_pcb_adafruit_mcp4725_qt_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_mcp4725_pcb_adafruit_mcp4725_qt_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit MCP4728 · 70cd5c](../../../../parts/oomp_project_github_adafruit_adafruit_mcp4728_pcb_adafruit_mcp4728_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_mcp4728_pcb_adafruit_mcp4728_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit AD5693 R Breakout Board · 728496](../../../../parts/oomp_project_github_adafruit_adafruit_ad5693_r_breakout_board_pcb_adafruit_ad5693_r_breakout_board_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_ad5693_r_breakout_board_pcb_adafruit_ad5693_r_breakout_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit DAC7578 P Breakout · 7b2ae1](../../../../parts/oomp_project_github_adafruit_adafruit_dac7578_breakout_pcb_adafruit_dac7578_p_breakout_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_dac7578_breakout_pcb_adafruit_dac7578_p_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_analog_dac/example/example_0001/README.md) · Adafruit MCP4725 QT · 2ec74b
+- [example_0002](../../../../parts/board_pattern_analog_dac/example/example_0002/README.md) · Adafruit MCP4728 · 70cd5c
+- [example_0003](../../../../parts/board_pattern_analog_dac/example/example_0003/README.md) · Adafruit AD5693 R Breakout Board · 728496
+- [example_0004](../../../../parts/board_pattern_analog_dac/example/example_0004/README.md) · Adafruit DAC7578 P Breakout · 7b2ae1
+<!-- pattern-examples:end -->

@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Obd
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [interface](../README.md) / [obd](README.md)
 
-[board_pattern_interface_obd](../../../../parts/board_pattern_interface_obd/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_interface_obd/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_interface_obd/README_AI.md)
 
-[![Example from f478e0](../../../../parts/oomp_project_github_sparkfun_obd_ii_uart_obd_ii_uart_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_obd_ii_uart_obd_ii_uart_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_interface_obd/pattern.svg" width="390" alt="Obd observed module frequencies">](../../../../parts/board_pattern_interface_obd/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_obd_ii_uart_obd_ii_uart_current/oomp_normalized/presentation/module_square.svg" width="390" alt="f478e0 board example">](../../../../parts/board_pattern_interface_obd/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_interface_obd/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [OBD II UART · f478e0](../../../../parts/oomp_project_github_sparkfun_obd_ii_uart_obd_ii_uart_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_obd_ii_uart_obd_ii_uart_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_interface_obd/example/example_0001/README.md) · OBD II UART · f478e0
+<!-- pattern-examples:end -->

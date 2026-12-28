@@ -1,9 +1,0 @@
-<!-- block-examples:start -->
-# Analog capacitor
-
-[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
-
-[example_0414 · Adafruit Feather ESP32 S2](../../../../../../parts/functional_block_analog_capacitor/example/example_0414/README.md)
-
-Former path · `functional_block_analog_capacitor_adafruit_adaf_afcd33`
-<!-- block-examples:end -->

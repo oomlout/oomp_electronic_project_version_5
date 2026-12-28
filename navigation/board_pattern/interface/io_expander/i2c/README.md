@@ -1,25 +1,30 @@
+<!-- pattern-examples:start -->
+# I²C
 
+[board_pattern](../../../README.md) / [interface](../../README.md) / [io_expander](../README.md) / [i2c](README.md)
 
-<!-- catalogue-blocks:start -->
-# I2c
+<!-- square:start -->
+[2 boards in this branch](../../../../../parts/board_pattern_interface_io_expander_i2c/README.md) · [Navigation](README.md) · [AI notes](../../../../../parts/board_pattern_interface_io_expander_i2c/README_AI.md)
 
-**2 boards** · 2 examples · No ideal selected
+[<img src="../../../../../parts/board_pattern_interface_io_expander_i2c/pattern.svg" width="390" alt="I²C observed module frequencies">](../../../../../parts/board_pattern_interface_io_expander_i2c/pattern.svg) [<img src="../../../../../parts/oomp_project_github_adafruit_adafruit_pcf8574_pcb_adafruit_pcf8574_qt_current/oomp_normalized/presentation/module_square.svg" width="390" alt="aedf2a board example">](../../../../../parts/board_pattern_interface_io_expander_i2c/example/example_0001/README.md)
 
-[board_pattern_interface_io_expander_i2c](../../../../../parts/board_pattern_interface_io_expander_i2c/README.md)
+<!-- square:end -->
 
-[![Example from aedf2a](../../../../../parts/oomp_project_github_adafruit_adafruit_pcf8574_pcb_adafruit_pcf8574_qt_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_pcf8574_pcb_adafruit_pcf8574_qt_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Communication](../../../../functional_block/communication/README.md) | 2 | 100% |
+| [Configuration](../../../../functional_block/configuration/README.md) | 2 | 100% |
+| [Connector](../../../../functional_block/connector/README.md) | 2 | 100% |
+| [Indicator](../../../../functional_block/indicator/README.md) | 1 | 50% |
+| [Rail bypass](../../../../functional_block/power_supply/bypass/README.md) | 1 | 50% |
+| [Analog](../../../../functional_block/analog/README.md) | 1 | 50% |
 
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
+## [Examples · 2](../../../../../parts/board_pattern_interface_io_expander_i2c/example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit PCF8574 QT · aedf2a](../../../../../parts/oomp_project_github_adafruit_adafruit_pcf8574_pcb_adafruit_pcf8574_qt_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_pcf8574_pcb_adafruit_pcf8574_qt_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun I2 C Expander PCF8575 · b260b6](../../../../../parts/oomp_project_github_sparkfun_i2_c_expander_breakout_pcf8575_spark_fun_i2_c_expander_pcf8575_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_i2_c_expander_breakout_pcf8575_spark_fun_i2_c_expander_pcf8575_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/board_pattern_interface_io_expander_i2c/example/example_0001/README.md) · Adafruit PCF8574 QT · aedf2a
+- [example_0002](../../../../../parts/board_pattern_interface_io_expander_i2c/example/example_0002/README.md) · Spark Fun I2 C Expander PCF8575 · b260b6
+<!-- pattern-examples:end -->

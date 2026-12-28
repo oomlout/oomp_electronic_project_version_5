@@ -119,6 +119,17 @@ async def exercise(transport):
     async with Client(transport) as client:
         names = {t.name for t in (await client.list_tools()).tools}
         assert {"get_net_route","measure_route","search_boards","get_board_image"} <= names
+        assert {"search_board_patterns","get_board_blocks","compare_functional_blocks"} <= names
+        result = await client.call_tool("search_board_patterns",dict(
+            group_by="board",functions=["sensor/environmental/bme680","level_translation"],status="complete"))
+        assert "d42e21" in {item["board"] for item in result.structured_content["items"]}
+        block = await client.call_tool("get_board_blocks",dict(identifier="d42e21",block="B3",net="SCK_3V"))
+        assert block.structured_content["items"][0]["terminal"]=="IC1.4"
+        pair = await client.call_tool("compare_functional_blocks",dict(
+            board_a="0c4fe4",block_a="B3",board_b="fc6419",block_b="B3"))
+        assert pair.structured_content["signature_comparison"]["placement"]=="different"
+        diagram = await client.call_tool("get_board_image",dict(identifier=ADXL,layer="functional_blocks"))
+        assert not diagram.is_error and diagram.content[-1].type=="image"
         assert (await client.list_resources()).resources
         assert (await client.list_resource_templates()).resource_templates
         assert (await client.list_prompts()).prompts

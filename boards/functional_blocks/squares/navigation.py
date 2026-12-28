@@ -3,14 +3,12 @@
 import csv
 import json
 from collections import defaultdict
-from pathlib import Path
 
-from project_config import PAGES_URL, ROOT
+from project_config import ROOT
 from .working import CAT, FEATURED, OUT
 from .readmes import (
     DOCS,
     WEB,
-    marked,
     nice,
     rel,
     safe,
@@ -29,20 +27,9 @@ def main():
     )
     boards = lib["boards"]
     by = defaultdict(lambda: defaultdict(list))
-    paths = {}
     for raw, hits in lib["designs"].items():
         path = raw.split("/")
         by[path[1]][path[2]].extend(hits)
-        for i in range(1, len(path) + 1):
-            if i <= 2 or any(k in FEATURED for k, b in hits):
-                prefix = tuple(path[:i])
-                paths.setdefault(prefix, []).extend(hits)
-    for k in FEATURED:
-        for path in (boards[k][2], [v["name"] for v in lib["samples"][k]["pattern"]]):
-            for i in range(1, len(path) + 1):
-                paths.setdefault(tuple(path[:i]), []).append(
-                    (k, lib["samples"][k]["target"])
-                )
     changed = []
 
     def boardlink(folder, k):
@@ -155,69 +142,7 @@ def main():
             lines.append("")
         changed += store(folder / "README.md", "\n".join(lines))
     changed += store(DOCS / "README.md", "\n".join(landing) + "\n")
-    for path, hits in paths.items():
-        if path[0] == "functional_block":
-            # Numbered examples and their navigation have a separate owner.
-            continue
-        k, b = min(
-            hits,
-            key=lambda v: FEATURED.index(v[0]) if v[0] in FEATURED else len(FEATURED),
-        )
-        for folder in (
-            ROOT / "parts" / "_".join(path),
-            ROOT / "navigation" / Path(*path),
-        ):
-            page = folder / "README.md"
-            if not page.exists():
-                continue
-            old = page.read_bytes().decode("utf8")
-            browse = (
-                DOCS / path[1]
-                if len(path) > 1 and path[0] == "functional_block"
-                else DOCS
-            )
-            intro = [
-                f"[Browse by function]({rel(folder, browse / 'README.md')}) · "
-                + trail(folder, path),
-                "",
-                f"[{pic(folder, k, 360)}]({rel(folder, projects[k] / 'README.md')}#inside-the-board)",
-                "",
-                boardlink(folder, k)
-                + " · [Open "
-                + b
-                + " in the square]("
-                + WEB
-                + "?board="
-                + k
-                + "&block="
-                + b
-                + ")",
-            ]
-            if path[0] == "board_pattern":
-                intro[-1] = boardlink(folder, k) + f" · [Open square]({WEB}?board={k})"
-            if len(hits) > 1 and len(hits) < 15:
-                intro += [
-                    "",
-                    " · ".join(
-                        boardlink(folder, j)
-                        for j in dict.fromkeys(j for j, i in hits)
-                        if j != k
-                    ),
-                ]
-            if "<!-- catalogue-blocks:start -->" in old and old.split("<!-- square:end -->")[-1].lstrip().startswith(
-                "<!-- catalogue-blocks:start -->"
-            ):
-                intro.insert(0, "## Browse this branch\n")
-            new = marked(old, "\n".join(intro), after_title=True)
-            if "<!-- catalogue-blocks:start -->" in new:
-                import re
-
-                new = re.sub(
-                    r"\]\((?:\.\./)*(parts/oomp_project_[^/]+)/oomp_normalized/presentation/functional_blocks\.html",
-                    lambda m: "](" + PAGES_URL + "/" + m[1] + "/functional_blocks.html",
-                    new,
-                )
-            changed += store(page, new, old)
+    # Pattern and function navigation each have their own example publisher.
     print(len(changed), "index and example pages changed")
 
 

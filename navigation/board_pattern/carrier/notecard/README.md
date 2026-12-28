@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Notecard
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../README.md) / [carrier](../README.md) / [notecard](README.md)
 
-[board_pattern_carrier_notecard](../../../../parts/board_pattern_carrier_notecard/README.md)
+<!-- square:start -->
+[1 boards in this branch](../../../../parts/board_pattern_carrier_notecard/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_carrier_notecard/README_AI.md)
 
-[![Example from 02d549](../../../../parts/oomp_project_github_sparkfun_spark_fun_cellular_function_board_blues_wireless_notecarrier_spark_fun_micro_mod_function_board_blues_notecarrier_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_spark_fun_cellular_function_board_blues_wireless_notecarrier_spark_fun_micro_mod_function_board_blues_notecarrier_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="../../../../parts/board_pattern_carrier_notecard/pattern.svg" width="390" alt="Notecard observed module frequencies">](../../../../parts/board_pattern_carrier_notecard/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_spark_fun_cellular_function_board_blues_wireless_notecarrier_spark_fun_micro_mod_function_board_blues_notecarrier_current/oomp_normalized/presentation/module_square.svg" width="390" alt="02d549 board example">](../../../../parts/board_pattern_carrier_notecard/example/example_0001/README.md)
 
-[Parent category](../README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](../../../../parts/board_pattern_carrier_notecard/example/README.md)
 
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Micro Mod Function Board Blues Notecarrier · 02d549](../../../../parts/oomp_project_github_sparkfun_spark_fun_cellular_function_board_blues_wireless_notecarrier_spark_fun_micro_mod_function_board_blues_notecarrier_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_spark_fun_cellular_function_board_blues_wireless_notecarrier_spark_fun_micro_mod_function_board_blues_notecarrier_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/board_pattern_carrier_notecard/example/example_0001/README.md) · Spark Fun Micro Mod Function Board Blues Notecarrier · 02d549
+<!-- pattern-examples:end -->

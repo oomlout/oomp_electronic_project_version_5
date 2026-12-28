@@ -4,16 +4,33 @@
 
 Open index.html in a local checkout. Search includes component IDs and board revisions. Manufacturer uses the source owner. Function tags retain MCP provenance. Interfaces, complexity and form factors are inferred.
 
-## Browse
+## Browse by design question
 
-- [Manufacturer](manufacturer/README.md) · 8 groups
-- [Function](function/README.md) · 22 groups
-- [Interface](interface/README.md) · 7 groups
+| Question | Part family | Example |
+|---|---|---|
+| What kind of board is this? | [Board pattern](../board_pattern/README.md) | [I²C sensor breakout](../../parts/board_pattern_sensor_breakout_i2c/README.md) |
+| Which circuit does the work? | [Functional block](../functional_block/README.md) | [Linear regulator](../../parts/functional_block_power_supply_linear_regulator/README.md) |
+| How does it communicate? | [Interface](../interface/README.md) | [I²C](../../parts/interface_digital_i2c/README.md) |
+| Which footprint does it fit? | [Form factor](../form_factor/README.md) | [Arduino Uno](../../parts/form_factor_arduino_uno/README.md) |
+| How are the contacts arranged? | [Connector standard](../connector_standard/README.md) | [Qwiic](../../parts/connector_standard_i2c_qwiic/README.md) |
+| Why is this component here? | [Component role](../component_role/README.md) | [Input bypass](../../parts/component_role_power_supply_input_bypass_capacitor/README.md) |
+
+[![Examples of the four part families](../../report/board_atlas/categories.png)](../../report/board_atlas/categories.png)
+
+## Board lists and filters
+
+- [Source owner](manufacturer/README.md) · 8 groups
+- [Board pattern](board_pattern/README.md) · 472 groups
+- [Functional block](block_part_id/README.md) · 1,353 groups
+- [Interface](interface/README.md) · 13 groups
+- [Connector standard](connector_standard/README.md) · 8 groups
+- [Form factor](form_factor/README.md) · 9 groups
+- [Component role](component_role/README.md) · 14 groups
+- [Component](component/README.md) · 4,138 groups
+- [MCP function hint](function/README.md) · 22 groups
+- [Orientation](orientation/README.md) · 4 groups
 - [Complexity](complexity/README.md) · 4 groups
-- [Component](component/README.md) · 4,119 groups
-- [Form factor](form_factor/README.md) · 13 groups
-- [Documentation gaps](gaps/README.md) · 13 groups
-- [Block part ID](block_part_id/README.md) · 33 groups
+- [Documentation gaps](gaps/README.md) · 11 groups
 
 ## Drawing pilot
 
