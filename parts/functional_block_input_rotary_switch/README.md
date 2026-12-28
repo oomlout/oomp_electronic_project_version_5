@@ -1,24 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Rotary switch
 
-**2 boards** · 6 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [input](../functional_block_input/README.md) / [rotary_switch](../functional_block_input_rotary_switch/README.md)
 
-[functional_block_input_rotary_switch](README.md)
+**6 designs** · 6 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from e2dc1f](../oomp_project_github_sparkfun_rotary_switch_potentiometer_rotary_switch_potentiometer_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_rotary_switch_potentiometer_rotary_switch_potentiometer_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/input/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun decade resistance box · B48
+- [example_0002](example/example_0002/README.md) · Spark Fun decade resistance box · B49
+- [example_0003](example/example_0003/README.md) · Spark Fun decade resistance box · B50
+- [example_0004](example/example_0004/README.md) · Spark Fun decade resistance box · B51
+- [example_0005](example/example_0005/README.md) · Spark Fun decade resistance box · B52
 
-### Subcategories
+[All 6 examples](example/README.md)
 
-- [sparkfun](../../navigation/functional_block/input/rotary_switch/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Rotary Switch Potentiometer · e2dc1f](../oomp_project_github_sparkfun_rotary_switch_potentiometer_rotary_switch_potentiometer_current/README.md) | [B11](../oomp_project_github_sparkfun_rotary_switch_potentiometer_rotary_switch_potentiometer_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-| [Spark Fun decade resistance box · 14b36f](../oomp_project_github_sparkfun_decade_resistance_box_spark_fun_decade_resistance_box_current/README.md) | [B48](../oomp_project_github_sparkfun_decade_resistance_box_spark_fun_decade_resistance_box_current/oomp_normalized/presentation/functional_blocks.html#B48) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

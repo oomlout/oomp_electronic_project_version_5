@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Resistance
 
-**1 boards** · 4 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [input](../functional_block_input/README.md) / [resistance](../functional_block_input_resistance/README.md)
 
-[functional_block_input_resistance](README.md)
+**4 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 05fc76](../oomp_project_github_sparkfun_pico_board_pico_board_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_pico_board_pico_board_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/input/README.md)
+- [example_0001](example/example_0001/README.md) · Pico Board · B3
+- [example_0002](example/example_0002/README.md) · Pico Board · B4
+- [example_0003](example/example_0003/README.md) · Pico Board · B5
+- [example_0004](example/example_0004/README.md) · Pico Board · B6
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/input/resistance/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Pico Board · 05fc76](../oomp_project_github_sparkfun_pico_board_pico_board_current/README.md) | [B3](../oomp_project_github_sparkfun_pico_board_pico_board_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

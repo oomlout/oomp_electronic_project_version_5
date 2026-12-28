@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tca8418
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [input](../functional_block_input/README.md) / [keypad_controller](../functional_block_input_keypad_controller/README.md) / [tca8418](../functional_block_input_keypad_controller_tca8418/README.md)
 
-[functional_block_input_keypad_controller_tca8418](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from a4685d](../oomp_project_github_adafruit_adafruit_tca8418_pcb_adafruit_tca8418_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_tca8418_pcb_adafruit_tca8418_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/input/keypad_controller/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit TCA8418 · B10
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/input/keypad_controller/tca8418/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TCA8418 · a4685d](../oomp_project_github_adafruit_adafruit_tca8418_pcb_adafruit_tca8418_current/README.md) | [B10](../oomp_project_github_adafruit_adafruit_tca8418_pcb_adafruit_tca8418_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

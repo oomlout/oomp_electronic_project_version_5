@@ -1,25 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Encoder
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [input](../functional_block_input/README.md) / [encoder](../functional_block_input_encoder/README.md)
 
-[functional_block_input_encoder](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 7b2a26](../oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/input/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Macro Pad 2040 · B16
+- [example_0002](example/example_0002/README.md) · Lily Pad MP3a · B52
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/input/encoder/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/input/encoder/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Lily Pad MP3a · 7b2a26](../oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/README.md) | [B52](../oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/oomp_normalized/presentation/functional_blocks.html#B52) | layout_001 | proposed |
-| [Adafruit Macro Pad 2040 · 16958c](../oomp_project_github_adafruit_adafruit_macro_pad_rp2040_pcb_adafruit_macro_pad_2040_current/README.md) | [B16](../oomp_project_github_adafruit_adafruit_macro_pad_rp2040_pcb_adafruit_macro_pad_2040_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

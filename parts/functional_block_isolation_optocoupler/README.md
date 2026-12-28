@@ -1,29 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Optocoupler
 
-**6 boards** · 6 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [isolation](../functional_block_isolation/README.md) / [optocoupler](../functional_block_isolation_optocoupler/README.md)
 
-[functional_block_isolation_optocoupler](README.md)
+**6 designs** · 6 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from ecd2e3](../oomp_project_github_sparkfun_opto_isolator_breakout_spark_fun_opto_isolator_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_opto_isolator_breakout_spark_fun_opto_isolator_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/isolation/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit MIDI Feather Wing · B1
+- [example_0002](example/example_0002/README.md) · Spark Fun MIDI Shield · B1
+- [example_0003](example/example_0003/README.md) · tsunami · B113
+- [example_0004](example/example_0004/README.md) · Spark Fun Tsunami Qwiic · B150
+- [example_0005](example/example_0005/README.md) · Spark Fun ZED F9 R Phat · B39
 
-### Subcategories
+[All 6 examples](example/README.md)
 
-- [adafruit](../../navigation/functional_block/isolation/optocoupler/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/isolation/optocoupler/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Opto Isolator Breakout · ecd2e3](../oomp_project_github_sparkfun_opto_isolator_breakout_spark_fun_opto_isolator_breakout_current/README.md) | [B11](../oomp_project_github_sparkfun_opto_isolator_breakout_spark_fun_opto_isolator_breakout_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-| [Adafruit MIDI Feather Wing · 85c7ea](../oomp_project_github_adafruit_adafruit_midi_feather_wing_pcb_adafruit_midi_feather_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_midi_feather_wing_pcb_adafruit_midi_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun MIDI Shield · 2528e1](../oomp_project_github_sparkfun_midi_shield_spark_fun_midi_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_midi_shield_spark_fun_midi_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun ZED F9 R Phat · c6fe3e](../oomp_project_github_sparkfun_spark_fun_gps_dead_reckoning_phat_zed_f9_r_spark_fun_zed_f9_r_phat_current/README.md) | [B39](../oomp_project_github_sparkfun_spark_fun_gps_dead_reckoning_phat_zed_f9_r_spark_fun_zed_f9_r_phat_current/oomp_normalized/presentation/functional_blocks.html#B39) | layout_001 | proposed |
-| [Spark Fun Tsunami Qwiic · 85914d](../oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current/README.md) | [B150](../oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B150) | layout_001 | partial |
-| [tsunami · 66fd32](../oomp_project_github_sparkfun_tsunami_tsunami_current/README.md) | [B113](../oomp_project_github_sparkfun_tsunami_tsunami_current/oomp_normalized/presentation/functional_blocks.html#B113) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,24 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Switch matrix
 
-**2 boards** · 17 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [input](../functional_block_input/README.md) / [switch_matrix](../functional_block_input_switch_matrix/README.md)
 
-[functional_block_input_switch_matrix](README.md)
+**17 designs** · 17 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 8e0c24](../oomp_project_github_adafruit_adafruit_trellis_adafruit_trellis_4x4_3mm_ht16_k33_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_trellis_adafruit_trellis_4x4_3mm_ht16_k33_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/input/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Neo Trellis 4x4 · B1
+- [example_0002](example/example_0002/README.md) · Adafruit Neo Trellis 4x4 · B10
+- [example_0003](example/example_0003/README.md) · Adafruit Neo Trellis 4x4 · B11
+- [example_0004](example/example_0004/README.md) · Adafruit Neo Trellis 4x4 · B12
+- [example_0005](example/example_0005/README.md) · Adafruit Neo Trellis 4x4 · B13
 
-### Subcategories
+[All 17 examples](example/README.md)
 
-- [adafruit](../../navigation/functional_block/input/switch_matrix/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Trellis 4x4 3mm HT16 K33 · 8e0c24](../oomp_project_github_adafruit_adafruit_trellis_adafruit_trellis_4x4_3mm_ht16_k33_current/README.md) | [B26](../oomp_project_github_adafruit_adafruit_trellis_adafruit_trellis_4x4_3mm_ht16_k33_current/oomp_normalized/presentation/functional_blocks.html#B26) | layout_001 | proposed |
-| [Adafruit Neo Trellis 4x4 · 41bc90](../oomp_project_github_adafruit_adafruit_neo_trellis_4x4_pcb_adafruit_neo_trellis_4x4_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_trellis_4x4_pcb_adafruit_neo_trellis_4x4_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,25 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Infrared
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [input](../functional_block_input/README.md) / [infrared](../functional_block_input_infrared/README.md)
 
-[functional_block_input_infrared](README.md)
+**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from a893dc](../oomp_project_github_adafruit_adafruit_sparkle_motion_pcb_adafruit_sparkle_motion_wled_friend_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_sparkle_motion_pcb_adafruit_sparkle_motion_wled_friend_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/input/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Fruit Jam · B67
+- [example_0002](example/example_0002/README.md) · Adafruit Sparkle Motion WLED Friend · B33
+- [example_0003](example/example_0003/README.md) · Adafruit Circuit Playground Express · B36
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/input/infrared/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Sparkle Motion WLED Friend · a893dc](../oomp_project_github_adafruit_adafruit_sparkle_motion_pcb_adafruit_sparkle_motion_wled_friend_current/README.md) | [B33](../oomp_project_github_adafruit_adafruit_sparkle_motion_pcb_adafruit_sparkle_motion_wled_friend_current/oomp_normalized/presentation/functional_blocks.html#B33) | layout_001 | partial |
-| [Adafruit Circuit Playground Express · c074e0](../oomp_project_github_adafruit_adafruit_circuit_playground_express_pcb_adafruit_circuit_playground_express_current/README.md) | [B36](../oomp_project_github_adafruit_adafruit_circuit_playground_express_pcb_adafruit_circuit_playground_express_current/oomp_normalized/presentation/functional_blocks.html#B36) | layout_001 | proposed |
-| [Adafruit Fruit Jam · 1eab69](../oomp_project_github_adafruit_adafruit_fruit_jam_pcb_adafruit_fruit_jam_current/README.md) | [B67](../oomp_project_github_adafruit_adafruit_fruit_jam_pcb_adafruit_fruit_jam_current/oomp_normalized/presentation/functional_blocks.html#B67) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

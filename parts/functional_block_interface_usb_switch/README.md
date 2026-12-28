@@ -1,24 +1,14 @@
+<!-- block-examples:start -->
+# USB switch
 
+[functional_block](../functional_block/README.md) / [interface](../functional_block_interface/README.md) / [usb_switch](../functional_block_interface_usb_switch/README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb switch
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-**2 boards** · 2 examples · No ideal selected
+## Examples
 
-[functional_block_interface_usb_switch](README.md)
+- [example_0001](example/example_0001/README.md) · ESP32 S2 Thing Plus · B39
+- [example_0002](example/example_0002/README.md) · Micro Mod RP2040 Processor Board · B16
 
-[![Example from 16a614](../oomp_project_github_sparkfun_esp32_s2_thing_plus_esp32_s2_thing_plus_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_esp32_s2_thing_plus_esp32_s2_thing_plus_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../../navigation/functional_block/interface/README.md)
-
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/interface/usb_switch/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ESP32 S2 Thing Plus · 16a614](../oomp_project_github_sparkfun_esp32_s2_thing_plus_esp32_s2_thing_plus_current/README.md) | [B39](../oomp_project_github_sparkfun_esp32_s2_thing_plus_esp32_s2_thing_plus_current/oomp_normalized/presentation/functional_blocks.html#B39) | layout_001 | proposed |
-| [Micro Mod RP2040 Processor Board · 73492a](../oomp_project_github_sparkfun_micro_mod_processor_rp2040_micro_mod_rp2040_processor_board_current/README.md) | [B16](../oomp_project_github_sparkfun_micro_mod_processor_rp2040_micro_mod_rp2040_processor_board_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

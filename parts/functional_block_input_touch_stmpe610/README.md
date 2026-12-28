@@ -1,27 +1,17 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Stmpe610
 
-**5 boards** · 5 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [input](../functional_block_input/README.md) / [touch](../functional_block_input_touch/README.md) / [stmpe610](../functional_block_input_touch_stmpe610/README.md)
 
-[functional_block_input_touch_stmpe610](README.md)
+**5 designs** · 5 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 2a641e](../oomp_project_github_adafruit_adafruit_stmpe610_breakout_pcb_adafruit_stmpe610_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_stmpe610_breakout_pcb_adafruit_stmpe610_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/input/touch/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Pi TFT 2.4in HAT · B16
+- [example_0002](example/example_0002/README.md) · Adafruit STMPE610 · B10
+- [example_0003](example/example_0003/README.md) · Adafruit Pi TFT Plus 3.5in · B13
+- [example_0004](example/example_0004/README.md) · Adafruit Pi TFT+ 3.2in · B23
+- [example_0005](example/example_0005/README.md) · Adafruit tfttouchshield · B16
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/input/touch/stmpe610/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit STMPE610 · 2a641e](../oomp_project_github_adafruit_adafruit_stmpe610_breakout_pcb_adafruit_stmpe610_current/README.md) | [B10](../oomp_project_github_adafruit_adafruit_stmpe610_breakout_pcb_adafruit_stmpe610_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [Adafruit Pi TFT 2.4in HAT · 09231e](../oomp_project_github_adafruit_adafruit_pi_tft_2_4_inch_hat_pcb_adafruit_pi_tft_2_4in_hat_current/README.md) | [B16](../oomp_project_github_adafruit_adafruit_pi_tft_2_4_inch_hat_pcb_adafruit_pi_tft_2_4in_hat_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | proposed |
-| [Adafruit tfttouchshield · f142cf](../oomp_project_github_adafruit_adafruit_2_8_tft_shield_v2_pcb_adafruit_tfttouchshield_current/README.md) | [B16](../oomp_project_github_adafruit_adafruit_2_8_tft_shield_v2_pcb_adafruit_tfttouchshield_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | partial |
-| [Adafruit Pi TFT Plus 3.5in · 5838b1](../oomp_project_github_adafruit_adafruit_pi_tft_3_5_plus_pcb_adafruit_pi_tft_plus_3_5in_current/README.md) | [B13](../oomp_project_github_adafruit_adafruit_pi_tft_3_5_plus_pcb_adafruit_pi_tft_plus_3_5in_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | partial |
-| [Adafruit Pi TFT+ 3.2in · d9150f](../oomp_project_github_adafruit_adafruit_pi_tft_plus_3_2_pcb_adafruit_pi_tft_3_2in_current/README.md) | [B23](../oomp_project_github_adafruit_adafruit_pi_tft_plus_3_2_pcb_adafruit_pi_tft_3_2in_current/oomp_normalized/presentation/functional_blocks.html#B23) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

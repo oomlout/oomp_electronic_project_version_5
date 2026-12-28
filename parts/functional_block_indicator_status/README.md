@@ -1,22 +1,28 @@
-<!-- functional-block:start -->
-# Indicator status
+<!-- block-examples:start -->
+# Status
 
-Topology · 8 boards · 8 occurrences
+[functional_block](../functional_block/README.md) / [indicator](../functional_block_indicator/README.md) / [status](../functional_block_indicator_status/README.md)
 
-**Display** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[indicator](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/indicator)\_[status](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/indicator/status)
+**428 designs** · 487 block occurrences · [Browse numbered examples](example/README.md)
 
-[Parent module](../functional_block_indicator/README.md) · [All functional blocks](../functional_block/README.md)
+## More specific functions
 
-**Example** · [XBee Explorer USB · Indicators · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_indicator_status_xbee_sparkfun_xbee_explorer_spar_11812/index.html#ab2406/B6)
+- [Charge](../functional_block_indicator_status_charge/README.md)
+- [Low battery](../functional_block_indicator_status_low_battery/README.md)
+- [Output](../functional_block_indicator_status_output/README.md)
+- [Power](../functional_block_indicator_status_power/README.md)
+- [Power good](../functional_block_indicator_status_power_good/README.md)
+- [Xbee](../functional_block_indicator_status_xbee/README.md)
 
-[<img src="../functional_block_indicator_status_xbee_sparkfun_xbee_explorer_spar_11812/oomp_normalized/presentation/layout_001_ab2406.webp" width="520" alt="XBee Explorer USB · Indicators · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_indicator_status_xbee_sparkfun_xbee_explorer_spar_11812/index.html#ab2406/B6)
+## Examples
 
-## Explore
+- [example_0001](example/example_0001/README.md) · Adafruit LIS3 MDL + LSM6 DSOX · B12
+- [example_0002](example/example_0002/README.md) · feather five · B24
+- [example_0003](example/example_0003/README.md) · Adafruit MCP3421 ADC · B5
+- [example_0004](example/example_0004/README.md) · Adafruit Eye Lights LED Glasses · B45
+- [example_0005](example/example_0005/README.md) · Adafruit Eye Lights LED Glasses · B100
 
-| [Power](../functional_block_indicator_status_power/README.md) · Display · 6 | [Xbee](../functional_block_indicator_status_xbee/README.md) · Display · 2 |
-| :---: | :---: |
-| [<img width="245" src="../functional_block_indicator_status_power_adafruit_stemma_qt_adaf_1231/oomp_normalized/presentation/layout_001_6afc22.webp" alt="ADXL345 STEMMA QT">](../functional_block_indicator_status_power/README.md) | [<img width="245" src="../functional_block_indicator_status_xbee_sparkfun_xbee_explorer_spar_11812/oomp_normalized/presentation/layout_001_ab2406.webp" alt="XBee Explorer USB">](../functional_block_indicator_status_xbee/README.md) |
+[All 428 examples](example/README.md)
 
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

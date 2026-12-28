@@ -1,25 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Illuminated encoder
 
-**3 boards** · 4 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [input](../functional_block_input/README.md) / [illuminated_encoder](../functional_block_input_illuminated_encoder/README.md)
 
-[functional_block_input_illuminated_encoder](README.md)
+**4 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from e77461](../oomp_project_github_sparkfun_rotary_encoder_breakout_illuminated_spark_fun_rotary_encoder_illuminated_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_rotary_encoder_breakout_illuminated_spark_fun_rotary_encoder_illuminated_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/input/README.md)
+- [example_0001](example/example_0001/README.md) · LED Ring Coder · B1
+- [example_0002](example/example_0002/README.md) · Qwiic Twist · B1
+- [example_0003](example/example_0003/README.md) · Spark Fun Rotary Encoder Illuminated · B3
+- [example_0004](example/example_0004/README.md) · Spark Fun Rotary Encoder Illuminated · B4
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/input/illuminated_encoder/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Rotary Encoder Illuminated · e77461](../oomp_project_github_sparkfun_rotary_encoder_breakout_illuminated_spark_fun_rotary_encoder_illuminated_current/README.md) | [B3](../oomp_project_github_sparkfun_rotary_encoder_breakout_illuminated_spark_fun_rotary_encoder_illuminated_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Qwiic Twist · 787475](../oomp_project_github_sparkfun_qwiic_twist_qwiic_twist_current/README.md) | [B1](../oomp_project_github_sparkfun_qwiic_twist_qwiic_twist_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [LED Ring Coder · 45de4d](../oomp_project_github_sparkfun_led_ring_coder_breakout_led_ring_coder_current/README.md) | [B1](../oomp_project_github_sparkfun_led_ring_coder_breakout_led_ring_coder_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

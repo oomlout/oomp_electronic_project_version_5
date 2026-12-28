@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# Switch · Example 489
+
+[functional_block_input_switch](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · sparkfun / spar_261146
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [Spark Fun Simblee Breakout · 261146](../../../oomp_project_github_sparkfun_spark_fun_simblee_breakout_board_spark_fun_simblee_breakout_current/README.md#inside-the-board) | [B9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=261146&block=B9) | layout_001 | S2 | proposed |
+
+## Components
+
+SWITCH-MOMENTARY-2SMD
+
+First listed board · [261146 analysis](../../../../parts/oomp_project_github_sparkfun_spark_fun_simblee_breakout_board_spark_fun_simblee_breakout_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_input_switch_sparkfun_spar_261146`
+<!-- block-examples:end -->

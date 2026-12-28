@@ -1,27 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Illuminated switch
 
-**4 boards** · 9 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [input](../functional_block_input/README.md) / [illuminated_switch](../functional_block_input_illuminated_switch/README.md)
 
-[functional_block_input_illuminated_switch](README.md)
+**9 designs** · 9 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 1846ab](../oomp_project_github_adafruit_ch55xduino_ch552_3key_keyboard_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_ch55xduino_ch552_3key_keyboard_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/input/README.md)
+- [example_0001](example/example_0001/README.md) · ch552 3key keyboard · B6
+- [example_0002](example/example_0002/README.md) · ch552 3key keyboard · B7
+- [example_0003](example/example_0003/README.md) · ch552 3key keyboard · B8
+- [example_0004](example/example_0004/README.md) · Button LED Breakout · B2
+- [example_0005](example/example_0005/README.md) · Simon Says PTH · B15
 
-### Subcategories
+[All 9 examples](example/README.md)
 
-- [adafruit](../../navigation/functional_block/input/illuminated_switch/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/input/illuminated_switch/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ch552 3key keyboard · 1846ab](../oomp_project_github_adafruit_ch55xduino_ch552_3key_keyboard_current/README.md) | [B6](../oomp_project_github_adafruit_ch55xduino_ch552_3key_keyboard_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Button LED Breakout · 33eb21](../oomp_project_github_sparkfun_led_tactile_button_breakout_button_led_breakout_current/README.md) | [B2](../oomp_project_github_sparkfun_led_tactile_button_breakout_button_led_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Simon Says PTH · 7658cb](../oomp_project_github_sparkfun_simon_says_simon_says_pth_current/README.md) | [B15](../oomp_project_github_sparkfun_simon_says_simon_says_pth_current/oomp_normalized/presentation/functional_blocks.html#B15) | layout_001 | partial |
-| [Binary Blaster · f95a45](../oomp_project_github_sparkfun_binary_blaster_binary_blaster_current/README.md) | [B17](../oomp_project_github_sparkfun_binary_blaster_binary_blaster_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

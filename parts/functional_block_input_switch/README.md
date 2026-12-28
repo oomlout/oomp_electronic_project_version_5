@@ -1,14 +1,24 @@
-<!-- functional-block:start -->
-# Input switch
+<!-- block-examples:start -->
+# Switch
 
-Topology · 0 boards · 0 occurrences
+[functional_block](../functional_block/README.md) / [input](../functional_block_input/README.md) / [switch](../functional_block_input_switch/README.md)
 
-**Physical** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[input](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/input)\_[switch](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/input/switch)
+**750 designs** · 861 block occurrences · [Browse numbered examples](example/README.md)
 
-[Parent module](../functional_block_input/README.md) · [All functional blocks](../functional_block/README.md)
+## More specific functions
 
-No examples assigned yet.
+- [Illuminated](../functional_block_input_switch_illuminated/README.md)
+- [Reed](../functional_block_input_switch_reed/README.md)
 
+## Examples
 
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+- [example_0001](example/example_0001/README.md) · Adafruit Mini TFT Wing · B13
+- [example_0002](example/example_0002/README.md) · Adafruit Mini TFT Wing · B14
+- [example_0003](example/example_0003/README.md) · Adafruit Mini TFT Wing · B15
+- [example_0004](example/example_0004/README.md) · pmod qspi psram · B5
+- [example_0005](example/example_0005/README.md) · pmod qspi psram · B6
+
+[All 750 examples](example/README.md)
+
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

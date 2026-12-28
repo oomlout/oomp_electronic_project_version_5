@@ -1,29 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Divider
 
-**6 boards** · 10 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [level_translation](../functional_block_level_translation/README.md) / [divider](../functional_block_level_translation_divider/README.md)
 
-[functional_block_level_translation_divider](README.md)
+**9 designs** · 10 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 8acd85](../oomp_project_github_sparkfun_logic_level_converter_logic_level_converter_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_logic_level_converter_logic_level_converter_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/level_translation/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Feather RP2040 DVI · B2
+- [example_0002](example/example_0002/README.md) · Adafruit Pi Cowbell DVI Output for Pico · B1
+- [example_0003](example/example_0003/README.md) · Color LCD Shield · B2
+- [example_0004](example/example_0004/README.md) · Color LCD Shield · B3
+- [example_0005](example/example_0005/README.md) · Color LCD Shield · B4
 
-### Subcategories
+[All 9 examples](example/README.md)
 
-- [adafruit](../../navigation/functional_block/level_translation/divider/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/level_translation/divider/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Logic Level Converter · 8acd85](../oomp_project_github_sparkfun_logic_level_converter_logic_level_converter_current/README.md) | [B3](../oomp_project_github_sparkfun_logic_level_converter_logic_level_converter_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit Pi Cowbell DVI Output for Pico · b078c7](../oomp_project_github_adafruit_adafruit_pi_cowbell_dvi_output_adafruit_pi_cowbell_dvi_output_for_pico_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_pi_cowbell_dvi_output_adafruit_pi_cowbell_dvi_output_for_pico_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Pi Cowbell HSTX DVI · e1d9e5](../oomp_project_github_adafruit_adafruit_pi_cow_bell_hstx_dvi_output_pcb_adafruit_pi_cowbell_hstx_dvi_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_pi_cow_bell_hstx_dvi_output_pcb_adafruit_pi_cowbell_hstx_dvi_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [SparkFun HSTX to DVI Breakout · dcd7eb](../oomp_project_github_sparkfun_spark_fun_hstx_to_dvi_breakout_spark_fun_hstx_to_dvi_breakout_current/README.md) | [B2](../oomp_project_github_sparkfun_spark_fun_hstx_to_dvi_breakout_spark_fun_hstx_to_dvi_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Color LCD Shield · 252661](../oomp_project_github_sparkfun_color_lcdshield_color_lcd_shield_current/README.md) | [B2](../oomp_project_github_sparkfun_color_lcdshield_color_lcd_shield_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | partial |
-| [Adafruit Feather RP2040 DVI · 4cf6f1](../oomp_project_github_adafruit_adafruit_feather_rp2040_dvi_pcb_adafruit_feather_rp2040_dvi_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_feather_rp2040_dvi_pcb_adafruit_feather_rp2040_dvi_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

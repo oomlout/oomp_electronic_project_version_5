@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# Status · Example 176
+
+[functional_block_indicator_status](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · adafruit / adaf_ab207e
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [Metro Mini · ab207e](../../../oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_mini_current/README.md#inside-the-board) | [B17](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ab207e&block=B17) | layout_001 | ON0 | proposed |
+
+## Components
+
+[electronic_led_0805_green](https://oom.lt/electronic_led_0805_green)
+
+First listed board · [ab207e analysis](../../../../parts/oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_mini_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_indicator_status_adafruit_adaf_ab207e`
+<!-- block-examples:end -->

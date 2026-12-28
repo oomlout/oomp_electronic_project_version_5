@@ -1,25 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tsc2007
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [input](../functional_block_input/README.md) / [touch](../functional_block_input_touch/README.md) / [tsc2007](../functional_block_input_touch_tsc2007/README.md)
 
-[functional_block_input_touch_tsc2007](README.md)
+**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from e177d4](../oomp_project_github_adafruit_adafruit_2_4_tft_feather_wing_pcb_adafruit_2_4in_tft_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_2_4_tft_feather_wing_pcb_adafruit_2_4in_tft_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/input/touch/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit TFT 2.8in Resistive Touchshield · B34
+- [example_0002](example/example_0002/README.md) · Adafruit TSC2007 · B15
+- [example_0003](example/example_0003/README.md) · Adafruit 2.4in TFT Feather Wing · B23
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/input/touch/tsc2007/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit 2.4in TFT Feather Wing · e177d4](../oomp_project_github_adafruit_adafruit_2_4_tft_feather_wing_pcb_adafruit_2_4in_tft_feather_wing_current/README.md) | [B23](../oomp_project_github_adafruit_adafruit_2_4_tft_feather_wing_pcb_adafruit_2_4in_tft_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B23) | layout_001 | proposed |
-| [Adafruit TSC2007 · daa10f](../oomp_project_github_adafruit_adafruit_tsc2007_pcb_adafruit_tsc2007_current/README.md) | [B15](../oomp_project_github_adafruit_adafruit_tsc2007_pcb_adafruit_tsc2007_current/oomp_normalized/presentation/functional_blocks.html#B15) | layout_001 | proposed |
-| [Adafruit TFT 2.8in Resistive Touchshield · 5e9daf](../oomp_project_github_adafruit_adafruit_2_8_tft_shield_v2_pcb_adafruit_tft_2_8in_resistive_touchshield_current/README.md) | [B34](../oomp_project_github_adafruit_adafruit_2_8_tft_shield_v2_pcb_adafruit_tft_2_8in_resistive_touchshield_current/oomp_normalized/presentation/functional_blocks.html#B34) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

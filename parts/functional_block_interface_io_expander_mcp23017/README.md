@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Mcp23017
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [interface](../functional_block_interface/README.md) / [io_expander](../functional_block_interface_io_expander/README.md) / [mcp23017](../functional_block_interface_io_expander_mcp23017/README.md)
 
-[functional_block_interface_io_expander_mcp23017](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 8e789c](../oomp_project_github_adafruit_adafruit_i2_c_to_8_channel_solenoid_driver_pcb_adafruit_i2_c_to_8_channel_solenoid_driver_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_i2_c_to_8_channel_solenoid_driver_pcb_adafruit_i2_c_to_8_channel_solenoid_driver_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/interface/io_expander/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit I2 C to 8 Channel Solenoid Driver · B40
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/interface/io_expander/mcp23017/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit I2 C to 8 Channel Solenoid Driver · 8e789c](../oomp_project_github_adafruit_adafruit_i2_c_to_8_channel_solenoid_driver_pcb_adafruit_i2_c_to_8_channel_solenoid_driver_current/README.md) | [B40](../oomp_project_github_adafruit_adafruit_i2_c_to_8_channel_solenoid_driver_pcb_adafruit_i2_c_to_8_channel_solenoid_driver_current/oomp_normalized/presentation/functional_blocks.html#B40) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

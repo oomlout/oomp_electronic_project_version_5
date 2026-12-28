@@ -1,33 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Bus channel
 
-**10 boards** · 19 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [level_translation](../functional_block_level_translation/README.md) / [bus_channel](../functional_block_level_translation_bus_channel/README.md)
 
-[functional_block_level_translation_bus_channel](README.md)
+**19 designs** · 19 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from c0379f](../oomp_project_github_adafruit_adafruit_bluefruit_le_spi_friend_pcb_adafruit_bluefruit_le_spi_friend_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_bluefruit_le_spi_friend_pcb_adafruit_bluefruit_le_spi_friend_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/level_translation/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Bluefruit LE Shield · B1
+- [example_0002](example/example_0002/README.md) · Adafruit Bluefruit LE SPI Friend · B1
+- [example_0003](example/example_0003/README.md) · Spark Fun ESP8266 Wi Fi Shield · B2
+- [example_0004](example/example_0004/README.md) · Spark Fun ESP8266 Wi Fi Shield · B3
+- [example_0005](example/example_0005/README.md) · Blue SMi RF Chip Ant · B1
 
-### Subcategories
+[All 19 examples](example/README.md)
 
-- [adafruit](../../navigation/functional_block/level_translation/bus_channel/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/level_translation/bus_channel/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Bluefruit LE SPI Friend · c0379f](../oomp_project_github_adafruit_adafruit_bluefruit_le_spi_friend_pcb_adafruit_bluefruit_le_spi_friend_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_bluefruit_le_spi_friend_pcb_adafruit_bluefruit_le_spi_friend_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Blue SMi RF Chip Ant · 4cdfb9](../oomp_project_github_sparkfun_blue_smi_rf_blue_smi_rf_chip_ant_current/README.md) | [B1](../oomp_project_github_sparkfun_blue_smi_rf_blue_smi_rf_chip_ant_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [RN41 Rootooth · e63b88](../oomp_project_github_sparkfun_roo_tooth_rn41_rootooth_current/README.md) | [B2](../oomp_project_github_sparkfun_roo_tooth_rn41_rootooth_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Spark Fun BLEMate2 · eceb99](../oomp_project_github_sparkfun_ble_mate2_spark_fun_blemate2_current/README.md) | [B2](../oomp_project_github_sparkfun_ble_mate2_spark_fun_blemate2_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Spark Fun Pi AVR Programmer HAT · 9abf7d](../oomp_project_github_sparkfun_spark_fun_pi_avr_programmer_hat_spark_fun_pi_avr_programmer_hat_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_pi_avr_programmer_hat_spark_fun_pi_avr_programmer_hat_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Xbee shield · dcfccf](../oomp_project_github_sparkfun_xbee_shield_xbee_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_xbee_shield_xbee_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Bluefruit LE Shield · 7705ad](../oomp_project_github_adafruit_adafruit_bluefruit_le_shield_pcb_adafruit_bluefruit_le_shield_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_bluefruit_le_shield_pcb_adafruit_bluefruit_le_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun ESP8266 Wi Fi Shield · 14ee5a](../oomp_project_github_sparkfun_esp8266_wi_fi_shield_spark_fun_esp8266_wi_fi_shield_current/README.md) | [B2](../oomp_project_github_sparkfun_esp8266_wi_fi_shield_spark_fun_esp8266_wi_fi_shield_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [electric imp shield · ba2ca5](../oomp_project_github_sparkfun_electric_imp_shield_electric_imp_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_electric_imp_shield_electric_imp_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [SparkFun Serial MP3 Player Shield - MY1690X-16S · ef529a](../oomp_project_github_sparkfun_spark_fun_serial_mp3_player_shield_my1690_x_spark_fun_serial_mp3_player_shield_my1690_x_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_serial_mp3_player_shield_my1690_x_spark_fun_serial_mp3_player_shield_my1690_x_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->
