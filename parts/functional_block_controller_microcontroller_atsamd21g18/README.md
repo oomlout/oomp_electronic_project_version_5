@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Atsamd21g18
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [controller](../functional_block_controller/README.md) / [microcontroller](../functional_block_controller_microcontroller/README.md) / [atsamd21g18](../functional_block_controller_microcontroller_atsamd21g18/README.md)
 
-[functional_block_controller_microcontroller_atsamd21g18](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from f501be](../oomp_project_github_adafruit_adafruit_itsy_bitsy_m0_pcb_adafruit_itsy_bitsy_m0_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_itsy_bitsy_m0_pcb_adafruit_itsy_bitsy_m0_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/controller/microcontroller/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Itsy Bitsy M0 · B4
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/controller/microcontroller/atsamd21g18/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Itsy Bitsy M0 · f501be](../oomp_project_github_adafruit_adafruit_itsy_bitsy_m0_pcb_adafruit_itsy_bitsy_m0_current/README.md) | [B4](../oomp_project_github_adafruit_adafruit_itsy_bitsy_m0_pcb_adafruit_itsy_bitsy_m0_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

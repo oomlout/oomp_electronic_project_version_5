@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Xbee
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [module](../functional_block_connector_module/README.md) / [xbee](../functional_block_connector_module_xbee/README.md)
 
-[functional_block_connector_module_xbee](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 49d4d3](../oomp_project_github_sparkfun_xbee_module_breakout_board_spark_fun_xbee_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_xbee_module_breakout_board_spark_fun_xbee_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/connector/module/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun XBee Breakout · B3
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/connector/module/xbee/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun XBee Breakout · 49d4d3](../oomp_project_github_sparkfun_xbee_module_breakout_board_spark_fun_xbee_breakout_current/README.md) | [B3](../oomp_project_github_sparkfun_xbee_module_breakout_board_spark_fun_xbee_breakout_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

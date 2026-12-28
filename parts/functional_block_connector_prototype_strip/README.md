@@ -1,23 +1,17 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Prototype strip
 
-**1 boards** · 7 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [prototype_strip](../functional_block_connector_prototype_strip/README.md)
 
-[functional_block_connector_prototype_strip](README.md)
+**5 designs** · 7 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from fd2db5](../oomp_project_github_adafruit_adafruit_proto_shield_pcb_adafruit_proto_shield_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_proto_shield_pcb_adafruit_proto_shield_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/connector/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Proto Shield · B26
+- [example_0002](example/example_0002/README.md) · Adafruit Proto Shield · B28
+- [example_0003](example/example_0003/README.md) · Adafruit Proto Shield · B30
+- [example_0004](example/example_0004/README.md) · Adafruit Proto Shield · B31
+- [example_0005](example/example_0005/README.md) · Adafruit Proto Shield · B32
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/connector/prototype_strip/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Proto Shield · fd2db5](../oomp_project_github_adafruit_adafruit_proto_shield_pcb_adafruit_proto_shield_current/README.md) | [B26](../oomp_project_github_adafruit_adafruit_proto_shield_pcb_adafruit_proto_shield_current/oomp_normalized/presentation/functional_blocks.html#B26) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

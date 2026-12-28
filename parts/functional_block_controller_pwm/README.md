@@ -1,28 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Pwm
 
-**6 boards** · 6 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [controller](../functional_block_controller/README.md) / [pwm](../functional_block_controller_pwm/README.md)
 
-[functional_block_controller_pwm](README.md)
+## More specific functions
 
-[![Example from 1af156](../oomp_project_github_adafruit_adafruit_motor_shield_v2_pcb_adafruit_motor_shield_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_motor_shield_v2_pcb_adafruit_motor_shield_current/oomp_normalized/presentation/functional_blocks.png)
+- [Pca9685](../functional_block_controller_pwm_pca9685/README.md)
 
-[Parent category](../../navigation/functional_block/controller/README.md)
-
-### Subcategories
-
-- [pca9685](../../navigation/functional_block/controller/pwm/pca9685/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Motor Shield · 1af156](../oomp_project_github_adafruit_adafruit_motor_shield_v2_pcb_adafruit_motor_shield_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_motor_shield_v2_pcb_adafruit_motor_shield_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Pi Servo p HAT · 0a0dcc](../oomp_project_github_sparkfun_pi_servo_hat_pi_servo_p_hat_current/README.md) | [B6](../oomp_project_github_sparkfun_pi_servo_hat_pi_servo_p_hat_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Adafruit Motor HAT · 2cb754](../oomp_project_github_adafruit_adafruit_dc_stepper_motor_hat_pcb_adafruit_motor_hat_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_dc_stepper_motor_hat_pcb_adafruit_motor_hat_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Adafruit Servo HAT · 382da2](../oomp_project_github_adafruit_adafruit_servo_hat_bonnet_pcb_adafruit_servo_hat_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_servo_hat_bonnet_pcb_adafruit_servo_hat_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Servo Bonnet · 171381](../oomp_project_github_adafruit_adafruit_servo_hat_bonnet_pcb_servo_bonnet_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_servo_hat_bonnet_pcb_servo_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [PWM Block · 0fade8](../oomp_project_github_sparkfun_edison_pwm_block_pwm_block_current/README.md) | [B2](../oomp_project_github_sparkfun_edison_pwm_block_pwm_block_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

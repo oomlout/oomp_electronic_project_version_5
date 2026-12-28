@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Wiced
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [controller](../functional_block_controller/README.md) / [module](../functional_block_controller_module/README.md) / [wiced](../functional_block_controller_module_wiced/README.md)
 
-[functional_block_controller_module_wiced](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 761f00](../oomp_project_github_adafruit_adafruit_wiced_wi_fi_feather_pcb_adafruit_wiced_wi_fi_feather_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_wiced_wi_fi_feather_pcb_adafruit_wiced_wi_fi_feather_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/controller/module/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit WICED Wi Fi Feather · B6
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/controller/module/wiced/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit WICED Wi Fi Feather · 761f00](../oomp_project_github_adafruit_adafruit_wiced_wi_fi_feather_pcb_adafruit_wiced_wi_fi_feather_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_wiced_wi_fi_feather_pcb_adafruit_wiced_wi_fi_feather_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

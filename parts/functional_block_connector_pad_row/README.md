@@ -1,34 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Pad row
 
-**12 boards** · 33 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [pad_row](../functional_block_connector_pad_row/README.md)
 
-[functional_block_connector_pad_row](README.md)
+**33 designs** · 33 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 9204de](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_12_pin_soic_tssop_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_12_pin_soic_tssop_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/connector/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Neo Pixel 8 Stick · B3
+- [example_0002](example/example_0002/README.md) · Adafruit Neo Pixel 8 Stick · B4
+- [example_0003](example/example_0003/README.md) · 8 pin SOIC+TSSOP · B3
+- [example_0004](example/example_0004/README.md) · 8 pin SOIC+TSSOP · B4
+- [example_0005](example/example_0005/README.md) · 28 pin SOIC+TSSOP · B3
 
-### Subcategories
+[All 33 examples](example/README.md)
 
-- [adafruit](../../navigation/functional_block/connector/pad_row/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [12 pin SOIC+TSSOP · 9204de](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_12_pin_soic_tssop_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_12_pin_soic_tssop_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [14 pin SOIC+TSSOP · 8d04d2](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_14_pin_soic_tssop_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_14_pin_soic_tssop_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [16 pin SOIC+TSSOP · 4b48f0](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_16_pin_soic_tssop_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_16_pin_soic_tssop_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [20 pin SOIC+TSSOP · b8aee8](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_20_pin_soic_tssop_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_20_pin_soic_tssop_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [28 pin SOIC+TSSOP · 2260e2](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_28_pin_soic_tssop_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_28_pin_soic_tssop_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [32 pin QFN+TQFP · 9bd5a1](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_32_pin_qfn_tqfp_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_32_pin_qfn_tqfp_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [4 pin SOT 89+SOT 223 · d78236](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_4_pin_sot_89_sot_223_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_4_pin_sot_89_sot_223_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [44 pin QFN+TQFP · cfc858](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_44_pin_qfn_tqfp_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_44_pin_qfn_tqfp_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [48 pin · d72ba7](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_48_pin_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_48_pin_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [8 pin SOIC+TSSOP · 0d20bd](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_8_pin_soic_tssop_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_8_pin_soic_tssop_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit Neo Pixel 8 Stick · 01bcb6](../oomp_project_github_adafruit_neo_pixel_sticks_adafruit_neo_pixel_8_stick_current/README.md) | [B3](../oomp_project_github_adafruit_neo_pixel_sticks_adafruit_neo_pixel_8_stick_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Neo Pixel Stick 8 WWA · 789acf](../oomp_project_github_adafruit_neo_pixel_sticks_neo_pixel_stick_8_wwa_current/README.md) | [B3](../oomp_project_github_adafruit_neo_pixel_sticks_neo_pixel_stick_8_wwa_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

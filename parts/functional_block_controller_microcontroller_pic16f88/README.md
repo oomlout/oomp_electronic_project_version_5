@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Pic16f88
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [controller](../functional_block_controller/README.md) / [microcontroller](../functional_block_controller_microcontroller/README.md) / [pic16f88](../functional_block_controller_microcontroller_pic16f88/README.md)
 
-[functional_block_controller_microcontroller_pic16f88](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 16803c](../oomp_project_github_sparkfun_serial_enabled_lcd_backpack_serial_lcd_backpack_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_serial_enabled_lcd_backpack_serial_lcd_backpack_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/controller/microcontroller/README.md)
+- [example_0001](example/example_0001/README.md) · Serial LCD Backpack · B2
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/controller/microcontroller/pic16f88/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Serial LCD Backpack · 16803c](../oomp_project_github_sparkfun_serial_enabled_lcd_backpack_serial_lcd_backpack_current/README.md) | [B2](../oomp_project_github_sparkfun_serial_enabled_lcd_backpack_serial_lcd_backpack_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

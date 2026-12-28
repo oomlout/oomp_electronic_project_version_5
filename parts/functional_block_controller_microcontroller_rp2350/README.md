@@ -1,29 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Rp2350
 
-**6 boards** · 6 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [controller](../functional_block_controller/README.md) / [microcontroller](../functional_block_controller_microcontroller/README.md) / [rp2350](../functional_block_controller_microcontroller_rp2350/README.md)
 
-[functional_block_controller_microcontroller_rp2350](README.md)
+**6 designs** · 6 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from f46aa4](../oomp_project_github_adafruit_adafruit_feather_rp2350_pcb_adafruit_feather_rp2350_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_feather_rp2350_pcb_adafruit_feather_rp2350_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/controller/microcontroller/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Metro RP2350 · B6
+- [example_0002](example/example_0002/README.md) · Adafruit Fruit Jam · B11
+- [example_0003](example/example_0003/README.md) · Adafruit Feather RP2350 · B6
+- [example_0004](example/example_0004/README.md) · SparkFun IoT RedBoard - RP2350 · B10
+- [example_0005](example/example_0005/README.md) · SparkFun Thing Plus - RP2350 (Ding and Dent) · B10
 
-### Subcategories
+[All 6 examples](example/README.md)
 
-- [adafruit](../../navigation/functional_block/controller/microcontroller/rp2350/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/controller/microcontroller/rp2350/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Feather RP2350 · f46aa4](../oomp_project_github_adafruit_adafruit_feather_rp2350_pcb_adafruit_feather_rp2350_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_feather_rp2350_pcb_adafruit_feather_rp2350_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | partial |
-| [Adafruit Metro RP2350 · 001761](../oomp_project_github_adafruit_adafruit_metro_rp2350_pcb_adafruit_metro_rp2350_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_metro_rp2350_pcb_adafruit_metro_rp2350_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [SparkFun Thing Plus - RP2350 (Ding and Dent) · b96645](../oomp_project_github_sparkfun_spark_fun_thing_plus_rp2350_spark_fun_thing_plus_rp2350_current/README.md) | [B10](../oomp_project_github_sparkfun_spark_fun_thing_plus_rp2350_spark_fun_thing_plus_rp2350_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [Adafruit Fruit Jam · 1eab69](../oomp_project_github_adafruit_adafruit_fruit_jam_pcb_adafruit_fruit_jam_current/README.md) | [B11](../oomp_project_github_adafruit_adafruit_fruit_jam_pcb_adafruit_fruit_jam_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | partial |
-| [SparkFun IoT RedBoard - RP2350 · 933e6f](../oomp_project_github_sparkfun_spark_fun_io_t_red_board_rp2350_spark_fun_io_t_red_board_rp2350_current/README.md) | [B10](../oomp_project_github_sparkfun_spark_fun_io_t_red_board_rp2350_spark_fun_io_t_red_board_rp2350_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [Spark Fun XRP Controller · f97338](../oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/README.md) | [B11](../oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

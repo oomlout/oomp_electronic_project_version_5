@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# Terminal · Example 217
+
+[functional_block_connector_terminal](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · sparkfun / spar_a0ebf4
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [Spark Fun Buck Regulator AP63203 · a0ebf4](../../../oomp_project_github_sparkfun_buck_regulator_ap63203_spark_fun_buck_regulator_ap63203_current/README.md#inside-the-board) | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a0ebf4&block=B6) | layout_001 | J1 | proposed |
+
+## Components
+
+CONN_04SCREW
+
+First listed board · [a0ebf4 analysis](../../../../parts/oomp_project_github_sparkfun_buck_regulator_ap63203_spark_fun_buck_regulator_ap63203_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_connector_terminal_sparkfun_spar_a0ebf4`
+<!-- block-examples:end -->

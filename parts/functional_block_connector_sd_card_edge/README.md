@@ -1,25 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Sd card edge
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [sd_card_edge](../functional_block_connector_sd_card_edge/README.md)
 
-[functional_block_connector_sd_card_edge](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from b706f5](../oomp_project_github_sparkfun_sd_sniffer_sd_sniffer_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_sd_sniffer_sd_sniffer_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/connector/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Pi SD Card Adapter · B2
+- [example_0002](example/example_0002/README.md) · SD Sniffer · B3
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/connector/sd_card_edge/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/connector/sd_card_edge/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SD Sniffer · b706f5](../oomp_project_github_sparkfun_sd_sniffer_sd_sniffer_current/README.md) | [B3](../oomp_project_github_sparkfun_sd_sniffer_sd_sniffer_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit Pi SD Card Adapter · 60dc98](../oomp_project_github_adafruit_adafruit_low_profile_micro_sd_to_sd_adapter_pcb_adafruit_pi_sd_card_adapter_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_low_profile_micro_sd_to_sd_adapter_pcb_adafruit_pi_sd_card_adapter_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

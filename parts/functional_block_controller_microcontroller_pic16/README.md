@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Pic16
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [controller](../functional_block_controller/README.md) / [microcontroller](../functional_block_controller_microcontroller/README.md) / [pic16](../functional_block_controller_microcontroller_pic16/README.md)
 
-[functional_block_controller_microcontroller_pic16](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from bd9b26](../oomp_project_github_adafruit_adafruit_circuit_python_jtag_tiny_fpga_a_programmer_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_circuit_python_jtag_tiny_fpga_a_programmer_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/controller/microcontroller/README.md)
+- [example_0001](example/example_0001/README.md) · Tiny FPGA A Programmer · B3
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/controller/microcontroller/pic16/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Tiny FPGA A Programmer · bd9b26](../oomp_project_github_adafruit_adafruit_circuit_python_jtag_tiny_fpga_a_programmer_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_circuit_python_jtag_tiny_fpga_a_programmer_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

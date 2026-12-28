@@ -1,25 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Atsamd21g
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [controller](../functional_block_controller/README.md) / [microcontroller](../functional_block_controller_microcontroller/README.md) / [atsamd21g](../functional_block_controller_microcontroller_atsamd21g/README.md)
 
-[functional_block_controller_microcontroller_atsamd21g](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 94df72](../oomp_project_github_sparkfun_samd21_pro_rf_samd21_pro_rf_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_samd21_pro_rf_samd21_pro_rf_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/controller/microcontroller/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Crickit HAT · B5
+- [example_0002](example/example_0002/README.md) · SAMD21 Pro RF · B8
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/controller/microcontroller/atsamd21g/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/controller/microcontroller/atsamd21g/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SAMD21 Pro RF · 94df72](../oomp_project_github_sparkfun_samd21_pro_rf_samd21_pro_rf_current/README.md) | [B8](../oomp_project_github_sparkfun_samd21_pro_rf_samd21_pro_rf_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-| [Adafruit Crickit HAT · 5fda2a](../oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_hat_current/README.md) | [B5](../oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_hat_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

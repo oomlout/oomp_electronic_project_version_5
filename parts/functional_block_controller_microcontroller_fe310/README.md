@@ -1,24 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Fe310
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [controller](../functional_block_controller/README.md) / [microcontroller](../functional_block_controller_microcontroller/README.md) / [fe310](../functional_block_controller_microcontroller_fe310/README.md)
 
-[functional_block_controller_microcontroller_fe310](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from a80b4f](../oomp_project_github_sparkfun_spark_fun_red_v_thing_plus_red_vthing_plus_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_red_v_thing_plus_red_vthing_plus_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/controller/microcontroller/README.md)
+- [example_0001](example/example_0001/README.md) · Red VThing Plus · B9
+- [example_0002](example/example_0002/README.md) · Red Five · B11
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/controller/microcontroller/fe310/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Red VThing Plus · a80b4f](../oomp_project_github_sparkfun_spark_fun_red_v_thing_plus_red_vthing_plus_current/README.md) | [B9](../oomp_project_github_sparkfun_spark_fun_red_v_thing_plus_red_vthing_plus_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-| [Red Five · f86e88](../oomp_project_github_sparkfun_red_v_red_five_current/README.md) | [B11](../oomp_project_github_sparkfun_red_v_red_five_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

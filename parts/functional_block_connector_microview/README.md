@@ -1,24 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Microview
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [microview](../functional_block_connector_microview/README.md)
 
-[functional_block_connector_microview](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 7ffbf1](../oomp_project_github_sparkfun_micro_view_usb_programmer_spark_fun_micro_view_usb_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_micro_view_usb_programmer_spark_fun_micro_view_usb_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/connector/README.md)
+- [example_0001](example/example_0001/README.md) · Spark Fun Micro View · B7
+- [example_0002](example/example_0002/README.md) · Spark Fun Micro View USB · B8
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/connector/microview/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Micro View USB · 7ffbf1](../oomp_project_github_sparkfun_micro_view_usb_programmer_spark_fun_micro_view_usb_current/README.md) | [B8](../oomp_project_github_sparkfun_micro_view_usb_programmer_spark_fun_micro_view_usb_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-| [Spark Fun Micro View · 6b229a](../oomp_project_github_sparkfun_micro_view_spark_fun_micro_view_current/README.md) | [B7](../oomp_project_github_sparkfun_micro_view_spark_fun_micro_view_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

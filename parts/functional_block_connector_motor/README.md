@@ -1,24 +1,17 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Motor
 
-**2 boards** · 5 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [motor](../functional_block_connector_motor/README.md)
 
-[functional_block_connector_motor](README.md)
+**5 designs** · 5 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 2ae693](../oomp_project_github_sparkfun_spark_fun_io_t_brushless_motor_driver_esp32_bldc_motor_driver_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_io_t_brushless_motor_driver_esp32_bldc_motor_driver_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/connector/README.md)
+- [example_0001](example/example_0001/README.md) · ESP32 BLDC Motor Driver · B50
+- [example_0002](example/example_0002/README.md) · Spark Fun XRP Controller · B95
+- [example_0003](example/example_0003/README.md) · Spark Fun XRP Controller · B96
+- [example_0004](example/example_0004/README.md) · Spark Fun XRP Controller · B97
+- [example_0005](example/example_0005/README.md) · Spark Fun XRP Controller · B98
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/connector/motor/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ESP32 BLDC Motor Driver · 2ae693](../oomp_project_github_sparkfun_spark_fun_io_t_brushless_motor_driver_esp32_bldc_motor_driver_current/README.md) | [B50](../oomp_project_github_sparkfun_spark_fun_io_t_brushless_motor_driver_esp32_bldc_motor_driver_current/oomp_normalized/presentation/functional_blocks.html#B50) | layout_001 | proposed |
-| [Spark Fun XRP Controller · f97338](../oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/README.md) | [B95](../oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/oomp_normalized/presentation/functional_blocks.html#B95) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Adc
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [data_conversion](../functional_block_data_conversion/README.md) / [adc](../functional_block_data_conversion_adc/README.md)
 
-[functional_block_data_conversion_adc](README.md)
+## More specific functions
 
-[![Example from 89d6be](../oomp_project_github_sparkfun_edison_adc_block_adc_block_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_edison_adc_block_adc_block_current/oomp_normalized/presentation/functional_blocks.png)
+- [Ads1015](../functional_block_data_conversion_adc_ads1015/README.md)
 
-[Parent category](../../navigation/functional_block/data_conversion/README.md)
-
-### Subcategories
-
-- [ads1015](../../navigation/functional_block/data_conversion/adc/ads1015/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ADC Block · 89d6be](../oomp_project_github_sparkfun_edison_adc_block_adc_block_current/README.md) | [B1](../oomp_project_github_sparkfun_edison_adc_block_adc_block_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

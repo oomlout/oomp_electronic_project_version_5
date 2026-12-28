@@ -1,35 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Attiny404
 
-**13 boards** · 13 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [controller](../functional_block_controller/README.md) / [microcontroller](../functional_block_controller_microcontroller/README.md) / [attiny404](../functional_block_controller_microcontroller_attiny404/README.md)
 
-[functional_block_controller_microcontroller_attiny404](README.md)
+**4 designs** · 13 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from a43969](../oomp_project_github_soldered_electronics_slider_potentiometer_breakout_with_easy_c_hardware_design_input_slider_potentiometer_easyc_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_soldered_electronics_slider_potentiometer_breakout_with_easy_c_hardware_design_input_slider_potentiometer_easyc_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/controller/microcontroller/README.md)
+- [example_0001](example/example_0001/README.md) · Slider Potentiometer easyC · B4
+- [example_0002](example/example_0002/README.md) · Hall Effect Analog Output easyC · B3
+- [example_0003](example/example_0003/README.md) · PIR Movement Sensor easyC · B3
+- [example_0004](example/example_0004/README.md) · Obstacle Sensor easyC · B5
 
-### Subcategories
-
-- [soldered_electronics](../../navigation/functional_block/controller/microcontroller/attiny404/soldered_electronics/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Slider Potentiometer easyC · a43969](../oomp_project_github_soldered_electronics_slider_potentiometer_breakout_with_easy_c_hardware_design_input_slider_potentiometer_easyc_current/README.md) | [B4](../oomp_project_github_soldered_electronics_slider_potentiometer_breakout_with_easy_c_hardware_design_input_slider_potentiometer_easyc_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Hall Effect Analog Output easyC · abde34](../oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_analog_output_easy_c_hardware_design_sensor_hall_analog_easyc_current/README.md) | [B3](../oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_analog_output_easy_c_hardware_design_sensor_hall_analog_easyc_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Hall Effect Analog Output qwiic · 57dea1](../oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_analog_output_qwiic_hardware_design_sensor_hall_analog_qwiic_current/README.md) | [B3](../oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_analog_output_qwiic_hardware_design_sensor_hall_analog_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Hall Effect Digital Output easyC · 5a36e3](../oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_digital_output_easy_c_hardware_design_sensor_hall_digital_easyc_current/README.md) | [B3](../oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_digital_output_easy_c_hardware_design_sensor_hall_digital_easyc_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Hall Effect Digital Output qwiic · 206ba1](../oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_digital_output_qwiic_hardware_design_sensor_hall_digital_qwiic_current/README.md) | [B3](../oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_digital_output_qwiic_hardware_design_sensor_hall_digital_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Obstacle Sensor easyC · ccb118](../oomp_project_github_soldered_electronics_obstacle_sensor_with_easy_c_hardware_design_sensor_obstacle_easyc_current/README.md) | [B5](../oomp_project_github_soldered_electronics_obstacle_sensor_with_easy_c_hardware_design_sensor_obstacle_easyc_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Obstacle Sensor qwiic · 5b04df](../oomp_project_github_soldered_electronics_obstacle_sensor_qwiic_hardware_design_sensor_obstacle_qwiic_current/README.md) | [B5](../oomp_project_github_soldered_electronics_obstacle_sensor_qwiic_hardware_design_sensor_obstacle_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [PIR Movement Sensor easyC · c34e50](../oomp_project_github_soldered_electronics_pir_movement_sensor_board_with_easy_c_hardware_design_sensor_pir_movement_easyc_current/README.md) | [B3](../oomp_project_github_soldered_electronics_pir_movement_sensor_board_with_easy_c_hardware_design_sensor_pir_movement_easyc_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [PIR Movement Sensor qwiic · 177d20](../oomp_project_github_soldered_electronics_pir_movement_sensor_board_qwiic_hardware_design_sensor_pir_movement_qwiic_current/README.md) | [B3](../oomp_project_github_soldered_electronics_pir_movement_sensor_board_qwiic_hardware_design_sensor_pir_movement_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Simple Fire Sensor easyC · dd9bc6](../oomp_project_github_soldered_electronics_simple_fire_sensor_board_with_easy_c_hardware_design_sensor_fire_simple_easyc_current/README.md) | [B5](../oomp_project_github_soldered_electronics_simple_fire_sensor_board_with_easy_c_hardware_design_sensor_fire_simple_easyc_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_002 | proposed |
-| [Simple Fire Sensor qwiic · b247a9](../oomp_project_github_soldered_electronics_simple_fire_sensor_board_qwiic_hardware_design_sensor_fire_simple_qwiic_current/README.md) | [B5](../oomp_project_github_soldered_electronics_simple_fire_sensor_board_qwiic_hardware_design_sensor_fire_simple_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_002 | proposed |
-| [Simple Light Sensor easyC · e75939](../oomp_project_github_soldered_electronics_simple_light_sensor_board_with_easy_c_hardware_design_sensor_light_simple_easyc_current/README.md) | [B5](../oomp_project_github_soldered_electronics_simple_light_sensor_board_with_easy_c_hardware_design_sensor_light_simple_easyc_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_002 | proposed |
-| [Simple Light Sensor qwiic · 90b2e4](../oomp_project_github_soldered_electronics_simple_light_sensor_board_qwiic_hardware_design_sensor_light_simple_qwiic_current/README.md) | [B5](../oomp_project_github_soldered_electronics_simple_light_sensor_board_qwiic_hardware_design_sensor_light_simple_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

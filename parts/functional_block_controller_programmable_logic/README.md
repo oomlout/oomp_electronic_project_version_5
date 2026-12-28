@@ -1,14 +1,13 @@
-<!-- functional-block:start -->
-# Controller programmable logic
+<!-- block-examples:start -->
+# Programmable logic
 
-Topology · 0 boards · 0 occurrences
+[functional_block](../functional_block/README.md) / [controller](../functional_block_controller/README.md) / [programmable_logic](../functional_block_controller_programmable_logic/README.md)
 
-**Digital** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[controller](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/controller)\_[programmable_logic](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/controller/programmable_logic)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[Parent module](../functional_block_controller/README.md) · [All functional blocks](../functional_block/README.md)
+## Examples
 
-No examples assigned yet.
+- [example_0001](example/example_0001/README.md) · feather ice40 · B32
 
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

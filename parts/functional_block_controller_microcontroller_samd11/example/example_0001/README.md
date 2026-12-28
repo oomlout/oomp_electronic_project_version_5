@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# SAMD11D14A-M · Example 1
+
+[functional_block_controller_microcontroller_samd11](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · sparkfun / spar_dc39eb_b6
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [Lily Mini Protosnap · dc39eb](../../../oomp_project_github_sparkfun_lily_pad_lily_mini_proto_snap_lily_mini_protosnap_current/README.md#inside-the-board) | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dc39eb&block=B6) | layout_001 | U1, C4 | proposed |
+
+## Components
+
+SAMD11D14A-M, [electronic_capacitor_0603_100_nano_farad](https://oom.lt/electronic_capacitor_0603_100_nano_farad)
+
+First listed board · [dc39eb analysis](../../../../parts/oomp_project_github_sparkfun_lily_pad_lily_mini_proto_snap_lily_mini_protosnap_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_controller_microcontroller_samd11_sparkfun_spar_dc39eb_b6`
+<!-- block-examples:end -->

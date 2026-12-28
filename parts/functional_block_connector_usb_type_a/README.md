@@ -1,22 +1,13 @@
-<!-- functional-block:start -->
-# Connector usb type a
+<!-- block-examples:start -->
+# Type a
 
-Specification · 1 boards · 1 occurrences
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [usb](../functional_block_connector_usb/README.md) / [type_a](../functional_block_connector_usb_type_a/README.md)
 
-**Physical** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[connector](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector)\_[usb](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/usb)\_[type_a](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/usb/type_a)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[Parent module](../functional_block_connector_usb/README.md) · [All functional blocks](../functional_block/README.md)
+## Examples
 
-**Example** · [XBee Explorer Dongle · USB-A · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_connector_usb_type_a_sparkfun_xbee_explorer_spar_11697/index.html#cd881f/B1)
+- [example_0001](example/example_0001/README.md) · XBee Explorer Dongle · B1
 
-[<img src="../functional_block_connector_usb_type_a_sparkfun_xbee_explorer_spar_11697/oomp_normalized/presentation/layout_001_cd881f.webp" width="520" alt="XBee Explorer Dongle · USB-A · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_connector_usb_type_a_sparkfun_xbee_explorer_spar_11697/index.html#cd881f/B1)
-
-## Explore
-
-| [Sparkfun](../functional_block_connector_usb_type_a_sparkfun/README.md) · Physical · 1 |
-| :---: |
-| [<img width="245" src="../functional_block_connector_usb_type_a_sparkfun_xbee_explorer_spar_11697/oomp_normalized/presentation/layout_001_cd881f.webp" alt="XBee Explorer Dongle">](../functional_block_connector_usb_type_a_sparkfun/README.md) |
-
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

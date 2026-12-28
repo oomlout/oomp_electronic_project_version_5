@@ -1,24 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Qwiic
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [qwiic](../functional_block_connector_qwiic/README.md)
 
-[functional_block_connector_qwiic](README.md)
+**1 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from c6839c](../oomp_project_github_sparkfun_esp32_thing_plus_esp32_thing_plus_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_esp32_thing_plus_esp32_thing_plus_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/connector/README.md)
+- [example_0001](example/example_0001/README.md) · ESP32 Thing Plus · B21
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/connector/qwiic/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ESP32 Thing Plus · c6839c](../oomp_project_github_sparkfun_esp32_thing_plus_esp32_thing_plus_current/README.md) | [B21](../oomp_project_github_sparkfun_esp32_thing_plus_esp32_thing_plus_current/oomp_normalized/presentation/functional_blocks.html#B21) | layout_001 | proposed |
-| [ESP32 Thing Plus UFL · 0fbcce](../oomp_project_github_sparkfun_esp32_thing_plus_u_fl_esp32_thing_plus_ufl_current/README.md) | [B22](../oomp_project_github_sparkfun_esp32_thing_plus_u_fl_esp32_thing_plus_ufl_current/oomp_normalized/presentation/functional_blocks.html#B22) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

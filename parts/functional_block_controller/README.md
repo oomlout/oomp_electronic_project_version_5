@@ -1,28 +1,15 @@
-<!-- functional-block:start -->
+<!-- block-examples:start -->
 # Controller
 
-<!-- square:start -->
-[Browse by function](../../docs/functional_blocks/controller/README.md) · [functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md)
+[functional_block](../functional_block/README.md) / [controller](../functional_block_controller/README.md)
 
-[<img width="360" src="../oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/oomp_normalized/presentation/module_square.svg" alt="5fe10d modules">](../oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board)
+## More specific functions
 
-[Adafruit CH552 QT Py · 5fe10d](../oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board) · [Open B5 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5fe10d&block=B5)
-<!-- square:end -->
+- [Fpga](../functional_block_controller_fpga/README.md)
+- [Microcontroller](../functional_block_controller_microcontroller/README.md)
+- [Module](../functional_block_controller_module/README.md)
+- [Programmable logic](../functional_block_controller_programmable_logic/README.md)
+- [Pwm](../functional_block_controller_pwm/README.md)
 
-
-
-Function · 0 boards · 0 occurrences
-
-**Digital** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[controller](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/controller)
-
-[Parent module](../functional_block/README.md) · [All functional blocks](../functional_block/README.md)
-
-### Awaiting examples
-
-[Microcontroller](../functional_block_controller_microcontroller/README.md) · [Programmable logic](../functional_block_controller_programmable_logic/README.md)
-
-No examples assigned yet.
-
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

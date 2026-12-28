@@ -1,25 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Solder pads
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [usb](../functional_block_connector_usb/README.md) / [solder_pads](../functional_block_connector_usb_solder_pads/README.md)
 
-[functional_block_connector_usb_solder_pads](README.md)
+**1 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 9ea8de](../oomp_project_github_sparkfun_black_board_artemis_black_board_artemis_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_black_board_artemis_black_board_artemis_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/connector/usb/README.md)
+- [example_0001](example/example_0001/README.md) · Black Board Artemis · B38
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/connector/usb/solder_pads/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Black Board Artemis · 9ea8de](../oomp_project_github_sparkfun_black_board_artemis_black_board_artemis_current/README.md) | [B38](../oomp_project_github_sparkfun_black_board_artemis_black_board_artemis_current/oomp_normalized/presentation/functional_blocks.html#B38) | layout_001 | proposed |
-| [Black Board Artemis ATP · 4be990](../oomp_project_github_sparkfun_black_board_artemis_atp_black_board_artemis_atp_current/README.md) | [B43](../oomp_project_github_sparkfun_black_board_artemis_atp_black_board_artemis_atp_current/oomp_normalized/presentation/functional_blocks.html#B43) | layout_001 | proposed |
-| [Red Board Artemis ATP · f8ee81](../oomp_project_github_sparkfun_red_board_artemis_atp_red_board_artemis_atp_current/README.md) | [B48](../oomp_project_github_sparkfun_red_board_artemis_atp_red_board_artemis_atp_current/oomp_normalized/presentation/functional_blocks.html#B48) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

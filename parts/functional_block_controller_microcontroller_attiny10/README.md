@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Attiny10
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [controller](../functional_block_controller/README.md) / [microcontroller](../functional_block_controller_microcontroller/README.md) / [attiny10](../functional_block_controller_microcontroller_attiny10/README.md)
 
-[functional_block_controller_microcontroller_attiny10](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 7fafdc](../oomp_project_github_adafruit_adafruit_i_cufflinks_icufflinks_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_i_cufflinks_icufflinks_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/controller/microcontroller/README.md)
+- [example_0001](example/example_0001/README.md) · iCufflinks · B2
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/controller/microcontroller/attiny10/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [iCufflinks · 7fafdc](../oomp_project_github_adafruit_adafruit_i_cufflinks_icufflinks_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_i_cufflinks_icufflinks_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

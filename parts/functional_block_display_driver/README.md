@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Driver
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [display](../functional_block_display/README.md) / [driver](../functional_block_display_driver/README.md)
 
-[functional_block_display_driver](README.md)
+## More specific functions
 
-[![Example from c3db2e](../oomp_project_github_adafruit_ice_tube_clock_ice_tube_clock_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_ice_tube_clock_ice_tube_clock_current/oomp_normalized/presentation/functional_blocks.png)
+- [Max6921](../functional_block_display_driver_max6921/README.md)
 
-[Parent category](../../navigation/functional_block/display/README.md)
-
-### Subcategories
-
-- [max6921](../../navigation/functional_block/display/driver/max6921/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Ice Tube Clock · c3db2e](../oomp_project_github_adafruit_ice_tube_clock_ice_tube_clock_current/README.md) | [B3](../oomp_project_github_adafruit_ice_tube_clock_ice_tube_clock_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

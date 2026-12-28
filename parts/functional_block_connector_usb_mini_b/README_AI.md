@@ -1,11 +1,5 @@
-<!-- functional-block:start -->
-# Connector usb mini b
+<!-- block-examples:start -->
+# functional_block_connector_usb_mini_b
 
-`functional_block_connector_usb_mini_b`
-
-[Library record](../../functional_block_parts/functional_block_connector_usb_mini_b/working.yaml) · [Guide](../../boards/functional_blocks/AGENTS.md)
-
-Generated from the local functional block library. Edit the membership packet and rerun `python -m boards.functional_blocks.working`. Component groupings are inferred. Inspect assigned units and terminal membership in the source analysis before reusing them.
-
-- [ab2406 B1](../oomp_project_github_sparkfun_xbee_explorer_usb_xbee_explorer_current/oomp_normalized/analysis/functional_blocks.yaml) · connector/usb/mini_b
-<!-- functional-block:end -->
+Read [working.yaml](working.yaml) for child functions. Example numbers are local to their parent and permanent. Each example record lists its source identity, layout signatures, board IDs, block references and analysis paths. Count a board once per query. A reviewed circuit does not imply tested hardware.
+<!-- block-examples:end -->

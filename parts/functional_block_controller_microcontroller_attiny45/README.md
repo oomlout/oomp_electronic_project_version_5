@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Attiny45
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [controller](../functional_block_controller/README.md) / [microcontroller](../functional_block_controller_microcontroller/README.md) / [attiny45](../functional_block_controller_microcontroller_attiny45/README.md)
 
-[functional_block_controller_microcontroller_attiny45](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from b6d224](../oomp_project_github_adafruit_little_wire_isp_little_wire_isp_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_little_wire_isp_little_wire_isp_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/controller/microcontroller/README.md)
+- [example_0001](example/example_0001/README.md) · Little Wire ISP · B4
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/controller/microcontroller/attiny45/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Little Wire ISP · b6d224](../oomp_project_github_adafruit_little_wire_isp_little_wire_isp_current/README.md) | [B4](../oomp_project_github_adafruit_little_wire_isp_little_wire_isp_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

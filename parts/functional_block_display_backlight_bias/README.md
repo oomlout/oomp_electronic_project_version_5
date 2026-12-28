@@ -1,23 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Backlight bias
 
-**1 boards** · 9 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [display](../functional_block_display/README.md) / [backlight_bias](../functional_block_display_backlight_bias/README.md)
 
-[functional_block_display_backlight_bias](README.md)
+**9 designs** · 9 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from cef1e7](../oomp_project_github_adafruit_adafruit_newxie_nine_controller_board_pcb_adafruit_newxie_nine_controller_board_rev_a_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_newxie_nine_controller_board_pcb_adafruit_newxie_nine_controller_board_rev_a_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/display/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Newxie Nine Controller Board - No Displays Included · B6
+- [example_0002](example/example_0002/README.md) · Adafruit Newxie Nine Controller Board - No Displays Included · B10
+- [example_0003](example/example_0003/README.md) · Adafruit Newxie Nine Controller Board - No Displays Included · B11
+- [example_0004](example/example_0004/README.md) · Adafruit Newxie Nine Controller Board - No Displays Included · B12
+- [example_0005](example/example_0005/README.md) · Adafruit Newxie Nine Controller Board - No Displays Included · B13
 
-### Subcategories
+[All 9 examples](example/README.md)
 
-- [adafruit](../../navigation/functional_block/display/backlight_bias/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Newxie Nine Controller Board - No Displays Included · cef1e7](../oomp_project_github_adafruit_adafruit_newxie_nine_controller_board_pcb_adafruit_newxie_nine_controller_board_rev_a_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_newxie_nine_controller_board_pcb_adafruit_newxie_nine_controller_board_rev_a_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

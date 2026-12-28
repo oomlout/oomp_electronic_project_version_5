@@ -1,24 +1,108 @@
-<!-- functional-block:start -->
-# Controller microcontroller
+<!-- block-examples:start -->
+# Microcontroller
 
-<!-- square:start -->
-[Browse by function](../../docs/functional_blocks/controller/README.md) · [functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md)
+[functional_block](../functional_block/README.md) / [controller](../functional_block_controller/README.md) / [microcontroller](../functional_block_controller_microcontroller/README.md)
 
-[<img width="360" src="../oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/oomp_normalized/presentation/module_square.svg" alt="5fe10d modules">](../oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board)
+**5 designs** · 5 block occurrences · [Browse numbered examples](example/README.md)
 
-[Adafruit CH552 QT Py · 5fe10d](../oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board) · [Open B5 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5fe10d&block=B5)
-<!-- square:end -->
+## More specific functions
 
+- [Apollo3](../functional_block_controller_microcontroller_apollo3/README.md)
+- [At90usb162](../functional_block_controller_microcontroller_at90usb162/README.md)
+- [Atmega](../functional_block_controller_microcontroller_atmega/README.md)
+- [Atmega128rfa1](../functional_block_controller_microcontroller_atmega128rfa1/README.md)
+- [Atmega168](../functional_block_controller_microcontroller_atmega168/README.md)
+- [Atmega2560](../functional_block_controller_microcontroller_atmega2560/README.md)
+- [Atmega32](../functional_block_controller_microcontroller_atmega32/README.md)
+- [Atmega328](../functional_block_controller_microcontroller_atmega328/README.md)
+- [Atmega328p](../functional_block_controller_microcontroller_atmega328p/README.md)
+- [Atmega32u4](../functional_block_controller_microcontroller_atmega32u4/README.md)
+- [Atmega48](../functional_block_controller_microcontroller_atmega48/README.md)
+- [Atmega8](../functional_block_controller_microcontroller_atmega8/README.md)
+- [Atsamd09](../functional_block_controller_microcontroller_atsamd09/README.md)
+- [Atsamd09d14amu](../functional_block_controller_microcontroller_atsamd09d14amu/README.md)
+- [Atsamd10d14a](../functional_block_controller_microcontroller_atsamd10d14a/README.md)
+- [Atsamd21e](../functional_block_controller_microcontroller_atsamd21e/README.md)
+- [Atsamd21e18au](../functional_block_controller_microcontroller_atsamd21e18au/README.md)
+- [Atsamd21g](../functional_block_controller_microcontroller_atsamd21g/README.md)
+- [Atsamd21g18](../functional_block_controller_microcontroller_atsamd21g18/README.md)
+- [Atsamd21g18mu](../functional_block_controller_microcontroller_atsamd21g18mu/README.md)
+- [Atsamd21g18qfn](../functional_block_controller_microcontroller_atsamd21g18qfn/README.md)
+- [Atsamd21ga](../functional_block_controller_microcontroller_atsamd21ga/README.md)
+- [Atsamd21gqfn](../functional_block_controller_microcontroller_atsamd21gqfn/README.md)
+- [Atsamd51gtqfn48](../functional_block_controller_microcontroller_atsamd51gtqfn48/README.md)
+- [Atsamd51j](../functional_block_controller_microcontroller_atsamd51j/README.md)
+- [Atsamd51j19](../functional_block_controller_microcontroller_atsamd51j19/README.md)
+- [Atsamd51j20](../functional_block_controller_microcontroller_atsamd51j20/README.md)
+- [Atsamd51j20aa](../functional_block_controller_microcontroller_atsamd51j20aa/README.md)
+- [Atsams70n20aan](../functional_block_controller_microcontroller_atsams70n20aan/README.md)
+- [Atsams70nxxaan](../functional_block_controller_microcontroller_atsams70nxxaan/README.md)
+- [Attiny10](../functional_block_controller_microcontroller_attiny10/README.md)
+- [Attiny13](../functional_block_controller_microcontroller_attiny13/README.md)
+- [Attiny1604](../functional_block_controller_microcontroller_attiny1604/README.md)
+- [Attiny1616](../functional_block_controller_microcontroller_attiny1616/README.md)
+- [Attiny2313](../functional_block_controller_microcontroller_attiny2313/README.md)
+- [Attiny231320](../functional_block_controller_microcontroller_attiny231320/README.md)
+- [Attiny2520](../functional_block_controller_microcontroller_attiny2520/README.md)
+- [Attiny404](../functional_block_controller_microcontroller_attiny404/README.md)
+- [Attiny45](../functional_block_controller_microcontroller_attiny45/README.md)
+- [Attiny8](../functional_block_controller_microcontroller_attiny8/README.md)
+- [Attiny84](../functional_block_controller_microcontroller_attiny84/README.md)
+- [Attiny841](../functional_block_controller_microcontroller_attiny841/README.md)
+- [Attiny85](../functional_block_controller_microcontroller_attiny85/README.md)
+- [Attiny8520](../functional_block_controller_microcontroller_attiny8520/README.md)
+- [Avr](../functional_block_controller_microcontroller_avr/README.md)
+- [Ch32v203](../functional_block_controller_microcontroller_ch32v203/README.md)
+- [Ch549g](../functional_block_controller_microcontroller_ch549g/README.md)
+- [CH552](../functional_block_controller_microcontroller_ch552/README.md)
+- [CH552g](../functional_block_controller_microcontroller_ch552g/README.md)
+- [Cy8c29466](../functional_block_controller_microcontroller_cy8c29466/README.md)
+- [Cy8c4146](../functional_block_controller_microcontroller_cy8c4146/README.md)
+- [Cy8c4245](../functional_block_controller_microcontroller_cy8c4245/README.md)
+- [Dspic33](../functional_block_controller_microcontroller_dspic33/README.md)
+- [Efm32](../functional_block_controller_microcontroller_efm32/README.md)
+- [Esp32](../functional_block_controller_microcontroller_esp32/README.md)
+- [Esp32 p4](../functional_block_controller_microcontroller_esp32_p4/README.md)
+- [Esp8266](../functional_block_controller_microcontroller_esp8266/README.md)
+- [Esp8285](../functional_block_controller_microcontroller_esp8285/README.md)
+- [Fe310](../functional_block_controller_microcontroller_fe310/README.md)
+- [Imxrt1010](../functional_block_controller_microcontroller_imxrt1010/README.md)
+- [Imxrt1062](../functional_block_controller_microcontroller_imxrt1062/README.md)
+- [Lpc21xx](../functional_block_controller_microcontroller_lpc21xx/README.md)
+- [Nrf52832](../functional_block_controller_microcontroller_nrf52832/README.md)
+- [Nrf52840](../functional_block_controller_microcontroller_nrf52840/README.md)
+- [P8x32a](../functional_block_controller_microcontroller_p8x32a/README.md)
+- [Pic12](../functional_block_controller_microcontroller_pic12/README.md)
+- [Pic16](../functional_block_controller_microcontroller_pic16/README.md)
+- [Pic16f88](../functional_block_controller_microcontroller_pic16f88/README.md)
+- [Pic16f913](../functional_block_controller_microcontroller_pic16f913/README.md)
+- [Pic18](../functional_block_controller_microcontroller_pic18/README.md)
+- [Pic18f46j50](../functional_block_controller_microcontroller_pic18f46j50/README.md)
+- [Pic24](../functional_block_controller_microcontroller_pic24/README.md)
+- [Pic32mx460](../functional_block_controller_microcontroller_pic32mx460/README.md)
+- [Psoc](../functional_block_controller_microcontroller_psoc/README.md)
+- [Psoc4](../functional_block_controller_microcontroller_psoc4/README.md)
+- [Psoc5](../functional_block_controller_microcontroller_psoc5/README.md)
+- [Ra6m5](../functional_block_controller_microcontroller_ra6m5/README.md)
+- [Rp2040](../functional_block_controller_microcontroller_rp2040/README.md)
+- [Rp2350](../functional_block_controller_microcontroller_rp2350/README.md)
+- [Samd11](../functional_block_controller_microcontroller_samd11/README.md)
+- [Samd51](../functional_block_controller_microcontroller_samd51/README.md)
+- [Stm32f103c8tx](../functional_block_controller_microcontroller_stm32f103c8tx/README.md)
+- [Stm32f405r](../functional_block_controller_microcontroller_stm32f405r/README.md)
+- [Stm32f405rg](../functional_block_controller_microcontroller_stm32f405rg/README.md)
+- [Stm32f405rgt6](../functional_block_controller_microcontroller_stm32f405rgt6/README.md)
+- [Stm32wb5mmg](../functional_block_controller_microcontroller_stm32wb5mmg/README.md)
+- [Stm8l051](../functional_block_controller_microcontroller_stm8l051/README.md)
+- [Xmega](../functional_block_controller_microcontroller_xmega/README.md)
 
+## Examples
 
-Topology · 0 boards · 0 occurrences
+- [example_0001](example/example_0001/README.md) · picodvi · B37
+- [example_0002](example/example_0002/README.md) · Minimal P4 · B26
+- [example_0003](example/example_0003/README.md) · esp8266 ir blaster · B5
+- [example_0004](example/example_0004/README.md) · Red Board Edge · B60
+- [example_0005](example/example_0005/README.md) · Micro ATX · B22
 
-**Digital** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[controller](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/controller)\_[microcontroller](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/controller/microcontroller)
-
-[Parent module](../functional_block_controller/README.md) · [All functional blocks](../functional_block/README.md)
-
-No examples assigned yet.
-
-
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

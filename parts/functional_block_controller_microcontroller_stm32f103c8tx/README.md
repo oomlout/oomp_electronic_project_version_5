@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Stm32f103c8tx
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [controller](../functional_block_controller/README.md) / [microcontroller](../functional_block_controller_microcontroller/README.md) / [stm32f103c8tx](../functional_block_controller_microcontroller_stm32f103c8tx/README.md)
 
-[functional_block_controller_microcontroller_stm32f103c8tx](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from d245e1](../oomp_project_github_hanqaqa_easyduino_stm32f103_bluepill_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_hanqaqa_easyduino_stm32f103_bluepill_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/controller/microcontroller/README.md)
+- [example_0001](example/example_0001/README.md) · STM32F103 Bluepill · B6
 
-### Subcategories
-
-- [hanqaqa](../../navigation/functional_block/controller/microcontroller/stm32f103c8tx/hanqaqa/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [STM32F103 Bluepill · d245e1](../oomp_project_github_hanqaqa_easyduino_stm32f103_bluepill_current/README.md) | [B6](../oomp_project_github_hanqaqa_easyduino_stm32f103_bluepill_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

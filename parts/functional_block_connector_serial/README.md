@@ -1,28 +1,19 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Serial
 
-**5 boards** · 7 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [serial](../functional_block_connector_serial/README.md)
 
-[functional_block_connector_serial](README.md)
+**6 designs** · 7 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 489b92](../oomp_project_github_sparkfun_micro_bit_weather_bit_weather_bit_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_micro_bit_weather_bit_weather_bit_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/connector/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit MIDI Feather Wing · B6
+- [example_0002](example/example_0002/README.md) · Adafruit MIDI Feather Wing · B7
+- [example_0003](example/example_0003/README.md) · Spark Fun GPS NEO M9 N ANT · B21
+- [example_0004](example/example_0004/README.md) · Spark Fun MIDI Shield · B16
+- [example_0005](example/example_0005/README.md) · Spark Fun MIDI Shield · B17
 
-### Subcategories
+[All 6 examples](example/README.md)
 
-- [adafruit](../../navigation/functional_block/connector/serial/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/connector/serial/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [weather bit · 489b92](../oomp_project_github_sparkfun_micro_bit_weather_bit_weather_bit_current/README.md) | [B22](../oomp_project_github_sparkfun_micro_bit_weather_bit_weather_bit_current/oomp_normalized/presentation/functional_blocks.html#B22) | layout_001 | proposed |
-| [Spark Fun GPS NEO M9 N ANT · 12e84b](../oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_ant_current/README.md) | [B21](../oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_ant_current/oomp_normalized/presentation/functional_blocks.html#B21) | layout_001 | proposed |
-| [Spark Fun NEO M8 U · c6254f](../oomp_project_github_sparkfun_spark_fun_u_blox_neo_m8_u_spark_fun_neo_m8_u_current/README.md) | [B21](../oomp_project_github_sparkfun_spark_fun_u_blox_neo_m8_u_spark_fun_neo_m8_u_current/oomp_normalized/presentation/functional_blocks.html#B21) | layout_001 | proposed |
-| [Adafruit MIDI Feather Wing · 85c7ea](../oomp_project_github_adafruit_adafruit_midi_feather_wing_pcb_adafruit_midi_feather_wing_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_midi_feather_wing_pcb_adafruit_midi_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Spark Fun MIDI Shield · 2528e1](../oomp_project_github_sparkfun_midi_shield_spark_fun_midi_shield_current/README.md) | [B16](../oomp_project_github_sparkfun_midi_shield_spark_fun_midi_shield_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,0 +1,65 @@
+<!-- block-examples:start -->
+# Esp32 examples
+
+[Parent function](../README.md) · 57 distinct designs · 58 occurrences
+
+| Example | Source board | Maker | Placements | Uses |
+|---|---|---|---:|---:|
+| [example_0001](example_0001/README.md) | Adafruit Matrix Portal S3 · 0bf51b | adafruit | 1 | 1 |
+| [example_0002](example_0002/README.md) | Adafruit ESP32 S3rse TFT Feather · 11d49f | adafruit | 1 | 1 |
+| [example_0003](example_0003/README.md) | Adafruit Air Lift Feather Wing · 160f09 | adafruit | 1 | 1 |
+| [example_0004](example_0004/README.md) | Adafruit Fruit Jam · 1eab69 | adafruit | 1 | 1 |
+| [example_0005](example_0005/README.md) | Adafruit ESP32 Feather · 27b301 | adafruit | 1 | 1 |
+| [example_0006](example_0006/README.md) | Adafruit Itsy Bitsy ESP32 · 35afdc | adafruit | 1 | 1 |
+| [example_0007](example_0007/README.md) | Adafruit QT Py ESP32 S3 · 3a8b43 | adafruit | 1 | 1 |
+| [example_0008](example_0008/README.md) | Adafruit ESP32 S2 TFT Feather · 3b32ea | adafruit | 1 | 1 |
+| [example_0009](example_0009/README.md) | Adafruit ESP32 S3 TFT Feather · 3e8138 | adafruit | 1 | 1 |
+| [example_0010](example_0010/README.md) | Adafruit Metro M7 i MX RT1011 with Air Lift · 44a5cf | adafruit | 1 | 1 |
+| [example_0011](example_0011/README.md) | Adafruit Py Portal Titano · 48d350 | adafruit | 1 | 1 |
+| [example_0012](example_0012/README.md) | Adafruit QT Py ESP32 Pico · 4edbf9 | adafruit | 1 | 1 |
+| [example_0013](example_0013/README.md) | Adafruit QT Py ESP32 S2 · 6a76ad | adafruit | 1 | 2 |
+| [example_0014](example_0014/README.md) | Adafruit Sparkle Motion Stick · 6a95c0 | adafruit | 1 | 1 |
+| [example_0015](example_0015/README.md) | Adafruit MEMENTO Camera Board · 85c8a3 | adafruit | 1 | 1 |
+| [example_0016](example_0016/README.md) | Adafruit Mini Sparkle Motion · 8f8b04 | adafruit | 1 | 1 |
+| [example_0017](example_0017/README.md) | Adafruit ESP32 S3 8 MB No PSRAM · 9b9739 | adafruit | 1 | 1 |
+| [example_0018](example_0018/README.md) | Adafruit Qualia S3 RGB666 · 9d26c0 | adafruit | 1 | 1 |
+| [example_0019](example_0019/README.md) | Adafruit ESP32 Huzzah Breakout · 9f97d4 | adafruit | 1 | 1 |
+| [example_0020](example_0020/README.md) | Adafruit Feather ESP32 S2rse TFT · a2d62c | adafruit | 1 | 1 |
+| [example_0021](example_0021/README.md) | Adafruit Sparkle Motion WLED Friend · a893dc | adafruit | 1 | 1 |
+| [example_0022](example_0022/README.md) | Adafruit Metro ESP32 S2 · aa550e | adafruit | 1 | 1 |
+| [example_0023](example_0023/README.md) | Adafruit Feather ESP32 S2 · afcd33 | adafruit | 1 | 1 |
+| [example_0024](example_0024/README.md) | Adafruit Fun House · b0b20e | adafruit | 1 | 1 |
+| [example_0025](example_0025/README.md) | Adafruit Py Portal · b20408 | adafruit | 1 | 1 |
+| [example_0026](example_0026/README.md) | Adafruit QT Py ESP32 C3 · bb6a49 | adafruit | 1 | 1 |
+| [example_0027](example_0027/README.md) | Metro M4 Express Air Lift · c2218f | adafruit | 1 | 1 |
+| [example_0028](example_0028/README.md) | Adafruit Metro ESP32 S3 · cd4e92 | adafruit | 1 | 1 |
+| [example_0029](example_0029/README.md) | Adafruit Newxie Nine Controller Board - No Displays Included · cef1e7 | adafruit | 1 | 1 |
+| [example_0030](example_0030/README.md) | Adafruit HUZZAH32 ESP32 Feather · e2d1f7 | adafruit | 1 | 1 |
+| [example_0031](example_0031/README.md) | Adafruit Mag Tag 2.9in · f32d71 | adafruit | 1 | 1 |
+| [example_0032](example_0032/README.md) | Adafruit Feather ESP32 C6 · f454df | adafruit | 1 | 1 |
+| [example_0033](example_0033/README.md) | Adafruit Air Lift Breakout · f923a1 | adafruit | 1 | 1 |
+| [example_0034](example_0034/README.md) | ESP32 · 63cfd7 | hanqaqa | 1 | 1 |
+| [example_0035](example_0035/README.md) | ESP32S3 · b2b6b3 | hanqaqa | 1 | 1 |
+| [example_0036](example_0036/README.md) | Spark Fun RTK EVK · 01de2e | sparkfun | 1 | 1 |
+| [example_0037](example_0037/README.md) | Spark Fun Watershed Monitor · 02bc7c | sparkfun | 1 | 1 |
+| [example_0038](example_0038/README.md) | Thing Plus ESP32 C6 · 073941 | sparkfun | 1 | 1 |
+| [example_0039](example_0039/README.md) | Spark Fun Micro Mod ESP32 · 14e1bf | sparkfun | 1 | 1 |
+| [example_0040](example_0040/README.md) | ESP32 S2 Thing Plus · 16a614 | sparkfun | 1 | 1 |
+| [example_0041](example_0041/README.md) | Spark Fun Data Logger Io T · 1fc599 | sparkfun | 1 | 1 |
+| [example_0042](example_0042/README.md) | ESP32 BLDC Motor Driver · 2ae693 | sparkfun | 1 | 1 |
+| [example_0043](example_0043/README.md) | Qwiic Pocket Dev ESP32 C6 · 341865 | sparkfun | 1 | 1 |
+| [example_0044](example_0044/README.md) | Spark Fun Io T Red Board ESP32 · 3ccaa4 | sparkfun | 1 | 1 |
+| [example_0045](example_0045/README.md) | Spark Fun RTK Facet Main · 5a96a5 | sparkfun | 1 | 1 |
+| [example_0046](example_0046/README.md) | SparkFun Thing Plus - ESP32-C5 · 69d444 | sparkfun | 1 | 1 |
+| [example_0047](example_0047/README.md) | SparkFun Qwiic Pro Mini - ESP32 · 7c6de6 | sparkfun | 1 | 1 |
+| [example_0048](example_0048/README.md) | Spark Fun GPS RTK Surveyor · 8f7450 | sparkfun | 1 | 1 |
+| [example_0049](example_0049/README.md) | esp32 thing · 968dca | sparkfun | 1 | 1 |
+| [example_0050](example_0050/README.md) | Spark Fun Data Logger Io T 9 DOF · b4395f | sparkfun | 1 | 1 |
+| [example_0051](example_0051/README.md) | Reference Station · b441a6 | sparkfun | 1 | 1 |
+| [example_0052](example_0052/README.md) | SparkFun OpenScale - IoT · b49130 | sparkfun | 1 | 1 |
+| [example_0053](example_0053/README.md) | SparkFun Thing Plus - ESP32-S3 · bdaea9 | sparkfun | 1 | 1 |
+| [example_0054](example_0054/README.md) | Spark Fun RTK Facet L Band Main · d0f9d9 | sparkfun | 1 | 1 |
+| [example_0055](example_0055/README.md) | Spark Fun RTK Express · e8310f | sparkfun | 1 | 1 |
+| [example_0056](example_0056/README.md) | Spark Fun RTK Express Plus · fd6c1b | sparkfun | 1 | 1 |
+| [example_0057](example_0057/README.md) | Spark Fun Thing Plus ESP32 WROOM C · feec75 | sparkfun | 1 | 1 |
+<!-- block-examples:end -->

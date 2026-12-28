@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# ATMEGA328 · Example 15
+
+[functional_block_controller_microcontroller_atmega328](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · sparkfun / spar_43bf0b
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [Sparkfun Mi P Pro Mini Pack · 43bf0b](../../../oomp_project_github_sparkfun_mi_p_pro_mini_pack_sparkfun_mi_p_pro_mini_pack_current/README.md#inside-the-board) | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=43bf0b&block=B5) | layout_001 | U1 | proposed |
+
+## Components
+
+ATMEGA328
+
+First listed board · [43bf0b analysis](../../../../parts/oomp_project_github_sparkfun_mi_p_pro_mini_pack_sparkfun_mi_p_pro_mini_pack_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_controller_microcontroller_atmega328_sparkfun_spar_43bf0b`
+<!-- block-examples:end -->
