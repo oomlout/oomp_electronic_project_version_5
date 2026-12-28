@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Ethernet
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [interface_shield](../../navigation/board_pattern/interface_shield/README.md) / [ethernet](../../navigation/board_pattern/interface_shield/ethernet/README.md)
 
-[board_pattern_interface_shield_ethernet](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/interface_shield/ethernet/README.md) · [AI notes](README_AI.md)
 
-[![Example from 866b8d](../oomp_project_github_adafruit_adafruit_ethernet_feather_wing_pcb_adafruit_ethernet_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_ethernet_feather_wing_pcb_adafruit_ethernet_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Ethernet observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_ethernet_feather_wing_pcb_adafruit_ethernet_feather_wing_current/oomp_normalized/presentation/module_square.svg" width="390" alt="866b8d board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/interface_shield/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [adafruit](../../navigation/board_pattern/interface_shield/ethernet/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Ethernet Feather Wing · 866b8d](../oomp_project_github_adafruit_adafruit_ethernet_feather_wing_pcb_adafruit_ethernet_feather_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_ethernet_feather_wing_pcb_adafruit_ethernet_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Adafruit Ethernet Feather Wing · 866b8d
+<!-- pattern-examples:end -->

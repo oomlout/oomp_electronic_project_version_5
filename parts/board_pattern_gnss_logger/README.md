@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Logger
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [logger](../../navigation/board_pattern/gnss/logger/README.md)
 
-[board_pattern_gnss_logger](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/gnss/logger/README.md) · [AI notes](README_AI.md)
 
-[![Example from a5d2cd](../oomp_project_github_sparkfun_venus_gps_logger_sma_spark_fun_venus_gps_logger_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_venus_gps_logger_sma_spark_fun_venus_gps_logger_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Logger observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_venus_gps_logger_sma_spark_fun_venus_gps_logger_current/oomp_normalized/presentation/module_square.svg" width="390" alt="a5d2cd board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/gnss/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [sparkfun](../../navigation/board_pattern/gnss/logger/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Venus GPS Logger · a5d2cd](../oomp_project_github_sparkfun_venus_gps_logger_sma_spark_fun_venus_gps_logger_current/README.md) | [B1](../oomp_project_github_sparkfun_venus_gps_logger_sma_spark_fun_venus_gps_logger_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Spark Fun Venus GPS Logger · a5d2cd
+<!-- pattern-examples:end -->

@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Infrared
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [game_controller](../../navigation/board_pattern/game_controller/README.md) / [infrared](../../navigation/board_pattern/game_controller/infrared/README.md)
 
-[board_pattern_game_controller_infrared](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/game_controller/infrared/README.md) · [AI notes](README_AI.md)
 
-[![Example from f3be7c](../oomp_project_github_sparkfun_roshamglo_spark_fun_roshamglo_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_roshamglo_spark_fun_roshamglo_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Infrared observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_roshamglo_spark_fun_roshamglo_current/oomp_normalized/presentation/module_square.svg" width="390" alt="f3be7c board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/game_controller/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [sparkfun](../../navigation/board_pattern/game_controller/infrared/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Roshamglo · f3be7c](../oomp_project_github_sparkfun_roshamglo_spark_fun_roshamglo_current/README.md) | [B1](../oomp_project_github_sparkfun_roshamglo_spark_fun_roshamglo_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Spark Fun Roshamglo · f3be7c
+<!-- pattern-examples:end -->

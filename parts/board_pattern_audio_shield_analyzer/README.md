@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Analyzer
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [audio_shield](../../navigation/board_pattern/audio_shield/README.md) / [analyzer](../../navigation/board_pattern/audio_shield/analyzer/README.md)
 
-[board_pattern_audio_shield_analyzer](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/audio_shield/analyzer/README.md) · [AI notes](README_AI.md)
 
-[![Example from ce1ace](../oomp_project_github_sparkfun_spectrum_shield_spectrum_shield_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spectrum_shield_spectrum_shield_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Analyzer observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_spectrum_shield_spectrum_shield_current/oomp_normalized/presentation/module_square.svg" width="390" alt="ce1ace board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/audio_shield/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [sparkfun](../../navigation/board_pattern/audio_shield/analyzer/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spectrum Shield · ce1ace](../oomp_project_github_sparkfun_spectrum_shield_spectrum_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_spectrum_shield_spectrum_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Spectrum Shield · ce1ace
+<!-- pattern-examples:end -->

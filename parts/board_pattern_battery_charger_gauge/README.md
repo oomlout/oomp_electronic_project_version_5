@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Charger gauge
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [charger_gauge](../../navigation/board_pattern/battery/charger_gauge/README.md)
 
-[board_pattern_battery_charger_gauge](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/battery/charger_gauge/README.md) · [AI notes](README_AI.md)
 
-[![Example from 72d352](../oomp_project_github_sparkfun_battery_babysitter_sparkfun_battery_babysitter_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_battery_babysitter_sparkfun_battery_babysitter_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Charger gauge observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_battery_babysitter_sparkfun_battery_babysitter_current/oomp_normalized/presentation/module_square.svg" width="390" alt="72d352 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/battery/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [sparkfun](../../navigation/board_pattern/battery/charger_gauge/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [sparkfun battery babysitter · 72d352](../oomp_project_github_sparkfun_battery_babysitter_sparkfun_battery_babysitter_current/README.md) | [B1](../oomp_project_github_sparkfun_battery_babysitter_sparkfun_battery_babysitter_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · sparkfun battery babysitter · 72d352
+<!-- pattern-examples:end -->

@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Weather
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [host_shield](../../navigation/board_pattern/host_shield/README.md) / [microbit](../../navigation/board_pattern/host_shield/microbit/README.md) / [weather](../../navigation/board_pattern/host_shield/microbit/weather/README.md)
 
-[board_pattern_host_shield_microbit_weather](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/host_shield/microbit/weather/README.md) · [AI notes](README_AI.md)
 
-[![Example from 489b92](../oomp_project_github_sparkfun_micro_bit_weather_bit_weather_bit_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_micro_bit_weather_bit_weather_bit_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Weather observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_micro_bit_weather_bit_weather_bit_current/oomp_normalized/presentation/module_square.svg" width="390" alt="489b92 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/host_shield/microbit/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [sparkfun](../../navigation/board_pattern/host_shield/microbit/weather/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [weather bit · 489b92](../oomp_project_github_sparkfun_micro_bit_weather_bit_weather_bit_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_bit_weather_bit_weather_bit_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · weather bit · 489b92
+<!-- pattern-examples:end -->

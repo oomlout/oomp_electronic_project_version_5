@@ -1,26 +1,31 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Bluetooth
 
-**3 boards** · 3 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [bluetooth](../../navigation/board_pattern/interface/bluetooth/README.md)
 
-[board_pattern_interface_bluetooth](README.md)
+<!-- square:start -->
+[3 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/interface/bluetooth/README.md) · [AI notes](README_AI.md)
 
-[![Example from d68dc2](../oomp_project_github_adafruit_adafruit_bluefruit_classic_pcbs_adafruit_ez_link_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_bluefruit_classic_pcbs_adafruit_ez_link_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Bluetooth observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_spark_fun_simblee_breakout_board_spark_fun_simblee_breakout_current/oomp_normalized/presentation/module_square.svg" width="390" alt="261146 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/interface/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](../../navigation/board_pattern/interface/bluetooth/adafruit/README.md)
-- [sparkfun](../../navigation/board_pattern/interface/bluetooth/sparkfun/README.md)
+Most frequent functions across 3 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Communication](../../navigation/functional_block/communication/README.md) | 3 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 3 | 100% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 3 | 100% |
+| [Power circuits](../../navigation/functional_block/power_supply/README.md) | 3 | 100% |
+| [Programming](../../navigation/functional_block/programming/README.md) | 3 | 100% |
+| [Input](../../navigation/functional_block/input/README.md) | 2 | 67% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit EZ Link Breakout · d68dc2](../oomp_project_github_adafruit_adafruit_bluefruit_classic_pcbs_adafruit_ez_link_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_bluefruit_classic_pcbs_adafruit_ez_link_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [BC127 Breakout · d7be83](../oomp_project_github_sparkfun_bc127_breakout_board_bc127_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_bc127_breakout_board_bc127_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Simblee Breakout · 261146](../oomp_project_github_sparkfun_spark_fun_simblee_breakout_board_spark_fun_simblee_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_simblee_breakout_board_spark_fun_simblee_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 3](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · Spark Fun Simblee Breakout · 261146
+- [example_0002](example/example_0002/README.md) · Adafruit EZ Link Breakout · d68dc2
+- [example_0003](example/example_0003/README.md) · BC127 Breakout · d7be83
+<!-- pattern-examples:end -->

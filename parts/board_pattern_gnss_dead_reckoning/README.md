@@ -1,26 +1,32 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Dead reckoning
 
-**4 boards** · 4 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [dead_reckoning](../../navigation/board_pattern/gnss/dead_reckoning/README.md)
 
-[board_pattern_gnss_dead_reckoning](README.md)
+<!-- square:start -->
+[4 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/gnss/dead_reckoning/README.md) · [AI notes](README_AI.md)
 
-[![Example from bd1177](../oomp_project_github_sparkfun_spark_fun_gnss_dead_reckoning_zed_f9_k_spark_fun_gps_zed_f9_k_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_gnss_dead_reckoning_zed_f9_k_spark_fun_gps_zed_f9_k_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Dead reckoning observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_spark_fun_gps_dead_reckoning_zed_f9_r_spark_fun_zed_f9_r_u_fl_current/oomp_normalized/presentation/module_square.svg" width="390" alt="2b6580 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/gnss/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [sparkfun](../../navigation/board_pattern/gnss/dead_reckoning/sparkfun/README.md)
+Most frequent functions across 4 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../navigation/functional_block/analog/README.md) | 4 | 100% |
+| [Battery](../../navigation/functional_block/battery/README.md) | 4 | 100% |
+| [Communication](../../navigation/functional_block/communication/README.md) | 4 | 100% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 4 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 4 | 100% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 4 | 100% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun GPS ZED F9 K · bd1177](../oomp_project_github_sparkfun_spark_fun_gnss_dead_reckoning_zed_f9_k_spark_fun_gps_zed_f9_k_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_gnss_dead_reckoning_zed_f9_k_spark_fun_gps_zed_f9_k_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun ZED F9 R · 47fe07](../oomp_project_github_sparkfun_spark_fun_gps_dead_reckoning_zed_f9_r_spark_fun_zed_f9_r_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_gps_dead_reckoning_zed_f9_r_spark_fun_zed_f9_r_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun ZED F9 R Phat · c6fe3e](../oomp_project_github_sparkfun_spark_fun_gps_dead_reckoning_phat_zed_f9_r_spark_fun_zed_f9_r_phat_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_gps_dead_reckoning_phat_zed_f9_r_spark_fun_zed_f9_r_phat_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun ZED F9 R u FL · 2b6580](../oomp_project_github_sparkfun_spark_fun_gps_dead_reckoning_zed_f9_r_spark_fun_zed_f9_r_u_fl_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_gps_dead_reckoning_zed_f9_r_spark_fun_zed_f9_r_u_fl_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 4](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · Spark Fun ZED F9 R u FL · 2b6580
+- [example_0002](example/example_0002/README.md) · Spark Fun ZED F9 R · 47fe07
+- [example_0003](example/example_0003/README.md) · Spark Fun GPS ZED F9 K · bd1177
+- [example_0004](example/example_0004/README.md) · Spark Fun ZED F9 R Phat · c6fe3e
+<!-- pattern-examples:end -->

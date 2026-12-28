@@ -1,23 +1,16 @@
+<!-- pattern-examples:start -->
+# USB
 
+[board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [keypad](../../navigation/board_pattern/input/keypad/README.md) / [usb](../../navigation/board_pattern/input/keypad/usb/README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/input/keypad/usb/README.md) · [AI notes](README_AI.md)
 
-**1 boards** · 1 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="USB observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_neo_key_trinkey_pcb_adafruit_neo_key_trinkey_current/oomp_normalized/presentation/module_square.svg" width="390" alt="fd40db board example">](example/example_0001/README.md)
 
-[board_pattern_input_keypad_usb](README.md)
+<!-- square:end -->
 
-[![Example from fd40db](../oomp_project_github_adafruit_adafruit_neo_key_trinkey_pcb_adafruit_neo_key_trinkey_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_neo_key_trinkey_pcb_adafruit_neo_key_trinkey_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](example/README.md)
 
-[Parent category](../../navigation/board_pattern/input/keypad/README.md)
-
-### Subcategories
-
-- [adafruit](../../navigation/board_pattern/input/keypad/usb/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Neo Key Trinkey · fd40db](../oomp_project_github_adafruit_adafruit_neo_key_trinkey_pcb_adafruit_neo_key_trinkey_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_key_trinkey_pcb_adafruit_neo_key_trinkey_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Adafruit Neo Key Trinkey · fd40db
+<!-- pattern-examples:end -->

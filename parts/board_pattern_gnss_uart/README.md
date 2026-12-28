@@ -1,28 +1,32 @@
+<!-- pattern-examples:start -->
+# UART
 
+[board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [uart](../../navigation/board_pattern/gnss/uart/README.md)
 
-<!-- catalogue-blocks:start -->
-# Uart
+<!-- square:start -->
+[4 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/gnss/uart/README.md) · [AI notes](README_AI.md)
 
-**4 boards** · 4 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="UART observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_gps_evaluation_board_gp_2106_spark_fun_gps_evaluation_board_gp_2106_current/oomp_normalized/presentation/module_square.svg" width="390" alt="55b93e board example">](example/example_0001/README.md)
 
-[board_pattern_gnss_uart](README.md)
+<!-- square:end -->
 
-[![Example from f05798](../oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../../navigation/board_pattern/gnss/README.md)
+Most frequent functions across 4 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Communication](../../navigation/functional_block/communication/README.md) | 4 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 4 | 100% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 4 | 100% |
+| [Power circuits](../../navigation/functional_block/power_supply/README.md) | 3 | 75% |
+| [Analog](../../navigation/functional_block/analog/README.md) | 3 | 75% |
+| [Rail bypass](../../navigation/functional_block/power_supply/bypass/README.md) | 3 | 75% |
 
-- [adafruit](../../navigation/board_pattern/gnss/uart/adafruit/README.md)
-- [soldered_electronics](../../navigation/board_pattern/gnss/uart/soldered_electronics/README.md)
-- [sparkfun](../../navigation/board_pattern/gnss/uart/sparkfun/README.md)
+## [Examples · 4](example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Ultimate GPS · f05798](../oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun GPS Evaluation Board GP 2106 · 55b93e](../oomp_project_github_sparkfun_gps_evaluation_board_gp_2106_spark_fun_gps_evaluation_board_gp_2106_current/README.md) | [B1](../oomp_project_github_sparkfun_gps_evaluation_board_gp_2106_spark_fun_gps_evaluation_board_gp_2106_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Venus GPS SMA Connector · 565307](../oomp_project_github_sparkfun_venus_gps_sma_connector_spark_fun_venus_gps_sma_connector_current/README.md) | [B1](../oomp_project_github_sparkfun_venus_gps_sma_connector_spark_fun_venus_gps_sma_connector_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [L86-M33 GNSS · f7d9d3](../oomp_project_github_soldered_electronics_gnss_gps_l86_m33_breakout_hardware_design_sensor_gnss_l86m33_current/README.md) | [B1](../oomp_project_github_soldered_electronics_gnss_gps_l86_m33_breakout_hardware_design_sensor_gnss_l86m33_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Spark Fun GPS Evaluation Board GP 2106 · 55b93e
+- [example_0002](example/example_0002/README.md) · Spark Fun Venus GPS SMA Connector · 565307
+- [example_0003](example/example_0003/README.md) · Adafruit Ultimate GPS · f05798
+- [example_0004](example/example_0004/README.md) · L86-M33 GNSS · f7d9d3
+<!-- pattern-examples:end -->

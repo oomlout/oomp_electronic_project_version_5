@@ -1,29 +1,18 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Host adapter
 
-**5 boards** · 5 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [host_adapter](../../navigation/board_pattern/host_adapter/README.md)
 
-[board_pattern_host_adapter](README.md)
+<!-- square:start -->
+[5 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/host_adapter/README.md) · [AI notes](README_AI.md)
 
-[![Example from dc5b34](../oomp_project_github_adafruit_adafruit_perma_proto_pi_pcbs_adafruit_perma_proto_pi_quarter_size_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_perma_proto_pi_pcbs_adafruit_perma_proto_pi_quarter_size_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Host adapter observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_teensy_3_x_feather_adapter_pcb_adafruit_feather_teensy3_adapter_current/oomp_normalized/presentation/module_square.svg" width="390" alt="44a005 board example">](../board_pattern_host_adapter_teensy/example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/README.md)
+<!-- square:end -->
 
-### Subcategories
+## More specific patterns
 
-- [ethernet](../../navigation/board_pattern/host_adapter/ethernet/README.md)
-- [raspberry_pi](../../navigation/board_pattern/host_adapter/raspberry_pi/README.md)
-- [teensy](../../navigation/board_pattern/host_adapter/teensy/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Perma Proto Pi Quarter Size · dc5b34](../oomp_project_github_adafruit_adafruit_perma_proto_pi_pcbs_adafruit_perma_proto_pi_quarter_size_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_perma_proto_pi_pcbs_adafruit_perma_proto_pi_quarter_size_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Itsy Bitsy Keybow 04 · 71320b](../oomp_project_github_adafruit_adafruit_learning_system_guides_itsy_bitsy_keybow_04_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_learning_system_guides_itsy_bitsy_keybow_04_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [SparkFun Ethernet Adapter for Teensy · faafa7](../oomp_project_github_sparkfun_spark_fun_teensy_ethernet_adapter_teensy_ethernet_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_teensy_ethernet_adapter_teensy_ethernet_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Feather Teensy3 Adapter · 44a005](../oomp_project_github_adafruit_adafruit_teensy_3_x_feather_adapter_pcb_adafruit_feather_teensy3_adapter_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_teensy_3_x_feather_adapter_pcb_adafruit_feather_teensy3_adapter_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Feather Teensy3 Adapter Original · 5c9f01](../oomp_project_github_adafruit_adafruit_teensy_3_x_feather_adapter_pcb_adafruit_feather_teensy3_adapter_original_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_teensy_3_x_feather_adapter_pcb_adafruit_feather_teensy3_adapter_original_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [Ethernet](../../navigation/board_pattern/host_adapter/ethernet/README.md) · 1
+- [Raspberry pi](../../navigation/board_pattern/host_adapter/raspberry_pi/README.md) · 2
+- [Teensy](../../navigation/board_pattern/host_adapter/teensy/README.md) · 2
+<!-- pattern-examples:end -->

@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Seven segment
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [display_controller](../../navigation/board_pattern/display_controller/README.md) / [seven_segment](../../navigation/board_pattern/display_controller/seven_segment/README.md)
 
-[board_pattern_display_controller_seven_segment](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/display_controller/seven_segment/README.md) · [AI notes](README_AI.md)
 
-[![Example from e4f940](../oomp_project_github_sparkfun_open_segment_open_segment_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_open_segment_open_segment_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Seven segment observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_open_segment_open_segment_current/oomp_normalized/presentation/module_square.svg" width="390" alt="e4f940 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/display_controller/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [sparkfun](../../navigation/board_pattern/display_controller/seven_segment/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Open Segment · e4f940](../oomp_project_github_sparkfun_open_segment_open_segment_current/README.md) | [B1](../oomp_project_github_sparkfun_open_segment_open_segment_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Open Segment · e4f940
+<!-- pattern-examples:end -->

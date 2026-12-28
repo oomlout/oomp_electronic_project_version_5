@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Effects
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [effects](../../navigation/board_pattern/audio/effects/README.md)
 
-[board_pattern_audio_effects](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/audio/effects/README.md) · [AI notes](README_AI.md)
 
-[![Example from c56e67](../oomp_project_github_sparkfun_proto_pedal_proto_pedal_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_proto_pedal_proto_pedal_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Effects observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_proto_pedal_proto_pedal_current/oomp_normalized/presentation/module_square.svg" width="390" alt="c56e67 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/audio/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [sparkfun](../../navigation/board_pattern/audio/effects/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Proto Pedal · c56e67](../oomp_project_github_sparkfun_proto_pedal_proto_pedal_current/README.md) | [B1](../oomp_project_github_sparkfun_proto_pedal_proto_pedal_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Proto Pedal · c56e67
+<!-- pattern-examples:end -->

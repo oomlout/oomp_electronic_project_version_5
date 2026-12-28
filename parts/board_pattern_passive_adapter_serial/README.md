@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Serial
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [serial](../../navigation/board_pattern/passive_adapter/serial/README.md)
 
-[board_pattern_passive_adapter_serial](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/passive_adapter/serial/README.md) · [AI notes](README_AI.md)
 
-[![Example from 4c593d](../oomp_project_github_sparkfun_serial_db9_breakout_spark_fun_serial_db9_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_serial_db9_breakout_spark_fun_serial_db9_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Serial observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_serial_db9_breakout_spark_fun_serial_db9_breakout_current/oomp_normalized/presentation/module_square.svg" width="390" alt="4c593d board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/passive_adapter/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [sparkfun](../../navigation/board_pattern/passive_adapter/serial/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Serial DB9 Breakout · 4c593d](../oomp_project_github_sparkfun_serial_db9_breakout_spark_fun_serial_db9_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_serial_db9_breakout_spark_fun_serial_db9_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Spark Fun Serial DB9 Breakout · 4c593d
+<!-- pattern-examples:end -->

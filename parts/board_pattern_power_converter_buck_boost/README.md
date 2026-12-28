@@ -1,25 +1,30 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Buck boost
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [buck_boost](../../navigation/board_pattern/power_converter/buck_boost/README.md)
 
-[board_pattern_power_converter_buck_boost](README.md)
+<!-- square:start -->
+[2 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/power_converter/buck_boost/README.md) · [AI notes](README_AI.md)
 
-[![Example from 7b93a2](../oomp_project_github_sparkfun_buck_boost_spark_fun_buck_boost_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_buck_boost_spark_fun_buck_boost_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Buck boost observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_buck_boost_spark_fun_buck_boost_current/oomp_normalized/presentation/module_square.svg" width="390" alt="7b93a2 board example">](example/example_0002/README.md)
 
-[Parent category](../../navigation/board_pattern/power_converter/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](../../navigation/board_pattern/power_converter/buck_boost/adafruit/README.md)
-- [sparkfun](../../navigation/board_pattern/power_converter/buck_boost/sparkfun/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../navigation/functional_block/connector/README.md) | 2 | 100% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 2 | 100% |
+| [Power circuits](../../navigation/functional_block/power_supply/README.md) | 2 | 100% |
+| [Communication](../../navigation/functional_block/communication/README.md) | 1 | 50% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 1 | 50% |
+| [Rail bypass](../../navigation/functional_block/power_supply/bypass/README.md) | 1 | 50% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Buck Boost · 7b93a2](../oomp_project_github_sparkfun_buck_boost_spark_fun_buck_boost_current/README.md) | [B1](../oomp_project_github_sparkfun_buck_boost_spark_fun_buck_boost_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Verter TPS63060 2 A Boost Buck · 35dcd4](../oomp_project_github_adafruit_adafruit_verter_pcb_adafruit_verter_tps63060_2_a_boost_buck_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_verter_pcb_adafruit_verter_tps63060_2_a_boost_buck_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+## [Examples · 2](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · Adafruit Verter TPS63060 2 A Boost Buck · 35dcd4
+- [example_0002](example/example_0002/README.md) · Spark Fun Buck Boost · 7b93a2
+<!-- pattern-examples:end -->

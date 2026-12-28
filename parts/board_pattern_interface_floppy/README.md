@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Floppy
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [floppy](../../navigation/board_pattern/interface/floppy/README.md)
 
-[board_pattern_interface_floppy](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/interface/floppy/README.md) · [AI notes](README_AI.md)
 
-[![Example from c5824e](../oomp_project_github_adafruit_adafruit_floppy_pcb_floppy_idc_to_smt_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_floppy_pcb_floppy_idc_to_smt_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Floppy observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_floppy_pcb_floppy_idc_to_smt_current/oomp_normalized/presentation/module_square.svg" width="390" alt="c5824e board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/interface/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [adafruit](../../navigation/board_pattern/interface/floppy/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [floppy IDC to SMT · c5824e](../oomp_project_github_adafruit_adafruit_floppy_pcb_floppy_idc_to_smt_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_floppy_pcb_floppy_idc_to_smt_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · floppy IDC to SMT · c5824e
+<!-- pattern-examples:end -->

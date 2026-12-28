@@ -1,31 +1,37 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Adapter
 
-**7 boards** · 7 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [adapter](../../navigation/board_pattern/adapter/README.md)
 
-[board_pattern_adapter](README.md)
+<!-- square:start -->
+[7 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/adapter/README.md) · [AI notes](README_AI.md)
 
-[![Example from 7fec50](../oomp_project_github_sparkfun_audio_jack_breakout_spark_fun_audio_jack_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_audio_jack_breakout_spark_fun_audio_jack_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Adapter observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_sparkfun_blocks_template_block_template_current/oomp_normalized/presentation/module_square.svg" width="390" alt="049b61 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [i2c](../../navigation/board_pattern/adapter/i2c/README.md)
-- [sparkfun](../../navigation/board_pattern/adapter/sparkfun/README.md)
-- [terminal](../../navigation/board_pattern/adapter/terminal/README.md)
+Most frequent functions across 4 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../navigation/functional_block/connector/README.md) | 4 | 100% |
+| [Analog](../../navigation/functional_block/analog/README.md) | 2 | 50% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 2 | 50% |
+| [Level translation](../../navigation/functional_block/level_translation/README.md) | 2 | 50% |
+| [Power circuits](../../navigation/functional_block/power_supply/README.md) | 2 | 50% |
+| [Rail bypass](../../navigation/functional_block/power_supply/bypass/README.md) | 2 | 50% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Audio Jack Breakout · 7fec50](../oomp_project_github_sparkfun_audio_jack_breakout_spark_fun_audio_jack_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_audio_jack_breakout_spark_fun_audio_jack_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Terminal Feather Wing · b3aa8c](../oomp_project_github_adafruit_adafruit_terminal_block_feather_wing_pcb_adafruit_terminal_feather_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_terminal_block_feather_wing_pcb_adafruit_terminal_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Terminal Pi Cowbell for Pico · 5d81ff](../oomp_project_github_adafruit_adafruit_terminal_pi_cowbell_for_pico_adafruit_terminal_pi_cowbell_for_pico_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_terminal_pi_cowbell_for_pico_adafruit_terminal_pi_cowbell_for_pico_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Grove and STEMMA QT Feather Wing · f8fdb2](../oomp_project_github_adafruit_adafruit_grove_and_stemma_qt_feather_wing_pcb_adafruit_grove_and_stemma_qt_feather_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_grove_and_stemma_qt_feather_wing_pcb_adafruit_grove_and_stemma_qt_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Block Template · 049b61](../oomp_project_github_sparkfun_sparkfun_blocks_template_block_template_current/README.md) | [B1](../oomp_project_github_sparkfun_sparkfun_blocks_template_block_template_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Pi Block · 63581b](../oomp_project_github_sparkfun_edison_pi_block_pi_block_current/README.md) | [B1](../oomp_project_github_sparkfun_edison_pi_block_pi_block_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [gator bit · 5d778d](../oomp_project_github_sparkfun_gator_bit_gator_bit_current/README.md) | [B1](../oomp_project_github_sparkfun_gator_bit_gator_bit_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 4](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · Block Template · 049b61
+- [example_0002](example/example_0002/README.md) · gator bit · 5d778d
+- [example_0003](example/example_0003/README.md) · Pi Block · 63581b
+- [example_0004](example/example_0004/README.md) · Spark Fun Audio Jack Breakout · 7fec50
+
+## More specific patterns
+
+- [I²C](../../navigation/board_pattern/adapter/i2c/README.md) · 1
+- [Terminal](../../navigation/board_pattern/adapter/terminal/README.md) · 2
+<!-- pattern-examples:end -->

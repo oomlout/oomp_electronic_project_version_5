@@ -1,28 +1,18 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Mcu module
 
-**4 boards** · 4 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [mcu_module](../../navigation/board_pattern/mcu_module/README.md)
 
-[board_pattern_mcu_module](README.md)
+<!-- square:start -->
+[4 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/mcu_module/README.md) · [AI notes](README_AI.md)
 
-[![Example from 67fd51](../oomp_project_github_sparkfun_spark_fun_artemis_spark_fun_artemis_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_artemis_spark_fun_artemis_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Mcu module observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_micro_mod_esp32_processor_spark_fun_micro_mod_esp32_current/oomp_normalized/presentation/module_square.svg" width="390" alt="14e1bf board example">](../board_pattern_mcu_module_esp32/example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/README.md)
+<!-- square:end -->
 
-### Subcategories
+## More specific patterns
 
-- [bluetooth](../../navigation/board_pattern/mcu_module/bluetooth/README.md)
-- [esp32](../../navigation/board_pattern/mcu_module/esp32/README.md)
-- [teensy](../../navigation/board_pattern/mcu_module/teensy/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Artemis · 67fd51](../oomp_project_github_sparkfun_spark_fun_artemis_spark_fun_artemis_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_artemis_spark_fun_artemis_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Spark Fun Micro Mod ESP32 · 14e1bf](../oomp_project_github_sparkfun_micro_mod_esp32_processor_spark_fun_micro_mod_esp32_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_mod_esp32_processor_spark_fun_micro_mod_esp32_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Micro Mod Teensy · 3339c7](../oomp_project_github_sparkfun_micro_mod_teensy_processor_micro_mod_teensy_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_mod_teensy_processor_micro_mod_teensy_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Micro Mod Teensy Lockable · 521f34](../oomp_project_github_sparkfun_micro_mod_teensy_processor_micro_mod_teensy_lockable_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_mod_teensy_processor_micro_mod_teensy_lockable_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+- [Bluetooth](../../navigation/board_pattern/mcu_module/bluetooth/README.md) · 1
+- [Esp32](../../navigation/board_pattern/mcu_module/esp32/README.md) · 1
+- [Teensy](../../navigation/board_pattern/mcu_module/teensy/README.md) · 2
+<!-- pattern-examples:end -->

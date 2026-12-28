@@ -1,33 +1,33 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Buck
 
-**10 boards** · 10 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [buck](../../navigation/board_pattern/power_converter/buck/README.md)
 
-[board_pattern_power_converter_buck](README.md)
+<!-- square:start -->
+[10 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/power_converter/buck/README.md) · [AI notes](README_AI.md)
 
-[![Example from 92f702](../oomp_project_github_adafruit_adafruit_ap3429_a_pcb_ap3429_3_3_buck_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_ap3429_a_pcb_ap3429_3_3_buck_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Buck observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_lm3671_buck_converter_pcb_adafruit_lm3671_buck_current/oomp_normalized/presentation/module_square.svg" width="390" alt="006fa0 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/power_converter/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](../../navigation/board_pattern/power_converter/buck/adafruit/README.md)
-- [sparkfun](../../navigation/board_pattern/power_converter/buck/sparkfun/README.md)
+Most frequent functions across 10 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../navigation/functional_block/connector/README.md) | 10 | 100% |
+| [Power circuits](../../navigation/functional_block/power_supply/README.md) | 10 | 100% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 5 | 50% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 3 | 30% |
+| [Protection](../../navigation/functional_block/protection/README.md) | 1 | 10% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [AP3429 3.3 Buck · 92f702](../oomp_project_github_adafruit_adafruit_ap3429_a_pcb_ap3429_3_3_buck_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_ap3429_a_pcb_ap3429_3_3_buck_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit LM3671 Buck · 006fa0](../oomp_project_github_adafruit_adafruit_lm3671_buck_converter_pcb_adafruit_lm3671_buck_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_lm3671_buck_converter_pcb_adafruit_lm3671_buck_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit MPM3610 · 2ba6f5](../oomp_project_github_adafruit_adafruit_mpm3610_pcb_adafruit_mpm3610_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_mpm3610_pcb_adafruit_mpm3610_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Buck Regulator AP3429 A 1 V8 · a74c23](../oomp_project_github_sparkfun_spark_fun_buck_regulator_ap3429_a_buck_regulator_ap3429_a_1_v8_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_buck_regulator_ap3429_a_buck_regulator_ap3429_a_1_v8_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Buck Regulator AP3429 A 3 V3 · 9cde42](../oomp_project_github_sparkfun_spark_fun_buck_regulator_ap3429_a_buck_regulator_ap3429_a_3_v3_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_buck_regulator_ap3429_a_buck_regulator_ap3429_a_3_v3_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Baby Buck Regulator AP63203 · 0706d6](../oomp_project_github_sparkfun_buck_regulator_ap63203_spark_fun_baby_buck_regulator_ap63203_current/README.md) | [B1](../oomp_project_github_sparkfun_buck_regulator_ap63203_spark_fun_baby_buck_regulator_ap63203_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Buck Regulator AP63203 · a0ebf4](../oomp_project_github_sparkfun_buck_regulator_ap63203_spark_fun_buck_regulator_ap63203_current/README.md) | [B1](../oomp_project_github_sparkfun_buck_regulator_ap63203_spark_fun_buck_regulator_ap63203_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Spark Fun Buck Regulator AP63357 DV 7 Baby Buck5 V · 778ebc](../oomp_project_github_sparkfun_spark_fun_buck_regulator_ap63357_dv_7_spark_fun_buck_regulator_ap63357_dv_7_baby_buck5_v_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_buck_regulator_ap63357_dv_7_spark_fun_buck_regulator_ap63357_dv_7_baby_buck5_v_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Buck Regulator AP63357 DV 7 Buck5 V · 5d081c](../oomp_project_github_sparkfun_spark_fun_buck_regulator_ap63357_dv_7_spark_fun_buck_regulator_ap63357_dv_7_buck5_v_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_buck_regulator_ap63357_dv_7_spark_fun_buck_regulator_ap63357_dv_7_buck5_v_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Adafruit DC Power BFF · f5aa88](../oomp_project_github_adafruit_adafruit_dc_power_bff_pcb_adafruit_dc_power_bff_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_dc_power_bff_pcb_adafruit_dc_power_bff_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 10](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · Adafruit LM3671 Buck · 006fa0
+- [example_0002](example/example_0002/README.md) · Spark Fun Baby Buck Regulator AP63203 · 0706d6
+- [example_0003](example/example_0003/README.md) · Adafruit MPM3610 · 2ba6f5
+- [example_0004](example/example_0004/README.md) · Spark Fun Buck Regulator AP63357 DV 7 Buck5 V · 5d081c
+- [example_0005](example/example_0005/README.md) · Spark Fun Buck Regulator AP63357 DV 7 Baby Buck5 V · 778ebc
+- [example_0006](example/example_0006/README.md) · AP3429 3.3 Buck · 92f702
+<!-- pattern-examples:end -->

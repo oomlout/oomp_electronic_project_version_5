@@ -1,27 +1,32 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Led driver
 
-**4 boards** · 4 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [led_driver](../../navigation/board_pattern/lighting/led_driver/README.md)
 
-[board_pattern_lighting_led_driver](README.md)
+<!-- square:start -->
+[4 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/lighting/led_driver/README.md) · [AI notes](README_AI.md)
 
-[![Example from a14eab](../oomp_project_github_adafruit_adafruit_tlc5947_pcb_adafruit_tlc5947_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_tlc5947_pcb_adafruit_tlc5947_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Led driver observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_lp55231_breakout_lp55231_breakout_current/oomp_normalized/presentation/module_square.svg" width="390" alt="40c0ec board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/lighting/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](../../navigation/board_pattern/lighting/led_driver/adafruit/README.md)
-- [sparkfun](../../navigation/board_pattern/lighting/led_driver/sparkfun/README.md)
+Most frequent functions across 4 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../navigation/functional_block/connector/README.md) | 4 | 100% |
+| [Lighting](../../navigation/functional_block/lighting/README.md) | 4 | 100% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 3 | 75% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 2 | 50% |
+| [Power circuits](../../navigation/functional_block/power_supply/README.md) | 2 | 50% |
+| [Rail bypass](../../navigation/functional_block/power_supply/bypass/README.md) | 2 | 50% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TLC5947 · a14eab](../oomp_project_github_adafruit_adafruit_tlc5947_pcb_adafruit_tlc5947_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_tlc5947_pcb_adafruit_tlc5947_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun TLC5940 Breakout · 8abfba](../oomp_project_github_sparkfun_led_driver_breakout_tlc5940_spark_fun_tlc5940_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_led_driver_breakout_tlc5940_spark_fun_tlc5940_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [adafruit tlc59711 · fd5afe](../oomp_project_github_adafruit_adafruit_tlc59711_breakout_pcb_adafruit_tlc59711_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_tlc59711_breakout_pcb_adafruit_tlc59711_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [LP55231 breakout · 40c0ec](../oomp_project_github_sparkfun_lp55231_breakout_lp55231_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_lp55231_breakout_lp55231_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 4](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · LP55231 breakout · 40c0ec
+- [example_0002](example/example_0002/README.md) · Spark Fun TLC5940 Breakout · 8abfba
+- [example_0003](example/example_0003/README.md) · Adafruit TLC5947 · a14eab
+- [example_0004](example/example_0004/README.md) · adafruit tlc59711 · fd5afe
+<!-- pattern-examples:end -->

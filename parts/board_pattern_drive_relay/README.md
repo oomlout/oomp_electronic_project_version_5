@@ -1,25 +1,31 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Relay
 
-**3 boards** · 3 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [relay](../../navigation/board_pattern/drive/relay/README.md)
 
-[board_pattern_drive_relay](README.md)
+<!-- square:start -->
+[3 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/drive/relay/README.md) · [AI notes](README_AI.md)
 
-[![Example from fdf268](../oomp_project_github_adafruit_adafruit_relay_feather_wing_pcbs_adafruit_latching_relay_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_relay_feather_wing_pcbs_adafruit_latching_relay_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Relay observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_relay_feather_wing_pcbs_adafruit_relay_feather_wing_current/oomp_normalized/presentation/module_square.svg" width="390" alt="695ff4 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/drive/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](../../navigation/board_pattern/drive/relay/adafruit/README.md)
+Most frequent functions across 3 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../navigation/functional_block/connector/README.md) | 3 | 100% |
+| [Drive](../../navigation/functional_block/drive/README.md) | 3 | 100% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 3 | 100% |
+| [Programming](../../navigation/functional_block/programming/README.md) | 3 | 100% |
+| [Rail bypass](../../navigation/functional_block/power_supply/bypass/README.md) | 2 | 67% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 1 | 33% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Latching Relay Feather Wing · fdf268](../oomp_project_github_adafruit_adafruit_relay_feather_wing_pcbs_adafruit_latching_relay_feather_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_relay_feather_wing_pcbs_adafruit_latching_relay_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Power Relay Wing · acfd49](../oomp_project_github_adafruit_adafruit_power_relay_feather_wing_pcb_adafruit_power_relay_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_power_relay_feather_wing_pcb_adafruit_power_relay_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Relay Feather Wing · 695ff4](../oomp_project_github_adafruit_adafruit_relay_feather_wing_pcbs_adafruit_relay_feather_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_relay_feather_wing_pcbs_adafruit_relay_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 3](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · Adafruit Relay Feather Wing · 695ff4
+- [example_0002](example/example_0002/README.md) · Adafruit Power Relay Wing · acfd49
+- [example_0003](example/example_0003/README.md) · Adafruit Latching Relay Feather Wing · fdf268
+<!-- pattern-examples:end -->

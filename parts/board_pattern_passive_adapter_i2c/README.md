@@ -1,37 +1,34 @@
+<!-- pattern-examples:start -->
+# I²C
 
+[board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [i2c](../../navigation/board_pattern/passive_adapter/i2c/README.md)
 
-<!-- catalogue-blocks:start -->
-# I2c
+<!-- square:start -->
+[14 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/passive_adapter/i2c/README.md) · [AI notes](README_AI.md)
 
-**14 boards** · 14 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="I²C observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_qwiic_shield_for_photon_qwiic_shield_for_photon_current/oomp_normalized/presentation/module_square.svg" width="390" alt="0ae113 board example">](example/example_0001/README.md)
 
-[board_pattern_passive_adapter_i2c](README.md)
+<!-- square:end -->
 
-[![Example from 83930e](../oomp_project_github_adafruit_adafruit_csi_or_dsi_cable_adapter_thingy_pcb_adafruit_csi_or_dsi_cable_adapter_thingy_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_csi_or_dsi_cable_adapter_thingy_pcb_adafruit_csi_or_dsi_cable_adapter_thingy_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../../navigation/board_pattern/passive_adapter/README.md)
+Most frequent functions across 14 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../navigation/functional_block/connector/README.md) | 14 | 100% |
+| [Communication](../../navigation/functional_block/communication/README.md) | 3 | 21% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 3 | 21% |
+| [Input](../../navigation/functional_block/input/README.md) | 2 | 14% |
+| [Power circuits](../../navigation/functional_block/power_supply/README.md) | 2 | 14% |
+| [Protection](../../navigation/functional_block/protection/README.md) | 2 | 14% |
 
-- [adafruit](../../navigation/board_pattern/passive_adapter/i2c/adafruit/README.md)
-- [sparkfun](../../navigation/board_pattern/passive_adapter/i2c/sparkfun/README.md)
+## [Examples · 14](example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit CSI or DSI Cable Adapter Thingy · 83930e](../oomp_project_github_adafruit_adafruit_csi_or_dsi_cable_adapter_thingy_pcb_adafruit_csi_or_dsi_cable_adapter_thingy_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_csi_or_dsi_cable_adapter_thingy_pcb_adafruit_csi_or_dsi_cable_adapter_thingy_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Qwiic Adapter · b7835b](../oomp_project_github_sparkfun_qwiic_adapter_spark_fun_qwiic_adapter_current/README.md) | [B1](../oomp_project_github_sparkfun_qwiic_adapter_spark_fun_qwiic_adapter_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Cobbler Plus · ae7454](../oomp_project_github_adafruit_adafruit_pi_cobber_pcbs_adafruit_cobbler_plus_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_pi_cobber_pcbs_adafruit_cobbler_plus_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit EYESPI Breakout Board · 3ab93e](../oomp_project_github_adafruit_adafruit_eyespi_pcb_adafruit_eyespi_breakout_board_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_eyespi_pcb_adafruit_eyespi_breakout_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit T Cobbler · c389e3](../oomp_project_github_adafruit_adafruit_pi_cobber_pcbs_adafruit_t_cobbler_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_pi_cobber_pcbs_adafruit_t_cobbler_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Dragon Tail · b3985d](../oomp_project_github_adafruit_adafruit_dragon_tail_for_micro_bit_pcb_adafruit_dragon_tail_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_dragon_tail_for_micro_bit_pcb_adafruit_dragon_tail_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [SparkFun HSTX PTH Breakout · e22c11](../oomp_project_github_sparkfun_spark_fun_hstx_pth_breakout_spark_fun_hstx_pth_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_hstx_pth_breakout_spark_fun_hstx_pth_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit T Cobbler Plus · bec89a](../oomp_project_github_adafruit_adafruit_pi_cobber_pcbs_adafruit_t_cobbler_plus_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_pi_cobber_pcbs_adafruit_t_cobbler_plus_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Photon Proto Shield · 4d15a5](../oomp_project_github_sparkfun_photon_proto_shield_photon_proto_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_photon_proto_shield_photon_proto_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic Shield for Arduino Nano · fb812e](../oomp_project_github_sparkfun_qwiic_shield_for_arduino_nano_qwiic_shield_for_arduino_nano_current/README.md) | [B1](../oomp_project_github_sparkfun_qwiic_shield_for_arduino_nano_qwiic_shield_for_arduino_nano_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic Shield for Photon · 0ae113](../oomp_project_github_sparkfun_qwiic_shield_for_photon_qwiic_shield_for_photon_current/README.md) | [B1](../oomp_project_github_sparkfun_qwiic_shield_for_photon_qwiic_shield_for_photon_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic Shield for Teensy · c6327b](../oomp_project_github_sparkfun_qwiic_shield_for_teensy_qwiic_shield_for_teensy_current/README.md) | [B1](../oomp_project_github_sparkfun_qwiic_shield_for_teensy_qwiic_shield_for_teensy_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic Shield for Teensy Extended · c601ee](../oomp_project_github_sparkfun_qwiic_shield_for_teensy_extended_qwiic_shield_for_teensy_extended_current/README.md) | [B1](../oomp_project_github_sparkfun_qwiic_shield_for_teensy_extended_qwiic_shield_for_teensy_extended_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Qwiic Shield for Thing Plus · c3628b](../oomp_project_github_sparkfun_qwiic_shield_for_thing_plus_qwiic_shield_for_thing_plus_current/README.md) | [B1](../oomp_project_github_sparkfun_qwiic_shield_for_thing_plus_qwiic_shield_for_thing_plus_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Qwiic Shield for Photon · 0ae113
+- [example_0002](example/example_0002/README.md) · Adafruit EYESPI Breakout Board · 3ab93e
+- [example_0003](example/example_0003/README.md) · Photon Proto Shield · 4d15a5
+- [example_0004](example/example_0004/README.md) · Adafruit CSI or DSI Cable Adapter Thingy · 83930e
+- [example_0005](example/example_0005/README.md) · Adafruit Cobbler Plus · ae7454
+- [example_0006](example/example_0006/README.md) · Adafruit Dragon Tail · b3985d
+<!-- pattern-examples:end -->

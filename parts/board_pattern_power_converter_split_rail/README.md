@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Split rail
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [split_rail](../../navigation/board_pattern/power_converter/split_rail/README.md)
 
-[board_pattern_power_converter_split_rail](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/power_converter/split_rail/README.md) · [AI notes](README_AI.md)
 
-[![Example from e3d0a2](../oomp_project_github_adafruit_adafruit_tps65131_split_power_supply_pcb_adafruit_tps65131_split_power_supply_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_tps65131_split_power_supply_pcb_adafruit_tps65131_split_power_supply_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Split rail observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_tps65131_split_power_supply_pcb_adafruit_tps65131_split_power_supply_current/oomp_normalized/presentation/module_square.svg" width="390" alt="e3d0a2 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/power_converter/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [adafruit](../../navigation/board_pattern/power_converter/split_rail/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TPS65131 Split Power Supply · e3d0a2](../oomp_project_github_adafruit_adafruit_tps65131_split_power_supply_pcb_adafruit_tps65131_split_power_supply_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_tps65131_split_power_supply_pcb_adafruit_tps65131_split_power_supply_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Adafruit TPS65131 Split Power Supply · e3d0a2
+<!-- pattern-examples:end -->

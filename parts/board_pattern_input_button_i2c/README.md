@@ -1,23 +1,16 @@
+<!-- pattern-examples:start -->
+# I²C
 
+[board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [button](../../navigation/board_pattern/input/button/README.md) / [i2c](../../navigation/board_pattern/input/button/i2c/README.md)
 
-<!-- catalogue-blocks:start -->
-# I2c
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/input/button/i2c/README.md) · [AI notes](README_AI.md)
 
-**1 boards** · 1 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="I²C observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_qwiic_button_qwiic_button_current/oomp_normalized/presentation/module_square.svg" width="390" alt="27913e board example">](example/example_0001/README.md)
 
-[board_pattern_input_button_i2c](README.md)
+<!-- square:end -->
 
-[![Example from 27913e](../oomp_project_github_sparkfun_qwiic_button_qwiic_button_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_qwiic_button_qwiic_button_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](example/README.md)
 
-[Parent category](../../navigation/board_pattern/input/button/README.md)
-
-### Subcategories
-
-- [sparkfun](../../navigation/board_pattern/input/button/i2c/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic Button · 27913e](../oomp_project_github_sparkfun_qwiic_button_qwiic_button_current/README.md) | [B1](../oomp_project_github_sparkfun_qwiic_button_qwiic_button_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Qwiic Button · 27913e
+<!-- pattern-examples:end -->

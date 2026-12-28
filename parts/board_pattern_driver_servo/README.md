@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Servo
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [servo](../../navigation/board_pattern/driver/servo/README.md)
 
-[board_pattern_driver_servo](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/driver/servo/README.md) · [AI notes](README_AI.md)
 
-[![Example from 0a0dcc](../oomp_project_github_sparkfun_pi_servo_hat_pi_servo_p_hat_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_pi_servo_hat_pi_servo_p_hat_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Servo observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_pi_servo_hat_pi_servo_p_hat_current/oomp_normalized/presentation/module_square.svg" width="390" alt="0a0dcc board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/driver/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [sparkfun](../../navigation/board_pattern/driver/servo/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Pi Servo p HAT · 0a0dcc](../oomp_project_github_sparkfun_pi_servo_hat_pi_servo_p_hat_current/README.md) | [B1](../oomp_project_github_sparkfun_pi_servo_hat_pi_servo_p_hat_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Pi Servo p HAT · 0a0dcc
+<!-- pattern-examples:end -->

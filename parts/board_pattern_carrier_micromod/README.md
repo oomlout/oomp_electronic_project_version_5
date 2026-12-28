@@ -1,32 +1,34 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Micromod
 
-**10 boards** · 10 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [carrier](../../navigation/board_pattern/carrier/README.md) / [micromod](../../navigation/board_pattern/carrier/micromod/README.md)
 
-[board_pattern_carrier_micromod](README.md)
+<!-- square:start -->
+[10 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/carrier/micromod/README.md) · [AI notes](README_AI.md)
 
-[![Example from 336e10](../oomp_project_github_sparkfun_micro_mod_qwiic_carrier_mm_qwiic_carrier_double_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_micro_mod_qwiic_carrier_mm_qwiic_carrier_double_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Micromod observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_micro_mod_data_logging_carrier_micro_mod_datalogging_carrier_board_current/oomp_normalized/presentation/module_square.svg" width="390" alt="0833c8 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/carrier/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [sparkfun](../../navigation/board_pattern/carrier/micromod/sparkfun/README.md)
+Most frequent functions across 10 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Battery](../../navigation/functional_block/battery/README.md) | 10 | 100% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 10 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 10 | 100% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 10 | 100% |
+| [Power circuits](../../navigation/functional_block/power_supply/README.md) | 10 | 100% |
+| [Programming](../../navigation/functional_block/programming/README.md) | 10 | 100% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [MM Qwiic Carrier Double · 336e10](../oomp_project_github_sparkfun_micro_mod_qwiic_carrier_mm_qwiic_carrier_double_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_mod_qwiic_carrier_mm_qwiic_carrier_double_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [MM Qwiic Carrier Single · 1ca519](../oomp_project_github_sparkfun_micro_mod_qwiic_carrier_mm_qwiic_carrier_single_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_mod_qwiic_carrier_mm_qwiic_carrier_single_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [MM Mikro BUS Carrier · 1452b7](../oomp_project_github_sparkfun_micro_mod_mikro_bus_carrier_board_mm_mikro_bus_carrier_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_mod_mikro_bus_carrier_board_mm_mikro_bus_carrier_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Main Board Double · 2ba73a](../oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_double_spark_fun_main_board_double_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_double_spark_fun_main_board_double_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Main Board Single · 6fc0aa](../oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_single_spark_fun_main_board_single_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_single_spark_fun_main_board_single_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Machine Learning MM Carrier · c7b93c](../oomp_project_github_sparkfun_micro_mod_machine_learning_carrier_machine_learning_mm_carrier_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_mod_machine_learning_carrier_machine_learning_mm_carrier_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Micro Mod Weather Carrier · 58bfda](../oomp_project_github_sparkfun_micro_mod_weather_carrier_board_micro_mod_weather_carrier_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_mod_weather_carrier_board_micro_mod_weather_carrier_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Micro Mod ATP Carrier Board · b48389](../oomp_project_github_sparkfun_micro_mod_atp_carrier_board_micro_mod_atp_carrier_board_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_mod_atp_carrier_board_micro_mod_atp_carrier_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Micro Mod ATP Constellation · 847aee](../oomp_project_github_sparkfun_micro_mod_atp_carrier_board_promo_constellation_micro_mod_atp_constellation_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_mod_atp_carrier_board_promo_constellation_micro_mod_atp_constellation_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Micro Mod Datalogging Carrier Board · 0833c8](../oomp_project_github_sparkfun_micro_mod_data_logging_carrier_micro_mod_datalogging_carrier_board_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_mod_data_logging_carrier_micro_mod_datalogging_carrier_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 10](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · Micro Mod Datalogging Carrier Board · 0833c8
+- [example_0002](example/example_0002/README.md) · MM Mikro BUS Carrier · 1452b7
+- [example_0003](example/example_0003/README.md) · MM Qwiic Carrier Single · 1ca519
+- [example_0004](example/example_0004/README.md) · Spark Fun Main Board Double · 2ba73a
+- [example_0005](example/example_0005/README.md) · MM Qwiic Carrier Double · 336e10
+- [example_0006](example/example_0006/README.md) · Micro Mod Weather Carrier · 58bfda
+<!-- pattern-examples:end -->

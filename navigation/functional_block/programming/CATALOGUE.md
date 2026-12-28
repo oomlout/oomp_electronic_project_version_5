@@ -13,7 +13,7 @@
 - [Debug bias](debug_bias/README.md)
 - [Debug controller](debug_controller/README.md)
 - [Debug port](debug_port/README.md)
-- [Isp](isp/README.md)
+- [ISP](isp/README.md)
 - [Reset](reset/README.md)
 - [Reset bias](reset_bias/README.md)
 - [Reset series](reset_series/README.md)

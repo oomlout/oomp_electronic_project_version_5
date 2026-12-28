@@ -1,24 +1,30 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Parallel
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [display_adapter](../../navigation/board_pattern/display_adapter/README.md) / [parallel](../../navigation/board_pattern/display_adapter/parallel/README.md)
 
-[board_pattern_display_adapter_parallel](README.md)
+<!-- square:start -->
+[2 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/display_adapter/parallel/README.md) · [AI notes](README_AI.md)
 
-[![Example from 5a22eb](../oomp_project_github_adafruit_adafruit_40_pin_tft_friend_adafruit_40pin_tft_friend_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_40_pin_tft_friend_adafruit_40pin_tft_friend_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Parallel observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_40_pin_tft_friend_adafruit_40pin_tft_friend_current/oomp_normalized/presentation/module_square.svg" width="390" alt="5a22eb board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/display_adapter/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](../../navigation/board_pattern/display_adapter/parallel/adafruit/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../navigation/functional_block/connector/README.md) | 2 | 100% |
+| [Rail bypass](../../navigation/functional_block/power_supply/bypass/README.md) | 2 | 100% |
+| [Analog](../../navigation/functional_block/analog/README.md) | 1 | 50% |
+| [Drive](../../navigation/functional_block/drive/README.md) | 1 | 50% |
+| [Power circuits](../../navigation/functional_block/power_supply/README.md) | 1 | 50% |
+| [Clock](../../navigation/functional_block/clock/README.md) | 1 | 50% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit 40pin TFT friend · 5a22eb](../oomp_project_github_adafruit_adafruit_40_pin_tft_friend_adafruit_40pin_tft_friend_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_40_pin_tft_friend_adafruit_40pin_tft_friend_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit 50pin to 40pin TFT with AR1100 Adapter · 9d2db0](../oomp_project_github_adafruit_adafruit_50pin_to_40pin_tft_with_ar1100_adapter_pcb_adafruit_50pin_to_40pin_tft_with_ar1100_adapter_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_50pin_to_40pin_tft_with_ar1100_adapter_pcb_adafruit_50pin_to_40pin_tft_with_ar1100_adapter_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 2](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · Adafruit 40pin TFT friend · 5a22eb
+- [example_0002](example/example_0002/README.md) · Adafruit 50pin to 40pin TFT with AR1100 Adapter · 9d2db0
+<!-- pattern-examples:end -->

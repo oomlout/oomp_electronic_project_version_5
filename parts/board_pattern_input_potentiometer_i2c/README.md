@@ -1,25 +1,30 @@
+<!-- pattern-examples:start -->
+# I²C
 
+[board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [potentiometer](../../navigation/board_pattern/input/potentiometer/README.md) / [i2c](../../navigation/board_pattern/input/potentiometer/i2c/README.md)
 
-<!-- catalogue-blocks:start -->
-# I2c
+<!-- square:start -->
+[2 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/input/potentiometer/i2c/README.md) · [AI notes](README_AI.md)
 
-**2 boards** · 2 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="I²C observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_soldered_electronics_slider_potentiometer_breakout_with_easy_c_hardware_design_input_slider_potentiometer_easyc_current/oomp_normalized/presentation/module_square.svg" width="390" alt="a43969 board example">](example/example_0001/README.md)
 
-[board_pattern_input_potentiometer_i2c](README.md)
+<!-- square:end -->
 
-[![Example from a43969](../oomp_project_github_soldered_electronics_slider_potentiometer_breakout_with_easy_c_hardware_design_input_slider_potentiometer_easyc_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_soldered_electronics_slider_potentiometer_breakout_with_easy_c_hardware_design_input_slider_potentiometer_easyc_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../../navigation/board_pattern/input/potentiometer/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Communication](../../navigation/functional_block/communication/README.md) | 2 | 100% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 2 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 2 | 100% |
+| [Controller](../../navigation/functional_block/controller/README.md) | 2 | 100% |
+| [Input](../../navigation/functional_block/input/README.md) | 2 | 100% |
+| [Programming](../../navigation/functional_block/programming/README.md) | 2 | 100% |
 
-- [adafruit](../../navigation/board_pattern/input/potentiometer/i2c/adafruit/README.md)
-- [soldered_electronics](../../navigation/board_pattern/input/potentiometer/i2c/soldered_electronics/README.md)
+## [Examples · 2](example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Slider Potentiometer easyC · a43969](../oomp_project_github_soldered_electronics_slider_potentiometer_breakout_with_easy_c_hardware_design_input_slider_potentiometer_easyc_current/README.md) | [B1](../oomp_project_github_soldered_electronics_slider_potentiometer_breakout_with_easy_c_hardware_design_input_slider_potentiometer_easyc_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Neo Slider · c12373](../oomp_project_github_adafruit_adafruit_neo_slider_pcb_adafruit_neo_slider_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_slider_pcb_adafruit_neo_slider_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_003 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Slider Potentiometer easyC · a43969
+- [example_0002](example/example_0002/README.md) · Adafruit Neo Slider · c12373
+<!-- pattern-examples:end -->

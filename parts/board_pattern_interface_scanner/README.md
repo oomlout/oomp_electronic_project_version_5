@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Scanner
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [scanner](../../navigation/board_pattern/interface/scanner/README.md)
 
-[board_pattern_interface_scanner](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/interface/scanner/README.md) · [AI notes](README_AI.md)
 
-[![Example from 5e9350](../oomp_project_github_sparkfun_2_d_barcode_scanner_breakout_2_dbarcode_scanner_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_2_d_barcode_scanner_breakout_2_dbarcode_scanner_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Scanner observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_2_d_barcode_scanner_breakout_2_dbarcode_scanner_current/oomp_normalized/presentation/module_square.svg" width="390" alt="5e9350 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/interface/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [sparkfun](../../navigation/board_pattern/interface/scanner/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [2 DBarcode Scanner · 5e9350](../oomp_project_github_sparkfun_2_d_barcode_scanner_breakout_2_dbarcode_scanner_current/README.md) | [B1](../oomp_project_github_sparkfun_2_d_barcode_scanner_breakout_2_dbarcode_scanner_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · 2 DBarcode Scanner · 5e9350
+<!-- pattern-examples:end -->

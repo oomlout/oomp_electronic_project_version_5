@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Floppy
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [floppy](../../navigation/board_pattern/passive_adapter/floppy/README.md)
 
-[board_pattern_passive_adapter_floppy](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/passive_adapter/floppy/README.md) · [AI notes](README_AI.md)
 
-[![Example from 6e57e9](../oomp_project_github_adafruit_adafruit_floppy_pcb_floppy_featherwing_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_floppy_pcb_floppy_featherwing_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Floppy observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_floppy_pcb_floppy_featherwing_current/oomp_normalized/presentation/module_square.svg" width="390" alt="6e57e9 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/passive_adapter/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [adafruit](../../navigation/board_pattern/passive_adapter/floppy/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [floppy featherwing · 6e57e9](../oomp_project_github_adafruit_adafruit_floppy_pcb_floppy_featherwing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_floppy_pcb_floppy_featherwing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · floppy featherwing · 6e57e9
+<!-- pattern-examples:end -->

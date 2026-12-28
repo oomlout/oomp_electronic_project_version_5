@@ -1,0 +1,33 @@
+<!-- pattern-examples:start -->
+# Adafruit I2 C to 8 Channel Solenoid Driver · example_0001
+
+[board_pattern_driver_solenoid](../../README.md) · [Compare examples](../README.md) · [Project](../../../oomp_project_github_adafruit_adafruit_i2_c_to_8_channel_solenoid_driver_pcb_adafruit_i2_c_to_8_channel_solenoid_driver_current/README.md#inside-the-board) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8e789c)
+
+[<img src="../../../oomp_project_github_adafruit_adafruit_i2_c_to_8_channel_solenoid_driver_pcb_adafruit_i2_c_to_8_channel_solenoid_driver_current/oomp_normalized/presentation/module_square.svg" width="540" alt="8e789c modules">](../../../oomp_project_github_adafruit_adafruit_i2_c_to_8_channel_solenoid_driver_pcb_adafruit_i2_c_to_8_channel_solenoid_driver_current/README.md#inside-the-board)
+
+Source · adafruit · 8e789c · partial
+
+[Record](working.yaml) · [Analysis](../../../oomp_project_github_adafruit_adafruit_i2_c_to_8_channel_solenoid_driver_pcb_adafruit_i2_c_to_8_channel_solenoid_driver_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+## Inside this example
+
+Select a block number to see its numbered circuit example and source references.
+
+| Function | Implementation | Blocks |
+|---|---|---|
+| [Solenoid](../../../../navigation/functional_block/drive/solenoid/README.md) | 8 × AO3406 | [B1](../../../functional_block_drive_solenoid/example/example_0001/README.md), [B2](../../../functional_block_drive_solenoid/example/example_0002/README.md), [B3](../../../functional_block_drive_solenoid/example/example_0003/README.md), [B4](../../../functional_block_drive_solenoid/example/example_0004/README.md), [B5](../../../functional_block_drive_solenoid/example/example_0005/README.md), [B6](../../../functional_block_drive_solenoid/example/example_0006/README.md), [B7](../../../functional_block_drive_solenoid/example/example_0007/README.md), [B8](../../../functional_block_drive_solenoid/example/example_0008/README.md) |
+| [I²C · JST SH](../../../../navigation/functional_block/connector/i2c/jst/sh/1_mm/README.md) | CONN3 · 4 pads · 1 mm | [B9](../../../functional_block_connector_i2c_stemma_qt/example/example_0112/README.md) |
+| [Resistor network](../../../../navigation/functional_block/configuration/resistor_network/README.md) | 2 × 10K Pack | [B10](../../../functional_block_configuration_resistor_network/example/example_0169/README.md), [B11](../../../functional_block_configuration_resistor_network/example/example_0170/README.md) |
+| [Activity](../../../../navigation/functional_block/indicator/activity/README.md) | 8 × RED | [B12](../../../functional_block_indicator_activity/example/example_0201/README.md), [B13](../../../functional_block_indicator_activity/example/example_0202/README.md), [B14](../../../functional_block_indicator_activity/example/example_0203/README.md), [B15](../../../functional_block_indicator_activity/example/example_0204/README.md), [B16](../../../functional_block_indicator_activity/example/example_0205/README.md), [B17](../../../functional_block_indicator_activity/example/example_0206/README.md), [B18](../../../functional_block_indicator_activity/example/example_0207/README.md), [B19](../../../functional_block_indicator_activity/example/example_0208/README.md) |
+| [Capacitor](../../../../navigation/functional_block/analog/capacitor/README.md) | C4 · 22uF/35V | [B20](../../../functional_block_analog_capacitor/example/example_0337/README.md) |
+| [Rail bias](../../../../navigation/functional_block/analog/rail_bias/README.md) | 8 × 10K | [B21](../../../functional_block_analog_rail_bias/example/example_0415/README.md), [B22](../../../functional_block_analog_rail_bias/example/example_0416/README.md), [B23](../../../functional_block_analog_rail_bias/example/example_0417/README.md), [B24](../../../functional_block_analog_rail_bias/example/example_0418/README.md), [B25](../../../functional_block_analog_rail_bias/example/example_0419/README.md), [B26](../../../functional_block_analog_rail_bias/example/example_0420/README.md), [B27](../../../functional_block_analog_rail_bias/example/example_0421/README.md), [B28](../../../functional_block_analog_rail_bias/example/example_0422/README.md) |
+| [Address](../../../../navigation/functional_block/configuration/address/README.md) | 2 × SOLDERJUMPER | [B29](../../../functional_block_configuration_address/example/example_0056/README.md), [B30](../../../functional_block_configuration_address/example/example_0057/README.md) |
+| [Strap](../../../../navigation/functional_block/configuration/strap/README.md) | SOLDERJUMPER · SOLDERJUMPERCLOSED | [B31](../../../functional_block_configuration_strap/example/example_0208/README.md), [B32](../../../functional_block_configuration_strap/example/example_0209/README.md) |
+| [Data only header](../../../../navigation/functional_block/connector/data/header/2_54_mm/README.md) | JP4 · 4 pads · 2.54 mm | [B33](../../../functional_block_connector_header/example/example_0703/README.md) |
+| [GPIO header](../../../../navigation/functional_block/connector/gpio/header/2_54_mm/README.md) | JP6 · 8 pads · 2.54 mm | [B34](../../../functional_block_connector_header/example/example_0704/README.md) |
+| [Return only header](../../../../navigation/functional_block/connector/ground/header/2_54_mm/README.md) | JP7 · 8 pads · 2.54 mm | [B35](../../../functional_block_connector_header/example/example_0705/README.md) |
+| [Terminal](../../../../navigation/functional_block/connector/terminal/README.md) | 2 × 8p 2.54mm Terminal · 2p 3.5mm Terminal | [B36](../../../functional_block_connector_terminal/example/example_0078/README.md), [B37](../../../functional_block_connector_terminal/example/example_0079/README.md), [B38](../../../functional_block_connector_terminal/example/example_0080/README.md) |
+| [Status](../../../../navigation/functional_block/indicator/status/README.md) | D1 · GREEN | [B39](../../../functional_block_indicator_status/example/example_0164/README.md) |
+| [Io expander](../../../../navigation/functional_block/interface/io_expander/mcp23017/README.md) | IC1 · MCP23017ML | [B40](../../../functional_block_interface_io_expander_mcp23017/example/example_0001/README.md) |
+| [VCC rail bypass](../../../../navigation/functional_block/power_supply/bypass/README.md) | 2 × 10uF · 0.1uF | [B41](../../../functional_block_power_supply_bypass/example/example_0535/README.md), [B42](../../../functional_block_power_supply_bypass/example/example_0536/README.md), [B43](../../../functional_block_power_supply_bypass/example/example_0537/README.md) |
+<!-- pattern-examples:end -->

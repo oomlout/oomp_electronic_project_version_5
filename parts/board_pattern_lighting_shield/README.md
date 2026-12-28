@@ -1,26 +1,17 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Lighting shield
 
-**3 boards** · 3 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [lighting_shield](../../navigation/board_pattern/lighting_shield/README.md)
 
-[board_pattern_lighting_shield](README.md)
+<!-- square:start -->
+[3 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/lighting_shield/README.md) · [AI notes](README_AI.md)
 
-[![Example from a2b68b](../oomp_project_github_adafruit_adafruit_neo_pixel_feather_wing_pcb_adafruit_neo_pixel_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_neo_pixel_feather_wing_pcb_adafruit_neo_pixel_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Lighting shield observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_m0_wing_current/oomp_normalized/presentation/module_square.svg" width="390" alt="9c7a1f board example">](../board_pattern_lighting_shield_parallel/example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/README.md)
+<!-- square:end -->
 
-### Subcategories
+## More specific patterns
 
-- [addressable](../../navigation/board_pattern/lighting_shield/addressable/README.md)
-- [parallel](../../navigation/board_pattern/lighting_shield/parallel/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Neo Pixel Feather Wing · a2b68b](../oomp_project_github_adafruit_adafruit_neo_pixel_feather_wing_pcb_adafruit_neo_pixel_feather_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_pixel_feather_wing_pcb_adafruit_neo_pixel_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Neo PXL8 M0 Wing · 9c7a1f](../oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_m0_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_m0_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Neo PXL8 M4 Wing · c3a957](../oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_m4_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_m4_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [Addressable](../../navigation/board_pattern/lighting_shield/addressable/README.md) · 1
+- [Parallel](../../navigation/board_pattern/lighting_shield/parallel/README.md) · 2
+<!-- pattern-examples:end -->

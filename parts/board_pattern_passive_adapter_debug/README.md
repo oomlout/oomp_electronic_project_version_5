@@ -1,24 +1,26 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Debug
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [debug](../../navigation/board_pattern/passive_adapter/debug/README.md)
 
-[board_pattern_passive_adapter_debug](README.md)
+<!-- square:start -->
+[2 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/passive_adapter/debug/README.md) · [AI notes](README_AI.md)
 
-[![Example from a549fc](../oomp_project_github_adafruit_adafruit_isp_swd_and_jtag_breakout_pcbs_adafruit_jtag_to_swd_adapter_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_isp_swd_and_jtag_breakout_pcbs_adafruit_jtag_to_swd_adapter_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Debug observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_isp_swd_and_jtag_breakout_pcbs_adafruit_swd_breakout_current/oomp_normalized/presentation/module_square.svg" width="390" alt="8f77e9 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/passive_adapter/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](../../navigation/board_pattern/passive_adapter/debug/adafruit/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Programming](../../navigation/functional_block/programming/README.md) | 2 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 1 | 50% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit JTAG to SWD Adapter · a549fc](../oomp_project_github_adafruit_adafruit_isp_swd_and_jtag_breakout_pcbs_adafruit_jtag_to_swd_adapter_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_isp_swd_and_jtag_breakout_pcbs_adafruit_jtag_to_swd_adapter_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit SWD Breakout · 8f77e9](../oomp_project_github_adafruit_adafruit_isp_swd_and_jtag_breakout_pcbs_adafruit_swd_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_isp_swd_and_jtag_breakout_pcbs_adafruit_swd_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 2](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · Adafruit SWD Breakout · 8f77e9
+- [example_0002](example/example_0002/README.md) · Adafruit JTAG to SWD Adapter · a549fc
+<!-- pattern-examples:end -->

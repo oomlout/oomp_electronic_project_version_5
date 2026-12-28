@@ -1,110 +1,50 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Input
 
-**73 boards** · 73 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md)
 
-[board_pattern_input](README.md)
+<!-- square:start -->
+[73 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/input/README.md) · [AI notes](README_AI.md)
 
-[![Example from 17a6a7](../oomp_project_github_adafruit_adafruit_mini_analog_thumbstick_breakout_pcb_adafruit_mini_analog_thumbstick_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_mini_analog_thumbstick_breakout_pcb_adafruit_mini_analog_thumbstick_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Input observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_standalone_capacitive_sensor_pcb_adafruit_at42_qt1070_breakout_current/oomp_normalized/presentation/module_square.svg" width="390" alt="05aa0a board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](../../navigation/board_pattern/input/adafruit/README.md)
-- [arcade](../../navigation/board_pattern/input/arcade/README.md)
-- [button](../../navigation/board_pattern/input/button/README.md)
-- [encoder](../../navigation/board_pattern/input/encoder/README.md)
-- [game](../../navigation/board_pattern/input/game/README.md)
-- [gamepad](../../navigation/board_pattern/input/gamepad/README.md)
-- [i2c](../../navigation/board_pattern/input/i2c/README.md)
-- [infrared](../../navigation/board_pattern/input/infrared/README.md)
-- [joystick](../../navigation/board_pattern/input/joystick/README.md)
-- [keypad](../../navigation/board_pattern/input/keypad/README.md)
-- [potentiometer](../../navigation/board_pattern/input/potentiometer/README.md)
-- [shield](../../navigation/board_pattern/input/shield/README.md)
-- [soldered_electronics](../../navigation/board_pattern/input/soldered_electronics/README.md)
-- [sparkfun](../../navigation/board_pattern/input/sparkfun/README.md)
-- [touch](../../navigation/board_pattern/input/touch/README.md)
-- [trackball](../../navigation/board_pattern/input/trackball/README.md)
+Most frequent functions across 31 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../navigation/functional_block/connector/README.md) | 31 | 100% |
+| [Input](../../navigation/functional_block/input/README.md) | 31 | 100% |
+| [Analog](../../navigation/functional_block/analog/README.md) | 11 | 35% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 10 | 32% |
+| [Rail bypass](../../navigation/functional_block/power_supply/bypass/README.md) | 5 | 16% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 5 | 16% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Mini Analog Thumbstick · 17a6a7](../oomp_project_github_adafruit_adafruit_mini_analog_thumbstick_breakout_pcb_adafruit_mini_analog_thumbstick_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_mini_analog_thumbstick_breakout_pcb_adafruit_mini_analog_thumbstick_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Neo Pot Breakout · 49c7e7](../oomp_project_github_adafruit_adafruit_neo_pot_pcb_adafruit_neo_pot_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_pot_pcb_adafruit_neo_pot_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit PB86 Breakout · 26dbaa](../oomp_project_github_adafruit_adafruit_pb86_breakout_pcb_adafruit_pb86_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_pb86_breakout_pcb_adafruit_pb86_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [JST2 switch · 2a4232](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_jst2_switch_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_jst2_switch_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Nav Switch Breakout · 892843](../oomp_project_github_sparkfun_navigation_switch_breakout_nav_switch_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_navigation_switch_breakout_nav_switch_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Rotary Switch Breakout · 39e6ce](../oomp_project_github_sparkfun_rotary_switch_breakout_rotary_switch_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_rotary_switch_breakout_rotary_switch_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun 5 Way Tactile Switch Breakout · 46431a](../oomp_project_github_sparkfun_5_way_tactile_switch_breakout_spark_fun_5_way_tactile_switch_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_5_way_tactile_switch_breakout_spark_fun_5_way_tactile_switch_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Cherry MX Switch Breakout · f6d889](../oomp_project_github_sparkfun_cherry_mx_switch_breakout_spark_fun_cherry_mx_switch_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_cherry_mx_switch_breakout_spark_fun_cherry_mx_switch_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [2-Axis Joystick Breakout · ca582c](../oomp_project_github_adafruit_2_axis_joystick_breakout_board_with_mounting_holes_2_axis_joystick_current/README.md) | [B1](../oomp_project_github_adafruit_2_axis_joystick_breakout_board_with_mounting_holes_2_axis_joystick_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit ANO Rotary Encoder Breakout · ce15bc](../oomp_project_github_adafruit_adafruit_ano_rotary_navigation_encoder_breakout_pcb_adafruit_ano_rotary_encoder_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_ano_rotary_navigation_encoder_breakout_pcb_adafruit_ano_rotary_encoder_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Neo Key BFF · ea3f5a](../oomp_project_github_adafruit_adafruit_neo_key_bff_pcb_adafruit_neo_key_bff_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_key_bff_pcb_adafruit_neo_key_bff_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Neo Key Breakout · 0de47f](../oomp_project_github_adafruit_adafruit_neo_key_breakout_pcb_adafruit_neo_key_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_key_breakout_pcb_adafruit_neo_key_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Neo Key CHOC Socket Breakout · 65a686](../oomp_project_github_adafruit_adafruit_neo_key_choc_breakout_pcb_adafruit_neo_key_choc_socket_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_key_choc_breakout_pcb_adafruit_neo_key_choc_socket_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Pi GRRL Button PCB · bfcb4b](../oomp_project_github_adafruit_adafruit_pi_grrl_pcb_pi_grrl_button_pcb_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_pi_grrl_pcb_pi_grrl_button_pcb_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Pi GRRL Zero buttonpad · 31f777](../oomp_project_github_adafruit_adafruit_pi_grrl_pcb_pi_grrl_zero_buttonpad_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_pi_grrl_pcb_pi_grrl_zero_buttonpad_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [joy button pcb · 37e80f](../oomp_project_github_adafruit_adafruit_learning_system_guides_joy_button_pcb_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_learning_system_guides_joy_button_pcb_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Button LED Breakout · 33eb21](../oomp_project_github_sparkfun_led_tactile_button_breakout_button_led_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_led_tactile_button_breakout_button_led_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [MPR121 Cap Touch Keypad · 94dbeb](../oomp_project_github_sparkfun_mpr121_capacitive_touch_keypad_mpr121_cap_touch_keypad_current/README.md) | [B1](../oomp_project_github_sparkfun_mpr121_capacitive_touch_keypad_mpr121_cap_touch_keypad_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Papilio Button LED Wing · 98fb58](../oomp_project_github_sparkfun_papilio_button_led_wing_papilio_button_led_wing_current/README.md) | [B1](../oomp_project_github_sparkfun_papilio_button_led_wing_papilio_button_led_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Rotary Switch Potentiometer · e2dc1f](../oomp_project_github_sparkfun_rotary_switch_potentiometer_rotary_switch_potentiometer_current/README.md) | [B1](../oomp_project_github_sparkfun_rotary_switch_potentiometer_rotary_switch_potentiometer_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Lily Pad Button · 1ec6dc](../oomp_project_github_sparkfun_lily_pad_button_board_spark_fun_lily_pad_button_current/README.md) | [B1](../oomp_project_github_sparkfun_lily_pad_button_board_spark_fun_lily_pad_button_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Rotary Encoder Illuminated · e77461](../oomp_project_github_sparkfun_rotary_encoder_breakout_illuminated_spark_fun_rotary_encoder_illuminated_current/README.md) | [B1](../oomp_project_github_sparkfun_rotary_encoder_breakout_illuminated_spark_fun_rotary_encoder_illuminated_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [gator Bytes button board · 73382d](../oomp_project_github_sparkfun_gator_control_gator_bytes_button_board_current/README.md) | [B1](../oomp_project_github_sparkfun_gator_control_gator_bytes_button_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Lily Pad reed · f84158](../oomp_project_github_sparkfun_lily_pad_reed_switch_lily_pad_reed_current/README.md) | [B1](../oomp_project_github_sparkfun_lily_pad_reed_switch_lily_pad_reed_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [logic Blocks Input · 8fa362](../oomp_project_github_sparkfun_logic_blocks_logic_blocks_input_current/README.md) | [B1](../oomp_project_github_sparkfun_logic_blocks_logic_blocks_input_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Roller Encoder Breakout · 6244e9](../oomp_project_github_sparkfun_spark_fun_roller_encoder_breakout_roller_encoder_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_roller_encoder_breakout_roller_encoder_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Slider Potentiometer · 581604](../oomp_project_github_soldered_electronics_slider_potentiometer_breakout_hardware_design_input_slider_potentiometer_current/README.md) | [B1](../oomp_project_github_soldered_electronics_slider_potentiometer_breakout_hardware_design_input_slider_potentiometer_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit TCA8418 · a4685d](../oomp_project_github_adafruit_adafruit_tca8418_pcb_adafruit_tca8418_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_tca8418_pcb_adafruit_tca8418_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Trellis 4x4 3mm HT16 K33 · 8e0c24](../oomp_project_github_adafruit_adafruit_trellis_adafruit_trellis_4x4_3mm_ht16_k33_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_trellis_adafruit_trellis_4x4_3mm_ht16_k33_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun VKey Voltage Keypad · b726e5](../oomp_project_github_sparkfun_vkey_voltage_keypad_spark_fun_vkey_voltage_keypad_current/README.md) | [B1](../oomp_project_github_sparkfun_vkey_voltage_keypad_spark_fun_vkey_voltage_keypad_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spectacle Button Board · 8e354e](../oomp_project_github_sparkfun_spectacle_button_input_board_spectacle_button_board_current/README.md) | [B1](../oomp_project_github_sparkfun_spectacle_button_input_board_spectacle_button_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Adafruit PC Joystick seesaw Breakout · c39d42](../oomp_project_github_adafruit_adafruit_pc_joystick_to_seesaw_pcb_adafruit_pc_joystick_seesaw_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_pc_joystick_to_seesaw_pcb_adafruit_pc_joystick_seesaw_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit p IRkeyboard · 94dc81](../oomp_project_github_adafruit_adafruit_p_irkey_pcb_adafruit_p_irkeyboard_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_p_irkey_pcb_adafruit_p_irkeyboard_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic Joystick · a3d564](../oomp_project_github_sparkfun_qwiic_joystick_qwiic_joystick_current/README.md) | [B1](../oomp_project_github_sparkfun_qwiic_joystick_qwiic_joystick_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Rotary Trinkey · 8499d8](../oomp_project_github_adafruit_adafruit_rotary_trinkey_pcb_adafruit_rotary_trinkey_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_rotary_trinkey_pcb_adafruit_rotary_trinkey_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Slider Trinkey · 997a33](../oomp_project_github_adafruit_adafruit_slider_trinkey_pcb_adafruit_slider_trinkey_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_slider_trinkey_pcb_adafruit_slider_trinkey_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Slider Potentiometer easyC · a43969](../oomp_project_github_soldered_electronics_slider_potentiometer_breakout_with_easy_c_hardware_design_input_slider_potentiometer_easyc_current/README.md) | [B1](../oomp_project_github_soldered_electronics_slider_potentiometer_breakout_with_easy_c_hardware_design_input_slider_potentiometer_easyc_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit ANO Rotary Encoder to I2 C · b4b4d2](../oomp_project_github_adafruit_adafruit_ano_rotary_navigation_encoder_to_i2_c_adafruit_ano_rotary_encoder_to_i2_c_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_ano_rotary_navigation_encoder_to_i2_c_adafruit_ano_rotary_encoder_to_i2_c_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit I2 C QT Rotary Encoder · 640186](../oomp_project_github_adafruit_adafruit_i2_c_qt_rotary_encoder_pcb_adafruit_i2_c_qt_rotary_encoder_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_i2_c_qt_rotary_encoder_pcb_adafruit_i2_c_qt_rotary_encoder_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_010 | proposed |
-| [Adafruit I2 C Quad Rotary Encoder Breakout · 209126](../oomp_project_github_adafruit_adafruit_i2_c_quad_rotary_encoder_breakout_pcb_adafruit_i2_c_quad_rotary_encoder_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_i2_c_quad_rotary_encoder_breakout_pcb_adafruit_i2_c_quad_rotary_encoder_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit LED Arcade Button 1x4 · 0f0c32](../oomp_project_github_adafruit_adafruit_led_arcade_button_1x4_pcb_adafruit_led_arcade_button_1x4_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_led_arcade_button_1x4_pcb_adafruit_led_arcade_button_1x4_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Neo Key 1x4 QT I2 C · dd3878](../oomp_project_github_adafruit_adafruit_neo_key_1x4_pcb_adafruit_neo_key_1x4_qt_i2_c_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_key_1x4_pcb_adafruit_neo_key_1x4_qt_i2_c_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Adafruit Neo Key Trinkey · fd40db](../oomp_project_github_adafruit_adafruit_neo_key_trinkey_pcb_adafruit_neo_key_trinkey_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_key_trinkey_pcb_adafruit_neo_key_trinkey_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Gamepad Seesaw QT · 26d0b0](../oomp_project_github_adafruit_adafruit_mini_i2_c_gamepad_pcb_gamepad_seesaw_qt_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_mini_i2_c_gamepad_pcb_gamepad_seesaw_qt_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic Button · 27913e](../oomp_project_github_sparkfun_qwiic_button_qwiic_button_current/README.md) | [B1](../oomp_project_github_sparkfun_qwiic_button_qwiic_button_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic keypad · 4c8425](../oomp_project_github_sparkfun_qwiic_keypad_qwiic_keypad_current/README.md) | [B1](../oomp_project_github_sparkfun_qwiic_keypad_qwiic_keypad_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Adafruit Neo Slider · c12373](../oomp_project_github_adafruit_adafruit_neo_slider_pcb_adafruit_neo_slider_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_slider_pcb_adafruit_neo_slider_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_003 | proposed |
-| [Adafruit AT42 QT1010 Breakout · d22f82](../oomp_project_github_adafruit_adafruit_standalone_capacitive_sensor_pcb_adafruit_at42_qt1010_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_standalone_capacitive_sensor_pcb_adafruit_at42_qt1010_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit AT42 QT1012 Breakout · bd334a](../oomp_project_github_adafruit_adafruit_standalone_capacitive_sensor_pcb_adafruit_at42_qt1012_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_standalone_capacitive_sensor_pcb_adafruit_at42_qt1012_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit AT42 QT1070 Breakout · 05aa0a](../oomp_project_github_adafruit_adafruit_standalone_capacitive_sensor_pcb_adafruit_at42_qt1070_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_standalone_capacitive_sensor_pcb_adafruit_at42_qt1070_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [AT42 QT1010 Capacitive Touch Breakout · ff5647](../oomp_project_github_sparkfun_at42_qt1010_capacitive_touch_breakout_at42_qt1010_capacitive_touch_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_at42_qt1010_capacitive_touch_breakout_at42_qt1010_capacitive_touch_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Joystick Shield Kit · 7fe888](../oomp_project_github_sparkfun_joystick_shield_kit_spark_fun_joystick_shield_kit_current/README.md) | [B1](../oomp_project_github_sparkfun_joystick_shield_kit_spark_fun_joystick_shield_kit_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Simon Says PTH · 7658cb](../oomp_project_github_sparkfun_simon_says_simon_says_pth_current/README.md) | [B1](../oomp_project_github_sparkfun_simon_says_simon_says_pth_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Ardu Sensor Shield · 31485b](../oomp_project_github_sparkfun_qtechknow_ardu_sensor_learning_kit_ardu_sensor_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_qtechknow_ardu_sensor_learning_kit_ardu_sensor_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Danger Shield · 9831a2](../oomp_project_github_sparkfun_danger_shield_danger_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_danger_shield_danger_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Joy Bonnet · a304ef](../oomp_project_github_adafruit_adafruit_joy_bonnet_pcb_adafruit_joy_bonnet_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_joy_bonnet_pcb_adafruit_joy_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit MPR121 Breakout · d87c7e](../oomp_project_github_adafruit_adafruit_mpr121_pcb_adafruit_mpr121_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_mpr121_pcb_adafruit_mpr121_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit MPR121 Q QT · e253fa](../oomp_project_github_adafruit_adafruit_mpr121_pcb_adafruit_mpr121_q_qt_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_mpr121_pcb_adafruit_mpr121_q_qt_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit MPR121 Q QT Gator Breakout · 05e55d](../oomp_project_github_adafruit_adafruit_mpr121_pcb_adafruit_mpr121_q_qt_gator_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_mpr121_pcb_adafruit_mpr121_q_qt_gator_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Adafruit STMPE610 · 2a641e](../oomp_project_github_adafruit_adafruit_stmpe610_breakout_pcb_adafruit_stmpe610_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_stmpe610_breakout_pcb_adafruit_stmpe610_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [CAP1203 · 25b6d0](../oomp_project_github_sparkfun_qwiic_capacitive_touch_slider_cap1203_cap1203_current/README.md) | [B1](../oomp_project_github_sparkfun_qwiic_capacitive_touch_slider_cap1203_cap1203_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Blackberry Trackballer Breakout · ff6def](../oomp_project_github_sparkfun_blackberry_trackballer_breakout_spark_fun_blackberry_trackballer_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_blackberry_trackballer_breakout_spark_fun_blackberry_trackballer_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Neo Key Feather Wing · 8a7ed4](../oomp_project_github_adafruit_adafruit_neo_key_feather_wing_pcb_adafruit_neo_key_feather_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_key_feather_wing_pcb_adafruit_neo_key_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Micro Bit Controller Bit · f7795e](../oomp_project_github_sparkfun_micro_bit_controller_bit_micro_bit_controller_bit_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_bit_controller_bit_micro_bit_controller_bit_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Arcade Bonnet · 2ad0b3](../oomp_project_github_adafruit_adafruit_arcade_bonnet_pcb_adafruit_arcade_bonnet_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_arcade_bonnet_pcb_adafruit_arcade_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Joypad Feather Wing · d4d705](../oomp_project_github_adafruit_adafruit_joy_featherwing_pcb_joypad_feather_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_joy_featherwing_pcb_joypad_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic Directional Pad · d95f66](../oomp_project_github_sparkfun_spark_fun_qwiic_directional_pad_qwiic_directional_pad_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_qwiic_directional_pad_qwiic_directional_pad_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic Navigation Switch · a5b736](../oomp_project_github_sparkfun_spark_fun_qwiic_navigation_switch_qwiic_navigation_switch_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_qwiic_navigation_switch_qwiic_navigation_switch_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Neo Trellis 4x4 · 41bc90](../oomp_project_github_adafruit_adafruit_neo_trellis_4x4_pcb_adafruit_neo_trellis_4x4_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_trellis_4x4_pcb_adafruit_neo_trellis_4x4_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Neo Key 5x6 Ortho Snap Apart · a19e9f](../oomp_project_github_adafruit_adafruit_neo_key_snap_apart_pcb_neo_key_5x6_ortho_snap_apart_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_key_snap_apart_pcb_neo_key_5x6_ortho_snap_apart_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [makey makey · b245f0](../oomp_project_github_sparkfun_ma_key_ma_key_makey_makey_current/README.md) | [B1](../oomp_project_github_sparkfun_ma_key_ma_key_makey_makey_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Wireless Joy Stick · 7c9cc0](../oomp_project_github_sparkfun_wireless_joystick_spark_fun_wireless_joy_stick_current/README.md) | [B1](../oomp_project_github_sparkfun_wireless_joystick_spark_fun_wireless_joy_stick_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Macro Pad 2040 · 16958c](../oomp_project_github_adafruit_adafruit_macro_pad_rp2040_pcb_adafruit_macro_pad_2040_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_macro_pad_rp2040_pcb_adafruit_macro_pad_2040_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+## [Examples · 31](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · Adafruit AT42 QT1070 Breakout · 05aa0a
+- [example_0002](example/example_0002/README.md) · Adafruit Neo Key Breakout · 0de47f
+- [example_0003](example/example_0003/README.md) · Adafruit Mini Analog Thumbstick · 17a6a7
+- [example_0004](example/example_0004/README.md) · Spark Fun Lily Pad Button · 1ec6dc
+- [example_0005](example/example_0005/README.md) · Adafruit PB86 Breakout · 26dbaa
+- [example_0006](example/example_0006/README.md) · JST2 switch · 2a4232
+
+## More specific patterns
+
+- [Arcade](../../navigation/board_pattern/input/arcade/README.md) · 1
+- [Button](../../navigation/board_pattern/input/button/README.md) · 1
+- [Encoder](../../navigation/board_pattern/input/encoder/README.md) · 4
+- [Game](../../navigation/board_pattern/input/game/README.md) · 1
+- [Gamepad](../../navigation/board_pattern/input/gamepad/README.md) · 1
+- [I²C](../../navigation/board_pattern/input/i2c/README.md) · 5
+- [Infrared](../../navigation/board_pattern/input/infrared/README.md) · 1
+- [Joystick](../../navigation/board_pattern/input/joystick/README.md) · 5
+- [Keypad](../../navigation/board_pattern/input/keypad/README.md) · 6
+- [Potentiometer](../../navigation/board_pattern/input/potentiometer/README.md) · 3
+- [Shield](../../navigation/board_pattern/input/shield/README.md) · 6
+- [Touch](../../navigation/board_pattern/input/touch/README.md) · 7
+- [Trackball](../../navigation/board_pattern/input/trackball/README.md) · 1
+<!-- pattern-examples:end -->

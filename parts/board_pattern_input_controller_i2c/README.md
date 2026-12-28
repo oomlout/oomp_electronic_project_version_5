@@ -1,25 +1,30 @@
+<!-- pattern-examples:start -->
+# I²C
 
+[board_pattern](../../navigation/board_pattern/README.md) / [input_controller](../../navigation/board_pattern/input_controller/README.md) / [i2c](../../navigation/board_pattern/input_controller/i2c/README.md)
 
-<!-- catalogue-blocks:start -->
-# I2c
+<!-- square:start -->
+[2 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/input_controller/i2c/README.md) · [AI notes](README_AI.md)
 
-**2 boards** · 2 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="I²C observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_soldered_electronics_rotary_encoder_board_with_easy_c_hardware_design_input_rotary_encoder_easyc_current/oomp_normalized/presentation/module_square.svg" width="390" alt="13f1cb board example">](example/example_0001/README.md)
 
-[board_pattern_input_controller_i2c](README.md)
+<!-- square:end -->
 
-[![Example from 787475](../oomp_project_github_sparkfun_qwiic_twist_qwiic_twist_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_qwiic_twist_qwiic_twist_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../../navigation/board_pattern/input_controller/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Communication](../../navigation/functional_block/communication/README.md) | 2 | 100% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 2 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 2 | 100% |
+| [Controller](../../navigation/functional_block/controller/README.md) | 2 | 100% |
+| [Input](../../navigation/functional_block/input/README.md) | 2 | 100% |
+| [Programming](../../navigation/functional_block/programming/README.md) | 2 | 100% |
 
-- [soldered_electronics](../../navigation/board_pattern/input_controller/i2c/soldered_electronics/README.md)
-- [sparkfun](../../navigation/board_pattern/input_controller/i2c/sparkfun/README.md)
+## [Examples · 2](example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic Twist · 787475](../oomp_project_github_sparkfun_qwiic_twist_qwiic_twist_current/README.md) | [B1](../oomp_project_github_sparkfun_qwiic_twist_qwiic_twist_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Rotary Encoder easyC · 13f1cb](../oomp_project_github_soldered_electronics_rotary_encoder_board_with_easy_c_hardware_design_input_rotary_encoder_easyc_current/README.md) | [B1](../oomp_project_github_soldered_electronics_rotary_encoder_board_with_easy_c_hardware_design_input_rotary_encoder_easyc_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Rotary Encoder easyC · 13f1cb
+- [example_0002](example/example_0002/README.md) · Qwiic Twist · 787475
+<!-- pattern-examples:end -->

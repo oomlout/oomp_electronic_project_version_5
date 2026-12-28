@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # El
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [host_shield](../../navigation/board_pattern/host_shield/README.md) / [arduino](../../navigation/board_pattern/host_shield/arduino/README.md) / [el](../../navigation/board_pattern/host_shield/arduino/el/README.md)
 
-[board_pattern_host_shield_arduino_el](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/host_shield/arduino/el/README.md) · [AI notes](README_AI.md)
 
-[![Example from d70410](../oomp_project_github_sparkfun_el_escudo_dos_spark_fun_el_escudo_dos_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_el_escudo_dos_spark_fun_el_escudo_dos_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="El observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_el_escudo_dos_spark_fun_el_escudo_dos_current/oomp_normalized/presentation/module_square.svg" width="390" alt="d70410 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/host_shield/arduino/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [sparkfun](../../navigation/board_pattern/host_shield/arduino/el/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun EL Escudo Dos · d70410](../oomp_project_github_sparkfun_el_escudo_dos_spark_fun_el_escudo_dos_current/README.md) | [B1](../oomp_project_github_sparkfun_el_escudo_dos_spark_fun_el_escudo_dos_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Spark Fun EL Escudo Dos · d70410
+<!-- pattern-examples:end -->

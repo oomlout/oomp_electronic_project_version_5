@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Cnc
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [controller](../../navigation/board_pattern/controller/README.md) / [cnc](../../navigation/board_pattern/controller/cnc/README.md)
 
-[board_pattern_controller_cnc](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/controller/cnc/README.md) · [AI notes](README_AI.md)
 
-[![Example from fcf525](../oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Cnc observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/oomp_normalized/presentation/module_square.svg" width="390" alt="fcf525 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/controller/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [sparkfun](../../navigation/board_pattern/controller/cnc/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Stepoko · fcf525](../oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Spark Fun Stepoko · fcf525
+<!-- pattern-examples:end -->

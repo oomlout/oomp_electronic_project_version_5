@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Coulomb counter
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [coulomb_counter](../../navigation/board_pattern/battery/coulomb_counter/README.md)
 
-[board_pattern_battery_coulomb_counter](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/battery/coulomb_counter/README.md) · [AI notes](README_AI.md)
 
-[![Example from bdc24b](../oomp_project_github_sparkfun_ltc4150_coulomb_counter_bob_ltc4150_bob_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_ltc4150_coulomb_counter_bob_ltc4150_bob_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Coulomb counter observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_ltc4150_coulomb_counter_bob_ltc4150_bob_current/oomp_normalized/presentation/module_square.svg" width="390" alt="bdc24b board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/battery/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [sparkfun](../../navigation/board_pattern/battery/coulomb_counter/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [LTC4150 BOB · bdc24b](../oomp_project_github_sparkfun_ltc4150_coulomb_counter_bob_ltc4150_bob_current/README.md) | [B1](../oomp_project_github_sparkfun_ltc4150_coulomb_counter_bob_ltc4150_bob_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · LTC4150 BOB · bdc24b
+<!-- pattern-examples:end -->

@@ -1,25 +1,30 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Avr
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [avr](../../navigation/board_pattern/lighting/avr/README.md)
 
-[board_pattern_lighting_avr](README.md)
+<!-- square:start -->
+[2 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/lighting/avr/README.md) · [AI notes](README_AI.md)
 
-[![Example from afccff](../oomp_project_github_sparkfun_through_hole_christmas_kit_christmas_kit_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_through_hole_christmas_kit_christmas_kit_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Avr observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_through_hole_christmas_kit_christmas_kit_current/oomp_normalized/presentation/module_square.svg" width="390" alt="afccff board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/lighting/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](../../navigation/board_pattern/lighting/avr/adafruit/README.md)
-- [sparkfun](../../navigation/board_pattern/lighting/avr/sparkfun/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../navigation/functional_block/connector/README.md) | 2 | 100% |
+| [Controller](../../navigation/functional_block/controller/README.md) | 2 | 100% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 2 | 100% |
+| [Programming](../../navigation/functional_block/programming/README.md) | 2 | 100% |
+| [Analog](../../navigation/functional_block/analog/README.md) | 1 | 50% |
+| [Clock](../../navigation/functional_block/clock/README.md) | 1 | 50% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Christmas Kit · afccff](../oomp_project_github_sparkfun_through_hole_christmas_kit_christmas_kit_current/README.md) | [B1](../oomp_project_github_sparkfun_through_hole_christmas_kit_christmas_kit_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Mini POV4 Kit · eb4900](../oomp_project_github_adafruit_adafruit_mini_pov4_kit_adafruit_mini_pov4_kit_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_mini_pov4_kit_adafruit_mini_pov4_kit_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 2](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · Christmas Kit · afccff
+- [example_0002](example/example_0002/README.md) · Adafruit Mini POV4 Kit · eb4900
+<!-- pattern-examples:end -->

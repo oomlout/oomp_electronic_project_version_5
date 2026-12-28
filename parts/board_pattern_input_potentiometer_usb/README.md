@@ -1,23 +1,16 @@
+<!-- pattern-examples:start -->
+# USB
 
+[board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [potentiometer](../../navigation/board_pattern/input/potentiometer/README.md) / [usb](../../navigation/board_pattern/input/potentiometer/usb/README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/input/potentiometer/usb/README.md) · [AI notes](README_AI.md)
 
-**1 boards** · 1 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="USB observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_slider_trinkey_pcb_adafruit_slider_trinkey_current/oomp_normalized/presentation/module_square.svg" width="390" alt="997a33 board example">](example/example_0001/README.md)
 
-[board_pattern_input_potentiometer_usb](README.md)
+<!-- square:end -->
 
-[![Example from 997a33](../oomp_project_github_adafruit_adafruit_slider_trinkey_pcb_adafruit_slider_trinkey_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_slider_trinkey_pcb_adafruit_slider_trinkey_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](example/README.md)
 
-[Parent category](../../navigation/board_pattern/input/potentiometer/README.md)
-
-### Subcategories
-
-- [adafruit](../../navigation/board_pattern/input/potentiometer/usb/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Slider Trinkey · 997a33](../oomp_project_github_adafruit_adafruit_slider_trinkey_pcb_adafruit_slider_trinkey_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_slider_trinkey_pcb_adafruit_slider_trinkey_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Adafruit Slider Trinkey · 997a33
+<!-- pattern-examples:end -->

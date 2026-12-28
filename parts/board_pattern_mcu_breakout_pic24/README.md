@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Pic24
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [pic24](../../navigation/board_pattern/mcu_breakout/pic24/README.md)
 
-[board_pattern_mcu_breakout_pic24](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/mcu_breakout/pic24/README.md) · [AI notes](README_AI.md)
 
-[![Example from 149812](../oomp_project_github_sparkfun_ioio_otg_ioio_otg_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_ioio_otg_ioio_otg_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Pic24 observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_ioio_otg_ioio_otg_current/oomp_normalized/presentation/module_square.svg" width="390" alt="149812 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/mcu_breakout/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [sparkfun](../../navigation/board_pattern/mcu_breakout/pic24/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [IOIO OTG · 149812](../oomp_project_github_sparkfun_ioio_otg_ioio_otg_current/README.md) | [B1](../oomp_project_github_sparkfun_ioio_otg_ioio_otg_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · IOIO OTG · 149812
+<!-- pattern-examples:end -->

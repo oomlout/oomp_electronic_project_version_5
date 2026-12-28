@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Artemis
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [artemis](../../navigation/board_pattern/mcu_breakout/artemis/README.md)
 
-[board_pattern_mcu_breakout_artemis](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/mcu_breakout/artemis/README.md) · [AI notes](README_AI.md)
 
-[![Example from a081ce](../oomp_project_github_sparkfun_artemis_dev_kit_artemis_dev_kit_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_artemis_dev_kit_artemis_dev_kit_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Artemis observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_artemis_dev_kit_artemis_dev_kit_current/oomp_normalized/presentation/module_square.svg" width="390" alt="a081ce board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/mcu_breakout/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [sparkfun](../../navigation/board_pattern/mcu_breakout/artemis/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Artemis Dev Kit · a081ce](../oomp_project_github_sparkfun_artemis_dev_kit_artemis_dev_kit_current/README.md) | [B1](../oomp_project_github_sparkfun_artemis_dev_kit_artemis_dev_kit_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Artemis Dev Kit · a081ce
+<!-- pattern-examples:end -->

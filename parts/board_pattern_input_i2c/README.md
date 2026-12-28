@@ -1,28 +1,33 @@
+<!-- pattern-examples:start -->
+# I²C
 
+[board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [i2c](../../navigation/board_pattern/input/i2c/README.md)
 
-<!-- catalogue-blocks:start -->
-# I2c
+<!-- square:start -->
+[5 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/input/i2c/README.md) · [AI notes](README_AI.md)
 
-**5 boards** · 5 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="I²C observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_mpr121_capacitive_touch_keypad_mpr121_cap_touch_keypad_current/oomp_normalized/presentation/module_square.svg" width="390" alt="94dbeb board example">](example/example_0001/README.md)
 
-[board_pattern_input_i2c](README.md)
+<!-- square:end -->
 
-[![Example from ea3f5a](../oomp_project_github_adafruit_adafruit_neo_key_bff_pcb_adafruit_neo_key_bff_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_neo_key_bff_pcb_adafruit_neo_key_bff_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../../navigation/board_pattern/input/README.md)
+Most frequent functions across 5 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 5 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 5 | 100% |
+| [Input](../../navigation/functional_block/input/README.md) | 5 | 100% |
+| [Analog](../../navigation/functional_block/analog/README.md) | 4 | 80% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 4 | 80% |
+| [Rail bypass](../../navigation/functional_block/power_supply/bypass/README.md) | 2 | 40% |
 
-- [adafruit](../../navigation/board_pattern/input/i2c/adafruit/README.md)
-- [sparkfun](../../navigation/board_pattern/input/i2c/sparkfun/README.md)
+## [Examples · 5](example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Neo Key BFF · ea3f5a](../oomp_project_github_adafruit_adafruit_neo_key_bff_pcb_adafruit_neo_key_bff_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_key_bff_pcb_adafruit_neo_key_bff_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [MPR121 Cap Touch Keypad · 94dbeb](../oomp_project_github_sparkfun_mpr121_capacitive_touch_keypad_mpr121_cap_touch_keypad_current/README.md) | [B1](../oomp_project_github_sparkfun_mpr121_capacitive_touch_keypad_mpr121_cap_touch_keypad_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit TCA8418 · a4685d](../oomp_project_github_adafruit_adafruit_tca8418_pcb_adafruit_tca8418_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_tca8418_pcb_adafruit_tca8418_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic Directional Pad · d95f66](../oomp_project_github_sparkfun_spark_fun_qwiic_directional_pad_qwiic_directional_pad_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_qwiic_directional_pad_qwiic_directional_pad_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic Navigation Switch · a5b736](../oomp_project_github_sparkfun_spark_fun_qwiic_navigation_switch_qwiic_navigation_switch_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_qwiic_navigation_switch_qwiic_navigation_switch_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · MPR121 Cap Touch Keypad · 94dbeb
+- [example_0002](example/example_0002/README.md) · Adafruit TCA8418 · a4685d
+- [example_0003](example/example_0003/README.md) · Qwiic Navigation Switch · a5b736
+- [example_0004](example/example_0004/README.md) · Qwiic Directional Pad · d95f66
+- [example_0005](example/example_0005/README.md) · Adafruit Neo Key BFF · ea3f5a
+<!-- pattern-examples:end -->

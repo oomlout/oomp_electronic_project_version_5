@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Addressable
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [lighting_shield](../../navigation/board_pattern/lighting_shield/README.md) / [addressable](../../navigation/board_pattern/lighting_shield/addressable/README.md)
 
-[board_pattern_lighting_shield_addressable](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/lighting_shield/addressable/README.md) · [AI notes](README_AI.md)
 
-[![Example from a2b68b](../oomp_project_github_adafruit_adafruit_neo_pixel_feather_wing_pcb_adafruit_neo_pixel_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_neo_pixel_feather_wing_pcb_adafruit_neo_pixel_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Addressable observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_neo_pixel_feather_wing_pcb_adafruit_neo_pixel_feather_wing_current/oomp_normalized/presentation/module_square.svg" width="390" alt="a2b68b board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/lighting_shield/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [adafruit](../../navigation/board_pattern/lighting_shield/addressable/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Neo Pixel Feather Wing · a2b68b](../oomp_project_github_adafruit_adafruit_neo_pixel_feather_wing_pcb_adafruit_neo_pixel_feather_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_pixel_feather_wing_pcb_adafruit_neo_pixel_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Adafruit Neo Pixel Feather Wing · a2b68b
+<!-- pattern-examples:end -->

@@ -1,25 +1,30 @@
+<!-- pattern-examples:start -->
+# I²C
 
+[board_pattern](../../navigation/board_pattern/README.md) / [clock_generator](../../navigation/board_pattern/clock_generator/README.md) / [i2c](../../navigation/board_pattern/clock_generator/i2c/README.md)
 
-<!-- catalogue-blocks:start -->
-# I2c
+<!-- square:start -->
+[2 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/clock_generator/i2c/README.md) · [AI notes](README_AI.md)
 
-**2 boards** · 2 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="I²C observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_spark_fun_clock_generator_5_p49_v60_spark_fun_clock_generator_5_pv49_v60_current/oomp_normalized/presentation/module_square.svg" width="390" alt="5d777c board example">](example/example_0001/README.md)
 
-[board_pattern_clock_generator_i2c](README.md)
+<!-- square:end -->
 
-[![Example from ef6f1a](../oomp_project_github_adafruit_adafruit_si5351_a_clock_generator_breakout_pcb_adafruit_si5351_a_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_si5351_a_clock_generator_breakout_pcb_adafruit_si5351_a_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../../navigation/board_pattern/clock_generator/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Clock](../../navigation/functional_block/clock/README.md) | 2 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 2 | 100% |
+| [Power circuits](../../navigation/functional_block/power_supply/README.md) | 2 | 100% |
+| [Analog](../../navigation/functional_block/analog/README.md) | 1 | 50% |
+| [Communication](../../navigation/functional_block/communication/README.md) | 1 | 50% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 1 | 50% |
 
-- [adafruit](../../navigation/board_pattern/clock_generator/i2c/adafruit/README.md)
-- [sparkfun](../../navigation/board_pattern/clock_generator/i2c/sparkfun/README.md)
+## [Examples · 2](example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Si5351 A · ef6f1a](../oomp_project_github_adafruit_adafruit_si5351_a_clock_generator_breakout_pcb_adafruit_si5351_a_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_si5351_a_clock_generator_breakout_pcb_adafruit_si5351_a_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Spark Fun Clock Generator 5 PV49 V60 · 5d777c](../oomp_project_github_sparkfun_spark_fun_clock_generator_5_p49_v60_spark_fun_clock_generator_5_pv49_v60_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_clock_generator_5_p49_v60_spark_fun_clock_generator_5_pv49_v60_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Spark Fun Clock Generator 5 PV49 V60 · 5d777c
+- [example_0002](example/example_0002/README.md) · Adafruit Si5351 A · ef6f1a
+<!-- pattern-examples:end -->

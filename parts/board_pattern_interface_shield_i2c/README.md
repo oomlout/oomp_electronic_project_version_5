@@ -1,27 +1,32 @@
+<!-- pattern-examples:start -->
+# I²C
 
+[board_pattern](../../navigation/board_pattern/README.md) / [interface_shield](../../navigation/board_pattern/interface_shield/README.md) / [i2c](../../navigation/board_pattern/interface_shield/i2c/README.md)
 
-<!-- catalogue-blocks:start -->
-# I2c
+<!-- square:start -->
+[4 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/interface_shield/i2c/README.md) · [AI notes](README_AI.md)
 
-**4 boards** · 4 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="I²C observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_qwiic_shield_for_arduino_qwiic_shield_for_arduino_current/oomp_normalized/presentation/module_square.svg" width="390" alt="0b0dff board example">](example/example_0001/README.md)
 
-[board_pattern_interface_shield_i2c](README.md)
+<!-- square:end -->
 
-[![Example from a60268](../oomp_project_github_adafruit_adafruit_gpio_expander_bonnet_pcbs_adafruit_gpio_expander_bonnet_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_gpio_expander_bonnet_pcbs_adafruit_gpio_expander_bonnet_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../../navigation/board_pattern/interface_shield/README.md)
+Most frequent functions across 4 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../navigation/functional_block/connector/README.md) | 4 | 100% |
+| [Analog](../../navigation/functional_block/analog/README.md) | 2 | 50% |
+| [Communication](../../navigation/functional_block/communication/README.md) | 2 | 50% |
+| [Level translation](../../navigation/functional_block/level_translation/README.md) | 2 | 50% |
+| [Power circuits](../../navigation/functional_block/power_supply/README.md) | 2 | 50% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 1 | 25% |
 
-- [adafruit](../../navigation/board_pattern/interface_shield/i2c/adafruit/README.md)
-- [sparkfun](../../navigation/board_pattern/interface_shield/i2c/sparkfun/README.md)
+## [Examples · 4](example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit GPIO Expander Bonnet · a60268](../oomp_project_github_adafruit_adafruit_gpio_expander_bonnet_pcbs_adafruit_gpio_expander_bonnet_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_gpio_expander_bonnet_pcbs_adafruit_gpio_expander_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic Shield for Arduino · 0b0dff](../oomp_project_github_sparkfun_qwiic_shield_for_arduino_qwiic_shield_for_arduino_current/README.md) | [B1](../oomp_project_github_sparkfun_qwiic_shield_for_arduino_qwiic_shield_for_arduino_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic Shield for Raspberry Pi · 3e212d](../oomp_project_github_sparkfun_qwiic_hat_for_raspberry_pi_qwiic_shield_for_raspberry_pi_current/README.md) | [B1](../oomp_project_github_sparkfun_qwiic_hat_for_raspberry_pi_qwiic_shield_for_raspberry_pi_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Qwiic p HAT Extension · a3bfae](../oomp_project_github_sparkfun_spark_fun_qwiic_p_hat_extension_spark_fun_qwiic_p_hat_extension_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_qwiic_p_hat_extension_spark_fun_qwiic_p_hat_extension_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Qwiic Shield for Arduino · 0b0dff
+- [example_0002](example/example_0002/README.md) · Qwiic Shield for Raspberry Pi · 3e212d
+- [example_0003](example/example_0003/README.md) · Spark Fun Qwiic p HAT Extension · a3bfae
+- [example_0004](example/example_0004/README.md) · Adafruit GPIO Expander Bonnet · a60268
+<!-- pattern-examples:end -->

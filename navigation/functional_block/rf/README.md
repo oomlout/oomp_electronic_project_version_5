@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Rf
+# RF
 
 [functional_block](../README.md) / [rf](README.md)
 

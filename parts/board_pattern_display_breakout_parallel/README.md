@@ -1,28 +1,33 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Parallel
 
-**5 boards** · 5 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [parallel](../../navigation/board_pattern/display_breakout/parallel/README.md)
 
-[board_pattern_display_breakout_parallel](README.md)
+<!-- square:start -->
+[5 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/display_breakout/parallel/README.md) · [AI notes](README_AI.md)
 
-[![Example from 260c02](../oomp_project_github_adafruit_2_8_tft_breakout_pcb_adafruit_tftlcd8bit_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_2_8_tft_breakout_pcb_adafruit_tftlcd8bit_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Parallel observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_rgb_matrix_feather_wing_pcb_adafruit_rgb_matrix_feather_wing_current/oomp_normalized/presentation/module_square.svg" width="390" alt="0e03b6 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/display_breakout/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](../../navigation/board_pattern/display_breakout/parallel/adafruit/README.md)
-- [sparkfun](../../navigation/board_pattern/display_breakout/parallel/sparkfun/README.md)
+Most frequent functions across 5 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../navigation/functional_block/connector/README.md) | 5 | 100% |
+| [Power circuits](../../navigation/functional_block/power_supply/README.md) | 3 | 60% |
+| [Programming](../../navigation/functional_block/programming/README.md) | 3 | 60% |
+| [Rail bypass](../../navigation/functional_block/power_supply/bypass/README.md) | 2 | 40% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 2 | 40% |
+| [Communication](../../navigation/functional_block/communication/README.md) | 1 | 20% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit tftlcd8bit · 260c02](../oomp_project_github_adafruit_2_8_tft_breakout_pcb_adafruit_tftlcd8bit_current/README.md) | [B1](../oomp_project_github_adafruit_2_8_tft_breakout_pcb_adafruit_tftlcd8bit_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit RGB Matrix Feather Wing · 0e03b6](../oomp_project_github_adafruit_adafruit_rgb_matrix_feather_wing_pcb_adafruit_rgb_matrix_feather_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_rgb_matrix_feather_wing_pcb_adafruit_rgb_matrix_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit RGB Matrix Feather Wing n RF52 · 922455](../oomp_project_github_adafruit_adafruit_rgb_matrix_feather_wing_pcb_adafruit_rgb_matrix_feather_wing_n_rf52_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_rgb_matrix_feather_wing_pcb_adafruit_rgb_matrix_feather_wing_n_rf52_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit RGB Matrix Shield · ab7069](../oomp_project_github_adafruit_adafruit_rgb_matrix_shield_pcb_adafruit_rgb_matrix_shield_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_rgb_matrix_shield_pcb_adafruit_rgb_matrix_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Bar Graph Breakout · 29d15f](../oomp_project_github_sparkfun_bar_graph_breakout_kit_spark_fun_bar_graph_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_bar_graph_breakout_kit_spark_fun_bar_graph_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 5](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · Adafruit RGB Matrix Feather Wing · 0e03b6
+- [example_0002](example/example_0002/README.md) · Adafruit tftlcd8bit · 260c02
+- [example_0003](example/example_0003/README.md) · Spark Fun Bar Graph Breakout · 29d15f
+- [example_0004](example/example_0004/README.md) · Adafruit RGB Matrix Feather Wing n RF52 · 922455
+- [example_0005](example/example_0005/README.md) · Adafruit RGB Matrix Shield · ab7069
+<!-- pattern-examples:end -->

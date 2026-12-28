@@ -1,32 +1,37 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Shield
 
-**6 boards** · 6 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [shield](../../navigation/board_pattern/input/shield/README.md)
 
-[board_pattern_input_shield](README.md)
+<!-- square:start -->
+[6 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/input/shield/README.md) · [AI notes](README_AI.md)
 
-[![Example from 31485b](../oomp_project_github_sparkfun_qtechknow_ardu_sensor_learning_kit_ardu_sensor_shield_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_qtechknow_ardu_sensor_learning_kit_ardu_sensor_shield_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Shield observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_qtechknow_ardu_sensor_learning_kit_ardu_sensor_shield_current/oomp_normalized/presentation/module_square.svg" width="390" alt="31485b board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/input/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [arcade](../../navigation/board_pattern/input/shield/arcade/README.md)
-- [gamepad](../../navigation/board_pattern/input/shield/gamepad/README.md)
-- [joystick](../../navigation/board_pattern/input/shield/joystick/README.md)
-- [keyboard](../../navigation/board_pattern/input/shield/keyboard/README.md)
-- [sparkfun](../../navigation/board_pattern/input/shield/sparkfun/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Audio](../../navigation/functional_block/audio/README.md) | 2 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 2 | 100% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 2 | 100% |
+| [Programming](../../navigation/functional_block/programming/README.md) | 2 | 100% |
+| [Drive](../../navigation/functional_block/drive/README.md) | 1 | 50% |
+| [Analog](../../navigation/functional_block/analog/README.md) | 1 | 50% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Ardu Sensor Shield · 31485b](../oomp_project_github_sparkfun_qtechknow_ardu_sensor_learning_kit_ardu_sensor_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_qtechknow_ardu_sensor_learning_kit_ardu_sensor_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Danger Shield · 9831a2](../oomp_project_github_sparkfun_danger_shield_danger_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_danger_shield_danger_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Neo Key Feather Wing · 8a7ed4](../oomp_project_github_adafruit_adafruit_neo_key_feather_wing_pcb_adafruit_neo_key_feather_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_key_feather_wing_pcb_adafruit_neo_key_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Micro Bit Controller Bit · f7795e](../oomp_project_github_sparkfun_micro_bit_controller_bit_micro_bit_controller_bit_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_bit_controller_bit_micro_bit_controller_bit_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Arcade Bonnet · 2ad0b3](../oomp_project_github_adafruit_adafruit_arcade_bonnet_pcb_adafruit_arcade_bonnet_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_arcade_bonnet_pcb_adafruit_arcade_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Joypad Feather Wing · d4d705](../oomp_project_github_adafruit_adafruit_joy_featherwing_pcb_joypad_feather_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_joy_featherwing_pcb_joypad_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 2](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · Ardu Sensor Shield · 31485b
+- [example_0002](example/example_0002/README.md) · Danger Shield · 9831a2
+
+## More specific patterns
+
+- [Arcade](../../navigation/board_pattern/input/shield/arcade/README.md) · 1
+- [Gamepad](../../navigation/board_pattern/input/shield/gamepad/README.md) · 1
+- [Joystick](../../navigation/board_pattern/input/shield/joystick/README.md) · 1
+- [Keyboard](../../navigation/board_pattern/input/shield/keyboard/README.md) · 1
+<!-- pattern-examples:end -->

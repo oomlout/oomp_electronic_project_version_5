@@ -34,7 +34,7 @@
 - [Protection](protection/README.md)
 - [Radio](radio/README.md)
 - [Relay](relay/README.md)
-- [Rf](rf/README.md)
+- [RF](rf/README.md)
 - [Security](security/README.md)
 - [Sensor](sensor/README.md)
 - [Test](test/README.md)

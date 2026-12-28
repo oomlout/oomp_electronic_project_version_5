@@ -1,27 +1,31 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Rs232
 
-**4 boards** · 4 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [rs232](../../navigation/board_pattern/interface/rs232/README.md)
 
-[board_pattern_interface_rs232](README.md)
+<!-- square:start -->
+[4 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/interface/rs232/README.md) · [AI notes](README_AI.md)
 
-[![Example from 51200b](../oomp_project_github_adafruit_adafruit_rs232_pal_pcb_adafruit_rs232_pal_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_rs232_pal_pcb_adafruit_rs232_pal_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Rs232 observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_rs232_shifter_sparkfun_rs232_current/oomp_normalized/presentation/module_square.svg" width="390" alt="0582d0 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/interface/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](../../navigation/board_pattern/interface/rs232/adafruit/README.md)
-- [sparkfun](../../navigation/board_pattern/interface/rs232/sparkfun/README.md)
+Most frequent functions across 4 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Communication](../../navigation/functional_block/communication/README.md) | 4 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 4 | 100% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 2 | 50% |
+| [Analog](../../navigation/functional_block/analog/README.md) | 1 | 25% |
+| [Rail bypass](../../navigation/functional_block/power_supply/bypass/README.md) | 1 | 25% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit RS232 Pal · 51200b](../oomp_project_github_adafruit_adafruit_rs232_pal_pcb_adafruit_rs232_pal_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_rs232_pal_pcb_adafruit_rs232_pal_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Sparkfun RS232 · 0582d0](../oomp_project_github_sparkfun_rs232_shifter_sparkfun_rs232_current/README.md) | [B1](../oomp_project_github_sparkfun_rs232_shifter_sparkfun_rs232_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Sparkfun RS232 · ef25de](../oomp_project_github_sparkfun_rs232_shifter_smd_sparkfun_rs232_current/README.md) | [B1](../oomp_project_github_sparkfun_rs232_shifter_smd_sparkfun_rs232_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit RS 232 Full Pinout Level Shifter Breakout · 6ff8dd](../oomp_project_github_adafruit_adafruit_rs_232_level_shifter_breakout_pcb_adafruit_rs_232_full_pinout_level_shifter_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_rs_232_level_shifter_breakout_pcb_adafruit_rs_232_full_pinout_level_shifter_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 4](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · Sparkfun RS232 · 0582d0
+- [example_0002](example/example_0002/README.md) · Adafruit RS232 Pal · 51200b
+- [example_0003](example/example_0003/README.md) · Adafruit RS 232 Full Pinout Level Shifter Breakout · 6ff8dd
+- [example_0004](example/example_0004/README.md) · Sparkfun RS232 · ef25de
+<!-- pattern-examples:end -->

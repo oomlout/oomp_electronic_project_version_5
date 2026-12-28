@@ -1,27 +1,32 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Dvi
 
-**4 boards** · 4 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [dvi](../../navigation/board_pattern/interface/dvi/README.md)
 
-[board_pattern_interface_dvi](README.md)
+<!-- square:start -->
+[4 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/interface/dvi/README.md) · [AI notes](README_AI.md)
 
-[![Example from 6f4016](../oomp_project_github_adafruit_adafruit_dvi_breakout_board_pcb_adafruit_dvi_breakout_board_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_dvi_breakout_board_pcb_adafruit_dvi_breakout_board_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Dvi observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_dvi_sock_for_pico_pcb_adafruit_dvi_sock_for_pico_current/oomp_normalized/presentation/module_square.svg" width="390" alt="00ebb6 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/interface/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](../../navigation/board_pattern/interface/dvi/adafruit/README.md)
-- [sparkfun](../../navigation/board_pattern/interface/dvi/sparkfun/README.md)
+Most frequent functions across 4 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../navigation/functional_block/connector/README.md) | 4 | 100% |
+| [Communication](../../navigation/functional_block/communication/README.md) | 3 | 75% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 3 | 75% |
+| [Rail bypass](../../navigation/functional_block/power_supply/bypass/README.md) | 2 | 50% |
+| [Memory](../../navigation/functional_block/memory/README.md) | 2 | 50% |
+| [Test](../../navigation/functional_block/test/README.md) | 1 | 25% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit DVI Breakout Board · 6f4016](../oomp_project_github_adafruit_adafruit_dvi_breakout_board_pcb_adafruit_dvi_breakout_board_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_dvi_breakout_board_pcb_adafruit_dvi_breakout_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit DVI Sock for Pico · 00ebb6](../oomp_project_github_adafruit_adafruit_dvi_sock_for_pico_pcb_adafruit_dvi_sock_for_pico_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_dvi_sock_for_pico_pcb_adafruit_dvi_sock_for_pico_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [DVI · 4e1154](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_dvi_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_dvi_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [SparkFun HSTX to DVI Breakout · dcd7eb](../oomp_project_github_sparkfun_spark_fun_hstx_to_dvi_breakout_spark_fun_hstx_to_dvi_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_hstx_to_dvi_breakout_spark_fun_hstx_to_dvi_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 4](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · Adafruit DVI Sock for Pico · 00ebb6
+- [example_0002](example/example_0002/README.md) · DVI · 4e1154
+- [example_0003](example/example_0003/README.md) · Adafruit DVI Breakout Board · 6f4016
+- [example_0004](example/example_0004/README.md) · SparkFun HSTX to DVI Breakout · dcd7eb
+<!-- pattern-examples:end -->

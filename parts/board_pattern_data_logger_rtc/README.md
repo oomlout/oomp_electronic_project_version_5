@@ -1,26 +1,32 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Rtc
 
-**4 boards** · 4 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [data_logger](../../navigation/board_pattern/data_logger/README.md) / [rtc](../../navigation/board_pattern/data_logger/rtc/README.md)
 
-[board_pattern_data_logger_rtc](README.md)
+<!-- square:start -->
+[4 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/data_logger/rtc/README.md) · [AI notes](README_AI.md)
 
-[![Example from 92bf95](../oomp_project_github_adafruit_data_logger_shield_datalogger_shield_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_data_logger_shield_datalogger_shield_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Rtc observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_data_logger_shield_smt_datalogger_shield_rev_b_current/oomp_normalized/presentation/module_square.svg" width="390" alt="20dabe board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/data_logger/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](../../navigation/board_pattern/data_logger/rtc/adafruit/README.md)
+Most frequent functions across 4 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../navigation/functional_block/analog/README.md) | 4 | 100% |
+| [Clock](../../navigation/functional_block/clock/README.md) | 4 | 100% |
+| [Communication](../../navigation/functional_block/communication/README.md) | 4 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 4 | 100% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 4 | 100% |
+| [Memory](../../navigation/functional_block/memory/README.md) | 4 | 100% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Datalogger Shield · 92bf95](../oomp_project_github_adafruit_data_logger_shield_datalogger_shield_current/README.md) | [B1](../oomp_project_github_adafruit_data_logger_shield_datalogger_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [SMT Datalogger Shield · e3337b](../oomp_project_github_adafruit_data_logger_shield_smt_datalogger_shield_current/README.md) | [B1](../oomp_project_github_adafruit_data_logger_shield_smt_datalogger_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [SMT Datalogger Shield Rev B · 20dabe](../oomp_project_github_adafruit_data_logger_shield_smt_datalogger_shield_rev_b_current/README.md) | [B1](../oomp_project_github_adafruit_data_logger_shield_smt_datalogger_shield_rev_b_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [SMT Datalogger Shield Rev C · 74b4f3](../oomp_project_github_adafruit_data_logger_shield_smt_datalogger_shield_rev_c_current/README.md) | [B1](../oomp_project_github_adafruit_data_logger_shield_smt_datalogger_shield_rev_c_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 4](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · SMT Datalogger Shield Rev B · 20dabe
+- [example_0002](example/example_0002/README.md) · SMT Datalogger Shield Rev C · 74b4f3
+- [example_0003](example/example_0003/README.md) · Datalogger Shield · 92bf95
+- [example_0004](example/example_0004/README.md) · SMT Datalogger Shield · e3337b
+<!-- pattern-examples:end -->

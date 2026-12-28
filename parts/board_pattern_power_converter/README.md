@@ -1,69 +1,44 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Power converter
 
-**38 boards** · 38 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md)
 
-[board_pattern_power_converter](README.md)
+<!-- square:start -->
+[38 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/power_converter/README.md) · [AI notes](README_AI.md)
 
-[![Example from 35ae98](../oomp_project_github_adafruit_adafruit_tps62827_pcb_tps62827_3_3_v_buck_converter_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_tps62827_pcb_tps62827_3_3_v_buck_converter_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Power converter observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_tps62827_pcb_tps62827_3_3_v_buck_converter_current/oomp_normalized/presentation/module_square.svg" width="390" alt="35ae98 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](../../navigation/board_pattern/power_converter/adafruit/README.md)
-- [boost](../../navigation/board_pattern/power_converter/boost/README.md)
-- [buck](../../navigation/board_pattern/power_converter/buck/README.md)
-- [buck_boost](../../navigation/board_pattern/power_converter/buck_boost/README.md)
-- [led_driver](../../navigation/board_pattern/power_converter/led_driver/README.md)
-- [linear](../../navigation/board_pattern/power_converter/linear/README.md)
-- [module](../../navigation/board_pattern/power_converter/module/README.md)
-- [sparkfun](../../navigation/board_pattern/power_converter/sparkfun/README.md)
-- [split_rail](../../navigation/board_pattern/power_converter/split_rail/README.md)
-- [usb_pd](../../navigation/board_pattern/power_converter/usb_pd/README.md)
+Most frequent functions across 5 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../navigation/functional_block/connector/README.md) | 5 | 100% |
+| [Power circuits](../../navigation/functional_block/power_supply/README.md) | 5 | 100% |
+| [Analog](../../navigation/functional_block/analog/README.md) | 4 | 80% |
+| [Rail bypass](../../navigation/functional_block/power_supply/bypass/README.md) | 4 | 80% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 1 | 20% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 1 | 20% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TPS62827 3.3 V Buck Converter · 35ae98](../oomp_project_github_adafruit_adafruit_tps62827_pcb_tps62827_3_3_v_buck_converter_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_tps62827_pcb_tps62827_3_3_v_buck_converter_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [NCP1402 3.3 V Breakout · ef78d0](../oomp_project_github_sparkfun_ncp1402_3_3_v_ncp1402_3_3_v_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_ncp1402_3_3_v_ncp1402_3_3_v_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [NCP1402 5 V Breakout · d80f43](../oomp_project_github_sparkfun_ncp1402_5_v_breakout_ncp1402_5_v_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_ncp1402_5_v_breakout_ncp1402_5_v_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Spark Fun Energy Harvester Breakout LTC3588 · 66f9ca](../oomp_project_github_sparkfun_energy_harvester_breakout_ltc3588_spark_fun_energy_harvester_breakout_ltc3588_current/README.md) | [B1](../oomp_project_github_sparkfun_energy_harvester_breakout_ltc3588_spark_fun_energy_harvester_breakout_ltc3588_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit AP6302 · 5f36bb](../oomp_project_github_adafruit_adafruit_ap3602_a_pcb_adafruit_ap6302_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_ap3602_a_pcb_adafruit_ap6302_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit USB Type C PD Switchable · 5be84f](../oomp_project_github_adafruit_adafruit_usb_type_c_pd_switchable_pcb_adafruit_usb_type_c_pd_switchable_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_usb_type_c_pd_switchable_pcb_adafruit_usb_type_c_pd_switchable_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [AP3429 3.3 Buck · 92f702](../oomp_project_github_adafruit_adafruit_ap3429_a_pcb_ap3429_3_3_buck_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_ap3429_a_pcb_ap3429_3_3_buck_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit LM3671 Buck · 006fa0](../oomp_project_github_adafruit_adafruit_lm3671_buck_converter_pcb_adafruit_lm3671_buck_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_lm3671_buck_converter_pcb_adafruit_lm3671_buck_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit MPM3610 · 2ba6f5](../oomp_project_github_adafruit_adafruit_mpm3610_pcb_adafruit_mpm3610_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_mpm3610_pcb_adafruit_mpm3610_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Power Boost 500 Basic · a88429](../oomp_project_github_adafruit_adafruit_power_boost_500_basic_pcb_adafruit_power_boost_500_basic_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_power_boost_500_basic_pcb_adafruit_power_boost_500_basic_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit TPS61023 · ce0a69](../oomp_project_github_adafruit_adafruit_tps61023_pcb_adafruit_tps61023_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_tps61023_pcb_adafruit_tps61023_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit TPS61040 Boost Converter · d053c9](../oomp_project_github_adafruit_adafruit_tps61040_pcb_adafruit_tps61040_boost_converter_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_tps61040_pcb_adafruit_tps61040_boost_converter_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [mintyboostv2 · f6e36e](../oomp_project_github_adafruit_adafruit_minty_boost_pcb_mintyboostv2_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_minty_boost_pcb_mintyboostv2_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [mintyboostv3 · 3f79f5](../oomp_project_github_adafruit_adafruit_minty_boost_pcb_mintyboostv3_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_minty_boost_pcb_mintyboostv3_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Boost · a03977](../oomp_project_github_sparkfun_li_po_charger_booster_5_v_1_a_boost_current/README.md) | [B1](../oomp_project_github_sparkfun_li_po_charger_booster_5_v_1_a_boost_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Buck Regulator AP3429 A 1 V8 · a74c23](../oomp_project_github_sparkfun_spark_fun_buck_regulator_ap3429_a_buck_regulator_ap3429_a_1_v8_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_buck_regulator_ap3429_a_buck_regulator_ap3429_a_1_v8_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Buck Regulator AP3429 A 3 V3 · 9cde42](../oomp_project_github_sparkfun_spark_fun_buck_regulator_ap3429_a_buck_regulator_ap3429_a_3_v3_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_buck_regulator_ap3429_a_buck_regulator_ap3429_a_3_v3_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Li Power Boost Converter · 69fea7](../oomp_project_github_sparkfun_li_power_boost_converter_li_power_boost_converter_current/README.md) | [B1](../oomp_project_github_sparkfun_li_power_boost_converter_li_power_boost_converter_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Lilypad Power Supply · f4f58b](../oomp_project_github_sparkfun_lily_pad_power_supply_lilypad_power_supply_current/README.md) | [B1](../oomp_project_github_sparkfun_lily_pad_power_supply_lilypad_power_supply_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Baby Buck Regulator AP63203 · 0706d6](../oomp_project_github_sparkfun_buck_regulator_ap63203_spark_fun_baby_buck_regulator_ap63203_current/README.md) | [B1](../oomp_project_github_sparkfun_buck_regulator_ap63203_spark_fun_baby_buck_regulator_ap63203_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Buck Boost · 7b93a2](../oomp_project_github_sparkfun_buck_boost_spark_fun_buck_boost_current/README.md) | [B1](../oomp_project_github_sparkfun_buck_boost_spark_fun_buck_boost_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Buck Regulator AP63203 · a0ebf4](../oomp_project_github_sparkfun_buck_regulator_ap63203_spark_fun_buck_regulator_ap63203_current/README.md) | [B1](../oomp_project_github_sparkfun_buck_regulator_ap63203_spark_fun_buck_regulator_ap63203_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Spark Fun DC DC Converter Breakout · 58af3b](../oomp_project_github_sparkfun_dc_dc_converter_breakout_spark_fun_dc_dc_converter_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_dc_dc_converter_breakout_spark_fun_dc_dc_converter_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [femtobuck · 8a377d](../oomp_project_github_sparkfun_femto_buck_femtobuck_current/README.md) | [B1](../oomp_project_github_sparkfun_femto_buck_femtobuck_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [pico Buck · 60a77e](../oomp_project_github_sparkfun_pico_buck_pico_buck_current/README.md) | [B1](../oomp_project_github_sparkfun_pico_buck_pico_buck_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Breadboard Power Supply 3.3 1.8 SMD · 037203](../oomp_project_github_sparkfun_breadboard_power_supply_stick_3_3_v_1_8_v_spark_fun_breadboard_power_supply_3_3_1_8_smd_current/README.md) | [B1](../oomp_project_github_sparkfun_breadboard_power_supply_stick_3_3_v_1_8_v_spark_fun_breadboard_power_supply_3_3_1_8_smd_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Breadboard Power Supply 5 3.3 V · 2c11ac](../oomp_project_github_sparkfun_breadboard_power_supply_5_v_3_3_v_spark_fun_breadboard_power_supply_5_3_3_v_current/README.md) | [B1](../oomp_project_github_sparkfun_breadboard_power_supply_5_v_3_3_v_spark_fun_breadboard_power_supply_5_3_3_v_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Breadboard Power Supply 5v 3 V SMD · 15c374](../oomp_project_github_sparkfun_breadboard_power_supply_stick_5_v_3_3_v_spark_fun_breadboard_power_supply_5v_3_v_smd_current/README.md) | [B1](../oomp_project_github_sparkfun_breadboard_power_supply_stick_5_v_3_3_v_spark_fun_breadboard_power_supply_5v_3_v_smd_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit HUSB238 USB C PD Breakout · fa3245](../oomp_project_github_adafruit_adafruit_usb_type_c_power_delivery_dummy_breakout_pcb_adafruit_husb238_usb_c_pd_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_usb_type_c_power_delivery_dummy_breakout_pcb_adafruit_husb238_usb_c_pd_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Power Boost 1000 Basic · 9ee84d](../oomp_project_github_adafruit_adafruit_power_boost_1000_pcb_adafruit_power_boost_1000_basic_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_power_boost_1000_pcb_adafruit_power_boost_1000_basic_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit TPS65131 Split Power Supply · e3d0a2](../oomp_project_github_adafruit_adafruit_tps65131_split_power_supply_pcb_adafruit_tps65131_split_power_supply_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_tps65131_split_power_supply_pcb_adafruit_tps65131_split_power_supply_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit Verter TPS63060 2 A Boost Buck · 35dcd4](../oomp_project_github_adafruit_adafruit_verter_pcb_adafruit_verter_tps63060_2_a_boost_buck_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_verter_pcb_adafruit_verter_tps63060_2_a_boost_buck_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Spark Fun Buck Regulator AP63357 DV 7 Baby Buck5 V · 778ebc](../oomp_project_github_sparkfun_spark_fun_buck_regulator_ap63357_dv_7_spark_fun_buck_regulator_ap63357_dv_7_baby_buck5_v_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_buck_regulator_ap63357_dv_7_spark_fun_buck_regulator_ap63357_dv_7_baby_buck5_v_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Buck Regulator AP63357 DV 7 Buck5 V · 5d081c](../oomp_project_github_sparkfun_spark_fun_buck_regulator_ap63357_dv_7_spark_fun_buck_regulator_ap63357_dv_7_buck5_v_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_buck_regulator_ap63357_dv_7_spark_fun_buck_regulator_ap63357_dv_7_buck5_v_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Spark Fun STUSB4500 USB PD · b2418a](../oomp_project_github_sparkfun_power_delivery_board_usb_c_spark_fun_stusb4500_usb_pd_current/README.md) | [B1](../oomp_project_github_sparkfun_power_delivery_board_usb_c_spark_fun_stusb4500_usb_pd_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit DC Power BFF · f5aa88](../oomp_project_github_adafruit_adafruit_dc_power_bff_pcb_adafruit_dc_power_bff_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_dc_power_bff_pcb_adafruit_dc_power_bff_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Lily Pad Li Power · eefb8e](../oomp_project_github_sparkfun_lily_pad_li_power_lily_pad_li_power_current/README.md) | [B1](../oomp_project_github_sparkfun_lily_pad_li_power_lily_pad_li_power_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [SparkFun Qwiic 5V Boost - AP3012K · 17a72f](../oomp_project_github_sparkfun_spark_fun_qwiic_5_v_boost_ap3012_k_spark_fun_qwiic_5_v_boost_ap3012_k_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_qwiic_5_v_boost_ap3012_k_spark_fun_qwiic_5_v_boost_ap3012_k_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 5](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · Adafruit TPS62827 3.3 V Buck Converter · 35ae98
+- [example_0002](example/example_0002/README.md) · Adafruit AP6302 · 5f36bb
+- [example_0003](example/example_0003/README.md) · Spark Fun Energy Harvester Breakout LTC3588 · 66f9ca
+- [example_0004](example/example_0004/README.md) · NCP1402 5 V Breakout · d80f43
+- [example_0005](example/example_0005/README.md) · NCP1402 3.3 V Breakout · ef78d0
+
+## More specific patterns
+
+- [Boost](../../navigation/board_pattern/power_converter/boost/README.md) · 11
+- [Buck](../../navigation/board_pattern/power_converter/buck/README.md) · 10
+- [Buck boost](../../navigation/board_pattern/power_converter/buck_boost/README.md) · 2
+- [Led driver](../../navigation/board_pattern/power_converter/led_driver/README.md) · 2
+- [Linear](../../navigation/board_pattern/power_converter/linear/README.md) · 3
+- [Module](../../navigation/board_pattern/power_converter/module/README.md) · 1
+- [Split rail](../../navigation/board_pattern/power_converter/split_rail/README.md) · 1
+- [USB pd](../../navigation/board_pattern/power_converter/usb_pd/README.md) · 3
+<!-- pattern-examples:end -->

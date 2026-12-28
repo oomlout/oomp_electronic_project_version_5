@@ -1,28 +1,17 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Motor shield
 
-**5 boards** · 5 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [motor_shield](../../navigation/board_pattern/motor_shield/README.md)
 
-[board_pattern_motor_shield](README.md)
+<!-- square:start -->
+[5 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/motor_shield/README.md) · [AI notes](README_AI.md)
 
-[![Example from d6f34a](../oomp_project_github_adafruit_adafruit_dc_stepper_motor_feather_wing_pcb_adafruit_dc_stepper_wing_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_dc_stepper_motor_feather_wing_pcb_adafruit_dc_stepper_wing_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Motor shield observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_dc_stepper_motor_hat_pcb_adafruit_motor_bonnet_current/oomp_normalized/presentation/module_square.svg" width="390" alt="1d5247 board example">](../board_pattern_motor_shield_i2c/example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/README.md)
+<!-- square:end -->
 
-### Subcategories
+## More specific patterns
 
-- [i2c](../../navigation/board_pattern/motor_shield/i2c/README.md)
-- [parallel](../../navigation/board_pattern/motor_shield/parallel/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit DC+Stepper Wing · d6f34a](../oomp_project_github_adafruit_adafruit_dc_stepper_motor_feather_wing_pcb_adafruit_dc_stepper_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_dc_stepper_motor_feather_wing_pcb_adafruit_dc_stepper_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Motor Bonnet · 1d5247](../oomp_project_github_adafruit_adafruit_dc_stepper_motor_hat_pcb_adafruit_motor_bonnet_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_dc_stepper_motor_hat_pcb_adafruit_motor_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Motor Shield v1.1 · 2f7a11](../oomp_project_github_adafruit_adafruit_motor_shield_v1_motor_shield_v11_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_motor_shield_v1_motor_shield_v11_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Motor Shield v1.2 · 07361c](../oomp_project_github_adafruit_adafruit_motor_shield_v1_motor_shield_v12_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_motor_shield_v1_motor_shield_v12_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [ludus Proto Shield · 59dd1b](../oomp_project_github_sparkfun_ludus_proto_shield_ludus_proto_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_ludus_proto_shield_ludus_proto_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [I²C](../../navigation/board_pattern/motor_shield/i2c/README.md) · 2
+- [Parallel](../../navigation/board_pattern/motor_shield/parallel/README.md) · 3
+<!-- pattern-examples:end -->

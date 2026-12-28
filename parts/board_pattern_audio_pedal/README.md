@@ -1,24 +1,28 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Pedal
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [pedal](../../navigation/board_pattern/audio/pedal/README.md)
 
-[board_pattern_audio_pedal](README.md)
+<!-- square:start -->
+[2 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/audio/pedal/README.md) · [AI notes](README_AI.md)
 
-[![Example from b41db7](../oomp_project_github_sparkfun_proto_pedal_teensy_pedal_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_proto_pedal_teensy_pedal_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Pedal observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_proto_pedal_teensy_pedal_example_current/oomp_normalized/presentation/module_square.svg" width="390" alt="a16cb4 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/audio/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [sparkfun](../../navigation/board_pattern/audio/pedal/sparkfun/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../navigation/functional_block/analog/README.md) | 2 | 100% |
+| [Audio](../../navigation/functional_block/audio/README.md) | 2 | 100% |
+| [Power circuits](../../navigation/functional_block/power_supply/README.md) | 2 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 1 | 50% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [teensy pedal · b41db7](../oomp_project_github_sparkfun_proto_pedal_teensy_pedal_current/README.md) | [B1](../oomp_project_github_sparkfun_proto_pedal_teensy_pedal_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [teensy pedal example · a16cb4](../oomp_project_github_sparkfun_proto_pedal_teensy_pedal_example_current/README.md) | [B1](../oomp_project_github_sparkfun_proto_pedal_teensy_pedal_example_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+## [Examples · 2](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · teensy pedal example · a16cb4
+- [example_0002](example/example_0002/README.md) · teensy pedal · b41db7
+<!-- pattern-examples:end -->

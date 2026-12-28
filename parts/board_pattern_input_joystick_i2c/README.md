@@ -1,25 +1,30 @@
+<!-- pattern-examples:start -->
+# I²C
 
+[board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [joystick](../../navigation/board_pattern/input/joystick/README.md) / [i2c](../../navigation/board_pattern/input/joystick/i2c/README.md)
 
-<!-- catalogue-blocks:start -->
-# I2c
+<!-- square:start -->
+[2 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/input/joystick/i2c/README.md) · [AI notes](README_AI.md)
 
-**2 boards** · 2 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="I²C observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_qwiic_joystick_qwiic_joystick_current/oomp_normalized/presentation/module_square.svg" width="390" alt="a3d564 board example">](example/example_0001/README.md)
 
-[board_pattern_input_joystick_i2c](README.md)
+<!-- square:end -->
 
-[![Example from c39d42](../oomp_project_github_adafruit_adafruit_pc_joystick_to_seesaw_pcb_adafruit_pc_joystick_seesaw_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_pc_joystick_to_seesaw_pcb_adafruit_pc_joystick_seesaw_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../../navigation/board_pattern/input/joystick/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../navigation/functional_block/connector/README.md) | 2 | 100% |
+| [Controller](../../navigation/functional_block/controller/README.md) | 2 | 100% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 2 | 100% |
+| [Input](../../navigation/functional_block/input/README.md) | 2 | 100% |
+| [Communication](../../navigation/functional_block/communication/README.md) | 1 | 50% |
+| [Rail bypass](../../navigation/functional_block/power_supply/bypass/README.md) | 1 | 50% |
 
-- [adafruit](../../navigation/board_pattern/input/joystick/i2c/adafruit/README.md)
-- [sparkfun](../../navigation/board_pattern/input/joystick/i2c/sparkfun/README.md)
+## [Examples · 2](example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit PC Joystick seesaw Breakout · c39d42](../oomp_project_github_adafruit_adafruit_pc_joystick_to_seesaw_pcb_adafruit_pc_joystick_seesaw_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_pc_joystick_to_seesaw_pcb_adafruit_pc_joystick_seesaw_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic Joystick · a3d564](../oomp_project_github_sparkfun_qwiic_joystick_qwiic_joystick_current/README.md) | [B1](../oomp_project_github_sparkfun_qwiic_joystick_qwiic_joystick_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Qwiic Joystick · a3d564
+- [example_0002](example/example_0002/README.md) · Adafruit PC Joystick seesaw Breakout · c39d42
+<!-- pattern-examples:end -->

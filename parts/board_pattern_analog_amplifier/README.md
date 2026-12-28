@@ -1,24 +1,27 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Amplifier
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [analog](../../navigation/board_pattern/analog/README.md) / [amplifier](../../navigation/board_pattern/analog/amplifier/README.md)
 
-[board_pattern_analog_amplifier](README.md)
+<!-- square:start -->
+[2 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/analog/amplifier/README.md) · [AI notes](README_AI.md)
 
-[![Example from f718d0](../oomp_project_github_sparkfun_op_amp_breakout_lmv358_spark_fun_op_amp_breakout_lmv358_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_op_amp_breakout_lmv358_spark_fun_op_amp_breakout_lmv358_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Amplifier observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_tsh82_configurable_op_amp_board_tsh82_configurable_op_amp_board_current/oomp_normalized/presentation/module_square.svg" width="390" alt="0da52a board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/analog/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [sparkfun](../../navigation/board_pattern/analog/amplifier/sparkfun/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../navigation/functional_block/analog/README.md) | 2 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 2 | 100% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 1 | 50% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Op Amp Breakout LMV358 · f718d0](../oomp_project_github_sparkfun_op_amp_breakout_lmv358_spark_fun_op_amp_breakout_lmv358_current/README.md) | [B1](../oomp_project_github_sparkfun_op_amp_breakout_lmv358_spark_fun_op_amp_breakout_lmv358_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [TSH82 Configurable Op Amp Board · 0da52a](../oomp_project_github_sparkfun_tsh82_configurable_op_amp_board_tsh82_configurable_op_amp_board_current/README.md) | [B1](../oomp_project_github_sparkfun_tsh82_configurable_op_amp_board_tsh82_configurable_op_amp_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 2](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · TSH82 Configurable Op Amp Board · 0da52a
+- [example_0002](example/example_0002/README.md) · Spark Fun Op Amp Breakout LMV358 · f718d0
+<!-- pattern-examples:end -->

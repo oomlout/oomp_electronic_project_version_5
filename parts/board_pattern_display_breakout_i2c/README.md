@@ -1,30 +1,34 @@
+<!-- pattern-examples:start -->
+# I²C
 
+[board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [i2c](../../navigation/board_pattern/display_breakout/i2c/README.md)
 
-<!-- catalogue-blocks:start -->
-# I2c
+<!-- square:start -->
+[7 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/display_breakout/i2c/README.md) · [AI notes](README_AI.md)
 
-**7 boards** · 7 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="I²C observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_qwiic_alphanumeric_display_breakout_qwiic_alphanumeric_display_current/oomp_normalized/presentation/module_square.svg" width="390" alt="32cc1e board example">](example/example_0001/README.md)
 
-[board_pattern_display_breakout_i2c](README.md)
+<!-- square:end -->
 
-[![Example from f69bf0](../oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_16x8_monochrome_led_backpack_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_16x8_monochrome_led_backpack_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../../navigation/board_pattern/display_breakout/README.md)
+Most frequent functions across 7 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../navigation/functional_block/connector/README.md) | 7 | 100% |
+| [Communication](../../navigation/functional_block/communication/README.md) | 6 | 86% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 6 | 86% |
+| [Display](../../navigation/functional_block/display/README.md) | 6 | 86% |
+| [Rail bypass](../../navigation/functional_block/power_supply/bypass/README.md) | 6 | 86% |
+| [Analog](../../navigation/functional_block/analog/README.md) | 3 | 43% |
 
-- [adafruit](../../navigation/board_pattern/display_breakout/i2c/adafruit/README.md)
-- [sparkfun](../../navigation/board_pattern/display_breakout/i2c/sparkfun/README.md)
+## [Examples · 7](example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit 16x8 Monochrome LED Backpack · f69bf0](../oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_16x8_monochrome_led_backpack_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_16x8_monochrome_led_backpack_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Bicolor 8x8 HT16 K33 STEMMA · 35001a](../oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_bicolor_8x8_ht16_k33_stemma_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_bicolor_8x8_ht16_k33_stemma_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic Alphanumeric Display · 32cc1e](../oomp_project_github_sparkfun_qwiic_alphanumeric_display_breakout_qwiic_alphanumeric_display_current/README.md) | [B1](../oomp_project_github_sparkfun_qwiic_alphanumeric_display_breakout_qwiic_alphanumeric_display_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic HUD · 73dbe2](../oomp_project_github_sparkfun_qwiic_transparent_oled_hud_qwiic_hud_current/README.md) | [B1](../oomp_project_github_sparkfun_qwiic_transparent_oled_hud_qwiic_hud_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic OLED Breakout · 754248](../oomp_project_github_sparkfun_qwiic_micro_oled_qwiic_oled_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_qwiic_micro_oled_qwiic_oled_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun RTK Facet Display SD · 53c1be](../oomp_project_github_sparkfun_spark_fun_rtk_facet_display_spark_fun_rtk_facet_display_sd_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_rtk_facet_display_spark_fun_rtk_facet_display_sd_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [7 seg featherwing · 7ad396](../oomp_project_github_adafruit_adafruit_led_backpack_feather_wing_pcb_7_seg_featherwing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_led_backpack_feather_wing_pcb_7_seg_featherwing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Qwiic Alphanumeric Display · 32cc1e
+- [example_0002](example/example_0002/README.md) · Adafruit Bicolor 8x8 HT16 K33 STEMMA · 35001a
+- [example_0003](example/example_0003/README.md) · Spark Fun RTK Facet Display SD · 53c1be
+- [example_0004](example/example_0004/README.md) · Qwiic HUD · 73dbe2
+- [example_0005](example/example_0005/README.md) · Qwiic OLED Breakout · 754248
+- [example_0006](example/example_0006/README.md) · 7 seg featherwing · 7ad396
+<!-- pattern-examples:end -->

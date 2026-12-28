@@ -1,23 +1,16 @@
+<!-- pattern-examples:start -->
+# I²C
 
+[board_pattern](../../navigation/board_pattern/README.md) / [battery_shield](../../navigation/board_pattern/battery_shield/README.md) / [i2c](../../navigation/board_pattern/battery_shield/i2c/README.md)
 
-<!-- catalogue-blocks:start -->
-# I2c
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/battery_shield/i2c/README.md) · [AI notes](README_AI.md)
 
-**1 boards** · 1 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="I²C observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_photon_battery_shield_photon_battery_shield_current/oomp_normalized/presentation/module_square.svg" width="390" alt="3523b4 board example">](example/example_0001/README.md)
 
-[board_pattern_battery_shield_i2c](README.md)
+<!-- square:end -->
 
-[![Example from 3523b4](../oomp_project_github_sparkfun_photon_battery_shield_photon_battery_shield_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_photon_battery_shield_photon_battery_shield_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](example/README.md)
 
-[Parent category](../../navigation/board_pattern/battery_shield/README.md)
-
-### Subcategories
-
-- [sparkfun](../../navigation/board_pattern/battery_shield/i2c/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Photon Battery Shield · 3523b4](../oomp_project_github_sparkfun_photon_battery_shield_photon_battery_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_photon_battery_shield_photon_battery_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Photon Battery Shield · 3523b4
+<!-- pattern-examples:end -->

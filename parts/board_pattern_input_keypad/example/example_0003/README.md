@@ -1,0 +1,19 @@
+<!-- pattern-examples:start -->
+# Neo Key 5x6 Ortho Snap Apart · example_0003
+
+[board_pattern_input_keypad](../../README.md) · [Compare examples](../README.md) · [Project](../../../oomp_project_github_adafruit_adafruit_neo_key_snap_apart_pcb_neo_key_5x6_ortho_snap_apart_current/README.md#inside-the-board) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a19e9f)
+
+[<img src="../../../oomp_project_github_adafruit_adafruit_neo_key_snap_apart_pcb_neo_key_5x6_ortho_snap_apart_current/oomp_normalized/presentation/module_square.svg" width="540" alt="a19e9f modules">](../../../oomp_project_github_adafruit_adafruit_neo_key_snap_apart_pcb_neo_key_5x6_ortho_snap_apart_current/README.md#inside-the-board)
+
+Source · adafruit · a19e9f · complete
+
+[Record](working.yaml) · [Analysis](../../../oomp_project_github_adafruit_adafruit_neo_key_snap_apart_pcb_neo_key_5x6_ortho_snap_apart_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+## Inside this example
+
+Select a block number to see its numbered circuit example and source references.
+
+| Function | Implementation | Blocks |
+|---|---|---|
+| [Keypad](../../../../navigation/functional_block/input/keypad/tile/README.md) | 18 × KAILH_SOCKET_TILE · 12 × KAILH_SOCKET_TILE_REVERSE | [B1](../../../functional_block_input_keypad_tile/example/example_0001/README.md), [B2](../../../functional_block_input_keypad_tile/example/example_0012/README.md), [B3](../../../functional_block_input_keypad_tile/example/example_0023/README.md), [B4](../../../functional_block_input_keypad_tile/example/example_0025/README.md), [B5](../../../functional_block_input_keypad_tile/example/example_0026/README.md), [B6](../../../functional_block_input_keypad_tile/example/example_0027/README.md), [B7](../../../functional_block_input_keypad_tile/example/example_0028/README.md), [B8](../../../functional_block_input_keypad_tile/example/example_0029/README.md), [B9](../../../functional_block_input_keypad_tile/example/example_0030/README.md), [B10](../../../functional_block_input_keypad_tile/example/example_0002/README.md), [B11](../../../functional_block_input_keypad_tile/example/example_0003/README.md), [B12](../../../functional_block_input_keypad_tile/example/example_0004/README.md), [B13](../../../functional_block_input_keypad_tile/example/example_0005/README.md), [B14](../../../functional_block_input_keypad_tile/example/example_0006/README.md), [B15](../../../functional_block_input_keypad_tile/example/example_0007/README.md), [B16](../../../functional_block_input_keypad_tile/example/example_0008/README.md), [B17](../../../functional_block_input_keypad_tile/example/example_0009/README.md), [B18](../../../functional_block_input_keypad_tile/example/example_0010/README.md), [B19](../../../functional_block_input_keypad_tile/example/example_0011/README.md), [B20](../../../functional_block_input_keypad_tile/example/example_0013/README.md), [B21](../../../functional_block_input_keypad_tile/example/example_0014/README.md), [B22](../../../functional_block_input_keypad_tile/example/example_0015/README.md), [B23](../../../functional_block_input_keypad_tile/example/example_0016/README.md), [B24](../../../functional_block_input_keypad_tile/example/example_0017/README.md), [B25](../../../functional_block_input_keypad_tile/example/example_0018/README.md), [B26](../../../functional_block_input_keypad_tile/example/example_0019/README.md), [B27](../../../functional_block_input_keypad_tile/example/example_0020/README.md), [B28](../../../functional_block_input_keypad_tile/example/example_0021/README.md), [B29](../../../functional_block_input_keypad_tile/example/example_0022/README.md), [B30](../../../functional_block_input_keypad_tile/example/example_0024/README.md) |
+<!-- pattern-examples:end -->

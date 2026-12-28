@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Joystick
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [shield](../../navigation/board_pattern/input/shield/README.md) / [joystick](../../navigation/board_pattern/input/shield/joystick/README.md)
 
-[board_pattern_input_shield_joystick](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/input/shield/joystick/README.md) · [AI notes](README_AI.md)
 
-[![Example from d4d705](../oomp_project_github_adafruit_adafruit_joy_featherwing_pcb_joypad_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_joy_featherwing_pcb_joypad_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Joystick observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_joy_featherwing_pcb_joypad_feather_wing_current/oomp_normalized/presentation/module_square.svg" width="390" alt="d4d705 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/input/shield/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [adafruit](../../navigation/board_pattern/input/shield/joystick/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Joypad Feather Wing · d4d705](../oomp_project_github_adafruit_adafruit_joy_featherwing_pcb_joypad_feather_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_joy_featherwing_pcb_joypad_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Joypad Feather Wing · d4d705
+<!-- pattern-examples:end -->

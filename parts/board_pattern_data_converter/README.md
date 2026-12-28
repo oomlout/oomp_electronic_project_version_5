@@ -1,27 +1,32 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Data converter
 
-**4 boards** · 4 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [data_converter](../../navigation/board_pattern/data_converter/README.md)
 
-[board_pattern_data_converter](README.md)
+<!-- square:start -->
+[4 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/data_converter/README.md) · [AI notes](README_AI.md)
 
-[![Example from cc5ea6](../oomp_project_github_adafruit_ads1_x15_breakout_board_pcbs_adafruit_ads1015_12_bit_i2_c_adc_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_ads1_x15_breakout_board_pcbs_adafruit_ads1015_12_bit_i2_c_adc_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Data converter observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_ads1_x15_breakout_board_pcbs_adafruit_ads1115_16_bit_i2_c_adc_current/oomp_normalized/presentation/module_square.svg" width="390" alt="53b2a4 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](../../navigation/board_pattern/data_converter/adafruit/README.md)
-- [sparkfun](../../navigation/board_pattern/data_converter/sparkfun/README.md)
+Most frequent functions across 4 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../navigation/functional_block/analog/README.md) | 4 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 4 | 100% |
+| [Communication](../../navigation/functional_block/communication/README.md) | 3 | 75% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 3 | 75% |
+| [Power circuits](../../navigation/functional_block/power_supply/README.md) | 2 | 50% |
+| [Rail bypass](../../navigation/functional_block/power_supply/bypass/README.md) | 1 | 25% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit ADS1015 12 Bit I2 C ADC · cc5ea6](../oomp_project_github_adafruit_ads1_x15_breakout_board_pcbs_adafruit_ads1015_12_bit_i2_c_adc_current/README.md) | [B1](../oomp_project_github_adafruit_ads1_x15_breakout_board_pcbs_adafruit_ads1015_12_bit_i2_c_adc_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit ADS1115 16 Bit I2 C ADC · 53b2a4](../oomp_project_github_adafruit_ads1_x15_breakout_board_pcbs_adafruit_ads1115_16_bit_i2_c_adc_current/README.md) | [B1](../oomp_project_github_adafruit_ads1_x15_breakout_board_pcbs_adafruit_ads1115_16_bit_i2_c_adc_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [MCP4725 Breakout · ee3a4c](../oomp_project_github_sparkfun_mcp4725_breakout_mcp4725_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_mcp4725_breakout_mcp4725_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun AD5330 Breakout · a6fd92](../oomp_project_github_sparkfun_ad5330_breakout_spark_fun_ad5330_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_ad5330_breakout_spark_fun_ad5330_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 4](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · Adafruit ADS1115 16 Bit I2 C ADC · 53b2a4
+- [example_0002](example/example_0002/README.md) · Spark Fun AD5330 Breakout · a6fd92
+- [example_0003](example/example_0003/README.md) · Adafruit ADS1015 12 Bit I2 C ADC · cc5ea6
+- [example_0004](example/example_0004/README.md) · MCP4725 Breakout · ee3a4c
+<!-- pattern-examples:end -->

@@ -1,25 +1,17 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Arduino
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [host_shield](../../navigation/board_pattern/host_shield/README.md) / [arduino](../../navigation/board_pattern/host_shield/arduino/README.md)
 
-[board_pattern_host_shield_arduino](README.md)
+<!-- square:start -->
+[2 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/host_shield/arduino/README.md) · [AI notes](README_AI.md)
 
-[![Example from 501c71](../oomp_project_github_sparkfun_run_spot_run_sat_uplink_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_run_spot_run_sat_uplink_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Arduino observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_run_spot_run_sat_uplink_current/oomp_normalized/presentation/module_square.svg" width="390" alt="501c71 board example">](../board_pattern_host_shield_arduino_satellite/example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/host_shield/README.md)
+<!-- square:end -->
 
-### Subcategories
+## More specific patterns
 
-- [el](../../navigation/board_pattern/host_shield/arduino/el/README.md)
-- [satellite](../../navigation/board_pattern/host_shield/arduino/satellite/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Sat Uplink · 501c71](../oomp_project_github_sparkfun_run_spot_run_sat_uplink_current/README.md) | [B1](../oomp_project_github_sparkfun_run_spot_run_sat_uplink_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun EL Escudo Dos · d70410](../oomp_project_github_sparkfun_el_escudo_dos_spark_fun_el_escudo_dos_current/README.md) | [B1](../oomp_project_github_sparkfun_el_escudo_dos_spark_fun_el_escudo_dos_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [El](../../navigation/board_pattern/host_shield/arduino/el/README.md) · 1
+- [Satellite](../../navigation/board_pattern/host_shield/arduino/satellite/README.md) · 1
+<!-- pattern-examples:end -->

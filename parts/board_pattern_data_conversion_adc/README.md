@@ -1,23 +1,16 @@
+<!-- pattern-examples:start -->
+# ADC
 
+[board_pattern](../../navigation/board_pattern/README.md) / [data_conversion](../../navigation/board_pattern/data_conversion/README.md) / [adc](../../navigation/board_pattern/data_conversion/adc/README.md)
 
-<!-- catalogue-blocks:start -->
-# Adc
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/data_conversion/adc/README.md) · [AI notes](README_AI.md)
 
-**1 boards** · 1 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="ADC observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_edison_adc_block_adc_block_current/oomp_normalized/presentation/module_square.svg" width="390" alt="89d6be board example">](example/example_0001/README.md)
 
-[board_pattern_data_conversion_adc](README.md)
+<!-- square:end -->
 
-[![Example from 89d6be](../oomp_project_github_sparkfun_edison_adc_block_adc_block_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_edison_adc_block_adc_block_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](example/README.md)
 
-[Parent category](../../navigation/board_pattern/data_conversion/README.md)
-
-### Subcategories
-
-- [sparkfun](../../navigation/board_pattern/data_conversion/adc/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ADC Block · 89d6be](../oomp_project_github_sparkfun_edison_adc_block_adc_block_current/README.md) | [B1](../oomp_project_github_sparkfun_edison_adc_block_adc_block_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · ADC Block · 89d6be
+<!-- pattern-examples:end -->

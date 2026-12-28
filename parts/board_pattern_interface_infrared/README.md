@@ -1,25 +1,31 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Infrared
 
-**3 boards** · 3 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [infrared](../../navigation/board_pattern/interface/infrared/README.md)
 
-[board_pattern_interface_infrared](README.md)
+<!-- square:start -->
+[3 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/interface/infrared/README.md) · [AI notes](README_AI.md)
 
-[![Example from b685e6](../oomp_project_github_adafruit_adafruit_infrared_ir_remote_transceiver_adafruit_infrared_ir_remote_transceiver_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_infrared_ir_remote_transceiver_adafruit_infrared_ir_remote_transceiver_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Infrared observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_high_power_infrared_led_emitter_pcb_ir_stemma_led_emitter_current/oomp_normalized/presentation/module_square.svg" width="390" alt="120f10 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/interface/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](../../navigation/board_pattern/interface/infrared/adafruit/README.md)
+Most frequent functions across 3 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Communication](../../navigation/functional_block/communication/README.md) | 3 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 3 | 100% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 3 | 100% |
+| [Rail bypass](../../navigation/functional_block/power_supply/bypass/README.md) | 1 | 33% |
+| [Analog](../../navigation/functional_block/analog/README.md) | 1 | 33% |
+| [Power circuits](../../navigation/functional_block/power_supply/README.md) | 1 | 33% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Infrared IR Remote Transceiver · b685e6](../oomp_project_github_adafruit_adafruit_infrared_ir_remote_transceiver_adafruit_infrared_ir_remote_transceiver_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_infrared_ir_remote_transceiver_adafruit_infrared_ir_remote_transceiver_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [IR STEMMA LED Emitter · 120f10](../oomp_project_github_adafruit_adafruit_high_power_infrared_led_emitter_pcb_ir_stemma_led_emitter_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_high_power_infrared_led_emitter_pcb_ir_stemma_led_emitter_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Infrared IR Remote Receiver · 663666](../oomp_project_github_adafruit_adafruit_infrared_ir_remote_receiver_pcb_adafruit_infrared_ir_remote_receiver_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_infrared_ir_remote_receiver_pcb_adafruit_infrared_ir_remote_receiver_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 3](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · IR STEMMA LED Emitter · 120f10
+- [example_0002](example/example_0002/README.md) · Adafruit Infrared IR Remote Receiver · 663666
+- [example_0003](example/example_0003/README.md) · Adafruit Infrared IR Remote Transceiver · b685e6
+<!-- pattern-examples:end -->

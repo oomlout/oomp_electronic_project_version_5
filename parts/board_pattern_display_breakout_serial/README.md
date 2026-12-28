@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Serial
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [serial](../../navigation/board_pattern/display_breakout/serial/README.md)
 
-[board_pattern_display_breakout_serial](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/display_breakout/serial/README.md) · [AI notes](README_AI.md)
 
-[![Example from b2ff23](../oomp_project_github_sparkfun_serial7_segment_display_serial_7_segment_display_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_serial7_segment_display_serial_7_segment_display_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Serial observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_serial7_segment_display_serial_7_segment_display_current/oomp_normalized/presentation/module_square.svg" width="390" alt="b2ff23 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/display_breakout/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [sparkfun](../../navigation/board_pattern/display_breakout/serial/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Serial 7 Segment Display · b2ff23](../oomp_project_github_sparkfun_serial7_segment_display_serial_7_segment_display_current/README.md) | [B1](../oomp_project_github_sparkfun_serial7_segment_display_serial_7_segment_display_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Serial 7 Segment Display · b2ff23
+<!-- pattern-examples:end -->

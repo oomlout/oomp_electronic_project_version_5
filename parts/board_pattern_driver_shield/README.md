@@ -1,25 +1,17 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Driver shield
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [driver_shield](../../navigation/board_pattern/driver_shield/README.md)
 
-[board_pattern_driver_shield](README.md)
+<!-- square:start -->
+[2 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/driver_shield/README.md) · [AI notes](README_AI.md)
 
-[![Example from 939aad](../oomp_project_github_sparkfun_mini_fet_shield_spark_fun_mini_fet_shield_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_mini_fet_shield_spark_fun_mini_fet_shield_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Driver shield observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_mini_fet_shield_spark_fun_mini_fet_shield_current/oomp_normalized/presentation/module_square.svg" width="390" alt="939aad board example">](../board_pattern_driver_shield_mosfet/example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/README.md)
+<!-- square:end -->
 
-### Subcategories
+## More specific patterns
 
-- [mosfet](../../navigation/board_pattern/driver_shield/mosfet/README.md)
-- [pwm](../../navigation/board_pattern/driver_shield/pwm/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Mini FET Shield · 939aad](../oomp_project_github_sparkfun_mini_fet_shield_spark_fun_mini_fet_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_mini_fet_shield_spark_fun_mini_fet_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun PWM Shield · 97870e](../oomp_project_github_sparkfun_pwm_shield_spark_fun_pwm_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_pwm_shield_spark_fun_pwm_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [Mosfet](../../navigation/board_pattern/driver_shield/mosfet/README.md) · 1
+- [Pwm](../../navigation/board_pattern/driver_shield/pwm/README.md) · 1
+<!-- pattern-examples:end -->

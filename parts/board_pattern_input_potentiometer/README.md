@@ -1,26 +1,17 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Potentiometer
 
-**3 boards** · 3 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [potentiometer](../../navigation/board_pattern/input/potentiometer/README.md)
 
-[board_pattern_input_potentiometer](README.md)
+<!-- square:start -->
+[3 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/input/potentiometer/README.md) · [AI notes](README_AI.md)
 
-[![Example from 997a33](../oomp_project_github_adafruit_adafruit_slider_trinkey_pcb_adafruit_slider_trinkey_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_slider_trinkey_pcb_adafruit_slider_trinkey_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Potentiometer observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_slider_trinkey_pcb_adafruit_slider_trinkey_current/oomp_normalized/presentation/module_square.svg" width="390" alt="997a33 board example">](../board_pattern_input_potentiometer_usb/example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/input/README.md)
+<!-- square:end -->
 
-### Subcategories
+## More specific patterns
 
-- [i2c](../../navigation/board_pattern/input/potentiometer/i2c/README.md)
-- [usb](../../navigation/board_pattern/input/potentiometer/usb/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Slider Trinkey · 997a33](../oomp_project_github_adafruit_adafruit_slider_trinkey_pcb_adafruit_slider_trinkey_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_slider_trinkey_pcb_adafruit_slider_trinkey_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Slider Potentiometer easyC · a43969](../oomp_project_github_soldered_electronics_slider_potentiometer_breakout_with_easy_c_hardware_design_input_slider_potentiometer_easyc_current/README.md) | [B1](../oomp_project_github_soldered_electronics_slider_potentiometer_breakout_with_easy_c_hardware_design_input_slider_potentiometer_easyc_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Neo Slider · c12373](../oomp_project_github_adafruit_adafruit_neo_slider_pcb_adafruit_neo_slider_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_slider_pcb_adafruit_neo_slider_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_003 | proposed |
-<!-- catalogue-blocks:end -->
+- [I²C](../../navigation/board_pattern/input/potentiometer/i2c/README.md) · 2
+- [USB](../../navigation/board_pattern/input/potentiometer/usb/README.md) · 1
+<!-- pattern-examples:end -->

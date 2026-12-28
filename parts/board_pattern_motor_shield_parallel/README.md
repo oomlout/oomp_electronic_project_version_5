@@ -1,26 +1,31 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Parallel
 
-**3 boards** · 3 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [motor_shield](../../navigation/board_pattern/motor_shield/README.md) / [parallel](../../navigation/board_pattern/motor_shield/parallel/README.md)
 
-[board_pattern_motor_shield_parallel](README.md)
+<!-- square:start -->
+[3 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/motor_shield/parallel/README.md) · [AI notes](README_AI.md)
 
-[![Example from 2f7a11](../oomp_project_github_adafruit_adafruit_motor_shield_v1_motor_shield_v11_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_motor_shield_v1_motor_shield_v11_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Parallel observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_ludus_proto_shield_ludus_proto_shield_current/oomp_normalized/presentation/module_square.svg" width="390" alt="59dd1b board example">](example/example_0003/README.md)
 
-[Parent category](../../navigation/board_pattern/motor_shield/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](../../navigation/board_pattern/motor_shield/parallel/adafruit/README.md)
-- [sparkfun](../../navigation/board_pattern/motor_shield/parallel/sparkfun/README.md)
+Most frequent functions across 3 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../navigation/functional_block/analog/README.md) | 3 | 100% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 3 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 3 | 100% |
+| [Drive](../../navigation/functional_block/drive/README.md) | 3 | 100% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 3 | 100% |
+| [Programming](../../navigation/functional_block/programming/README.md) | 3 | 100% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Motor Shield v1.1 · 2f7a11](../oomp_project_github_adafruit_adafruit_motor_shield_v1_motor_shield_v11_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_motor_shield_v1_motor_shield_v11_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Motor Shield v1.2 · 07361c](../oomp_project_github_adafruit_adafruit_motor_shield_v1_motor_shield_v12_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_motor_shield_v1_motor_shield_v12_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [ludus Proto Shield · 59dd1b](../oomp_project_github_sparkfun_ludus_proto_shield_ludus_proto_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_ludus_proto_shield_ludus_proto_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 3](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · Motor Shield v1.2 · 07361c
+- [example_0002](example/example_0002/README.md) · Motor Shield v1.1 · 2f7a11
+- [example_0003](example/example_0003/README.md) · ludus Proto Shield · 59dd1b
+<!-- pattern-examples:end -->

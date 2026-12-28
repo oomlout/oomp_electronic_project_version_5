@@ -1,25 +1,26 @@
+<!-- pattern-examples:start -->
+# ISP
 
+[board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [isp](../../navigation/board_pattern/passive_adapter/isp/README.md)
 
-<!-- catalogue-blocks:start -->
-# Isp
+<!-- square:start -->
+[2 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/passive_adapter/isp/README.md) · [AI notes](README_AI.md)
 
-**2 boards** · 2 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="ISP observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_spark_fun_pi_avr_programmer_hat_spark_fun_pi_avr_programmer_adapter_current/oomp_normalized/presentation/module_square.svg" width="390" alt="74750a board example">](example/example_0001/README.md)
 
-[board_pattern_passive_adapter_isp](README.md)
+<!-- square:end -->
 
-[![Example from ede7ba](../oomp_project_github_adafruit_adafruit_isp_swd_and_jtag_breakout_pcbs_adafruit_6_isp_avr_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_isp_swd_and_jtag_breakout_pcbs_adafruit_6_isp_avr_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../../navigation/board_pattern/passive_adapter/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../navigation/functional_block/connector/README.md) | 2 | 100% |
+| [Programming](../../navigation/functional_block/programming/README.md) | 1 | 50% |
 
-- [adafruit](../../navigation/board_pattern/passive_adapter/isp/adafruit/README.md)
-- [sparkfun](../../navigation/board_pattern/passive_adapter/isp/sparkfun/README.md)
+## [Examples · 2](example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit 6 ISP AVR · ede7ba](../oomp_project_github_adafruit_adafruit_isp_swd_and_jtag_breakout_pcbs_adafruit_6_isp_avr_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_isp_swd_and_jtag_breakout_pcbs_adafruit_6_isp_avr_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Pi AVR Programmer ADAPTER · 74750a](../oomp_project_github_sparkfun_spark_fun_pi_avr_programmer_hat_spark_fun_pi_avr_programmer_adapter_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_pi_avr_programmer_hat_spark_fun_pi_avr_programmer_adapter_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Spark Fun Pi AVR Programmer ADAPTER · 74750a
+- [example_0002](example/example_0002/README.md) · Adafruit 6 ISP AVR · ede7ba
+<!-- pattern-examples:end -->

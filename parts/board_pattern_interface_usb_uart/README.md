@@ -1,34 +1,34 @@
+<!-- pattern-examples:start -->
+# USB uart
 
+[board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [usb_uart](../../navigation/board_pattern/interface/usb_uart/README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb uart
+<!-- square:start -->
+[11 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/interface/usb_uart/README.md) · [AI notes](README_AI.md)
 
-**11 boards** · 11 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="USB uart observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_cp2102_breakout_cp2102_usb_to_serial_breakout_current/oomp_normalized/presentation/module_square.svg" width="390" alt="120de7 board example">](example/example_0001/README.md)
 
-[board_pattern_interface_usb_uart](README.md)
+<!-- square:end -->
 
-[![Example from 75c7ec](../oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_a_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_a_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../../navigation/board_pattern/interface/README.md)
+Most frequent functions across 11 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Communication](../../navigation/functional_block/communication/README.md) | 11 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 11 | 100% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 10 | 91% |
+| [Rail bypass](../../navigation/functional_block/power_supply/bypass/README.md) | 10 | 91% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 5 | 45% |
+| [Power circuits](../../navigation/functional_block/power_supply/README.md) | 3 | 27% |
 
-- [adafruit](../../navigation/board_pattern/interface/usb_uart/adafruit/README.md)
-- [sparkfun](../../navigation/board_pattern/interface/usb_uart/sparkfun/README.md)
+## [Examples · 11](example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [FTDI Friend Rev A · 75c7ec](../oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_a_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_a_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [FTDI Friend Rev A · d13797](../oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_a_rev_a/README.md) | [B1](../oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_a_rev_a/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [FTDI Friend Rev B · 7cf135](../oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_b_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_b_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [CP2102 USB to Serial Breakout · 120de7](../oomp_project_github_sparkfun_cp2102_breakout_cp2102_usb_to_serial_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_cp2102_breakout_cp2102_usb_to_serial_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [FTDI Basic 3.3 V · 701cca](../oomp_project_github_sparkfun_ftdi_basic_breakout_3_3_v_ftdi_basic_3_3_v_current/README.md) | [B1](../oomp_project_github_sparkfun_ftdi_basic_breakout_3_3_v_ftdi_basic_3_3_v_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [FTDI Basic 5 V · 950e76](../oomp_project_github_sparkfun_ftdi_basic_breakout_5_v_ftdi_basic_5_v_current/README.md) | [B1](../oomp_project_github_sparkfun_ftdi_basic_breakout_5_v_ftdi_basic_5_v_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun CP2103 Breakout · 90b4c5](../oomp_project_github_sparkfun_usb_serial_gpio_breakout_cp2103_spark_fun_cp2103_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_usb_serial_gpio_breakout_cp2103_spark_fun_cp2103_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit CP2105 Friend · 29f99e](../oomp_project_github_adafruit_adafruit_cp2105_friend_pcb_adafruit_cp2105_friend_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_cp2105_friend_pcb_adafruit_cp2105_friend_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Beefy 3 · acfa90](../oomp_project_github_sparkfun_beefy_3_beefy_3_current/README.md) | [B1](../oomp_project_github_sparkfun_beefy_3_beefy_3_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Console Block · 82a277](../oomp_project_github_sparkfun_edison_console_block_console_block_current/README.md) | [B1](../oomp_project_github_sparkfun_edison_console_block_console_block_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Base Block · ff5855](../oomp_project_github_sparkfun_edison_base_block_base_block_current/README.md) | [B1](../oomp_project_github_sparkfun_edison_base_block_base_block_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · CP2102 USB to Serial Breakout · 120de7
+- [example_0002](example/example_0002/README.md) · Adafruit CP2105 Friend · 29f99e
+- [example_0003](example/example_0003/README.md) · FTDI Basic 3.3 V · 701cca
+- [example_0004](example/example_0004/README.md) · FTDI Friend Rev A · 75c7ec
+- [example_0005](example/example_0005/README.md) · FTDI Friend Rev B · 7cf135
+- [example_0006](example/example_0006/README.md) · Console Block · 82a277
+<!-- pattern-examples:end -->

@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Gamepad
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [shield](../../navigation/board_pattern/input/shield/README.md) / [gamepad](../../navigation/board_pattern/input/shield/gamepad/README.md)
 
-[board_pattern_input_shield_gamepad](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/input/shield/gamepad/README.md) · [AI notes](README_AI.md)
 
-[![Example from f7795e](../oomp_project_github_sparkfun_micro_bit_controller_bit_micro_bit_controller_bit_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_micro_bit_controller_bit_micro_bit_controller_bit_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Gamepad observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_micro_bit_controller_bit_micro_bit_controller_bit_current/oomp_normalized/presentation/module_square.svg" width="390" alt="f7795e board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/input/shield/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [sparkfun](../../navigation/board_pattern/input/shield/gamepad/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Micro Bit Controller Bit · f7795e](../oomp_project_github_sparkfun_micro_bit_controller_bit_micro_bit_controller_bit_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_bit_controller_bit_micro_bit_controller_bit_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Micro Bit Controller Bit · f7795e
+<!-- pattern-examples:end -->

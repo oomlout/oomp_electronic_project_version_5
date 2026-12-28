@@ -1,34 +1,34 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Boost
 
-**11 boards** · 11 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [boost](../../navigation/board_pattern/power_converter/boost/README.md)
 
-[board_pattern_power_converter_boost](README.md)
+<!-- square:start -->
+[11 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/power_converter/boost/README.md) · [AI notes](README_AI.md)
 
-[![Example from a88429](../oomp_project_github_adafruit_adafruit_power_boost_500_basic_pcb_adafruit_power_boost_500_basic_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_power_boost_500_basic_pcb_adafruit_power_boost_500_basic_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Boost observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_spark_fun_qwiic_5_v_boost_ap3012_k_spark_fun_qwiic_5_v_boost_ap3012_k_current/oomp_normalized/presentation/module_square.svg" width="390" alt="17a72f board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/power_converter/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](../../navigation/board_pattern/power_converter/boost/adafruit/README.md)
-- [sparkfun](../../navigation/board_pattern/power_converter/boost/sparkfun/README.md)
+Most frequent functions across 11 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../navigation/functional_block/connector/README.md) | 11 | 100% |
+| [Power circuits](../../navigation/functional_block/power_supply/README.md) | 11 | 100% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 6 | 55% |
+| [Communication](../../navigation/functional_block/communication/README.md) | 5 | 45% |
+| [Battery](../../navigation/functional_block/battery/README.md) | 3 | 27% |
+| [Test](../../navigation/functional_block/test/README.md) | 2 | 18% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Power Boost 500 Basic · a88429](../oomp_project_github_adafruit_adafruit_power_boost_500_basic_pcb_adafruit_power_boost_500_basic_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_power_boost_500_basic_pcb_adafruit_power_boost_500_basic_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit TPS61023 · ce0a69](../oomp_project_github_adafruit_adafruit_tps61023_pcb_adafruit_tps61023_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_tps61023_pcb_adafruit_tps61023_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit TPS61040 Boost Converter · d053c9](../oomp_project_github_adafruit_adafruit_tps61040_pcb_adafruit_tps61040_boost_converter_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_tps61040_pcb_adafruit_tps61040_boost_converter_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [mintyboostv2 · f6e36e](../oomp_project_github_adafruit_adafruit_minty_boost_pcb_mintyboostv2_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_minty_boost_pcb_mintyboostv2_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [mintyboostv3 · 3f79f5](../oomp_project_github_adafruit_adafruit_minty_boost_pcb_mintyboostv3_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_minty_boost_pcb_mintyboostv3_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Boost · a03977](../oomp_project_github_sparkfun_li_po_charger_booster_5_v_1_a_boost_current/README.md) | [B1](../oomp_project_github_sparkfun_li_po_charger_booster_5_v_1_a_boost_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Li Power Boost Converter · 69fea7](../oomp_project_github_sparkfun_li_power_boost_converter_li_power_boost_converter_current/README.md) | [B1](../oomp_project_github_sparkfun_li_power_boost_converter_li_power_boost_converter_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Lilypad Power Supply · f4f58b](../oomp_project_github_sparkfun_lily_pad_power_supply_lilypad_power_supply_current/README.md) | [B1](../oomp_project_github_sparkfun_lily_pad_power_supply_lilypad_power_supply_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Power Boost 1000 Basic · 9ee84d](../oomp_project_github_adafruit_adafruit_power_boost_1000_pcb_adafruit_power_boost_1000_basic_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_power_boost_1000_pcb_adafruit_power_boost_1000_basic_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Lily Pad Li Power · eefb8e](../oomp_project_github_sparkfun_lily_pad_li_power_lily_pad_li_power_current/README.md) | [B1](../oomp_project_github_sparkfun_lily_pad_li_power_lily_pad_li_power_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [SparkFun Qwiic 5V Boost - AP3012K · 17a72f](../oomp_project_github_sparkfun_spark_fun_qwiic_5_v_boost_ap3012_k_spark_fun_qwiic_5_v_boost_ap3012_k_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_qwiic_5_v_boost_ap3012_k_spark_fun_qwiic_5_v_boost_ap3012_k_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 11](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · SparkFun Qwiic 5V Boost - AP3012K · 17a72f
+- [example_0002](example/example_0002/README.md) · mintyboostv3 · 3f79f5
+- [example_0003](example/example_0003/README.md) · Li Power Boost Converter · 69fea7
+- [example_0004](example/example_0004/README.md) · Adafruit Power Boost 1000 Basic · 9ee84d
+- [example_0005](example/example_0005/README.md) · Boost · a03977
+- [example_0006](example/example_0006/README.md) · Adafruit Power Boost 500 Basic · a88429
+<!-- pattern-examples:end -->

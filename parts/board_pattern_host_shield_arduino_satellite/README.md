@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Satellite
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [host_shield](../../navigation/board_pattern/host_shield/README.md) / [arduino](../../navigation/board_pattern/host_shield/arduino/README.md) / [satellite](../../navigation/board_pattern/host_shield/arduino/satellite/README.md)
 
-[board_pattern_host_shield_arduino_satellite](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/host_shield/arduino/satellite/README.md) · [AI notes](README_AI.md)
 
-[![Example from 501c71](../oomp_project_github_sparkfun_run_spot_run_sat_uplink_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_run_spot_run_sat_uplink_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Satellite observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_run_spot_run_sat_uplink_current/oomp_normalized/presentation/module_square.svg" width="390" alt="501c71 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/host_shield/arduino/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [sparkfun](../../navigation/board_pattern/host_shield/arduino/satellite/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Sat Uplink · 501c71](../oomp_project_github_sparkfun_run_spot_run_sat_uplink_current/README.md) | [B1](../oomp_project_github_sparkfun_run_spot_run_sat_uplink_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Sat Uplink · 501c71
+<!-- pattern-examples:end -->

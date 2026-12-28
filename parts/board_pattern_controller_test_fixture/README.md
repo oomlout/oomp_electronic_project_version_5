@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Test fixture
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [controller](../../navigation/board_pattern/controller/README.md) / [test_fixture](../../navigation/board_pattern/controller/test_fixture/README.md)
 
-[board_pattern_controller_test_fixture](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/controller/test_fixture/README.md) · [AI notes](README_AI.md)
 
-[![Example from d8718e](../oomp_project_github_sparkfun_the_flying_jalapeno_the_flying_jalapeno_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_the_flying_jalapeno_the_flying_jalapeno_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Test fixture observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_the_flying_jalapeno_the_flying_jalapeno_current/oomp_normalized/presentation/module_square.svg" width="390" alt="d8718e board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/controller/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [sparkfun](../../navigation/board_pattern/controller/test_fixture/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [The Flying Jalapeno · d8718e](../oomp_project_github_sparkfun_the_flying_jalapeno_the_flying_jalapeno_current/README.md) | [B1](../oomp_project_github_sparkfun_the_flying_jalapeno_the_flying_jalapeno_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · The Flying Jalapeno · d8718e
+<!-- pattern-examples:end -->

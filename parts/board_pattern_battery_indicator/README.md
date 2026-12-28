@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Indicator
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [indicator](../../navigation/board_pattern/battery/indicator/README.md)
 
-[board_pattern_battery_indicator](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/battery/indicator/README.md) · [AI notes](README_AI.md)
 
-[![Example from e8110e](../oomp_project_github_sparkfun_uh_oh_battery_indicator_uh_oh_battery_indicator_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_uh_oh_battery_indicator_uh_oh_battery_indicator_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Indicator observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_uh_oh_battery_indicator_uh_oh_battery_indicator_current/oomp_normalized/presentation/module_square.svg" width="390" alt="e8110e board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/battery/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [sparkfun](../../navigation/board_pattern/battery/indicator/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Uh Oh Battery Indicator · e8110e](../oomp_project_github_sparkfun_uh_oh_battery_indicator_uh_oh_battery_indicator_current/README.md) | [B1](../oomp_project_github_sparkfun_uh_oh_battery_indicator_uh_oh_battery_indicator_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Uh Oh Battery Indicator · e8110e
+<!-- pattern-examples:end -->

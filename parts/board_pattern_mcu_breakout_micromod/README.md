@@ -1,30 +1,34 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Micromod
 
-**8 boards** · 8 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [micromod](../../navigation/board_pattern/mcu_breakout/micromod/README.md)
 
-[board_pattern_mcu_breakout_micromod](README.md)
+<!-- square:start -->
+[8 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/mcu_breakout/micromod/README.md) · [AI notes](README_AI.md)
 
-[![Example from 49ad4d](../oomp_project_github_sparkfun_spark_fun_wi_fi_function_board_esp32_esp32_function_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_wi_fi_function_board_esp32_esp32_function_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Micromod observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_micro_mod_processor_stm32_wb5_mmg_micro_mod_processor_stm32_wb5_mmg_current/oomp_normalized/presentation/module_square.svg" width="390" alt="169557 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/mcu_breakout/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [sparkfun](../../navigation/board_pattern/mcu_breakout/micromod/sparkfun/README.md)
+Most frequent functions across 8 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../navigation/functional_block/connector/README.md) | 8 | 100% |
+| [Controller](../../navigation/functional_block/controller/README.md) | 8 | 100% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 8 | 100% |
+| [Analog](../../navigation/functional_block/analog/README.md) | 7 | 88% |
+| [Programming](../../navigation/functional_block/programming/README.md) | 7 | 88% |
+| [Memory](../../navigation/functional_block/memory/README.md) | 6 | 75% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ESP32 Function · 49ad4d](../oomp_project_github_sparkfun_spark_fun_wi_fi_function_board_esp32_esp32_function_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_wi_fi_function_board_esp32_esp32_function_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Micro Mod Processor STM32 WB5 MMG · 169557](../oomp_project_github_sparkfun_micro_mod_processor_stm32_wb5_mmg_micro_mod_processor_stm32_wb5_mmg_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_mod_processor_stm32_wb5_mmg_micro_mod_processor_stm32_wb5_mmg_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Micro Mod Artemis Processor Board · 484015](../oomp_project_github_sparkfun_micro_mod_artemis_processor_micro_mod_artemis_processor_board_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_mod_artemis_processor_micro_mod_artemis_processor_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Micro Mod Processor Board n RF52840 · a2973c](../oomp_project_github_sparkfun_micro_mod_processor_board_n_rf52840_micro_mod_processor_board_n_rf52840_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_mod_processor_board_n_rf52840_micro_mod_processor_board_n_rf52840_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Micro Mod RP2040 Processor Board · 73492a](../oomp_project_github_sparkfun_micro_mod_processor_rp2040_micro_mod_rp2040_processor_board_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_mod_processor_rp2040_micro_mod_rp2040_processor_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Micro Mod SAMD51 · c9570e](../oomp_project_github_sparkfun_micro_mod_processor_board_samd51_micro_mod_samd51_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_mod_processor_board_samd51_micro_mod_samd51_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Micro Mod STM32 Processor · d861a8](../oomp_project_github_sparkfun_micro_mod_stm32_processor_micro_mod_stm32_processor_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_mod_stm32_processor_micro_mod_stm32_processor_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Micro Mod Sno Processor · 278db7](../oomp_project_github_sparkfun_micro_mod_sno_processor_board_micro_mod_sno_processor_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_mod_sno_processor_board_micro_mod_sno_processor_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 8](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · Micro Mod Processor STM32 WB5 MMG · 169557
+- [example_0002](example/example_0002/README.md) · Micro Mod Sno Processor · 278db7
+- [example_0003](example/example_0003/README.md) · Micro Mod Artemis Processor Board · 484015
+- [example_0004](example/example_0004/README.md) · ESP32 Function · 49ad4d
+- [example_0005](example/example_0005/README.md) · Micro Mod RP2040 Processor Board · 73492a
+- [example_0006](example/example_0006/README.md) · Micro Mod Processor Board n RF52840 · a2973c
+<!-- pattern-examples:end -->

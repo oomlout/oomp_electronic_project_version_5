@@ -1,35 +1,34 @@
+<!-- pattern-examples:start -->
+# SPI
 
+[board_pattern](../../navigation/board_pattern/README.md) / [display_shield](../../navigation/board_pattern/display_shield/README.md) / [spi](../../navigation/board_pattern/display_shield/spi/README.md)
 
-<!-- catalogue-blocks:start -->
-# Spi
+<!-- square:start -->
+[13 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/display_shield/spi/README.md) · [AI notes](README_AI.md)
 
-**13 boards** · 13 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="SPI observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_pi_tft_2_4_inch_hat_pcb_adafruit_pi_tft_2_4in_hat_current/oomp_normalized/presentation/module_square.svg" width="390" alt="09231e board example">](example/example_0001/README.md)
 
-[board_pattern_display_shield_spi](README.md)
+<!-- square:end -->
 
-[![Example from 8277b4](../oomp_project_github_adafruit_adafruit_1_3in_color_tft_bonnet_pcb_adafruit_1_3in_color_tft_bonnet_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_1_3in_color_tft_bonnet_pcb_adafruit_1_3in_color_tft_bonnet_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../../navigation/board_pattern/display_shield/README.md)
+Most frequent functions across 13 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../navigation/functional_block/connector/README.md) | 13 | 100% |
+| [Display](../../navigation/functional_block/display/README.md) | 13 | 100% |
+| [Input](../../navigation/functional_block/input/README.md) | 13 | 100% |
+| [Rail bypass](../../navigation/functional_block/power_supply/bypass/README.md) | 12 | 92% |
+| [Analog](../../navigation/functional_block/analog/README.md) | 11 | 85% |
+| [Programming](../../navigation/functional_block/programming/README.md) | 11 | 85% |
 
-- [adafruit](../../navigation/board_pattern/display_shield/spi/adafruit/README.md)
+## [Examples · 13](example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit 1.3in Color TFT Bonnet · 8277b4](../oomp_project_github_adafruit_adafruit_1_3in_color_tft_bonnet_pcb_adafruit_1_3in_color_tft_bonnet_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_1_3in_color_tft_bonnet_pcb_adafruit_1_3in_color_tft_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit 1.8 TFTshield · c4e37d](../oomp_project_github_adafruit_adafruit_1_8_tft_shield_pcb_adafruit_1_8_tftshield_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_1_8_tft_shield_pcb_adafruit_1_8_tftshield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit 2.13in Tri Color e Ink Feather Wing · 322084](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_2_13in_tri_color_e_ink_feather_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_2_13in_tri_color_e_ink_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit 2.13in e Ink Bonnet · 480f35](../oomp_project_github_adafruit_adafruit_2_13in_e_ink_bonnet_pcb_adafruit_2_13in_e_ink_bonnet_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_2_13in_e_ink_bonnet_pcb_adafruit_2_13in_e_ink_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit 2.2in TFT HAT · dc5d6d](../oomp_project_github_adafruit_adafruit_pi_tft_2_2_inch_hat_pcb_adafruit_2_2in_tft_hat_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_pi_tft_2_2_inch_hat_pcb_adafruit_2_2in_tft_hat_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit 2.4in TFT Feather Wing · e177d4](../oomp_project_github_adafruit_adafruit_2_4_tft_feather_wing_pcb_adafruit_2_4in_tft_feather_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_2_4_tft_feather_wing_pcb_adafruit_2_4in_tft_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit 2.9in e Ink Feather Wing · 301115](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_2_9in_e_ink_feather_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_2_9in_e_ink_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Adafruit 3.5in 480x320 Feather Wing · a67888](../oomp_project_github_adafruit_adafruit_3_5in_tft_featherwing_pcb_adafruit_3_5in_480x320_feather_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_3_5in_tft_featherwing_pcb_adafruit_3_5in_480x320_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit 3.5in 480x320 Feather Wing Capacitive · e05817](../oomp_project_github_adafruit_adafruit_3_5in_capacitive_touch_tft_feather_wing_pcb_adafruit_3_5in_480x320_feather_wing_capacitive_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_3_5in_capacitive_touch_tft_feather_wing_pcb_adafruit_3_5in_480x320_feather_wing_capacitive_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit E Ink Bonnet for Raspberry Pi · 0b993b](../oomp_project_github_adafruit_adafruit_e_ink_bonnet_for_raspberry_pi_pcb_adafruit_e_ink_bonnet_for_raspberry_pi_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_e_ink_bonnet_for_raspberry_pi_pcb_adafruit_e_ink_bonnet_for_raspberry_pi_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Pi TFT 2.4in HAT · 09231e](../oomp_project_github_adafruit_adafruit_pi_tft_2_4_inch_hat_pcb_adafruit_pi_tft_2_4in_hat_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_pi_tft_2_4_inch_hat_pcb_adafruit_pi_tft_2_4in_hat_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit tftcaptouchshield · 578811](../oomp_project_github_adafruit_adafruit_2_8_tft_shield_v2_pcb_adafruit_tftcaptouchshield_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_2_8_tft_shield_v2_pcb_adafruit_tftcaptouchshield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit tfttouchshield · f142cf](../oomp_project_github_adafruit_adafruit_2_8_tft_shield_v2_pcb_adafruit_tfttouchshield_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_2_8_tft_shield_v2_pcb_adafruit_tfttouchshield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Adafruit Pi TFT 2.4in HAT · 09231e
+- [example_0002](example/example_0002/README.md) · Adafruit E Ink Bonnet for Raspberry Pi · 0b993b
+- [example_0003](example/example_0003/README.md) · Adafruit 2.9in e Ink Feather Wing · 301115
+- [example_0004](example/example_0004/README.md) · Adafruit 2.13in Tri Color e Ink Feather Wing · 322084
+- [example_0005](example/example_0005/README.md) · Adafruit 2.13in e Ink Bonnet · 480f35
+- [example_0006](example/example_0006/README.md) · Adafruit tftcaptouchshield · 578811
+<!-- pattern-examples:end -->

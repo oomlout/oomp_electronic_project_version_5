@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Spi
+# SPI
 
 [functional_block](../../../README.md) / [security](../../README.md) / [trusted_platform_module](../README.md) / [spi](README.md)
 

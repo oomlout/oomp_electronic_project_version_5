@@ -1,23 +1,16 @@
+<!-- pattern-examples:start -->
+# USB
 
+[board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [infrared](../../navigation/board_pattern/input/infrared/README.md) / [usb](../../navigation/board_pattern/input/infrared/usb/README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/input/infrared/usb/README.md) · [AI notes](README_AI.md)
 
-**1 boards** · 1 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="USB observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_p_irkey_pcb_adafruit_p_irkeyboard_current/oomp_normalized/presentation/module_square.svg" width="390" alt="94dc81 board example">](example/example_0001/README.md)
 
-[board_pattern_input_infrared_usb](README.md)
+<!-- square:end -->
 
-[![Example from 94dc81](../oomp_project_github_adafruit_adafruit_p_irkey_pcb_adafruit_p_irkeyboard_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_p_irkey_pcb_adafruit_p_irkeyboard_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](example/README.md)
 
-[Parent category](../../navigation/board_pattern/input/infrared/README.md)
-
-### Subcategories
-
-- [adafruit](../../navigation/board_pattern/input/infrared/usb/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit p IRkeyboard · 94dc81](../oomp_project_github_adafruit_adafruit_p_irkey_pcb_adafruit_p_irkeyboard_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_p_irkey_pcb_adafruit_p_irkeyboard_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Adafruit p IRkeyboard · 94dc81
+<!-- pattern-examples:end -->

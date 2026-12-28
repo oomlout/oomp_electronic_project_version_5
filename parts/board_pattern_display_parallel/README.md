@@ -1,26 +1,32 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Parallel
 
-**4 boards** · 4 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [parallel](../../navigation/board_pattern/display/parallel/README.md)
 
-[board_pattern_display_parallel](README.md)
+<!-- square:start -->
+[4 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/display/parallel/README.md) · [AI notes](README_AI.md)
 
-[![Example from 295755](../oomp_project_github_adafruit_3_5inch_tft_breakout_pcb_adafruit_3_5_inch_480x320_capacitive_touch_display_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_3_5inch_tft_breakout_pcb_adafruit_3_5_inch_480x320_capacitive_touch_display_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Parallel observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_qualia_s3_rgb666_pcb_adafruit_qualia_s3_rgb666_current/oomp_normalized/presentation/module_square.svg" width="390" alt="9d26c0 board example">](example/example_0004/README.md)
 
-[Parent category](../../navigation/board_pattern/display/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](../../navigation/board_pattern/display/parallel/adafruit/README.md)
+Most frequent functions across 4 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../navigation/functional_block/analog/README.md) | 4 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 4 | 100% |
+| [Power circuits](../../navigation/functional_block/power_supply/README.md) | 4 | 100% |
+| [Rail bypass](../../navigation/functional_block/power_supply/bypass/README.md) | 4 | 100% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 3 | 75% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 3 | 75% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit 3.5 inch 480x320 Capacitive Touch Display · 295755](../oomp_project_github_adafruit_3_5inch_tft_breakout_pcb_adafruit_3_5_inch_480x320_capacitive_touch_display_current/README.md) | [B1](../oomp_project_github_adafruit_3_5inch_tft_breakout_pcb_adafruit_3_5_inch_480x320_capacitive_touch_display_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit Qualia S3 RGB666 · 9d26c0](../oomp_project_github_adafruit_adafruit_qualia_s3_rgb666_pcb_adafruit_qualia_s3_rgb666_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_qualia_s3_rgb666_pcb_adafruit_qualia_s3_rgb666_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Monochron Ratt · 31474c](../oomp_project_github_adafruit_monochron_monochron_ratt_current/README.md) | [B1](../oomp_project_github_adafruit_monochron_monochron_ratt_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit DPI Kippah · 129b85](../oomp_project_github_adafruit_adafruit_dpi_kippah_pcb_adafruit_dpi_kippah_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_dpi_kippah_pcb_adafruit_dpi_kippah_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+## [Examples · 4](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · Adafruit DPI Kippah · 129b85
+- [example_0002](example/example_0002/README.md) · Adafruit 3.5 inch 480x320 Capacitive Touch Display · 295755
+- [example_0003](example/example_0003/README.md) · Monochron Ratt · 31474c
+- [example_0004](example/example_0004/README.md) · Adafruit Qualia S3 RGB666 · 9d26c0
+<!-- pattern-examples:end -->

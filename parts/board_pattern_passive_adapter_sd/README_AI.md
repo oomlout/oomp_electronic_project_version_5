@@ -1,7 +1,7 @@
+<!-- pattern-examples:start -->
+# board_pattern_passive_adapter_sd
 
+[Technical pattern](README.md) · [Record](working.yaml)
 
-<!-- catalogue-blocks:start -->
-## Catalogue evidence
-
-[board_pattern_passive_adapter_sd](working.yaml) has 3 local examples. Look up each board and block with `search_functional_blocks`. Each placement belongs to the same design only when its binding agrees. Compare schematic positions and whole-net routing separately. Keep inferred roles and unknown hardware explicit.
-<!-- catalogue-blocks:end -->
+Count source boards once. Use the example address for a specific board. Vendor and the original pattern ID are provenance. A branch count includes descendants. An example is evidence of one implementation. No ideal has been selected.
+<!-- pattern-examples:end -->

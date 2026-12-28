@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Atx
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [power_distribution](../../navigation/board_pattern/power_distribution/README.md) / [atx](../../navigation/board_pattern/power_distribution/atx/README.md)
 
-[board_pattern_power_distribution_atx](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/power_distribution/atx/README.md) · [AI notes](README_AI.md)
 
-[![Example from 8a645f](../oomp_project_github_sparkfun_benchtop_power_board_kit_benchtop_power_supply_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_benchtop_power_board_kit_benchtop_power_supply_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Atx observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_benchtop_power_board_kit_benchtop_power_supply_current/oomp_normalized/presentation/module_square.svg" width="390" alt="8a645f board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/power_distribution/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [sparkfun](../../navigation/board_pattern/power_distribution/atx/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Benchtop Power Supply · 8a645f](../oomp_project_github_sparkfun_benchtop_power_board_kit_benchtop_power_supply_current/README.md) | [B1](../oomp_project_github_sparkfun_benchtop_power_board_kit_benchtop_power_supply_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Benchtop Power Supply · 8a645f
+<!-- pattern-examples:end -->

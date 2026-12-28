@@ -1,76 +1,42 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Battery
 
-**44 boards** · 44 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md)
 
-[board_pattern_battery](README.md)
+<!-- square:start -->
+[44 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/battery/README.md) · [AI notes](README_AI.md)
 
-[![Example from 5af97b](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_coin12mm_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_coin12mm_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Battery observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_coin20mm_current/oomp_normalized/presentation/module_square.svg" width="390" alt="52dd4b board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](../../navigation/board_pattern/battery/adafruit/README.md)
-- [charger](../../navigation/board_pattern/battery/charger/README.md)
-- [charger_boost](../../navigation/board_pattern/battery/charger_boost/README.md)
-- [charger_buck](../../navigation/board_pattern/battery/charger_buck/README.md)
-- [charger_gauge](../../navigation/board_pattern/battery/charger_gauge/README.md)
-- [coin_cell](../../navigation/board_pattern/battery/coin_cell/README.md)
-- [coulomb_counter](../../navigation/board_pattern/battery/coulomb_counter/README.md)
-- [fuel_gauge](../../navigation/board_pattern/battery/fuel_gauge/README.md)
-- [holder](../../navigation/board_pattern/battery/holder/README.md)
-- [indicator](../../navigation/board_pattern/battery/indicator/README.md)
-- [solar_charger](../../navigation/board_pattern/battery/solar_charger/README.md)
+Most frequent functions across 4 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Battery](../../navigation/functional_block/battery/README.md) | 4 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 4 | 100% |
+| [Input](../../navigation/functional_block/input/README.md) | 2 | 50% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [coin12mm · 5af97b](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_coin12mm_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_coin12mm_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [coin12mm switched · d207b8](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_coin12mm_switched_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_coin12mm_switched_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [coin20mm · 52dd4b](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_coin20mm_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_coin20mm_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [coin20mm switched · 7c8188](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_coin20mm_switched_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_coin20mm_switched_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit MAX17048 STEMMA · 06100a](../oomp_project_github_adafruit_adafruit_max17048_pcb_adafruit_max17048_stemma_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_max17048_pcb_adafruit_max17048_stemma_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit Terminal Block BFF · 5586cc](../oomp_project_github_adafruit_adafruit_terminal_block_bff_pcb_adafruit_terminal_block_bff_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_terminal_block_bff_pcb_adafruit_terminal_block_bff_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Lily Pad Simple Power · 76efbe](../oomp_project_github_sparkfun_lily_pad_simple_power_lily_pad_simple_power_current/README.md) | [B1](../oomp_project_github_sparkfun_lily_pad_simple_power_lily_pad_simple_power_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit LC709203 F Li Poly Li Ion Fuel Gauge and Battery Monitor · 3f4570](../oomp_project_github_adafruit_adafruit_lc709203_f_pcb_adafruit_lc709203_f_li_poly_li_ion_fuel_gauge_and_battery_monitor_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_lc709203_f_pcb_adafruit_lc709203_f_li_poly_li_ion_fuel_gauge_and_battery_monitor_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit LIPoly Charger BFF · c06ff6](../oomp_project_github_adafruit_adafruit_charger_bff_pcb_adafruit_lipoly_charger_bff_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_charger_bff_pcb_adafruit_lipoly_charger_bff_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Micro Lipo · 88053a](../oomp_project_github_adafruit_adafruit_micro_lipo_pcb_adafruit_micro_lipo_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_micro_lipo_pcb_adafruit_micro_lipo_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Micro Lipo Charger · bd5c0a](../oomp_project_github_adafruit_adafruit_micro_lipo_pcb_adafruit_micro_lipo_charger_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_micro_lipo_pcb_adafruit_micro_lipo_charger_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Micro USB Lipo · 618f3d](../oomp_project_github_adafruit_adafruit_micro_lipo_pcb_adafruit_micro_usb_lipo_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_micro_lipo_pcb_adafruit_micro_usb_lipo_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Mini Lipo · b99ff2](../oomp_project_github_adafruit_adafruit_micro_lipo_pcb_adafruit_mini_lipo_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_micro_lipo_pcb_adafruit_mini_lipo_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit USB C microlipo charger · 10fe82](../oomp_project_github_adafruit_adafruit_micro_lipo_pcb_adafruit_usb_c_microlipo_charger_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_micro_lipo_pcb_adafruit_usb_c_microlipo_charger_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [LTC4150 BOB · bdc24b](../oomp_project_github_sparkfun_ltc4150_coulomb_counter_bob_ltc4150_bob_current/README.md) | [B1](../oomp_project_github_sparkfun_ltc4150_coulomb_counter_bob_ltc4150_bob_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Coin Cell Battery Holder 24.5mm · 92a7c4](../oomp_project_github_sparkfun_coin_cell_battery_holder_breakout_24_5mm_spark_fun_coin_cell_battery_holder_24_5mm_current/README.md) | [B1](../oomp_project_github_sparkfun_coin_cell_battery_holder_breakout_24_5mm_spark_fun_coin_cell_battery_holder_24_5mm_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Spark Fun Li Po Charger Basic Mini USB · 381cf8](../oomp_project_github_sparkfun_lipo_charger_basic_mini_usb_spark_fun_li_po_charger_basic_mini_usb_current/README.md) | [B1](../oomp_project_github_sparkfun_lipo_charger_basic_mini_usb_spark_fun_li_po_charger_basic_mini_usb_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Li Po Charger Plus · 268023](../oomp_project_github_sparkfun_li_po_charger_plus_spark_fun_li_po_charger_plus_current/README.md) | [B1](../oomp_project_github_sparkfun_li_po_charger_plus_spark_fun_li_po_charger_plus_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Lily Pad Coincell Battery · 301799](../oomp_project_github_sparkfun_lily_pad_coin_cell_battery_holder_20mm_spark_fun_lily_pad_coincell_battery_current/README.md) | [B1](../oomp_project_github_sparkfun_lily_pad_coin_cell_battery_holder_20mm_spark_fun_lily_pad_coincell_battery_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Lily Pad Switched Battery · 4d845a](../oomp_project_github_sparkfun_lily_pad_coin_cell_battery_holder_switched_spark_fun_lily_pad_switched_battery_current/README.md) | [B1](../oomp_project_github_sparkfun_lily_pad_coin_cell_battery_holder_switched_spark_fun_lily_pad_switched_battery_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Lipo Charger Basic micro USB · 713775](../oomp_project_github_sparkfun_lipo_charger_basic_micro_usb_spark_fun_lipo_charger_basic_micro_usb_current/README.md) | [B1](../oomp_project_github_sparkfun_lipo_charger_basic_micro_usb_spark_fun_lipo_charger_basic_micro_usb_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Lipo Fuel Gauge · 67f5ca](../oomp_project_github_sparkfun_lipo_fuel_gauge_spark_fun_lipo_fuel_gauge_current/README.md) | [B1](../oomp_project_github_sparkfun_lipo_fuel_gauge_spark_fun_lipo_fuel_gauge_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun USB Li Poly Charger Single Cell · 959f58](../oomp_project_github_sparkfun_usb_li_poly_charger_single_cell_spark_fun_usb_li_poly_charger_single_cell_current/README.md) | [B1](../oomp_project_github_sparkfun_usb_li_poly_charger_single_cell_spark_fun_usb_li_poly_charger_single_cell_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Sparkfun Lily Pad Switched Battery · 2f085c](../oomp_project_github_sparkfun_lily_pad_coin_cell_battery_holder_switched_sparkfun_lily_pad_switched_battery_current/README.md) | [B1](../oomp_project_github_sparkfun_lily_pad_coin_cell_battery_holder_switched_sparkfun_lily_pad_switched_battery_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Uh Oh Battery Indicator · e8110e](../oomp_project_github_sparkfun_uh_oh_battery_indicator_uh_oh_battery_indicator_current/README.md) | [B1](../oomp_project_github_sparkfun_uh_oh_battery_indicator_uh_oh_battery_indicator_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [logic Blocks Battery · 0fc64a](../oomp_project_github_sparkfun_logic_blocks_logic_blocks_battery_current/README.md) | [B1](../oomp_project_github_sparkfun_logic_blocks_logic_blocks_battery_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit BQ24074 · 0edc6b](../oomp_project_github_adafruit_adafruit_bq24074_pcb_adafruit_bq24074_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_bq24074_pcb_adafruit_bq24074_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Power Boost 1000 C · c4fbf5](../oomp_project_github_adafruit_adafruit_power_boost_1000_c_adafruit_power_boost_1000_c_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_power_boost_1000_c_adafruit_power_boost_1000_c_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit Power Boost 500 C · ab4e62](../oomp_project_github_adafruit_adafruit_power_boost_500_charger_pcb_adafruit_power_boost_500_c_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_power_boost_500_charger_pcb_adafruit_power_boost_500_c_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit USB Li Ion Li Poly Charger · 0bcb93](../oomp_project_github_adafruit_adafruit_usb_li_ion_li_poly_charger_pcb_adafruit_usb_li_ion_li_poly_charger_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_usb_li_ion_li_poly_charger_pcb_adafruit_usb_li_ion_li_poly_charger_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit bq25185 Breakout · 3246a5](../oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit bq25185 Breakout1 · 917c75](../oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout1_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout1_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit bq25185 with 3.3 V Output · 9b8a20](../oomp_project_github_adafruit_adafruit_bq25185_with_3_3_v_buck_pcb_adafruit_bq25185_with_3_3_v_output_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_bq25185_with_3_3_v_buck_pcb_adafruit_bq25185_with_3_3_v_output_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [MCP73833 QFN · bb025e](../oomp_project_github_adafruit_adafruit_mcp73833_pcb_mcp73833_qfn_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_mcp73833_pcb_mcp73833_qfn_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [MCP73871 Solar Charger v4 · b00aaf](../oomp_project_github_adafruit_usb_dc_solar_lithium_ion_polymer_charger_mcp73871_solar_charger_v4_current/README.md) | [B1](../oomp_project_github_adafruit_usb_dc_solar_lithium_ion_polymer_charger_mcp73871_solar_charger_v4_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Li Po Charger Booster5 V1 A · 4dc58d](../oomp_project_github_sparkfun_li_po_charger_booster_5_v_1_a_li_po_charger_booster5_v1_a_current/README.md) | [B1](../oomp_project_github_sparkfun_li_po_charger_booster_5_v_1_a_li_po_charger_booster5_v1_a_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Sparkfun Adjustable Li Po Charger · d98f4f](../oomp_project_github_sparkfun_adjustable_lipo_charger_sparkfun_adjustable_li_po_charger_current/README.md) | [B1](../oomp_project_github_sparkfun_adjustable_lipo_charger_sparkfun_adjustable_li_po_charger_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [sparkfun battery babysitter · 72d352](../oomp_project_github_sparkfun_battery_babysitter_sparkfun_battery_babysitter_current/README.md) | [B1](../oomp_project_github_sparkfun_battery_babysitter_sparkfun_battery_babysitter_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit protrinket backpack · 125567](../oomp_project_github_adafruit_adafruit_micro_lipo_pcb_adafruit_protrinket_backpack_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_micro_lipo_pcb_adafruit_protrinket_backpack_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Myo Ware Power Shield · 0b5f7d](../oomp_project_github_sparkfun_myo_ware_power_shield_myo_ware_power_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_myo_ware_power_shield_myo_ware_power_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Sunny Buddy · 505800](../oomp_project_github_sparkfun_sunny_buddy_sunny_buddy_current/README.md) | [B1](../oomp_project_github_sparkfun_sunny_buddy_sunny_buddy_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [MCP73871 Solar · 95d659](../oomp_project_github_adafruit_usb_dc_solar_lithium_ion_polymer_charger_mcp73871_solar_current/README.md) | [B1](../oomp_project_github_adafruit_usb_dc_solar_lithium_ion_polymer_charger_mcp73871_solar_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit bq25185 with 5 V Boost Breakout · 6839c7](../oomp_project_github_adafruit_adafruit_bq25185_with_5_v_boost_pcb_adafruit_bq25185_with_5_v_boost_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_bq25185_with_5_v_boost_pcb_adafruit_bq25185_with_5_v_boost_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Battery Block · 544594](../oomp_project_github_sparkfun_edison_battery_block_battery_block_current/README.md) | [B1](../oomp_project_github_sparkfun_edison_battery_block_battery_block_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 4](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · coin20mm · 52dd4b
+- [example_0002](example/example_0002/README.md) · coin12mm · 5af97b
+- [example_0003](example/example_0003/README.md) · coin20mm switched · 7c8188
+- [example_0004](example/example_0004/README.md) · coin12mm switched · d207b8
+
+## More specific patterns
+
+- [Charger](../../navigation/board_pattern/battery/charger/README.md) · 23
+- [Charger boost](../../navigation/board_pattern/battery/charger_boost/README.md) · 3
+- [Charger buck](../../navigation/board_pattern/battery/charger_buck/README.md) · 1
+- [Charger gauge](../../navigation/board_pattern/battery/charger_gauge/README.md) · 1
+- [Coin cell](../../navigation/board_pattern/battery/coin_cell/README.md) · 5
+- [Coulomb counter](../../navigation/board_pattern/battery/coulomb_counter/README.md) · 1
+- [Fuel gauge](../../navigation/board_pattern/battery/fuel_gauge/README.md) · 3
+- [Holder](../../navigation/board_pattern/battery/holder/README.md) · 1
+- [Indicator](../../navigation/board_pattern/battery/indicator/README.md) · 1
+- [Solar charger](../../navigation/board_pattern/battery/solar_charger/README.md) · 1
+<!-- pattern-examples:end -->

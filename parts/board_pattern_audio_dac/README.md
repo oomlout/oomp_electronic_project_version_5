@@ -1,23 +1,16 @@
+<!-- pattern-examples:start -->
+# DAC
 
+[board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [dac](../../navigation/board_pattern/audio/dac/README.md)
 
-<!-- catalogue-blocks:start -->
-# Dac
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/audio/dac/README.md) · [AI notes](README_AI.md)
 
-**1 boards** · 1 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="DAC observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_i2_s_audio_bonnet_for_raspberry_pi_pcb_adafruit_i2_s_audio_uda1334_bonnet_current/oomp_normalized/presentation/module_square.svg" width="390" alt="3ac638 board example">](example/example_0001/README.md)
 
-[board_pattern_audio_dac](README.md)
+<!-- square:end -->
 
-[![Example from 3ac638](../oomp_project_github_adafruit_adafruit_i2_s_audio_bonnet_for_raspberry_pi_pcb_adafruit_i2_s_audio_uda1334_bonnet_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_i2_s_audio_bonnet_for_raspberry_pi_pcb_adafruit_i2_s_audio_uda1334_bonnet_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](example/README.md)
 
-[Parent category](../../navigation/board_pattern/audio/README.md)
-
-### Subcategories
-
-- [adafruit](../../navigation/board_pattern/audio/dac/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit I2 S Audio UDA1334 Bonnet · 3ac638](../oomp_project_github_adafruit_adafruit_i2_s_audio_bonnet_for_raspberry_pi_pcb_adafruit_i2_s_audio_uda1334_bonnet_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_i2_s_audio_bonnet_for_raspberry_pi_pcb_adafruit_i2_s_audio_uda1334_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Adafruit I2 S Audio UDA1334 Bonnet · 3ac638
+<!-- pattern-examples:end -->

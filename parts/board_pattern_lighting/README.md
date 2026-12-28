@@ -1,114 +1,49 @@
-
-
-<!-- square:start -->
-## Browse this branch
-
-[Browse by function](../../docs/functional_blocks/README.md) · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md)
-
-[<img width="360" src="../oomp_project_github_sparkfun_ws2812_breakout_spark_funws2812b_breakout_current/oomp_normalized/presentation/module_square.svg" alt="9cb623 modules">](../oomp_project_github_sparkfun_ws2812_breakout_spark_funws2812b_breakout_current/README.md#inside-the-board)
-
-[Spark Funws2812b Breakout · 9cb623](../oomp_project_github_sparkfun_ws2812_breakout_spark_funws2812b_breakout_current/README.md#inside-the-board) · [Open square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9cb623)
-
-[Adafruit Neo Pixel Ring 12 · 178a0c](../oomp_project_github_adafruit_adafruit_neo_pixel_ring_adafruit_neo_pixel_ring_12_current/README.md#inside-the-board)
-<!-- square:end -->
-
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Lighting
 
-**65 boards** · 65 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md)
 
-[board_pattern_lighting](README.md)
+<!-- square:start -->
+[65 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/lighting/README.md) · [AI notes](README_AI.md)
 
-[![Example from 9cb623](../oomp_project_github_sparkfun_ws2812_breakout_spark_funws2812b_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_ws2812_breakout_spark_funws2812b_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Lighting observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_lily_pad_tri_color_led_spark_fun_lily_pad_tricolor_led_current/oomp_normalized/presentation/module_square.svg" width="390" alt="2838d1 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](../../navigation/board_pattern/lighting/adafruit/README.md)
-- [addressable](../../navigation/board_pattern/lighting/addressable/README.md)
-- [addressable_led](../../navigation/board_pattern/lighting/addressable_led/README.md)
-- [avr](../../navigation/board_pattern/lighting/avr/README.md)
-- [charlieplex](../../navigation/board_pattern/lighting/charlieplex/README.md)
-- [i2c](../../navigation/board_pattern/lighting/i2c/README.md)
-- [led_driver](../../navigation/board_pattern/lighting/led_driver/README.md)
-- [led_ring](../../navigation/board_pattern/lighting/led_ring/README.md)
-- [level_shifter](../../navigation/board_pattern/lighting/level_shifter/README.md)
-- [matrix](../../navigation/board_pattern/lighting/matrix/README.md)
-- [rgb](../../navigation/board_pattern/lighting/rgb/README.md)
-- [sewable](../../navigation/board_pattern/lighting/sewable/README.md)
-- [sparkfun](../../navigation/board_pattern/lighting/sparkfun/README.md)
-- [usb](../../navigation/board_pattern/lighting/usb/README.md)
+Most frequent functions across 15 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../navigation/functional_block/connector/README.md) | 13 | 87% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 12 | 80% |
+| [Rail bypass](../../navigation/functional_block/power_supply/bypass/README.md) | 6 | 40% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 3 | 20% |
+| [Input](../../navigation/functional_block/input/README.md) | 3 | 20% |
+| [Analog](../../navigation/functional_block/analog/README.md) | 2 | 13% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Funws2812b Breakout · 9cb623](../oomp_project_github_sparkfun_ws2812_breakout_spark_funws2812b_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_ws2812_breakout_spark_funws2812b_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Flashlight · 8aeb4f](../oomp_project_github_sparkfun_flashlight_flashlight_current/README.md) | [B1](../oomp_project_github_sparkfun_flashlight_flashlight_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Lily Pad Tricolor LED · 2838d1](../oomp_project_github_sparkfun_lily_pad_tri_color_led_spark_fun_lily_pad_tricolor_led_current/README.md) | [B1](../oomp_project_github_sparkfun_lily_pad_tri_color_led_spark_fun_lily_pad_tricolor_led_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Lily Pixel · e8843d](../oomp_project_github_sparkfun_lily_pixel_spark_fun_lily_pixel_current/README.md) | [B1](../oomp_project_github_sparkfun_lily_pixel_spark_fun_lily_pixel_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Neo Trinkey · b20c55](../oomp_project_github_adafruit_adafruit_neo_trinkey_pcb_adafruit_neo_trinkey_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_trinkey_pcb_adafruit_neo_trinkey_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Christmas Kit · afccff](../oomp_project_github_sparkfun_through_hole_christmas_kit_christmas_kit_current/README.md) | [B1](../oomp_project_github_sparkfun_through_hole_christmas_kit_christmas_kit_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Neo Driver STEMMA QT · 9dd640](../oomp_project_github_adafruit_adafruit_neo_driver_stemma_qt_pcb_adafruit_neo_driver_stemma_qt_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_driver_stemma_qt_pcb_adafruit_neo_driver_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Adafruit Mini POV4 Kit · eb4900](../oomp_project_github_adafruit_adafruit_mini_pov4_kit_adafruit_mini_pov4_kit_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_mini_pov4_kit_adafruit_mini_pov4_kit_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Pixel Trinkey · 400ede](../oomp_project_github_adafruit_adafruit_pixel_trinkey_pcb_adafruit_pixel_trinkey_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_pixel_trinkey_pcb_adafruit_pixel_trinkey_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit LED Sequin · f60678](../oomp_project_github_adafruit_adafruit_led_sequin_pcb_adafruit_led_sequin_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_led_sequin_pcb_adafruit_led_sequin_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit MEMENTO Camera LED Ring · 67295b](../oomp_project_github_adafruit_adafruit_memento_pcb_adafruit_memento_camera_led_ring_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_memento_pcb_adafruit_memento_camera_led_ring_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Neo Jewel 7 · c4add0](../oomp_project_github_adafruit_adafruit_neo_pixel_jewel_7_adafruit_neo_jewel_7_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_pixel_jewel_7_adafruit_neo_jewel_7_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Neo Jewel 7 SK6812 · c5903d](../oomp_project_github_adafruit_adafruit_neo_pixel_jewel_7_adafruit_neo_jewel_7_sk6812_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_pixel_jewel_7_adafruit_neo_jewel_7_sk6812_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Neo Pixel Driver BFF · cc30f0](../oomp_project_github_adafruit_adafruit_neo_pixel_driver_bff_pcb_adafruit_neo_pixel_driver_bff_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_pixel_driver_bff_pcb_adafruit_neo_pixel_driver_bff_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Neo Pixel JST SH Breakout · fbeecc](../oomp_project_github_adafruit_adafruit_neo_pixel_breakout_pcb_adafruit_neo_pixel_jst_sh_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_pixel_breakout_pcb_adafruit_neo_pixel_jst_sh_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Neo Pixel Ring 16 B · d31c0e](../oomp_project_github_adafruit_adafruit_neo_pixel_ring_adafruit_neo_pixel_ring_16_b_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_pixel_ring_adafruit_neo_pixel_ring_16_b_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Io T Button with Neo Pixel BFF · eb3fd2](../oomp_project_github_adafruit_adafruit_io_t_button_with_neo_pixel_bff_pcb_io_t_button_with_neo_pixel_bff_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_io_t_button_with_neo_pixel_bff_pcb_io_t_button_with_neo_pixel_bff_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit TPS61169 Constant Current Boost Converter LED Driver · 72edaa](../oomp_project_github_adafruit_adafruit_tps61169_constant_current_boost_converter_pcb_adafruit_tps61169_constant_current_boost_converter_led_driver_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_tps61169_constant_current_boost_converter_pcb_adafruit_tps61169_constant_current_boost_converter_led_driver_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Breadboard Neo Pixel · 9795d8](../oomp_project_github_adafruit_adafruit_breadboard_neo_pixel_pcb_adafruit_breadboard_neo_pixel_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_breadboard_neo_pixel_pcb_adafruit_breadboard_neo_pixel_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit 5x5 Neo Pixel Grid BFF · 4f1814](../oomp_project_github_adafruit_adafruit_5x5_neo_pixel_grid_bff_pcb_adafruit_5x5_neo_pixel_grid_bff_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_5x5_neo_pixel_grid_bff_pcb_adafruit_5x5_neo_pixel_grid_bff_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Neo Particle24 · a8e67b](../oomp_project_github_adafruit_adafruit_particle_spark_neopixel_ring_pcb_adafruit_neo_particle24_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_particle_spark_neopixel_ring_pcb_adafruit_neo_particle24_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Neo Pixel 8 Stick · 01bcb6](../oomp_project_github_adafruit_neo_pixel_sticks_adafruit_neo_pixel_8_stick_current/README.md) | [B1](../oomp_project_github_adafruit_neo_pixel_sticks_adafruit_neo_pixel_8_stick_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Neo Pixel Ring 12 · 178a0c](../oomp_project_github_adafruit_adafruit_neo_pixel_ring_adafruit_neo_pixel_ring_12_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_pixel_ring_adafruit_neo_pixel_ring_12_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Neo Pixel Ring 16 · 7c106a](../oomp_project_github_adafruit_adafruit_neo_pixel_ring_adafruit_neo_pixel_ring_16_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_pixel_ring_adafruit_neo_pixel_ring_16_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Neo Pixel Ring 24 · d09975](../oomp_project_github_adafruit_adafruit_neo_pixel_ring_adafruit_neo_pixel_ring_24_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_pixel_ring_adafruit_neo_pixel_ring_24_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Neo Pixel Ring 24 B · c318ea](../oomp_project_github_adafruit_adafruit_neo_pixel_ring_adafruit_neo_pixel_ring_24_b_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_pixel_ring_adafruit_neo_pixel_ring_24_b_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Neo Pixel Ring 60 Quarter · 45da63](../oomp_project_github_adafruit_adafruit_neo_pixel_ring_adafruit_neo_pixel_ring_60_quarter_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_pixel_ring_adafruit_neo_pixel_ring_60_quarter_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit TLC5947 · a14eab](../oomp_project_github_adafruit_adafruit_tlc5947_pcb_adafruit_tlc5947_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_tlc5947_pcb_adafruit_tlc5947_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Neo Pixel Stick 8 WWA · 789acf](../oomp_project_github_adafruit_neo_pixel_sticks_neo_pixel_stick_8_wwa_current/README.md) | [B1](../oomp_project_github_adafruit_neo_pixel_sticks_neo_pixel_stick_8_wwa_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [LED Ring Coder · 45de4d](../oomp_project_github_sparkfun_led_ring_coder_breakout_led_ring_coder_current/README.md) | [B1](../oomp_project_github_sparkfun_led_ring_coder_breakout_led_ring_coder_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun TLC5940 Breakout · 8abfba](../oomp_project_github_sparkfun_led_driver_breakout_tlc5940_spark_fun_tlc5940_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_led_driver_breakout_tlc5940_spark_fun_tlc5940_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Tri color LED Breakout · e683d8](../oomp_project_github_sparkfun_tri_color_breakout_tri_color_led_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_tri_color_breakout_tri_color_led_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Neo PXL8 Friend · 03d93b](../oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_friend_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_friend_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Pixel Shifter · f8ff1a](../oomp_project_github_adafruit_adafruit_pixel_shifter_pcb_adafruit_pixel_shifter_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_pixel_shifter_pcb_adafruit_pixel_shifter_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Pixie · 7d7007](../oomp_project_github_adafruit_pixie_3_w_smart_led_pcb_pixie_current/README.md) | [B1](../oomp_project_github_adafruit_pixie_3_w_smart_led_pcb_pixie_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Lily Pad E Sewing Kit · 8d5501](../oomp_project_github_sparkfun_lily_pad_e_sewing_kit_lily_pad_e_sewing_kit_current/README.md) | [B1](../oomp_project_github_sparkfun_lily_pad_e_sewing_kit_lily_pad_e_sewing_kit_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Lily Pad LED 5pcs · 1193dd](../oomp_project_github_sparkfun_lily_pad_led_5pcs_lily_pad_led_5pcs_current/README.md) | [B1](../oomp_project_github_sparkfun_lily_pad_led_5pcs_lily_pad_led_5pcs_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Lily Pad Rainbow LED · 1e7d3b](../oomp_project_github_sparkfun_lily_pad_led_rainbow_lily_pad_rainbow_led_current/README.md) | [B1](../oomp_project_github_sparkfun_lily_pad_led_rainbow_lily_pad_rainbow_led_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Lu Mini 1 Inch · 7aa9d2](../oomp_project_github_sparkfun_lu_mini_1_inch_lu_mini_1_inch_current/README.md) | [B1](../oomp_project_github_sparkfun_lu_mini_1_inch_lu_mini_1_inch_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [gator Bytes LED board · 76b9e6](../oomp_project_github_sparkfun_gator_color_gator_bytes_led_board_current/README.md) | [B1](../oomp_project_github_sparkfun_gator_color_gator_bytes_led_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Neo RGB Stemma · d56100](../oomp_project_github_adafruit_adafruit_neo_rgb_stemma_pcb_adafruit_neo_rgb_stemma_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_rgb_stemma_pcb_adafruit_neo_rgb_stemma_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [adafruit tlc59711 · fd5afe](../oomp_project_github_adafruit_adafruit_tlc59711_breakout_pcb_adafruit_tlc59711_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_tlc59711_breakout_pcb_adafruit_tlc59711_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [LP55231 breakout · 40c0ec](../oomp_project_github_sparkfun_lp55231_breakout_lp55231_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_lp55231_breakout_lp55231_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Lu Mini 2 Inch · f31d9d](../oomp_project_github_sparkfun_lu_mini_2_inch_lu_mini_2_inch_current/README.md) | [B1](../oomp_project_github_sparkfun_lu_mini_2_inch_lu_mini_2_inch_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Lu Mini 3 Inch · b0c79b](../oomp_project_github_sparkfun_lu_mini_3_inch_lu_mini_3_inch_current/README.md) | [B1](../oomp_project_github_sparkfun_lu_mini_3_inch_lu_mini_3_inch_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_003 | proposed |
-| [Adafruit Neo Pixel Shield · fbdae9](../oomp_project_github_adafruit_adafruit_neo_pixel_shield_pcb_adafruit_neo_pixel_shield_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_pixel_shield_pcb_adafruit_neo_pixel_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Dot Star 2020 8x8 Matrix · 656b0b](../oomp_project_github_adafruit_dot_star_2020_8x8_matrix_pcb_adafruit_dot_star_2020_8x8_matrix_current/README.md) | [B1](../oomp_project_github_adafruit_dot_star_2020_8x8_matrix_pcb_adafruit_dot_star_2020_8x8_matrix_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Dot Star Wing · aa1677](../oomp_project_github_adafruit_adafruit_dot_star_feather_wing_pcb_adafruit_dot_star_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_dot_star_feather_wing_pcb_adafruit_dot_star_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit IS31 FL3731 Charlie Plex Grid · f9d8db](../oomp_project_github_adafruit_adafruit_is31_fl3731_charlie_plex_led_breakout_pcb_adafruit_is31_fl3731_charlie_plex_grid_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_is31_fl3731_charlie_plex_led_breakout_pcb_adafruit_is31_fl3731_charlie_plex_grid_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit IS31 FL3741 Matrix · baccbe](../oomp_project_github_adafruit_adafruit_is31_fl3741_pcb_adafruit_is31_fl3741_matrix_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_is31_fl3741_pcb_adafruit_is31_fl3741_matrix_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Neo Matrix 8x8 · 581097](../oomp_project_github_adafruit_adafruit_neo_pixel_8x8_matrix_adafruit_neo_matrix_8x8_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_pixel_8x8_matrix_adafruit_neo_matrix_8x8_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Neo Matrix 8x8 SK6812 · 276bef](../oomp_project_github_adafruit_adafruit_neo_pixel_8x8_matrix_adafruit_neo_matrix_8x8_sk6812_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_neo_pixel_8x8_matrix_adafruit_neo_matrix_8x8_sk6812_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [RGB Matrix · a89e9f](../oomp_project_github_sparkfun_led_matrix_serial_interface_rgb_rgb_matrix_current/README.md) | [B1](../oomp_project_github_sparkfun_led_matrix_serial_interface_rgb_rgb_matrix_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Conway Game of Life 1.3 · 27263e](../oomp_project_github_adafruit_adafruit_conway_game_of_life_kit_conway_game_of_life_1_3_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_conway_game_of_life_kit_conway_game_of_life_1_3_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Lu Mini 8 X8 · 08649f](../oomp_project_github_sparkfun_lumini_8x8_lu_mini_8_x8_current/README.md) | [B1](../oomp_project_github_sparkfun_lumini_8x8_lu_mini_8_x8_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Charlie Plex Bonnet · 457be5](../oomp_project_github_adafruit_adafruit_charlie_plex_bonnet_pcbs_adafruit_charlie_plex_bonnet_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_charlie_plex_bonnet_pcbs_adafruit_charlie_plex_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Charlie Wing · 297563](../oomp_project_github_adafruit_adafruit_7x15_charlie_plex_led_feather_wing_adafruit_charlie_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_7x15_charlie_plex_led_feather_wing_adafruit_charlie_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Eye Lights LED Glasses · 0577e4](../oomp_project_github_adafruit_adafruit_eye_lights_led_glasses_and_driver_pcb_adafruit_eye_lights_led_glasses_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_eye_lights_led_glasses_and_driver_pcb_adafruit_eye_lights_led_glasses_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [EL Sequencer · 5cf2a6](../oomp_project_github_sparkfun_el_sequencer_el_sequencer_current/README.md) | [B1](../oomp_project_github_sparkfun_el_sequencer_el_sequencer_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Lumenati 4 pack · 830891](../oomp_project_github_sparkfun_lumenati_4_pack_lumenati_4_pack_current/README.md) | [B1](../oomp_project_github_sparkfun_lumenati_4_pack_lumenati_4_pack_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Lumenati 90 L · fd6705](../oomp_project_github_sparkfun_lumenati_90_l_lumenati_90_l_current/README.md) | [B1](../oomp_project_github_sparkfun_lumenati_90_l_lumenati_90_l_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Lumenati 90 R · b7060d](../oomp_project_github_sparkfun_lumenati_90_r_lumenati_90_r_current/README.md) | [B1](../oomp_project_github_sparkfun_lumenati_90_r_lumenati_90_r_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Lumenati 3x3 · dd607c](../oomp_project_github_sparkfun_lumenati_3x3_lumenati_3x3_current/README.md) | [B1](../oomp_project_github_sparkfun_lumenati_3x3_lumenati_3x3_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Lumenati 8 Stick · eb0c83](../oomp_project_github_sparkfun_lumenati_8_stick_lumenati_8_stick_current/README.md) | [B1](../oomp_project_github_sparkfun_lumenati_8_stick_lumenati_8_stick_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_003 | proposed |
-| [Lumenati 8 pack · 6d3a76](../oomp_project_github_sparkfun_lumenati_8_pack_lumenati_8_pack_current/README.md) | [B1](../oomp_project_github_sparkfun_lumenati_8_pack_lumenati_8_pack_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 15](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · Spark Fun Lily Pad Tricolor LED · 2838d1
+- [example_0002](example/example_0002/README.md) · EL Sequencer · 5cf2a6
+- [example_0003](example/example_0003/README.md) · Adafruit MEMENTO Camera LED Ring · 67295b
+- [example_0004](example/example_0004/README.md) · Adafruit TPS61169 Constant Current Boost Converter LED Driver · 72edaa
+- [example_0005](example/example_0005/README.md) · Flashlight · 8aeb4f
+- [example_0006](example/example_0006/README.md) · Adafruit Breadboard Neo Pixel · 9795d8
+
+## More specific patterns
+
+- [Addressable](../../navigation/board_pattern/lighting/addressable/README.md) · 8
+- [Addressable led](../../navigation/board_pattern/lighting/addressable_led/README.md) · 15
+- [Avr](../../navigation/board_pattern/lighting/avr/README.md) · 2
+- [Charlieplex](../../navigation/board_pattern/lighting/charlieplex/README.md) · 1
+- [I²C](../../navigation/board_pattern/lighting/i2c/README.md) · 1
+- [Led driver](../../navigation/board_pattern/lighting/led_driver/README.md) · 4
+- [Led ring](../../navigation/board_pattern/lighting/led_ring/README.md) · 1
+- [Level shifter](../../navigation/board_pattern/lighting/level_shifter/README.md) · 2
+- [Matrix](../../navigation/board_pattern/lighting/matrix/README.md) · 7
+- [Rgb](../../navigation/board_pattern/lighting/rgb/README.md) · 3
+- [Sewable](../../navigation/board_pattern/lighting/sewable/README.md) · 4
+- [USB](../../navigation/board_pattern/lighting/usb/README.md) · 2
+<!-- pattern-examples:end -->

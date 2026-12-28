@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Lcd
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [display_controller](../../navigation/board_pattern/display_controller/README.md) / [lcd](../../navigation/board_pattern/display_controller/lcd/README.md)
 
-[board_pattern_display_controller_lcd](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/display_controller/lcd/README.md) · [AI notes](README_AI.md)
 
-[![Example from bda88a](../oomp_project_github_sparkfun_mr_roboto_mr_roboto_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_mr_roboto_mr_roboto_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Lcd observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_mr_roboto_mr_roboto_current/oomp_normalized/presentation/module_square.svg" width="390" alt="bda88a board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/display_controller/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [sparkfun](../../navigation/board_pattern/display_controller/lcd/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Mr Roboto · bda88a](../oomp_project_github_sparkfun_mr_roboto_mr_roboto_current/README.md) | [B1](../oomp_project_github_sparkfun_mr_roboto_mr_roboto_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Mr Roboto · bda88a
+<!-- pattern-examples:end -->

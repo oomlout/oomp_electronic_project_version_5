@@ -1,26 +1,31 @@
+<!-- pattern-examples:start -->
+# USB pd
 
+[board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [usb_pd](../../navigation/board_pattern/power_converter/usb_pd/README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb pd
+<!-- square:start -->
+[3 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/power_converter/usb_pd/README.md) · [AI notes](README_AI.md)
 
-**3 boards** · 3 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="USB pd observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_usb_type_c_pd_switchable_pcb_adafruit_usb_type_c_pd_switchable_current/oomp_normalized/presentation/module_square.svg" width="390" alt="5be84f board example">](example/example_0001/README.md)
 
-[board_pattern_power_converter_usb_pd](README.md)
+<!-- square:end -->
 
-[![Example from 5be84f](../oomp_project_github_adafruit_adafruit_usb_type_c_pd_switchable_pcb_adafruit_usb_type_c_pd_switchable_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_usb_type_c_pd_switchable_pcb_adafruit_usb_type_c_pd_switchable_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../../navigation/board_pattern/power_converter/README.md)
+Most frequent functions across 3 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Communication](../../navigation/functional_block/communication/README.md) | 3 | 100% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 3 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 3 | 100% |
+| [Power circuits](../../navigation/functional_block/power_supply/README.md) | 3 | 100% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 2 | 67% |
+| [Rail bypass](../../navigation/functional_block/power_supply/bypass/README.md) | 2 | 67% |
 
-- [adafruit](../../navigation/board_pattern/power_converter/usb_pd/adafruit/README.md)
-- [sparkfun](../../navigation/board_pattern/power_converter/usb_pd/sparkfun/README.md)
+## [Examples · 3](example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit USB Type C PD Switchable · 5be84f](../oomp_project_github_adafruit_adafruit_usb_type_c_pd_switchable_pcb_adafruit_usb_type_c_pd_switchable_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_usb_type_c_pd_switchable_pcb_adafruit_usb_type_c_pd_switchable_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit HUSB238 USB C PD Breakout · fa3245](../oomp_project_github_adafruit_adafruit_usb_type_c_power_delivery_dummy_breakout_pcb_adafruit_husb238_usb_c_pd_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_usb_type_c_power_delivery_dummy_breakout_pcb_adafruit_husb238_usb_c_pd_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun STUSB4500 USB PD · b2418a](../oomp_project_github_sparkfun_power_delivery_board_usb_c_spark_fun_stusb4500_usb_pd_current/README.md) | [B1](../oomp_project_github_sparkfun_power_delivery_board_usb_c_spark_fun_stusb4500_usb_pd_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Adafruit USB Type C PD Switchable · 5be84f
+- [example_0002](example/example_0002/README.md) · Spark Fun STUSB4500 USB PD · b2418a
+- [example_0003](example/example_0003/README.md) · Adafruit HUSB238 USB C PD Breakout · fa3245
+<!-- pattern-examples:end -->

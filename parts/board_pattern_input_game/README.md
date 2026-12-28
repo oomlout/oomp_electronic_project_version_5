@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Game
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [game](../../navigation/board_pattern/input/game/README.md)
 
-[board_pattern_input_game](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/input/game/README.md) · [AI notes](README_AI.md)
 
-[![Example from 7658cb](../oomp_project_github_sparkfun_simon_says_simon_says_pth_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_simon_says_simon_says_pth_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Game observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_simon_says_simon_says_pth_current/oomp_normalized/presentation/module_square.svg" width="390" alt="7658cb board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/input/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [sparkfun](../../navigation/board_pattern/input/game/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Simon Says PTH · 7658cb](../oomp_project_github_sparkfun_simon_says_simon_says_pth_current/README.md) | [B1](../oomp_project_github_sparkfun_simon_says_simon_says_pth_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Simon Says PTH · 7658cb
+<!-- pattern-examples:end -->

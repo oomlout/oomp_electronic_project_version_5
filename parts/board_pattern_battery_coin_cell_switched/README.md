@@ -1,24 +1,27 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Switched
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [coin_cell](../../navigation/board_pattern/battery/coin_cell/README.md) / [switched](../../navigation/board_pattern/battery/coin_cell/switched/README.md)
 
-[board_pattern_battery_coin_cell_switched](README.md)
+<!-- square:start -->
+[2 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/battery/coin_cell/switched/README.md) · [AI notes](README_AI.md)
 
-[![Example from 4d845a](../oomp_project_github_sparkfun_lily_pad_coin_cell_battery_holder_switched_spark_fun_lily_pad_switched_battery_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_lily_pad_coin_cell_battery_holder_switched_spark_fun_lily_pad_switched_battery_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Switched observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_lily_pad_coin_cell_battery_holder_switched_sparkfun_lily_pad_switched_battery_current/oomp_normalized/presentation/module_square.svg" width="390" alt="2f085c board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/battery/coin_cell/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [sparkfun](../../navigation/board_pattern/battery/coin_cell/switched/sparkfun/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Battery](../../navigation/functional_block/battery/README.md) | 2 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 2 | 100% |
+| [Power circuits](../../navigation/functional_block/power_supply/README.md) | 2 | 100% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Lily Pad Switched Battery · 4d845a](../oomp_project_github_sparkfun_lily_pad_coin_cell_battery_holder_switched_spark_fun_lily_pad_switched_battery_current/README.md) | [B1](../oomp_project_github_sparkfun_lily_pad_coin_cell_battery_holder_switched_spark_fun_lily_pad_switched_battery_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Sparkfun Lily Pad Switched Battery · 2f085c](../oomp_project_github_sparkfun_lily_pad_coin_cell_battery_holder_switched_sparkfun_lily_pad_switched_battery_current/README.md) | [B1](../oomp_project_github_sparkfun_lily_pad_coin_cell_battery_holder_switched_sparkfun_lily_pad_switched_battery_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 2](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · Sparkfun Lily Pad Switched Battery · 2f085c
+- [example_0002](example/example_0002/README.md) · Spark Fun Lily Pad Switched Battery · 4d845a
+<!-- pattern-examples:end -->

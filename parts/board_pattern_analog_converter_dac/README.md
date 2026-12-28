@@ -1,23 +1,16 @@
+<!-- pattern-examples:start -->
+# DAC
 
+[board_pattern](../../navigation/board_pattern/README.md) / [analog_converter](../../navigation/board_pattern/analog_converter/README.md) / [dac](../../navigation/board_pattern/analog_converter/dac/README.md)
 
-<!-- catalogue-blocks:start -->
-# Dac
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/analog_converter/dac/README.md) · [AI notes](README_AI.md)
 
-**1 boards** · 1 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="DAC observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_gp8403_breakout_board_pcb_adafruit_gp8403_breakout_board_current/oomp_normalized/presentation/module_square.svg" width="390" alt="7f8f78 board example">](../board_pattern_analog_converter_dac_i2c/example/example_0001/README.md)
 
-[board_pattern_analog_converter_dac](README.md)
+<!-- square:end -->
 
-[![Example from 7f8f78](../oomp_project_github_adafruit_adafruit_gp8403_breakout_board_pcb_adafruit_gp8403_breakout_board_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_gp8403_breakout_board_pcb_adafruit_gp8403_breakout_board_current/oomp_normalized/presentation/functional_blocks.png)
+## More specific patterns
 
-[Parent category](../../navigation/board_pattern/analog_converter/README.md)
-
-### Subcategories
-
-- [i2c](../../navigation/board_pattern/analog_converter/dac/i2c/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit GP8403 Breakout Board · 7f8f78](../oomp_project_github_adafruit_adafruit_gp8403_breakout_board_pcb_adafruit_gp8403_breakout_board_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_gp8403_breakout_board_pcb_adafruit_gp8403_breakout_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [I²C](../../navigation/board_pattern/analog_converter/dac/i2c/README.md) · 1
+<!-- pattern-examples:end -->

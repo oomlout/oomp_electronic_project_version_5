@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Antenna
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [antenna](../../navigation/board_pattern/antenna/README.md)
 
-[board_pattern_antenna](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/antenna/README.md) · [AI notes](README_AI.md)
 
-[![Example from bb189d](../oomp_project_github_sparkfun_gnss_chip_antenna_evaluation_board_gnss_chip_antenna_evaluation_board_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_gnss_chip_antenna_evaluation_board_gnss_chip_antenna_evaluation_board_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Antenna observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_gnss_chip_antenna_evaluation_board_gnss_chip_antenna_evaluation_board_current/oomp_normalized/presentation/module_square.svg" width="390" alt="bb189d board example">](../board_pattern_antenna_evaluation/example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/README.md)
+<!-- square:end -->
 
-### Subcategories
+## More specific patterns
 
-- [evaluation](../../navigation/board_pattern/antenna/evaluation/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [GNSS Chip Antenna Evaluation Board · bb189d](../oomp_project_github_sparkfun_gnss_chip_antenna_evaluation_board_gnss_chip_antenna_evaluation_board_current/README.md) | [B1](../oomp_project_github_sparkfun_gnss_chip_antenna_evaluation_board_gnss_chip_antenna_evaluation_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [Evaluation](../../navigation/board_pattern/antenna/evaluation/README.md) · 1
+<!-- pattern-examples:end -->

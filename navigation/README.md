@@ -1,7 +1,11 @@
 # OOMP navigation
 
 
-This category contains 1883 parts in total.
+[Board atlas](atlas/README.md) · [Board patterns](board_pattern/README.md) · [Functional blocks](functional_block/README.md)
+
+[Interfaces](interface/README.md) · [Form factors](form_factor/README.md) · [Connector standards](connector_standard/README.md) · [Component roles](component_role/README.md)
+
+The project tree contains 1883 boards.
 
 ## Categories
 

@@ -1,24 +1,30 @@
+<!-- pattern-examples:start -->
+# UART
 
+[board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [uart](../../navigation/board_pattern/display_breakout/uart/README.md)
 
-<!-- catalogue-blocks:start -->
-# Uart
+<!-- square:start -->
+[2 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/display_breakout/uart/README.md) · [AI notes](README_AI.md)
 
-**2 boards** · 2 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="UART observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_serial_lcd_kit_serial_lcd_kit_current/oomp_normalized/presentation/module_square.svg" width="390" alt="5abc24 board example">](example/example_0001/README.md)
 
-[board_pattern_display_breakout_uart](README.md)
+<!-- square:end -->
 
-[![Example from 5abc24](../oomp_project_github_sparkfun_serial_lcd_kit_serial_lcd_kit_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_serial_lcd_kit_serial_lcd_kit_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../../navigation/board_pattern/display_breakout/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Clock](../../navigation/functional_block/clock/README.md) | 2 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 2 | 100% |
+| [Controller](../../navigation/functional_block/controller/README.md) | 2 | 100% |
+| [Programming](../../navigation/functional_block/programming/README.md) | 2 | 100% |
+| [Display](../../navigation/functional_block/display/README.md) | 1 | 50% |
+| [Rail bypass](../../navigation/functional_block/power_supply/bypass/README.md) | 1 | 50% |
 
-- [sparkfun](../../navigation/board_pattern/display_breakout/uart/sparkfun/README.md)
+## [Examples · 2](example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Serial LCD Kit · 5abc24](../oomp_project_github_sparkfun_serial_lcd_kit_serial_lcd_kit_current/README.md) | [B1](../oomp_project_github_sparkfun_serial_lcd_kit_serial_lcd_kit_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Graphic LCD Backpack · 9e331d](../oomp_project_github_sparkfun_graphic_lcd_serial_backpack_graphic_lcd_backpack_current/README.md) | [B1](../oomp_project_github_sparkfun_graphic_lcd_serial_backpack_graphic_lcd_backpack_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Serial LCD Kit · 5abc24
+- [example_0002](example/example_0002/README.md) · Graphic LCD Backpack · 9e331d
+<!-- pattern-examples:end -->

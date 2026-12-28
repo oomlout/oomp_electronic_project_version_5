@@ -1,37 +1,18 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Clock
 
-**13 boards** · 13 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [clock](../../navigation/board_pattern/clock/README.md)
 
-[board_pattern_clock](README.md)
+<!-- square:start -->
+[13 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/clock/README.md) · [AI notes](README_AI.md)
 
-[![Example from 0fbea0](../oomp_project_github_adafruit_ds1307_breakout_board_ds1307_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_ds1307_breakout_board_ds1307_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Clock observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_ds3231_precision_rtc_feather_wing_pcb_adafruit_ds3231_rtc_feather_wing_current/oomp_normalized/presentation/module_square.svg" width="390" alt="08d4ed board example">](../board_pattern_clock_i2c/example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/README.md)
+<!-- square:end -->
 
-### Subcategories
+## More specific patterns
 
-- [i2c](../../navigation/board_pattern/clock/i2c/README.md)
-- [realtime](../../navigation/board_pattern/clock/realtime/README.md)
-- [timer](../../navigation/board_pattern/clock/timer/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [DS1307 · 0fbea0](../oomp_project_github_adafruit_ds1307_breakout_board_ds1307_current/README.md) | [B1](../oomp_project_github_adafruit_ds1307_breakout_board_ds1307_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [DS1307 Rev B · 2ca178](../oomp_project_github_adafruit_ds1307_breakout_board_ds1307_rev_b_current/README.md) | [B1](../oomp_project_github_adafruit_ds1307_breakout_board_ds1307_rev_b_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit DS3231 Pi RTC · fc2ba5](../oomp_project_github_adafruit_adafruit_pi_rtc_ds3231_pcb_adafruit_ds3231_pi_rtc_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_pi_rtc_ds3231_pcb_adafruit_ds3231_pi_rtc_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit DS3231 RTC Breakout · be6574](../oomp_project_github_adafruit_adafruit_ds3231_precision_rtc_breakout_pcb_adafruit_ds3231_rtc_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_ds3231_precision_rtc_breakout_pcb_adafruit_ds3231_rtc_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit PCF8523 RTC HVSON · c93838](../oomp_project_github_adafruit_adafruit_pcf8523_rtc_breakout_pcb_adafruit_pcf8523_rtc_hvson_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_pcf8523_rtc_breakout_pcb_adafruit_pcf8523_rtc_hvson_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Adafruit PCF8523 RTC SOIC 8 · 2400cf](../oomp_project_github_adafruit_adafruit_pcf8523_rtc_breakout_pcb_adafruit_pcf8523_rtc_soic_8_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_pcf8523_rtc_breakout_pcb_adafruit_pcf8523_rtc_soic_8_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_003 | proposed |
-| [Adafruit Pi RTC PCF8523 · d99f8e](../oomp_project_github_adafruit_adafruit_pi_rtc_rtc_for_raspberry_pi_pcb_adafruit_pi_rtc_pcf8523_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_pi_rtc_rtc_for_raspberry_pi_pcb_adafruit_pi_rtc_pcf8523_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Dead On RTC DS3234 Breakout · 246972](../oomp_project_github_sparkfun_dead_on_rtc_dead_on_rtc_ds3234_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_dead_on_rtc_dead_on_rtc_ds3234_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [RTC Module · 3ed2eb](../oomp_project_github_sparkfun_rtc_module_rtc_module_current/README.md) | [B1](../oomp_project_github_sparkfun_rtc_module_rtc_module_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit DS3231 RTC Feather Wing · 08d4ed](../oomp_project_github_adafruit_adafruit_ds3231_precision_rtc_feather_wing_pcb_adafruit_ds3231_rtc_feather_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_ds3231_precision_rtc_feather_wing_pcb_adafruit_ds3231_rtc_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit TPL5111 Reset Enable Timer · 594594](../oomp_project_github_adafruit_adafruit_tpl5111_reset_enable_timer_pcb_adafruit_tpl5111_reset_enable_timer_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_tpl5111_reset_enable_timer_pcb_adafruit_tpl5111_reset_enable_timer_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit 555 PWM Output STEMMA · a99137](../oomp_project_github_adafruit_adafruit_555_pwm_output_stemma_pcb_adafruit_555_pwm_output_stemma_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_555_pwm_output_stemma_pcb_adafruit_555_pwm_output_stemma_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit S 35710 Breakout · 8f0e80](../oomp_project_github_adafruit_adafruit_s_35710_breakout_pcb_adafruit_s_35710_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_s_35710_breakout_pcb_adafruit_s_35710_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [I²C](../../navigation/board_pattern/clock/i2c/README.md) · 1
+- [Realtime](../../navigation/board_pattern/clock/realtime/README.md) · 9
+- [Timer](../../navigation/board_pattern/clock/timer/README.md) · 3
+<!-- pattern-examples:end -->

@@ -1,0 +1,39 @@
+<!-- pattern-examples:start -->
+# Adafruit Qualia Driver · example_0001
+
+[board_pattern_display_displayport](../../README.md) · [Compare examples](../README.md) · [Project](../../../oomp_project_github_adafruit_adafruit_qualia_driver_pcb_adafruit_qualia_driver_current/README.md#inside-the-board) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8eb08)
+
+[<img src="../../../oomp_project_github_adafruit_adafruit_qualia_driver_pcb_adafruit_qualia_driver_current/oomp_normalized/presentation/module_square.svg" width="540" alt="f8eb08 modules">](../../../oomp_project_github_adafruit_adafruit_qualia_driver_pcb_adafruit_qualia_driver_current/README.md#inside-the-board)
+
+Source · adafruit · f8eb08 · complete
+
+[Record](working.yaml) · [Analysis](../../../oomp_project_github_adafruit_adafruit_qualia_driver_pcb_adafruit_qualia_driver_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+## Inside this example
+
+Select a block number to see its numbered circuit example and source references.
+
+| Function | Implementation | Blocks |
+|---|---|---|
+| [Switching converter](../../../../navigation/functional_block/power_supply/switching_converter/mcp16321/README.md) | U2 · MCP16321T-330E/NG  | [B1](../../../functional_block_power_supply_switching_converter_mcp16321/example/example_0001/README.md) |
+| [Indicator](../../../../navigation/functional_block/indicator/status/power/README.md) | LED1 · green | [B2](../../../functional_block_indicator_status_power/example/example_0133/README.md) |
+| [Microcontroller](../../../../navigation/functional_block/controller/microcontroller/attiny85/README.md) | IC1 · ATTINY85-20S | [B3](../../../functional_block_controller_microcontroller_attiny85/example/example_0006/README.md) |
+| [Backlight](../../../../navigation/functional_block/display/backlight/README.md) | U1 · LT3754 | [B4](../../../functional_block_display_backlight/example/example_0013/README.md) |
+| [Capacitor](../../../../navigation/functional_block/analog/capacitor/README.md) | 2 × 0.1uF · 2 × 10uF + 3 more | [B5](../../../functional_block_analog_capacitor/example/example_0579/README.md), [B6](../../../functional_block_analog_capacitor/example/example_0579/README.md), [B7](../../../functional_block_analog_capacitor/example/example_0582/README.md), [B8](../../../functional_block_analog_capacitor/example/example_0582/README.md), [B9](../../../functional_block_analog_capacitor/example/example_0583/README.md), [B10](../../../functional_block_analog_capacitor/example/example_0580/README.md), [B11](../../../functional_block_analog_capacitor/example/example_0581/README.md) |
+| [Diode](../../../../navigation/functional_block/analog/diode/README.md) | 1N4148 · PDS560-13 | [B12](../../../functional_block_analog_diode/example/example_0292/README.md), [B13](../../../functional_block_analog_diode/example/example_0293/README.md) |
+| [Rail bias](../../../../navigation/functional_block/analog/rail_bias/README.md) | 2 × 100K · 0.058 + 4 more | [B14](../../../functional_block_analog_rail_bias/example/example_0697/README.md), [B15](../../../functional_block_analog_rail_bias/example/example_0698/README.md), [B16](../../../functional_block_analog_rail_bias/example/example_0699/README.md), [B17](../../../functional_block_analog_rail_bias/example/example_0700/README.md), [B18](../../../functional_block_analog_rail_bias/example/example_0701/README.md), [B19](../../../functional_block_analog_rail_bias/example/example_0702/README.md), [B20](../../../functional_block_analog_rail_bias/example/example_0703/README.md) |
+| [Resistor](../../../../navigation/functional_block/analog/resistor/README.md) | 4 × 20K · 47K + 1 more | [B21](../../../functional_block_analog_resistor/example/example_0343/README.md), [B22](../../../functional_block_analog_resistor/example/example_0344/README.md), [B23](../../../functional_block_analog_resistor/example/example_0345/README.md), [B24](../../../functional_block_analog_resistor/example/example_0346/README.md), [B25](../../../functional_block_analog_resistor/example/example_0347/README.md), [B26](../../../functional_block_analog_resistor/example/example_0348/README.md) |
+| [Transistor](../../../../navigation/functional_block/analog/transistor/README.md) | Q1 · IRLR024NTRPBF | [B27](../../../functional_block_analog_transistor/example/example_0089/README.md) |
+| [Strap](../../../../navigation/functional_block/configuration/strap/README.md) | SJ1 · SOLDERJUMPER_2WAY | [B28](../../../functional_block_configuration_strap/example/example_0401/README.md) |
+| [Contact](../../../../navigation/functional_block/connector/contact/README.md) | X3 · 2.1mm | [B29](../../../functional_block_connector_contact/example/example_0078/README.md) |
+| [Displayport](../../../../navigation/functional_block/connector/displayport/README.md) | X1 · 0472720001 | [B30](../../../functional_block_connector_displayport/example/example_0001/README.md) |
+| [Flex](../../../../navigation/functional_block/connector/flex/README.md) | X2 · 502250-5191 | [B31](../../../functional_block_connector_flex/example/example_0013/README.md) |
+| [ISP header](../../../../navigation/functional_block/connector/isp/header/2_54_mm/triple_row/README.md) | ISP1 · 3 × 2 · 2.54 mm | [B32](../../../functional_block_connector_header/example/example_1243/README.md) |
+| [Data only header](../../../../navigation/functional_block/connector/data/header/README.md) | JP1 · 1 pads | [B33](../../../functional_block_connector_header/example/example_1244/README.md) |
+| [Switch](../../../../navigation/functional_block/input/switch/README.md) | 3 × SPST_TACT-EVQQ2 · EG1390 | [B34](../../../functional_block_input_switch/example/example_0408/README.md), [B35](../../../functional_block_input_switch/example/example_0409/README.md), [B36](../../../functional_block_input_switch/example/example_0410/README.md), [B37](../../../functional_block_input_switch/example/example_0411/README.md) |
+| [VIN rail bypass](../../../../navigation/functional_block/power_supply/bypass/README.md) | 2 × 10uF/16V · 10uF + 1 more | [B38](../../../functional_block_power_supply_bypass/example/example_0790/README.md), [B39](../../../functional_block_power_supply_bypass/example/example_0791/README.md), [B40](../../../functional_block_power_supply_bypass/example/example_0791/README.md), [B46](../../../functional_block_power_supply_bypass/example/example_0793/README.md) |
+| [20V rail bypass](../../../../navigation/functional_block/power_supply/bypass/README.md) | 5 × 4.7uF/50V | [B41](../../../functional_block_power_supply_bypass/example/example_0792/README.md), [B42](../../../functional_block_power_supply_bypass/example/example_0792/README.md), [B43](../../../functional_block_power_supply_bypass/example/example_0792/README.md), [B44](../../../functional_block_power_supply_bypass/example/example_0792/README.md), [B45](../../../functional_block_power_supply_bypass/example/example_0792/README.md) |
+| [Inductor](../../../../navigation/functional_block/power_supply/inductor/README.md) | L1 · 22uH | [B47](../../../functional_block_power_supply_inductor/example/example_0026/README.md) |
+| [Input switch](../../../../navigation/functional_block/power_supply/input_switch/README.md) | 2 × IRLML2246 | [B48](../../../functional_block_power_supply_input_switch/example/example_0020/README.md), [B49](../../../functional_block_power_supply_input_switch/example/example_0021/README.md) |
+| [Test contacts](../../../../navigation/functional_block/test/contact/README.md) | 2 × GND · 20V + 1 more | [B50](../../../functional_block_test_contact/example/example_0427/README.md), [B51](../../../functional_block_test_contact/example/example_0428/README.md), [B52](../../../functional_block_test_contact/example/example_0428/README.md), [B53](../../../functional_block_test_contact/example/example_0429/README.md) |
+<!-- pattern-examples:end -->

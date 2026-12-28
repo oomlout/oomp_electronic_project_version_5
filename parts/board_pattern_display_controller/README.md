@@ -1,34 +1,39 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Display controller
 
-**8 boards** · 8 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [display_controller](../../navigation/board_pattern/display_controller/README.md)
 
-[board_pattern_display_controller](README.md)
+<!-- square:start -->
+[8 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/display_controller/README.md) · [AI notes](README_AI.md)
 
-[![Example from bda88a](../oomp_project_github_sparkfun_mr_roboto_mr_roboto_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_mr_roboto_mr_roboto_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Display controller observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_titano_current/oomp_normalized/presentation/module_square.svg" width="390" alt="48d350 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](../../navigation/board_pattern/display_controller/adafruit/README.md)
-- [dvi](../../navigation/board_pattern/display_controller/dvi/README.md)
-- [lcd](../../navigation/board_pattern/display_controller/lcd/README.md)
-- [oled](../../navigation/board_pattern/display_controller/oled/README.md)
-- [seven_segment](../../navigation/board_pattern/display_controller/seven_segment/README.md)
+Most frequent functions across 4 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../navigation/functional_block/analog/README.md) | 4 | 100% |
+| [Audio](../../navigation/functional_block/audio/README.md) | 4 | 100% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 4 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 4 | 100% |
+| [Controller](../../navigation/functional_block/controller/README.md) | 4 | 100% |
+| [Display](../../navigation/functional_block/display/README.md) | 4 | 100% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Mr Roboto · bda88a](../oomp_project_github_sparkfun_mr_roboto_mr_roboto_current/README.md) | [B1](../oomp_project_github_sparkfun_mr_roboto_mr_roboto_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Open Segment · e4f940](../oomp_project_github_sparkfun_open_segment_open_segment_current/README.md) | [B1](../oomp_project_github_sparkfun_open_segment_open_segment_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Micro View · 6b229a](../oomp_project_github_sparkfun_micro_view_spark_fun_micro_view_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_view_spark_fun_micro_view_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [picodvi · caf987](../oomp_project_github_adafruit_pico_dvi_mini_board_picodvi_current/README.md) | [B1](../oomp_project_github_adafruit_pico_dvi_mini_board_picodvi_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit Py Portal · b20408](../oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit Py Portal Pynt · 9c8c5a](../oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_pynt_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_pynt_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit Py Portal Titano · 48d350](../oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_titano_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_titano_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit MONSTER M4 SK · c32ede](../oomp_project_github_adafruit_adafruit_monster_m4_sk_pcb_adafruit_monster_m4_sk_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_monster_m4_sk_pcb_adafruit_monster_m4_sk_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+## [Examples · 4](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · Adafruit Py Portal Titano · 48d350
+- [example_0002](example/example_0002/README.md) · Adafruit Py Portal Pynt · 9c8c5a
+- [example_0003](example/example_0003/README.md) · Adafruit Py Portal · b20408
+- [example_0004](example/example_0004/README.md) · Adafruit MONSTER M4 SK · c32ede
+
+## More specific patterns
+
+- [Dvi](../../navigation/board_pattern/display_controller/dvi/README.md) · 1
+- [Lcd](../../navigation/board_pattern/display_controller/lcd/README.md) · 1
+- [Oled](../../navigation/board_pattern/display_controller/oled/README.md) · 1
+- [Seven segment](../../navigation/board_pattern/display_controller/seven_segment/README.md) · 1
+<!-- pattern-examples:end -->

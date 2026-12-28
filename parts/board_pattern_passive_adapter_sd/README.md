@@ -1,26 +1,26 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Sd
 
-**3 boards** · 3 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [sd](../../navigation/board_pattern/passive_adapter/sd/README.md)
 
-[board_pattern_passive_adapter_sd](README.md)
+<!-- square:start -->
+[3 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/passive_adapter/sd/README.md) · [AI notes](README_AI.md)
 
-[![Example from 60dc98](../oomp_project_github_adafruit_adafruit_low_profile_micro_sd_to_sd_adapter_pcb_adafruit_pi_sd_card_adapter_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_low_profile_micro_sd_to_sd_adapter_pcb_adafruit_pi_sd_card_adapter_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Sd observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_micro_sd_transflash_breakout_spark_fun_micro_sd_breakout_current/oomp_normalized/presentation/module_square.svg" width="390" alt="27fb54 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/passive_adapter/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](../../navigation/board_pattern/passive_adapter/sd/adafruit/README.md)
-- [sparkfun](../../navigation/board_pattern/passive_adapter/sd/sparkfun/README.md)
+Most frequent functions across 3 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../navigation/functional_block/connector/README.md) | 3 | 100% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Pi SD Card Adapter · 60dc98](../oomp_project_github_adafruit_adafruit_low_profile_micro_sd_to_sd_adapter_pcb_adafruit_pi_sd_card_adapter_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_low_profile_micro_sd_to_sd_adapter_pcb_adafruit_pi_sd_card_adapter_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Micro SD Sniffer · d20234](../oomp_project_github_sparkfun_micro_sd_sniffer_spark_fun_micro_sd_sniffer_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_sd_sniffer_spark_fun_micro_sd_sniffer_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun micro SD Breakout · 27fb54](../oomp_project_github_sparkfun_micro_sd_transflash_breakout_spark_fun_micro_sd_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_sd_transflash_breakout_spark_fun_micro_sd_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 3](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · Spark Fun micro SD Breakout · 27fb54
+- [example_0002](example/example_0002/README.md) · Adafruit Pi SD Card Adapter · 60dc98
+- [example_0003](example/example_0003/README.md) · Spark Fun Micro SD Sniffer · d20234
+<!-- pattern-examples:end -->

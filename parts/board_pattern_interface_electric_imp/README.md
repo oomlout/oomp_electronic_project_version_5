@@ -1,24 +1,30 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Electric imp
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [electric_imp](../../navigation/board_pattern/interface/electric_imp/README.md)
 
-[board_pattern_interface_electric_imp](README.md)
+<!-- square:start -->
+[2 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/interface/electric_imp/README.md) · [AI notes](README_AI.md)
 
-[![Example from b0afee](../oomp_project_github_sparkfun_electric_imp_imp002_breakout_electric_imp_imp002_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_electric_imp_imp002_breakout_electric_imp_imp002_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Electric imp observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_electric_imp_breakout_electric_imp_breakout_current/oomp_normalized/presentation/module_square.svg" width="390" alt="424502 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/interface/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [sparkfun](../../navigation/board_pattern/interface/electric_imp/sparkfun/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../navigation/functional_block/connector/README.md) | 2 | 100% |
+| [Power circuits](../../navigation/functional_block/power_supply/README.md) | 2 | 100% |
+| [Analog](../../navigation/functional_block/analog/README.md) | 1 | 50% |
+| [Security](../../navigation/functional_block/security/README.md) | 1 | 50% |
+| [Communication](../../navigation/functional_block/communication/README.md) | 1 | 50% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 1 | 50% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Electric Imp imp002 Breakout · b0afee](../oomp_project_github_sparkfun_electric_imp_imp002_breakout_electric_imp_imp002_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_electric_imp_imp002_breakout_electric_imp_imp002_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [electric imp breakout · 424502](../oomp_project_github_sparkfun_electric_imp_breakout_electric_imp_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_electric_imp_breakout_electric_imp_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 2](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · electric imp breakout · 424502
+- [example_0002](example/example_0002/README.md) · Electric Imp imp002 Breakout · b0afee
+<!-- pattern-examples:end -->

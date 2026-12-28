@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Analog
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [display_shield](../../navigation/board_pattern/display_shield/README.md) / [analog](../../navigation/board_pattern/display_shield/analog/README.md)
 
-[board_pattern_display_shield_analog](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/display_shield/analog/README.md) · [AI notes](README_AI.md)
 
-[![Example from 444351](../oomp_project_github_sparkfun_myo_ware_led_shield_myo_ware_led_shield_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_myo_ware_led_shield_myo_ware_led_shield_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Analog observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_myo_ware_led_shield_myo_ware_led_shield_current/oomp_normalized/presentation/module_square.svg" width="390" alt="444351 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/display_shield/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [sparkfun](../../navigation/board_pattern/display_shield/analog/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Myo Ware LED Shield · 444351](../oomp_project_github_sparkfun_myo_ware_led_shield_myo_ware_led_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_myo_ware_led_shield_myo_ware_led_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Myo Ware LED Shield · 444351
+<!-- pattern-examples:end -->

@@ -1,35 +1,21 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Drive
 
-**8 boards** · 8 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md)
 
-[board_pattern_drive](README.md)
+<!-- square:start -->
+[8 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/drive/README.md) · [AI notes](README_AI.md)
 
-[![Example from 802a07](../oomp_project_github_adafruit_adafruit_bonsai_buckaroo_pcb_adafruit_bonsai_buckaroo_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_bonsai_buckaroo_pcb_adafruit_bonsai_buckaroo_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Drive observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_emc2101_pcb_adafruit_emc2101_current/oomp_normalized/presentation/module_square.svg" width="390" alt="03e6f7 board example">](../board_pattern_drive_fan/example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/README.md)
+<!-- square:end -->
 
-### Subcategories
+## More specific patterns
 
-- [fan](../../navigation/board_pattern/drive/fan/README.md)
-- [haptic](../../navigation/board_pattern/drive/haptic/README.md)
-- [load_switch](../../navigation/board_pattern/drive/load_switch/README.md)
-- [mixed](../../navigation/board_pattern/drive/mixed/README.md)
-- [piezo](../../navigation/board_pattern/drive/piezo/README.md)
-- [relay](../../navigation/board_pattern/drive/relay/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Bonsai Buckaroo · 802a07](../oomp_project_github_adafruit_adafruit_bonsai_buckaroo_pcb_adafruit_bonsai_buckaroo_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_bonsai_buckaroo_pcb_adafruit_bonsai_buckaroo_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit EMC2101 · 03e6f7](../oomp_project_github_adafruit_adafruit_emc2101_pcb_adafruit_emc2101_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_emc2101_pcb_adafruit_emc2101_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun MOSFET Power Controller · 75a700](../oomp_project_github_sparkfun_mosfet_power_controller_spark_fun_mosfet_power_controller_current/README.md) | [B1](../oomp_project_github_sparkfun_mosfet_power_controller_spark_fun_mosfet_power_controller_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Latching Relay Feather Wing · fdf268](../oomp_project_github_adafruit_adafruit_relay_feather_wing_pcbs_adafruit_latching_relay_feather_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_relay_feather_wing_pcbs_adafruit_latching_relay_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Power Relay Wing · acfd49](../oomp_project_github_adafruit_adafruit_power_relay_feather_wing_pcb_adafruit_power_relay_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_power_relay_feather_wing_pcb_adafruit_power_relay_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Relay Feather Wing · 695ff4](../oomp_project_github_adafruit_adafruit_relay_feather_wing_pcbs_adafruit_relay_feather_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_relay_feather_wing_pcbs_adafruit_relay_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit STEMMA Piezo Driver Amp · 1ec6c2](../oomp_project_github_adafruit_adafruit_stemma_piezo_driver_amp_pcb_adafruit_stemma_piezo_driver_amp_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_stemma_piezo_driver_amp_pcb_adafruit_stemma_piezo_driver_amp_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic Haptic Driver DA7280 · 1462ab](../oomp_project_github_sparkfun_qwiic_haptic_driver_da7280_qwiic_haptic_driver_da7280_current/README.md) | [B1](../oomp_project_github_sparkfun_qwiic_haptic_driver_da7280_qwiic_haptic_driver_da7280_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [Fan](../../navigation/board_pattern/drive/fan/README.md) · 1
+- [Haptic](../../navigation/board_pattern/drive/haptic/README.md) · 1
+- [Load switch](../../navigation/board_pattern/drive/load_switch/README.md) · 1
+- [Mixed](../../navigation/board_pattern/drive/mixed/README.md) · 1
+- [Piezo](../../navigation/board_pattern/drive/piezo/README.md) · 1
+- [Relay](../../navigation/board_pattern/drive/relay/README.md) · 3
+<!-- pattern-examples:end -->

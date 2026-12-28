@@ -1,30 +1,34 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Motor
 
-**7 boards** · 7 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [motor](../../navigation/board_pattern/driver/motor/README.md)
 
-[board_pattern_driver_motor](README.md)
+<!-- square:start -->
+[7 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/driver/motor/README.md) · [AI notes](README_AI.md)
 
-[![Example from d66ad8](../oomp_project_github_adafruit_adafruit_drv8833_motor_driver_breakout_pcb_adafruit_drv8833_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_drv8833_motor_driver_breakout_pcb_adafruit_drv8833_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Motor observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_edison_h_bridge_block_dual_h_bridge_block_current/oomp_normalized/presentation/module_square.svg" width="390" alt="168772 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/driver/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](../../navigation/board_pattern/driver/motor/adafruit/README.md)
-- [sparkfun](../../navigation/board_pattern/driver/motor/sparkfun/README.md)
+Most frequent functions across 7 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../navigation/functional_block/analog/README.md) | 7 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 7 | 100% |
+| [Drive](../../navigation/functional_block/drive/README.md) | 7 | 100% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 6 | 86% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 4 | 57% |
+| [Rail bypass](../../navigation/functional_block/power_supply/bypass/README.md) | 3 | 43% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit DRV8833 · d66ad8](../oomp_project_github_adafruit_adafruit_drv8833_motor_driver_breakout_pcb_adafruit_drv8833_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_drv8833_motor_driver_breakout_pcb_adafruit_drv8833_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Serial Controlled Motor Driver · c0ff5d](../oomp_project_github_sparkfun_serial_controlled_motor_driver_serial_controlled_motor_driver_current/README.md) | [B1](../oomp_project_github_sparkfun_serial_controlled_motor_driver_serial_controlled_motor_driver_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Micro Bit Moto Bit · 45b3d3](../oomp_project_github_sparkfun_micro_bit_moto_bit_spark_fun_micro_bit_moto_bit_current/README.md) | [B1](../oomp_project_github_sparkfun_micro_bit_moto_bit_spark_fun_micro_bit_moto_bit_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Qwiic Motor Driver · c90630](../oomp_project_github_sparkfun_qwiic_motor_driver_spark_fun_qwiic_motor_driver_current/README.md) | [B1](../oomp_project_github_sparkfun_qwiic_motor_driver_spark_fun_qwiic_motor_driver_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun TMC6300 Breakout · a13824](../oomp_project_github_sparkfun_spark_fun_three_phase_motor_driver_tmc6300_spark_fun_tmc6300_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_three_phase_motor_driver_tmc6300_spark_fun_tmc6300_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Dual H Bridge Block · 168772](../oomp_project_github_sparkfun_edison_h_bridge_block_dual_h_bridge_block_current/README.md) | [B1](../oomp_project_github_sparkfun_edison_h_bridge_block_dual_h_bridge_block_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Ardumoto · 6efdcc](../oomp_project_github_sparkfun_ardumoto_motor_driver_shield_spark_fun_ardumoto_current/README.md) | [B1](../oomp_project_github_sparkfun_ardumoto_motor_driver_shield_spark_fun_ardumoto_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 7](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · Dual H Bridge Block · 168772
+- [example_0002](example/example_0002/README.md) · Spark Fun Micro Bit Moto Bit · 45b3d3
+- [example_0003](example/example_0003/README.md) · Spark Fun Ardumoto · 6efdcc
+- [example_0004](example/example_0004/README.md) · Spark Fun TMC6300 Breakout · a13824
+- [example_0005](example/example_0005/README.md) · Serial Controlled Motor Driver · c0ff5d
+- [example_0006](example/example_0006/README.md) · Spark Fun Qwiic Motor Driver · c90630
+<!-- pattern-examples:end -->

@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Artemis
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [data_logger](../../navigation/board_pattern/data_logger/README.md) / [artemis](../../navigation/board_pattern/data_logger/artemis/README.md)
 
-[board_pattern_data_logger_artemis](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/data_logger/artemis/README.md) · [AI notes](README_AI.md)
 
-[![Example from 3b0b72](../oomp_project_github_sparkfun_open_log_artemis_spark_fun_artemis_open_log_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_open_log_artemis_spark_fun_artemis_open_log_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Artemis observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_open_log_artemis_spark_fun_artemis_open_log_current/oomp_normalized/presentation/module_square.svg" width="390" alt="3b0b72 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/data_logger/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [sparkfun](../../navigation/board_pattern/data_logger/artemis/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Artemis Open Log · 3b0b72](../oomp_project_github_sparkfun_open_log_artemis_spark_fun_artemis_open_log_current/README.md) | [B1](../oomp_project_github_sparkfun_open_log_artemis_spark_fun_artemis_open_log_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Spark Fun Artemis Open Log · 3b0b72
+<!-- pattern-examples:end -->

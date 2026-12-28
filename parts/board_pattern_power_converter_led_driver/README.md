@@ -1,24 +1,27 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Led driver
 
-**2 boards** · 2 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [led_driver](../../navigation/board_pattern/power_converter/led_driver/README.md)
 
-[board_pattern_power_converter_led_driver](README.md)
+<!-- square:start -->
+[2 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/power_converter/led_driver/README.md) · [AI notes](README_AI.md)
 
-[![Example from 8a377d](../oomp_project_github_sparkfun_femto_buck_femtobuck_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_femto_buck_femtobuck_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Led driver observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_pico_buck_pico_buck_current/oomp_normalized/presentation/module_square.svg" width="390" alt="60a77e board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/power_converter/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [sparkfun](../../navigation/board_pattern/power_converter/led_driver/sparkfun/README.md)
+Most frequent functions across 2 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Analog](../../navigation/functional_block/analog/README.md) | 2 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 2 | 100% |
+| [Lighting](../../navigation/functional_block/lighting/README.md) | 2 | 100% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [femtobuck · 8a377d](../oomp_project_github_sparkfun_femto_buck_femtobuck_current/README.md) | [B1](../oomp_project_github_sparkfun_femto_buck_femtobuck_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [pico Buck · 60a77e](../oomp_project_github_sparkfun_pico_buck_pico_buck_current/README.md) | [B1](../oomp_project_github_sparkfun_pico_buck_pico_buck_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 2](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · pico Buck · 60a77e
+- [example_0002](example/example_0002/README.md) · femtobuck · 8a377d
+<!-- pattern-examples:end -->

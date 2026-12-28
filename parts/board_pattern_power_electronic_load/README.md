@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Electronic load
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [electronic_load](../../navigation/board_pattern/power/electronic_load/README.md)
 
-[board_pattern_power_electronic_load](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/power/electronic_load/README.md) · [AI notes](README_AI.md)
 
-[![Example from c92542](../oomp_project_github_sparkfun_variable_load_variable_load_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_variable_load_variable_load_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Electronic load observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_variable_load_variable_load_current/oomp_normalized/presentation/module_square.svg" width="390" alt="c92542 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/power/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [sparkfun](../../navigation/board_pattern/power/electronic_load/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Variable Load · c92542](../oomp_project_github_sparkfun_variable_load_variable_load_current/README.md) | [B1](../oomp_project_github_sparkfun_variable_load_variable_load_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Variable Load · c92542
+<!-- pattern-examples:end -->

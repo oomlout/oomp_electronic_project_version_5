@@ -1,36 +1,34 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Samd
 
-**13 boards** · 13 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [samd](../../navigation/board_pattern/mcu_breakout/samd/README.md)
 
-[board_pattern_mcu_breakout_samd](README.md)
+<!-- square:start -->
+[13 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/mcu_breakout/samd/README.md) · [AI notes](README_AI.md)
 
-[![Example from 14b339](../oomp_project_github_adafruit_adafruit_samd09_breakout_pcb_atsamd09_d14_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_samd09_breakout_pcb_atsamd09_d14_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Samd observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_feather_m0_express_pcb_adafruit_feather_m0_express_current/oomp_normalized/presentation/module_square.svg" width="390" alt="137e36 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/mcu_breakout/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](../../navigation/board_pattern/mcu_breakout/samd/adafruit/README.md)
-- [sparkfun](../../navigation/board_pattern/mcu_breakout/samd/sparkfun/README.md)
+Most frequent functions across 13 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Connector](../../navigation/functional_block/connector/README.md) | 13 | 100% |
+| [Controller](../../navigation/functional_block/controller/README.md) | 13 | 100% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 13 | 100% |
+| [Power circuits](../../navigation/functional_block/power_supply/README.md) | 13 | 100% |
+| [Programming](../../navigation/functional_block/programming/README.md) | 13 | 100% |
+| [Analog](../../navigation/functional_block/analog/README.md) | 12 | 92% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ATSAMD09 D14 Breakout · 14b339](../oomp_project_github_adafruit_adafruit_samd09_breakout_pcb_atsamd09_d14_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_samd09_breakout_pcb_atsamd09_d14_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Feather M0 Adalogger · 4da17b](../oomp_project_github_adafruit_adafruit_feather_m0_adalogger_pcb_adafruit_feather_m0_adalogger_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_feather_m0_adalogger_pcb_adafruit_feather_m0_adalogger_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Feather M0 Basic · e2d77b](../oomp_project_github_adafruit_adafruit_feather_m0_basic_proto_pcb_adafruit_feather_m0_basic_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_feather_m0_basic_proto_pcb_adafruit_feather_m0_basic_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Adafruit Feather M0 Express · 137e36](../oomp_project_github_adafruit_adafruit_feather_m0_express_pcb_adafruit_feather_m0_express_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_feather_m0_express_pcb_adafruit_feather_m0_express_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Feather M0 RFMxx · 91c64b](../oomp_project_github_adafruit_adafruit_feather_m0_rfm_lo_ra_pcb_adafruit_feather_m0_rfmxx_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_feather_m0_rfm_lo_ra_pcb_adafruit_feather_m0_rfmxx_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Adafruit Feather M0 Wi Fi · 48b7ab](../oomp_project_github_adafruit_adafruit_feather_m0_wi_fi_winc1500_pcb_adafruit_feather_m0_wi_fi_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_feather_m0_wi_fi_winc1500_pcb_adafruit_feather_m0_wi_fi_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_003 | proposed |
-| [Adafruit Feather Zero BLE · df88bd](../oomp_project_github_adafruit_adafruit_feather_m0_bluefruit_le_pcb_adafruit_feather_zero_ble_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_feather_m0_bluefruit_le_pcb_adafruit_feather_zero_ble_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_004 | proposed |
-| [Adafruit Itsy Bitsy M0 · f501be](../oomp_project_github_adafruit_adafruit_itsy_bitsy_m0_pcb_adafruit_itsy_bitsy_m0_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_itsy_bitsy_m0_pcb_adafruit_itsy_bitsy_m0_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit Itsy Bitsy M4 · 4f26bd](../oomp_project_github_adafruit_adafruit_itsy_bitsy_m4_express_pcb_adafruit_itsy_bitsy_m4_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_itsy_bitsy_m4_express_pcb_adafruit_itsy_bitsy_m4_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit Py Ruler · 4ccab6](../oomp_project_github_adafruit_adafruit_py_ruler_pcb_adafruit_py_ruler_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_py_ruler_pcb_adafruit_py_ruler_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Adafruit QT Py · 181d79](../oomp_project_github_adafruit_adafruit_qt_py_pcb_adafruit_qt_py_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_qt_py_pcb_adafruit_qt_py_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Trinket M0 · c201c3](../oomp_project_github_adafruit_adafruit_trinket_m0_pcb_trinket_m0_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_trinket_m0_pcb_trinket_m0_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Qwiic Micro SAMD21 E · c822b8](../oomp_project_github_sparkfun_spark_fun_qwiic_micro_samd21_e_spark_fun_qwiic_micro_samd21_e_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_qwiic_micro_samd21_e_spark_fun_qwiic_micro_samd21_e_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 13](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · Adafruit Feather M0 Express · 137e36
+- [example_0002](example/example_0002/README.md) · ATSAMD09 D14 Breakout · 14b339
+- [example_0003](example/example_0003/README.md) · Adafruit QT Py · 181d79
+- [example_0004](example/example_0004/README.md) · Adafruit Feather M0 Wi Fi · 48b7ab
+- [example_0005](example/example_0005/README.md) · Adafruit Py Ruler · 4ccab6
+- [example_0006](example/example_0006/README.md) · Adafruit Feather M0 Adalogger · 4da17b
+<!-- pattern-examples:end -->

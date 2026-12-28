@@ -1,0 +1,38 @@
+<!-- pattern-examples:start -->
+# Adafruit Macro Pad 2040 · example_0001
+
+[board_pattern_input_keypad](../../README.md) · [Compare examples](../README.md) · [Project](../../../oomp_project_github_adafruit_adafruit_macro_pad_rp2040_pcb_adafruit_macro_pad_2040_current/README.md#inside-the-board) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16958c)
+
+[<img src="../../../oomp_project_github_adafruit_adafruit_macro_pad_rp2040_pcb_adafruit_macro_pad_2040_current/oomp_normalized/presentation/module_square.svg" width="540" alt="16958c modules">](../../../oomp_project_github_adafruit_adafruit_macro_pad_rp2040_pcb_adafruit_macro_pad_2040_current/README.md#inside-the-board)
+
+Source · adafruit · 16958c · partial
+
+[Record](working.yaml) · [Analysis](../../../oomp_project_github_adafruit_adafruit_macro_pad_rp2040_pcb_adafruit_macro_pad_2040_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+## Inside this example
+
+Select a block number to see its numbered circuit example and source references.
+
+| Function | Implementation | Blocks |
+|---|---|---|
+| [Amplifier](../../../../navigation/functional_block/audio/amplifier/pam8301/README.md) | IC2 · PAM8301 | [B1](../../../functional_block_audio_amplifier_pam8301/example/example_0001/README.md) |
+| [Panel](../../../../navigation/functional_block/display/panel/oled/README.md) | X2 · ZJY130-2864KSWLG22 | [B2](../../../functional_block_display_panel_oled/example/example_0002/README.md) |
+| [Addressable LED](../../../../navigation/functional_block/indicator/addressable_led/README.md) | LED1 · WS2812B_SK6812E | [B3](../../../functional_block_indicator_addressable_led/example/example_0004/README.md) |
+| [Flash](../../../../navigation/functional_block/memory/flash/README.md) | U1 · GD25x16 | [B4](../../../functional_block_memory_flash/example/example_0004/README.md) |
+| [Crystal](../../../../navigation/functional_block/clock/crystal/README.md) | Y1 · 12MHZ | [B5](../../../functional_block_clock_crystal/example/example_0011/README.md) |
+| [I²C · JST SH](../../../../navigation/functional_block/connector/i2c/jst/sh/1_mm/README.md) | CONN1 · 4 pads · 1 mm | [B6](../../../functional_block_connector_i2c_stemma_qt/example/example_0022/README.md) |
+| [Resistor network](../../../../navigation/functional_block/configuration/resistor_network/README.md) | 2 × 5.1K | [B7](../../../functional_block_configuration_resistor_network/example/example_0029/README.md), [B8](../../../functional_block_configuration_resistor_network/example/example_0030/README.md) |
+| [Microcontroller](../../../../navigation/functional_block/controller/microcontroller/rp2040/README.md) | IC3 · RP2040_QFN56<br>Local bypass C11 · Local bypass C3 · Local bypass C4 | [B9](../../../functional_block_controller_microcontroller_rp2040/example/example_0004/README.md) |
+| [Linear regulator](../../../../navigation/functional_block/power_supply/linear_regulator/ap2112k/README.md) | U2 · AP2112K-3.3<br>Input bypass C6 · Output bypass C12 · Output bypass C21 · Output bypass C8 | [B10](../../../functional_block_power_supply_linear_regulator_ap2112k/example/example_0005/README.md) |
+| [Rail bias](../../../../navigation/functional_block/analog/rail_bias/README.md) | R7 · 10K | [B11](../../../functional_block_analog_rail_bias/example/example_0061/README.md) |
+| [Resistor](../../../../navigation/functional_block/analog/resistor/README.md) | 2 × 22 | [B12](../../../functional_block_analog_resistor/example/example_0079/README.md), [B13](../../../functional_block_analog_resistor/example/example_0080/README.md) |
+| [USB](../../../../navigation/functional_block/connector/usb/README.md) | X1 · TYPE C | [B14](../../../functional_block_connector_usb/example/example_0015/README.md) |
+| [Status](../../../../navigation/functional_block/indicator/status/README.md) | L0 · RED | [B15](../../../functional_block_indicator_status/example/example_0111/README.md) |
+| [Encoder](../../../../navigation/functional_block/input/encoder/README.md) | SW1 · PEC11 | [B16](../../../functional_block_input_encoder/example/example_0001/README.md) |
+| [Switch](../../../../navigation/functional_block/input/switch/README.md) | 12 × SOCKET · RA SW | [B17](../../../functional_block_input_switch/example/example_0052/README.md), [B18](../../../functional_block_input_switch/example/example_0053/README.md), [B19](../../../functional_block_input_switch/example/example_0054/README.md), [B20](../../../functional_block_input_switch/example/example_0055/README.md), [B21](../../../functional_block_input_switch/example/example_0056/README.md), [B22](../../../functional_block_input_switch/example/example_0057/README.md), [B23](../../../functional_block_input_switch/example/example_0058/README.md), [B24](../../../functional_block_input_switch/example/example_0059/README.md), [B25](../../../functional_block_input_switch/example/example_0060/README.md), [B26](../../../functional_block_input_switch/example/example_0061/README.md), [B27](../../../functional_block_input_switch/example/example_0062/README.md), [B28](../../../functional_block_input_switch/example/example_0063/README.md), [B29](../../../functional_block_input_switch/example/example_0064/README.md) |
+| [Buffer](../../../../navigation/functional_block/logic/buffer/README.md) | IC1 · 74HCT1G125DBV | [B30](../../../functional_block_logic_buffer/example/example_0002/README.md) |
+| [Mounting](../../../../navigation/functional_block/mechanical/mounting/README.md) | 4 × SEWTAP_SMTNUTM3 | [B31](../../../functional_block_mechanical_mounting/example/example_0001/README.md), [B32](../../../functional_block_mechanical_mounting/example/example_0002/README.md), [B33](../../../functional_block_mechanical_mounting/example/example_0003/README.md), [B34](../../../functional_block_mechanical_mounting/example/example_0004/README.md) |
+| [3.3V rail bypass](../../../../navigation/functional_block/power_supply/bypass/README.md) | 4 × 0.1uF · 2 × 1uF + 1 more | [B35](../../../functional_block_power_supply_bypass/example/example_0082/README.md), [B36](../../../functional_block_power_supply_bypass/example/example_0083/README.md), [B41](../../../functional_block_power_supply_bypass/example/example_0088/README.md), [B42](../../../functional_block_power_supply_bypass/example/example_0089/README.md), [B47](../../../functional_block_power_supply_bypass/example/example_0094/README.md), [B48](../../../functional_block_power_supply_bypass/example/example_0095/README.md), [B49](../../../functional_block_power_supply_bypass/example/example_0096/README.md) |
+| [5.0V rail bypass](../../../../navigation/functional_block/power_supply/bypass/README.md) | 4 × 0.1uF · 4 × 10uF | [B37](../../../functional_block_power_supply_bypass/example/example_0084/README.md), [B38](../../../functional_block_power_supply_bypass/example/example_0085/README.md), [B39](../../../functional_block_power_supply_bypass/example/example_0086/README.md), [B40](../../../functional_block_power_supply_bypass/example/example_0087/README.md), [B43](../../../functional_block_power_supply_bypass/example/example_0090/README.md), [B44](../../../functional_block_power_supply_bypass/example/example_0091/README.md), [B45](../../../functional_block_power_supply_bypass/example/example_0092/README.md), [B46](../../../functional_block_power_supply_bypass/example/example_0093/README.md) |
+| [Test contacts](../../../../navigation/functional_block/test/contact/README.md) | 2 × TESTPOINTROUND1.5MMNO | [B50](../../../functional_block_test_contact/example/example_0043/README.md), [B51](../../../functional_block_test_contact/example/example_0044/README.md) |
+<!-- pattern-examples:end -->

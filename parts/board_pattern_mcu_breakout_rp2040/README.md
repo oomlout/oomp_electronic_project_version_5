@@ -1,31 +1,34 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Rp2040
 
-**7 boards** · 7 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [rp2040](../../navigation/board_pattern/mcu_breakout/rp2040/README.md)
 
-[board_pattern_mcu_breakout_rp2040](README.md)
+<!-- square:start -->
+[7 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/mcu_breakout/rp2040/README.md) · [AI notes](README_AI.md)
 
-[![Example from 1f2a53](../oomp_project_github_adafruit_adafruit_itsy_bitsy_rp2040_pcb_adafruit_itsy_bitsy_rp2040_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_itsy_bitsy_rp2040_pcb_adafruit_itsy_bitsy_rp2040_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Rp2040 observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_hanqaqa_easyduino_raspberry_pi_pico_2040_current/oomp_normalized/presentation/module_square.svg" width="390" alt="231741 board example">](example/example_0002/README.md)
 
-[Parent category](../../navigation/board_pattern/mcu_breakout/README.md)
+<!-- square:end -->
 
-### Subcategories
+## What the boards share
 
-- [adafruit](../../navigation/board_pattern/mcu_breakout/rp2040/adafruit/README.md)
-- [hanqaqa](../../navigation/board_pattern/mcu_breakout/rp2040/hanqaqa/README.md)
-- [sparkfun](../../navigation/board_pattern/mcu_breakout/rp2040/sparkfun/README.md)
+Most frequent functions across 7 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Compare boards
+| Function | Boards | Share |
+|---|---:|---:|
+| [Clock](../../navigation/functional_block/clock/README.md) | 7 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 7 | 100% |
+| [Controller](../../navigation/functional_block/controller/README.md) | 7 | 100% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 7 | 100% |
+| [Memory](../../navigation/functional_block/memory/README.md) | 7 | 100% |
+| [Power circuits](../../navigation/functional_block/power_supply/README.md) | 7 | 100% |
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Itsy Bitsy RP2040 · 1f2a53](../oomp_project_github_adafruit_adafruit_itsy_bitsy_rp2040_pcb_adafruit_itsy_bitsy_rp2040_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_itsy_bitsy_rp2040_pcb_adafruit_itsy_bitsy_rp2040_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit KB2040 · 4b4266](../oomp_project_github_adafruit_adafruit_kb2040_pcb_adafruit_kb2040_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_kb2040_pcb_adafruit_kb2040_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit QT Py RP2040 · 68dfdc](../oomp_project_github_adafruit_adafruit_qt_py_rp2040_pcb_adafruit_qt_py_rp2040_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_qt_py_rp2040_pcb_adafruit_qt_py_rp2040_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [RP2040 Mikro BUS · a476ca](../oomp_project_github_sparkfun_rp2040_mikro_bus_dev_board_rp2040_mikro_bus_current/README.md) | [B1](../oomp_project_github_sparkfun_rp2040_mikro_bus_dev_board_rp2040_mikro_bus_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [RP2040 Thing Plus · 27c9b5](../oomp_project_github_sparkfun_spark_fun_thing_plus_rp2040_rp2040_thing_plus_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_thing_plus_rp2040_rp2040_thing_plus_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Spark Fun Pro Micro RP2040 · f3ec36](../oomp_project_github_sparkfun_spark_fun_pro_micro_rp2040_spark_fun_pro_micro_rp2040_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_pro_micro_rp2040_spark_fun_pro_micro_rp2040_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Raspberry Pi Pico 2040 · 231741](../oomp_project_github_hanqaqa_easyduino_raspberry_pi_pico_2040_current/README.md) | [B1](../oomp_project_github_hanqaqa_easyduino_raspberry_pi_pico_2040_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+## [Examples · 7](example/README.md)
+
+- [example_0001](example/example_0001/README.md) · Adafruit Itsy Bitsy RP2040 · 1f2a53
+- [example_0002](example/example_0002/README.md) · Raspberry Pi Pico 2040 · 231741
+- [example_0003](example/example_0003/README.md) · RP2040 Thing Plus · 27c9b5
+- [example_0004](example/example_0004/README.md) · Adafruit KB2040 · 4b4266
+- [example_0005](example/example_0005/README.md) · Adafruit QT Py RP2040 · 68dfdc
+- [example_0006](example/example_0006/README.md) · RP2040 Mikro BUS · a476ca
+<!-- pattern-examples:end -->

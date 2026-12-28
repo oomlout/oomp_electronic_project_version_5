@@ -1,23 +1,16 @@
+<!-- pattern-examples:start -->
+# I²C
 
+[board_pattern](../../navigation/board_pattern/README.md) / [io_expander](../../navigation/board_pattern/io_expander/README.md) / [i2c](../../navigation/board_pattern/io_expander/i2c/README.md)
 
-<!-- catalogue-blocks:start -->
-# I2c
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/io_expander/i2c/README.md) · [AI notes](README_AI.md)
 
-**1 boards** · 1 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="I²C observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_pcf8575_pcb_adafruit_pcf8575_current/oomp_normalized/presentation/module_square.svg" width="390" alt="1c4eea board example">](example/example_0001/README.md)
 
-[board_pattern_io_expander_i2c](README.md)
+<!-- square:end -->
 
-[![Example from 1c4eea](../oomp_project_github_adafruit_adafruit_pcf8575_pcb_adafruit_pcf8575_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_pcf8575_pcb_adafruit_pcf8575_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](example/README.md)
 
-[Parent category](../../navigation/board_pattern/io_expander/README.md)
-
-### Subcategories
-
-- [adafruit](../../navigation/board_pattern/io_expander/i2c/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit PCF8575 · 1c4eea](../oomp_project_github_adafruit_adafruit_pcf8575_pcb_adafruit_pcf8575_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_pcf8575_pcb_adafruit_pcf8575_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Adafruit PCF8575 · 1c4eea
+<!-- pattern-examples:end -->

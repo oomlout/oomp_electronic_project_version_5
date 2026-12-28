@@ -1,29 +1,34 @@
+<!-- pattern-examples:start -->
+# UART
 
+[board_pattern](../../navigation/board_pattern/README.md) / [gps_shield](../../navigation/board_pattern/gps_shield/README.md) / [uart](../../navigation/board_pattern/gps_shield/uart/README.md)
 
-<!-- catalogue-blocks:start -->
-# Uart
+<!-- square:start -->
+[6 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/gps_shield/uart/README.md) · [AI notes](README_AI.md)
 
-**6 boards** · 6 examples · No ideal selected
+[<img src="pattern.svg" width="390" alt="UART observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_ultimate_gps_hat_pcb_adafruit_ultimate_gps_hat_current/oomp_normalized/presentation/module_square.svg" width="390" alt="1273b3 board example">](example/example_0001/README.md)
 
-[board_pattern_gps_shield_uart](README.md)
+<!-- square:end -->
 
-[![Example from 806170](../oomp_project_github_adafruit_adafruit_ultimate_gps_feather_wing_pcb_adafruit_ultimate_gps_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_ultimate_gps_feather_wing_pcb_adafruit_ultimate_gps_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
+## What the boards share
 
-[Parent category](../../navigation/board_pattern/gps_shield/README.md)
+Most frequent functions across 6 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
-### Subcategories
+| Function | Boards | Share |
+|---|---:|---:|
+| [Communication](../../navigation/functional_block/communication/README.md) | 6 | 100% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 6 | 100% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 6 | 100% |
+| [Power circuits](../../navigation/functional_block/power_supply/README.md) | 6 | 100% |
+| [Battery](../../navigation/functional_block/battery/README.md) | 5 | 83% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 5 | 83% |
 
-- [adafruit](../../navigation/board_pattern/gps_shield/uart/adafruit/README.md)
-- [sparkfun](../../navigation/board_pattern/gps_shield/uart/sparkfun/README.md)
+## [Examples · 6](example/README.md)
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Ultimate GPS Feather Wing · 806170](../oomp_project_github_adafruit_adafruit_ultimate_gps_feather_wing_pcb_adafruit_ultimate_gps_feather_wing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_ultimate_gps_feather_wing_pcb_adafruit_ultimate_gps_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Ultimate GPS Featherwing · 3b55c3](../oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_featherwing_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_featherwing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Ultimate GPS HAT · 1273b3](../oomp_project_github_adafruit_adafruit_ultimate_gps_hat_pcb_adafruit_ultimate_gps_hat_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_ultimate_gps_hat_pcb_adafruit_ultimate_gps_hat_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-| [Adafruit Ultimate GPS Hat · b9348e](../oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_hat_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_hat_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_003 | proposed |
-| [GPS Shield · b7e900](../oomp_project_github_sparkfun_gps_shield_gps_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_gps_shield_gps_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Mini GPS Shield · 842db6](../oomp_project_github_sparkfun_mini_gps_shield_spark_fun_mini_gps_shield_current/README.md) | [B1](../oomp_project_github_sparkfun_mini_gps_shield_spark_fun_mini_gps_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · Adafruit Ultimate GPS HAT · 1273b3
+- [example_0002](example/example_0002/README.md) · Adafruit Ultimate GPS Featherwing · 3b55c3
+- [example_0003](example/example_0003/README.md) · Adafruit Ultimate GPS Feather Wing · 806170
+- [example_0004](example/example_0004/README.md) · Spark Fun Mini GPS Shield · 842db6
+- [example_0005](example/example_0005/README.md) · GPS Shield · b7e900
+- [example_0006](example/example_0006/README.md) · Adafruit Ultimate GPS Hat · b9348e
+<!-- pattern-examples:end -->

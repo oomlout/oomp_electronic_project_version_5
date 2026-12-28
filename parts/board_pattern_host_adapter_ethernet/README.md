@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- pattern-examples:start -->
 # Ethernet
 
-**1 boards** · 1 examples · No ideal selected
+[board_pattern](../../navigation/board_pattern/README.md) / [host_adapter](../../navigation/board_pattern/host_adapter/README.md) / [ethernet](../../navigation/board_pattern/host_adapter/ethernet/README.md)
 
-[board_pattern_host_adapter_ethernet](README.md)
+<!-- square:start -->
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/host_adapter/ethernet/README.md) · [AI notes](README_AI.md)
 
-[![Example from faafa7](../oomp_project_github_sparkfun_spark_fun_teensy_ethernet_adapter_teensy_ethernet_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_teensy_ethernet_adapter_teensy_ethernet_current/oomp_normalized/presentation/functional_blocks.png)
+[<img src="pattern.svg" width="390" alt="Ethernet observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_spark_fun_teensy_ethernet_adapter_teensy_ethernet_current/oomp_normalized/presentation/module_square.svg" width="390" alt="faafa7 board example">](example/example_0001/README.md)
 
-[Parent category](../../navigation/board_pattern/host_adapter/README.md)
+<!-- square:end -->
 
-### Subcategories
+## [Examples · 1](example/README.md)
 
-- [sparkfun](../../navigation/board_pattern/host_adapter/ethernet/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Ethernet Adapter for Teensy · faafa7](../oomp_project_github_sparkfun_spark_fun_teensy_ethernet_adapter_teensy_ethernet_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_teensy_ethernet_adapter_teensy_ethernet_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](example/example_0001/README.md) · SparkFun Ethernet Adapter for Teensy · faafa7
+<!-- pattern-examples:end -->
