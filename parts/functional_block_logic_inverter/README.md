@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [logic](../functional_block_logic/README.md) / [inverter](../functional_block_logic_inverter/README.md)
 
-**15 designs** · 16 block occurrences · [Browse numbered examples](example/README.md)
+**15 designs** · 16 uses · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0001/circuit.svg" alt="Circuit from example_0001">](example/example_0001/README.md)
 
 ## More specific functions
 

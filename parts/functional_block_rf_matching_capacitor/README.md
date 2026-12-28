@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [rf](../functional_block_rf/README.md) / [matching_capacitor](../functional_block_rf_matching_capacitor/README.md)
 
-**4 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
+**4 designs** · 4 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [drive](../functional_block_drive/README.md) / [led_data](../functional_block_drive_led_data/README.md)
 
-**4 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
+**4 designs** · 4 uses · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0002/circuit.svg" alt="Circuit from example_0002">](example/example_0002/README.md)
 
 ## Examples
 

@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Switch control · Example 1
+# Enable · SN74LVC1G57DBV · Example 1
 
 [functional_block_logic_enable](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · electrolama / elec_fad230
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [pt1 · fad230](../../../oomp_project_github_electrolama_pt1_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fad230&block=B1) | layout_001 | IC3, R3, C5, R5 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on fad230 B1">](circuit.svg)
+
+Diagram from fad230 · B1. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| fad230 | IC3 · VCC | Local bypass · C6 100n · VUSB to GND (inferred, 1.79 mm) | [B19](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fad230&block=B19) |
 
 ## Components
 

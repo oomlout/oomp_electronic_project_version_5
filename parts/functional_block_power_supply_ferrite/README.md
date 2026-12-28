@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [ferrite](../functional_block_power_supply_ferrite/README.md)
 
-**165 designs** · 198 block occurrences · [Browse numbered examples](example/README.md)
+**165 designs** · 198 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

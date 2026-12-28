@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [display](../functional_block_display/README.md) / [panel](../functional_block_display_panel/README.md) / [spi_tft](../functional_block_display_panel_spi_tft/README.md) / [160x80](../functional_block_display_panel_spi_tft_160x80/README.md)
 
-**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
+**2 designs** · 2 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

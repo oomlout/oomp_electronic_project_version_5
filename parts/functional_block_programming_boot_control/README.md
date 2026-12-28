@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [programming](../functional_block_programming/README.md) / [boot_control](../functional_block_programming_boot_control/README.md)
 
-**5 designs** · 6 block occurrences · [Browse numbered examples](example/README.md)
+**5 designs** · 6 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

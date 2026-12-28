@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# AP2112-3.3 · Example 35
+# Linear regulator · AP2112-3.3 · Example 35
 
 [functional_block_power_supply_linear_regulator_ap2112](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,17 @@ Source · adafruit / adaf_b60507
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Adafruit FT232 H · b60507](../../../oomp_project_github_adafruit_adafruit_ft232_h_breakout_pcb_adafruit_ft232_h_current/README.md#inside-the-board) | [B8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b60507&block=B8) | layout_001 | U2, C9, C10 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on b60507 B8">](circuit.svg)
+
+Diagram from b60507 · B8. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| b60507 | U2 · OUT | Output bypass · C10 10µF · +3V3 to GND | [B8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b60507&block=B8) |
+| b60507 | U2 · OUT | Output bypass · C9 0.1uF · +3V3 to GND | [B8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b60507&block=B8) |
 
 ## Components
 

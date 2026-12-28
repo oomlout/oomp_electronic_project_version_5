@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [memory](../functional_block_memory/README.md) / [eeprom](../functional_block_memory_eeprom/README.md)
 
-**26 designs** · 28 block occurrences · [Browse numbered examples](example/README.md)
+**26 designs** · 28 uses · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0004/circuit.svg" alt="Circuit from example_0004">](example/example_0004/README.md)
 
 ## More specific functions
 

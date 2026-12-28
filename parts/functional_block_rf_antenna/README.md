@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [rf](../functional_block_rf/README.md) / [antenna](../functional_block_rf_antenna/README.md)
 
-**7 designs** · 7 block occurrences · [Browse numbered examples](example/README.md)
+**7 designs** · 7 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# AP2112K-3.3 · Example 50
+# Linear regulator · AP2112K-3.3 · Example 50
 
 [functional_block_power_supply_linear_regulator_ap2112k](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,17 @@ Source · adafruit / adaf_b5d94d
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Adafruit SPI Flash SD Card · b5d94d](../../../oomp_project_github_adafruit_adafruit_spi_flash_sd_card_pcb_adafruit_spi_flash_sd_card_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b5d94d&block=B1) | layout_001 | U4, C3, C4 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on b5d94d B1">](circuit.svg)
+
+Diagram from b5d94d · B1. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| b5d94d | U4 · IN | Input bypass · C4 10uF · VIN to GND | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b5d94d&block=B1) |
+| b5d94d | U4 · OUT | Output bypass · C3 10uF · 3.3V to GND | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b5d94d&block=B1) |
 
 ## Components
 

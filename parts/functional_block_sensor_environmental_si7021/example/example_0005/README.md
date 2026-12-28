@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Si7021 · Example 5
+# Environmental sensor · SI7021 · Example 5
 
 [functional_block_sensor_environmental_si7021](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · sparkfun / spar_e59407
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [SparkFun Si7021 Breakout · e59407](../../../oomp_project_github_sparkfun_si7021_breakout_spark_fun_si7021_breakout_current/README.md#inside-the-board) | [B2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e59407&block=B2) | layout_001 | U1, C2 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on e59407 B2">](circuit.svg)
+
+Diagram from e59407 · B2. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| e59407 | U1 · VDD | Local bypass · C2 0.1uF · 3.3V to GND | [B2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e59407&block=B2) |
 
 ## Components
 

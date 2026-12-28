@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# AP2112K-3.3 · Example 16
+# Linear regulator · AP2112K-3.3 · Example 16
 
 [functional_block_power_supply_linear_regulator_ap2112k](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,17 @@ Source · adafruit / adaf_3b9910
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Adafrruit Bluefruit LE USB Friend CP2102 N · 3b9910](../../../oomp_project_github_adafruit_adafruit_bluefruit_le_usb_friend_and_sniffer_pcb_adafrruit_bluefruit_le_usb_friend_cp2102_n_current/README.md#inside-the-board) | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3b9910&block=B5) | layout_001 | U2, C5, C6 | partial |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 3b9910 B5">](circuit.svg)
+
+Diagram from 3b9910 · B5. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 3b9910 | U2 · IN | Input bypass · C5 10uF · +5V to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3b9910&block=B5) |
+| 3b9910 | U2 · OUT | Output bypass · C6 10uF · 3.3V to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3b9910&block=B5) |
 
 ## Components
 

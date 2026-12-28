@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# AP2112K-3.3 · Example 158
+# Linear regulator · AP2112K-3.3 · Example 158
 
 [functional_block_power_supply_linear_regulator_ap2112k](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,18 @@ Source · sparkfun / spar_fe42b9
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [SparkFun Portability Shield · fe42b9](../../../oomp_project_github_sparkfun_spark_fun_portability_shield_spark_fun_portability_shield_current/README.md#inside-the-board) | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fe42b9&block=B6) | layout_001 | U1, C16, C9, C10 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on fe42b9 B6">](circuit.svg)
+
+Diagram from fe42b9 · B6. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| fe42b9 | U1 · VIN | Input bypass · C9 0.1uF · 5V to GND | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fe42b9&block=B6) |
+| fe42b9 | U1 · VOUT | Output bypass · C10 10uF · 3.3V_P to GND | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fe42b9&block=B6) |
+| fe42b9 | U1 · VOUT | Output bypass · C16 0.1uF · 3.3V_P to GND | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fe42b9&block=B6) |
 
 ## Components
 

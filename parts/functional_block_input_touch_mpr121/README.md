@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [input](../functional_block_input/README.md) / [touch](../functional_block_input_touch/README.md) / [mpr121](../functional_block_input_touch_mpr121/README.md)
 
-**6 designs** · 8 block occurrences · [Browse numbered examples](example/README.md)
+**6 designs** · 8 uses · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0003/circuit.svg" alt="Circuit from example_0003">](example/example_0003/README.md)
 
 ## Examples
 

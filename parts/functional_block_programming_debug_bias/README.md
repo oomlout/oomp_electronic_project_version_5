@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [programming](../functional_block_programming/README.md) / [debug_bias](../functional_block_programming_debug_bias/README.md)
 
-**5 designs** · 7 block occurrences · [Browse numbered examples](example/README.md)
+**5 designs** · 7 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [logic](../functional_block_logic/README.md) / [inverter](../functional_block_logic_inverter/README.md) / [74hc1g04](../functional_block_logic_inverter_74hc1g04/README.md)
 
-**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
+**1 design** · 1 use · [Browse numbered examples](example/README.md)
 
 ## Examples
 

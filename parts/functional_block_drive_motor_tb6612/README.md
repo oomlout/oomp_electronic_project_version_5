@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [drive](../functional_block_drive/README.md) / [motor](../functional_block_drive_motor/README.md) / [tb6612](../functional_block_drive_motor_tb6612/README.md)
 
-**13 designs** · 14 block occurrences · [Browse numbered examples](example/README.md)
+**13 designs** · 14 uses · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0001/circuit.svg" alt="Circuit from example_0001">](example/example_0001/README.md)
 
 ## Examples
 

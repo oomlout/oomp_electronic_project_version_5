@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [indicator](../functional_block_indicator/README.md) / [parallel](../functional_block_indicator_parallel/README.md)
 
-**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
+**3 designs** · 3 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [unresolved](../functional_block_unresolved/README.md) / [device](../functional_block_unresolved_device/README.md)
 
-**182 designs** · 182 block occurrences · [Browse numbered examples](example/README.md)
+**182 designs** · 182 uses · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0022/circuit.svg" alt="Circuit from example_0022">](example/example_0022/README.md)
 
 ## Examples
 

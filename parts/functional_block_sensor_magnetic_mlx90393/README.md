@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [magnetic](../functional_block_sensor_magnetic/README.md) / [mlx90393](../functional_block_sensor_magnetic_mlx90393/README.md)
 
-**2 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
+**2 designs** · 3 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

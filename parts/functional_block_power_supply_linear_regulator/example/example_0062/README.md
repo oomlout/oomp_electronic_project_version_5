@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# 3.3V_REG · Example 62
+# Linear regulator · 3.3V_REG · Example 62
 
 [functional_block_power_supply_linear_regulator](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · sparkfun / spar_47af0e
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [PCM1803 A Breakout · 47af0e](../../../oomp_project_github_sparkfun_ad_stereo_converter_pcm1803_a_pcm1803_a_breakout_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=47af0e&block=B1) | layout_001 | U2 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 47af0e B1">](circuit.svg)
+
+Diagram from 47af0e · B1. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 47af0e | U2 | No bypass capacitor assigned from the available evidence | B1 |
 
 ## Components
 

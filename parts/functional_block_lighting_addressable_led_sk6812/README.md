@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [lighting](../functional_block_lighting/README.md) / [addressable_led](../functional_block_lighting_addressable_led/README.md) / [sk6812](../functional_block_lighting_addressable_led_sk6812/README.md)
 
-**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
+**2 designs** · 2 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

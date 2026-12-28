@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [temperature](../functional_block_sensor_temperature/README.md) / [thermistor](../functional_block_sensor_temperature_thermistor/README.md)
 
-**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
+**1 design** · 1 use · [Browse numbered examples](example/README.md)
 
 ## Examples
 

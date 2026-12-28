@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [drive](../functional_block_drive/README.md) / [low_side_transistor](../functional_block_drive_low_side_transistor/README.md)
 
-**12 designs** · 12 block occurrences · [Browse numbered examples](example/README.md)
+**12 designs** · 12 uses · [Browse numbered examples](example/README.md)
 
 ## More specific functions
 

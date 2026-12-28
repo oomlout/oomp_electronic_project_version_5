@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [thermocouple](../functional_block_sensor_thermocouple/README.md) / [ad8495](../functional_block_sensor_thermocouple_ad8495/README.md)
 
-**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
+**2 designs** · 2 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

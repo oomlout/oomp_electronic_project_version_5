@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# SHT40 · Example 1
+# Environmental sensor · SHT40 · Example 1
 
 [functional_block_sensor_environmental_sht40](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · sparkfun / spar_7a27aa
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [SparkFun CO2 Sensor - STCC4/SHT40 (Qwiic) · 7a27aa](../../../oomp_project_github_sparkfun_spark_fun_co2_sensor_stcc4_sht40_qwiic_spark_fun_qwiic_co2_sensor_stcc4_current/README.md#inside-the-board) | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a27aa&block=B4) | layout_001 | U3, C10 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 7a27aa B4">](circuit.svg)
+
+Diagram from 7a27aa · B4. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 7a27aa | U3 · VDD | Local bypass · C10 0.1uF · 3.3V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a27aa&block=B4) |
 
 ## Components
 

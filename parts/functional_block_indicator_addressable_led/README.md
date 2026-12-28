@@ -3,7 +3,11 @@
 
 [functional_block](../functional_block/README.md) / [indicator](../functional_block_indicator/README.md) / [addressable_led](../functional_block_indicator_addressable_led/README.md)
 
-**206 designs** · 323 block occurrences · [Browse numbered examples](example/README.md)
+The LED receives colour and brightness data through its control input.
+
+**206 designs** · 323 uses · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0143/circuit.svg" alt="Circuit from example_0143">](example/example_0143/README.md)
 
 ## Examples
 

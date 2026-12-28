@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# STTS22H · Example 1
+# Environmental sensor · STTS22H · Example 1
 
 [functional_block_sensor_environmental_stts22h](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · sparkfun / spar_dacd7d
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Spark Fun Temperature Sensor STTS22 H · dacd7d](../../../oomp_project_github_sparkfun_spark_fun_temperature_sensor_stts22_h_spark_fun_temperature_sensor_stts22_h_current/README.md#inside-the-board) | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dacd7d&block=B4) | layout_001 | U2, C1 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on dacd7d B4">](circuit.svg)
+
+Diagram from dacd7d · B4. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| dacd7d | U2 · VDD | Local bypass · C1 0.1uF · 3.3V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dacd7d&block=B4) |
 
 ## Components
 

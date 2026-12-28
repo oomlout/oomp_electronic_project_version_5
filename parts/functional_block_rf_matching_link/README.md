@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [rf](../functional_block_rf/README.md) / [matching_link](../functional_block_rf_matching_link/README.md)
 
-**6 designs** · 6 block occurrences · [Browse numbered examples](example/README.md)
+**6 designs** · 6 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

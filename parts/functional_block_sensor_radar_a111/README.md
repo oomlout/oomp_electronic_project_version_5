@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [radar](../functional_block_sensor_radar/README.md) / [a111](../functional_block_sensor_radar_a111/README.md)
 
-**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
+**1 design** · 1 use · [Browse numbered examples](example/README.md)
 
 ## Examples
 

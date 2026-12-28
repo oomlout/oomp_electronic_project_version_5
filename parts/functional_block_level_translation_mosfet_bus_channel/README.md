@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [level_translation](../functional_block_level_translation/README.md) / [mosfet](../functional_block_level_translation_mosfet/README.md) / [bus_channel](../functional_block_level_translation_mosfet_bus_channel/README.md)
 
-**108 designs** · 122 block occurrences · [Browse numbered examples](example/README.md)
+The MOSFET circuit connects signals that use different logic voltages.
+
+**108 designs** · 122 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# AP2112K-3.3 · Example 29
+# Linear regulator · AP2112K-3.3 · Example 29
 
 [functional_block_power_supply_linear_regulator_ap2112k](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · adafruit / adaf_68dfdc
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Adafruit QT Py RP2040 · 68dfdc](../../../oomp_project_github_adafruit_adafruit_qt_py_rp2040_pcb_adafruit_qt_py_rp2040_current/README.md#inside-the-board) | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68dfdc&block=B6) | layout_001 | U1, C1 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 68dfdc B6">](circuit.svg)
+
+Diagram from 68dfdc · B6. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 68dfdc | U1 · IN | Input bypass · C1 10uF · +5V to GND | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68dfdc&block=B6) |
 
 ## Components
 

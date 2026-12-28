@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [current](../functional_block_sensor_current/README.md) / [shunt](../functional_block_sensor_current_shunt/README.md)
 
-**10 designs** · 14 block occurrences · [Browse numbered examples](example/README.md)
+**10 designs** · 14 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

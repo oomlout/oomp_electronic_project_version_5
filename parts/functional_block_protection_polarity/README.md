@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [protection](../functional_block_protection/README.md) / [polarity](../functional_block_protection_polarity/README.md)
 
-**2 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
+**2 designs** · 3 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

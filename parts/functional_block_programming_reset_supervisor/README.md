@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [programming](../functional_block_programming/README.md) / [reset](../functional_block_programming_reset/README.md) / [supervisor](../functional_block_programming_reset_supervisor/README.md)
 
-**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
+**1 design** · 1 use · [Browse numbered examples](example/README.md)
 
 ## Examples
 

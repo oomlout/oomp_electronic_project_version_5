@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [protection](../functional_block_protection/README.md) / [series_diode](../functional_block_protection_series_diode/README.md)
 
-**9 designs** · 10 block occurrences · [Browse numbered examples](example/README.md)
+**9 designs** · 10 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

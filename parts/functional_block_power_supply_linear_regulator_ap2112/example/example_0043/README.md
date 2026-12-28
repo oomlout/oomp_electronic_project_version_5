@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# AP2112 · Example 43
+# Linear regulator · AP2112 · Example 43
 
 [functional_block_power_supply_linear_regulator_ap2112](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,18 @@ Source · adafruit / adaf_e01f0b
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Adafruit 1.69in 280x240 Round Rectangle TFT · e01f0b](../../../oomp_project_github_adafruit_adafruit_1_69in_280x240_round_rectangle_tft_pcb_adafruit_1_69in_280x240_round_rectangle_tft_current/README.md#inside-the-board) | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e01f0b&block=B4) | layout_001 | IC2, C5, C1, C4 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on e01f0b B4">](circuit.svg)
+
+Diagram from e01f0b · B4. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| e01f0b | IC2 · VIN | Input bypass · C1 10uF · VIN to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e01f0b&block=B4) |
+| e01f0b | IC2 · VOUT | Output bypass · C4 10uF · +3V3 to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e01f0b&block=B4) |
+| e01f0b | IC2 · VOUT | Output bypass · C5 0.1uF · +3V3 to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e01f0b&block=B4) |
 
 ## Components
 

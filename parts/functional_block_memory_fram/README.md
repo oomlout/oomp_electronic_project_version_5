@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [memory](../functional_block_memory/README.md) / [fram](../functional_block_memory_fram/README.md)
 
-**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
+**2 designs** · 2 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

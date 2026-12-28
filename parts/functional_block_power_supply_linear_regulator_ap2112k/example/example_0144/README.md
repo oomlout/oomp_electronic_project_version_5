@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# AP2112K-3.3 · Example 144
+# Linear regulator · AP2112K-3.3 · Example 144
 
 [functional_block_power_supply_linear_regulator_ap2112k](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · sparkfun / spar_e20525
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [lte cat m1 shield sara r4 · e20525](../../../oomp_project_github_sparkfun_lte_cat_m1_shield_lte_cat_m1_shield_sara_r4_current/README.md#inside-the-board) | [B8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e20525&block=B8) | layout_001 | U2, C1 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on e20525 B8">](circuit.svg)
+
+Diagram from e20525 · B8. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| e20525 | U2 · IN | Input bypass · C1 1.0uF · 3.3V to GND | [B8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e20525&block=B8) |
 
 ## Components
 

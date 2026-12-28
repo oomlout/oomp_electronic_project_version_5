@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Touch sensing · Example 1
+# Touch · AT42QT1012 · Example 1
 
 [functional_block_input_touch_at42qt1012](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · adafruit / adaf_bd334a
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Adafruit AT42 QT1012 Breakout · bd334a](../../../oomp_project_github_adafruit_adafruit_standalone_capacitive_sensor_pcb_adafruit_at42_qt1012_breakout_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd334a&block=B1) | layout_001 | U1, SW1, R1, C1, C3, R4, R3 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on bd334a B1">](circuit.svg)
+
+Diagram from bd334a · B1. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| bd334a | U1 · VDD | Local bypass · C3 0.1µF · VDD to GND | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd334a&block=B1) |
 
 ## Components
 

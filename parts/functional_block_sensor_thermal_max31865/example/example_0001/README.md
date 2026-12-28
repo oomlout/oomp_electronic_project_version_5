@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# RTD converter · Example 1
+# Thermal sensor · MAX31865 · Example 1
 
 [functional_block_sensor_thermal_max31865](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · adafruit / adaf_dda2cc
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Adafruit MAX31865 · dda2cc](../../../oomp_project_github_adafruit_adafruit_max31865_pcb_adafruit_max31865_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dda2cc&block=B1) | layout_001 | U1, R1, C3, C1 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on dda2cc B1">](circuit.svg)
+
+Diagram from dda2cc · B1. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| dda2cc | U1 · DVDD | Local bypass · C1 0.1uF · VDD to GND | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dda2cc&block=B1) |
 
 ## Components
 

@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [motion](../functional_block_sensor_motion/README.md) / [adxl343](../functional_block_sensor_motion_adxl343/README.md)
 
-**4 designs** · 6 block occurrences · [Browse numbered examples](example/README.md)
+**4 designs** · 6 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

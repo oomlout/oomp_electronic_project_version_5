@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# 3.3V · Example 153
+# Linear regulator · 3.3V · Example 153
 
 [functional_block_power_supply_linear_regulator_ap2112k](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · sparkfun / spar_f3ec36
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Spark Fun Pro Micro RP2040 · f3ec36](../../../oomp_project_github_sparkfun_spark_fun_pro_micro_rp2040_spark_fun_pro_micro_rp2040_current/README.md#inside-the-board) | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f3ec36&block=B7) | layout_001 | U1, C8 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on f3ec36 B7">](circuit.svg)
+
+Diagram from f3ec36 · B7. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| f3ec36 | U1 · OUT | Output bypass · C8 10uF · 3.3V to GND | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f3ec36&block=B7) |
 
 ## Components
 

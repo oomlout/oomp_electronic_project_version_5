@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# 3.3V · Example 99
+# Linear regulator · 3.3V · Example 99
 
 [functional_block_power_supply_linear_regulator_ap2112k](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,17 @@ Source · sparkfun / spar_639bac
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Red Board Turbo · 639bac](../../../oomp_project_github_sparkfun_red_board_turbo_red_board_turbo_current/README.md#inside-the-board) | [B8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=639bac&block=B8) | layout_001 | U3, C3, C5 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 639bac B8">](circuit.svg)
+
+Diagram from 639bac · B8. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 639bac | U3 · IN | Input bypass · C3 1.0uF · VIN to GND | [B8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=639bac&block=B8) |
+| 639bac | U3 · OUT | Output bypass · C5 2.2uF · 3.3V to GND | [B8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=639bac&block=B8) |
 
 ## Components
 

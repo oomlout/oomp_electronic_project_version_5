@@ -3,7 +3,11 @@
 
 [functional_block](../functional_block/README.md) / [logic](../functional_block_logic/README.md) / [counter](../functional_block_logic_counter/README.md)
 
-**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
+The counter advances on clock pulses. Its outputs select the next position in the sequence.
+
+**2 designs** · 2 uses · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0001/circuit.svg" alt="Circuit from example_0001">](example/example_0001/README.md)
 
 ## Examples
 

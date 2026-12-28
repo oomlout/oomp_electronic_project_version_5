@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# AP2112K-3.3 · Example 22
+# Linear regulator · AP2112K-3.3 · Example 22
 
 [functional_block_power_supply_linear_regulator_ap2112k](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,18 @@ Source · adafruit / adaf_4edbf9_b7
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Adafruit QT Py ESP32 Pico · 4edbf9](../../../oomp_project_github_adafruit_adafruit_qt_py_esp32_pico_pcb_adafruit_qt_py_esp32_pico_current/README.md#inside-the-board) | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4edbf9&block=B7) | layout_001 | U1, C19, C1, C6 | partial |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 4edbf9 B7">](circuit.svg)
+
+Diagram from 4edbf9 · B7. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 4edbf9 | U1 · IN | Input bypass · C1 22uF · +5V to GND | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4edbf9&block=B7) |
+| 4edbf9 | U1 · OUT | Output bypass · C19 1uF · 3.3V to GND | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4edbf9&block=B7) |
+| 4edbf9 | U1 · OUT | Output bypass · C6 22uF · 3.3V to GND | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4edbf9&block=B7) |
 
 ## Components
 

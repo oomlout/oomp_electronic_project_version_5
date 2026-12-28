@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [radio](../functional_block_radio/README.md) / [rf_choke](../functional_block_radio_rf_choke/README.md)
 
-**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
+**1 design** · 1 use · [Browse numbered examples](example/README.md)
 
 ## Examples
 

@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# TPS613222A · Example 2
+# Switching converter · TPS613222A · Example 2
 
 [functional_block_power_supply_switching_converter_boost_tps613222a](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -32,6 +32,65 @@ Source · soldered_electronics / sold_97558d
 | [MQ9 Breakout qwiic · f8cbcd](../../../oomp_project_github_soldered_electronics_co_flammable_gasses_sensor_mq9_breakout_qwiic_hardware_design_sensor_gas_mq9_qwiic_current/README.md#inside-the-board) | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8cbcd&block=B4) | [layout_001](layout_001/README.md) | U3, L1, C3, C1, C2 | proposed |
 | [Ultrasonic Sensor easyC · 03080f](../../../oomp_project_github_soldered_electronics_ultrasonic_sensor_with_easy_c_hardware_design_sensor_ultrasonic_easyc_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=03080f&block=B1) | [layout_002](layout_002/README.md) | U2, L1, C4, C2, C3 | proposed |
 | [Ultrasonic Sensor qwiic · ff2e08](../../../oomp_project_github_soldered_electronics_ultrasonic_sensor_qwiic_hardware_design_sensor_ultrasonic_qwiic_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff2e08&block=B1) | [layout_002](layout_002/README.md) | U2, L1, C4, C2, C3 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 97558d B4">](circuit.svg)
+
+Diagram from 97558d · B4. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 97558d | U3 · VOUT | Output bypass · C1 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=97558d&block=B4) |
+| 97558d | U3 · VOUT | Output bypass · C2 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=97558d&block=B4) |
+| a04f90 | U3 · VOUT | Output bypass · C1 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a04f90&block=B4) |
+| a04f90 | U3 · VOUT | Output bypass · C2 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a04f90&block=B4) |
+| 310297 | U3 · VOUT | Output bypass · C1 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=310297&block=B4) |
+| 310297 | U3 · VOUT | Output bypass · C2 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=310297&block=B4) |
+| 090878 | U3 · VOUT | Output bypass · C1 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=090878&block=B4) |
+| 090878 | U3 · VOUT | Output bypass · C2 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=090878&block=B4) |
+| 8df2e0 | U3 · VOUT | Output bypass · C1 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8df2e0&block=B4) |
+| 8df2e0 | U3 · VOUT | Output bypass · C2 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8df2e0&block=B4) |
+| 4cec37 | U3 · VOUT | Output bypass · C1 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4cec37&block=B4) |
+| 4cec37 | U3 · VOUT | Output bypass · C2 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4cec37&block=B4) |
+| 84738c | U3 · VOUT | Output bypass · C1 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=84738c&block=B4) |
+| 84738c | U3 · VOUT | Output bypass · C2 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=84738c&block=B4) |
+| 0eba21 | U3 · VOUT | Output bypass · C1 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0eba21&block=B4) |
+| 0eba21 | U3 · VOUT | Output bypass · C2 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0eba21&block=B4) |
+| 3f0d33 | U3 · VOUT | Output bypass · C1 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3f0d33&block=B4) |
+| 3f0d33 | U3 · VOUT | Output bypass · C2 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3f0d33&block=B4) |
+| 7e6877 | U3 · VOUT | Output bypass · C1 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7e6877&block=B4) |
+| 7e6877 | U3 · VOUT | Output bypass · C2 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7e6877&block=B4) |
+| 999ce6 | U3 · VOUT | Output bypass · C1 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=999ce6&block=B4) |
+| 999ce6 | U3 · VOUT | Output bypass · C2 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=999ce6&block=B4) |
+| 04eb2f | U3 · VOUT | Output bypass · C1 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=04eb2f&block=B4) |
+| 04eb2f | U3 · VOUT | Output bypass · C2 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=04eb2f&block=B4) |
+| cdf22b | U3 · VOUT | Output bypass · C1 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cdf22b&block=B4) |
+| cdf22b | U3 · VOUT | Output bypass · C2 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cdf22b&block=B4) |
+| 9483ed | U3 · VOUT | Output bypass · C1 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9483ed&block=B4) |
+| 9483ed | U3 · VOUT | Output bypass · C2 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9483ed&block=B4) |
+| 6a2490 | U3 · VOUT | Output bypass · C1 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6a2490&block=B4) |
+| 6a2490 | U3 · VOUT | Output bypass · C2 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6a2490&block=B4) |
+| 0e6730 | U3 · VOUT | Output bypass · C1 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0e6730&block=B4) |
+| 0e6730 | U3 · VOUT | Output bypass · C2 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0e6730&block=B4) |
+| c112c8 | U3 · VOUT | Output bypass · C1 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c112c8&block=B4) |
+| c112c8 | U3 · VOUT | Output bypass · C2 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c112c8&block=B4) |
+| 7eb748 | U3 · VOUT | Output bypass · C1 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7eb748&block=B4) |
+| 7eb748 | U3 · VOUT | Output bypass · C2 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7eb748&block=B4) |
+| 551779 | U3 · VOUT | Output bypass · C1 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=551779&block=B4) |
+| 551779 | U3 · VOUT | Output bypass · C2 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=551779&block=B4) |
+| e6b25d | U3 · VOUT | Output bypass · C1 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e6b25d&block=B4) |
+| e6b25d | U3 · VOUT | Output bypass · C2 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e6b25d&block=B4) |
+| f76a6c | U3 · VOUT | Output bypass · C1 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f76a6c&block=B4) |
+| f76a6c | U3 · VOUT | Output bypass · C2 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f76a6c&block=B4) |
+| 72f6a9 | U3 · VOUT | Output bypass · C1 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=72f6a9&block=B4) |
+| 72f6a9 | U3 · VOUT | Output bypass · C2 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=72f6a9&block=B4) |
+| f8cbcd | U3 · VOUT | Output bypass · C1 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8cbcd&block=B4) |
+| f8cbcd | U3 · VOUT | Output bypass · C2 CL10A226MPCNUBE · 5V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8cbcd&block=B4) |
+| 03080f | U2 · VOUT | Output bypass · C2 CL10A226MPCNUBE · 5V to GND | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=03080f&block=B1) |
+| 03080f | U2 · VOUT | Output bypass · C3 CL10A226MPCNUBE · 5V to GND | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=03080f&block=B1) |
+| ff2e08 | U2 · VOUT | Output bypass · C2 CL10A226MPCNUBE · 5V to GND | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff2e08&block=B1) |
+| ff2e08 | U2 · VOUT | Output bypass · C3 CL10A226MPCNUBE · 5V to GND | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff2e08&block=B1) |
 
 ## Components
 

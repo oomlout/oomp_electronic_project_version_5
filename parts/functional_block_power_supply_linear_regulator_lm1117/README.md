@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [linear_regulator](../functional_block_power_supply_linear_regulator/README.md) / [lm1117](../functional_block_power_supply_linear_regulator_lm1117/README.md)
 
-**5 designs** · 5 block occurrences · [Browse numbered examples](example/README.md)
+A linear regulator reduces an input voltage to a regulated output. Check the input and output capacitors separately.
+
+**5 designs** · 5 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

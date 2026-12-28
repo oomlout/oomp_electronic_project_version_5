@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# RT9080-3.3 · Example 17
+# Linear regulator · RT9080-3.3 · Example 17
 
 [functional_block_power_supply_linear_regulator_rt9080](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,17 @@ Source · sparkfun / spar_69d444
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [SparkFun Thing Plus - ESP32-C5 · 69d444](../../../oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_c5_spark_fun_thing_plus_esp32_c5_current/README.md#inside-the-board) | [B8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69d444&block=B8) | layout_001 | U2, C2, C3 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 69d444 B8">](circuit.svg)
+
+Diagram from 69d444 · B8. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 69d444 | U2 · VIN | Input bypass · C2 2.2uF · VIN to GND | [B8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69d444&block=B8) |
+| 69d444 | U2 · VOUT | Output bypass · C3 2.2uF · 3.3V to GND | [B8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69d444&block=B8) |
 
 ## Components
 

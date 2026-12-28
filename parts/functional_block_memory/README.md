@@ -13,7 +13,7 @@
 - [Ram](../functional_block_memory_ram/README.md)
 - [Removable](../functional_block_memory_removable/README.md)
 - [Serial eeprom](../functional_block_memory_serial_eeprom/README.md)
-- [Spi](../functional_block_memory_spi/README.md)
+- [SPI](../functional_block_memory_spi/README.md)
 - [Spi flash](../functional_block_memory_spi_flash/README.md)
 - [Sram](../functional_block_memory_sram/README.md)
 

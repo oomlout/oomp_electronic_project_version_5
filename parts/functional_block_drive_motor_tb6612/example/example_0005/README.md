@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# TB6612FNG 1 · Example 5
+# Motor · TB6612FNG · Example 5
 
 [functional_block_drive_motor_tb6612](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · adafruit / adaf_2cb754
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Adafruit Motor HAT · 2cb754](../../../oomp_project_github_adafruit_adafruit_dc_stepper_motor_hat_pcb_adafruit_motor_hat_current/README.md#inside-the-board) | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2cb754&block=B3) | layout_001 | IC1, C10, C5 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 2cb754 B3">](circuit.svg)
+
+Diagram from 2cb754 · B3. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 2cb754 | IC1 · VCC | Local bypass · C10 10uF · 3.3V to GND | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2cb754&block=B3) |
 
 ## Components
 

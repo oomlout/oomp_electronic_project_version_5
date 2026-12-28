@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [motion](../functional_block_sensor_motion/README.md) / [lsm6dsox](../functional_block_sensor_motion_lsm6dsox/README.md)
 
-**6 designs** · 6 block occurrences · [Browse numbered examples](example/README.md)
+**6 designs** · 6 uses · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0005/circuit.svg" alt="Circuit from example_0005">](example/example_0005/README.md)
 
 ## Examples
 

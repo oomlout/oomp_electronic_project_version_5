@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# 1.8V/100mA · Example 3
+# Linear regulator · 1.8V/100mA · Example 3
 
 [functional_block_power_supply_linear_regulator_sp6214](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,17 @@ Source · sparkfun / spar_3b0b72
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Spark Fun Artemis Open Log · 3b0b72](../../../oomp_project_github_sparkfun_open_log_artemis_spark_fun_artemis_open_log_current/README.md#inside-the-board) | [B12](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3b0b72&block=B12) | layout_001 | U14, C52, C54 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 3b0b72 B12">](circuit.svg)
+
+Diagram from 3b0b72 · B12. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 3b0b72 | U14 · IN | Input bypass · C54 1.0uF · 3.3V to GND | [B12](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3b0b72&block=B12) |
+| 3b0b72 | U14 · OUT | Output bypass · C52 0.1uF · 1.8V to GND | [B12](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3b0b72&block=B12) |
 
 ## Components
 

@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# AP2112K-3.3 · Example 17
+# Linear regulator · AP2112K-3.3 · Example 17
 
 [functional_block_power_supply_linear_regulator_ap2112k](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,21 @@ Source · adafruit / adaf_3c3c17
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Adafruit Metro M7 with micro SD · 3c3c17](../../../oomp_project_github_adafruit_adafruit_metro_m7_with_micro_sd_pcb_adafruit_metro_m7_with_micro_sd_current/README.md#inside-the-board) | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3c3c17&block=B7) | layout_001 | U2, C6, C53, C3, C44, C54 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 3c3c17 B7">](circuit.svg)
+
+Diagram from 3c3c17 · B7. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 3c3c17 | U2 · IN | Input bypass · C2 10uF · +5V to GND (inferred, 3.48 mm) | [B61](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3c3c17&block=B61) |
+| 3c3c17 | U2 · OUT | Output bypass · C3 10uF · 3.3V to GND | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3c3c17&block=B7) |
+| 3c3c17 | U2 · OUT | Output bypass · C44 1uF · 3.3V to GND | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3c3c17&block=B7) |
+| 3c3c17 | U2 · OUT | Output bypass · C53 0.22uF · 3.3V to GND | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3c3c17&block=B7) |
+| 3c3c17 | U2 · OUT | Output bypass · C54 1uF · 3.3V to GND | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3c3c17&block=B7) |
+| 3c3c17 | U2 · OUT | Output bypass · C6 0.1uF · 3.3V to GND | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3c3c17&block=B7) |
 
 ## Components
 

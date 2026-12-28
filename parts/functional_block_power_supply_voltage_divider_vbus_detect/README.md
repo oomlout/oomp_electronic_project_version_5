@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [voltage_divider](../functional_block_power_supply_voltage_divider/README.md) / [vbus_detect](../functional_block_power_supply_voltage_divider_vbus_detect/README.md)
 
-**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
+**1 design** · 1 use · [Browse numbered examples](example/README.md)
 
 ## Examples
 

@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# OLED boost · Example 9
+# Switching converter · AP3012 · Example 9
 
 [functional_block_power_supply_switching_converter_boost](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · sparkfun / spar_0cb288
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Spark Fun Transparent Graphical OLED Breakout · 0cb288](../../../oomp_project_github_sparkfun_qwiic_transparent_graphical_oled_spark_fun_transparent_graphical_oled_breakout_current/README.md#inside-the-board) | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0cb288&block=B3) | layout_001 | U1, L1, D1, C6, C7, C8, R1, R2 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 0cb288 B3">](circuit.svg)
+
+Diagram from 0cb288 · B3. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 0cb288 | U1 | No bypass capacitor assigned from the available evidence | B3 |
 
 ## Components
 

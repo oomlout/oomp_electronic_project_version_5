@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [lighting](../functional_block_lighting/README.md) / [driver](../functional_block_lighting_driver/README.md) / [is31fl3741](../functional_block_lighting_driver_is31fl3741/README.md)
 
-**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
+**1 design** · 1 use · [Browse numbered examples](example/README.md)
 
 ## Examples
 

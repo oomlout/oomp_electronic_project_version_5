@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [input](../functional_block_input/README.md) / [rotary_switch](../functional_block_input_rotary_switch/README.md)
 
-**6 designs** · 6 block occurrences · [Browse numbered examples](example/README.md)
+**6 designs** · 6 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

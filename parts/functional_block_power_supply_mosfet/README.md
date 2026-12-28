@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [mosfet](../functional_block_power_supply_mosfet/README.md)
 
-**8 designs** · 11 block occurrences · [Browse numbered examples](example/README.md)
+**8 designs** · 11 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [input](../functional_block_input/README.md) / [resistance](../functional_block_input_resistance/README.md)
 
-**4 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
+**4 designs** · 4 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Switched 3V · Example 1
+# Linear regulator · MIC5219-3.0 · Example 1
 
 [functional_block_power_supply_linear_regulator_mic521930](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,18 @@ Source · sparkfun / spar_501c71
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Sat Uplink · 501c71](../../../oomp_project_github_sparkfun_run_spot_run_sat_uplink_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=501c71&block=B1) | layout_001 | U6, C9, C7, C6, C5 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 501c71 B1">](circuit.svg)
+
+Diagram from 501c71 · B1. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 501c71 | U6 · OUT | Output bypass · C5 1uF · 3V-GPS to GND | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=501c71&block=B1) |
+| 501c71 | U6 · OUT | Output bypass · C6 10uF · 3V-GPS to GND | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=501c71&block=B1) |
+| 501c71 | U6 · OUT | Output bypass · C7 0.1uF · 3V-GPS to GND | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=501c71&block=B1) |
 
 ## Components
 

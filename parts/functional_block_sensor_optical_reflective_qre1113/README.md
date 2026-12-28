@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [optical](../functional_block_sensor_optical/README.md) / [reflective](../functional_block_sensor_optical_reflective/README.md) / [qre1113](../functional_block_sensor_optical_reflective_qre1113/README.md)
 
-**5 designs** · 5 block occurrences · [Browse numbered examples](example/README.md)
+**5 designs** · 5 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

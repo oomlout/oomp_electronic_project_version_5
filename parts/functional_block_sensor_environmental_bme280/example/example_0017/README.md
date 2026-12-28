@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# BME280 · Example 17
+# Environmental sensor · BME280 · Example 17
 
 [functional_block_sensor_environmental_bme280](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,17 @@ Source · sparkfun / spar_c26c82
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Spark Fun BME280 Breakout · c26c82](../../../oomp_project_github_sparkfun_spark_fun_bme280_breakout_board_spark_fun_bme280_breakout_current/README.md#inside-the-board) | [B2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c26c82&block=B2) | layout_001 | U1, C1, C2 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on c26c82 B2">](circuit.svg)
+
+Diagram from c26c82 · B2. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| c26c82 | U1 · VDD | Local bypass · C1 0.1uF · 3.3V to GND | [B2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c26c82&block=B2) |
+| c26c82 | U1 · VDD | Local bypass · C2 0.1uF · 3.3V to GND | [B2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c26c82&block=B2) |
 
 ## Components
 

@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# AP2112-3.3 · Example 18
+# Linear regulator · AP2112-3.3 · Example 18
 
 [functional_block_power_supply_linear_regulator_ap2112](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · adafruit / adaf_4d8396
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Adafruit Hallowing M0 Express · 4d8396](../../../oomp_project_github_adafruit_adafruit_hallowing_m0_pcb_adafruit_hallowing_m0_express_current/README.md#inside-the-board) | [B9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4d8396&block=B9) | layout_001 | U2 | partial |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 4d8396 B9">](circuit.svg)
+
+Diagram from 4d8396 · B9. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 4d8396 | U2 | No bypass capacitor assigned from the available evidence | B9 |
 
 ## Components
 

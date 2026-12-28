@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [input](../functional_block_input/README.md) / [keypad](../functional_block_input_keypad/README.md) / [tile](../functional_block_input_keypad_tile/README.md)
 
-**30 designs** · 30 block occurrences · [Browse numbered examples](example/README.md)
+**30 designs** · 30 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

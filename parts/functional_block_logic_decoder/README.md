@@ -3,7 +3,11 @@
 
 [functional_block](../functional_block/README.md) / [logic](../functional_block_logic/README.md) / [decoder](../functional_block_logic_decoder/README.md)
 
-**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
+The decoder turns a binary address into a selection signal.
+
+**1 design** · 1 use · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0001/circuit.svg" alt="Circuit from example_0001">](example/example_0001/README.md)
 
 ## Examples
 

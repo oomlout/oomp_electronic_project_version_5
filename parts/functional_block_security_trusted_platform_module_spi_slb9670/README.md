@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [security](../functional_block_security/README.md) / [trusted_platform_module](../functional_block_security_trusted_platform_module/README.md) / [spi](../functional_block_security_trusted_platform_module_spi/README.md) / [slb9670](../functional_block_security_trusted_platform_module_spi_slb9670/README.md)
 
-**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
+**1 design** · 1 use · [Browse numbered examples](example/README.md)
 
 ## Examples
 

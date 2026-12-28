@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [input](../functional_block_input/README.md) / [trimmer](../functional_block_input_trimmer/README.md)
 
-**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
+**1 design** · 1 use · [Browse numbered examples](example/README.md)
 
 ## Examples
 

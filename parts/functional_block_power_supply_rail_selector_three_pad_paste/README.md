@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [rail_selector](../functional_block_power_supply_rail_selector/README.md) / [three_pad](../functional_block_power_supply_rail_selector_three_pad/README.md) / [paste](../functional_block_power_supply_rail_selector_three_pad_paste/README.md)
 
-**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
+**1 design** · 1 use · [Browse numbered examples](example/README.md)
 
 ## Examples
 

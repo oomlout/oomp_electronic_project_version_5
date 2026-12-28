@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [lighting](../functional_block_lighting/README.md) / [led_driver](../functional_block_lighting_led_driver/README.md) / [buck](../functional_block_lighting_led_driver_buck/README.md) / [al8860](../functional_block_lighting_led_driver_buck_al8860/README.md)
 
-**4 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
+**4 designs** · 4 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

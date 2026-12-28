@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# AP2112K-3.3 · Example 66
+# Linear regulator · AP2112K-3.3 · Example 66
 
 [functional_block_power_supply_linear_regulator_ap2112k](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · adafruit / adaf_f501be_b5
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Adafruit Itsy Bitsy M0 · f501be](../../../oomp_project_github_adafruit_adafruit_itsy_bitsy_m0_pcb_adafruit_itsy_bitsy_m0_current/README.md#inside-the-board) | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f501be&block=B5) | layout_001 | U2, C6 | partial |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on f501be B5">](circuit.svg)
+
+Diagram from f501be · B5. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| f501be | U2 · IN | Input bypass · C6 10µF · VHI to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f501be&block=B5) |
 
 ## Components
 

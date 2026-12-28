@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# AP2127K-3.3 · Example 18
+# Linear regulator · AP2127K-3.3 · Example 18
 
 [functional_block_power_supply_linear_regulator_ap2127](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,17 @@ Source · adafruit / adaf_8fbeec
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [SPI Flash · 8fbeec](../../../oomp_project_github_adafruit_adafruit_spi_flash_breakout_pcb_spi_flash_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8fbeec&block=B1) | layout_001 | U4, C3, C4 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 8fbeec B1">](circuit.svg)
+
+Diagram from 8fbeec · B1. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 8fbeec | U4 · IN | Input bypass · C4 10uF · VIN to GND | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8fbeec&block=B1) |
+| 8fbeec | U4 · OUT | Output bypass · C3 10uF · 3.3V to GND | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8fbeec&block=B1) |
 
 ## Components
 

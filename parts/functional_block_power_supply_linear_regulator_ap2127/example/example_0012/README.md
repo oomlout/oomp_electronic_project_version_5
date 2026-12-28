@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# AP2127K-3.3 · Example 12
+# Linear regulator · AP2127K-3.3 · Example 12
 
 [functional_block_power_supply_linear_regulator_ap2127](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · adafruit / adaf_674634
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Adafruit LSM6DSOW 6 DoF Accelerometer and Gyroscope - STEMMA QT / Qwiic · 674634](../../../oomp_project_github_adafruit_adafruit_lsm6_dsox_pcb_adafruit_lsm6_dsow_rev_b_current/README.md#inside-the-board) | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=674634&block=B5) | layout_001 | U2, C2 | partial |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 674634 B5">](circuit.svg)
+
+Diagram from 674634 · B5. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 674634 | U2 · IN | Input bypass · C2 10uF · VCC to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=674634&block=B5) |
 
 ## Components
 

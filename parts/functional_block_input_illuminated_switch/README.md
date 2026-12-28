@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [input](../functional_block_input/README.md) / [illuminated_switch](../functional_block_input_illuminated_switch/README.md)
 
-**9 designs** · 9 block occurrences · [Browse numbered examples](example/README.md)
+**9 designs** · 9 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

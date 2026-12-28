@@ -1,9 +1,11 @@
 <!-- block-examples:start -->
-# Uart
+# UART
 
 [functional_block](../functional_block/README.md) / [level_translation](../functional_block_level_translation/README.md) / [mosfet](../functional_block_level_translation_mosfet/README.md) / [uart](../functional_block_level_translation_mosfet_uart/README.md)
 
-**7 designs** · 7 block occurrences · [Browse numbered examples](example/README.md)
+The MOSFET circuit connects signals that use different logic voltages.
+
+**7 designs** · 7 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [indicator](../functional_block_indicator/README.md) / [status](../functional_block_indicator_status/README.md)
 
-**428 designs** · 487 block occurrences · [Browse numbered examples](example/README.md)
+The indicator makes the state of a supply or signal visible.
+
+**428 designs** · 487 uses · [Browse numbered examples](example/README.md)
 
 ## More specific functions
 

@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [feedback](../functional_block_power_supply_feedback/README.md) / [divider](../functional_block_power_supply_feedback_divider/README.md) / [switched](../functional_block_power_supply_feedback_divider_switched/README.md)
 
-**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
+**2 designs** · 2 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

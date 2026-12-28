@@ -3,7 +3,11 @@
 
 [functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [environmental](../functional_block_sensor_environmental/README.md) / [ens160](../functional_block_sensor_environmental_ens160/README.md)
 
-**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
+The sensor measures environmental conditions and makes the readings available to the host.
+
+**3 designs** · 3 uses · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0002/circuit.svg" alt="Circuit from example_0002">](example/example_0002/README.md)
 
 ## Examples
 

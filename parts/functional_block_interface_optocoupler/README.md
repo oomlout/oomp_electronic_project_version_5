@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [interface](../functional_block_interface/README.md) / [optocoupler](../functional_block_interface_optocoupler/README.md)
 
-**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
+**1 design** · 1 use · [Browse numbered examples](example/README.md)
 
 ## Examples
 

@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [protection](../functional_block_protection/README.md) / [flyback_diode](../functional_block_protection_flyback_diode/README.md)
 
-**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
+**1 design** · 1 use · [Browse numbered examples](example/README.md)
 
 ## Examples
 

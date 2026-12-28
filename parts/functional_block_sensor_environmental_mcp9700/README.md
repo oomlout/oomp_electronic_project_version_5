@@ -3,7 +3,11 @@
 
 [functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [environmental](../functional_block_sensor_environmental/README.md) / [mcp9700](../functional_block_sensor_environmental_mcp9700/README.md)
 
-**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
+The sensor measures environmental conditions and makes the readings available to the host.
+
+**2 designs** · 2 uses · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0001/circuit.svg" alt="Circuit from example_0001">](example/example_0001/README.md)
 
 ## Examples
 

@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [lighting](../functional_block_lighting/README.md) / [addressable_led](../functional_block_lighting_addressable_led/README.md) / [ws2812](../functional_block_lighting_addressable_led_ws2812/README.md)
 
-**99 designs** · 104 block occurrences · [Browse numbered examples](example/README.md)
+**99 designs** · 104 uses · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0093/circuit.svg" alt="Circuit from example_0093">](example/example_0093/README.md)
 
 ## Examples
 

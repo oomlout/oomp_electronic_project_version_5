@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [level_translation](../functional_block_level_translation/README.md) / [integrated](../functional_block_level_translation_integrated/README.md) / [pca9306](../functional_block_level_translation_integrated_pca9306/README.md)
 
-**8 designs** · 9 block occurrences · [Browse numbered examples](example/README.md)
+**8 designs** · 9 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

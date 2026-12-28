@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [level_translation](../functional_block_level_translation/README.md) / [mosfet](../functional_block_level_translation_mosfet/README.md)
 
-**6 designs** · 6 block occurrences · [Browse numbered examples](example/README.md)
+The MOSFET circuit connects signals that use different logic voltages.
+
+**6 designs** · 6 uses · [Browse numbered examples](example/README.md)
 
 ## More specific functions
 
@@ -12,7 +14,7 @@
 - [Dual i2c](../functional_block_level_translation_mosfet_dual_i2c/README.md)
 - [Gnss](../functional_block_level_translation_mosfet_gnss/README.md)
 - [Reset](../functional_block_level_translation_mosfet_reset/README.md)
-- [Uart](../functional_block_level_translation_mosfet_uart/README.md)
+- [UART](../functional_block_level_translation_mosfet_uart/README.md)
 
 ## Examples
 

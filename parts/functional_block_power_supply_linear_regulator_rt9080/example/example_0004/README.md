@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# RT9080-3.3 · Example 4
+# Linear regulator · RT9080-3.3 · Example 4
 
 [functional_block_power_supply_linear_regulator_rt9080](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · adafruit / adaf_6a95c0
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Adafruit Sparkle Motion Stick · 6a95c0](../../../oomp_project_github_adafruit_adafruit_sparkle_motion_stick_pcb_adafruit_sparkle_motion_stick_current/README.md#inside-the-board) | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6a95c0&block=B6) | layout_001 | U2, C5 | partial |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 6a95c0 B6">](circuit.svg)
+
+Diagram from 6a95c0 · B6. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 6a95c0 | U2 · IN | Input bypass · C5 22uF · +5V to GND | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6a95c0&block=B6) |
 
 ## Components
 

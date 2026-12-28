@@ -11,7 +11,7 @@
 - [Debug bias](../functional_block_programming_debug_bias/README.md)
 - [Debug controller](../functional_block_programming_debug_controller/README.md)
 - [Debug port](../functional_block_programming_debug_port/README.md)
-- [Isp](../functional_block_programming_isp/README.md)
+- [ISP](../functional_block_programming_isp/README.md)
 - [Reset](../functional_block_programming_reset/README.md)
 - [Reset bias](../functional_block_programming_reset_bias/README.md)
 - [Reset series](../functional_block_programming_reset_series/README.md)

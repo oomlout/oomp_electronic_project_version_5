@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [input](../functional_block_input/README.md) / [key_matrix](../functional_block_input_key_matrix/README.md)
 
-**32 designs** · 32 block occurrences · [Browse numbered examples](example/README.md)
+**32 designs** · 32 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

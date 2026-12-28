@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# LIS2DH12 · Example 3
+# Motion sensor · LIS2DH12 · Example 3
 
 [functional_block_sensor_motion_lis2dh12](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,18 @@ Source · sparkfun / spar_c7b93c
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Machine Learning MM Carrier · c7b93c](../../../oomp_project_github_sparkfun_micro_mod_machine_learning_carrier_machine_learning_mm_carrier_current/README.md#inside-the-board) | [B8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c7b93c&block=B8) | layout_001 | U4, C30, C31, C29 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on c7b93c B8">](circuit.svg)
+
+Diagram from c7b93c · B8. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| c7b93c | U4 · VDD | Local bypass · C29 1.0uF · 3.3V to GND | [B8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c7b93c&block=B8) |
+| c7b93c | U4 · VDD | Local bypass · C30 0.1uF · 3.3V to GND | [B8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c7b93c&block=B8) |
+| c7b93c | U4 · VDD | Local bypass · C31 0.1uF · 3.3V to GND | [B8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c7b93c&block=B8) |
 
 ## Components
 

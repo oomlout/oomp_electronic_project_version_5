@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [protection](../functional_block_protection/README.md) / [zener](../functional_block_protection_zener/README.md)
 
-**7 designs** · 7 block occurrences · [Browse numbered examples](example/README.md)
+**7 designs** · 7 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

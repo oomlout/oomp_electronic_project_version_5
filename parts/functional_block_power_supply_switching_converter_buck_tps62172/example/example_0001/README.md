@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Buck supply · Example 1
+# Switching converter · TPS62172 · Example 1
 
 [functional_block_power_supply_switching_converter_buck_tps62172](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · sparkfun / spar_424502
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [electric imp breakout · 424502](../../../oomp_project_github_sparkfun_electric_imp_breakout_electric_imp_breakout_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=424502&block=B1) | layout_001 | U2, L1, C1, C2 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 424502 B1">](circuit.svg)
+
+Diagram from 424502 · B1. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 424502 | U2 · VIN | Input bypass · C1 10uF · VIN to GND | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=424502&block=B1) |
 
 ## Components
 

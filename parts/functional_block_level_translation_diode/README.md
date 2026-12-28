@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [level_translation](../functional_block_level_translation/README.md) / [diode](../functional_block_level_translation_diode/README.md)
 
-**21 designs** · 33 block occurrences · [Browse numbered examples](example/README.md)
+**21 designs** · 33 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

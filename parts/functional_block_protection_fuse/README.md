@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [protection](../functional_block_protection/README.md) / [fuse](../functional_block_protection_fuse/README.md)
 
-**19 designs** · 21 block occurrences · [Browse numbered examples](example/README.md)
+**19 designs** · 21 uses · [Browse numbered examples](example/README.md)
 
 ## More specific functions
 

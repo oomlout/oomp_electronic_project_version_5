@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [programming](../functional_block_programming/README.md) / [auto_reset](../functional_block_programming_auto_reset/README.md)
 
-**18 designs** · 22 block occurrences · [Browse numbered examples](example/README.md)
+**18 designs** · 22 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

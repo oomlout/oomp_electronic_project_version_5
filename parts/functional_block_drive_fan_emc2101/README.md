@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [drive](../functional_block_drive/README.md) / [fan](../functional_block_drive_fan/README.md) / [emc2101](../functional_block_drive_fan_emc2101/README.md)
 
-**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
+**1 design** · 1 use · [Browse numbered examples](example/README.md)
 
 ## Examples
 

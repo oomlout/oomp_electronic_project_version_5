@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [protection](../functional_block_protection/README.md) / [transient_suppression](../functional_block_protection_transient_suppression/README.md)
 
-**118 designs** · 141 block occurrences · [Browse numbered examples](example/README.md)
+**118 designs** · 141 uses · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0059/circuit.svg" alt="Circuit from example_0059">](example/example_0059/README.md)
 
 ## Examples
 

@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# 74lvc1 · Example 9
+# 74lvc1 · AiP74LVC1T45GC363.TR · Example 9
 
 [functional_block_level_translation_integrated_74lvc1](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · dangerousprototypes / dang_a452a8_b147
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [buspirate5_hardware · a452a8](../../../oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/README.md#inside-the-board) | [B147](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a452a8&block=B147) | layout_001 | U306 | partial |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on a452a8 B147">](circuit.svg)
+
+Diagram from a452a8 · B147. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| a452a8 | U306 · VCCA | Local bypass · C309 0.1uF · +3V3 to GND (inferred, 1.25 mm) | [B168](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a452a8&block=B168) |
 
 ## Components
 

@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# 3.3V · Example 76
+# Linear regulator · 3.3V · Example 76
 
 [functional_block_power_supply_linear_regulator_ap2112k](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · sparkfun / spar_11dbdf
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [exp Lo Ra BLE Thing Plus · 11dbdf](../../../oomp_project_github_sparkfun_spark_fun_lo_ra_thing_plus_exp_lo_ra_ble_exp_lo_ra_ble_thing_plus_current/README.md#inside-the-board) | [B10](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=11dbdf&block=B10) | layout_001 | U2, C4 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 11dbdf B10">](circuit.svg)
+
+Diagram from 11dbdf · B10. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 11dbdf | U2 · IN | Input bypass · C4 1.0uF · VIN to GND | [B10](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=11dbdf&block=B10) |
 
 ## Components
 

@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [security](../functional_block_security/README.md) / [tpm](../functional_block_security_tpm/README.md)
 
-**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
+**1 design** · 1 use · [Browse numbered examples](example/README.md)
 
 ## More specific functions
 

@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# 3.3V · Example 90
+# Linear regulator · 3.3V · Example 90
 
 [functional_block_power_supply_linear_regulator_ap2112k](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,18 @@ Source · sparkfun / spar_38c0df
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [ZED F9 P NEO D9 S Combo · 38c0df](../../../oomp_project_github_sparkfun_spark_fun_gnss_combo_breakout_zed_f9_p_neo_d9_s_zed_f9_p_neo_d9_s_combo_current/README.md#inside-the-board) | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=38c0df&block=B5) | layout_001 | U2, C5, C2, C4 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 38c0df B5">](circuit.svg)
+
+Diagram from 38c0df · B5. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 38c0df | U2 · IN | Input bypass · C2 1.0uF · 5V to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=38c0df&block=B5) |
+| 38c0df | U2 · OUT | Output bypass · C4 1.0uF · 3.3V to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=38c0df&block=B5) |
+| 38c0df | U2 · OUT | Output bypass · C5 0.1uF · 3.3V to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=38c0df&block=B5) |
 
 ## Components
 

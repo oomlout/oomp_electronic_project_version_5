@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Oscillator · Example 1
+# Switching converter · TRANSFORMERAUDIO · Example 1
 
 [functional_block_power_supply_switching_converter_transformer](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · sparkfun / spar_510018
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Geiger Counter · 510018](../../../oomp_project_github_sparkfun_geiger_counter_geiger_counter_current/README.md#inside-the-board) | [B2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=510018&block=B2) | layout_001 | U7, Q1, Q3, Q4, D1, R1, R2, R3, R4, R5, C1, C2 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 510018 B2">](circuit.svg)
+
+Diagram from 510018 · B2. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 510018 | U7 | No bypass capacitor assigned from the available evidence | B2 |
 
 ## Components
 

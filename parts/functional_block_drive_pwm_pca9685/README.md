@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [drive](../functional_block_drive/README.md) / [pwm](../functional_block_drive_pwm/README.md) / [pca9685](../functional_block_drive_pwm_pca9685/README.md)
 
-**6 designs** · 6 block occurrences · [Browse numbered examples](example/README.md)
+**6 designs** · 6 uses · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0001/circuit.svg" alt="Circuit from example_0001">](example/example_0001/README.md)
 
 ## Examples
 

@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [security](../functional_block_security/README.md) / [authentication](../functional_block_security_authentication/README.md)
 
-**9 designs** · 10 block occurrences · [Browse numbered examples](example/README.md)
+**9 designs** · 10 uses · [Browse numbered examples](example/README.md)
 
 ## More specific functions
 

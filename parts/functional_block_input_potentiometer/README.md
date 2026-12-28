@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [input](../functional_block_input/README.md) / [potentiometer](../functional_block_input_potentiometer/README.md)
 
-**11 designs** · 11 block occurrences · [Browse numbered examples](example/README.md)
+**11 designs** · 11 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

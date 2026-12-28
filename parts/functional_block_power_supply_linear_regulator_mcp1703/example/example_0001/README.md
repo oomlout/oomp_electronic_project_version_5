@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# MCP1703CB · Example 1
+# Linear regulator · MCP1703CB · Example 1
 
 [functional_block_power_supply_linear_regulator_mcp1703](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · adafruit / adaf_52a5d4
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [CH552 type C Power Delivery · 52a5d4](../../../oomp_project_github_adafruit_ch55xduino_ch552_type_c_power_delivery_current/README.md#inside-the-board) | [B8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=52a5d4&block=B8) | layout_001 | U1, C3, C4 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 52a5d4 B8">](circuit.svg)
+
+Diagram from 52a5d4 · B8. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 52a5d4 | U1 | No bypass capacitor assigned from the available evidence | B8 |
 
 ## Components
 

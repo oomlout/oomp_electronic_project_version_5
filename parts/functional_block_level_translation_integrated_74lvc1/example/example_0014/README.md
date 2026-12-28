@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# 74lvc1 · Example 14
+# 74lvc1 · AiP74LVC1T45GC363.TR · Example 14
 
 [functional_block_level_translation_integrated_74lvc1](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · dangerousprototypes / dang_ac0d97_b144
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [buspirate5_hardware · ac0d97](../../../oomp_project_github_dangerousprototypes_buspirate5_hardware_current/README.md#inside-the-board) | [B144](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ac0d97&block=B144) | layout_001 | U303 | partial |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on ac0d97 B144">](circuit.svg)
+
+Diagram from ac0d97 · B144. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| ac0d97 | U303 · VCCA | Local bypass · C303 0.1uF · +3V3 to GND (inferred, 1.30 mm) | [B165](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ac0d97&block=B165) |
 
 ## Components
 

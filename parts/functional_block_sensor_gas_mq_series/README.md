@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [gas](../functional_block_sensor_gas/README.md) / [mq_series](../functional_block_sensor_gas_mq_series/README.md)
 
-**3 designs** · 41 block occurrences · [Browse numbered examples](example/README.md)
+**3 designs** · 41 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

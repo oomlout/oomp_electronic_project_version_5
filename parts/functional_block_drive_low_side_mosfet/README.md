@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [drive](../functional_block_drive/README.md) / [low_side_mosfet](../functional_block_drive_low_side_mosfet/README.md)
 
-**14 designs** · 14 block occurrences · [Browse numbered examples](example/README.md)
+**14 designs** · 14 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

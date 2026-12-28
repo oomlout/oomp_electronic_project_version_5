@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# AP2112K-3.3 · Example 40
+# Linear regulator · AP2112K-3.3 · Example 40
 
 [functional_block_power_supply_linear_regulator_ap2112k](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -40,6 +40,84 @@ Source · adafruit / adaf_939e98_b5
 | [Adafruit LPS22 · 00896c](../../../oomp_project_github_adafruit_adafruit_lps2_x_pcb_adafruit_lps22_current/README.md#inside-the-board) | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00896c&block=B7) | [layout_020](layout_020/README.md) | U2, C2, C3 | proposed |
 | [Adafruit LPS25 · d97155](../../../oomp_project_github_adafruit_adafruit_lps2_x_pcb_adafruit_lps25_current/README.md#inside-the-board) | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d97155&block=B7) | [layout_021](layout_021/README.md) | U2, C2, C3 | proposed |
 | [Adafruit LPS3 X · 8e6160](../../../oomp_project_github_adafruit_adafruit_lps3_x_pcb_adafruit_lps3_x_current/README.md#inside-the-board) | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8e6160&block=B7) | [layout_021](layout_021/README.md) | U2, C2, C3 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 939e98 B5">](circuit.svg)
+
+Diagram from 939e98 · B5. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 939e98 | U2 · IN | Input bypass · C2 10uF · VCC to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=939e98&block=B5) |
+| 939e98 | U2 · OUT | Output bypass · C3 10uF · 3.3V to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=939e98&block=B5) |
+| dc1e87 | U2 · IN | Input bypass · C2 10uF · VCC to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dc1e87&block=B5) |
+| dc1e87 | U2 · OUT | Output bypass · C3 10uF · 3.3V to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dc1e87&block=B5) |
+| e17050 | U2 · IN | Input bypass · C2 10uF · VCC to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e17050&block=B5) |
+| e17050 | U2 · OUT | Output bypass · C3 10uF · 3.3V to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e17050&block=B5) |
+| aee917 | U2 · IN | Input bypass · C2 10uF · VCC to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aee917&block=B5) |
+| aee917 | U2 · OUT | Output bypass · C3 10uF · 3.3V to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aee917&block=B5) |
+| c22a1f | U2 · IN | Input bypass · C2 10uF · VCC to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c22a1f&block=B5) |
+| c22a1f | U2 · OUT | Output bypass · C3 10uF · 3.3V to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c22a1f&block=B5) |
+| 769e3e | U3 · IN | Input bypass · C4 10uF · VCC to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=769e3e&block=B5) |
+| 769e3e | U3 · OUT | Output bypass · C5 10uF · 3.3V to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=769e3e&block=B5) |
+| 226edc | U3 · IN | Input bypass · C4 10uF · VCC to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=226edc&block=B5) |
+| 226edc | U3 · OUT | Output bypass · C5 10uF · 3.3V to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=226edc&block=B5) |
+| 79e111 | U2 · IN | Input bypass · C2 10uF · VCC to GND | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=79e111&block=B6) |
+| 79e111 | U2 · OUT | Output bypass · C3 10uF · 3.3V to GND | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=79e111&block=B6) |
+| 5ce53e | U2 · IN | Input bypass · C2 10uF · VCC to GND | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5ce53e&block=B6) |
+| 5ce53e | U2 · OUT | Output bypass · C3 10uF · 3.3V to GND | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5ce53e&block=B6) |
+| 34ff80 | U2 · IN | Input bypass · C2 10uF · VCC to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=34ff80&block=B5) |
+| 34ff80 | U2 · OUT | Output bypass · C3 10uF · 3.3V to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=34ff80&block=B5) |
+| 6fb5e4 | U2 · IN | Input bypass · C2 10uF · VCC to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6fb5e4&block=B5) |
+| 6fb5e4 | U2 · OUT | Output bypass · C1 0.1uF · 3.3V to GND (inferred, 1.49 mm) | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6fb5e4&block=B7) |
+| 6fb5e4 | U2 · OUT | Output bypass · C3 10uF · 3.3V to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6fb5e4&block=B5) |
+| 217b5a | U2 · IN | Input bypass · C2 10uF · VCC to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=217b5a&block=B5) |
+| 217b5a | U2 · OUT | Output bypass · C3 10uF · 3.3V to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=217b5a&block=B5) |
+| 768ce9 | U2 · IN | Input bypass · C2 10uF · VCC to GND | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=768ce9&block=B6) |
+| 768ce9 | U2 · OUT | Output bypass · C3 10uF · 3.3V to GND | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=768ce9&block=B6) |
+| cce162 | U2 · IN | Input bypass · C2 10uF · VCC to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cce162&block=B5) |
+| cce162 | U2 · OUT | Output bypass · C3 10uF · 3.3V to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cce162&block=B5) |
+| e84a77 | U2 · IN | Input bypass · C2 10uF · VCC to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e84a77&block=B5) |
+| e84a77 | U2 · OUT | Output bypass · C3 10uF · 3.3V to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e84a77&block=B5) |
+| 0f9569 | U3 · IN | Input bypass · C5 10uF · VCC to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0f9569&block=B5) |
+| 0f9569 | U3 · OUT | Output bypass · C6 10uF · 3.3V to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0f9569&block=B5) |
+| bd32da | U3 · IN | Input bypass · C4 10uF · VCC to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd32da&block=B5) |
+| bd32da | U3 · OUT | Output bypass · C5 10uF · 3.3V to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd32da&block=B5) |
+| fd5ccb | U3 · IN | Input bypass · C4 10uF · VCC to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fd5ccb&block=B5) |
+| fd5ccb | U3 · OUT | Output bypass · C5 10uF · 3.3V to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fd5ccb&block=B5) |
+| 149ef8 | U2 · IN | Input bypass · C2 10uF · VCC to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=149ef8&block=B5) |
+| 149ef8 | U2 · OUT | Output bypass · C3 10uF · 3.3V to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=149ef8&block=B5) |
+| 640186 | U1 · IN | Input bypass · C2 10uF · VCC to GND | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=640186&block=B1) |
+| 640186 | U1 · OUT | Output bypass · C3 10uF · 3.3V to GND | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=640186&block=B1) |
+| ebe5b9 | U1 · IN | Input bypass · C4 10uF · VCC to GND | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ebe5b9&block=B7) |
+| ebe5b9 | U1 · OUT | Output bypass · C5 10uF · 3.3V to GND | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ebe5b9&block=B7) |
+| 78ac17 | U1 · IN | Input bypass · C4 10uF · VCC to GND | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=78ac17&block=B7) |
+| 78ac17 | U1 · OUT | Output bypass · C5 10uF · 3.3V to GND | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=78ac17&block=B7) |
+| 03e6f7 | U2 · IN | Input bypass · C2 10uF · VCC to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=03e6f7&block=B5) |
+| 03e6f7 | U2 · OUT | Output bypass · C3 10uF · 3.3V to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=03e6f7&block=B5) |
+| 603e7e | U2 · IN | Input bypass · C2 10uF · VCC to GND | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=603e7e&block=B6) |
+| 603e7e | U2 · OUT | Output bypass · C3 10uF · 3.3V to GND | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=603e7e&block=B6) |
+| 6972ad | U2 · IN | Input bypass · C2 10uF · VCC to GND | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6972ad&block=B6) |
+| 6972ad | U2 · OUT | Output bypass · C3 10uF · 3.3V to GND | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6972ad&block=B6) |
+| 752be4 | U2 · IN | Input bypass · C2 10uF · VCC to GND | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=752be4&block=B6) |
+| 752be4 | U2 · OUT | Output bypass · C3 10uF · 3.3V to GND | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=752be4&block=B6) |
+| af069c | U3 · IN | Input bypass · C7 10uF · VCC to GND | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=af069c&block=B6) |
+| af069c | U3 · OUT | Output bypass · C8 10uF · 3.3V to GND | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=af069c&block=B6) |
+| e253fa | U2 · IN | Input bypass · C5 10uF · VCC to GND | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e253fa&block=B7) |
+| e253fa | U2 · OUT | Output bypass · C6 10uF · 3.3V to GND | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e253fa&block=B7) |
+| 05e55d | U2 · IN | Input bypass · C5 10uF · VCC to GND | [B8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=05e55d&block=B8) |
+| 05e55d | U2 · OUT | Output bypass · C6 10uF · 3.3V to GND | [B8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=05e55d&block=B8) |
+| b94c7d | U2 · IN | Input bypass · C2 10uF · VCC to GND | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b94c7d&block=B6) |
+| b94c7d | U2 · OUT | Output bypass · C3 10uF · 3.3V to GND | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b94c7d&block=B6) |
+| 00896c | U2 · IN | Input bypass · C2 10uF · VCC to GND | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00896c&block=B7) |
+| 00896c | U2 · OUT | Output bypass · C1 0.1uF · 3.3V to GND (inferred, 3.37 mm) | [B9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00896c&block=B9) |
+| 00896c | U2 · OUT | Output bypass · C3 10uF · 3.3V to GND | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00896c&block=B7) |
+| d97155 | U2 · IN | Input bypass · C2 10uF · VCC to GND | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d97155&block=B7) |
+| d97155 | U2 · OUT | Output bypass · C1 0.1uF · 3.3V to GND (inferred, 3.49 mm) | [B9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d97155&block=B9) |
+| d97155 | U2 · OUT | Output bypass · C3 10uF · 3.3V to GND | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d97155&block=B7) |
+| 8e6160 | U2 · IN | Input bypass · C2 10uF · VCC to GND | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8e6160&block=B7) |
+| 8e6160 | U2 · OUT | Output bypass · C3 10uF · 3.3V to GND | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8e6160&block=B7) |
 
 ## Components
 

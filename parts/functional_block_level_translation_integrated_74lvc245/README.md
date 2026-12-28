@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [level_translation](../functional_block_level_translation/README.md) / [integrated](../functional_block_level_translation_integrated/README.md) / [74lvc245](../functional_block_level_translation_integrated_74lvc245/README.md)
 
-**11 designs** · 17 block occurrences · [Browse numbered examples](example/README.md)
+**11 designs** · 17 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [light](../functional_block_sensor_light/README.md)
 
-**10 designs** · 10 block occurrences · [Browse numbered examples](example/README.md)
+**10 designs** · 10 uses · [Browse numbered examples](example/README.md)
 
 ## More specific functions
 

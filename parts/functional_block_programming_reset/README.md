@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [programming](../functional_block_programming/README.md) / [reset](../functional_block_programming_reset/README.md)
 
-**227 designs** · 307 block occurrences · [Browse numbered examples](example/README.md)
+**227 designs** · 307 uses · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0012/circuit.svg" alt="Circuit from example_0012">](example/example_0012/README.md)
 
 ## More specific functions
 

@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [logic](../functional_block_logic/README.md) / [and_gate](../functional_block_logic_and_gate/README.md)
 
-**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
+**1 design** · 1 use · [Browse numbered examples](example/README.md)
 
 ## Examples
 

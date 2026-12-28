@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# AP2112K-3.3V · Example 139
+# Linear regulator · AP2112K-3.3V · Example 139
 
 [functional_block_power_supply_linear_regulator_ap2112k](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,19 @@ Source · sparkfun / spar_d0f9d9
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Spark Fun RTK Facet L Band Main · d0f9d9](../../../oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_l_band_main_current/README.md#inside-the-board) | [B9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d0f9d9&block=B9) | layout_001 | U12, C26, C8, C25, C27 | partial |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on d0f9d9 B9">](circuit.svg)
+
+Diagram from d0f9d9 · B9. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| d0f9d9 | U12 · IN | Input bypass · C27 1.0uF · VOUT to GND | [B9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d0f9d9&block=B9) |
+| d0f9d9 | U12 · OUT | Output bypass · C25 1.0uF · 3.3V to GND | [B9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d0f9d9&block=B9) |
+| d0f9d9 | U12 · OUT | Output bypass · C26 0.1uF · 3.3V to GND | [B9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d0f9d9&block=B9) |
+| d0f9d9 | U12 · OUT | Output bypass · C8 0.1uF · 3.3V to GND | [B9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d0f9d9&block=B9) |
 
 ## Components
 

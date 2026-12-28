@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# 3.3V · Example 132
+# Linear regulator · 3.3V · Example 132
 
 [functional_block_power_supply_linear_regulator_ap2112k](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,19 @@ Source · sparkfun / spar_bd1177
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Spark Fun GPS ZED F9 K · bd1177](../../../oomp_project_github_sparkfun_spark_fun_gnss_dead_reckoning_zed_f9_k_spark_fun_gps_zed_f9_k_current/README.md#inside-the-board) | [B13](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd1177&block=B13) | layout_001 | U5, C5, C10, C2, C9 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on bd1177 B13">](circuit.svg)
+
+Diagram from bd1177 · B13. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| bd1177 | U5 · IN | Input bypass · C9 1.0uF · VIN to GND | [B13](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd1177&block=B13) |
+| bd1177 | U5 · OUT | Output bypass · C10 1.0uF · 3.3V to GND | [B13](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd1177&block=B13) |
+| bd1177 | U5 · OUT | Output bypass · C2 1.0uF · 3.3V to GND | [B13](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd1177&block=B13) |
+| bd1177 | U5 · OUT | Output bypass · C5 0.1uF · 3.3V to GND | [B13](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd1177&block=B13) |
 
 ## Components
 

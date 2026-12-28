@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [drive](../functional_block_drive/README.md) / [triac](../functional_block_drive_triac/README.md)
 
-**16 designs** · 16 block occurrences · [Browse numbered examples](example/README.md)
+**16 designs** · 16 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

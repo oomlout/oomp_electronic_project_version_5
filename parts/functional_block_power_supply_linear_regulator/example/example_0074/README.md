@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# LM1117 · Example 74
+# Linear regulator · LM1117 · Example 74
 
 [functional_block_power_supply_linear_regulator](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · sparkfun / spar_66fd32
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [tsunami · 66fd32](../../../oomp_project_github_sparkfun_tsunami_tsunami_current/README.md#inside-the-board) | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=66fd32&block=B5) | layout_001 | U1 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 66fd32 B5">](circuit.svg)
+
+Diagram from 66fd32 · B5. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 66fd32 | U1 | No bypass capacitor assigned from the available evidence | B5 |
 
 ## Components
 

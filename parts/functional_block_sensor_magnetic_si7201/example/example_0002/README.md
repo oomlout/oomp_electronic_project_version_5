@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Hall sensor · Example 2
+# Magnetic sensor · SI7201-B-06-IV · Example 2
 
 [functional_block_sensor_magnetic_si7201](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · soldered_electronics / sold_ac9e2d
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Hall Effect Digital Output · ac9e2d](../../../oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_digital_output_hardware_design_sensor_hall_digital_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ac9e2d&block=B1) | layout_001 | U1, C1 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on ac9e2d B1">](circuit.svg)
+
+Diagram from ac9e2d · B1. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| ac9e2d | U1 · VDD | Local bypass · C1 0.1uF · VCC to GND | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ac9e2d&block=B1) |
 
 ## Components
 

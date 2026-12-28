@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [lighting](../functional_block_lighting/README.md) / [led](../functional_block_lighting_led/README.md)
 
-**145 designs** · 378 block occurrences · [Browse numbered examples](example/README.md)
+**145 designs** · 378 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

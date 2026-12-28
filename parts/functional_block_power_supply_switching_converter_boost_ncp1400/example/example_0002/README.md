@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# 5V boost · Example 2
+# Switching converter · NCP1400-5V · Example 2
 
 [functional_block_power_supply_switching_converter_boost_ncp1400](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,17 @@ Source · sparkfun / spar_eefb8e
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Lily Pad Li Power · eefb8e](../../../oomp_project_github_sparkfun_lily_pad_li_power_lily_pad_li_power_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eefb8e&block=B1) | layout_001 | U1, L1, D2, C11, C2, C10 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on eefb8e B1">](circuit.svg)
+
+Diagram from eefb8e · B1. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| eefb8e | U1 · OUT | Output bypass · C10 47uF · Net-(C10-+) to GND | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eefb8e&block=B1) |
+| eefb8e | U1 · OUT | Output bypass · C2 0.1uF · Net-(C10-+) to GND | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eefb8e&block=B1) |
 
 ## Components
 

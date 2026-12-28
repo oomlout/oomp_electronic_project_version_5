@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# PIR supply · Example 1
+# Linear regulator · SE5218 · Example 1
 
 [functional_block_power_supply_linear_regulator_se5218](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,17 @@ Source · soldered_electronics / sold_69b36d
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [PIR Movement Sensor · 69b36d](../../../oomp_project_github_soldered_electronics_pir_movement_sensor_board_hardware_design_sensor_pir_movement_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69b36d&block=B1) | layout_001 | U2, C1, C2, JP1 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 69b36d B1">](circuit.svg)
+
+Diagram from 69b36d · B1. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 69b36d | U2 · VIN | Input bypass · C1 2u2 · Net-(U2-EN) to GND | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69b36d&block=B1) |
+| 69b36d | U2 · VOUT | Output bypass · C2 2u2 · 3V3 to GND | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69b36d&block=B1) |
 
 ## Components
 

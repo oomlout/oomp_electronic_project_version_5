@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# RT9080-3.3 · Example 26
+# Linear regulator · RT9080-3.3 · Example 26
 
 [functional_block_power_supply_linear_regulator_rt9080](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,17 @@ Source · sparkfun / spar_bdaea9
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [SparkFun Thing Plus - ESP32-S3 · bdaea9](../../../oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_s3_spark_fun_thing_plus_esp32_s3_current/README.md#inside-the-board) | [B9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdaea9&block=B9) | layout_001 | U1, C3, C14 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on bdaea9 B9">](circuit.svg)
+
+Diagram from bdaea9 · B9. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| bdaea9 | U1 · VIN | Input bypass · C14 2.2uF · VIN to GND | [B9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdaea9&block=B9) |
+| bdaea9 | U1 · VOUT | Output bypass · C3 10uF · 3.3V_P to GND | [B9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdaea9&block=B9) |
 
 ## Components
 

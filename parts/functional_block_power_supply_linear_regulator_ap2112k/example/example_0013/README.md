@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# AP2112K-3.3 · Example 13
+# Linear regulator · AP2112K-3.3 · Example 13
 
 [functional_block_power_supply_linear_regulator_ap2112k](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,19 @@ Source · adafruit / adaf_2b7d51
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Adafruit QT2040 Trinkey · 2b7d51](../../../oomp_project_github_adafruit_adafruit_trinkey_qt2040_pcb_adafruit_qt2040_trinkey_current/README.md#inside-the-board) | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b7d51&block=B7) | layout_001 | U1, C14, C9, C1, C8 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 2b7d51 B7">](circuit.svg)
+
+Diagram from 2b7d51 · B7. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 2b7d51 | U1 · IN | Input bypass · C1 10uF · +5V to GND | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b7d51&block=B7) |
+| 2b7d51 | U1 · OUT | Output bypass · C14 0.1uF · +3V3 to GND | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b7d51&block=B7) |
+| 2b7d51 | U1 · OUT | Output bypass · C8 10uF · +3V3 to GND | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b7d51&block=B7) |
+| 2b7d51 | U1 · OUT | Output bypass · C9 0.1uF · +3V3 to GND | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b7d51&block=B7) |
 
 ## Components
 

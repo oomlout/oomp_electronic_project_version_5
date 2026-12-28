@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [test](../functional_block_test/README.md) / [contact](../functional_block_test_contact/README.md)
 
-**1,242 designs** · 1,794 block occurrences · [Browse numbered examples](example/README.md)
+**1,242 designs** · 1,794 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

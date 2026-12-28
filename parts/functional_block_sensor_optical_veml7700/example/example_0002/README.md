@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# VEML7700 · Example 2
+# Optical sensor · VEML7700 · Example 2
 
 [functional_block_sensor_optical_veml7700](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · adafruit / adaf_b36a90
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Adafruit VEML7700 · b36a90](../../../oomp_project_github_adafruit_adafruit_veml7700_pcb_adafruit_veml7700_current/README.md#inside-the-board) | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b36a90&block=B4) | layout_001 | IC1, C1 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on b36a90 B4">](circuit.svg)
+
+Diagram from b36a90 · B4. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| b36a90 | IC1 · VDD | Local bypass · C1 0.1uF · 3.3V to GND | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b36a90&block=B4) |
 
 ## Components
 

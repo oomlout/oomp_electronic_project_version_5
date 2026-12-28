@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [lighting](../functional_block_lighting/README.md) / [addressable](../functional_block_lighting_addressable/README.md) / [apa102](../functional_block_lighting_addressable_apa102/README.md)
 
-**17 designs** · 17 block occurrences · [Browse numbered examples](example/README.md)
+**17 designs** · 17 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

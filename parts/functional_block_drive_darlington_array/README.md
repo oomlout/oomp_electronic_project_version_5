@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [drive](../functional_block_drive/README.md) / [darlington_array](../functional_block_drive_darlington_array/README.md)
 
-**4 designs** · 5 block occurrences · [Browse numbered examples](example/README.md)
+**4 designs** · 5 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [indicator](../functional_block_indicator/README.md) / [status](../functional_block_indicator_status/README.md) / [low_battery](../functional_block_indicator_status_low_battery/README.md)
 
-**4 designs** · 4 block occurrences · [Browse numbered examples](example/README.md)
+The indicator makes the state of a supply or signal visible.
+
+**4 designs** · 4 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

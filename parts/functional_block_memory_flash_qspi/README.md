@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [memory](../functional_block_memory/README.md) / [flash](../functional_block_memory_flash/README.md) / [qspi](../functional_block_memory_flash_qspi/README.md)
 
-**6 designs** · 12 block occurrences · [Browse numbered examples](example/README.md)
+**6 designs** · 12 uses · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0002/circuit.svg" alt="Circuit from example_0002">](example/example_0002/README.md)
 
 ## Examples
 

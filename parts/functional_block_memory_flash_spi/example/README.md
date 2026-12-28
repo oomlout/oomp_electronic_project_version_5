@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Spi examples
+# SPI examples
 
 [Parent function](../README.md) · 7 distinct designs · 8 occurrences
 

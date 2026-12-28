@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Uart examples
+# UART examples
 
 [Parent function](../README.md) · 7 distinct designs · 7 occurrences
 

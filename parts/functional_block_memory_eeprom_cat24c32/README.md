@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [memory](../functional_block_memory/README.md) / [eeprom](../functional_block_memory_eeprom/README.md) / [cat24c32](../functional_block_memory_eeprom_cat24c32/README.md)
 
-**4 designs** · 11 block occurrences · [Browse numbered examples](example/README.md)
+**4 designs** · 11 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

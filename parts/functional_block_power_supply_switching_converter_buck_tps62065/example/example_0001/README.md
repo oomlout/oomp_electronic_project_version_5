@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# TPS62065 supply · Example 1
+# Switching converter · TPS62065 · Example 1
 
 [functional_block_power_supply_switching_converter_buck_tps62065](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · sparkfun / spar_0cf8dd
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Pioneer Kit Shield · 0cf8dd](../../../oomp_project_github_sparkfun_pioneer_io_t_kit_shield_pioneer_kit_shield_current/README.md#inside-the-board) | [B2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0cf8dd&block=B2) | layout_001 | U5, L1, C5, C6, C7, R8, R9 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 0cf8dd B2">](circuit.svg)
+
+Diagram from 0cf8dd · B2. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 0cf8dd | U5 | No bypass capacitor assigned from the available evidence | B2 |
 
 ## Components
 

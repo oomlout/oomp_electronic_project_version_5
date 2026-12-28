@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [lighting](../functional_block_lighting/README.md) / [addressable](../functional_block_lighting_addressable/README.md) / [ws2812b](../functional_block_lighting_addressable_ws2812b/README.md)
 
-**37 designs** · 37 block occurrences · [Browse numbered examples](example/README.md)
+**37 designs** · 37 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

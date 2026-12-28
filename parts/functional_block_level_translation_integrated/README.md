@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [level_translation](../functional_block_level_translation/README.md) / [integrated](../functional_block_level_translation_integrated/README.md)
 
-**12 designs** · 13 block occurrences · [Browse numbered examples](example/README.md)
+**12 designs** · 13 uses · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0004/circuit.svg" alt="Circuit from example_0004">](example/example_0004/README.md)
 
 ## More specific functions
 

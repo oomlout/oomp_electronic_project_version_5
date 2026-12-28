@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [display](../functional_block_display/README.md) / [video_overlay](../functional_block_display_video_overlay/README.md) / [max7456](../functional_block_display_video_overlay_max7456/README.md)
 
-**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
+**1 design** · 1 use · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0001/circuit.svg" alt="Circuit from example_0001">](example/example_0001/README.md)
 
 ## Examples
 

@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# LIS3DH · Example 8
+# Motion sensor · LIS3DH · Example 8
 
 [functional_block_sensor_motion_lis3dh](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,17 @@ Source · adafruit / adaf_8dc4e5
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Adafruit Py Badge · 8dc4e5](../../../oomp_project_github_adafruit_adafruit_py_badge_pcb_adafruit_py_badge_current/README.md#inside-the-board) | [B11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8dc4e5&block=B11) | layout_001 | IC4, C14, C2 | partial |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 8dc4e5 B11">](circuit.svg)
+
+Diagram from 8dc4e5 · B11. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 8dc4e5 | IC4 · VDDIO | Local bypass · C14 10uF · +3V3 to GND | [B11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8dc4e5&block=B11) |
+| 8dc4e5 | IC4 · VDD | Local bypass · C2 1uF · +3V3 to GND | [B11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8dc4e5&block=B11) |
 
 ## Components
 

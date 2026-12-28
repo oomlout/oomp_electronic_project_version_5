@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [environmental](../functional_block_sensor_environmental/README.md) / [sgp40](../functional_block_sensor_environmental_sgp40/README.md)
 
-**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
+The sensor measures environmental conditions and makes the readings available to the host.
+
+**3 designs** · 3 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

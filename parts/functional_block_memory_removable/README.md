@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [memory](../functional_block_memory/README.md) / [removable](../functional_block_memory_removable/README.md)
 
-**116 designs** · 143 block occurrences · [Browse numbered examples](example/README.md)
+**116 designs** · 143 uses · [Browse numbered examples](example/README.md)
 
 ## More specific functions
 

@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [input](../functional_block_input/README.md) / [rotary_encoder](../functional_block_input_rotary_encoder/README.md)
 
-**12 designs** · 12 block occurrences · [Browse numbered examples](example/README.md)
+**12 designs** · 12 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

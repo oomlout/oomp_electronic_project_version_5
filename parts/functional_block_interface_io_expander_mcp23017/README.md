@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [interface](../functional_block_interface/README.md) / [io_expander](../functional_block_interface_io_expander/README.md) / [mcp23017](../functional_block_interface_io_expander_mcp23017/README.md)
 
-**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
+**1 design** · 1 use · [Browse numbered examples](example/README.md)
 
 ## Examples
 

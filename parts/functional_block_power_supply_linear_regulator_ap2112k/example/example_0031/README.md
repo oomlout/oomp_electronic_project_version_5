@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# AP2112K-3.3 · Example 31
+# Linear regulator · AP2112K-3.3 · Example 31
 
 [functional_block_power_supply_linear_regulator_ap2112k](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · adafruit / adaf_6c20dd
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Adafruit Circuit Playground · 6c20dd](../../../oomp_project_github_adafruit_adafruit_circuit_playground_pcb_adafruit_circuit_playground_current/README.md#inside-the-board) | [B9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6c20dd&block=B9) | layout_001 | U3, C5 | partial |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 6c20dd B9">](circuit.svg)
+
+Diagram from 6c20dd · B9. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 6c20dd | U3 · IN | Input bypass · C5 1uF · VCC to GND | [B9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6c20dd&block=B9) |
 
 ## Components
 

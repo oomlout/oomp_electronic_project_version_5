@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Bootstrap · Example 18
+# Charge pump · BAV99 · Example 18
 
 [functional_block_power_supply_charge_pump](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · sparkfun / spar_3f2b60
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [L6470 Auto Driver · 3f2b60](../../../oomp_project_github_sparkfun_l6470_auto_driver_l6470_auto_driver_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3f2b60&block=B1) | layout_001 | D1, C5, C6 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 3f2b60 B1">](circuit.svg)
+
+Diagram from 3f2b60 · B1. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 3f2b60 | D1 | No bypass capacitor assigned from the available evidence | B1 |
 
 ## Components
 

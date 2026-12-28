@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [drive](../functional_block_drive/README.md) / [backlight](../functional_block_drive_backlight/README.md)
 
-**43 designs** · 46 block occurrences · [Browse numbered examples](example/README.md)
+**43 designs** · 46 uses · [Browse numbered examples](example/README.md)
 
 ## More specific functions
 

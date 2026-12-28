@@ -6,7 +6,7 @@
 ## More specific functions
 
 - [Lpc](../functional_block_security_trusted_platform_module_lpc/README.md)
-- [Spi](../functional_block_security_trusted_platform_module_spi/README.md)
+- [SPI](../functional_block_security_trusted_platform_module_spi/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

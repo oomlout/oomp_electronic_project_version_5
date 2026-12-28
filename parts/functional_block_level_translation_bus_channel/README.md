@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [level_translation](../functional_block_level_translation/README.md) / [bus_channel](../functional_block_level_translation_bus_channel/README.md)
 
-**19 designs** · 19 block occurrences · [Browse numbered examples](example/README.md)
+**19 designs** · 19 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

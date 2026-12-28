@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# AP2127K-3.3 · Example 11
+# Linear regulator · AP2127K-3.3 · Example 11
 
 [functional_block_power_supply_linear_regulator_ap2127](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
 
@@ -8,6 +8,16 @@ Source · adafruit / adaf_5e9daf
 | Board | Block | Layout | References | Review |
 |---|---|---|---|---|
 | [Adafruit TFT 2.8in Resistive Touchshield · 5e9daf](../../../oomp_project_github_adafruit_adafruit_2_8_tft_shield_v2_pcb_adafruit_tft_2_8in_resistive_touchshield_current/README.md#inside-the-board) | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5e9daf&block=B5) | layout_001 | U1, C5 | proposed |
+
+## Bypass capacitors
+
+[<img src="circuit.svg" width="540" alt="Circuit on 5e9daf B5">](circuit.svg)
+
+Diagram from 5e9daf · B5. [Bypass family](../../../functional_block_power_supply_bypass/README.md). Inferred pairings use rail and pad proximity. Original block assignments are preserved.
+
+| Board | Owner and pin | Connection | Source block |
+|---|---|---|---|
+| 5e9daf | U1 · IN | Input bypass · C5 10uF · +5V to GND | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5e9daf&block=B5) |
 
 ## Components
 

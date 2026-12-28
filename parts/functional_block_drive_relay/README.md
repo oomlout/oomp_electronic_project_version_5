@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [drive](../functional_block_drive/README.md) / [relay](../functional_block_drive_relay/README.md)
 
-**11 designs** · 11 block occurrences · [Browse numbered examples](example/README.md)
+**11 designs** · 11 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

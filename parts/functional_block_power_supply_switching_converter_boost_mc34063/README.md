@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [switching_converter](../functional_block_power_supply_switching_converter/README.md) / [boost](../functional_block_power_supply_switching_converter_boost/README.md) / [mc34063](../functional_block_power_supply_switching_converter_boost_mc34063/README.md)
 
-**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
+A switching converter changes the supply voltage. Compare the energy storage, feedback and filtering around the IC.
+
+**1 design** · 1 use · [Browse numbered examples](example/README.md)
 
 ## Examples
 

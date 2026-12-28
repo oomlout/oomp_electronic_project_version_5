@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [bypass](../functional_block_power_supply_bypass/README.md) / [parallel](../functional_block_power_supply_bypass_parallel/README.md)
 
-**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
+A bypass capacitor sits between a rail and its return. It stores charge locally and cannot generate a supply voltage.
+
+**3 designs** · 3 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

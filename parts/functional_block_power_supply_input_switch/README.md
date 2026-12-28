@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [input_switch](../functional_block_power_supply_input_switch/README.md)
 
-**40 designs** · 46 block occurrences · [Browse numbered examples](example/README.md)
+**40 designs** · 46 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

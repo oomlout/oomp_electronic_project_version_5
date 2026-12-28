@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [drive](../functional_block_drive/README.md) / [series_resistor](../functional_block_drive_series_resistor/README.md)
 
-**55 designs** · 55 block occurrences · [Browse numbered examples](example/README.md)
+**55 designs** · 55 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 

@@ -1,9 +1,9 @@
 <!-- block-examples:start -->
-# Isp
+# ISP
 
 [functional_block](../functional_block/README.md) / [programming](../functional_block_programming/README.md) / [isp](../functional_block_programming_isp/README.md)
 
-**32 designs** · 34 block occurrences · [Browse numbered examples](example/README.md)
+**32 designs** · 34 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 
