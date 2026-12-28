@@ -7,10 +7,16 @@ function:
 function_source: inferred
 complexity: simple
 interface: []
-form_factor:
-- Portrait
-block_part_id: []
-functional_blocks: pending
+form_factor: []
+block_part_id:
+- functional_block_battery_charge_program
+- functional_block_battery_charger_mcp73831
+- functional_block_connector_battery
+- functional_block_connector_castellated
+- functional_block_indicator_activity
+- functional_block_power_supply_load_switch
+- functional_block_power_supply_voltage_divider
+functional_blocks: available
 width: 17.78
 height: 20.701
 components: 13
@@ -58,14 +64,17 @@ status:
     - parts/oomp_project_github_adafruit_adafruit_charger_bff_pcb_adafruit_lipoly_charger_bff_current/oomp_normalized/mcp_assets/routing.json
     next_action: Resolve blank pin nets against the schematic.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_adafruit_adafruit_charger_bff_pcb_adafruit_lipoly_charger_bff_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_adafruit_adafruit_charger_bff_pcb_adafruit_lipoly_charger_bff_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_adafruit_adafruit_charger_bff_pcb_adafruit_lipoly_charger_bff_current/oomp_normalized/presentation/previews/board.webp
     - parts/oomp_project_github_adafruit_adafruit_charger_bff_pcb_adafruit_lipoly_charger_bff_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_adafruit_adafruit_charger_bff_pcb_adafruit_lipoly_charger_bff_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -74,3 +83,10 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Portrait
+connector_standard: []
+component_role:
+- component_role_power_supply_local_bypass_capacitor
+board_pattern:
+- board_pattern_battery_charger

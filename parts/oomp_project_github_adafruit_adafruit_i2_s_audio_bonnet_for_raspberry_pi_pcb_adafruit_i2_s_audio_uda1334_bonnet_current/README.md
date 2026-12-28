@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **20 of 30 eligible references (66.7%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 32 other references. The PCB contains 35 footprints. The last render placed 20 component models.
+OOMP matched **20 of 30 eligible references (66.7%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 32 other references. The PCB contains 35 footprints. The last render placed 20 component models. Check model coverage for Q1, C4, RPI1, U1, U2, FB2, X2, CONN2, FB1, C6.
 
 ### Matched parts
 
@@ -85,44 +85,88 @@ The last fabrication report lists **297 DRC violations** (67 errors and 230 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3ac638) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_i2_s_audio_bonnet_for_raspberry_pi_pcb_adafruit_i2_s_audio_uda1334_bonnet_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [dac](../../navigation/board_pattern/audio/dac/README.md) / [adafruit](../../navigation/board_pattern/audio/dac/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [dac](../../navigation/board_pattern/audio/dac/README.md) / [example_0001](../board_pattern_audio_dac/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit I2 S Audio UDA1334 Bonnet modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit I2 S Audio UDA1334 Bonnet modules">](oomp_normalized/presentation/module_square.svg)
 
-[Audio](#audio-blocks) | [Configuration](#configuration-blocks) | [Power supply](#power-supply-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0246/README.md) · [SPI](../interface_digital_spi/example/example_0099/README.md) · [UART](../interface_digital_uart/example/example_0125/README.md) |
+| [Form factor](../form_factor/README.md) | [Raspberry Pi Bonnet](../form_factor_raspberry_pi_bonnet/example/example_0006/README.md) |
+| [Component role](../component_role/README.md) | [Input bypass capacitor](../component_role_power_supply_input_bypass_capacitor/example/example_0141/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0212/README.md) · [Output bypass capacitor](../component_role_power_supply_output_bypass_capacitor/example/example_0144/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0188/README.md) |
 
-### Audio blocks
+[DAC](#circuit-1) | [Output filter](#circuit-2) | [Mode](#circuit-3) | [Linear regulator](#circuit-4) | [Audio](#circuit-5) | [GPIO header](#circuit-6) | [Return only header](#circuit-7) | [Power header](#circuit-8) | [GPIO header](#circuit-9)
+
+<a name="circuit-1"></a>
+### DAC · U1 · UDA1334ATS
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · UDA1334 DAC](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3ac638&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [dac](../../navigation/functional_block/audio/dac/README.md) / [uda1334](../../navigation/functional_block/audio/dac/uda1334/README.md) / [example_0001](../functional_block_audio_dac_uda1334/example/example_0001/README.md) | U1 UDA1334ATS (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C5 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C14 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · FB1 Ferrite (unmatched) · FB2 Ferrite (unmatched) |
-| [B2 · Left output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3ac638&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [output_filter](../../navigation/functional_block/audio/output_filter/README.md) / [example_0005](../functional_block_audio_output_filter/example/example_0005/README.md) | C6 47uF (unmatched) · [R3 220k](https://oom.lt/electronic_resistor_0603_220000_ohm) · [R4 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [C7 0.01uF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) |
-| [B3 · Right output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3ac638&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [output_filter](../../navigation/functional_block/audio/output_filter/README.md) / [example_0006](../functional_block_audio_output_filter/example/example_0006/README.md) | C4 47uF (unmatched) · [R5 220k](https://oom.lt/electronic_resistor_0603_220000_ohm) · [R6 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [C8 0.01uF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) |
+| [B1 · DAC · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3ac638&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [dac](../../navigation/functional_block/audio/dac/README.md) / [uda1334](../../navigation/functional_block/audio/dac/uda1334/README.md) / [example_0001](../functional_block_audio_dac_uda1334/example/example_0001/README.md)<br>↳ Local bypass · C1 0.1uF · Net-(FB1-P$1) to AGND<br>↳ Local bypass · C3 0.1uF · 3.3V to GND<br>↳ Local bypass · C5 10uF · Net-(FB1-P$1) to AGND | U1 UDA1334ATS (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C5 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C14 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · FB1 Ferrite (unmatched) · FB2 Ferrite (unmatched) |
 
-### Configuration blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B4 · Mute control](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3ac638&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode](../../navigation/functional_block/configuration/mode/README.md) / [example_0007](../functional_block_configuration_mode/example/example_0007/README.md) | Q1  DMG2305 (unmatched) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · SJ2 SOLDERJUMPER_CLOSED (unmatched) |
-
-### Power supply blocks
+<a name="circuit-2"></a>
+### Output filter · 2 × 47uF
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · AP2112-3.3K](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3ac638&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [ap2112](../../navigation/functional_block/power_supply/linear_regulator/ap2112/README.md) / [example_0009](../functional_block_power_supply_linear_regulator_ap2112/example/example_0009/README.md) | U2 AP2112-3.3K (unmatched) · [C11 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C13 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B2 · Output filter · C6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3ac638&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [output_filter](../../navigation/functional_block/audio/output_filter/README.md) / [example_0005](../functional_block_audio_output_filter/example/example_0005/README.md) | C6 47uF (unmatched) · [R3 220k](https://oom.lt/electronic_resistor_0603_220000_ohm) · [R4 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [C7 0.01uF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) |
+| [B3 · Output filter · C4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3ac638&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [output_filter](../../navigation/functional_block/audio/output_filter/README.md) / [example_0006](../functional_block_audio_output_filter/example/example_0006/README.md) | C4 47uF (unmatched) · [R5 220k](https://oom.lt/electronic_resistor_0603_220000_ohm) · [R6 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [C8 0.01uF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) |
 
-### Connector blocks
+<a name="circuit-3"></a>
+### Mode · Q1 ·  DMG2305
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Audio](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3ac638&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [audio](../../navigation/functional_block/connector/audio/README.md) / [example_0010](../functional_block_connector_audio/example/example_0010/README.md) | X2 19269 (unmatched) |
-| [B7 · Audio](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3ac638&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [audio](../../navigation/functional_block/connector/audio/README.md) / [example_0006](../functional_block_connector_audio/example/example_0006/README.md) | CONN2 AUDIO_DUAL_RCA (unmatched) |
-| [B8 · GPIO and clocks](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3ac638&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0332](../functional_block_connector_header/example/example_0332/README.md) | [JP4 HEADER-1X23](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_23_pin) |
-| [B9 · GND taps](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3ac638&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0336](../functional_block_connector_header/example/example_0336/README.md) | [JP1 HEADER-1X2ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
-| [B10 · VDD taps](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3ac638&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0333](../functional_block_connector_header/example/example_0333/README.md) | [JP3 HEADER-1X2ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
-| [B11 · Audio data](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3ac638&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0334](../functional_block_connector_header/example/example_0334/README.md) | [JP5 HEADER-1X2ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
-| [B12 · 5.0V taps](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3ac638&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0335](../functional_block_connector_header/example/example_0335/README.md) | [JP6 HEADER-1X2ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
-| [B13 · Raspberry pi](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3ac638&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [raspberry_pi](../../navigation/functional_block/connector/header/raspberry_pi/README.md) / [example_0003](../functional_block_connector_header_raspberry_pi/example/example_0003/README.md) | RPI1 RASPBERRYPI_BPLUS_BONNET_THMSMT (unmatched) |
+| [B4 · Mode · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3ac638&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode](../../navigation/functional_block/configuration/mode/README.md) / [example_0007](../functional_block_configuration_mode/example/example_0007/README.md) | Q1  DMG2305 (unmatched) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · SJ2 SOLDERJUMPER_CLOSED (unmatched) |
+
+<a name="circuit-4"></a>
+### Linear regulator · U2 · AP2112-3.3K
+
+A linear regulator reduces an input voltage to a regulated output.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3ac638&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [ap2112](../../navigation/functional_block/power_supply/linear_regulator/ap2112/README.md) / [example_0009](../functional_block_power_supply_linear_regulator_ap2112/example/example_0009/README.md)<br>↳ Input bypass · C11 10uF · 5.0V to GND<br>↳ Output bypass · C13 10uF · VDD to GND | U2 AP2112-3.3K (unmatched) · [C11 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C13 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+<a name="circuit-5"></a>
+### Audio · 19269 · AUDIO_DUAL_RCA
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Audio · X2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3ac638&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [audio](../../navigation/functional_block/connector/audio/README.md) / [example_0010](../functional_block_connector_audio/example/example_0010/README.md) | X2 19269 (unmatched) |
+| [B7 · Audio · CONN2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3ac638&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [audio](../../navigation/functional_block/connector/audio/README.md) / [example_0006](../functional_block_connector_audio/example/example_0006/README.md) | CONN2 AUDIO_DUAL_RCA (unmatched) |
+
+<a name="circuit-6"></a>
+### GPIO header · 23 pads · 2.54 mm · 2 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · GPIO header · JP4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3ac638&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0332](../functional_block_connector_header/example/example_0332/README.md)<br>JP4 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/gpio/header/2_54_mm/README.md) | [JP4 HEADER-1X23](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_23_pin) |
+| [B11 · GPIO header · JP5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3ac638&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0334](../functional_block_connector_header/example/example_0334/README.md)<br>JP5 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/gpio/header/2_54_mm/README.md) | [JP5 HEADER-1X2ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+
+<a name="circuit-7"></a>
+### Return only header · JP1 · 2 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · Return only header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3ac638&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0336](../functional_block_connector_header/example/example_0336/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [ground](../../navigation/functional_block/connector/ground/README.md) / [header](../../navigation/functional_block/connector/ground/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/ground/header/2_54_mm/README.md) | [JP1 HEADER-1X2ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+
+<a name="circuit-8"></a>
+### Power header · 2 × 2 pads · 2.54 mm
+
+The connector carries power.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · Power header · JP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3ac638&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0333](../functional_block_connector_header/example/example_0333/README.md)<br>JP3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [header](../../navigation/functional_block/connector/power/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power/header/2_54_mm/README.md) | [JP3 HEADER-1X2ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+| [B12 · Power header · JP6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3ac638&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0335](../functional_block_connector_header/example/example_0335/README.md)<br>JP6 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [header](../../navigation/functional_block/connector/power/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power/header/2_54_mm/README.md) | [JP6 HEADER-1X2ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+
+<a name="circuit-9"></a>
+### GPIO header · RPI1 · 82 pads
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B13 · GPIO header · RPI1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3ac638&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [raspberry_pi](../../navigation/functional_block/connector/header/raspberry_pi/README.md) / [example_0003](../functional_block_connector_header_raspberry_pi/example/example_0003/README.md)<br>RPI1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) | RPI1 RASPBERRYPI_BPLUS_BONNET_THMSMT (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

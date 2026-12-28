@@ -53,37 +53,60 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a36d49) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_lsm303_pcb_adafruit_lsm303_dlhc_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [adafruit](../../navigation/board_pattern/sensor_breakout/i2c/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0211](../board_pattern_sensor_breakout_i2c/example/example_0211/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit LSM303 DLHC modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit LSM303 DLHC modules">](oomp_normalized/presentation/module_square.svg)
 
-[Sensor](#sensor-blocks) | [Level translation](#level-translation-blocks) | [Power supply](#power-supply-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0651/README.md) |
+| [Component role](../component_role/README.md) | [I²C bus pull-up resistor](../component_role_communication_i2c_bus_pull_up_resistor/example/example_0300/README.md) · [Input bypass capacitor](../component_role_power_supply_input_bypass_capacitor/example/example_0367/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0588/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0514/README.md) |
 
-### Sensor blocks
+[Motion sensor](#circuit-1) | [Bus channel](#circuit-2) | [Linear regulator](#circuit-3) | [I²C header](#circuit-4) | [VDD rail bypass](#circuit-5)
+
+<a name="circuit-1"></a>
+### Motion sensor · U1 · LSM303DLHC
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Motion sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a36d49&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [lsm303dlhc](../../navigation/functional_block/sensor/motion/lsm303dlhc/README.md) / [example_0002](../functional_block_sensor_motion_lsm303dlhc/example/example_0002/README.md) | U1 LSM303DLHC (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C3 4.70µF](https://oom.lt/electronic_capacitor_0805_4_7_micro_farad) · [C4 0.22µF](https://oom.lt/electronic_capacitor_0805_220_nano_farad) |
+| [B1 · Motion sensor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a36d49&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [lsm303dlhc](../../navigation/functional_block/sensor/motion/lsm303dlhc/README.md) / [example_0002](../functional_block_sensor_motion_lsm303dlhc/example/example_0002/README.md)<br>↳ Local bypass · C2 0.1uF · VDD to GND | U1 LSM303DLHC (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C3 4.70µF](https://oom.lt/electronic_capacitor_0805_4_7_micro_farad) · [C4 0.22µF](https://oom.lt/electronic_capacitor_0805_220_nano_farad) |
 
-### Level translation blocks
+<a name="circuit-2"></a>
+### Bus channel · 2 × BSS138
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Data channel](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a36d49&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [mosfet](../../navigation/functional_block/level_translation/mosfet/README.md) / [bus_channel](../../navigation/functional_block/level_translation/mosfet/bus_channel/README.md) / [example_0041](../functional_block_level_translation_mosfet_bus_channel/example/example_0041/README.md) | [Q1 BSS138](https://oom.lt/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138) · [R3 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
-| [B3 · Clock channel](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a36d49&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [mosfet](../../navigation/functional_block/level_translation/mosfet/README.md) / [bus_channel](../../navigation/functional_block/level_translation/mosfet/bus_channel/README.md) / [example_0042](../functional_block_level_translation_mosfet_bus_channel/example/example_0042/README.md) | [Q2 BSS138](https://oom.lt/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138) · [R4 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R1 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
-
-### Power supply blocks
+The MOSFET circuit connects signals that use different logic voltages.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · RT9193](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a36d49&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [rt9193](../../navigation/functional_block/power_supply/linear_regulator/rt9193/README.md) / [example_0004](../functional_block_power_supply_linear_regulator_rt9193/example/example_0004/README.md) | U2 RT9193 (unmatched) · [C5 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
-| [B6 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a36d49&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0576](../functional_block_power_supply_bypass/example/example_0576/README.md) | [C1 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B2 · Bus channel · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a36d49&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [mosfet](../../navigation/functional_block/level_translation/mosfet/README.md) / [bus_channel](../../navigation/functional_block/level_translation/mosfet/bus_channel/README.md) / [example_0041](../functional_block_level_translation_mosfet_bus_channel/example/example_0041/README.md) | [Q1 BSS138](https://oom.lt/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138) · [R3 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B3 · Bus channel · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a36d49&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [mosfet](../../navigation/functional_block/level_translation/mosfet/README.md) / [bus_channel](../../navigation/functional_block/level_translation/mosfet/bus_channel/README.md) / [example_0042](../functional_block_level_translation_mosfet_bus_channel/example/example_0042/README.md) | [Q2 BSS138](https://oom.lt/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138) · [R4 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R1 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
 
-### Connector blocks
+<a name="circuit-3"></a>
+### Linear regulator · U2 · RT9193
+
+A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Motion bus](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a36d49&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0793](../functional_block_connector_header/example/example_0793/README.md) | [JP1 HEADER-1X876MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+| [B4 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a36d49&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [rt9193](../../navigation/functional_block/power_supply/linear_regulator/rt9193/README.md) / [example_0004](../functional_block_power_supply_linear_regulator_rt9193/example/example_0004/README.md)<br>↳ Input bypass · C5 10µF · VIN to GND | U2 RT9193 (unmatched) · [C5 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+<a name="circuit-4"></a>
+### I²C header · JP1 · 8 pads · 2.54 mm
+
+This connector exposes the I²C clock and data lines.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · I²C header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a36d49&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0793](../functional_block_connector_header/example/example_0793/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [header](../../navigation/functional_block/connector/i2c/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/i2c/header/2_54_mm/README.md) | [JP1 HEADER-1X876MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+
+<a name="circuit-5"></a>
+### VDD rail bypass · C1 · 10µF
+
+A bypass capacitor sits between a rail and its return.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · VDD rail bypass · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a36d49&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0576](../functional_block_power_supply_bypass/example/example_0576/README.md) | [C1 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

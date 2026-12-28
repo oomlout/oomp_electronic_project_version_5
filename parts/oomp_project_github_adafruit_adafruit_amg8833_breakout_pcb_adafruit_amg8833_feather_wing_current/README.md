@@ -55,51 +55,83 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=af4803) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_amg8833_breakout_pcb_adafruit_amg8833_feather_wing_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [adafruit](../../navigation/board_pattern/sensor_breakout/i2c/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0230](../board_pattern_sensor_breakout_i2c/example/example_0230/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit AMG8833 Feather Wing modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit AMG8833 Feather Wing modules">](oomp_normalized/presentation/module_square.svg)
 
-[Sensor](#sensor-blocks) | [Configuration](#configuration-blocks) | [Communication](#communication-blocks) | [Connector](#connector-blocks) | [Power supply](#power-supply-blocks) | [Programming](#programming-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0705/README.md) · [SPI](../interface_digital_spi/example/example_0308/README.md) · [UART](../interface_digital_uart/example/example_0370/README.md) |
+| [Form factor](../form_factor/README.md) | [FeatherWing](../form_factor_feather_wing/example/example_0030/README.md) |
+| [Component role](../component_role/README.md) | [I²C bus pull-up resistor](../component_role_communication_i2c_bus_pull_up_resistor/example/example_0329/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0644/README.md) · [Reset switch](../component_role_programming_reset_switch/example/example_0224/README.md) |
 
-### Sensor blocks
+[Thermal sensor](#circuit-1) | [Address](#circuit-2) | [Pullups · I²C](#circuit-3) | [Output pullup](#circuit-4) | [GPIO header](#circuit-5) | [Data only header](#circuit-6) | [GPIO header](#circuit-7) | [VCC rail bypass](#circuit-8) | [Reset](#circuit-9)
+
+<a name="circuit-1"></a>
+### Thermal sensor · U1 · AMG8833
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Thermal array](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=af4803&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [thermal](../../navigation/functional_block/sensor/thermal/README.md) / [infrared_array](../../navigation/functional_block/sensor/thermal/infrared_array/README.md) / [amg8833](../../navigation/functional_block/sensor/thermal/infrared_array/amg8833/README.md) / [example_0003](../functional_block_sensor_thermal_infrared_array_amg8833/example/example_0003/README.md) | U1 AMG8833 (unmatched) · [C3 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [R1 22 1%](https://oom.lt/electronic_resistor_0805_22_ohm) · [C4 2.2uF](https://oom.lt/electronic_capacitor_0805_2_2_micro_farad) · [C6 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
+| [B1 · Thermal sensor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=af4803&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [thermal](../../navigation/functional_block/sensor/thermal/README.md) / [infrared_array](../../navigation/functional_block/sensor/thermal/infrared_array/README.md) / [amg8833](../../navigation/functional_block/sensor/thermal/infrared_array/amg8833/README.md) / [example_0003](../functional_block_sensor_thermal_infrared_array_amg8833/example/example_0003/README.md)<br>↳ Local bypass · C6 0.1uF · VCC to GND | U1 AMG8833 (unmatched) · [C3 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [R1 22 1%](https://oom.lt/electronic_resistor_0805_22_ohm) · [C4 2.2uF](https://oom.lt/electronic_capacitor_0805_2_2_micro_farad) · [C6 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
 
-### Configuration blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Address](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=af4803&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0087](../functional_block_configuration_address/example/example_0087/README.md) | SJ1 ADDR (unmatched) · [R5 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
-| [B4 · Output pullup](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=af4803&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [output_pullup](../../navigation/functional_block/configuration/output_pullup/README.md) / [example_0006](../functional_block_configuration_output_pullup/example/example_0006/README.md) | [R3 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
-
-### Communication blocks
+<a name="circuit-2"></a>
+### Address · SJ1 · ADDR
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=af4803&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0008](../functional_block_communication_i2c_pullups/example/example_0008/README.md) | [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R4 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B2 · Address · SJ1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=af4803&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0087](../functional_block_configuration_address/example/example_0087/README.md) | SJ1 ADDR (unmatched) · [R5 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B5 · Feather bus](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=af4803&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0897](../functional_block_connector_header/example/example_0897/README.md) | [JP4 HEADER-1X12](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_12_pin) |
-| [B6 · Feather I/O](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=af4803&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0898](../functional_block_connector_header/example/example_0898/README.md) | [JP3 HEADER-1X16ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_16_pin) |
-| [B7 · Thermal alert](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=af4803&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0899](../functional_block_connector_header/example/example_0899/README.md) | [JP1 HEADER-1X1ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
-| [B8 · Feather](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=af4803&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [feather](../../navigation/functional_block/connector/header/feather/README.md) / [example_0018](../functional_block_connector_header_feather/example/example_0018/README.md) | MS1 FEATHERWING (unmatched) |
-
-### Power supply blocks
+<a name="circuit-3"></a>
+### Pullups · I²C · R2 · 10K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B9 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=af4803&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0680](../functional_block_power_supply_bypass/example/example_0680/README.md) | [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B3 · Pullups · I²C · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=af4803&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0008](../functional_block_communication_i2c_pullups/example/example_0008/README.md) | [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R4 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
 
-### Programming blocks
+<a name="circuit-4"></a>
+### Output pullup · R3 · 10K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B10 · Reset](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=af4803&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0068](../functional_block_programming_reset/example/example_0068/README.md) | SW1 SWITCH_TACT_SMT4.6X2.8 (unmatched) |
+| [B4 · Output pullup · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=af4803&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [output_pullup](../../navigation/functional_block/configuration/output_pullup/README.md) / [example_0006](../functional_block_configuration_output_pullup/example/example_0006/README.md) | [R3 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+
+<a name="circuit-5"></a>
+### GPIO header · 12 pads · 2.54 mm · 16 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · GPIO header · JP4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=af4803&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0897](../functional_block_connector_header/example/example_0897/README.md)<br>JP4 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/gpio/header/2_54_mm/README.md) | [JP4 HEADER-1X12](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_12_pin) |
+| [B6 · GPIO header · JP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=af4803&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0898](../functional_block_connector_header/example/example_0898/README.md)<br>JP3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/gpio/header/2_54_mm/README.md) | [JP3 HEADER-1X16ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_16_pin) |
+
+<a name="circuit-6"></a>
+### Data only header · JP1 · 1 pads
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Data only header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=af4803&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0899](../functional_block_connector_header/example/example_0899/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) | [JP1 HEADER-1X1ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+
+<a name="circuit-7"></a>
+### GPIO header · MS1 · 30 pads
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · GPIO header · MS1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=af4803&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [feather](../../navigation/functional_block/connector/header/feather/README.md) / [example_0018](../functional_block_connector_header_feather/example/example_0018/README.md)<br>MS1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) | MS1 FEATHERWING (unmatched) |
+
+<a name="circuit-8"></a>
+### VCC rail bypass · C1 · 10uF
+
+A bypass capacitor sits between a rail and its return.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · VCC rail bypass · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=af4803&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0680](../functional_block_power_supply_bypass/example/example_0680/README.md) | [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+<a name="circuit-9"></a>
+### Reset · SW1 · SWITCH_TACT_SMT4.6X2.8
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · Reset · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=af4803&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0068](../functional_block_programming_reset/example/example_0068/README.md) | SW1 SWITCH_TACT_SMT4.6X2.8 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

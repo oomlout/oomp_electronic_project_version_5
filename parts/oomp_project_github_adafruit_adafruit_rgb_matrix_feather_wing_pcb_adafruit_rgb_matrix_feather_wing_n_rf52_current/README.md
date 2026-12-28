@@ -55,37 +55,86 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=922455) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_rgb_matrix_feather_wing_pcb_adafruit_rgb_matrix_feather_wing_n_rf52_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [parallel](../../navigation/board_pattern/display_breakout/parallel/README.md) / [adafruit](../../navigation/board_pattern/display_breakout/parallel/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [parallel](../../navigation/board_pattern/display_breakout/parallel/README.md) / [example_0004](../board_pattern_display_breakout_parallel/example/example_0004/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit RGB Matrix Feather Wing n RF52 modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit RGB Matrix Feather Wing n RF52 modules">](oomp_normalized/presentation/module_square.svg)
 
-[Power supply](#power-supply-blocks) | [Connector](#connector-blocks) | [Programming](#programming-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0590/README.md) · [SPI](../interface_digital_spi/example/example_0257/README.md) |
+| [Form factor](../form_factor/README.md) | [FeatherWing](../form_factor_feather_wing/example/example_0024/README.md) |
+| [Component role](../component_role/README.md) | [Input bypass capacitor](../component_role_power_supply_input_bypass_capacitor/example/example_0326/README.md) · [Output bypass capacitor](../component_role_power_supply_output_bypass_capacitor/example/example_0349/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0453/README.md) · [Reset switch](../component_role_programming_reset_switch/example/example_0184/README.md) |
 
-### Power supply blocks
+[Linear regulator](#circuit-1) | [GPIO header](#circuit-2) | [Data only header](#circuit-3) | [Data only header](#circuit-4) | [Power and data header](#circuit-5) | [Power](#circuit-6) | [Terminal](#circuit-7) | [MOSFET](#circuit-8) | [Reset](#circuit-9)
+
+<a name="circuit-1"></a>
+### Linear regulator · IC2 · AP2112K-3.3
+
+A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Matrix regulator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=922455&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [ap2112k](../../navigation/functional_block/power_supply/linear_regulator/ap2112k/README.md) / [example_0039](../functional_block_power_supply_linear_regulator_ap2112k/example/example_0039/README.md) | [IC2 AP2112K-3.3](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) · [C6 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C7 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
-| [B10 · Mosfet](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=922455&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [mosfet](../../navigation/functional_block/power_supply/mosfet/README.md) / [example_0001](../functional_block_power_supply_mosfet/example/example_0001/README.md) | Q2 AON7401 (unmatched) |
+| [B1 · Linear regulator · IC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=922455&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [ap2112k](../../navigation/functional_block/power_supply/linear_regulator/ap2112k/README.md) / [example_0039](../functional_block_power_supply_linear_regulator_ap2112k/example/example_0039/README.md)<br>↳ Input bypass · C6 10uF · +5V to GND<br>↳ Output bypass · C7 10uF · +3V3 to GND | [IC2 AP2112K-3.3](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) · [C6 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C7 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Matrix host row](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=922455&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0715](../functional_block_connector_header/example/example_0715/README.md) | [JP1 HEADER-1X12](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_12_pin) |
-| [B3 · Matrix host row](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=922455&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0716](../functional_block_connector_header/example/example_0716/README.md) | [JP4 HEADER-1X16ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_16_pin) |
-| [B4 · Matrix row 1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=922455&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0077](../functional_block_connector_header/example/example_0077/README.md) | [JP2 HEADER-1X870MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
-| [B5 · Matrix row 2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=922455&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0078](../functional_block_connector_header/example/example_0078/README.md) | [JP3 HEADER-1X870MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
-| [B6 · Matrix output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=922455&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0079](../functional_block_connector_header/example/example_0079/README.md) | JP15 Shrouded 2x8 (unmatched) |
-| [B7 · Feather](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=922455&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [feather](../../navigation/functional_block/connector/header/feather/README.md) / [example_0014](../functional_block_connector_header_feather/example/example_0014/README.md) | MS1 FEATHERWING (unmatched) |
-| [B8 · Power](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=922455&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [example_0007](../functional_block_connector_power/example/example_0007/README.md) | X1 2.1mm (unmatched) |
-| [B9 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=922455&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0082](../functional_block_connector_terminal/example/example_0082/README.md) | X2 5.08mm (unmatched) |
-
-### Programming blocks
+<a name="circuit-2"></a>
+### GPIO header · 12 pads · 2.54 mm · 16 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B11 · Reset](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=922455&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0059](../functional_block_programming_reset/example/example_0059/README.md) | SW1 KMR2 (unmatched) |
+| [B2 · GPIO header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=922455&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0715](../functional_block_connector_header/example/example_0715/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/gpio/header/2_54_mm/README.md) | [JP1 HEADER-1X12](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_12_pin) |
+| [B3 · GPIO header · JP4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=922455&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0716](../functional_block_connector_header/example/example_0716/README.md)<br>JP4 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/gpio/header/2_54_mm/README.md) | [JP4 HEADER-1X16ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_16_pin) |
+
+<a name="circuit-3"></a>
+### Data only header · 2 × 8 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Data only header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=922455&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0077](../functional_block_connector_header/example/example_0077/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/data/header/2_54_mm/README.md) | [JP2 HEADER-1X870MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+| [B5 · Data only header · JP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=922455&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0078](../functional_block_connector_header/example/example_0078/README.md)<br>JP3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/data/header/2_54_mm/README.md) | [JP3 HEADER-1X870MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+
+<a name="circuit-4"></a>
+### Data only header · JP15 · 2 × 8 · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Data only header · JP15](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=922455&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0079](../functional_block_connector_header/example/example_0079/README.md)<br>JP15 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/data/header/2_54_mm/README.md) / [dual_row](../../navigation/functional_block/connector/data/header/2_54_mm/dual_row/README.md) | JP15 Shrouded 2x8 (unmatched) |
+
+<a name="circuit-5"></a>
+### Power and data header · MS1 · 30 pads
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Power and data header · MS1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=922455&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [feather](../../navigation/functional_block/connector/header/feather/README.md) / [example_0014](../functional_block_connector_header_feather/example/example_0014/README.md)<br>MS1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) | MS1 FEATHERWING (unmatched) |
+
+<a name="circuit-6"></a>
+### Power · X1 · 2.1mm
+
+The connector carries power.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Power · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=922455&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [example_0007](../functional_block_connector_power/example/example_0007/README.md) | X1 2.1mm (unmatched) |
+
+<a name="circuit-7"></a>
+### Terminal · X2 · 5.08mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · Terminal · X2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=922455&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0082](../functional_block_connector_terminal/example/example_0082/README.md) | X2 5.08mm (unmatched) |
+
+<a name="circuit-8"></a>
+### MOSFET · Q2 · AON7401
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · MOSFET · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=922455&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [mosfet](../../navigation/functional_block/power_supply/mosfet/README.md) / [example_0001](../functional_block_power_supply_mosfet/example/example_0001/README.md) | Q2 AON7401 (unmatched) |
+
+<a name="circuit-9"></a>
+### Reset · SW1 · KMR2
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B11 · Reset · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=922455&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0059](../functional_block_programming_reset/example/example_0059/README.md) | SW1 KMR2 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

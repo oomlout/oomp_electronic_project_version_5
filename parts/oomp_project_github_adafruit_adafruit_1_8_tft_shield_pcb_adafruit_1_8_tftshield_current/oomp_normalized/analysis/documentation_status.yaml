@@ -8,11 +8,21 @@ function:
 function_source: inferred
 complexity: moderate
 interface:
-- SPI
+- interface_digital_spi
 form_factor:
-- Landscape
-block_part_id: []
-functional_blocks: pending
+- form_factor_arduino_uno
+block_part_id:
+- functional_block_connector_arduino
+- functional_block_connector_header
+- functional_block_display_panel_tft
+- functional_block_drive_backlight
+- functional_block_input_joystick
+- functional_block_input_switch
+- functional_block_level_translation_integrated_4050
+- functional_block_memory_removable
+- functional_block_power_supply_bypass
+- functional_block_power_supply_linear_regulator_rt9193
+functional_blocks: available
 width: 68.58
 height: 53.34
 components: 27
@@ -64,14 +74,17 @@ status:
     - parts/oomp_project_github_adafruit_adafruit_1_8_tft_shield_pcb_adafruit_1_8_tftshield_current/oomp_normalized/mcp_assets/routing.json
     next_action: Cross-check connector numbering, signal roles and supplies against schematic pins.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_adafruit_adafruit_1_8_tft_shield_pcb_adafruit_1_8_tftshield_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_adafruit_adafruit_1_8_tft_shield_pcb_adafruit_1_8_tftshield_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_adafruit_adafruit_1_8_tft_shield_pcb_adafruit_1_8_tftshield_current/oomp_normalized/presentation/previews/board.webp
     - parts/oomp_project_github_adafruit_adafruit_1_8_tft_shield_pcb_adafruit_1_8_tftshield_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_adafruit_adafruit_1_8_tft_shield_pcb_adafruit_1_8_tftshield_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -80,3 +93,13 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Landscape
+connector_standard:
+- connector_standard_expansion_arduino_uno
+component_role:
+- component_role_power_supply_input_bypass_capacitor
+- component_role_power_supply_output_bypass_capacitor
+- component_role_power_supply_regulating_element
+board_pattern:
+- board_pattern_display_shield_spi

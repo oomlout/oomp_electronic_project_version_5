@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **7 of 8 eligible references (87.5%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 12 other references. The PCB contains 12 footprints. The last render placed 5 component models.
+OOMP matched **7 of 8 eligible references (87.5%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 12 other references. The PCB contains 12 footprints. The last render placed 5 component models. Check model coverage for IC1. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -74,23 +74,30 @@ The last fabrication report lists **221 DRC violations** (3 errors and 218 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d66589) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_i2_s_microphone_breakout_pcb_adafruit_i2_s_mic_spk0415_hm4_h_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [adafruit](../../navigation/board_pattern/audio/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0042](../board_pattern_audio/example/example_0042/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit I2 S Mic SPK0415 HM4 H modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit I2 S Mic SPK0415 HM4 H modules">](oomp_normalized/presentation/module_square.svg)
 
-[Audio](#audio-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²S](../interface_audio_i2s/example/example_0026/README.md) |
+| [Component role](../component_role/README.md) | [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0769/README.md) |
 
-### Audio blocks
+[Microphone](#circuit-1) | [I²S header](#circuit-2)
+
+<a name="circuit-1"></a>
+### Microphone · IC1 · MIC_I2S_SPH0645
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · I2S microphone](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d66589&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [microphone](../../navigation/functional_block/audio/microphone/README.md) / [example_0015](../functional_block_audio_microphone/example/example_0015/README.md) | IC1 MIC_I2S_SPH0645 (unmatched) · [R1 68](https://oom.lt/electronic_resistor_0603_68_ohm) · [R2 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C2 220pF](https://oom.lt/electronic_capacitor_0805_220_pico_farad) · [C4 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
+| [B1 · Microphone · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d66589&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [microphone](../../navigation/functional_block/audio/microphone/README.md) / [example_0015](../functional_block_audio_microphone/example/example_0015/README.md)<br>↳ Local bypass · C2 220pF · VDD to GND<br>↳ Local bypass · C4 1uF · VDD to GND | IC1 MIC_I2S_SPH0645 (unmatched) · [R1 68](https://oom.lt/electronic_resistor_0603_68_ohm) · [R2 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C2 220pF](https://oom.lt/electronic_capacitor_0805_220_pico_farad) · [C4 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
 
-### Connector blocks
+<a name="circuit-2"></a>
+### I²S header · JP2 · 6 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · I²S microphone](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d66589&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0216](../functional_block_connector_header/example/example_0216/README.md) | [JP2 HEADER-1X6ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B2 · I²S header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d66589&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0216](../functional_block_connector_header/example/example_0216/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2s](../../navigation/functional_block/connector/i2s/README.md) / [header](../../navigation/functional_block/connector/i2s/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/i2s/header/2_54_mm/README.md) | [JP2 HEADER-1X6ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

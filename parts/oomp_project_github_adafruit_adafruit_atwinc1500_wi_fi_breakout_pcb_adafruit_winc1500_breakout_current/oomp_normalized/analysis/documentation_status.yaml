@@ -6,12 +6,20 @@ function:
 - breakout
 function_source: inferred
 complexity: moderate
-interface: []
-form_factor:
-- breakout
-- Landscape
-block_part_id: []
-functional_blocks: pending
+interface:
+- interface_digital_spi
+- interface_digital_uart
+form_factor: []
+block_part_id:
+- functional_block_analog_rail_bias
+- functional_block_communication_radio_wifi_winc1500
+- functional_block_configuration_resistor_network
+- functional_block_connector_header
+- functional_block_indicator_status
+- functional_block_level_translation_integrated_74lvc245
+- functional_block_power_supply_bypass
+- functional_block_power_supply_linear_regulator_ap2112
+functional_blocks: available
 width: 33.02
 height: 27.94
 components: 16
@@ -67,14 +75,17 @@ status:
     - parts/oomp_project_github_adafruit_adafruit_atwinc1500_wi_fi_breakout_pcb_adafruit_winc1500_breakout_current/oomp_normalized/mcp_assets/routing.json
     next_action: Cross-check connector numbering, signal roles and supplies against schematic pins.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_adafruit_adafruit_atwinc1500_wi_fi_breakout_pcb_adafruit_winc1500_breakout_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_adafruit_adafruit_atwinc1500_wi_fi_breakout_pcb_adafruit_winc1500_breakout_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_adafruit_adafruit_atwinc1500_wi_fi_breakout_pcb_adafruit_winc1500_breakout_current/oomp_normalized/presentation/previews/survey.webp
     - parts/oomp_project_github_adafruit_adafruit_atwinc1500_wi_fi_breakout_pcb_adafruit_winc1500_breakout_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_adafruit_adafruit_atwinc1500_wi_fi_breakout_pcb_adafruit_winc1500_breakout_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -83,3 +94,14 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Landscape
+connector_standard: []
+component_role:
+- component_role_indicator_led
+- component_role_power_supply_input_bypass_capacitor
+- component_role_power_supply_output_bypass_capacitor
+- component_role_power_supply_regulating_element
+- component_role_programming_reset_bias_resistor
+board_pattern:
+- board_pattern_interface_wifi

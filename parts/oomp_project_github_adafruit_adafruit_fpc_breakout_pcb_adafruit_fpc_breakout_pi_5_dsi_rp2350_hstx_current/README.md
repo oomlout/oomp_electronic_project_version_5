@@ -46,18 +46,31 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d66e53) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_fpc_breakout_pcb_adafruit_fpc_breakout_pi_5_dsi_rp2350_hstx_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [flex](../../navigation/board_pattern/passive_adapter/flex/README.md) / [adafruit](../../navigation/board_pattern/passive_adapter/flex/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [flex](../../navigation/board_pattern/passive_adapter/flex/README.md) / [example_0001](../board_pattern_passive_adapter_flex/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit FPC Breakout Pi 5 DSI RP2350 HSTX modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit FPC Breakout Pi 5 DSI RP2350 HSTX modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0852/README.md) |
 
-### Connector blocks
+[Flex](#circuit-1) | [I²C header](#circuit-2)
+
+<a name="circuit-1"></a>
+### Flex · CN1 · 22p BOTTOM 0.5mm FPC
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Flex](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d66e53&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [flex](../../navigation/functional_block/connector/flex/README.md) / [example_0010](../functional_block_connector_flex/example/example_0010/README.md) | CN1 22p BOTTOM 0.5mm FPC (unmatched) |
-| [B2 · I²C access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d66e53&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1089](../functional_block_connector_header/example/example_1089/README.md) | [JP1 HEADER-1X17](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_17_pin) |
+| [B1 · Flex · CN1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d66e53&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [flex](../../navigation/functional_block/connector/flex/README.md) / [example_0010](../functional_block_connector_flex/example/example_0010/README.md) | CN1 22p BOTTOM 0.5mm FPC (unmatched) |
+
+<a name="circuit-2"></a>
+### I²C header · JP1 · 17 pads · 2.54 mm
+
+This connector exposes the I²C clock and data lines.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · I²C header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d66e53&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1089](../functional_block_connector_header/example/example_1089/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [header](../../navigation/functional_block/connector/i2c/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/i2c/header/2_54_mm/README.md) | [JP1 HEADER-1X17](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_17_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

@@ -48,35 +48,45 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b16ac0) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_fram_breakout_pcb_adafruit_spi_fram_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [memory](../../navigation/board_pattern/memory/README.md) / [spi](../../navigation/board_pattern/memory/spi/README.md) / [adafruit](../../navigation/board_pattern/memory/spi/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [memory](../../navigation/board_pattern/memory/README.md) / [spi](../../navigation/board_pattern/memory/spi/README.md) / [example_0004](../board_pattern_memory_spi/example/example_0004/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit SPI FRAM modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit SPI FRAM modules">](oomp_normalized/presentation/module_square.svg)
 
-[Analog](#analog-blocks) | [Connector](#connector-blocks) | [Memory](#memory-blocks) | [Power supply](#power-supply-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [SPI](../interface_digital_spi/example/example_0313/README.md) |
 
-### Analog blocks
+[Rail bias](#circuit-1) | [SPI header](#circuit-2) | [Fram](#circuit-3) | [VCC rail bypass](#circuit-4)
+
+<a name="circuit-1"></a>
+### Rail bias · R2 · 10K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b16ac0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0517](../functional_block_analog_rail_bias/example/example_0517/README.md) | [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B1 · Rail bias · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b16ac0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0517](../functional_block_analog_rail_bias/example/example_0517/README.md) | [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b16ac0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0911](../functional_block_connector_header/example/example_0911/README.md) | [JP1 HEADER-1X870MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
-
-### Memory blocks
+<a name="circuit-2"></a>
+### SPI header · JP1 · 8 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Fram](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b16ac0&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [fram](../../navigation/functional_block/memory/fram/README.md) / [example_0001](../functional_block_memory_fram/example/example_0001/README.md) | U1 MB85RS64VPNF-G-JNERE1 (unmatched) |
+| [B2 · SPI header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b16ac0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0911](../functional_block_connector_header/example/example_0911/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [spi](../../navigation/functional_block/connector/spi/README.md) / [header](../../navigation/functional_block/connector/spi/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/spi/header/2_54_mm/README.md) | [JP1 HEADER-1X870MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
 
-### Power supply blocks
+<a name="circuit-3"></a>
+### Fram · U1 · MB85RS64VPNF-G-JNERE1
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b16ac0&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0802](../functional_block_power_supply_bypass/example/example_0802/README.md) | [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B3 · Fram · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b16ac0&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [fram](../../navigation/functional_block/memory/fram/README.md) / [example_0001](../functional_block_memory_fram/example/example_0001/README.md) | U1 MB85RS64VPNF-G-JNERE1 (unmatched) |
+
+<a name="circuit-4"></a>
+### VCC rail bypass · C1 · 10uF
+
+A bypass capacitor sits between a rail and its return.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · VCC rail bypass · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b16ac0&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0802](../functional_block_power_supply_bypass/example/example_0802/README.md) | [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

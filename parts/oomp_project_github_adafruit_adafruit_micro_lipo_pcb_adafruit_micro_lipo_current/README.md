@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **8 of 11 eligible references (72.7%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 10 other references. The PCB contains 14 footprints. The last render placed 6 component models.
+OOMP matched **8 of 11 eligible references (72.7%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 10 other references. The PCB contains 14 footprints. The last render placed 6 component models. Check model coverage for U1, LED2, CN2, LED1, CN1.
 
 ### Matched parts
 
@@ -76,32 +76,53 @@ The last fabrication report lists **91 DRC violations** (11 errors and 80 warnin
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=88053a) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_micro_lipo_pcb_adafruit_micro_lipo_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [charger](../../navigation/board_pattern/battery/charger/README.md) / [adafruit](../../navigation/board_pattern/battery/charger/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [charger](../../navigation/board_pattern/battery/charger/README.md) / [example_0014](../board_pattern_battery_charger/example/example_0014/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit Micro Lipo modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Micro Lipo modules">](oomp_normalized/presentation/module_square.svg)
 
-[Battery](#battery-blocks) | [Indicator](#indicator-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0440/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0490/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0491/README.md) |
 
-### Battery blocks
+[Charger](#circuit-1) | [Charge program](#circuit-2) | [Activity](#circuit-3) | [Power · JST PH](#circuit-4) | [USB](#circuit-5)
+
+<a name="circuit-1"></a>
+### Charger · U1 · MCP73831T-2ACI/OT
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · MCP73831](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=88053a&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charger](../../navigation/functional_block/battery/charger/README.md) / [mcp73831](../../navigation/functional_block/battery/charger/mcp73831/README.md) / [example_0016](../functional_block_battery_charger_mcp73831/example/example_0016/README.md) | U1 MCP73831T-2ACI/OT (unmatched) · [C1 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C2 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
-| [B2 · PROG network](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=88053a&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charge_program](../../navigation/functional_block/battery/charge_program/README.md) / [example_0009](../functional_block_battery_charge_program/example/example_0009/README.md) | [R3 10K\](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R4 2K](https://oom.lt/electronic_resistor_0805_2000_ohm) · SJ1 SOLDERJUMPER (unmatched) |
+| [B1 · Charger · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=88053a&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charger](../../navigation/functional_block/battery/charger/README.md) / [mcp73831](../../navigation/functional_block/battery/charger/mcp73831/README.md) / [example_0016](../functional_block_battery_charger_mcp73831/example/example_0016/README.md)<br>↳ Local bypass · C1 10µF · VDD to GND<br>↳ Local bypass · C2 10µF · VBAT to GND | U1 MCP73831T-2ACI/OT (unmatched) · [C1 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C2 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
-### Indicator blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=88053a&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0187](../functional_block_indicator_activity/example/example_0187/README.md) | [LED2 GREEN](https://oom.lt/electronic_led_0805_green) · [R2 470](https://oom.lt/electronic_resistor_0805_470_ohm) |
-| [B4 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=88053a&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0188](../functional_block_indicator_activity/example/example_0188/README.md) | [LED1 RED](https://oom.lt/electronic_led_0805_red) · [R1 470](https://oom.lt/electronic_resistor_0805_470_ohm) |
-
-### Connector blocks
+<a name="circuit-2"></a>
+### Charge program · R3 · 10K\
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Battery](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=88053a&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [battery](../../navigation/functional_block/connector/battery/README.md) / [example_0018](../functional_block_connector_battery/example/example_0018/README.md) | CN2 JSTPH (unmatched) |
-| [B6 · Usb](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=88053a&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0095](../functional_block_connector_usb/example/example_0095/README.md) | CN1 USB_TYPEAPCB (unmatched) |
+| [B2 · Charge program · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=88053a&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charge_program](../../navigation/functional_block/battery/charge_program/README.md) / [example_0009](../functional_block_battery_charge_program/example/example_0009/README.md) | [R3 10K\](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R4 2K](https://oom.lt/electronic_resistor_0805_2000_ohm) · SJ1 SOLDERJUMPER (unmatched) |
+
+<a name="circuit-3"></a>
+### Activity · GREEN · RED
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Activity · LED2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=88053a&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0187](../functional_block_indicator_activity/example/example_0187/README.md) | [LED2 GREEN](https://oom.lt/electronic_led_0805_green) · [R2 470](https://oom.lt/electronic_resistor_0805_470_ohm) |
+| [B4 · Activity · LED1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=88053a&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0188](../functional_block_indicator_activity/example/example_0188/README.md) | [LED1 RED](https://oom.lt/electronic_led_0805_red) · [R1 470](https://oom.lt/electronic_resistor_0805_470_ohm) |
+
+<a name="circuit-4"></a>
+### Power · JST PH · CN2 · 2 pads · 2 mm
+
+The connector carries power.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Power · JST PH · CN2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=88053a&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [battery](../../navigation/functional_block/connector/battery/README.md) / [example_0018](../functional_block_connector_battery/example/example_0018/README.md)<br>CN2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [jst](../../navigation/functional_block/connector/power/jst/README.md) / [ph](../../navigation/functional_block/connector/power/jst/ph/README.md) / [2_mm](../../navigation/functional_block/connector/power/jst/ph/2_mm/README.md) | CN2 JSTPH (unmatched) |
+
+<a name="circuit-5"></a>
+### USB · CN1 · USB_TYPEAPCB
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · USB · CN1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=88053a&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0095](../functional_block_connector_usb/example/example_0095/README.md) | CN1 USB_TYPEAPCB (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

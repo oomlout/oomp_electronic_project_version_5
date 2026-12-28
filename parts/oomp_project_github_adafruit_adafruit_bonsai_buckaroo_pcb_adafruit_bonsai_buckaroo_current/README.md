@@ -51,37 +51,57 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=802a07) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_bonsai_buckaroo_pcb_adafruit_bonsai_buckaroo_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [mixed](../../navigation/board_pattern/drive/mixed/README.md) / [adafruit](../../navigation/board_pattern/drive/mixed/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [mixed](../../navigation/board_pattern/drive/mixed/README.md) / [example_0001](../board_pattern_drive_mixed/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit Bonsai Buckaroo modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Bonsai Buckaroo modules">](oomp_normalized/presentation/module_square.svg)
 
-[Audio](#audio-blocks) | [Drive](#drive-blocks) | [Connector](#connector-blocks) | [Indicator](#indicator-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0413/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0459/README.md) |
 
-### Audio blocks
+[Buzzer](#circuit-1) | [Low side mosfet](#circuit-2) | [Sew tabs](#circuit-3) | [Activity](#circuit-4) | [Microbit](#circuit-5) | [Terminal](#circuit-6)
+
+<a name="circuit-1"></a>
+### Buzzer · SP1 · SPEAKER_7.5MM
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Speaker switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=802a07&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [buzzer](../../navigation/functional_block/audio/buzzer/README.md) / [example_0003](../functional_block_audio_buzzer/example/example_0003/README.md) | SP1 SPEAKER_7.5MM (unmatched) · [Q1 BSS138](https://oom.lt/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138) · [R12 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [D6 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) |
+| [B1 · Buzzer · SP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=802a07&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [buzzer](../../navigation/functional_block/audio/buzzer/README.md) / [example_0003](../functional_block_audio_buzzer/example/example_0003/README.md) | SP1 SPEAKER_7.5MM (unmatched) · [Q1 BSS138](https://oom.lt/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138) · [R12 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [D6 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) |
 
-### Drive blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Load switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=802a07&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [low_side_mosfet](../../navigation/functional_block/drive/low_side_mosfet/README.md) / [example_0004](../functional_block_drive_low_side_mosfet/example/example_0004/README.md) | [Q2 BSS138](https://oom.lt/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [D1 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) |
-
-### Connector blocks
+<a name="circuit-2"></a>
+### Low side mosfet · Q2 · BSS138
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Sew tabs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=802a07&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0009](../functional_block_connector_sew_tab/example/example_0009/README.md) | TP1 SEWTAPPCB_ALLIGATOR (unmatched) · TP2 SEWTAPPCB_ALLIGATOR (unmatched) · TP3 SEWTAPPCB_ALLIGATOR (unmatched) |
-| [B5 · Microbit](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=802a07&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [host](../../navigation/functional_block/connector/host/README.md) / [microbit](../../navigation/functional_block/connector/host/microbit/README.md) / [example_0001](../functional_block_connector_host_microbit/example/example_0001/README.md) | MB2 MICROBIT_5PIN (unmatched) |
-| [B6 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=802a07&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0072](../functional_block_connector_terminal/example/example_0072/README.md) | X1 2060-402/998-404 (unmatched) |
+| [B2 · Low side mosfet · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=802a07&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [low_side_mosfet](../../navigation/functional_block/drive/low_side_mosfet/README.md) / [example_0004](../functional_block_drive_low_side_mosfet/example/example_0004/README.md) | [Q2 BSS138](https://oom.lt/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [D1 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) |
 
-### Indicator blocks
+<a name="circuit-3"></a>
+### Sew tabs · TP1 · SEWTAPPCB_ALLIGATOR
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=802a07&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0176](../functional_block_indicator_activity/example/example_0176/README.md) | [D2 red](https://oom.lt/electronic_led_0805_red) · [R2 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+| [B3 · Sew tabs · TP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=802a07&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0009](../functional_block_connector_sew_tab/example/example_0009/README.md) | TP1 SEWTAPPCB_ALLIGATOR (unmatched) · TP2 SEWTAPPCB_ALLIGATOR (unmatched) · TP3 SEWTAPPCB_ALLIGATOR (unmatched) |
+
+<a name="circuit-4"></a>
+### Activity · D2 · red
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Activity · D2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=802a07&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0176](../functional_block_indicator_activity/example/example_0176/README.md) | [D2 red](https://oom.lt/electronic_led_0805_red) · [R2 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+
+<a name="circuit-5"></a>
+### Microbit · MB2 · MICROBIT_5PIN
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Microbit · MB2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=802a07&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [host](../../navigation/functional_block/connector/host/README.md) / [microbit](../../navigation/functional_block/connector/host/microbit/README.md) / [example_0001](../functional_block_connector_host_microbit/example/example_0001/README.md) | MB2 MICROBIT_5PIN (unmatched) |
+
+<a name="circuit-6"></a>
+### Terminal · X1 · 2060-402/998-404
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Terminal · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=802a07&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0072](../functional_block_connector_terminal/example/example_0072/README.md) | X1 2060-402/998-404 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

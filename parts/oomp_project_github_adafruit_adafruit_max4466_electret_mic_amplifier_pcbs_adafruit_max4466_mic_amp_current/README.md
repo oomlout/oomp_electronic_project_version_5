@@ -57,31 +57,40 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6cb421) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_max4466_electret_mic_amplifier_pcbs_adafruit_max4466_mic_amp_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [adafruit](../../navigation/board_pattern/audio/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0023](../board_pattern_audio/example/example_0023/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit MAX4466 Mic Amp modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit MAX4466 Mic Amp modules">](oomp_normalized/presentation/module_square.svg)
 
-[Audio](#audio-blocks) | [Connector](#connector-blocks) | [Power supply](#power-supply-blocks)
+[Microphone](#circuit-1) | [Amplifier](#circuit-2) | [Microphone output header](#circuit-3) | [Ferrite](#circuit-4)
 
-### Audio blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Electret and bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6cb421&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [microphone](../../navigation/functional_block/audio/microphone/README.md) / [example_0005](../functional_block_audio_microphone/example/example_0005/README.md) | Q1 CMA-4544PF-W (unmatched) · [R1 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) · [R2 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) · [C1 0.1µF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C2 0.01uF](https://oom.lt/electronic_capacitor_0805_10_nano_farad) |
-| [B2 · MAX4466 gain](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6cb421&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [example_0014](../functional_block_audio_amplifier/example/example_0014/README.md) | U1 MAX4466EXK+T (unmatched) · [R3 1M](https://oom.lt/electronic_resistor_0805_1000000_ohm) · [R4 1M](https://oom.lt/electronic_resistor_0805_1000000_ohm) · VR1 TC33X-2-104E (100K) (unmatched) · [R7 22K](https://oom.lt/electronic_resistor_0805_22000_ohm) · [C3 100pF](https://oom.lt/electronic_capacitor_0805_100_pico_farad) · [R5 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) · [C4 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
-
-### Connector blocks
+<a name="circuit-1"></a>
+### Microphone · Q1 · CMA-4544PF-W
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Microphone output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6cb421&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0537](../functional_block_connector_header/example/example_0537/README.md) | [JP1 HEADER-1X376MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B1 · Microphone · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6cb421&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [microphone](../../navigation/functional_block/audio/microphone/README.md) / [example_0005](../functional_block_audio_microphone/example/example_0005/README.md) | Q1 CMA-4544PF-W (unmatched) · [R1 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) · [R2 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) · [C1 0.1µF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C2 0.01uF](https://oom.lt/electronic_capacitor_0805_10_nano_farad) |
 
-### Power supply blocks
+<a name="circuit-2"></a>
+### Amplifier · U1 · MAX4466EXK+T
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Ferrite](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6cb421&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [ferrite](../../navigation/functional_block/power_supply/ferrite/README.md) / [example_0036](../functional_block_power_supply_ferrite/example/example_0036/README.md) | FB1 FERRITE (unmatched) |
-| [B5 · Ferrite](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6cb421&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [ferrite](../../navigation/functional_block/power_supply/ferrite/README.md) / [example_0037](../functional_block_power_supply_ferrite/example/example_0037/README.md) | FB2 FERRITE (unmatched) |
+| [B2 · Amplifier · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6cb421&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [example_0014](../functional_block_audio_amplifier/example/example_0014/README.md) | U1 MAX4466EXK+T (unmatched) · [R3 1M](https://oom.lt/electronic_resistor_0805_1000000_ohm) · [R4 1M](https://oom.lt/electronic_resistor_0805_1000000_ohm) · VR1 TC33X-2-104E (100K) (unmatched) · [R7 22K](https://oom.lt/electronic_resistor_0805_22000_ohm) · [C3 100pF](https://oom.lt/electronic_capacitor_0805_100_pico_farad) · [R5 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) · [C4 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+<a name="circuit-3"></a>
+### Microphone output header · JP1 · 3 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Microphone output header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6cb421&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0537](../functional_block_connector_header/example/example_0537/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/unclassified/header/2_54_mm/README.md) | [JP1 HEADER-1X376MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+
+<a name="circuit-4"></a>
+### Ferrite · 2 × FERRITE
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Ferrite · FB1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6cb421&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [ferrite](../../navigation/functional_block/power_supply/ferrite/README.md) / [example_0036](../functional_block_power_supply_ferrite/example/example_0036/README.md) | FB1 FERRITE (unmatched) |
+| [B5 · Ferrite · FB2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6cb421&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [ferrite](../../navigation/functional_block/power_supply/ferrite/README.md) / [example_0037](../functional_block_power_supply_ferrite/example/example_0037/README.md) | FB2 FERRITE (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **2 of 15 eligible references (13.3%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 13 other references. The PCB contains 15 footprints. The last render placed 0 component models.
+OOMP matched **2 of 15 eligible references (13.3%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 13 other references. The PCB contains 15 footprints. The last render placed 0 component models. Check model coverage for C2, R4, R5, C1, +0, -0, C4, IC1, R2, X1, C3, R3, L1, D1, R1.
 
 ### Matched parts
 
@@ -81,31 +81,55 @@ The last fabrication report lists **84 DRC violations** (2 errors and 82 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3f79f5) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_minty_boost_pcb_mintyboostv3_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [boost](../../navigation/board_pattern/power_converter/boost/README.md) / [adafruit](../../navigation/board_pattern/power_converter/boost/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [boost](../../navigation/board_pattern/power_converter/boost/README.md) / [example_0002](../board_pattern_power_converter_boost/example/example_0002/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="mintyboostv3 modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="mintyboostv3 modules">](oomp_normalized/presentation/module_square.svg)
 
-[Power supply](#power-supply-blocks) | [Communication](#communication-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [USB data](../interface_digital_usb/example/example_0095/README.md) |
+| [Component role](../component_role/README.md) | [Input bypass capacitor](../component_role_power_supply_input_bypass_capacitor/example/example_0151/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0202/README.md) |
 
-### Power supply blocks
+[Switching converter](#circuit-1) | [USB](#circuit-2) | [Power header](#circuit-3) | [Return only header](#circuit-4) | [USB](#circuit-5)
+
+<a name="circuit-1"></a>
+### Switching converter · IC1 · LT1302
+
+A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · LT1302](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3f79f5&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [lt1302](../../navigation/functional_block/power_supply/switching_converter/boost/lt1302/README.md) / [example_0001](../functional_block_power_supply_switching_converter_boost_lt1302/example/example_0001/README.md) | IC1 LT1302 (unmatched) · L1 L (unmatched) · D1 1N5817 (unmatched) · C1 0.1uF (unmatched) · C3 220uF (unmatched) · C4 220uF (unmatched) · R5 3.3k (unmatched) · C2 0.1uF (unmatched) |
+| [B1 · Switching converter · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3f79f5&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [lt1302](../../navigation/functional_block/power_supply/switching_converter/boost/lt1302/README.md) / [example_0001](../functional_block_power_supply_switching_converter_boost_lt1302/example/example_0001/README.md)<br>↳ Input bypass · C1 0.1uF · BATT+ to GND<br>↳ Input bypass · C3 220uF · BATT+ to GND | IC1 LT1302 (unmatched) · L1 L (unmatched) · D1 1N5817 (unmatched) · C1 0.1uF (unmatched) · C3 220uF (unmatched) · C4 220uF (unmatched) · R5 3.3k (unmatched) · C2 0.1uF (unmatched) |
 
-### Communication blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · USB data bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3f79f5&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb](../../navigation/functional_block/communication/usb/README.md) / [data_bias](../../navigation/functional_block/communication/usb/data_bias/README.md) / [example_0006](../functional_block_communication_usb_data_bias/example/example_0006/README.md) | R2 75K (unmatched) · R1 49.9K (unmatched) · R4 75K (unmatched) · R3 49.9K (unmatched) |
-
-### Connector blocks
+<a name="circuit-2"></a>
+### USB · R2 · 75K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3f79f5&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1241](../functional_block_connector_header/example/example_1241/README.md) | [+0 PINHD-1X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
-| [B4 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3f79f5&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1242](../functional_block_connector_header/example/example_1242/README.md) | [-0 PINHD-1X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
-| [B5 · Usb](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3f79f5&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0165](../functional_block_connector_usb/example/example_0165/README.md) | X1 PN87520 (unmatched) |
+| [B2 · USB · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3f79f5&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb](../../navigation/functional_block/communication/usb/README.md) / [data_bias](../../navigation/functional_block/communication/usb/data_bias/README.md) / [example_0006](../functional_block_communication_usb_data_bias/example/example_0006/README.md) | R2 75K (unmatched) · R1 49.9K (unmatched) · R4 75K (unmatched) · R3 49.9K (unmatched) |
+
+<a name="circuit-3"></a>
+### Power header · +0 · 1 pads
+
+The connector carries power.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Power header · +0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3f79f5&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1241](../functional_block_connector_header/example/example_1241/README.md)<br>+0 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [header](../../navigation/functional_block/connector/power/header/README.md) | [+0 PINHD-1X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+
+<a name="circuit-4"></a>
+### Return only header · -0 · 1 pads
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Return only header · -0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3f79f5&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1242](../functional_block_connector_header/example/example_1242/README.md)<br>-0 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [ground](../../navigation/functional_block/connector/ground/README.md) / [header](../../navigation/functional_block/connector/ground/header/README.md) | [-0 PINHD-1X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+
+<a name="circuit-5"></a>
+### USB · X1 · PN87520
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · USB · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3f79f5&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0165](../functional_block_connector_usb/example/example_0165/README.md) | X1 PN87520 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

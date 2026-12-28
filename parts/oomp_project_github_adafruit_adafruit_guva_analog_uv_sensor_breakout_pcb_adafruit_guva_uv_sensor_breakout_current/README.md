@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **7 of 9 eligible references (77.8%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 10 other references. The PCB contains 13 footprints. The last render placed 6 component models.
+OOMP matched **7 of 9 eligible references (77.8%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 10 other references. The PCB contains 13 footprints. The last render placed 6 component models. Check model coverage for U1, U2. The match total includes 1 mounting hole. The component BOM excludes them.
 
 ### Matched parts
 
@@ -75,29 +75,32 @@ The last fabrication report lists **22 DRC violations** (2 errors and 20 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa77f9) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_guva_analog_uv_sensor_breakout_pcb_adafruit_guva_uv_sensor_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [adafruit](../../navigation/board_pattern/sensor_breakout/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [example_0049](../board_pattern_sensor_breakout/example/example_0049/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit GUVA UV modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit GUVA UV modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks) | [Analog](#analog-blocks) | [Sensor](#sensor-blocks)
+[Power and data header](#circuit-1) | [Amplifier](#circuit-2) | [Optical sensor](#circuit-3)
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Analog header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa77f9&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2207](../functional_block_connector_header/example/example_2207/README.md) | [JP2 PINHD-1X3CB](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
-
-### Analog blocks
+<a name="circuit-1"></a>
+### Power and data header · JP2 · 3 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · MCP6001](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa77f9&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [transimpedance](../../navigation/functional_block/analog/amplifier/transimpedance/README.md) / [mcp6001](../../navigation/functional_block/analog/amplifier/transimpedance/mcp6001/README.md) / [example_0001](../functional_block_analog_amplifier_transimpedance_mcp6001/example/example_0001/README.md) | U1 MCP6001 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [R1 1M](https://oom.lt/electronic_resistor_0805_1000000_ohm) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [R2 3.3K](https://oom.lt/electronic_resistor_0805_3300_ohm) · [R3 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) |
+| [B1 · Power and data header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa77f9&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_2207](../functional_block_connector_header/example/example_2207/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP2 PINHD-1X3CB](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
 
-### Sensor blocks
+<a name="circuit-2"></a>
+### Amplifier · U1 · MCP6001
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · GUVA-S12SD](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa77f9&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [ultraviolet](../../navigation/functional_block/sensor/optical/ultraviolet/README.md) / [guva_s12sd](../../navigation/functional_block/sensor/optical/ultraviolet/guva_s12sd/README.md) / [example_0001](../functional_block_sensor_optical_ultraviolet_guva_s12sd/example/example_0001/README.md) | U2 GUVA-S12SD (unmatched) |
+| [B2 · Amplifier · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa77f9&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [transimpedance](../../navigation/functional_block/analog/amplifier/transimpedance/README.md) / [mcp6001](../../navigation/functional_block/analog/amplifier/transimpedance/mcp6001/README.md) / [example_0001](../functional_block_analog_amplifier_transimpedance_mcp6001/example/example_0001/README.md) | U1 MCP6001 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [R1 1M](https://oom.lt/electronic_resistor_0805_1000000_ohm) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [R2 3.3K](https://oom.lt/electronic_resistor_0805_3300_ohm) · [R3 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) |
+
+<a name="circuit-3"></a>
+### Optical sensor · U2 · GUVA-S12SD
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Optical sensor · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa77f9&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [ultraviolet](../../navigation/functional_block/sensor/optical/ultraviolet/README.md) / [guva_s12sd](../../navigation/functional_block/sensor/optical/ultraviolet/guva_s12sd/README.md) / [example_0001](../functional_block_sensor_optical_ultraviolet_guva_s12sd/example/example_0001/README.md) | U2 GUVA-S12SD (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

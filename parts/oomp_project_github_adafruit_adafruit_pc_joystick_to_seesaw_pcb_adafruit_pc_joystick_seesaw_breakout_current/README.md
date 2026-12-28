@@ -57,48 +57,72 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c39d42) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_pc_joystick_to_seesaw_pcb_adafruit_pc_joystick_seesaw_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [joystick](../../navigation/board_pattern/input/joystick/README.md) / [i2c](../../navigation/board_pattern/input/joystick/i2c/README.md) / [adafruit](../../navigation/board_pattern/input/joystick/i2c/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [joystick](../../navigation/board_pattern/input/joystick/README.md) / [i2c](../../navigation/board_pattern/input/joystick/i2c/README.md) / [example_0002](../board_pattern_input_joystick_i2c/example/example_0002/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit PC Joystick seesaw Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit PC Joystick seesaw Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Power supply](#power-supply-blocks) | [Input](#input-blocks) | [Connector](#connector-blocks) | [Configuration](#configuration-blocks) | [Indicator](#indicator-blocks) | [Controller](#controller-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0797/README.md) · [UPDI](../interface_programming_updi/example/example_0045/README.md) |
+| [Connector standard](../connector_standard/README.md) | [STEMMA QT](../connector_standard_i2c_stemma_qt/example/example_0204/README.md) |
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0639/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0717/README.md) · [Input bypass capacitor](../component_role_power_supply_input_bypass_capacitor/example/example_0447/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0623/README.md) |
 
-### Power supply blocks
+[Charge pump](#circuit-1) | [Joystick](#circuit-2) | [I²C · JST SH](#circuit-3) | [Resistor network](#circuit-4) | [Indicator](#circuit-5) | [Microcontroller](#circuit-6) | [Status](#circuit-7)
+
+<a name="circuit-1"></a>
+### Charge pump · IC1 · AP3602
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Charge pump](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c39d42&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [charge_pump](../../navigation/functional_block/power_supply/charge_pump/README.md) / [example_0015](../functional_block_power_supply_charge_pump/example/example_0015/README.md) | IC1 AP3602 (unmatched) · [C6 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C4 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B1 · Charge pump · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c39d42&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [charge_pump](../../navigation/functional_block/power_supply/charge_pump/README.md) / [example_0015](../functional_block_power_supply_charge_pump/example/example_0015/README.md)<br>↳ Input bypass · C4 10uF · VIN to GND | IC1 AP3602 (unmatched) · [C6 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C4 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
-### Input blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Joystick](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c39d42&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [joystick](../../navigation/functional_block/input/joystick/README.md) / [example_0006](../functional_block_input_joystick/example/example_0006/README.md) | X2 DE-15 Female (unmatched) · [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R5 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R3 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R4 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
-
-### Connector blocks
+<a name="circuit-2"></a>
+### Joystick · X2 · DE-15 Female
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · I2C access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c39d42&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [stemma_qt](../../navigation/functional_block/connector/i2c/stemma_qt/README.md) / [example_0168](../functional_block_connector_i2c_stemma_qt/example/example_0168/README.md) | [CONN3 STEMMA_I2C_QT](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) · [CONN4 STEMMA_I2C_QT](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) · [JP1 HEADER-1X670MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B2 · Joystick · X2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c39d42&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [joystick](../../navigation/functional_block/input/joystick/README.md) / [example_0006](../functional_block_input_joystick/example/example_0006/README.md) | X2 DE-15 Female (unmatched) · [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R5 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R3 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R4 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
 
-### Configuration blocks
+<a name="circuit-3"></a>
+### I²C · JST SH · CONN3 · 4 pads · 1 mm
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B4 · Resistor array](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c39d42&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0256](../functional_block_configuration_resistor_network/example/example_0256/README.md) | [R6 10K Pack](https://oom.lt/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin) |
-
-### Indicator blocks
+This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c39d42&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0115](../functional_block_indicator_status_power/example/example_0115/README.md) | [D3 GREEN](https://oom.lt/electronic_led_0603_green) · [R1 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) |
-| [B7 · Status](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c39d42&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [example_0329](../functional_block_indicator_status/example/example_0329/README.md) | [D4 RED](https://oom.lt/electronic_led_0603_red) |
+| [B3 · I²C · JST SH · CONN3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c39d42&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [stemma_qt](../../navigation/functional_block/connector/i2c/stemma_qt/README.md) / [example_0168](../functional_block_connector_i2c_stemma_qt/example/example_0168/README.md)<br>CONN3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [jst](../../navigation/functional_block/connector/i2c/jst/README.md) / [sh](../../navigation/functional_block/connector/i2c/jst/sh/README.md) / [1_mm](../../navigation/functional_block/connector/i2c/jst/sh/1_mm/README.md)<br>CONN4 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [jst](../../navigation/functional_block/connector/i2c/jst/README.md) / [sh](../../navigation/functional_block/connector/i2c/jst/sh/README.md) / [1_mm](../../navigation/functional_block/connector/i2c/jst/sh/1_mm/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [updi](../../navigation/functional_block/connector/updi/README.md) / [header](../../navigation/functional_block/connector/updi/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/updi/header/2_54_mm/README.md) | [CONN3 STEMMA_I2C_QT](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) · [CONN4 STEMMA_I2C_QT](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) · [JP1 HEADER-1X670MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
 
-### Controller blocks
+<a name="circuit-4"></a>
+### Resistor network · R6 · 10K Pack
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · ATTINY8X6_QFN](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c39d42&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny8](../../navigation/functional_block/controller/microcontroller/attiny8/README.md) / [example_0006](../functional_block_controller_microcontroller_attiny8/example/example_0006/README.md) | X1 ATTINY8X6_QFN (unmatched) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B4 · Resistor network · R6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c39d42&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0256](../functional_block_configuration_resistor_network/example/example_0256/README.md) | [R6 10K Pack](https://oom.lt/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin) |
+
+<a name="circuit-5"></a>
+### Indicator · D3 · GREEN
+
+The indicator makes the state of a supply or signal visible.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Indicator · D3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c39d42&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0115](../functional_block_indicator_status_power/example/example_0115/README.md) | [D3 GREEN](https://oom.lt/electronic_led_0603_green) · [R1 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) |
+
+<a name="circuit-6"></a>
+### Microcontroller · X1 · ATTINY8X6_QFN
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Microcontroller · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c39d42&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny8](../../navigation/functional_block/controller/microcontroller/attiny8/README.md) / [example_0006](../functional_block_controller_microcontroller_attiny8/example/example_0006/README.md) | X1 ATTINY8X6_QFN (unmatched) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+<a name="circuit-7"></a>
+### Status · D4 · RED
+
+The indicator makes the state of a supply or signal visible.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Status · D4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c39d42&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [example_0329](../functional_block_indicator_status/example/example_0329/README.md) | [D4 RED](https://oom.lt/electronic_led_0603_red) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

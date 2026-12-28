@@ -8,10 +8,15 @@ function:
 function_source: inferred
 complexity: moderate
 interface: []
-form_factor:
-- Landscape
-block_part_id: []
-functional_blocks: pending
+form_factor: []
+block_part_id:
+- functional_block_analog_rc_filter_differential
+- functional_block_connector_header
+- functional_block_connector_terminal
+- functional_block_level_translation_diode
+- functional_block_power_supply_linear_regulator_mic522533
+- functional_block_sensor_thermocouple_max31856
+functional_blocks: available
 width: 24.13
 height: 21.59
 components: 19
@@ -67,14 +72,17 @@ status:
     - parts/oomp_project_github_adafruit_adafruit_max31856_pcb_adafruit_max31856_current/oomp_normalized/mcp_assets/routing.json
     next_action: Cross-check connector numbering, signal roles and supplies against schematic pins.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_adafruit_adafruit_max31856_pcb_adafruit_max31856_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_adafruit_adafruit_max31856_pcb_adafruit_max31856_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_adafruit_adafruit_max31856_pcb_adafruit_max31856_current/oomp_normalized/presentation/previews/survey.webp
     - parts/oomp_project_github_adafruit_adafruit_max31856_pcb_adafruit_max31856_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_adafruit_adafruit_max31856_pcb_adafruit_max31856_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -83,3 +91,13 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Landscape
+connector_standard: []
+component_role:
+- component_role_power_supply_input_bypass_capacitor
+- component_role_power_supply_local_bypass_capacitor
+- component_role_power_supply_output_bypass_capacitor
+- component_role_power_supply_regulating_element
+board_pattern:
+- board_pattern_sensor_breakout_spi

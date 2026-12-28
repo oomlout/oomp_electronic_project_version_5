@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **1 of 5 eligible references (20.0%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 4 other references. The PCB contains 9 footprints. The last render placed 1 component models.
+OOMP matched **1 of 5 eligible references (20.0%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 4 other references. The PCB contains 9 footprints. The last render placed 1 component model. Check model coverage for S1, S2, S4, S3.
 
 ### Matched parts
 
@@ -72,26 +72,28 @@ The last fabrication report lists **72 DRC violations** (0 errors and 72 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=37e80f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_learning_system_guides_joy_button_pcb_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [adafruit](../../navigation/board_pattern/input/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [example_0009](../board_pattern_input/example/example_0009/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="joy button pcb modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="joy button pcb modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks) | [Input](#input-blocks)
+[Data only header](#circuit-1) | [Switch](#circuit-2)
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=37e80f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0313](../functional_block_connector_header/example/example_0313/README.md) | [HEADER0 PINHD-1X6](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
-
-### Input blocks
+<a name="circuit-1"></a>
+### Data only header · HEADER0 · 6 pads
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=37e80f&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0113](../functional_block_input_switch/example/example_0113/README.md) | S1 SOFT_SWITCH (unmatched) |
-| [B3 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=37e80f&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0114](../functional_block_input_switch/example/example_0114/README.md) | S2 SOFT_SWITCH (unmatched) |
-| [B4 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=37e80f&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0115](../functional_block_input_switch/example/example_0115/README.md) | S3 SOFT_SWITCH (unmatched) |
-| [B5 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=37e80f&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0116](../functional_block_input_switch/example/example_0116/README.md) | S4 SOFT_SWITCH (unmatched) |
+| [B1 · Data only header · HEADER0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=37e80f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0313](../functional_block_connector_header/example/example_0313/README.md)<br>HEADER0 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) | [HEADER0 PINHD-1X6](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+
+<a name="circuit-2"></a>
+### Switch · 4 × SOFT_SWITCH
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=37e80f&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0113](../functional_block_input_switch/example/example_0113/README.md) | S1 SOFT_SWITCH (unmatched) |
+| [B3 · Switch · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=37e80f&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0114](../functional_block_input_switch/example/example_0114/README.md) | S2 SOFT_SWITCH (unmatched) |
+| [B4 · Switch · S3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=37e80f&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0115](../functional_block_input_switch/example/example_0115/README.md) | S3 SOFT_SWITCH (unmatched) |
+| [B5 · Switch · S4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=37e80f&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0116](../functional_block_input_switch/example/example_0116/README.md) | S4 SOFT_SWITCH (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

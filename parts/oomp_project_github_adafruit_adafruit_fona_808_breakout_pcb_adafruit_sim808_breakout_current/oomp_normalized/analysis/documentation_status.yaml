@@ -6,12 +6,33 @@ function:
 - breakout
 function_source: inferred
 complexity: moderate
-interface: []
-form_factor:
-- breakout
-- Near square bounds
-block_part_id: []
-functional_blocks: pending
+interface:
+- interface_digital_uart
+form_factor: []
+block_part_id:
+- functional_block_analog_rail_bias
+- functional_block_audio_filter
+- functional_block_battery_backup
+- functional_block_battery_charge_program
+- functional_block_battery_charger_mcp73831
+- functional_block_communication_buffer
+- functional_block_communication_cellular_sim808
+- functional_block_connector_audio
+- functional_block_connector_battery
+- functional_block_connector_coaxial
+- functional_block_connector_header
+- functional_block_connector_sim
+- functional_block_connector_usb
+- functional_block_drive_low_side_transistor
+- functional_block_indicator_activity
+- functional_block_indicator_status_charge
+- functional_block_input_switch
+- functional_block_level_translation_diode
+- functional_block_power_supply_bypass
+- functional_block_protection_transient_suppression
+- functional_block_protection_zener
+- functional_block_test_contact
+functional_blocks: available
 width: 40.64
 height: 44.45
 components: 42
@@ -67,14 +88,17 @@ status:
     - parts/oomp_project_github_adafruit_adafruit_fona_808_breakout_pcb_adafruit_sim808_breakout_current/oomp_normalized/mcp_assets/routing.json
     next_action: Resolve blank pin nets against the schematic.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_adafruit_adafruit_fona_808_breakout_pcb_adafruit_sim808_breakout_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_adafruit_adafruit_fona_808_breakout_pcb_adafruit_sim808_breakout_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_adafruit_adafruit_fona_808_breakout_pcb_adafruit_sim808_breakout_current/oomp_normalized/presentation/previews/survey.webp
     - parts/oomp_project_github_adafruit_adafruit_fona_808_breakout_pcb_adafruit_sim808_breakout_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_adafruit_adafruit_fona_808_breakout_pcb_adafruit_sim808_breakout_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -83,3 +107,10 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Near square bounds
+connector_standard: []
+component_role:
+- component_role_power_supply_local_bypass_capacitor
+board_pattern:
+- board_pattern_communication_cellular

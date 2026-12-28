@@ -52,44 +52,70 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c93838) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_pcf8523_rtc_breakout_pcb_adafruit_pcf8523_rtc_hvson_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [clock](../../navigation/board_pattern/clock/README.md) / [realtime](../../navigation/board_pattern/clock/realtime/README.md) / [i2c](../../navigation/board_pattern/clock/realtime/i2c/README.md) / [adafruit](../../navigation/board_pattern/clock/realtime/i2c/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [clock](../../navigation/board_pattern/clock/README.md) / [realtime](../../navigation/board_pattern/clock/realtime/README.md) / [i2c](../../navigation/board_pattern/clock/realtime/i2c/README.md) / [example_0006](../board_pattern_clock_realtime_i2c/example/example_0006/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit PCF8523 RTC HVSON modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit PCF8523 RTC HVSON modules">](oomp_normalized/presentation/module_square.svg)
 
-[Communication](#communication-blocks) | [Power supply](#power-supply-blocks) | [Clock](#clock-blocks) | [Battery](#battery-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0821/README.md) |
+| [Component role](../component_role/README.md) | [I²C bus pull-up resistor](../component_role_communication_i2c_bus_pull_up_resistor/example/example_0390/README.md) |
 
-### Communication blocks
+[Pullups · I²C](#circuit-1) | [RC filter](#circuit-2) | [Realtime](#circuit-3) | [Coin cell](#circuit-4) | [Crystal](#circuit-5) | [I²C header](#circuit-6) | [VCC rail bypass](#circuit-7)
+
+<a name="circuit-1"></a>
+### Pullups · I²C · R1 · 10K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c93838&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0011](../functional_block_communication_i2c_pullups/example/example_0011/README.md) | [R1 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · SJ2 SOLDERJUMPER_CLOSED (unmatched) · [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · SJ1 SOLDERJUMPER_CLOSED (unmatched) |
+| [B1 · Pullups · I²C · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c93838&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0011](../functional_block_communication_i2c_pullups/example/example_0011/README.md) | [R1 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · SJ2 SOLDERJUMPER_CLOSED (unmatched) · [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · SJ1 SOLDERJUMPER_CLOSED (unmatched) |
 
-### Power supply blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · RTC supply](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c93838&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [rc_filter](../../navigation/functional_block/power_supply/rc_filter/README.md) / [example_0003](../functional_block_power_supply_rc_filter/example/example_0003/README.md) | [R3 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
-| [B8 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c93838&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0680](../functional_block_power_supply_bypass/example/example_0680/README.md) | [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
-
-### Clock blocks
+<a name="circuit-2"></a>
+### RC filter · R3 · 1K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · RTC_PCF8523/T](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c93838&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [realtime](../../navigation/functional_block/clock/realtime/README.md) / [pcf8523](../../navigation/functional_block/clock/realtime/pcf8523/README.md) / [example_0007](../functional_block_clock_realtime_pcf8523/example/example_0007/README.md) | IC1 RTC_PCF8523/T (unmatched) |
-| [B4 · RTC_PCF8523/TK](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c93838&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [realtime](../../navigation/functional_block/clock/realtime/README.md) / [pcf8523](../../navigation/functional_block/clock/realtime/pcf8523/README.md) / [example_0008](../functional_block_clock_realtime_pcf8523/example/example_0008/README.md) | IC2 RTC_PCF8523/TK (unmatched) |
-| [B6 · Crystal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c93838&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [crystal](../../navigation/functional_block/clock/crystal/README.md) / [example_0054](../functional_block_clock_crystal/example/example_0054/README.md) | Q1 32.768 (unmatched) |
+| [B2 · RC filter · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c93838&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [rc_filter](../../navigation/functional_block/power_supply/rc_filter/README.md) / [example_0003](../functional_block_power_supply_rc_filter/example/example_0003/README.md) | [R3 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
-### Battery blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B5 · Coin cell](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c93838&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [example_0007](../functional_block_battery_coin_cell/example/example_0007/README.md) | B1 CR1220 (unmatched) |
-
-### Connector blocks
+<a name="circuit-3"></a>
+### Realtime · RTC_PCF8523/T · RTC_PCF8523/TK
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c93838&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0240](../functional_block_connector_header/example/example_0240/README.md) | [JP2 HEADER-1X576MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+| [B3 · Realtime · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c93838&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [realtime](../../navigation/functional_block/clock/realtime/README.md) / [pcf8523](../../navigation/functional_block/clock/realtime/pcf8523/README.md) / [example_0007](../functional_block_clock_realtime_pcf8523/example/example_0007/README.md) | IC1 RTC_PCF8523/T (unmatched) |
+| [B4 · Realtime · IC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c93838&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [realtime](../../navigation/functional_block/clock/realtime/README.md) / [pcf8523](../../navigation/functional_block/clock/realtime/pcf8523/README.md) / [example_0008](../functional_block_clock_realtime_pcf8523/example/example_0008/README.md) | IC2 RTC_PCF8523/TK (unmatched) |
+
+<a name="circuit-4"></a>
+### Coin cell · B1 · CR1220
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Coin cell · B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c93838&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [example_0007](../functional_block_battery_coin_cell/example/example_0007/README.md) | B1 CR1220 (unmatched) |
+
+<a name="circuit-5"></a>
+### Crystal · Q1 · 32.768
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Crystal · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c93838&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [crystal](../../navigation/functional_block/clock/crystal/README.md) / [example_0054](../functional_block_clock_crystal/example/example_0054/README.md) | Q1 32.768 (unmatched) |
+
+<a name="circuit-6"></a>
+### I²C header · JP2 · 5 pads · 2.54 mm
+
+This connector exposes the I²C clock and data lines.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · I²C header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c93838&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0240](../functional_block_connector_header/example/example_0240/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [header](../../navigation/functional_block/connector/i2c/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/i2c/header/2_54_mm/README.md) | [JP2 HEADER-1X576MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+
+<a name="circuit-7"></a>
+### VCC rail bypass · C2 · 10uF
+
+A bypass capacitor sits between a rail and its return.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · VCC rail bypass · C2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c93838&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0680](../functional_block_power_supply_bypass/example/example_0680/README.md) | [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

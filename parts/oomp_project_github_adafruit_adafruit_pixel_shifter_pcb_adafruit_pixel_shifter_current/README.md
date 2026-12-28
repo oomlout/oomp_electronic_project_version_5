@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **10 of 14 eligible references (71.4%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 20 other references. The PCB contains 18 footprints. The last render placed 8 component models.
+OOMP matched **10 of 14 eligible references (71.4%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 20 other references. The PCB contains 18 footprints. The last render placed 8 component models. Check model coverage for IC1, LED1, U1, IC2. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -76,48 +76,60 @@ The last fabrication report lists **140 DRC violations** (12 errors and 128 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8ff1a) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_pixel_shifter_pcb_adafruit_pixel_shifter_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [level_shifter](../../navigation/board_pattern/lighting/level_shifter/README.md) / [adafruit](../../navigation/board_pattern/lighting/level_shifter/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [level_shifter](../../navigation/board_pattern/lighting/level_shifter/README.md) / [example_0002](../board_pattern_lighting_level_shifter/example/example_0002/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit Pixel Shifter modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Pixel Shifter modules">](oomp_normalized/presentation/module_square.svg)
 
-[Power supply](#power-supply-blocks) | [Level translation](#level-translation-blocks) | [Logic](#logic-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks) | [Indicator](#indicator-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Input bypass capacitor](../component_role_power_supply_input_bypass_capacitor/example/example_0566/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0801/README.md) |
 
-### Power supply blocks
+[Charge pump](#circuit-1) | [74hct2g34](#circuit-2) | [Inverter](#circuit-3) | [Supply select](#circuit-4) | [Terminal](#circuit-5) | [Addressable LED](#circuit-6)
+
+<a name="circuit-1"></a>
+### Charge pump · IC1 · AP3602
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · AP3602 pump](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8ff1a&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [charge_pump](../../navigation/functional_block/power_supply/charge_pump/README.md) / [ap3602](../../navigation/functional_block/power_supply/charge_pump/ap3602/README.md) / [example_0002](../functional_block_power_supply_charge_pump_ap3602/example/example_0002/README.md) | IC1 AP3602 (unmatched) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C3 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B1 · Charge pump · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8ff1a&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [charge_pump](../../navigation/functional_block/power_supply/charge_pump/README.md) / [ap3602](../../navigation/functional_block/power_supply/charge_pump/ap3602/README.md) / [example_0002](../functional_block_power_supply_charge_pump_ap3602/example/example_0002/README.md)<br>↳ Input bypass · C2 10uF · VIN to GND | IC1 AP3602 (unmatched) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C3 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
-### Level translation blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Pixel buffer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8ff1a&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [74hct2g34](../../navigation/functional_block/level_translation/integrated/74hct2g34/README.md) / [example_0003](../functional_block_level_translation_integrated_74hct2g34/example/example_0003/README.md) | IC2 74HCT2G34 (unmatched) · [R1 100](https://oom.lt/electronic_resistor_0402_100_ohm) · [R2 100](https://oom.lt/electronic_resistor_0402_100_ohm) |
-
-### Logic blocks
+<a name="circuit-2"></a>
+### 74hct2g34 · IC2 · 74HCT2G34
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Inverted data](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8ff1a&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [inverter](../../navigation/functional_block/logic/inverter/README.md) / [74lvc1g04](../../navigation/functional_block/logic/inverter/74lvc1g04/README.md) / [example_0001](../functional_block_logic_inverter_74lvc1g04/example/example_0001/README.md) | U1 74LVC1G04 (unmatched) · [R3 100](https://oom.lt/electronic_resistor_0402_100_ohm) |
+| [B2 · 74hct2g34 · IC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8ff1a&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [74hct2g34](../../navigation/functional_block/level_translation/integrated/74hct2g34/README.md) / [example_0003](../functional_block_level_translation_integrated_74hct2g34/example/example_0003/README.md) | IC2 74HCT2G34 (unmatched) · [R1 100](https://oom.lt/electronic_resistor_0402_100_ohm) · [R2 100](https://oom.lt/electronic_resistor_0402_100_ohm) |
 
-### Configuration blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B4 · Supply select](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8ff1a&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [supply_select](../../navigation/functional_block/configuration/supply_select/README.md) / [example_0006](../functional_block_configuration_supply_select/example/example_0006/README.md) | SJ1 SOLDERJUMPER_CLOSED (unmatched) |
-
-### Connector blocks
+<a name="circuit-3"></a>
+### Inverter · U1 · 74LVC1G04
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8ff1a&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0142](../functional_block_connector_terminal/example/example_0142/README.md) | [JP1 1x4_2.54mm](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
-| [B6 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8ff1a&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0143](../functional_block_connector_terminal/example/example_0143/README.md) | [JP4 1x4_2.54mm](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B3 · Inverter · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8ff1a&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [inverter](../../navigation/functional_block/logic/inverter/README.md) / [74lvc1g04](../../navigation/functional_block/logic/inverter/74lvc1g04/README.md) / [example_0001](../functional_block_logic_inverter_74lvc1g04/example/example_0001/README.md) | U1 74LVC1G04 (unmatched) · [R3 100](https://oom.lt/electronic_resistor_0402_100_ohm) |
 
-### Indicator blocks
+<a name="circuit-4"></a>
+### Supply select · SJ1 · SOLDERJUMPER_CLOSED
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · Addressable led](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8ff1a&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [addressable_led](../../navigation/functional_block/indicator/addressable_led/README.md) / [example_0089](../functional_block_indicator_addressable_led/example/example_0089/README.md) | LED1 WS2812B_SK6805_1515 (unmatched) |
+| [B4 · Supply select · SJ1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8ff1a&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [supply_select](../../navigation/functional_block/configuration/supply_select/README.md) / [example_0006](../functional_block_configuration_supply_select/example/example_0006/README.md) | SJ1 SOLDERJUMPER_CLOSED (unmatched) |
+
+<a name="circuit-5"></a>
+### Terminal · 2 × 1x4_2.54mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Terminal · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8ff1a&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0142](../functional_block_connector_terminal/example/example_0142/README.md) | [JP1 1x4_2.54mm](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B6 · Terminal · JP4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8ff1a&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0143](../functional_block_connector_terminal/example/example_0143/README.md) | [JP4 1x4_2.54mm](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+
+<a name="circuit-6"></a>
+### Addressable LED · LED1 · WS2812B_SK6805_1515
+
+The LED receives colour and brightness data through its control input.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Addressable LED · LED1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8ff1a&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [addressable_led](../../navigation/functional_block/indicator/addressable_led/README.md) / [example_0089](../functional_block_indicator_addressable_led/example/example_0089/README.md) | LED1 WS2812B_SK6805_1515 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

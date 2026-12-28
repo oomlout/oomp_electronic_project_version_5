@@ -7,10 +7,13 @@ function:
 function_source: inferred
 complexity: simple
 interface: []
-form_factor:
-- Portrait
-block_part_id: []
-functional_blocks: pending
+form_factor: []
+block_part_id:
+- functional_block_communication_buffer_74hct245
+- functional_block_connector_header
+- functional_block_connector_modular
+- functional_block_power_supply_charge_pump_ap3602
+functional_blocks: available
 width: 28.575
 height: 31.75
 components: 11
@@ -66,14 +69,17 @@ status:
     - parts/oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_friend_current/oomp_normalized/mcp_assets/routing.json
     next_action: Cross-check connector numbering, signal roles and supplies against schematic pins.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_friend_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_friend_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_friend_current/oomp_normalized/presentation/previews/survey.webp
     - parts/oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_friend_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_friend_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -82,3 +88,11 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Portrait
+connector_standard: []
+component_role:
+- component_role_power_supply_input_bypass_capacitor
+- component_role_power_supply_regulating_element
+board_pattern:
+- board_pattern_lighting_level_shifter

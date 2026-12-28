@@ -46,18 +46,30 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fcfd4b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_reversible_usb_type_a_plug_connector_breakout_pcb_adafruitrsible_usb_type_a_plug_connector_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [usb](../../navigation/board_pattern/passive_adapter/usb/README.md) / [adafruit](../../navigation/board_pattern/passive_adapter/usb/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [usb](../../navigation/board_pattern/passive_adapter/usb/README.md) / [example_0009](../board_pattern_passive_adapter_usb/example/example_0009/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruitrsible USB Type A Plug Connector Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruitrsible USB Type A Plug Connector Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [USB data](../interface_digital_usb/example/example_0360/README.md) |
+| [Component role](../component_role/README.md) | [USB receptacle](../component_role_connector_usb_receptacle/example/example_0274/README.md) |
 
-### Connector blocks
+[USB header](#circuit-1) | [USB](#circuit-2)
+
+<a name="circuit-1"></a>
+### USB header · JP2 · 5 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fcfd4b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1262](../functional_block_connector_header/example/example_1262/README.md) | [JP2 HEADER-1X570MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
-| [B2 · Usb](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fcfd4b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0167](../functional_block_connector_usb/example/example_0167/README.md) | X1 USB A (unmatched) |
+| [B1 · USB header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fcfd4b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1262](../functional_block_connector_header/example/example_1262/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [header](../../navigation/functional_block/connector/usb/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/usb/header/2_54_mm/README.md) | [JP2 HEADER-1X570MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+
+<a name="circuit-2"></a>
+### USB · X1 · USB A
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · USB · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fcfd4b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0167](../functional_block_connector_usb/example/example_0167/README.md) | X1 USB A (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

@@ -47,23 +47,25 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=761310) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_als_pt19_sensor_breakout_pcb_adafruit_als_pt19_315_c_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [adafruit](../../navigation/board_pattern/sensor_breakout/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [example_0034](../board_pattern_sensor_breakout/example/example_0034/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit ALS PT19 315 C Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit ALS PT19 315 C Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Sensor](#sensor-blocks) | [Connector](#connector-blocks)
+[Optical sensor](#circuit-1) | [Power and data header](#circuit-2)
 
-### Sensor blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Ambient light](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=761310&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [alspt19](../../navigation/functional_block/sensor/optical/alspt19/README.md) / [example_0001](../functional_block_sensor_optical_alspt19/example/example_0001/README.md) | U1 ALS-PT19-315C (unmatched) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
-
-### Connector blocks
+<a name="circuit-1"></a>
+### Optical sensor · U1 · ALS-PT19-315C
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Ambient light output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=761310&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0577](../functional_block_connector_header/example/example_0577/README.md) | [JP2 HEADER-1X3ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B1 · Optical sensor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=761310&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [alspt19](../../navigation/functional_block/sensor/optical/alspt19/README.md) / [example_0001](../functional_block_sensor_optical_alspt19/example/example_0001/README.md) | U1 ALS-PT19-315C (unmatched) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+<a name="circuit-2"></a>
+### Power and data header · JP2 · 3 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Power and data header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=761310&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0577](../functional_block_connector_header/example/example_0577/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP2 HEADER-1X3ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

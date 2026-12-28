@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **4 of 5 eligible references (80.0%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 16 other references. The PCB contains 18 footprints. The last render placed 2 component models.
+OOMP matched **4 of 5 eligible references (80.0%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 16 other references. The PCB contains 18 footprints. The last render placed 2 component models. Check model coverage for X1. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -71,23 +71,25 @@ The last fabrication report lists **22 DRC violations** (3 errors and 19 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=89b582) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_lm66200_pcb_adafruit_lm66200_ideal_diode_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_switch](../../navigation/board_pattern/power_switch/README.md) / [ideal_diode](../../navigation/board_pattern/power_switch/ideal_diode/README.md) / [adafruit](../../navigation/board_pattern/power_switch/ideal_diode/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_switch](../../navigation/board_pattern/power_switch/README.md) / [ideal_diode](../../navigation/board_pattern/power_switch/ideal_diode/README.md) / [example_0001](../board_pattern_power_switch_ideal_diode/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit LM66200 Ideal Diode Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit LM66200 Ideal Diode Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Power supply](#power-supply-blocks) | [Connector](#connector-blocks)
+[Diode or](#circuit-1) | [Power and data header](#circuit-2)
 
-### Power supply blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · LM66200](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=89b582&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [diode_or](../../navigation/functional_block/power_supply/diode_or/README.md) / [lm66200](../../navigation/functional_block/power_supply/diode_or/lm66200/README.md) / [example_0001](../functional_block_power_supply_diode_or_lm66200/example/example_0001/README.md) | X1 LM66200 (unmatched) · [R2 1Meg](https://oom.lt/electronic_resistor_0603_1000000_ohm) |
-
-### Connector blocks
+<a name="circuit-1"></a>
+### Diode or · X1 · LM66200
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=89b582&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0684](../functional_block_connector_header/example/example_0684/README.md) | [JP3 HEADER-1X670MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B1 · Diode or · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=89b582&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [diode_or](../../navigation/functional_block/power_supply/diode_or/README.md) / [lm66200](../../navigation/functional_block/power_supply/diode_or/lm66200/README.md) / [example_0001](../functional_block_power_supply_diode_or_lm66200/example/example_0001/README.md) | X1 LM66200 (unmatched) · [R2 1Meg](https://oom.lt/electronic_resistor_0603_1000000_ohm) |
+
+<a name="circuit-2"></a>
+### Power and data header · JP3 · 6 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Power and data header · JP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=89b582&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0684](../functional_block_connector_header/example/example_0684/README.md)<br>JP3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP3 HEADER-1X670MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

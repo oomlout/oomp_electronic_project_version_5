@@ -48,37 +48,49 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=32a0b8) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_hdc1008_breakout_pcb_adafruit_hdc1008_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [adafruit](../../navigation/board_pattern/sensor_breakout/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [example_0011](../board_pattern_sensor_breakout/example/example_0011/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit HDC1008 modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit HDC1008 modules">](oomp_normalized/presentation/module_square.svg)
 
-[Communication](#communication-blocks) | [Sensor](#sensor-blocks) | [Analog](#analog-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [I²C bus pull-up resistor](../component_role_communication_i2c_bus_pull_up_resistor/example/example_0092/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0188/README.md) |
 
-### Communication blocks
+[Pullups · I²C](#circuit-1) | [Environmental sensor](#circuit-2) | [Rail bias](#circuit-3) | [I²C header](#circuit-4)
+
+<a name="circuit-1"></a>
+### Pullups · I²C · R1 · 10K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=32a0b8&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0015](../functional_block_communication_i2c_pullups/example/example_0015/README.md) | [R1 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B1 · Pullups · I²C · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=32a0b8&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0015](../functional_block_communication_i2c_pullups/example/example_0015/README.md) | [R1 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
 
-### Sensor blocks
+<a name="circuit-2"></a>
+### Environmental sensor · U1 · HDC1008
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · HDC1008](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=32a0b8&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [hdc1008](../../navigation/functional_block/sensor/environmental/hdc1008/README.md) / [example_0001](../functional_block_sensor_environmental_hdc1008/example/example_0001/README.md) | U1 HDC1008 (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
-
-### Analog blocks
+The sensor measures environmental conditions and makes the readings available to the host.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=32a0b8&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0160](../functional_block_analog_rail_bias/example/example_0160/README.md) | [R3 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
-| [B4 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=32a0b8&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0161](../functional_block_analog_rail_bias/example/example_0161/README.md) | [R4 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
-| [B5 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=32a0b8&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0162](../functional_block_analog_rail_bias/example/example_0162/README.md) | [R5 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B2 · Environmental sensor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=32a0b8&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [hdc1008](../../navigation/functional_block/sensor/environmental/hdc1008/README.md) / [example_0001](../functional_block_sensor_environmental_hdc1008/example/example_0001/README.md)<br>↳ Local bypass · C1 10uF · VDD to GND | U1 HDC1008 (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
-### Connector blocks
+<a name="circuit-3"></a>
+### Rail bias · 3 × 10K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=32a0b8&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0294](../functional_block_connector_header/example/example_0294/README.md) | [JP1 HEADER-1X770MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+| [B3 · Rail bias · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=32a0b8&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0160](../functional_block_analog_rail_bias/example/example_0160/README.md) | [R3 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B4 · Rail bias · R4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=32a0b8&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0161](../functional_block_analog_rail_bias/example/example_0161/README.md) | [R4 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B5 · Rail bias · R5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=32a0b8&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0162](../functional_block_analog_rail_bias/example/example_0162/README.md) | [R5 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+
+<a name="circuit-4"></a>
+### I²C header · JP1 · 7 pads · 2.54 mm
+
+This connector exposes the I²C clock and data lines.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · I²C header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=32a0b8&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0294](../functional_block_connector_header/example/example_0294/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [header](../../navigation/functional_block/connector/i2c/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/i2c/header/2_54_mm/README.md) | [JP1 HEADER-1X770MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

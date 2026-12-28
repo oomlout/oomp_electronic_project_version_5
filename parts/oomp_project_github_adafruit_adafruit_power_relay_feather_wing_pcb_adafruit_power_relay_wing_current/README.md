@@ -53,53 +53,74 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_power_relay_feather_wing_pcb_adafruit_power_relay_wing_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [relay](../../navigation/board_pattern/drive/relay/README.md) / [adafruit](../../navigation/board_pattern/drive/relay/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [relay](../../navigation/board_pattern/drive/relay/README.md) / [example_0002](../board_pattern_drive_relay/example/example_0002/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit Power Relay Wing modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Power Relay Wing modules">](oomp_normalized/presentation/module_square.svg)
 
-[Drive](#drive-blocks) | [Indicator](#indicator-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks) | [Programming](#programming-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0561/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0626/README.md) |
 
-### Drive blocks
+[Relay](#circuit-1) | [Activity](#circuit-2) | [Strap](#circuit-3) | [Data only header](#circuit-4) | [GPIO header](#circuit-5) | [Terminal](#circuit-6) | [Reset](#circuit-7)
+
+<a name="circuit-1"></a>
+### Relay · U$1 · RELAY_G5LE
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Relay drive](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [relay](../../navigation/functional_block/drive/relay/README.md) / [example_0003](../functional_block_drive_relay/example/example_0003/README.md) | U$1 RELAY_G5LE (unmatched) · Q1 MMBT2222 (unmatched) · [R1 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [D1 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) |
+| [B1 · Relay · U$1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [relay](../../navigation/functional_block/drive/relay/README.md) / [example_0003](../functional_block_drive_relay/example/example_0003/README.md) | U$1 RELAY_G5LE (unmatched) · Q1 MMBT2222 (unmatched) · [R1 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [D1 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) |
 
-### Indicator blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0248](../functional_block_indicator_activity/example/example_0248/README.md) | [D2 RED](https://oom.lt/electronic_led_0805_red) · [R3 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) · SJ1 SOLDERJUMPER_CLOSED (unmatched) |
-
-### Configuration blocks
+<a name="circuit-2"></a>
+### Activity · D2 · RED
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0286](../functional_block_configuration_strap/example/example_0286/README.md) | SJ16 SOLDERJUMPER (unmatched) |
-| [B4 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0291](../functional_block_configuration_strap/example/example_0291/README.md) | SJ17 SOLDERJUMPER (unmatched) |
-| [B5 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0292](../functional_block_configuration_strap/example/example_0292/README.md) | SJ18 SOLDERJUMPER (unmatched) |
-| [B6 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0293](../functional_block_configuration_strap/example/example_0293/README.md) | SJ19 SOLDERJUMPER (unmatched) |
-| [B7 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0294](../functional_block_configuration_strap/example/example_0294/README.md) | SJ2 SOLDERJUMPER (unmatched) |
-| [B8 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0295](../functional_block_configuration_strap/example/example_0295/README.md) | SJ20 SOLDERJUMPER (unmatched) |
-| [B9 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0296](../functional_block_configuration_strap/example/example_0296/README.md) | SJ3 SOLDERJUMPER (unmatched) |
-| [B10 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0287](../functional_block_configuration_strap/example/example_0287/README.md) | SJ4 SOLDERJUMPER (unmatched) |
-| [B11 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0288](../functional_block_configuration_strap/example/example_0288/README.md) | SJ7 SOLDERJUMPER (unmatched) |
-| [B12 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0289](../functional_block_configuration_strap/example/example_0289/README.md) | SJ8 SOLDERJUMPER (unmatched) |
-| [B13 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0290](../functional_block_configuration_strap/example/example_0290/README.md) | SJ9 SOLDERJUMPER (unmatched) |
+| [B2 · Activity · D2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0248](../functional_block_indicator_activity/example/example_0248/README.md) | [D2 RED](https://oom.lt/electronic_led_0805_red) · [R3 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) · SJ1 SOLDERJUMPER_CLOSED (unmatched) |
 
-### Connector blocks
+<a name="circuit-3"></a>
+### Strap · 11 × SOLDERJUMPER
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B14 · Relay control](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0878](../functional_block_connector_header/example/example_0878/README.md) | [JP2 HEADER-1X1ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
-| [B15 · Feather](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [feather](../../navigation/functional_block/connector/header/feather/README.md) / [example_0017](../functional_block_connector_header_feather/example/example_0017/README.md) | MS2 FEATHERWING (unmatched) |
-| [B16 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0103](../functional_block_connector_terminal/example/example_0103/README.md) | JP1 HEADER-1X3_508TERM (unmatched) |
+| [B3 · Strap · SJ16](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0286](../functional_block_configuration_strap/example/example_0286/README.md) | SJ16 SOLDERJUMPER (unmatched) |
+| [B4 · Strap · SJ17](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0291](../functional_block_configuration_strap/example/example_0291/README.md) | SJ17 SOLDERJUMPER (unmatched) |
+| [B5 · Strap · SJ18](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0292](../functional_block_configuration_strap/example/example_0292/README.md) | SJ18 SOLDERJUMPER (unmatched) |
+| [B6 · Strap · SJ19](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0293](../functional_block_configuration_strap/example/example_0293/README.md) | SJ19 SOLDERJUMPER (unmatched) |
+| [B7 · Strap · SJ2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0294](../functional_block_configuration_strap/example/example_0294/README.md) | SJ2 SOLDERJUMPER (unmatched) |
+| [B8 · Strap · SJ20](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0295](../functional_block_configuration_strap/example/example_0295/README.md) | SJ20 SOLDERJUMPER (unmatched) |
+| [B9 · Strap · SJ3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0296](../functional_block_configuration_strap/example/example_0296/README.md) | SJ3 SOLDERJUMPER (unmatched) |
+| [B10 · Strap · SJ4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0287](../functional_block_configuration_strap/example/example_0287/README.md) | SJ4 SOLDERJUMPER (unmatched) |
+| [B11 · Strap · SJ7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0288](../functional_block_configuration_strap/example/example_0288/README.md) | SJ7 SOLDERJUMPER (unmatched) |
+| [B12 · Strap · SJ8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0289](../functional_block_configuration_strap/example/example_0289/README.md) | SJ8 SOLDERJUMPER (unmatched) |
+| [B13 · Strap · SJ9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0290](../functional_block_configuration_strap/example/example_0290/README.md) | SJ9 SOLDERJUMPER (unmatched) |
 
-### Programming blocks
+<a name="circuit-4"></a>
+### Data only header · JP2 · 1 pads
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B17 · Reset](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0067](../functional_block_programming_reset/example/example_0067/README.md) | SW1 KMR2 (unmatched) |
+| [B14 · Data only header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0878](../functional_block_connector_header/example/example_0878/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) | [JP2 HEADER-1X1ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+
+<a name="circuit-5"></a>
+### GPIO header · MS2 · 30 pads
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B15 · GPIO header · MS2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [feather](../../navigation/functional_block/connector/header/feather/README.md) / [example_0017](../functional_block_connector_header_feather/example/example_0017/README.md)<br>MS2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) | MS2 FEATHERWING (unmatched) |
+
+<a name="circuit-6"></a>
+### Terminal · JP1 · HEADER-1X3_508TERM
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B16 · Terminal · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0103](../functional_block_connector_terminal/example/example_0103/README.md) | JP1 HEADER-1X3_508TERM (unmatched) |
+
+<a name="circuit-7"></a>
+### Reset · SW1 · KMR2
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B17 · Reset · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=acfd49&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0067](../functional_block_programming_reset/example/example_0067/README.md) | SW1 KMR2 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

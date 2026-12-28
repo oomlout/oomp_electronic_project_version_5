@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **13 of 18 eligible references (72.2%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 121 other references. The PCB contains 114 footprints. The last render placed 6 component models.
+OOMP matched **13 of 18 eligible references (72.2%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 121 other references. The PCB contains 114 footprints. The last render placed 6 component models. Check model coverage for X2, R1, J1, X1, R2, DCJACK0, J2. The match total includes 5 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -79,40 +79,85 @@ The last fabrication report lists **117 DRC violations** (26 errors and 91 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a60d16) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_learning_system_guides_tmc2209_camera_slider_pcb_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [adafruit](../../navigation/board_pattern/driver/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [example_0007](../board_pattern_driver/example/example_0007/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="TMC2209 Camera Slider PCB modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="TMC2209 Camera Slider PCB modules">](oomp_normalized/presentation/module_square.svg)
 
-[Analog](#analog-blocks) | [Connector](#connector-blocks) | [Input](#input-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [UART](../interface_digital_uart/example/example_0347/README.md) |
 
-### Analog blocks
+[Series resistor](#circuit-1) | [UART header](#circuit-2) | [SPI header](#circuit-3) | [GPIO header](#circuit-4) | [Power and data header](#circuit-5) | [Data only · JST XH](#circuit-6) | [Power](#circuit-7) | [Terminal](#circuit-8) | [Rotary encoder](#circuit-9)
+
+<a name="circuit-1"></a>
+### Series resistor · 2 × 2.2K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Series resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a60d16&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [series_resistor](../../navigation/functional_block/analog/series_resistor/README.md) / [example_0028](../functional_block_analog_series_resistor/example/example_0028/README.md) | R1 2.2K (unmatched) |
-| [B2 · Series resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a60d16&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [series_resistor](../../navigation/functional_block/analog/series_resistor/README.md) / [example_0029](../functional_block_analog_series_resistor/example/example_0029/README.md) | R2 2.2K (unmatched) |
+| [B1 · Series resistor · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a60d16&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [series_resistor](../../navigation/functional_block/analog/series_resistor/README.md) / [example_0028](../functional_block_analog_series_resistor/example/example_0028/README.md) | R1 2.2K (unmatched) |
+| [B2 · Series resistor · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a60d16&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [series_resistor](../../navigation/functional_block/analog/series_resistor/README.md) / [example_0029](../functional_block_analog_series_resistor/example/example_0029/README.md) | R2 2.2K (unmatched) |
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B3 · Motor module serial](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a60d16&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0815](../functional_block_connector_header/example/example_0815/README.md) | [MOTOR1 HEADER-1X10](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) |
-| [B4 · Motor module serial](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a60d16&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0816](../functional_block_connector_header/example/example_0816/README.md) | [MOTOR2 HEADER-1X10](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) |
-| [B5 · TFT serial and control](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a60d16&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0817](../functional_block_connector_header/example/example_0817/README.md) | [TFT0 HEADER-1X11](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_11_pin) |
-| [B6 · Encoder and motor serial](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a60d16&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0818](../functional_block_connector_header/example/example_0818/README.md) | [KB2040-1 HEADER-1X13](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_13_pin) |
-| [B7 · Display and auxiliary I/O](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a60d16&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0819](../functional_block_connector_header/example/example_0819/README.md) | [KB2040-2 HEADER-1X13](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_13_pin) |
-| [B8 · Regulator module](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a60d16&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0820](../functional_block_connector_header/example/example_0820/README.md) | [MPM3601 HEADER-1X4](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
-| [B9 · Jst](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a60d16&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0049](../functional_block_connector_jst/example/example_0049/README.md) | X1 REMBRANDT-ELECTRONICS---JST-XH-CONNECTORS-V1-0_JST-XH-02-PIN-LONG-PAD (unmatched) |
-| [B10 · Jst](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a60d16&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0050](../functional_block_connector_jst/example/example_0050/README.md) | X2 REMBRANDT-ELECTRONICS---JST-XH-CONNECTORS-V1-0_JST-XH-02-PIN-LONG-PAD (unmatched) |
-| [B11 · Power](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a60d16&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [example_0008](../functional_block_connector_power/example/example_0008/README.md) | DCJACK0 DCBARRELPTH (unmatched) |
-| [B12 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a60d16&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0095](../functional_block_connector_terminal/example/example_0095/README.md) | [J1 1X2-3.5MM](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) (candidate) |
-| [B13 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a60d16&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0095](../functional_block_connector_terminal/example/example_0095/README.md) | [J2 1X2-3.5MM](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) (candidate) |
-
-### Input blocks
+<a name="circuit-2"></a>
+### UART header · 2 × 10 pads · 2.54 mm · 13 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B14 · Rotary encoder](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a60d16&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [rotary_encoder](../../navigation/functional_block/input/rotary_encoder/README.md) / [example_0007](../functional_block_input_rotary_encoder/example/example_0007/README.md) | ROTARY0 ENCODER_PLUS_SWITCH_PEC11_BOURNS (unmatched) |
+| [B3 · UART header · MOTOR1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a60d16&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0815](../functional_block_connector_header/example/example_0815/README.md)<br>MOTOR1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [uart](../../navigation/functional_block/connector/uart/README.md) / [header](../../navigation/functional_block/connector/uart/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/uart/header/2_54_mm/README.md) | [MOTOR1 HEADER-1X10](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) |
+| [B4 · UART header · MOTOR2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a60d16&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0816](../functional_block_connector_header/example/example_0816/README.md)<br>MOTOR2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [uart](../../navigation/functional_block/connector/uart/README.md) / [header](../../navigation/functional_block/connector/uart/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/uart/header/2_54_mm/README.md) | [MOTOR2 HEADER-1X10](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) |
+| [B6 · UART header · KB2040-1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a60d16&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0818](../functional_block_connector_header/example/example_0818/README.md)<br>KB2040-1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [uart](../../navigation/functional_block/connector/uart/README.md) / [header](../../navigation/functional_block/connector/uart/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/uart/header/2_54_mm/README.md) | [KB2040-1 HEADER-1X13](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_13_pin) |
+
+<a name="circuit-3"></a>
+### SPI header · TFT0 · 11 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · SPI header · TFT0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a60d16&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0817](../functional_block_connector_header/example/example_0817/README.md)<br>TFT0 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [spi](../../navigation/functional_block/connector/spi/README.md) / [header](../../navigation/functional_block/connector/spi/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/spi/header/2_54_mm/README.md) | [TFT0 HEADER-1X11](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_11_pin) |
+
+<a name="circuit-4"></a>
+### GPIO header · KB2040-2 · 13 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · GPIO header · KB2040-2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a60d16&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0819](../functional_block_connector_header/example/example_0819/README.md)<br>KB2040-2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/gpio/header/2_54_mm/README.md) | [KB2040-2 HEADER-1X13](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_13_pin) |
+
+<a name="circuit-5"></a>
+### Power and data header · MPM3601 · 4 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Power and data header · MPM3601](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a60d16&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0820](../functional_block_connector_header/example/example_0820/README.md)<br>MPM3601 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [MPM3601 HEADER-1X4](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+
+<a name="circuit-6"></a>
+### Data only · JST XH · 2 × 2 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · Data only · JST XH · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a60d16&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0049](../functional_block_connector_jst/example/example_0049/README.md)<br>X1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [jst](../../navigation/functional_block/connector/data/jst/README.md) / [xh](../../navigation/functional_block/connector/data/jst/xh/README.md) / [2_54_mm](../../navigation/functional_block/connector/data/jst/xh/2_54_mm/README.md) | X1 REMBRANDT-ELECTRONICS---JST-XH-CONNECTORS-V1-0_JST-XH-02-PIN-LONG-PAD (unmatched) |
+| [B10 · Data only · JST XH · X2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a60d16&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0050](../functional_block_connector_jst/example/example_0050/README.md)<br>X2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [jst](../../navigation/functional_block/connector/data/jst/README.md) / [xh](../../navigation/functional_block/connector/data/jst/xh/README.md) / [2_54_mm](../../navigation/functional_block/connector/data/jst/xh/2_54_mm/README.md) | X2 REMBRANDT-ELECTRONICS---JST-XH-CONNECTORS-V1-0_JST-XH-02-PIN-LONG-PAD (unmatched) |
+
+<a name="circuit-7"></a>
+### Power · DCJACK0 · DCBARRELPTH
+
+The connector carries power.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B11 · Power · DCJACK0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a60d16&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [example_0008](../functional_block_connector_power/example/example_0008/README.md) | DCJACK0 DCBARRELPTH (unmatched) |
+
+<a name="circuit-8"></a>
+### Terminal · 2 × 1X2-3.5MM
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B12 · Terminal · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a60d16&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0095](../functional_block_connector_terminal/example/example_0095/README.md) | [J1 1X2-3.5MM](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+| [B13 · Terminal · J2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a60d16&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0095](../functional_block_connector_terminal/example/example_0095/README.md) | [J2 1X2-3.5MM](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+
+<a name="circuit-9"></a>
+### Rotary encoder · ROTARY0 · ENCODER_PLUS_SWITCH_PEC11_BOURNS
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B14 · Rotary encoder · ROTARY0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a60d16&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [rotary_encoder](../../navigation/functional_block/input/rotary_encoder/README.md) / [example_0007](../functional_block_input_rotary_encoder/example/example_0007/README.md) | [ROTARY0 ENCODER_PLUS_SWITCH_PEC11_BOURNS](https://oom.lt/mechanical_mounting_hole_1_mm_round_plated) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

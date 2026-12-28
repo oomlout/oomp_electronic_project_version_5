@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **10 of 16 eligible references (62.5%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 31 other references. The PCB contains 30 footprints. The last render placed 8 component models.
+OOMP matched **10 of 16 eligible references (62.5%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 31 other references. The PCB contains 30 footprints. The last render placed 8 component models. Check model coverage for IC5, CN1, U2, Q1, U3, U$2. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -80,53 +80,67 @@ The last fabrication report lists **29 DRC violations** (4 errors and 25 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4cad27) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_0_96_160x80_tft_display_breakout_pcb_adafruit_0_96in_160x80_tft_display_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [spi](../../navigation/board_pattern/display_breakout/spi/README.md) / [adafruit](../../navigation/board_pattern/display_breakout/spi/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [spi](../../navigation/board_pattern/display_breakout/spi/README.md) / [example_0019](../board_pattern_display_breakout_spi/example/example_0019/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit 160x80 TFT modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit 160x80 TFT modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks) | [Level translation](#level-translation-blocks) | [Display](#display-blocks) | [Power supply](#power-supply-blocks) | [Programming](#programming-blocks) | [Drive](#drive-blocks) | [Memory](#memory-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [SPI](../interface_digital_spi/example/example_0136/README.md) |
+| [Component role](../component_role/README.md) | [Input bypass capacitor](../component_role_power_supply_input_bypass_capacitor/example/example_0184/README.md) · [Output bypass capacitor](../component_role_power_supply_output_bypass_capacitor/example/example_0191/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0244/README.md) |
 
-### Connector blocks
+[SPI header](#circuit-1) | [74hc4050](#circuit-2) | [Panel](#circuit-3) | [Linear regulator](#circuit-4) | [Reset](#circuit-5) | [Backlight](#circuit-6) | [Removable](#circuit-7)
+
+<a name="circuit-1"></a>
+### SPI header · JP1 · 11 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Host header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4cad27&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [spi_eleven](../../navigation/functional_block/connector/header/spi_eleven/README.md) / [example_0001](../functional_block_connector_header_spi_eleven/example/example_0001/README.md) | [JP1 HEADER-1X11](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_11_pin) |
+| [B1 · SPI header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4cad27&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [spi_eleven](../../navigation/functional_block/connector/header/spi_eleven/README.md) / [example_0001](../functional_block_connector_header_spi_eleven/example/example_0001/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [spi](../../navigation/functional_block/connector/spi/README.md) / [header](../../navigation/functional_block/connector/spi/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/spi/header/2_54_mm/README.md) | [JP1 HEADER-1X11](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_11_pin) |
 
-### Level translation blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Hex buffer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4cad27&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [74hc4050](../../navigation/functional_block/level_translation/integrated/74hc4050/README.md) / [example_0013](../functional_block_level_translation_integrated_74hc4050/example/example_0013/README.md) | U3 74HC4050D (unmatched) |
-
-### Display blocks
+<a name="circuit-2"></a>
+### 74hc4050 · U3 · 74HC4050D
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · SPI TFT](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4cad27&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [panel](../../navigation/functional_block/display/panel/README.md) / [spi_tft](../../navigation/functional_block/display/panel/spi_tft/README.md) / [160x80](../../navigation/functional_block/display/panel/spi_tft/160x80/README.md) / [example_0002](../functional_block_display_panel_spi_tft_160x80/example/example_0002/README.md) | U$2 DISP_LCD_0.9IN_160X80 (unmatched) |
+| [B2 · 74hc4050 · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4cad27&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [74hc4050](../../navigation/functional_block/level_translation/integrated/74hc4050/README.md) / [example_0013](../functional_block_level_translation_integrated_74hc4050/example/example_0013/README.md) | U3 74HC4050D (unmatched) |
 
-### Power supply blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B4 · MIC5225](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4cad27&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [3_3_volt](../../navigation/functional_block/power_supply/linear_regulator/3_3_volt/README.md) / [mic5225](../../navigation/functional_block/power_supply/linear_regulator/3_3_volt/mic5225/README.md) / [example_0001](../functional_block_power_supply_linear_regulator_3_3_volt_mic5225/example/example_0001/README.md) | U2 MIC5225-3.3 (unmatched) · [C2 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C1 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
-
-### Programming blocks
+<a name="circuit-3"></a>
+### Panel · U$2 · DISP_LCD_0.9IN_160X80
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · TFT reset](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4cad27&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [supervisor](../../navigation/functional_block/programming/reset/supervisor/README.md) / [example_0001](../functional_block_programming_reset_supervisor/example/example_0001/README.md) | IC5 APX803 (unmatched) · [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B3 · Panel · U$2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4cad27&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [panel](../../navigation/functional_block/display/panel/README.md) / [spi_tft](../../navigation/functional_block/display/panel/spi_tft/README.md) / [160x80](../../navigation/functional_block/display/panel/spi_tft/160x80/README.md) / [example_0002](../functional_block_display_panel_spi_tft_160x80/example/example_0002/README.md) | U$2 DISP_LCD_0.9IN_160X80 (unmatched) |
 
-### Drive blocks
+<a name="circuit-4"></a>
+### Linear regulator · U2 · MIC5225-3.3
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B6 · Backlight](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4cad27&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [backlight](../../navigation/functional_block/drive/backlight/README.md) / [npn_low_side](../../navigation/functional_block/drive/backlight/npn_low_side/README.md) / [example_0001](../functional_block_drive_backlight_npn_low_side/example/example_0001/README.md) | Q1 MMBT2222 (unmatched) · [R7 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R8 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R5 22](https://oom.lt/electronic_resistor_0603_22_ohm) |
-
-### Memory blocks
+A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · microSD](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4cad27&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [removable](../../navigation/functional_block/memory/removable/README.md) / [microsd](../../navigation/functional_block/memory/removable/microsd/README.md) / [spi](../../navigation/functional_block/memory/removable/microsd/spi/README.md) / [example_0001](../functional_block_memory_removable_microsd_spi/example/example_0001/README.md) | CN1 MICROSD (unmatched) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
+| [B4 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4cad27&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [3_3_volt](../../navigation/functional_block/power_supply/linear_regulator/3_3_volt/README.md) / [mic5225](../../navigation/functional_block/power_supply/linear_regulator/3_3_volt/mic5225/README.md) / [example_0001](../functional_block_power_supply_linear_regulator_3_3_volt_mic5225/example/example_0001/README.md)<br>↳ Input bypass · C2 10µF · VIN to GND<br>↳ Output bypass · C1 10µF · 3.3V to GND | U2 MIC5225-3.3 (unmatched) · [C2 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C1 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+<a name="circuit-5"></a>
+### Reset · IC5 · APX803
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Reset · IC5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4cad27&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [supervisor](../../navigation/functional_block/programming/reset/supervisor/README.md) / [example_0001](../functional_block_programming_reset_supervisor/example/example_0001/README.md) | IC5 APX803 (unmatched) · [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+<a name="circuit-6"></a>
+### Backlight · Q1 · MMBT2222
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Backlight · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4cad27&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [backlight](../../navigation/functional_block/drive/backlight/README.md) / [npn_low_side](../../navigation/functional_block/drive/backlight/npn_low_side/README.md) / [example_0001](../functional_block_drive_backlight_npn_low_side/example/example_0001/README.md) | Q1 MMBT2222 (unmatched) · [R7 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R8 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R5 22](https://oom.lt/electronic_resistor_0603_22_ohm) |
+
+<a name="circuit-7"></a>
+### Removable · CN1 · MICROSD
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Removable · CN1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4cad27&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [removable](../../navigation/functional_block/memory/removable/README.md) / [microsd](../../navigation/functional_block/memory/removable/microsd/README.md) / [spi](../../navigation/functional_block/memory/removable/microsd/spi/README.md) / [example_0001](../functional_block_memory_removable_microsd_spi/example/example_0001/README.md) | CN1 MICROSD (unmatched) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

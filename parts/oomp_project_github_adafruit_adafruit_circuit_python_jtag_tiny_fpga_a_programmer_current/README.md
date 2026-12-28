@@ -51,37 +51,53 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd9b26) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_circuit_python_jtag_tiny_fpga_a_programmer_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [programmer](../../navigation/board_pattern/programmer/README.md) / [usb_jtag](../../navigation/board_pattern/programmer/usb_jtag/README.md) / [adafruit](../../navigation/board_pattern/programmer/usb_jtag/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [programmer](../../navigation/board_pattern/programmer/README.md) / [usb_jtag](../../navigation/board_pattern/programmer/usb_jtag/README.md) / [example_0001](../board_pattern_programmer_usb_jtag/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Tiny FPGA A Programmer modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Tiny FPGA A Programmer modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks) | [Power supply](#power-supply-blocks) | [Controller](#controller-blocks) | [Programming](#programming-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Regulating element](../component_role_power_supply_regulating_element/example/example_0606/README.md) |
 
-### Connector blocks
+[USB and probes](#circuit-1) | [Linear regulator](#circuit-2) | [Microcontroller](#circuit-3) | [GPIO header](#circuit-4) | [Debug port](#circuit-5)
+
+<a name="circuit-1"></a>
+### USB and probes · J1 · USB
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · USB and probes](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd9b26&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0137](../functional_block_connector_usb/example/example_0137/README.md) | [J1 USB](https://oom.lt/electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb) (candidate) · D+ TEST (unmatched) · D- TEST (unmatched) · VUSB TEST (unmatched) |
-| [B4 · PIC GPIO](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd9b26&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0975](../functional_block_connector_header/example/example_0975/README.md) | J4 CONN_01X06 (unmatched) |
+| [B1 · USB and probes · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd9b26&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0137](../functional_block_connector_usb/example/example_0137/README.md) | [J1 USB](https://oom.lt/electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb) · D+ TEST (unmatched) · D- TEST (unmatched) · VUSB TEST (unmatched) |
 
-### Power supply blocks
+<a name="circuit-2"></a>
+### Linear regulator · U2 · MIC5504-3.3YM5-TR
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · MIC5504](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd9b26&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [example_0022](../functional_block_power_supply_linear_regulator/example/example_0022/README.md) | U2 MIC5504-3.3YM5-TR (unmatched) · [C1 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C2 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
-
-### Controller blocks
+A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · PIC16F1455](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd9b26&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [pic16](../../navigation/functional_block/controller/microcontroller/pic16/README.md) / [example_0001](../functional_block_controller_microcontroller_pic16/example/example_0001/README.md) | U1 PIC16F1455-QFN16 (unmatched) · [C3 100nF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C4 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B2 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd9b26&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [example_0022](../functional_block_power_supply_linear_regulator/example/example_0022/README.md) | U2 MIC5504-3.3YM5-TR (unmatched) · [C1 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C2 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
-### Programming blocks
+<a name="circuit-3"></a>
+### Microcontroller · U1 · PIC16F1455-QFN16
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Debug port](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd9b26&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [debug_port](../../navigation/functional_block/programming/debug_port/README.md) / [example_0012](../functional_block_programming_debug_port/example/example_0012/README.md) | J3 ICSP (unmatched) |
-| [B6 · Debug port](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd9b26&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [debug_port](../../navigation/functional_block/programming/debug_port/README.md) / [example_0013](../functional_block_programming_debug_port/example/example_0013/README.md) | J2 JTAG (unmatched) |
+| [B3 · Microcontroller · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd9b26&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [pic16](../../navigation/functional_block/controller/microcontroller/pic16/README.md) / [example_0001](../functional_block_controller_microcontroller_pic16/example/example_0001/README.md) | U1 PIC16F1455-QFN16 (unmatched) · [C3 100nF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C4 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+
+<a name="circuit-4"></a>
+### GPIO header · J4 · 6 pads
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · GPIO header · J4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd9b26&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0975](../functional_block_connector_header/example/example_0975/README.md)<br>J4 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) | J4 CONN_01X06 (unmatched) |
+
+<a name="circuit-5"></a>
+### Debug port · ICSP · JTAG
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Debug port · J3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd9b26&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [debug_port](../../navigation/functional_block/programming/debug_port/README.md) / [example_0012](../functional_block_programming_debug_port/example/example_0012/README.md)<br>J3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [isp](../../navigation/functional_block/connector/isp/README.md) / [header](../../navigation/functional_block/connector/isp/header/README.md) | J3 ICSP (unmatched) |
+| [B6 · Debug port · J2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bd9b26&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [debug_port](../../navigation/functional_block/programming/debug_port/README.md) / [example_0013](../functional_block_programming_debug_port/example/example_0013/README.md)<br>J2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jtag](../../navigation/functional_block/connector/jtag/README.md) / [header](../../navigation/functional_block/connector/jtag/header/README.md) | J2 JTAG (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

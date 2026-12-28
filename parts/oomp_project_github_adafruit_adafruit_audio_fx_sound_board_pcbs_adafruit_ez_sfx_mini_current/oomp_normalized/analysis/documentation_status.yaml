@@ -7,13 +7,24 @@ function:
 function_source: inferred
 complexity: moderate
 interface:
-- SPI
-- UART
-- USB
-form_factor:
-- Landscape
-block_part_id: []
-functional_blocks: pending
+- interface_digital_spi
+- interface_digital_uart
+- interface_digital_usb
+form_factor: []
+block_part_id:
+- functional_block_analog_diode
+- functional_block_audio_filter
+- functional_block_audio_playback
+- functional_block_clock_resonator_three_pad
+- functional_block_configuration_resistor_network
+- functional_block_connector_header
+- functional_block_connector_jst
+- functional_block_connector_usb
+- functional_block_indicator_activity
+- functional_block_memory_flash_spi
+- functional_block_power_supply_diode_or
+- functional_block_test_contact
+functional_blocks: available
 width: 38.1
 height: 22.86
 components: 31
@@ -79,14 +90,17 @@ status:
     - parts/oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_mini_current/oomp_normalized/mcp_assets/routing.json
     next_action: Resolve blank pin nets against the schematic.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_mini_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_mini_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_mini_current/oomp_normalized/presentation/previews/survey.webp
     - parts/oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_mini_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_mini_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -95,3 +109,13 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Landscape
+connector_standard: []
+component_role:
+- component_role_connector_usb_receptacle
+- component_role_indicator_current_limiting_resistor
+- component_role_indicator_led
+- component_role_power_supply_local_bypass_capacitor
+board_pattern:
+- board_pattern_audio

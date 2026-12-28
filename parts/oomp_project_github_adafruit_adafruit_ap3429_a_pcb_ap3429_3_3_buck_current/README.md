@@ -50,25 +50,47 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=92f702) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_ap3429_a_pcb_ap3429_3_3_buck_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [buck](../../navigation/board_pattern/power_converter/buck/README.md) / [adafruit](../../navigation/board_pattern/power_converter/buck/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [buck](../../navigation/board_pattern/power_converter/buck/README.md) / [example_0006](../board_pattern_power_converter_buck/example/example_0006/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="AP3429 3.3 Buck modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="AP3429 3.3 Buck modules">](oomp_normalized/presentation/module_square.svg)
 
-[Power supply](#power-supply-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Input bypass capacitor](../component_role_power_supply_input_bypass_capacitor/example/example_0330/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0459/README.md) |
 
-### Power supply blocks
+**Still to verify** · Verify L1 marked SDER041H-2R2MS against the NRH2412T package before reuse.
+
+[Switching converter](#circuit-1) | [Feedback](#circuit-2) | [Power and data header](#circuit-3) | [Enable](#circuit-4)
+
+<a name="circuit-1"></a>
+### Switching converter · IC1 · VREG_BUCK_5PIN_AP3429/A
+
+A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · AP3429](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=92f702&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [buck](../../navigation/functional_block/power_supply/switching_converter/buck/README.md) / [ap3429](../../navigation/functional_block/power_supply/switching_converter/buck/ap3429/README.md) / [example_0001](../functional_block_power_supply_switching_converter_buck_ap3429/example/example_0001/README.md) | IC1 VREG_BUCK_5PIN_AP3429/A (unmatched) · L1 SDER041H-2R2MS (unmatched) · [C2 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C1 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C3 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) |
-| [B2 · Feedback](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=92f702&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [feedback](../../navigation/functional_block/power_supply/feedback/README.md) / [divider](../../navigation/functional_block/power_supply/feedback/divider/README.md) / [example_0003](../functional_block_power_supply_feedback_divider/example/example_0003/README.md) | [R2 450K](https://oom.lt/electronic_resistor_0603_450000_ohm) (candidate) · [R3 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) |
-| [B4 · Enable](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=92f702&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [enable](../../navigation/functional_block/power_supply/enable/README.md) / [example_0008](../functional_block_power_supply_enable/example/example_0008/README.md) | [R1 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+| [B1 · Switching converter · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=92f702&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [buck](../../navigation/functional_block/power_supply/switching_converter/buck/README.md) / [ap3429](../../navigation/functional_block/power_supply/switching_converter/buck/ap3429/README.md) / [example_0001](../functional_block_power_supply_switching_converter_buck_ap3429/example/example_0001/README.md)<br>↳ Input bypass · C2 22uF · VIN to GND | IC1 VREG_BUCK_5PIN_AP3429/A (unmatched) · L1 SDER041H-2R2MS (unmatched) · [C2 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C1 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C3 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) |
 
-### Connector blocks
+<a name="circuit-2"></a>
+### Feedback · R2 · 450K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=92f702&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0725](../functional_block_connector_header/example/example_0725/README.md) | [JP1 HEADER-1X4ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B2 · Feedback · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=92f702&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [feedback](../../navigation/functional_block/power_supply/feedback/README.md) / [divider](../../navigation/functional_block/power_supply/feedback/divider/README.md) / [example_0003](../functional_block_power_supply_feedback_divider/example/example_0003/README.md) | R2 450K (unmatched) · [R3 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+
+<a name="circuit-3"></a>
+### Power and data header · JP1 · 4 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Power and data header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=92f702&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0725](../functional_block_connector_header/example/example_0725/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP1 HEADER-1X4ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+
+<a name="circuit-4"></a>
+### Enable · R1 · 100K
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Enable · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=92f702&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [enable](../../navigation/functional_block/power_supply/enable/README.md) / [example_0008](../functional_block_power_supply_enable/example/example_0008/README.md) | [R1 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

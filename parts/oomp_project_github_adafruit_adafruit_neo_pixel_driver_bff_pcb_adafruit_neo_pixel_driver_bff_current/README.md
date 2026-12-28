@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **6 of 8 eligible references (75.0%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 42 other references. The PCB contains 39 footprints. The last render placed 3 component models.
+OOMP matched **6 of 8 eligible references (75.0%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 42 other references. The PCB contains 39 footprints. The last render placed 3 component models. Check model coverage for IC2, JP2, NEO0, JP3, JP1.
 
 ### Matched parts
 
@@ -74,32 +74,52 @@ The last fabrication report lists **290 DRC violations** (112 errors and 178 war
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc30f0) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_neo_pixel_driver_bff_pcb_adafruit_neo_pixel_driver_bff_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [adafruit](../../navigation/board_pattern/lighting/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [example_0010](../board_pattern_lighting/example/example_0010/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit Neo Pixel Driver BFF modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Neo Pixel Driver BFF modules">](oomp_normalized/presentation/module_square.svg)
 
-[Communication](#communication-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0824/README.md) · [SPI](../interface_digital_spi/example/example_0363/README.md) |
+| [Component role](../component_role/README.md) | [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0740/README.md) |
 
-### Communication blocks
+[Buffer](#circuit-1) | [Signal link](#circuit-2) | [Castellated](#circuit-3) | [Data only header](#circuit-4) | [Power and data · JST PH](#circuit-5)
+
+<a name="circuit-1"></a>
+### Buffer · IC2 · 74AHCT1G125DBV
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Pixel buffer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc30f0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [buffer](../../navigation/functional_block/communication/buffer/README.md) / [74ahct1g125](../../navigation/functional_block/communication/buffer/74ahct1g125/README.md) / [example_0001](../functional_block_communication_buffer_74ahct1g125/example/example_0001/README.md) | IC2 74AHCT1G125DBV (unmatched) · [R1 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C4 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B1 · Buffer · IC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc30f0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [buffer](../../navigation/functional_block/communication/buffer/README.md) / [74ahct1g125](../../navigation/functional_block/communication/buffer/74ahct1g125/README.md) / [example_0001](../functional_block_communication_buffer_74ahct1g125/example/example_0001/README.md)<br>↳ Local bypass · C3 10uF · +5V to GND<br>↳ Local bypass · C4 1uF · +5V to GND | IC2 74AHCT1G125DBV (unmatched) · [R1 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C4 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
-### Configuration blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Data selection](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc30f0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [signal_link](../../navigation/functional_block/configuration/signal_link/README.md) / [example_0018](../functional_block_configuration_signal_link/example/example_0018/README.md) | SJ1 SOLDERJUMPERCLOSED (unmatched) · SJ2 SOLDERJUMPER (unmatched) · SJ3 SOLDERJUMPER (unmatched) · SJ4 SOLDERJUMPER (unmatched) · SJ5 SOLDERJUMPER (unmatched) · SJ6 SOLDERJUMPER (unmatched) |
-
-### Connector blocks
+<a name="circuit-2"></a>
+### Signal link · SJ1 · SOLDERJUMPERCLOSED
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Castellated](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc30f0&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [castellated](../../navigation/functional_block/connector/castellated/README.md) / [example_0021](../functional_block_connector_castellated/example/example_0021/README.md) | [JP1 HEADER-1X7_CASTEL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) (candidate) |
-| [B4 · Castellated](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc30f0&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [castellated](../../navigation/functional_block/connector/castellated/README.md) / [example_0022](../functional_block_connector_castellated/example/example_0022/README.md) | [JP3 HEADER-1X7_CASTEL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) (candidate) |
-| [B5 · Pixel buffer input](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc30f0&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1037](../functional_block_connector_header/example/example_1037/README.md) | [JP2 HEADER-1X1ROUND_76MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
-| [B6 · Jst](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc30f0&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0067](../functional_block_connector_jst/example/example_0067/README.md) | NEO0 JST PH 3 (unmatched) |
+| [B2 · Signal link · SJ1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc30f0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [signal_link](../../navigation/functional_block/configuration/signal_link/README.md) / [example_0018](../functional_block_configuration_signal_link/example/example_0018/README.md) | SJ1 SOLDERJUMPERCLOSED (unmatched) · SJ2 SOLDERJUMPER (unmatched) · SJ3 SOLDERJUMPER (unmatched) · SJ4 SOLDERJUMPER (unmatched) · SJ5 SOLDERJUMPER (unmatched) · SJ6 SOLDERJUMPER (unmatched) |
+
+<a name="circuit-3"></a>
+### Castellated · 2 × HEADER-1X7_CASTEL
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Castellated · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc30f0&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [castellated](../../navigation/functional_block/connector/castellated/README.md) / [example_0021](../functional_block_connector_castellated/example/example_0021/README.md) | [JP1 HEADER-1X7_CASTEL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+| [B4 · Castellated · JP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc30f0&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [castellated](../../navigation/functional_block/connector/castellated/README.md) / [example_0022](../functional_block_connector_castellated/example/example_0022/README.md) | [JP3 HEADER-1X7_CASTEL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+
+<a name="circuit-4"></a>
+### Data only header · JP2 · 1 pads
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Data only header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc30f0&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1037](../functional_block_connector_header/example/example_1037/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) | [JP2 HEADER-1X1ROUND_76MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+
+<a name="circuit-5"></a>
+### Power and data · JST PH · NEO0 · 3 pads · 2 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Power and data · JST PH · NEO0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc30f0&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0067](../functional_block_connector_jst/example/example_0067/README.md)<br>NEO0 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [jst](../../navigation/functional_block/connector/power_and_data/jst/README.md) / [ph](../../navigation/functional_block/connector/power_and_data/jst/ph/README.md) / [2_mm](../../navigation/functional_block/connector/power_and_data/jst/ph/2_mm/README.md) | NEO0 JST PH 3 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

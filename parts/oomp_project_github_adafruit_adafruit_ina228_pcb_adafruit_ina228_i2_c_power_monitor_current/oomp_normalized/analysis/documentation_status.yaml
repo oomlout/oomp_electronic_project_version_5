@@ -9,15 +9,22 @@ function:
 function_source: inferred
 complexity: simple
 interface:
-- I2C
-form_factor:
-- Landscape
-block_part_id: []
-functional_blocks: pending
+- interface_digital_i2c
+form_factor: []
+block_part_id:
+- functional_block_configuration_address
+- functional_block_configuration_resistor_network
+- functional_block_configuration_strap
+- functional_block_connector_contact
+- functional_block_connector_i2c_stemma_qt
+- functional_block_indicator_status_power
+- functional_block_sensor_current_ina228
+- functional_block_sensor_current_shunt
+functional_blocks: available
 width: 25.4
 height: 20.32
 components: 11
-pins: 23
+pins: 19
 layers: 2
 tracks: 154
 vias: 10
@@ -64,14 +71,17 @@ status:
     - parts/oomp_project_github_adafruit_adafruit_ina228_pcb_adafruit_ina228_i2_c_power_monitor_current/oomp_normalized/mcp_assets/routing.json
     next_action: Cross-check connector numbering, signal roles and supplies against schematic pins.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_adafruit_adafruit_ina228_pcb_adafruit_ina228_i2_c_power_monitor_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_adafruit_adafruit_ina228_pcb_adafruit_ina228_i2_c_power_monitor_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_adafruit_adafruit_ina228_pcb_adafruit_ina228_i2_c_power_monitor_current/oomp_normalized/presentation/previews/board.webp
     - parts/oomp_project_github_adafruit_adafruit_ina228_pcb_adafruit_ina228_i2_c_power_monitor_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_adafruit_adafruit_ina228_pcb_adafruit_ina228_i2_c_power_monitor_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -80,3 +90,13 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Landscape
+connector_standard:
+- connector_standard_i2c_stemma_qt
+component_role:
+- component_role_communication_i2c_address_strap
+- component_role_indicator_current_limiting_resistor
+- component_role_indicator_led
+board_pattern:
+- board_pattern_sensor_breakout_i2c

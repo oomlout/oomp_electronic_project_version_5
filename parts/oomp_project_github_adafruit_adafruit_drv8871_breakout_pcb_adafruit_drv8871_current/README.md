@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **5 of 9 eligible references (55.6%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 17 other references. The PCB contains 15 footprints. The last render placed 2 component models.
+OOMP matched **5 of 9 eligible references (55.6%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 17 other references. The PCB contains 15 footprints. The last render placed 2 component models. Check model coverage for C2, U1, X2, X1, R1. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -75,25 +75,33 @@ The last fabrication report lists **44 DRC violations** (8 errors and 36 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=77c2a0) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_drv8871_breakout_pcb_adafruit_drv8871_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [adafruit](../../navigation/board_pattern/driver/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [example_0003](../board_pattern_driver/example/example_0003/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit DRV8871 modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit DRV8871 modules">](oomp_normalized/presentation/module_square.svg)
 
-[Drive](#drive-blocks) | [Connector](#connector-blocks)
+[Motor](#circuit-1) | [Bridge inputs header](#circuit-2) | [Terminal](#circuit-3)
 
-### Drive blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · DRV8871 bridge](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=77c2a0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [drv8871](../../navigation/functional_block/drive/motor/drv8871/README.md) / [example_0001](../functional_block_drive_motor_drv8871/example/example_0001/README.md) | U1 DRV8871 (unmatched) · [R1 30K](https://oom.lt/electronic_resistor_0805_30000_ohm) · [C1 0.1uF/50V](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · C2 22uF/63V (unmatched) |
-
-### Connector blocks
+<a name="circuit-1"></a>
+### Motor · U1 · DRV8871
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Bridge inputs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=77c2a0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0597](../functional_block_connector_header/example/example_0597/README.md) | [JP2 HEADER-1X476MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
-| [B3 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=77c2a0&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0069](../functional_block_connector_terminal/example/example_0069/README.md) | X1 DCMOTOR (unmatched) |
-| [B4 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=77c2a0&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0070](../functional_block_connector_terminal/example/example_0070/README.md) | X2 POWER (unmatched) |
+| [B1 · Motor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=77c2a0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [drv8871](../../navigation/functional_block/drive/motor/drv8871/README.md) / [example_0001](../functional_block_drive_motor_drv8871/example/example_0001/README.md) | U1 DRV8871 (unmatched) · [R1 30K](https://oom.lt/electronic_resistor_0805_30000_ohm) · [C1 0.1uF/50V](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · C2 22uF/63V (unmatched) |
+
+<a name="circuit-2"></a>
+### Bridge inputs header · JP2 · 4 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Bridge inputs header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=77c2a0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0597](../functional_block_connector_header/example/example_0597/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/unclassified/header/2_54_mm/README.md) | [JP2 HEADER-1X476MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+
+<a name="circuit-3"></a>
+### Terminal · DCMOTOR · POWER
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Terminal · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=77c2a0&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0069](../functional_block_connector_terminal/example/example_0069/README.md) | X1 DCMOTOR (unmatched) |
+| [B4 · Terminal · X2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=77c2a0&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0070](../functional_block_connector_terminal/example/example_0070/README.md) | X2 POWER (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

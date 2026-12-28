@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **17 of 19 eligible references (89.5%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 20 other references. The PCB contains 26 footprints. The last render placed 16 component models.
+OOMP matched **17 of 19 eligible references (89.5%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 20 other references. The PCB contains 26 footprints. The last render placed 16 component models. Check model coverage for LCD1, U1, D1.
 
 ### Matched parts
 
@@ -76,43 +76,67 @@ The last fabrication report lists **97 DRC violations** (2 errors and 95 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e519ca) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_128x32_i2_c_oled_breakout_pcb_adafruit_oled_128x32_mono_i2_c_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [adafruit](../../navigation/board_pattern/display_breakout/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [example_0023](../board_pattern_display_breakout/example/example_0023/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit OLED 128x32 Mono I2 C modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit OLED 128x32 Mono I2 C modules">](oomp_normalized/presentation/module_square.svg)
 
-[Display](#display-blocks) | [Control](#control-blocks) | [Level translation](#level-translation-blocks) | [Power supply](#power-supply-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0918/README.md) |
+| [Component role](../component_role/README.md) | [I²C bus pull-up resistor](../component_role_communication_i2c_bus_pull_up_resistor/example/example_0432/README.md) · [Input bypass capacitor](../component_role_power_supply_input_bypass_capacitor/example/example_0526/README.md) · [Output bypass capacitor](../component_role_power_supply_output_bypass_capacitor/example/example_0566/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0739/README.md) |
 
-### Display blocks
+[Panel](#circuit-1) | [Reset](#circuit-2) | [Bus channel](#circuit-3) | [Linear regulator](#circuit-4) | [I²C header](#circuit-5) | [3.3V rail bypass](#circuit-6)
+
+<a name="circuit-1"></a>
+### Panel · LCD1 · DISP_OLED_UG-2832HSWEG02
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · OLED and bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e519ca&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [panel](../../navigation/functional_block/display/panel/README.md) / [oled](../../navigation/functional_block/display/panel/oled/README.md) / [example_0015](../functional_block_display_panel_oled/example/example_0015/README.md) | LCD1 DISP_OLED_UG-2832HSWEG02 (unmatched) · [C1 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C2 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C5 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C6 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [R3 390K](https://oom.lt/electronic_resistor_0805_390000_ohm) |
+| [B1 · Panel · LCD1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e519ca&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [panel](../../navigation/functional_block/display/panel/README.md) / [oled](../../navigation/functional_block/display/panel/oled/README.md) / [example_0015](../functional_block_display_panel_oled/example/example_0015/README.md) | LCD1 DISP_OLED_UG-2832HSWEG02 (unmatched) · [C1 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C2 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C5 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C6 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [R3 390K](https://oom.lt/electronic_resistor_0805_390000_ohm) |
 
-### Control blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · OLED reset](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e519ca&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [control](../../navigation/functional_block/control/README.md) / [reset](../../navigation/functional_block/control/reset/README.md) / [example_0004](../functional_block_control_reset/example/example_0004/README.md) | [D1 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) · [R5 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
-
-### Level translation blocks
+<a name="circuit-2"></a>
+### Reset · D1 · 1N4148
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Bus translation](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e519ca&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [mosfet](../../navigation/functional_block/level_translation/mosfet/README.md) / [bus_channel](../../navigation/functional_block/level_translation/mosfet/bus_channel/README.md) / [example_0066](../functional_block_level_translation_mosfet_bus_channel/example/example_0066/README.md) | [Q1 BSS138](https://oom.lt/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138) · [R4 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R8 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
-| [B4 · Bus translation](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e519ca&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [mosfet](../../navigation/functional_block/level_translation/mosfet/README.md) / [bus_channel](../../navigation/functional_block/level_translation/mosfet/bus_channel/README.md) / [example_0067](../functional_block_level_translation_mosfet_bus_channel/example/example_0067/README.md) | [Q2 BSS138](https://oom.lt/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138) · [R7 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R9 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B2 · Reset · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e519ca&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [control](../../navigation/functional_block/control/README.md) / [reset](../../navigation/functional_block/control/reset/README.md) / [example_0004](../functional_block_control_reset/example/example_0004/README.md) | [D1 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) · [R5 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
 
-### Power supply blocks
+<a name="circuit-3"></a>
+### Bus channel · 2 × BSS138
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B5 · RT9193](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e519ca&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [rt9193](../../navigation/functional_block/power_supply/linear_regulator/rt9193/README.md) / [example_0007](../functional_block_power_supply_linear_regulator_rt9193/example/example_0007/README.md) | U1 RT9193 (unmatched) · [C7 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C4 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
-| [B7 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e519ca&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0742](../functional_block_power_supply_bypass/example/example_0742/README.md) | [C3 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
-
-### Connector blocks
+The MOSFET circuit connects signals that use different logic voltages.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · OLED bus and reset](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e519ca&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1150](../functional_block_connector_header/example/example_1150/README.md) | [JP1 HEADER-1X670MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B3 · Bus channel · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e519ca&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [mosfet](../../navigation/functional_block/level_translation/mosfet/README.md) / [bus_channel](../../navigation/functional_block/level_translation/mosfet/bus_channel/README.md) / [example_0066](../functional_block_level_translation_mosfet_bus_channel/example/example_0066/README.md) | [Q1 BSS138](https://oom.lt/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138) · [R4 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R8 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B4 · Bus channel · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e519ca&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [mosfet](../../navigation/functional_block/level_translation/mosfet/README.md) / [bus_channel](../../navigation/functional_block/level_translation/mosfet/bus_channel/README.md) / [example_0067](../functional_block_level_translation_mosfet_bus_channel/example/example_0067/README.md) | [Q2 BSS138](https://oom.lt/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138) · [R7 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R9 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+
+<a name="circuit-4"></a>
+### Linear regulator · U1 · RT9193
+
+A linear regulator reduces an input voltage to a regulated output.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Linear regulator · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e519ca&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [rt9193](../../navigation/functional_block/power_supply/linear_regulator/rt9193/README.md) / [example_0007](../functional_block_power_supply_linear_regulator_rt9193/example/example_0007/README.md)<br>↳ Input bypass · C7 10uF · VIN to GND<br>↳ Output bypass · C4 1uF · 3.3V to GND | U1 RT9193 (unmatched) · [C7 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C4 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
+
+<a name="circuit-5"></a>
+### I²C header · JP1 · 6 pads · 2.54 mm
+
+This connector exposes the I²C clock and data lines.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · I²C header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e519ca&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1150](../functional_block_connector_header/example/example_1150/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [header](../../navigation/functional_block/connector/i2c/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/i2c/header/2_54_mm/README.md) | [JP1 HEADER-1X670MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+
+<a name="circuit-6"></a>
+### 3.3V rail bypass · C3 · 1uF
+
+A bypass capacitor sits between a rail and its return.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · 3.3V rail bypass · C3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e519ca&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0742](../functional_block_power_supply_bypass/example/example_0742/README.md) | [C3 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **15 of 18 eligible references (83.3%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 34 other references. The PCB contains 39 footprints. The last render placed 11 component models.
+OOMP matched **15 of 18 eligible references (83.3%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 34 other references. The PCB contains 39 footprints. The last render placed 11 component models. Check model coverage for D3, D4, Q1, X4, LED1. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -79,38 +79,62 @@ The last fabrication report lists **61 DRC violations** (17 errors and 44 warnin
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=120f10) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_high_power_infrared_led_emitter_pcb_ir_stemma_led_emitter_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [infrared](../../navigation/board_pattern/interface/infrared/README.md) / [adafruit](../../navigation/board_pattern/interface/infrared/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [infrared](../../navigation/board_pattern/interface/infrared/README.md) / [example_0001](../board_pattern_interface_infrared/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="IR STEMMA LED Emitter modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="IR STEMMA LED Emitter modules">](oomp_normalized/presentation/module_square.svg)
 
-[Communication](#communication-blocks) | [Indicator](#indicator-blocks) | [Connector](#connector-blocks) | [Power supply](#power-supply-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0052/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0060/README.md) |
 
-### Communication blocks
+[Infrared](#circuit-1) | [Indicator](#circuit-2) | [Activity](#circuit-3) | [Power and data header](#circuit-4) | [Power and data · JST PH](#circuit-5) | [VIN rail bypass](#circuit-6)
+
+<a name="circuit-1"></a>
+### Infrared · Q1 · AO3406
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · IR drive](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=120f10&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [infrared](../../navigation/functional_block/communication/infrared/README.md) / [transmitter](../../navigation/functional_block/communication/infrared/transmitter/README.md) / [example_0001](../functional_block_communication_infrared_transmitter/example/example_0001/README.md) | Q1 AO3406 (unmatched) · [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [D3 1206 IR 940nm](https://oom.lt/electronic_led_1206) · [R4 22](https://oom.lt/electronic_resistor_0603_22_ohm) · [D4 1206 IR 940nm Side](https://oom.lt/electronic_led_1206) · [R5 22](https://oom.lt/electronic_resistor_0603_22_ohm) · LED1 5mm (unmatched) · [R6 22](https://oom.lt/electronic_resistor_0603_22_ohm) |
+| [B1 · Infrared · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=120f10&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [infrared](../../navigation/functional_block/communication/infrared/README.md) / [transmitter](../../navigation/functional_block/communication/infrared/transmitter/README.md) / [example_0001](../functional_block_communication_infrared_transmitter/example/example_0001/README.md) | Q1 AO3406 (unmatched) · [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [D3 1206 IR 940nm](https://oom.lt/electronic_led_1206) · [R4 22](https://oom.lt/electronic_resistor_0603_22_ohm) · [D4 1206 IR 940nm Side](https://oom.lt/electronic_led_1206) · [R5 22](https://oom.lt/electronic_resistor_0603_22_ohm) · LED1 5mm (unmatched) · [R6 22](https://oom.lt/electronic_resistor_0603_22_ohm) |
 
-### Indicator blocks
+<a name="circuit-2"></a>
+### Indicator · D2 · GREEN
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=120f10&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0103](../functional_block_indicator_status_power/example/example_0103/README.md) | [D2 GREEN](https://oom.lt/electronic_led_0603_green) · [R3 33K](https://oom.lt/electronic_resistor_0603_33000_ohm) · SJ1 SOLDERJUMPER_CLOSED (unmatched) |
-| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=120f10&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0186](../functional_block_indicator_activity/example/example_0186/README.md) | [D1 RED](https://oom.lt/electronic_led_0603_red) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · SJ2 SOLDERJUMPER_CLOSED (unmatched) |
-
-### Connector blocks
+The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Emitter control](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=120f10&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0677](../functional_block_connector_header/example/example_0677/README.md) | [JP1 0.1" Header](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
-| [B5 · Emitter control](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=120f10&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0908](../functional_block_connector_header/example/example_0908/README.md) | [JP2 0.1" Header](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
-| [B6 · Jst](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=120f10&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0029](../functional_block_connector_jst/example/example_0029/README.md) | X4 JST PH 3 (unmatched) |
+| [B2 · Indicator · D2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=120f10&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0103](../functional_block_indicator_status_power/example/example_0103/README.md) | [D2 GREEN](https://oom.lt/electronic_led_0603_green) · [R3 33K](https://oom.lt/electronic_resistor_0603_33000_ohm) · SJ1 SOLDERJUMPER_CLOSED (unmatched) |
 
-### Power supply blocks
+<a name="circuit-3"></a>
+### Activity · D1 · RED
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=120f10&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0316](../functional_block_power_supply_bypass/example/example_0316/README.md) | [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B3 · Activity · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=120f10&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0186](../functional_block_indicator_activity/example/example_0186/README.md) | [D1 RED](https://oom.lt/electronic_led_0603_red) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · SJ2 SOLDERJUMPER_CLOSED (unmatched) |
+
+<a name="circuit-4"></a>
+### Power and data header · 2 × 3 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Power and data header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=120f10&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0677](../functional_block_connector_header/example/example_0677/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP1 0.1" Header](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B5 · Power and data header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=120f10&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0908](../functional_block_connector_header/example/example_0908/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP2 0.1" Header](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+
+<a name="circuit-5"></a>
+### Power and data · JST PH · X4 · 3 pads · 2 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Power and data · JST PH · X4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=120f10&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0029](../functional_block_connector_jst/example/example_0029/README.md)<br>X4 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [jst](../../navigation/functional_block/connector/power_and_data/jst/README.md) / [ph](../../navigation/functional_block/connector/power_and_data/jst/ph/README.md) / [2_mm](../../navigation/functional_block/connector/power_and_data/jst/ph/2_mm/README.md) | X4 JST PH 3 (unmatched) |
+
+<a name="circuit-6"></a>
+### VIN rail bypass · C1 · 10uF
+
+A bypass capacitor sits between a rail and its return.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · VIN rail bypass · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=120f10&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0316](../functional_block_power_supply_bypass/example/example_0316/README.md) | [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

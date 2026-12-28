@@ -54,42 +54,59 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=90b439) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_max31856_pcb_adafruit_max31856_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [spi](../../navigation/board_pattern/sensor_breakout/spi/README.md) / [adafruit](../../navigation/board_pattern/sensor_breakout/spi/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [spi](../../navigation/board_pattern/sensor_breakout/spi/README.md) / [example_0002](../board_pattern_sensor_breakout_spi/example/example_0002/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit MAX31856 modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit MAX31856 modules">](oomp_normalized/presentation/module_square.svg)
 
-[Sensor](#sensor-blocks) | [Analog](#analog-blocks) | [Level translation](#level-translation-blocks) | [Power supply](#power-supply-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Input bypass capacitor](../component_role_power_supply_input_bypass_capacitor/example/example_0323/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0521/README.md) · [Output bypass capacitor](../component_role_power_supply_output_bypass_capacitor/example/example_0346/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0449/README.md) |
 
-### Sensor blocks
+[Thermocouple sensor](#circuit-1) | [RC filter](#circuit-2) | [Diode](#circuit-3) | [Linear regulator](#circuit-4) | [SPI header](#circuit-5) | [Terminal](#circuit-6)
+
+<a name="circuit-1"></a>
+### Thermocouple sensor · U2 · MAX31856
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Thermocouple converter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=90b439&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [thermocouple](../../navigation/functional_block/sensor/thermocouple/README.md) / [max31856](../../navigation/functional_block/sensor/thermocouple/max31856/README.md) / [example_0001](../functional_block_sensor_thermocouple_max31856/example/example_0001/README.md) | [U2 MAX31856](https://oom.lt/electronic_ic_converter_thermocouple_to_digital_converter_tssop_14_maxim_max31856) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
+| [B1 · Thermocouple sensor · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=90b439&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [thermocouple](../../navigation/functional_block/sensor/thermocouple/README.md) / [max31856](../../navigation/functional_block/sensor/thermocouple/max31856/README.md) / [example_0001](../functional_block_sensor_thermocouple_max31856/example/example_0001/README.md)<br>↳ Local bypass · C4 0.1uF · 3.3V to GND<br>↳ Local bypass · C5 0.1uF · 3.3V to GND | [U2 MAX31856](https://oom.lt/electronic_ic_converter_thermocouple_to_digital_converter_tssop_14_maxim_max31856) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
 
-### Analog blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Thermocouple filter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=90b439&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rc_filter](../../navigation/functional_block/analog/rc_filter/README.md) / [differential](../../navigation/functional_block/analog/rc_filter/differential/README.md) / [example_0004](../functional_block_analog_rc_filter_differential/example/example_0004/README.md) | [R1 100](https://oom.lt/electronic_resistor_0805_100_ohm) · [R2 100](https://oom.lt/electronic_resistor_0805_100_ohm) · [C1 0.01uF](https://oom.lt/electronic_capacitor_0805_10_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C3 0.01uF](https://oom.lt/electronic_capacitor_0805_10_nano_farad) |
-
-### Level translation blocks
+<a name="circuit-2"></a>
+### RC filter · R1 · 100
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · SPI input networks](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=90b439&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [diode](../../navigation/functional_block/level_translation/diode/README.md) / [example_0011](../functional_block_level_translation_diode/example/example_0011/README.md) | [D1 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) · [R5 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [D2 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) · [R4 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [D3 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) · [R3 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B2 · RC filter · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=90b439&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rc_filter](../../navigation/functional_block/analog/rc_filter/README.md) / [differential](../../navigation/functional_block/analog/rc_filter/differential/README.md) / [example_0004](../functional_block_analog_rc_filter_differential/example/example_0004/README.md) | [R1 100](https://oom.lt/electronic_resistor_0805_100_ohm) · [R2 100](https://oom.lt/electronic_resistor_0805_100_ohm) · [C1 0.01uF](https://oom.lt/electronic_capacitor_0805_10_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C3 0.01uF](https://oom.lt/electronic_capacitor_0805_10_nano_farad) |
 
-### Power supply blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B4 · mic5225-3.3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=90b439&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic522533](../../navigation/functional_block/power_supply/linear_regulator/mic522533/README.md) / [example_0016](../functional_block_power_supply_linear_regulator_mic522533/example/example_0016/README.md) | U1 mic5225-3.3 (unmatched) · [C6 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C7 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
-
-### Connector blocks
+<a name="circuit-3"></a>
+### Diode · D1 · 1N4148
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Thermocouple SPI and status](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=90b439&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0712](../functional_block_connector_header/example/example_0712/README.md) | [JP1 HEADER-1X970MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_9_pin) |
-| [B6 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=90b439&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0081](../functional_block_connector_terminal/example/example_0081/README.md) | X1 3.5mm term (unmatched) |
+| [B3 · Diode · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=90b439&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [diode](../../navigation/functional_block/level_translation/diode/README.md) / [example_0011](../functional_block_level_translation_diode/example/example_0011/README.md) | [D1 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) · [R5 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [D2 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) · [R4 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [D3 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) · [R3 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+
+<a name="circuit-4"></a>
+### Linear regulator · U1 · mic5225-3.3
+
+A linear regulator reduces an input voltage to a regulated output.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Linear regulator · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=90b439&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic522533](../../navigation/functional_block/power_supply/linear_regulator/mic522533/README.md) / [example_0016](../functional_block_power_supply_linear_regulator_mic522533/example/example_0016/README.md)<br>↳ Input bypass · C6 10uF · VIN to GND<br>↳ Output bypass · C7 10uF · 3.3V to GND | U1 mic5225-3.3 (unmatched) · [C6 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C7 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+<a name="circuit-5"></a>
+### SPI header · JP1 · 9 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · SPI header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=90b439&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0712](../functional_block_connector_header/example/example_0712/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [spi](../../navigation/functional_block/connector/spi/README.md) / [header](../../navigation/functional_block/connector/spi/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/spi/header/2_54_mm/README.md) | [JP1 HEADER-1X970MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_9_pin) |
+
+<a name="circuit-6"></a>
+### Terminal · X1 · 3.5mm term
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Terminal · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=90b439&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0081](../functional_block_connector_terminal/example/example_0081/README.md) | X1 3.5mm term (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **7 of 13 eligible references (53.8%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 30 other references. The PCB contains 30 footprints. The last render placed 5 component models.
+OOMP matched **7 of 13 eligible references (53.8%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 30 other references. The PCB contains 30 footprints. The last render placed 5 component models. Check model coverage for R10, IC1, SW2, R11, X4, IC3. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -78,33 +78,63 @@ The last fabrication report lists **44 DRC violations** (15 errors and 29 warnin
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=468122) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_can_pal_pcb_adafruit_can_pal_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [adafruit](../../navigation/board_pattern/interface/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [example_0005](../board_pattern_interface/example/example_0005/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit CAN Pal Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit CAN Pal Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Communication](#communication-blocks) | [Power supply](#power-supply-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [UART](../interface_digital_uart/example/example_0148/README.md) · [CAN](../interface_industrial_can/example/example_0003/README.md) |
+| [Component role](../component_role/README.md) | [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0256/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0228/README.md) |
 
-### Communication blocks
+Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement suggests the pairing.
+
+[Can](#circuit-1) | [Charge pump](#circuit-2) | [Can](#circuit-3) | [CAN header](#circuit-4) | [Terminal](#circuit-5) | [5.0V rail bypass](#circuit-6)
+
+<a name="circuit-1"></a>
+### Can · SW2 · EG1390
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Split termination](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=468122&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [can](../../navigation/functional_block/communication/can/README.md) / [split_termination](../../navigation/functional_block/communication/can/split_termination/README.md) / [example_0001](../functional_block_communication_can_split_termination/example/example_0001/README.md) | SW2 EG1390 (unmatched) · [R10 60 ohm](https://oom.lt/electronic_resistor_0603_60_ohm) (candidate) · [R11 60 ohm](https://oom.lt/electronic_resistor_0603_60_ohm) (candidate) · [C1 4.7nF](https://oom.lt/electronic_capacitor_0603_4_7_nano_farad) |
-| [B3 · Transceiver](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=468122&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [can](../../navigation/functional_block/communication/can/README.md) / [transceiver](../../navigation/functional_block/communication/can/transceiver/README.md) / [example_0002](../functional_block_communication_can_transceiver/example/example_0002/README.md) | IC1 TJA1051T/3 (unmatched) |
+| [B1 · Can · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=468122&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [can](../../navigation/functional_block/communication/can/README.md) / [split_termination](../../navigation/functional_block/communication/can/split_termination/README.md) / [example_0001](../functional_block_communication_can_split_termination/example/example_0001/README.md) | SW2 EG1390 (unmatched) · R10 60 ohm (unmatched) · R11 60 ohm (unmatched) · [C1 4.7nF](https://oom.lt/electronic_capacitor_0603_4_7_nano_farad) |
 
-### Power supply blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Charge pump](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=468122&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [charge_pump](../../navigation/functional_block/power_supply/charge_pump/README.md) / [example_0005](../functional_block_power_supply_charge_pump/example/example_0005/README.md) | IC3 AP3602 (unmatched) · [C18 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
-| [B6 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=468122&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0425](../functional_block_power_supply_bypass/example/example_0425/README.md) | [C16 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
-| [B7 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=468122&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0680](../functional_block_power_supply_bypass/example/example_0680/README.md) | [C17 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
-
-### Connector blocks
+<a name="circuit-2"></a>
+### Charge pump · IC3 · AP3602
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=468122&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0394](../functional_block_connector_header/example/example_0394/README.md) | [JP2 HEADER-1X770MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
-| [B5 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=468122&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0048](../functional_block_connector_terminal/example/example_0048/README.md) | X4 3.5mm Terminal (unmatched) |
+| [B2 · Charge pump · IC3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=468122&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [charge_pump](../../navigation/functional_block/power_supply/charge_pump/README.md) / [example_0005](../functional_block_power_supply_charge_pump/example/example_0005/README.md) | IC3 AP3602 (unmatched) · [C18 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
+
+<a name="circuit-3"></a>
+### Can · IC1 · TJA1051T/3
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Can · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=468122&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [can](../../navigation/functional_block/communication/can/README.md) / [transceiver](../../navigation/functional_block/communication/can/transceiver/README.md) / [example_0002](../functional_block_communication_can_transceiver/example/example_0002/README.md)<br>↳ Local bypass · C17 10uF · VCC to GND (inferred, 2.98 mm) | IC1 TJA1051T/3 (unmatched) |
+| [B7 · Local bypass for IC1 (inferred) · C17](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=468122&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0680](../functional_block_power_supply_bypass/example/example_0680/README.md) | [C17 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+<a name="circuit-4"></a>
+### CAN header · JP2 · 7 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · CAN header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=468122&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0394](../functional_block_connector_header/example/example_0394/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [can](../../navigation/functional_block/connector/can/README.md) / [header](../../navigation/functional_block/connector/can/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/can/header/2_54_mm/README.md) | [JP2 HEADER-1X770MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+
+<a name="circuit-5"></a>
+### Terminal · X4 · 3.5mm Terminal
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Terminal · X4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=468122&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0048](../functional_block_connector_terminal/example/example_0048/README.md) | X4 3.5mm Terminal (unmatched) |
+
+<a name="circuit-6"></a>
+### 5.0V rail bypass · C16 · 10uF
+
+A bypass capacitor sits between a rail and its return.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · 5.0V rail bypass · C16](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=468122&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0425](../functional_block_power_supply_bypass/example/example_0425/README.md) | [C16 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

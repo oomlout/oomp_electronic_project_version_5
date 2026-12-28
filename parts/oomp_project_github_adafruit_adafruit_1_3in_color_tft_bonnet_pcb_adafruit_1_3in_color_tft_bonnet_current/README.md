@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **14 of 20 eligible references (70.0%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 34 other references. The PCB contains 25 footprints. The last render placed 14 component models.
+OOMP matched **14 of 20 eligible references (70.0%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 34 other references. The PCB contains 25 footprints. The last render placed 14 component models. Check model coverage for SW2, IC1, SW3, RPI1, SW1, DISPLAY1.
 
 ### Matched parts
 
@@ -79,58 +79,88 @@ The last fabrication report lists **126 DRC violations** (24 errors and 102 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8277b4) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_1_3in_color_tft_bonnet_pcb_adafruit_1_3in_color_tft_bonnet_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_shield](../../navigation/board_pattern/display_shield/README.md) / [spi](../../navigation/board_pattern/display_shield/spi/README.md) / [adafruit](../../navigation/board_pattern/display_shield/spi/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_shield](../../navigation/board_pattern/display_shield/README.md) / [spi](../../navigation/board_pattern/display_shield/spi/README.md) / [example_0007](../board_pattern_display_shield_spi/example/example_0007/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit 1.3in Color TFT Bonnet modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit 1.3in Color TFT Bonnet modules">](oomp_normalized/presentation/module_square.svg)
 
-[Drive](#drive-blocks) | [Programming](#programming-blocks) | [Input](#input-blocks) | [Connector](#connector-blocks) | [Display](#display-blocks) | [Analog](#analog-blocks) | [Power supply](#power-supply-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0526/README.md) · [SPI](../interface_digital_spi/example/example_0229/README.md) · [UART](../interface_digital_uart/example/example_0276/README.md) |
+| [Form factor](../form_factor/README.md) | [Raspberry Pi Bonnet](../form_factor_raspberry_pi_bonnet/example/example_0012/README.md) |
+| [Connector standard](../connector_standard/README.md) | [STEMMA QT](../connector_standard_i2c_stemma_qt/example/example_0135/README.md) |
+| [Component role](../component_role/README.md) | [Reset bias resistor](../component_role_programming_reset_bias_resistor/example/example_0191/README.md) |
 
-### Drive blocks
+[Backlight](#circuit-1) | [Reset](#circuit-2) | [Joystick](#circuit-3) | [I²C · JST SH](#circuit-4) | [Panel](#circuit-5) | [Rail bias](#circuit-6) | [GPIO header](#circuit-7) | [Switch](#circuit-8) | [3.3V rail bypass](#circuit-9)
+
+<a name="circuit-1"></a>
+### Backlight · Q3 · BSS138
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Backlight switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8277b4&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [backlight](../../navigation/functional_block/drive/backlight/README.md) / [example_0019](../functional_block_drive_backlight/example/example_0019/README.md) | [Q3 BSS138](https://oom.lt/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138) · [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R5 10](https://oom.lt/electronic_resistor_0603_10_ohm) |
+| [B1 · Backlight · Q3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8277b4&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [backlight](../../navigation/functional_block/drive/backlight/README.md) / [example_0019](../functional_block_drive_backlight/example/example_0019/README.md) | [Q3 BSS138](https://oom.lt/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138) · [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R5 10](https://oom.lt/electronic_resistor_0603_10_ohm) |
 
-### Programming blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Reset monitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8277b4&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0012](../functional_block_programming_reset/example/example_0012/README.md) | IC1 APX803 (unmatched) · [R1 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
-
-### Input blocks
+<a name="circuit-2"></a>
+### Reset · IC1 · APX803
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Navigation keys](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8277b4&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [joystick](../../navigation/functional_block/input/joystick/README.md) / [example_0004](../functional_block_input_joystick/example/example_0004/README.md) | SW3 NAVSWITCHSKQUABAUE010 (unmatched) · [R13 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R14 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R16 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R18 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R3 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
-| [B9 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8277b4&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0193](../functional_block_input_switch/example/example_0193/README.md) | SW1 EVQQ (unmatched) |
-| [B10 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8277b4&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0194](../functional_block_input_switch/example/example_0194/README.md) | SW2 EVQQ (unmatched) |
+| [B2 · Reset · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8277b4&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0012](../functional_block_programming_reset/example/example_0012/README.md) | IC1 APX803 (unmatched) · [R1 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B4 · I2C access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8277b4&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [stemma_qt](../../navigation/functional_block/connector/i2c/stemma_qt/README.md) / [example_0188](../functional_block_connector_i2c_stemma_qt/example/example_0188/README.md) | [CONN1 STEMMA_I2C_QT](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) |
-| [B8 · Raspberry pi](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8277b4&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [host](../../navigation/functional_block/connector/host/README.md) / [raspberry_pi](../../navigation/functional_block/connector/host/raspberry_pi/README.md) / [example_0012](../functional_block_connector_host_raspberry_pi/example/example_0012/README.md) | RPI1 RASPBERRYPI_BPLUS_BONNETSMT (unmatched) |
-
-### Display blocks
+<a name="circuit-3"></a>
+### Joystick · SW3 · NAVSWITCHSKQUABAUE010
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · LCD panel](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8277b4&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [panel](../../navigation/functional_block/display/panel/README.md) / [st7789](../../navigation/functional_block/display/panel/st7789/README.md) / [example_0003](../functional_block_display_panel_st7789/example/example_0003/README.md) | DISPLAY1 DISP_LCD_ST7789_1.3IN (unmatched) |
+| [B3 · Joystick · SW3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8277b4&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [joystick](../../navigation/functional_block/input/joystick/README.md) / [example_0004](../functional_block_input_joystick/example/example_0004/README.md) | SW3 NAVSWITCHSKQUABAUE010 (unmatched) · [R13 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R14 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R16 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R18 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R3 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
 
-### Analog blocks
+<a name="circuit-4"></a>
+### I²C · JST SH · CONN1 · 4 pads · 1 mm
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B6 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8277b4&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0351](../functional_block_analog_rail_bias/example/example_0351/README.md) | [R11 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
-| [B7 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8277b4&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0352](../functional_block_analog_rail_bias/example/example_0352/README.md) | [R12 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
-
-### Power supply blocks
+This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B11 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8277b4&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0748](../functional_block_power_supply_bypass/example/example_0748/README.md) | [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
-| [B12 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8277b4&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0748](../functional_block_power_supply_bypass/example/example_0748/README.md) | [C10 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B4 · I²C · JST SH · CONN1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8277b4&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [stemma_qt](../../navigation/functional_block/connector/i2c/stemma_qt/README.md) / [example_0188](../functional_block_connector_i2c_stemma_qt/example/example_0188/README.md)<br>CONN1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [jst](../../navigation/functional_block/connector/i2c/jst/README.md) / [sh](../../navigation/functional_block/connector/i2c/jst/sh/README.md) / [1_mm](../../navigation/functional_block/connector/i2c/jst/sh/1_mm/README.md) | [CONN1 STEMMA_I2C_QT](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) |
+
+<a name="circuit-5"></a>
+### Panel · DISPLAY1 · DISP_LCD_ST7789_1.3IN
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Panel · DISPLAY1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8277b4&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [panel](../../navigation/functional_block/display/panel/README.md) / [st7789](../../navigation/functional_block/display/panel/st7789/README.md) / [example_0003](../functional_block_display_panel_st7789/example/example_0003/README.md) | DISPLAY1 DISP_LCD_ST7789_1.3IN (unmatched) |
+
+<a name="circuit-6"></a>
+### Rail bias · 2 × 10K
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Rail bias · R11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8277b4&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0351](../functional_block_analog_rail_bias/example/example_0351/README.md) | [R11 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B7 · Rail bias · R12](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8277b4&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0352](../functional_block_analog_rail_bias/example/example_0352/README.md) | [R12 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+
+<a name="circuit-7"></a>
+### GPIO header · RPI1 · 42 pads
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · GPIO header · RPI1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8277b4&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [host](../../navigation/functional_block/connector/host/README.md) / [raspberry_pi](../../navigation/functional_block/connector/host/raspberry_pi/README.md) / [example_0012](../functional_block_connector_host_raspberry_pi/example/example_0012/README.md)<br>RPI1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) | RPI1 RASPBERRYPI_BPLUS_BONNETSMT (unmatched) |
+
+<a name="circuit-8"></a>
+### Switch · 2 × EVQQ
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8277b4&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0193](../functional_block_input_switch/example/example_0193/README.md) | SW1 EVQQ (unmatched) |
+| [B10 · Switch · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8277b4&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0194](../functional_block_input_switch/example/example_0194/README.md) | SW2 EVQQ (unmatched) |
+
+<a name="circuit-9"></a>
+### 3.3V rail bypass · 2 × 10uF
+
+A bypass capacitor sits between a rail and its return.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B11 · 3.3V rail bypass · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8277b4&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0748](../functional_block_power_supply_bypass/example/example_0748/README.md) | [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B12 · 3.3V rail bypass · C10](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8277b4&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0748](../functional_block_power_supply_bypass/example/example_0748/README.md) | [C10 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

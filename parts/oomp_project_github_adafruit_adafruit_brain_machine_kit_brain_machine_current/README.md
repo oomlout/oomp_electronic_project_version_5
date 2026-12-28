@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **5 of 17 eligible references (29.4%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 20 other references. The PCB contains 27 footprints. The last render placed 0 component models.
+OOMP matched **5 of 17 eligible references (29.4%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 20 other references. The PCB contains 27 footprints. The last render placed 0 component models. Check model coverage for R+0, C2, C1, IC1, R2, R3, L-0, L+0, HYPHEN0, ISP0, R1, R-0, ON/OFF0, X1, +0, R4.
 
 ### Matched parts
 
@@ -81,49 +81,80 @@ The last fabrication report lists **64 DRC violations** (32 errors and 32 warnin
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bf542b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_brain_machine_kit_brain_machine_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [wearable](../../navigation/board_pattern/wearable/README.md) / [audio](../../navigation/board_pattern/wearable/audio/README.md) / [adafruit](../../navigation/board_pattern/wearable/audio/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [wearable](../../navigation/board_pattern/wearable/README.md) / [audio](../../navigation/board_pattern/wearable/audio/README.md) / [example_0001](../board_pattern_wearable_audio/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Brain Machine modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Brain Machine modules">](oomp_normalized/presentation/module_square.svg)
 
-[Audio](#audio-blocks) | [Controller](#controller-blocks) | [Analog](#analog-blocks) | [Connector](#connector-blocks) | [Programming](#programming-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [SPI](../interface_digital_spi/example/example_0339/README.md) |
 
-### Audio blocks
+**Still to verify** · missing pad -0.1 &#124; split or absent net GND at -0.1 &#124; terminal difference GND &#91;('-0', '1'), ('HYPHEN0', '1')&#93; &#124; Binary Eagle source. Exported schematic and copper only, original terminal groups unverified. &#124; PCB electrical contacts without schematic membership &#124; Binary Eagle. Confirm the HYPHEN0 and -0 ground aliases and source topology.
+
+[Filter](#circuit-1) | [Microcontroller](#circuit-2) | [Resistor](#circuit-3) | [Return only header](#circuit-4) | [Power header](#circuit-5) | [Left light drive header](#circuit-6) | [Isp](#circuit-7) | [Reset](#circuit-8)
+
+<a name="circuit-1"></a>
+### Filter · R1 · 1.0k
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Stereo RC](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bf542b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [filter](../../navigation/functional_block/audio/filter/README.md) / [example_0007](../functional_block_audio_filter/example/example_0007/README.md) | R1 1.0k (unmatched) · C1 1.0uF (unmatched) · R2 1.0k (unmatched) · C2 1.0uF (unmatched) · X1 STEREOJACK (unmatched) |
+| [B1 · Filter · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bf542b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [filter](../../navigation/functional_block/audio/filter/README.md) / [example_0007](../functional_block_audio_filter/example/example_0007/README.md) | R1 1.0k (unmatched) · C1 1.0uF (unmatched) · R2 1.0k (unmatched) · C2 1.0uF (unmatched) · X1 STEREOJACK (unmatched) |
 
-### Controller blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · ATTINY25-20P](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bf542b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny2520](../../navigation/functional_block/controller/microcontroller/attiny2520/README.md) / [example_0001](../functional_block_controller_microcontroller_attiny2520/example/example_0001/README.md) | IC1 ATTINY25-20P (unmatched) |
-
-### Analog blocks
+<a name="circuit-2"></a>
+### Microcontroller · IC1 · ATTINY25-20P
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bf542b&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0286](../functional_block_analog_resistor/example/example_0286/README.md) | R3 47ohm (unmatched) |
-| [B4 · Resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bf542b&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0287](../functional_block_analog_resistor/example/example_0287/README.md) | R4 47ohm (unmatched) |
+| [B2 · Microcontroller · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bf542b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny2520](../../navigation/functional_block/controller/microcontroller/attiny2520/README.md) / [example_0001](../functional_block_controller_microcontroller_attiny2520/example/example_0001/README.md) | IC1 ATTINY25-20P (unmatched) |
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B5 · Ground access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bf542b&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0980](../functional_block_connector_header/example/example_0980/README.md) | [HYPHEN0 ](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
-| [B6 · Power rails](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bf542b&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0983](../functional_block_connector_header/example/example_0983/README.md) | [+0 PINHD-1X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
-| [B7 · Ground access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bf542b&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0984](../functional_block_connector_header/example/example_0984/README.md) | -0 PINHD-1X1 (unmatched) |
-| [B8 · Left light drive](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bf542b&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0985](../functional_block_connector_header/example/example_0985/README.md) | [L+0 PINHD-1X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
-| [B9 · Ground access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bf542b&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0986](../functional_block_connector_header/example/example_0986/README.md) | [L-0 PINHD-1X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
-| [B10 · Right light drive](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bf542b&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0981](../functional_block_connector_header/example/example_0981/README.md) | R+0 PINHD-1X1 (unmatched) |
-| [B11 · Ground access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bf542b&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0982](../functional_block_connector_header/example/example_0982/README.md) | R-0 PINHD-1X1 (unmatched) |
-
-### Programming blocks
+<a name="circuit-3"></a>
+### Resistor · 2 × 47ohm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B12 · Isp](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bf542b&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [isp](../../navigation/functional_block/programming/isp/README.md) / [example_0005](../functional_block_programming_isp/example/example_0005/README.md) | ISP0 AVRISP-6 (unmatched) |
-| [B13 · Reset](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bf542b&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0074](../functional_block_programming_reset/example/example_0074/README.md) | ON/OFF0 10-XX (unmatched) |
+| [B3 · Resistor · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bf542b&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0286](../functional_block_analog_resistor/example/example_0286/README.md) | R3 47ohm (unmatched) |
+| [B4 · Resistor · R4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bf542b&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0287](../functional_block_analog_resistor/example/example_0287/README.md) | R4 47ohm (unmatched) |
+
+<a name="circuit-4"></a>
+### Return only header · 3 × 1 pads · PINHD-1X1
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Return only header · HYPHEN0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bf542b&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0980](../functional_block_connector_header/example/example_0980/README.md)<br>HYPHEN0 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [ground](../../navigation/functional_block/connector/ground/README.md) / [header](../../navigation/functional_block/connector/ground/header/README.md) | [HYPHEN0 ](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+| [B7 · Return only header · -0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bf542b&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0984](../functional_block_connector_header/example/example_0984/README.md)<br>-0 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [ground](../../navigation/functional_block/connector/ground/README.md) / [header](../../navigation/functional_block/connector/ground/header/README.md) | [-0 PINHD-1X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+| [B9 · Return only header · L-0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bf542b&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0986](../functional_block_connector_header/example/example_0986/README.md)<br>L-0 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [ground](../../navigation/functional_block/connector/ground/README.md) / [header](../../navigation/functional_block/connector/ground/header/README.md) | [L-0 PINHD-1X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+| [B11 · Return only header · R-0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bf542b&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0982](../functional_block_connector_header/example/example_0982/README.md)<br>R-0 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [ground](../../navigation/functional_block/connector/ground/README.md) / [header](../../navigation/functional_block/connector/ground/header/README.md) | R-0 PINHD-1X1 (unmatched) |
+
+<a name="circuit-5"></a>
+### Power header · +0 · 1 pads
+
+The connector carries power.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Power header · +0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bf542b&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0983](../functional_block_connector_header/example/example_0983/README.md)<br>+0 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [header](../../navigation/functional_block/connector/power/header/README.md) | [+0 PINHD-1X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+
+<a name="circuit-6"></a>
+### Left light drive header · 2 × 1 pads
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Left light drive header · L+0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bf542b&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0985](../functional_block_connector_header/example/example_0985/README.md)<br>L+0 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) | [L+0 PINHD-1X1](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+| [B10 · Right light drive header · R+0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bf542b&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0981](../functional_block_connector_header/example/example_0981/README.md)<br>R+0 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) | R+0 PINHD-1X1 (unmatched) |
+
+<a name="circuit-7"></a>
+### Isp · ISP0 · AVRISP-6
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B12 · Isp · ISP0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bf542b&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [isp](../../navigation/functional_block/programming/isp/README.md) / [example_0005](../functional_block_programming_isp/example/example_0005/README.md) | ISP0 AVRISP-6 (unmatched) |
+
+<a name="circuit-8"></a>
+### Reset · ON/OFF0 · 10-XX
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B13 · Reset · ON/OFF0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bf542b&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0074](../functional_block_programming_reset/example/example_0074/README.md) | ON/OFF0 10-XX (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

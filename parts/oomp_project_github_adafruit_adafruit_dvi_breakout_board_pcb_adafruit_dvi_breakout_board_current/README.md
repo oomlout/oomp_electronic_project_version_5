@@ -51,42 +51,56 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6f4016) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_dvi_breakout_board_pcb_adafruit_dvi_breakout_board_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [dvi](../../navigation/board_pattern/interface/dvi/README.md) / [adafruit](../../navigation/board_pattern/interface/dvi/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [dvi](../../navigation/board_pattern/interface/dvi/README.md) / [example_0003](../board_pattern_interface_dvi/example/example_0003/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit DVI Breakout Board modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit DVI Breakout Board modules">](oomp_normalized/presentation/module_square.svg)
 
-[Communication](#communication-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks) | [Memory](#memory-blocks) | [Power supply](#power-supply-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0445/README.md) |
+| [Component role](../component_role/README.md) | [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0404/README.md) |
 
-### Communication blocks
+Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement suggests the pairing.
+
+[Dvi](#circuit-1) | [Resistor network](#circuit-2) | [Data only header](#circuit-3) | [I²C header](#circuit-4) | [Eeprom](#circuit-5)
+
+<a name="circuit-1"></a>
+### Dvi · X1 · 47151-0001
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · DVI pairs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6f4016&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [dvi](../../navigation/functional_block/communication/dvi/README.md) / [series_network](../../navigation/functional_block/communication/dvi/series_network/README.md) / [example_0002](../functional_block_communication_dvi_series_network/example/example_0002/README.md) | X1 47151-0001 (unmatched) · [R2 220](https://oom.lt/electronic_resistor_array_4_x_0603_convex_220_ohm_8_pin) · [R5 220](https://oom.lt/electronic_resistor_array_4_x_0603_convex_220_ohm_8_pin) |
+| [B1 · Dvi · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6f4016&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [dvi](../../navigation/functional_block/communication/dvi/README.md) / [series_network](../../navigation/functional_block/communication/dvi/series_network/README.md) / [example_0002](../functional_block_communication_dvi_series_network/example/example_0002/README.md) | X1 47151-0001 (unmatched) · [R2 220](https://oom.lt/electronic_resistor_array_4_x_0603_convex_220_ohm_8_pin) · [R5 220](https://oom.lt/electronic_resistor_array_4_x_0603_convex_220_ohm_8_pin) |
 
-### Configuration blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Resistor array](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6f4016&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0127](../functional_block_configuration_resistor_network/example/example_0127/README.md) | [R1 10K](https://oom.lt/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin) |
-
-### Connector blocks
+<a name="circuit-2"></a>
+### Resistor network · R1 · 10K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6f4016&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0547](../functional_block_connector_header/example/example_0547/README.md) | [JP3 HEADER-1X11](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_11_pin) |
-| [B4 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6f4016&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0548](../functional_block_connector_header/example/example_0548/README.md) | [JP1 HEADER-1X3ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B2 · Resistor network · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6f4016&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0127](../functional_block_configuration_resistor_network/example/example_0127/README.md) | [R1 10K](https://oom.lt/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin) |
 
-### Memory blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B5 · 24lc02](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6f4016&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [eeprom](../../navigation/functional_block/memory/eeprom/README.md) / [24lc02](../../navigation/functional_block/memory/eeprom/24lc02/README.md) / [example_0002](../functional_block_memory_eeprom_24lc02/example/example_0002/README.md) | U2 24LC02BT-I/OT (unmatched) |
-
-### Power supply blocks
+<a name="circuit-3"></a>
+### Data only header · JP3 · 11 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6f4016&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0453](../functional_block_power_supply_bypass/example/example_0453/README.md) | [C1 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B3 · Data only header · JP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6f4016&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0547](../functional_block_connector_header/example/example_0547/README.md)<br>JP3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/data/header/2_54_mm/README.md) | [JP3 HEADER-1X11](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_11_pin) |
+
+<a name="circuit-4"></a>
+### I²C header · JP1 · 3 pads · 2.54 mm
+
+This connector exposes the I²C clock and data lines.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · I²C header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6f4016&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0548](../functional_block_connector_header/example/example_0548/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [header](../../navigation/functional_block/connector/i2c/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/i2c/header/2_54_mm/README.md) | [JP1 HEADER-1X3ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+
+<a name="circuit-5"></a>
+### Eeprom · U2 · 24LC02BT-I/OT
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Eeprom · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6f4016&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [eeprom](../../navigation/functional_block/memory/eeprom/README.md) / [24lc02](../../navigation/functional_block/memory/eeprom/24lc02/README.md) / [example_0002](../functional_block_memory_eeprom_24lc02/example/example_0002/README.md)<br>↳ Local bypass · C1 1uF · 5.0V to GND (inferred, 1.60 mm) | U2 24LC02BT-I/OT (unmatched) |
+| [B6 · Local bypass for U2 (inferred) · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6f4016&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0453](../functional_block_power_supply_bypass/example/example_0453/README.md) | [C1 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

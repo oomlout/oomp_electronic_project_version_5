@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **1 of 2 eligible references (50.0%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 1 other references. The PCB contains 3 footprints. The last render placed 0 component models.
+OOMP matched **1 of 2 eligible references (50.0%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 1 other references. The PCB contains 3 footprints. The last render placed 0 component models. Check model coverage for LED1, R1.
 
 ### Matched parts
 
@@ -69,17 +69,18 @@ The last fabrication report lists **22 DRC violations** (6 errors and 16 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f60678) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_led_sequin_pcb_adafruit_led_sequin_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [adafruit](../../navigation/board_pattern/lighting/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [example_0014](../board_pattern_lighting/example/example_0014/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit LED Sequin modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit LED Sequin modules">](oomp_normalized/presentation/module_square.svg)
 
-[Drive](#drive-blocks)
+[LED](#circuit-1)
 
-### Drive blocks
+<a name="circuit-1"></a>
+### LED · LED1 · LEDSMT1206
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · LED and resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f60678&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [led](../../navigation/functional_block/drive/led/README.md) / [example_0002](../functional_block_drive_led/example/example_0002/README.md) | [LED1 LEDSMT1206](https://oom.lt/electronic_led_1206) · R1 R-US_R0603 (unmatched) |
+| [B1 · LED · LED1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f60678&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [led](../../navigation/functional_block/drive/led/README.md) / [example_0002](../functional_block_drive_led/example/example_0002/README.md) | [LED1 LEDSMT1206](https://oom.lt/electronic_led_1206) · R1 R-US_R0603 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

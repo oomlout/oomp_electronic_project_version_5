@@ -56,43 +56,52 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=265590) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_16x2_lcd_pi_plate_adafruit_rgblcdplate_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [adafruit](../../navigation/board_pattern/display_breakout/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [example_0004](../board_pattern_display_breakout/example/example_0004/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="adafruit rgblcdplate modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="adafruit rgblcdplate modules">](oomp_normalized/presentation/module_square.svg)
 
-[Display](#display-blocks) | [Input](#input-blocks) | [Communication](#communication-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0165/README.md) |
 
-### Display blocks
+[Panel](#circuit-1) | [Switch](#circuit-2) | [Io expander](#circuit-3) | [Strap](#circuit-4) | [Raspberry pi](#circuit-5)
+
+<a name="circuit-1"></a>
+### Panel · U$1 · HD44780LCD_RGBLONGPINS
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Character LCD](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=265590&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [panel](../../navigation/functional_block/display/panel/README.md) / [example_0008](../functional_block_display_panel/example/example_0008/README.md) | U$1 HD44780LCD_RGBLONGPINS (unmatched) · TM1 10K (unmatched) · RED0 220 (unmatched) · GREEN0 330 (unmatched) · BLUE0 220 (unmatched) |
+| [B1 · Panel · U$1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=265590&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [panel](../../navigation/functional_block/display/panel/README.md) / [example_0008](../functional_block_display_panel/example/example_0008/README.md) | U$1 HD44780LCD_RGBLONGPINS (unmatched) · TM1 10K (unmatched) · RED0 220 (unmatched) · GREEN0 330 (unmatched) · BLUE0 220 (unmatched) |
 
-### Input blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · LCD buttons](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=265590&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0077](../functional_block_input_switch/example/example_0077/README.md) | SELECT0 10-XX (unmatched) · RIGHT0 10-XX (unmatched) · DOWN0 10-XX (unmatched) · UP0 10-XX (unmatched) · LEFT0 10-XX (unmatched) |
-
-### Communication blocks
+<a name="circuit-2"></a>
+### Switch · SELECT0 · 10-XX
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Mcp23017](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=265590&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [io_expander](../../navigation/functional_block/communication/io_expander/README.md) / [mcp23017](../../navigation/functional_block/communication/io_expander/mcp23017/README.md) / [example_0001](../functional_block_communication_io_expander_mcp23017/example/example_0001/README.md) | IC1 MCP23017SP2 (unmatched) |
+| [B2 · Switch · SELECT0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=265590&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0077](../functional_block_input_switch/example/example_0077/README.md) | SELECT0 10-XX (unmatched) · RIGHT0 10-XX (unmatched) · DOWN0 10-XX (unmatched) · UP0 10-XX (unmatched) · LEFT0 10-XX (unmatched) |
 
-### Configuration blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B4 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=265590&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0057](../functional_block_configuration_strap/example/example_0057/README.md) | A0 SOLDERJUMPER_2WAY (unmatched) |
-| [B5 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=265590&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0057](../functional_block_configuration_strap/example/example_0057/README.md) | A1 SOLDERJUMPER_2WAY (unmatched) |
-| [B6 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=265590&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0057](../functional_block_configuration_strap/example/example_0057/README.md) | A2 SOLDERJUMPER_2WAY (unmatched) |
-
-### Connector blocks
+<a name="circuit-3"></a>
+### Io expander · IC1 · MCP23017SP2
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · Raspberry pi](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=265590&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [host](../../navigation/functional_block/connector/host/README.md) / [raspberry_pi](../../navigation/functional_block/connector/host/raspberry_pi/README.md) / [example_0006](../functional_block_connector_host_raspberry_pi/example/example_0006/README.md) | U$4 RASPBERRYPI_BB (unmatched) |
+| [B3 · Io expander · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=265590&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [io_expander](../../navigation/functional_block/communication/io_expander/README.md) / [mcp23017](../../navigation/functional_block/communication/io_expander/mcp23017/README.md) / [example_0001](../functional_block_communication_io_expander_mcp23017/example/example_0001/README.md) | IC1 MCP23017SP2 (unmatched) |
+
+<a name="circuit-4"></a>
+### Strap · 3 × SOLDERJUMPER_2WAY
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Strap · A0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=265590&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0057](../functional_block_configuration_strap/example/example_0057/README.md) | A0 SOLDERJUMPER_2WAY (unmatched) |
+| [B5 · Strap · A1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=265590&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0057](../functional_block_configuration_strap/example/example_0057/README.md) | A1 SOLDERJUMPER_2WAY (unmatched) |
+| [B6 · Strap · A2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=265590&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0057](../functional_block_configuration_strap/example/example_0057/README.md) | A2 SOLDERJUMPER_2WAY (unmatched) |
+
+<a name="circuit-5"></a>
+### Raspberry pi · U$4 · RASPBERRYPI_BB
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Raspberry pi · U$4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=265590&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [host](../../navigation/functional_block/connector/host/README.md) / [raspberry_pi](../../navigation/functional_block/connector/host/raspberry_pi/README.md) / [example_0006](../functional_block_connector_host_raspberry_pi/example/example_0006/README.md) | U$4 RASPBERRYPI_BB (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

@@ -7,16 +7,25 @@ function:
 function_source: inferred
 complexity: moderate
 interface:
-- I2C
-- USB
-form_factor:
-- Landscape
-block_part_id: []
-functional_blocks: pending
+- interface_digital_i2c
+- interface_digital_usb
+form_factor: []
+block_part_id:
+- functional_block_configuration_resistor_network
+- functional_block_configuration_strap
+- functional_block_connector_hdmi
+- functional_block_connector_header
+- functional_block_connector_i2c_stemma_qt
+- functional_block_connector_pico
+- functional_block_input_switch
+- functional_block_level_translation_divider
+- functional_block_level_translation_mosfet_dual_i2c
+- functional_block_power_supply_bypass
+functional_blocks: available
 width: 52.07
 height: 20.32
 components: 19
-pins: 74
+pins: 112
 layers: 2
 tracks: 300
 vias: 32
@@ -66,14 +75,17 @@ status:
     - parts/oomp_project_github_adafruit_adafruit_pi_cow_bell_hstx_dvi_output_pcb_adafruit_pi_cowbell_hstx_dvi_current/oomp_normalized/mcp_assets/routing.json
     next_action: Resolve blank pin nets against the schematic.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_adafruit_adafruit_pi_cow_bell_hstx_dvi_output_pcb_adafruit_pi_cowbell_hstx_dvi_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_adafruit_adafruit_pi_cow_bell_hstx_dvi_output_pcb_adafruit_pi_cowbell_hstx_dvi_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_adafruit_adafruit_pi_cow_bell_hstx_dvi_output_pcb_adafruit_pi_cowbell_hstx_dvi_current/oomp_normalized/presentation/previews/board.webp
     - parts/oomp_project_github_adafruit_adafruit_pi_cow_bell_hstx_dvi_output_pcb_adafruit_pi_cowbell_hstx_dvi_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_adafruit_adafruit_pi_cow_bell_hstx_dvi_output_pcb_adafruit_pi_cowbell_hstx_dvi_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -82,3 +94,11 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Landscape
+connector_standard:
+- connector_standard_i2c_stemma_qt
+component_role:
+- component_role_programming_reset_switch
+board_pattern:
+- board_pattern_host_shield_dvi

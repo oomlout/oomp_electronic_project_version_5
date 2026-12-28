@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **11 of 17 eligible references (64.7%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 28 other references. The PCB contains 24 footprints. The last render placed 11 component models.
+OOMP matched **11 of 17 eligible references (64.7%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 28 other references. The PCB contains 24 footprints. The last render placed 11 component models. Check model coverage for IC3, IC2, UNK2X10BREAKOUT0, Q1, IC1, CN1.
 
 ### Matched parts
 
@@ -78,45 +78,70 @@ The last fabrication report lists **184 DRC violations** (6 errors and 178 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=260c02) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_2_8_tft_breakout_pcb_adafruit_tftlcd8bit_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [parallel](../../navigation/board_pattern/display_breakout/parallel/README.md) / [adafruit](../../navigation/board_pattern/display_breakout/parallel/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [parallel](../../navigation/board_pattern/display_breakout/parallel/README.md) / [example_0002](../board_pattern_display_breakout_parallel/example/example_0002/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit tftlcd8bit modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit tftlcd8bit modules">](oomp_normalized/presentation/module_square.svg)
 
-[Drive](#drive-blocks) | [Display](#display-blocks) | [Power supply](#power-supply-blocks) | [Communication](#communication-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Input bypass capacitor](../component_role_power_supply_input_bypass_capacitor/example/example_0091/README.md) · [Output bypass capacitor](../component_role_power_supply_output_bypass_capacitor/example/example_0093/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0121/README.md) |
 
-### Drive blocks
+[Backlight](#circuit-1) | [Panel](#circuit-2) | [Linear regulator](#circuit-3) | [Buffer](#circuit-4) | [Power and data header](#circuit-5) | [Power and data header](#circuit-6) | [VCC rail bypass](#circuit-7)
+
+<a name="circuit-1"></a>
+### Backlight · Q1 · 2222
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Four LED returns](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=260c02&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [backlight](../../navigation/functional_block/drive/backlight/README.md) / [example_0007](../functional_block_drive_backlight/example/example_0007/README.md) | Q1 2222 (unmatched) · [R1 47](https://oom.lt/electronic_resistor_0805_47_ohm) · [R2 47](https://oom.lt/electronic_resistor_0805_47_ohm) · [R3 47](https://oom.lt/electronic_resistor_0805_47_ohm) · [R4 47](https://oom.lt/electronic_resistor_0805_47_ohm) · [R5 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) |
+| [B1 · Backlight · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=260c02&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [backlight](../../navigation/functional_block/drive/backlight/README.md) / [example_0007](../functional_block_drive_backlight/example/example_0007/README.md) | Q1 2222 (unmatched) · [R1 47](https://oom.lt/electronic_resistor_0805_47_ohm) · [R2 47](https://oom.lt/electronic_resistor_0805_47_ohm) · [R3 47](https://oom.lt/electronic_resistor_0805_47_ohm) · [R4 47](https://oom.lt/electronic_resistor_0805_47_ohm) · [R5 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) |
 
-### Display blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · ILI9325_28TFT](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=260c02&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [panel](../../navigation/functional_block/display/panel/README.md) / [ili9325](../../navigation/functional_block/display/panel/ili9325/README.md) / [example_0001](../functional_block_display_panel_ili9325/example/example_0001/README.md) | CN1 ILI9325_28TFT (unmatched) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
-
-### Power supply blocks
+<a name="circuit-2"></a>
+### Panel · CN1 · ILI9325_28TFT
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · LP298XS](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=260c02&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [lp298](../../navigation/functional_block/power_supply/linear_regulator/lp298/README.md) / [example_0001](../functional_block_power_supply_linear_regulator_lp298/example/example_0001/README.md) | IC1 LP298XS (unmatched) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C5 2.2uF+](https://oom.lt/electronic_capacitor_0805_2_2_micro_farad) |
-| [B8 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=260c02&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0797](../functional_block_power_supply_bypass/example/example_0797/README.md) | [C2 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
-| [B9 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=260c02&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0162](../functional_block_power_supply_bypass/example/example_0162/README.md) | [C1 2.2uF+](https://oom.lt/electronic_capacitor_0805_2_2_micro_farad) |
+| [B2 · Panel · CN1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=260c02&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [panel](../../navigation/functional_block/display/panel/README.md) / [ili9325](../../navigation/functional_block/display/panel/ili9325/README.md) / [example_0001](../functional_block_display_panel_ili9325/example/example_0001/README.md) | CN1 ILI9325_28TFT (unmatched) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
 
-### Communication blocks
+<a name="circuit-3"></a>
+### Linear regulator · IC1 · LP298XS
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B4 · 74act245](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=260c02&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [buffer](../../navigation/functional_block/communication/buffer/README.md) / [74act245](../../navigation/functional_block/communication/buffer/74act245/README.md) / [example_0001](../functional_block_communication_buffer_74act245/example/example_0001/README.md) | IC2 74ACT245DW (unmatched) |
-| [B5 · 74act245](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=260c02&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [buffer](../../navigation/functional_block/communication/buffer/README.md) / [74act245](../../navigation/functional_block/communication/buffer/74act245/README.md) / [example_0002](../functional_block_communication_buffer_74act245/example/example_0002/README.md) | IC3 74ACT245DW (unmatched) |
-
-### Connector blocks
+A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Parallel TFT and touch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=260c02&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0192](../functional_block_connector_header/example/example_0192/README.md) | [UNK1X20BREAKOUT0 PINHD-1X20](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_20_pin) |
-| [B7 · Parallel TFT and touch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=260c02&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0193](../functional_block_connector_header/example/example_0193/README.md) | UNK2X10BREAKOUT0 PINHD-2X10 (unmatched) |
+| [B3 · Linear regulator · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=260c02&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [lp298](../../navigation/functional_block/power_supply/linear_regulator/lp298/README.md) / [example_0001](../functional_block_power_supply_linear_regulator_lp298/example/example_0001/README.md)<br>↳ Input bypass · C5 2.2uF+ · +5V to GND<br>↳ Output bypass · C3 0.1uF · VCC to GND | IC1 LP298XS (unmatched) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C5 2.2uF+](https://oom.lt/electronic_capacitor_0805_2_2_micro_farad) |
+
+<a name="circuit-4"></a>
+### Buffer · 2 × 74ACT245DW
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Buffer · IC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=260c02&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [buffer](../../navigation/functional_block/communication/buffer/README.md) / [74act245](../../navigation/functional_block/communication/buffer/74act245/README.md) / [example_0001](../functional_block_communication_buffer_74act245/example/example_0001/README.md) | IC2 74ACT245DW (unmatched) |
+| [B5 · Buffer · IC3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=260c02&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [buffer](../../navigation/functional_block/communication/buffer/README.md) / [74act245](../../navigation/functional_block/communication/buffer/74act245/README.md) / [example_0002](../functional_block_communication_buffer_74act245/example/example_0002/README.md) | IC3 74ACT245DW (unmatched) |
+
+<a name="circuit-5"></a>
+### Power and data header · UNK1X20BREAKOUT0 · 20 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Power and data header · UNK1X20BREAKOUT0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=260c02&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0192](../functional_block_connector_header/example/example_0192/README.md)<br>UNK1X20BREAKOUT0 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [UNK1X20BREAKOUT0 PINHD-1X20](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_20_pin) |
+
+<a name="circuit-6"></a>
+### Power and data header · UNK2X10BREAKOUT0 · 2 × 10 · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Power and data header · UNK2X10BREAKOUT0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=260c02&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0193](../functional_block_connector_header/example/example_0193/README.md)<br>UNK2X10BREAKOUT0 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) / [dual_row](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/dual_row/README.md) | UNK2X10BREAKOUT0 PINHD-2X10 (unmatched) |
+
+<a name="circuit-7"></a>
+### VCC rail bypass · 0.1uF · 2.2uF+
+
+A bypass capacitor sits between a rail and its return.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · VCC rail bypass · C2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=260c02&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0797](../functional_block_power_supply_bypass/example/example_0797/README.md) | [C2 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
+| [B9 · VCC rail bypass · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=260c02&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0162](../functional_block_power_supply_bypass/example/example_0162/README.md) | [C1 2.2uF+](https://oom.lt/electronic_capacitor_0805_2_2_micro_farad) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

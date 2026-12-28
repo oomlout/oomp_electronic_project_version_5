@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **3 of 7 eligible references (42.9%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 13 other references. The PCB contains 13 footprints. The last render placed 2 component models.
+OOMP matched **3 of 7 eligible references (42.9%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 13 other references. The PCB contains 13 footprints. The last render placed 2 component models. Check model coverage for B1, RPI1, IC1, Q1. The match total includes 1 mounting hole. The component BOM excludes them.
 
 ### Matched parts
 
@@ -74,36 +74,51 @@ The last fabrication report lists **31 DRC violations** (5 errors and 26 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d99f8e) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_pi_rtc_rtc_for_raspberry_pi_pcb_adafruit_pi_rtc_pcf8523_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [clock](../../navigation/board_pattern/clock/README.md) / [realtime](../../navigation/board_pattern/clock/realtime/README.md) / [i2c](../../navigation/board_pattern/clock/realtime/i2c/README.md) / [adafruit](../../navigation/board_pattern/clock/realtime/i2c/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [clock](../../navigation/board_pattern/clock/README.md) / [realtime](../../navigation/board_pattern/clock/realtime/README.md) / [i2c](../../navigation/board_pattern/clock/realtime/i2c/README.md) / [example_0007](../board_pattern_clock_realtime_i2c/example/example_0007/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit Pi RTC PCF8523 modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Pi RTC PCF8523 modules">](oomp_normalized/presentation/module_square.svg)
 
-[Clock](#clock-blocks) | [Battery](#battery-blocks) | [Connector](#connector-blocks) | [Power supply](#power-supply-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0863/README.md) |
+| [Component role](../component_role/README.md) | [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0778/README.md) |
 
-### Clock blocks
+[Realtime](#circuit-1) | [Coin cell](#circuit-2) | [Crystal](#circuit-3) | [Raspberry pi](#circuit-4) | [Series resistor](#circuit-5)
+
+<a name="circuit-1"></a>
+### Realtime · IC1 · RTC_PCF8523T
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · RTC_PCF8523T](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d99f8e&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [realtime](../../navigation/functional_block/clock/realtime/README.md) / [pcf8523](../../navigation/functional_block/clock/realtime/pcf8523/README.md) / [example_0009](../functional_block_clock_realtime_pcf8523/example/example_0009/README.md) | IC1 RTC_PCF8523T (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
-| [B3 · Crystal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d99f8e&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [crystal](../../navigation/functional_block/clock/crystal/README.md) / [example_0016](../functional_block_clock_crystal/example/example_0016/README.md) | Q1 32.768 (unmatched) |
+| [B1 · Realtime · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d99f8e&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [realtime](../../navigation/functional_block/clock/realtime/README.md) / [pcf8523](../../navigation/functional_block/clock/realtime/pcf8523/README.md) / [example_0009](../functional_block_clock_realtime_pcf8523/example/example_0009/README.md)<br>↳ Local bypass · C1 10uF · VDD to GND | IC1 RTC_PCF8523T (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
-### Battery blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Coin cell](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d99f8e&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [example_0007](../functional_block_battery_coin_cell/example/example_0007/README.md) | B1 CR1220 (unmatched) |
-
-### Connector blocks
+<a name="circuit-2"></a>
+### Coin cell · B1 · CR1220
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Raspberry pi](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d99f8e&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [host](../../navigation/functional_block/connector/host/README.md) / [raspberry_pi](../../navigation/functional_block/connector/host/raspberry_pi/README.md) / [example_0023](../functional_block_connector_host_raspberry_pi/example/example_0023/README.md) | RPI1 RASPBERRYPI_2X3 (unmatched) |
+| [B2 · Coin cell · B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d99f8e&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coin_cell](../../navigation/functional_block/battery/coin_cell/README.md) / [example_0007](../functional_block_battery_coin_cell/example/example_0007/README.md) | B1 CR1220 (unmatched) |
 
-### Power supply blocks
+<a name="circuit-3"></a>
+### Crystal · Q1 · 32.768
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Series resistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d99f8e&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [series_resistor](../../navigation/functional_block/power_supply/series_resistor/README.md) / [example_0001](../functional_block_power_supply_series_resistor/example/example_0001/README.md) | [R1 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) |
+| [B3 · Crystal · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d99f8e&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [crystal](../../navigation/functional_block/clock/crystal/README.md) / [example_0016](../functional_block_clock_crystal/example/example_0016/README.md) | Q1 32.768 (unmatched) |
+
+<a name="circuit-4"></a>
+### Raspberry pi · RPI1 · RASPBERRYPI_2X3
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Raspberry pi · RPI1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d99f8e&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [host](../../navigation/functional_block/connector/host/README.md) / [raspberry_pi](../../navigation/functional_block/connector/host/raspberry_pi/README.md) / [example_0023](../functional_block_connector_host_raspberry_pi/example/example_0023/README.md) | RPI1 RASPBERRYPI_2X3 (unmatched) |
+
+<a name="circuit-5"></a>
+### Series resistor · R1 · 1K
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Series resistor · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d99f8e&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [series_resistor](../../navigation/functional_block/power_supply/series_resistor/README.md) / [example_0001](../functional_block_power_supply_series_resistor/example/example_0001/README.md) | [R1 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

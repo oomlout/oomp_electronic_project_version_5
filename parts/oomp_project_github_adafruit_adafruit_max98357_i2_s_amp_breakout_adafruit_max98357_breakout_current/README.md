@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **8 of 12 eligible references (66.7%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 16 other references. The PCB contains 18 footprints. The last render placed 6 component models.
+OOMP matched **8 of 12 eligible references (66.7%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 16 other references. The PCB contains 18 footprints. The last render placed 6 component models. Check model coverage for U1, FB1, X1, FB2. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -77,25 +77,44 @@ The last fabrication report lists **45 DRC violations** (4 errors and 41 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=59bf70) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_max98357_i2_s_amp_breakout_adafruit_max98357_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [adafruit](../../navigation/board_pattern/audio/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0021](../board_pattern_audio/example/example_0021/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit MAX98357 Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit MAX98357 Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Audio](#audio-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²S](../interface_audio_i2s/example/example_0012/README.md) |
+| [Component role](../component_role/README.md) | [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0329/README.md) |
 
-### Audio blocks
+[Amplifier](#circuit-1) | [Output filter](#circuit-2) | [I²S header](#circuit-3) | [Terminal](#circuit-4)
+
+<a name="circuit-1"></a>
+### Amplifier · U1 · MAX98357A
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · MAX98357A](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=59bf70&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [example_0012](../functional_block_audio_amplifier/example/example_0012/README.md) | U1 MAX98357A (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [R1 1M](https://oom.lt/electronic_resistor_0805_1000000_ohm) |
-| [B2 · Speaker filter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=59bf70&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [output_filter](../../navigation/functional_block/audio/output_filter/README.md) / [example_0009](../functional_block_audio_output_filter/example/example_0009/README.md) | FB1 Ferrite (unmatched) · FB2 Ferrite (unmatched) · [C5 220pF](https://oom.lt/electronic_capacitor_0805_220_pico_farad) · [C4 220pF](https://oom.lt/electronic_capacitor_0805_220_pico_farad) |
+| [B1 · Amplifier · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=59bf70&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [example_0012](../functional_block_audio_amplifier/example/example_0012/README.md)<br>↳ Local bypass · C1 0.1uF · VDD to GND<br>↳ Local bypass · C2 10uF · VDD to GND | U1 MAX98357A (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [R1 1M](https://oom.lt/electronic_resistor_0805_1000000_ohm) |
 
-### Connector blocks
+<a name="circuit-2"></a>
+### Output filter · FB1 · Ferrite
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · I²S speaker driver](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=59bf70&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0457](../functional_block_connector_header/example/example_0457/README.md) | [JP1 HEADER-1X7THICKER](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
-| [B4 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=59bf70&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0053](../functional_block_connector_terminal/example/example_0053/README.md) | X1 TERMBLOCK_1X2 (unmatched) |
+| [B2 · Output filter · FB1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=59bf70&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [output_filter](../../navigation/functional_block/audio/output_filter/README.md) / [example_0009](../functional_block_audio_output_filter/example/example_0009/README.md) | FB1 Ferrite (unmatched) · FB2 Ferrite (unmatched) · [C5 220pF](https://oom.lt/electronic_capacitor_0805_220_pico_farad) · [C4 220pF](https://oom.lt/electronic_capacitor_0805_220_pico_farad) |
+
+<a name="circuit-3"></a>
+### I²S header · JP1 · 7 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · I²S header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=59bf70&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0457](../functional_block_connector_header/example/example_0457/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2s](../../navigation/functional_block/connector/i2s/README.md) / [header](../../navigation/functional_block/connector/i2s/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/i2s/header/2_54_mm/README.md) | [JP1 HEADER-1X7THICKER](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+
+<a name="circuit-4"></a>
+### Terminal · X1 · TERMBLOCK_1X2
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Terminal · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=59bf70&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0053](../functional_block_connector_terminal/example/example_0053/README.md) | X1 TERMBLOCK_1X2 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

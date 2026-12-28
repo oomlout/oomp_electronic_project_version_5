@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **4 of 4 eligible references (100.0%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 2 other references. The PCB contains 6 footprints. The last render placed 0 component models.
+OOMP matched **4 of 4 eligible references (100.0%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 2 other references. The PCB contains 6 footprints. The last render placed 0 component models. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -63,9 +63,11 @@ The last fabrication report lists **227 DRC violations** (28 errors and 199 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f5fe5b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_perma_proto_pcb_adafruit_minty_permaproto_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [unclassified](../../navigation/board_pattern/unclassified/README.md) / [adafruit](../../navigation/board_pattern/unclassified/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [unclassified](../../navigation/board_pattern/unclassified/README.md) / [example_0002](../board_pattern_unclassified/example/example_0002/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="adafruit minty permaproto modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="adafruit minty permaproto modules">](oomp_normalized/presentation/module_square.svg)
+
+**Still to verify** · Via array without schematic pin assignments
 
 Circuit membership remains unverified.
 <!-- square:end -->

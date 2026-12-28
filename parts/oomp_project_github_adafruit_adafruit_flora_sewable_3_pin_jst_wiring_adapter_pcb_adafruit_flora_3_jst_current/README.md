@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **0 of 1 eligible references (0.0%)**. Those matches cover 0 distinct catalogue entries. The matcher excluded 2 other references. The PCB contains 3 footprints. The last render placed 0 component models.
+OOMP matched **0 of 1 eligible references (0.0%)**. Those matches cover 0 distinct catalogue entries. The matcher excluded 2 other references. The PCB contains 3 footprints. The last render placed 0 component models. Check model coverage for CN2.
 
 ### Matched parts
 
@@ -65,17 +65,18 @@ The last fabrication report lists **14 DRC violations** (8 errors and 6 warnings
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=901b1b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_flora_sewable_3_pin_jst_wiring_adapter_pcb_adafruit_flora_3_jst_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [textile](../../navigation/board_pattern/passive_adapter/textile/README.md) / [adafruit](../../navigation/board_pattern/passive_adapter/textile/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [textile](../../navigation/board_pattern/passive_adapter/textile/README.md) / [example_0001](../board_pattern_passive_adapter_textile/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit Flora 3 JST modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Flora 3 JST modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks)
+[Data only · JST PH](#circuit-1)
 
-### Connector blocks
+<a name="circuit-1"></a>
+### Data only · JST PH · CN2 · 3 pads · 2 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Jst](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=901b1b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0040](../functional_block_connector_jst/example/example_0040/README.md) | CN2 JST_3PIN (unmatched) |
+| [B1 · Data only · JST PH · CN2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=901b1b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [jst](../../navigation/functional_block/connector/jst/README.md) / [example_0040](../functional_block_connector_jst/example/example_0040/README.md)<br>CN2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [jst](../../navigation/functional_block/connector/data/jst/README.md) / [ph](../../navigation/functional_block/connector/data/jst/ph/README.md) / [2_mm](../../navigation/functional_block/connector/data/jst/ph/2_mm/README.md) | CN2 JST_3PIN (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

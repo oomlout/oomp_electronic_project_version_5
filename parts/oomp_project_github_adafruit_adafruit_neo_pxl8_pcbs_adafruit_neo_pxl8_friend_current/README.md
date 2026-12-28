@@ -52,32 +52,51 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=03d93b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_friend_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [level_shifter](../../navigation/board_pattern/lighting/level_shifter/README.md) / [adafruit](../../navigation/board_pattern/lighting/level_shifter/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [level_shifter](../../navigation/board_pattern/lighting/level_shifter/README.md) / [example_0001](../board_pattern_lighting_level_shifter/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit Neo PXL8 Friend modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Neo PXL8 Friend modules">](oomp_normalized/presentation/module_square.svg)
 
-[Power supply](#power-supply-blocks) | [Communication](#communication-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Input bypass capacitor](../component_role_power_supply_input_bypass_capacitor/example/example_0012/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0015/README.md) |
 
-### Power supply blocks
+[Charge pump](#circuit-1) | [Buffer](#circuit-2) | [Power and data header](#circuit-3) | [Data only header](#circuit-4) | [Modular](#circuit-5)
+
+<a name="circuit-1"></a>
+### Charge pump · IC3 · AP3602
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · AP3602 pump](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=03d93b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [charge_pump](../../navigation/functional_block/power_supply/charge_pump/README.md) / [ap3602](../../navigation/functional_block/power_supply/charge_pump/ap3602/README.md) / [example_0001](../functional_block_power_supply_charge_pump_ap3602/example/example_0001/README.md) | IC3 AP3602 (unmatched) · [C2 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C1 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C3 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B1 · Charge pump · IC3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=03d93b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [charge_pump](../../navigation/functional_block/power_supply/charge_pump/README.md) / [ap3602](../../navigation/functional_block/power_supply/charge_pump/ap3602/README.md) / [example_0001](../functional_block_power_supply_charge_pump_ap3602/example/example_0001/README.md)<br>↳ Input bypass · C2 1uF · 3.3V to GND | IC3 AP3602 (unmatched) · [C2 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C1 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C3 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
-### Communication blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Pixel buffer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=03d93b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [buffer](../../navigation/functional_block/communication/buffer/README.md) / [74hct245](../../navigation/functional_block/communication/buffer/74hct245/README.md) / [example_0001](../functional_block_communication_buffer_74hct245/example/example_0001/README.md) | U1 74HCT245 (unmatched) · [R1 100](https://oom.lt/electronic_resistor_array_4_x_0603_convex_100_ohm_8_pin) · [R2 100](https://oom.lt/electronic_resistor_array_4_x_0603_convex_100_ohm_8_pin) |
-
-### Connector blocks
+<a name="circuit-2"></a>
+### Buffer · U1 · 74HCT245
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Pixel inputs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=03d93b&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0020](../functional_block_connector_header/example/example_0020/README.md) | [JP1 HEADER-1X1070MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) |
-| [B4 · Pixel outputs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=03d93b&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0021](../functional_block_connector_header/example/example_0021/README.md) | NEO_OUT2 HEADER-2X8 (unmatched) |
-| [B5 · Modular](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=03d93b&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [modular](../../navigation/functional_block/connector/modular/README.md) / [example_0001](../functional_block_connector_modular/example/example_0001/README.md) | CN1 RJ45_V_UNSH (unmatched) |
-| [B6 · Modular](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=03d93b&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [modular](../../navigation/functional_block/connector/modular/README.md) / [example_0002](../functional_block_connector_modular/example/example_0002/README.md) | CN2 RJ45_V_UNSH (unmatched) |
+| [B2 · Buffer · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=03d93b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [buffer](../../navigation/functional_block/communication/buffer/README.md) / [74hct245](../../navigation/functional_block/communication/buffer/74hct245/README.md) / [example_0001](../functional_block_communication_buffer_74hct245/example/example_0001/README.md) | U1 74HCT245 (unmatched) · [R1 100](https://oom.lt/electronic_resistor_array_4_x_0603_convex_100_ohm_8_pin) · [R2 100](https://oom.lt/electronic_resistor_array_4_x_0603_convex_100_ohm_8_pin) |
+
+<a name="circuit-3"></a>
+### Power and data header · JP1 · 10 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Power and data header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=03d93b&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0020](../functional_block_connector_header/example/example_0020/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP1 HEADER-1X1070MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) |
+
+<a name="circuit-4"></a>
+### Data only header · NEO_OUT2 · 2 × 8 · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Data only header · NEO_OUT2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=03d93b&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0021](../functional_block_connector_header/example/example_0021/README.md)<br>NEO_OUT2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/data/header/2_54_mm/README.md) / [dual_row](../../navigation/functional_block/connector/data/header/2_54_mm/dual_row/README.md) | NEO_OUT2 HEADER-2X8 (unmatched) |
+
+<a name="circuit-5"></a>
+### Modular · 2 × RJ45_V_UNSH
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Modular · CN1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=03d93b&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [modular](../../navigation/functional_block/connector/modular/README.md) / [example_0001](../functional_block_connector_modular/example/example_0001/README.md) | CN1 RJ45_V_UNSH (unmatched) |
+| [B6 · Modular · CN2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=03d93b&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [modular](../../navigation/functional_block/connector/modular/README.md) / [example_0002](../functional_block_connector_modular/example/example_0002/README.md) | CN2 RJ45_V_UNSH (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

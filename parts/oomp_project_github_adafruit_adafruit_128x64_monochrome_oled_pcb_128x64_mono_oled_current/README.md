@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **13 of 14 eligible references (92.9%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 22 other references. The PCB contains 21 footprints. The last render placed 13 component models.
+OOMP matched **13 of 14 eligible references (92.9%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 22 other references. The PCB contains 21 footprints. The last render placed 13 component models. Check model coverage for U$1.
 
 ### Matched parts
 
@@ -74,30 +74,39 @@ The last fabrication report lists **62 DRC violations** (24 errors and 38 warnin
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ad14d7) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_128x64_monochrome_oled_pcb_128x64_mono_oled_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [adafruit](../../navigation/board_pattern/display_breakout/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [example_0019](../board_pattern_display_breakout/example/example_0019/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="128x64 Mono OLED PCB modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="128x64 Mono OLED PCB modules">](oomp_normalized/presentation/module_square.svg)
 
-[Display](#display-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+[Panel](#circuit-1) | [Mode](#circuit-2) | [Data only header](#circuit-3) | [Power and data header](#circuit-4)
 
-### Display blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · OLED and bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ad14d7&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [panel](../../navigation/functional_block/display/panel/README.md) / [oled](../../navigation/functional_block/display/panel/oled/README.md) / [example_0011](../functional_block_display_panel_oled/example/example_0011/README.md) | U$1 UG-2864HSWEG01 (unmatched) · [C1 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C2 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C3 2.2uF](https://oom.lt/electronic_capacitor_0805_2_2_micro_farad) · [R4 390K](https://oom.lt/electronic_resistor_0805_390000_ohm) · [C4 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C6 2.2uF](https://oom.lt/electronic_capacitor_0805_2_2_micro_farad) · [C7 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
-
-### Configuration blocks
+<a name="circuit-1"></a>
+### Panel · U$1 · UG-2864HSWEG01
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · OLED mode bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ad14d7&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode](../../navigation/functional_block/configuration/mode/README.md) / [example_0027](../functional_block_configuration_mode/example/example_0027/README.md) | [R1 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R3 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B1 · Panel · U$1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ad14d7&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [panel](../../navigation/functional_block/display/panel/README.md) / [oled](../../navigation/functional_block/display/panel/oled/README.md) / [example_0011](../functional_block_display_panel_oled/example/example_0011/README.md) | U$1 UG-2864HSWEG01 (unmatched) · [C1 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C2 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C3 2.2uF](https://oom.lt/electronic_capacitor_0805_2_2_micro_farad) · [R4 390K](https://oom.lt/electronic_resistor_0805_390000_ohm) · [C4 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C6 2.2uF](https://oom.lt/electronic_capacitor_0805_2_2_micro_farad) · [C7 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
 
-### Connector blocks
+<a name="circuit-2"></a>
+### Mode · R1 · 10K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · OLED mode and data](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ad14d7&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0879](../functional_block_connector_header/example/example_0879/README.md) | [B1 PINHD-1X10](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) |
-| [B4 · OLED data and supplies](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ad14d7&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0880](../functional_block_connector_header/example/example_0880/README.md) | [P0\0 PINHD-1X10](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) |
+| [B2 · Mode · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ad14d7&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode](../../navigation/functional_block/configuration/mode/README.md) / [example_0027](../functional_block_configuration_mode/example/example_0027/README.md) | [R1 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R3 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+
+<a name="circuit-3"></a>
+### Data only header · B1 · 10 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Data only header · B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ad14d7&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0879](../functional_block_connector_header/example/example_0879/README.md)<br>B1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/data/header/2_54_mm/README.md) | [B1 PINHD-1X10](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) |
+
+<a name="circuit-4"></a>
+### Power and data header · P0\0 · 10 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Power and data header · P0\0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ad14d7&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0880](../functional_block_connector_header/example/example_0880/README.md)<br>P0\0 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [P0\0 PINHD-1X10](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

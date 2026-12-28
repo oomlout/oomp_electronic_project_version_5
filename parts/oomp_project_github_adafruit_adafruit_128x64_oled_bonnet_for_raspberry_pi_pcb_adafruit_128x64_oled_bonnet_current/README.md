@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **9 of 15 eligible references (60.0%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 20 other references. The PCB contains 18 footprints. The last render placed 9 component models.
+OOMP matched **9 of 15 eligible references (60.0%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 20 other references. The PCB contains 18 footprints. The last render placed 9 component models. Check model coverage for U1, RPI1, SW1, SW2, SW3, IC1.
 
 ### Matched parts
 
@@ -77,45 +77,58 @@ The last fabrication report lists **175 DRC violations** (58 errors and 117 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f9ed87) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_128x64_oled_bonnet_for_raspberry_pi_pcb_adafruit_128x64_oled_bonnet_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_shield](../../navigation/board_pattern/display_shield/README.md) / [i2c](../../navigation/board_pattern/display_shield/i2c/README.md) / [adafruit](../../navigation/board_pattern/display_shield/i2c/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_shield](../../navigation/board_pattern/display_shield/README.md) / [i2c](../../navigation/board_pattern/display_shield/i2c/README.md) / [example_0008](../board_pattern_display_shield_i2c/example/example_0008/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit 128x64 OLED Bonnet modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit 128x64 OLED Bonnet modules">](oomp_normalized/presentation/module_square.svg)
 
-[Display](#display-blocks) | [Programming](#programming-blocks) | [Connector](#connector-blocks) | [Input](#input-blocks) | [Power supply](#power-supply-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_1001/README.md) |
+| [Form factor](../form_factor/README.md) | [Raspberry Pi Bonnet](../form_factor_raspberry_pi_bonnet/example/example_0021/README.md) |
+| [Component role](../component_role/README.md) | [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0898/README.md) · [Reset bias resistor](../component_role_programming_reset_bias_resistor/example/example_0361/README.md) |
 
-### Display blocks
+[Panel](#circuit-1) | [Reset](#circuit-2) | [GPIO header](#circuit-3) | [Switch](#circuit-4) | [3.3V rail bypass](#circuit-5)
+
+<a name="circuit-1"></a>
+### Panel · U1 · UG-2864HSWEG01
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · OLED and bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f9ed87&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [panel](../../navigation/functional_block/display/panel/README.md) / [oled](../../navigation/functional_block/display/panel/oled/README.md) / [example_0019](../functional_block_display_panel_oled/example/example_0019/README.md) | U1 UG-2864HSWEG01 (unmatched) · [R3 390K](https://oom.lt/electronic_resistor_0805_390000_ohm) · [C3 2.2uF](https://oom.lt/electronic_capacitor_0805_2_2_micro_farad) · [C4 2.2uF](https://oom.lt/electronic_capacitor_0805_2_2_micro_farad) · [C5 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C8 2.2uF](https://oom.lt/electronic_capacitor_0805_2_2_micro_farad) |
+| [B1 · Panel · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f9ed87&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [panel](../../navigation/functional_block/display/panel/README.md) / [oled](../../navigation/functional_block/display/panel/oled/README.md) / [example_0019](../functional_block_display_panel_oled/example/example_0019/README.md)<br>↳ Local bypass · C5 10uF · N$11 to GND | U1 UG-2864HSWEG01 (unmatched) · [R3 390K](https://oom.lt/electronic_resistor_0805_390000_ohm) · [C3 2.2uF](https://oom.lt/electronic_capacitor_0805_2_2_micro_farad) · [C4 2.2uF](https://oom.lt/electronic_capacitor_0805_2_2_micro_farad) · [C5 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C8 2.2uF](https://oom.lt/electronic_capacitor_0805_2_2_micro_farad) |
 
-### Programming blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Reset monitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f9ed87&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0095](../functional_block_programming_reset/example/example_0095/README.md) | IC1 APX803 (unmatched) · [R1 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
-
-### Connector blocks
+<a name="circuit-2"></a>
+### Reset · IC1 · APX803
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Raspberry pi](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f9ed87&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [host](../../navigation/functional_block/connector/host/README.md) / [raspberry_pi](../../navigation/functional_block/connector/host/raspberry_pi/README.md) / [example_0022](../functional_block_connector_host_raspberry_pi/example/example_0022/README.md) | RPI1 RASPBERRYPI_BPLUS_BONNET_THMSMT (unmatched) |
+| [B2 · Reset · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f9ed87&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0095](../functional_block_programming_reset/example/example_0095/README.md) | IC1 APX803 (unmatched) · [R1 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
 
-### Input blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B4 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f9ed87&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0413](../functional_block_input_switch/example/example_0413/README.md) | SW1 EVQQ (unmatched) |
-| [B5 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f9ed87&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0414](../functional_block_input_switch/example/example_0414/README.md) | SW2 EVQQ (unmatched) |
-| [B6 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f9ed87&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0415](../functional_block_input_switch/example/example_0415/README.md) | SW3 NAVSWITCHSKQUABAUE010 (unmatched) |
-
-### Power supply blocks
+<a name="circuit-3"></a>
+### GPIO header · RPI1 · 82 pads
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f9ed87&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0671](../functional_block_power_supply_bypass/example/example_0671/README.md) | [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
-| [B8 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f9ed87&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0796](../functional_block_power_supply_bypass/example/example_0796/README.md) | [C6 2.2uF](https://oom.lt/electronic_capacitor_0805_2_2_micro_farad) |
-| [B9 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f9ed87&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0796](../functional_block_power_supply_bypass/example/example_0796/README.md) | [C7 2.2uF](https://oom.lt/electronic_capacitor_0805_2_2_micro_farad) |
+| [B3 · GPIO header · RPI1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f9ed87&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [host](../../navigation/functional_block/connector/host/README.md) / [raspberry_pi](../../navigation/functional_block/connector/host/raspberry_pi/README.md) / [example_0022](../functional_block_connector_host_raspberry_pi/example/example_0022/README.md)<br>RPI1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) | RPI1 RASPBERRYPI_BPLUS_BONNET_THMSMT (unmatched) |
+
+<a name="circuit-4"></a>
+### Switch · 2 × EVQQ · NAVSWITCHSKQUABAUE010
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f9ed87&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0413](../functional_block_input_switch/example/example_0413/README.md) | SW1 EVQQ (unmatched) |
+| [B5 · Switch · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f9ed87&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0414](../functional_block_input_switch/example/example_0414/README.md) | SW2 EVQQ (unmatched) |
+| [B6 · Switch · SW3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f9ed87&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0415](../functional_block_input_switch/example/example_0415/README.md) | SW3 NAVSWITCHSKQUABAUE010 (unmatched) |
+
+<a name="circuit-5"></a>
+### 3.3V rail bypass · 2 × 2.2uF · 10uF
+
+A bypass capacitor sits between a rail and its return.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · 3.3V rail bypass · C2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f9ed87&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0671](../functional_block_power_supply_bypass/example/example_0671/README.md) | [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B8 · 3.3V rail bypass · C6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f9ed87&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0796](../functional_block_power_supply_bypass/example/example_0796/README.md) | [C6 2.2uF](https://oom.lt/electronic_capacitor_0805_2_2_micro_farad) |
+| [B9 · 3.3V rail bypass · C7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f9ed87&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0796](../functional_block_power_supply_bypass/example/example_0796/README.md) | [C7 2.2uF](https://oom.lt/electronic_capacitor_0805_2_2_micro_farad) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

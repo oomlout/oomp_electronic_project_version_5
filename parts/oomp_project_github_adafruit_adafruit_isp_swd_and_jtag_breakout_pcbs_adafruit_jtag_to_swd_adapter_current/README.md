@@ -46,18 +46,24 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a549fc) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_isp_swd_and_jtag_breakout_pcbs_adafruit_jtag_to_swd_adapter_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [debug](../../navigation/board_pattern/passive_adapter/debug/README.md) / [adafruit](../../navigation/board_pattern/passive_adapter/debug/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [debug](../../navigation/board_pattern/passive_adapter/debug/README.md) / [example_0002](../board_pattern_passive_adapter_debug/example/example_0002/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit JTAG to SWD Adapter modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit JTAG to SWD Adapter modules">](oomp_normalized/presentation/module_square.svg)
 
-[Programming](#programming-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [SWD](../interface_programming_swd/example/example_0095/README.md) |
+| [Connector standard](../connector_standard/README.md) | [Cortex debug](../connector_standard_programming_cortex_debug/example/example_0045/README.md) |
 
-### Programming blocks
+[Debug port](#circuit-1)
+
+<a name="circuit-1"></a>
+### Debug port · 03587 · 20317
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Debug port](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a549fc&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [debug_port](../../navigation/functional_block/programming/debug_port/README.md) / [example_0009](../functional_block_programming_debug_port/example/example_0009/README.md) | X2 03587 (unmatched) |
-| [B2 · Debug port](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a549fc&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [debug_port](../../navigation/functional_block/programming/debug_port/README.md) / [example_0010](../functional_block_programming_debug_port/example/example_0010/README.md) | X1 20317 (unmatched) |
+| [B1 · Debug port · X2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a549fc&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [debug_port](../../navigation/functional_block/programming/debug_port/README.md) / [example_0009](../functional_block_programming_debug_port/example/example_0009/README.md) | X2 03587 (unmatched) |
+| [B2 · Debug port · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a549fc&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [debug_port](../../navigation/functional_block/programming/debug_port/README.md) / [example_0010](../functional_block_programming_debug_port/example/example_0010/README.md) | X1 20317 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

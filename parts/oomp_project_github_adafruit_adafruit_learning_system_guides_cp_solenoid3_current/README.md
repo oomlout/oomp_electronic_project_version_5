@@ -52,29 +52,55 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8697da) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_learning_system_guides_cp_solenoid3_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [adafruit](../../navigation/board_pattern/driver/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [example_0006](../board_pattern_driver/example/example_0006/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="CP Solenoid3 modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="CP Solenoid3 modules">](oomp_normalized/presentation/module_square.svg)
 
-[Analog](#analog-blocks) | [Connector](#connector-blocks)
+[Capacitor](#circuit-1) | [Diode](#circuit-2) | [Rail bias](#circuit-3) | [Transistor](#circuit-4) | [Contact](#circuit-5) | [Feather](#circuit-6)
 
-### Analog blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8697da&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0287](../functional_block_analog_capacitor/example/example_0287/README.md) | C1 82nF (unmatched) |
-| [B2 · Diode](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8697da&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0159](../functional_block_analog_diode/example/example_0159/README.md) | D1 1N4004 (unmatched) |
-| [B3 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8697da&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0378](../functional_block_analog_rail_bias/example/example_0378/README.md) | R1 10K (unmatched) |
-| [B4 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8697da&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0379](../functional_block_analog_rail_bias/example/example_0379/README.md) | R2 15M (unmatched) |
-| [B5 · Transistor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8697da&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0043](../functional_block_analog_transistor/example/example_0043/README.md) | Q2 IRLB8721 (unmatched) |
-
-### Connector blocks
+<a name="circuit-1"></a>
+### Capacitor · C1 · 82nF
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8697da&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0050](../functional_block_connector_contact/example/example_0050/README.md) | LED0 B2B-PH-K-S (unmatched) |
-| [B7 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8697da&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0051](../functional_block_connector_contact/example/example_0051/README.md) | SOLENOID0 B2B-PH-K-S (unmatched) |
-| [B8 · Feather](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8697da&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [feather](../../navigation/functional_block/connector/feather/README.md) / [example_0015](../functional_block_connector_feather/example/example_0015/README.md) | MS1 FEATHERWING_NODIM (unmatched) |
+| [B1 · Capacitor · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8697da&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0287](../functional_block_analog_capacitor/example/example_0287/README.md) | C1 82nF (unmatched) |
+
+<a name="circuit-2"></a>
+### Diode · D1 · 1N4004
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Diode · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8697da&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0159](../functional_block_analog_diode/example/example_0159/README.md) | D1 1N4004 (unmatched) |
+
+<a name="circuit-3"></a>
+### Rail bias · 10K · 15M
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Rail bias · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8697da&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0378](../functional_block_analog_rail_bias/example/example_0378/README.md) | R1 10K (unmatched) |
+| [B4 · Rail bias · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8697da&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0379](../functional_block_analog_rail_bias/example/example_0379/README.md) | R2 15M (unmatched) |
+
+<a name="circuit-4"></a>
+### Transistor · Q2 · IRLB8721
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Transistor · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8697da&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0043](../functional_block_analog_transistor/example/example_0043/README.md) | Q2 IRLB8721 (unmatched) |
+
+<a name="circuit-5"></a>
+### Contact · 2 × B2B-PH-K-S
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Contact · LED0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8697da&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0050](../functional_block_connector_contact/example/example_0050/README.md) | LED0 B2B-PH-K-S (unmatched) |
+| [B7 · Contact · SOLENOID0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8697da&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0051](../functional_block_connector_contact/example/example_0051/README.md) | SOLENOID0 B2B-PH-K-S (unmatched) |
+
+<a name="circuit-6"></a>
+### Feather · MS1 · FEATHERWING_NODIM
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Feather · MS1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8697da&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [feather](../../navigation/functional_block/connector/feather/README.md) / [example_0015](../functional_block_connector_feather/example/example_0015/README.md) | MS1 FEATHERWING_NODIM (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

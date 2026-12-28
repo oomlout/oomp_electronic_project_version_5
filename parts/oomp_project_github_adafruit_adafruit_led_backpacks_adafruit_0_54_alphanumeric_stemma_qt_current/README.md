@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **9 of 16 eligible references (56.2%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 26 other references. The PCB contains 30 footprints. The last render placed 9 component models.
+OOMP matched **9 of 16 eligible references (56.2%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 26 other references. The PCB contains 30 footprints. The last render placed 9 component models. Check model coverage for CONN1, D3, CONN2, U2, D1, LED2, LED1.
 
 ### Matched parts
 
@@ -79,49 +79,69 @@ The last fabrication report lists **108 DRC violations** (29 errors and 79 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4145b6) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_0_54_alphanumeric_stemma_qt_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [adafruit](../../navigation/board_pattern/display_breakout/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [example_0010](../board_pattern_display_breakout/example/example_0010/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit 0.54 Alphanumeric STEMMA QT modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit 0.54 Alphanumeric STEMMA QT modules">](oomp_normalized/presentation/module_square.svg)
 
-[Display](#display-blocks) | [Configuration](#configuration-blocks) | [Communication](#communication-blocks) | [Connector](#connector-blocks) | [Indicator](#indicator-blocks) | [Analog](#analog-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0271/README.md) |
+| [Connector standard](../connector_standard/README.md) | [STEMMA QT](../connector_standard_i2c_stemma_qt/example/example_0075/README.md) |
+| [Component role](../component_role/README.md) | [I²C bus pull-up resistor](../component_role_communication_i2c_bus_pull_up_resistor/example/example_0121/README.md) · [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0203/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0236/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0240/README.md) |
 
-### Display blocks
+[Led driver](#circuit-1) | [Address](#circuit-2) | [Pullups · I²C](#circuit-3) | [I²C · JST SH](#circuit-4) | [Activity](#circuit-5) | [Segment](#circuit-6) | [Diode](#circuit-7)
+
+<a name="circuit-1"></a>
+### Led driver · U2 · HT16K33
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · HT16K33 scan](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4145b6&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [led_driver](../../navigation/functional_block/display/led_driver/README.md) / [ht16k33](../../navigation/functional_block/display/led_driver/ht16k33/README.md) / [example_0006](../functional_block_display_led_driver_ht16k33/example/example_0006/README.md) | U2 HT16K33 (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
-| [B6 · Dual starburst display](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4145b6&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [segment](../../navigation/functional_block/display/segment/README.md) / [example_0003](../functional_block_display_segment/example/example_0003/README.md) | LED1 DISP_SEGMENT_STARBURST_DUAL_COMMONCATHODE (unmatched) |
-| [B7 · Dual starburst display](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4145b6&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [segment](../../navigation/functional_block/display/segment/README.md) / [example_0004](../functional_block_display_segment/example/example_0004/README.md) | LED2 DISP_SEGMENT_STARBURST_DUAL_COMMONCATHODE (unmatched) |
+| [B1 · Led driver · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4145b6&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [led_driver](../../navigation/functional_block/display/led_driver/README.md) / [ht16k33](../../navigation/functional_block/display/led_driver/ht16k33/README.md) / [example_0006](../functional_block_display_led_driver_ht16k33/example/example_0006/README.md)<br>↳ Local bypass · C1 10uF · V+ to GND | U2 HT16K33 (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
-### Configuration blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Scan address](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4145b6&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0029](../functional_block_configuration_address/example/example_0029/README.md) | [D1 CUS530](https://oom.lt/electronic_diode_schottky_sod_323) (candidate) · [R4 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) · A0 SOLDERJUMPERREFLOW_NOPASTE (unmatched) · [R3 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) · A1 SOLDERJUMPERREFLOW_NOPASTE (unmatched) · [R5 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) · A2 SOLDERJUMPERREFLOW_NOPASTE (unmatched) |
-
-### Communication blocks
+<a name="circuit-2"></a>
+### Address · D1 · CUS530
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Bus reference](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4145b6&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0020](../functional_block_communication_i2c_pullups/example/example_0020/README.md) | [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B2 · Address · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4145b6&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0029](../functional_block_configuration_address/example/example_0029/README.md) | D1 CUS530 (unmatched) · [R4 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) · A0 SOLDERJUMPERREFLOW_NOPASTE (unmatched) · [R3 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) · A1 SOLDERJUMPERREFLOW_NOPASTE (unmatched) · [R5 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) · A2 SOLDERJUMPERREFLOW_NOPASTE (unmatched) |
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B4 · I2C access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4145b6&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [stemma_qt](../../navigation/functional_block/connector/i2c/stemma_qt/README.md) / [example_0058](../functional_block_connector_i2c_stemma_qt/example/example_0058/README.md) | CONN1 STEMMA_I2C_QTRA (unmatched) · CONN2 STEMMA_I2C_QTRA (unmatched) · [JP1 HEADER-1X570MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
-
-### Indicator blocks
+<a name="circuit-3"></a>
+### Pullups · I²C · R1 · 10K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4145b6&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0094](../functional_block_indicator_activity/example/example_0094/README.md) | [D2 GREEN](https://oom.lt/electronic_led_0603_green) · [R6 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) · LEDJMP0 SOLDERJUMPERCLOSED (unmatched) |
+| [B3 · Pullups · I²C · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4145b6&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0020](../functional_block_communication_i2c_pullups/example/example_0020/README.md) | [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
 
-### Analog blocks
+<a name="circuit-4"></a>
+### I²C · JST SH · CONN1 · 4 pads · 1 mm
+
+This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B8 · Diode](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4145b6&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0085](../functional_block_analog_diode/example/example_0085/README.md) | [D3 CUS530](https://oom.lt/electronic_diode_schottky_sod_323) (candidate) |
+| [B4 · I²C · JST SH · CONN1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4145b6&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [stemma_qt](../../navigation/functional_block/connector/i2c/stemma_qt/README.md) / [example_0058](../functional_block_connector_i2c_stemma_qt/example/example_0058/README.md)<br>CONN1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [jst](../../navigation/functional_block/connector/i2c/jst/README.md) / [sh](../../navigation/functional_block/connector/i2c/jst/sh/README.md) / [1_mm](../../navigation/functional_block/connector/i2c/jst/sh/1_mm/README.md)<br>CONN2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [jst](../../navigation/functional_block/connector/i2c/jst/README.md) / [sh](../../navigation/functional_block/connector/i2c/jst/sh/README.md) / [1_mm](../../navigation/functional_block/connector/i2c/jst/sh/1_mm/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [header](../../navigation/functional_block/connector/i2c/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/i2c/header/2_54_mm/README.md) | CONN1 STEMMA_I2C_QTRA (unmatched) · CONN2 STEMMA_I2C_QTRA (unmatched) · [JP1 HEADER-1X570MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+
+<a name="circuit-5"></a>
+### Activity · D2 · GREEN
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Activity · D2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4145b6&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0094](../functional_block_indicator_activity/example/example_0094/README.md) | [D2 GREEN](https://oom.lt/electronic_led_0603_green) · [R6 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) · LEDJMP0 SOLDERJUMPERCLOSED (unmatched) |
+
+<a name="circuit-6"></a>
+### Segment · 2 × DISP_SEGMENT_STARBURST_DUAL_COMMONCATHODE
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Segment · LED1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4145b6&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [segment](../../navigation/functional_block/display/segment/README.md) / [example_0003](../functional_block_display_segment/example/example_0003/README.md) | LED1 DISP_SEGMENT_STARBURST_DUAL_COMMONCATHODE (unmatched) |
+| [B7 · Segment · LED2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4145b6&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [segment](../../navigation/functional_block/display/segment/README.md) / [example_0004](../functional_block_display_segment/example/example_0004/README.md) | LED2 DISP_SEGMENT_STARBURST_DUAL_COMMONCATHODE (unmatched) |
+
+<a name="circuit-7"></a>
+### Diode · D3 · CUS530
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Diode · D3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4145b6&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0085](../functional_block_analog_diode/example/example_0085/README.md) | D3 CUS530 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

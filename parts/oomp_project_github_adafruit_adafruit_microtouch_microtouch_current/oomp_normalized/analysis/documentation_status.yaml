@@ -7,15 +7,33 @@ function:
 function_source: inferred
 complexity: advanced
 interface:
-- SPI
-form_factor:
-- Landscape
-block_part_id: []
-functional_blocks: pending
+- interface_digital_spi
+- interface_programming_isp
+form_factor: []
+block_part_id:
+- functional_block_analog_capacitor
+- functional_block_analog_rail_bias
+- functional_block_analog_resistor
+- functional_block_analog_transistor
+- functional_block_battery_charger
+- functional_block_clock_crystal
+- functional_block_connector_contact
+- functional_block_connector_header_isp
+- functional_block_connector_usb
+- functional_block_controller_microcontroller_atmega32u4
+- functional_block_display_panel
+- functional_block_indicator_activity
+- functional_block_input_switch
+- functional_block_memory_removable
+- functional_block_power_supply_bypass
+- functional_block_power_supply_linear_regulator_lp298
+- functional_block_programming_reset_bias
+- functional_block_sensor_motion_mma7455
+functional_blocks: available
 width: 50.0
 height: 45.0
 components: 38
-pins: 15
+pins: 13
 layers: 16
 tracks: 554
 vias: 52
@@ -63,14 +81,17 @@ status:
     - parts/oomp_project_github_adafruit_adafruit_microtouch_microtouch_current/oomp_normalized/mcp_assets/routing.json
     next_action: Resolve blank pin nets against the schematic.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_adafruit_adafruit_microtouch_microtouch_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_adafruit_adafruit_microtouch_microtouch_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_adafruit_adafruit_microtouch_microtouch_current/oomp_normalized/presentation/previews/board.webp
     - parts/oomp_project_github_adafruit_adafruit_microtouch_microtouch_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_adafruit_adafruit_microtouch_microtouch_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -79,3 +100,13 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Landscape
+connector_standard:
+- connector_standard_programming_avr_isp
+component_role:
+- component_role_indicator_current_limiting_resistor
+- component_role_indicator_led
+- component_role_programming_reset_bias_resistor
+board_pattern:
+- board_pattern_controller_touchscreen

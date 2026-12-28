@@ -8,14 +8,23 @@ function:
 function_source: inferred
 complexity: moderate
 interface:
-- I2C
-- SPI
-- UART
+- interface_digital_i2c
+- interface_digital_spi
+- interface_digital_uart
 form_factor:
-- Feather
-- Landscape
-block_part_id: []
-functional_blocks: pending
+- form_factor_feather_wing
+block_part_id:
+- functional_block_analog_rail_bias
+- functional_block_configuration_resistor_network
+- functional_block_connector_feather
+- functional_block_connector_floppy
+- functional_block_connector_header
+- functional_block_connector_terminal
+- functional_block_input_switch
+- functional_block_logic_bus_transceiver
+- functional_block_power_supply_bypass
+- functional_block_power_supply_charge_pump
+functional_blocks: available
 width: 50.8
 height: 22.86
 components: 17
@@ -73,14 +82,17 @@ status:
     - parts/oomp_project_github_adafruit_adafruit_floppy_feather_wing_pcb_adafruit_floppy_feather_wing_current/oomp_normalized/mcp_assets/routing.json
     next_action: Resolve blank pin nets against the schematic.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_adafruit_adafruit_floppy_feather_wing_pcb_adafruit_floppy_feather_wing_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_adafruit_adafruit_floppy_feather_wing_pcb_adafruit_floppy_feather_wing_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_adafruit_adafruit_floppy_feather_wing_pcb_adafruit_floppy_feather_wing_current/oomp_normalized/presentation/previews/board.webp
     - parts/oomp_project_github_adafruit_adafruit_floppy_feather_wing_pcb_adafruit_floppy_feather_wing_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_adafruit_adafruit_floppy_feather_wing_pcb_adafruit_floppy_feather_wing_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -89,3 +101,11 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Landscape
+connector_standard: []
+component_role:
+- component_role_power_supply_local_bypass_capacitor
+- component_role_power_supply_regulating_element
+board_pattern:
+- board_pattern_storage_shield_floppy

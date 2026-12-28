@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **4 of 5 eligible references (80.0%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 53 other references. The PCB contains 58 footprints. The last render placed 0 component models.
+OOMP matched **4 of 5 eligible references (80.0%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 53 other references. The PCB contains 58 footprints. The last render placed 0 component models. Check model coverage for E$1. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -65,9 +65,9 @@ The last fabrication report lists **12 DRC violations** (4 errors and 8 warnings
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b37b1b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_fruit_jam_pcb_adafruit_fruit_jam_front_plate_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [non_electrical](../../navigation/board_pattern/non_electrical/README.md) / [mechanical](../../navigation/board_pattern/non_electrical/mechanical/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [non_electrical](../../navigation/board_pattern/non_electrical/README.md) / [mechanical](../../navigation/board_pattern/non_electrical/mechanical/README.md) / [example_0004](../board_pattern_non_electrical_mechanical/example/example_0004/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit Fruit Jam Front Plate modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Fruit Jam Front Plate modules">](oomp_normalized/presentation/module_square.svg)
 
 Non-electrical board.
 <!-- square:end -->

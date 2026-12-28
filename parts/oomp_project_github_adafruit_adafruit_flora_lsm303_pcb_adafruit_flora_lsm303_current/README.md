@@ -48,36 +48,45 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=08dc25) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_flora_lsm303_pcb_adafruit_flora_lsm303_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [adafruit](../../navigation/board_pattern/sensor_breakout/i2c/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0009](../board_pattern_sensor_breakout_i2c/example/example_0009/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit Flora LSM303 modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Flora LSM303 modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks) | [Communication](#communication-blocks) | [Sensor](#sensor-blocks) | [Analog](#analog-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0037/README.md) |
+| [Component role](../component_role/README.md) | [I²C bus pull-up resistor](../component_role_communication_i2c_bus_pull_up_resistor/example/example_0017/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0025/README.md) |
 
-### Connector blocks
+[Sew tabs](#circuit-1) | [Pullups · I²C](#circuit-2) | [Motion sensor](#circuit-3) | [Capacitor](#circuit-4)
+
+<a name="circuit-1"></a>
+### Sew tabs · GND0 · SEWTAP0.5IN
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Sew tabs](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=08dc25&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0007](../functional_block_connector_sew_tab/example/example_0007/README.md) | GND0 SEWTAP0.5IN (unmatched) · SCL1 SEWTAP0.5IN (unmatched) · SCL2 SEWTAP0.5IN (unmatched) · SDA1 SEWTAP0.5IN (unmatched) · SDA2 SEWTAP0.5IN (unmatched) · VCC0 SEWTAP0.5IN (unmatched) |
+| [B1 · Sew tabs · GND0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=08dc25&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0007](../functional_block_connector_sew_tab/example/example_0007/README.md) | GND0 SEWTAP0.5IN (unmatched) · SCL1 SEWTAP0.5IN (unmatched) · SCL2 SEWTAP0.5IN (unmatched) · SDA1 SEWTAP0.5IN (unmatched) · SDA2 SEWTAP0.5IN (unmatched) · VCC0 SEWTAP0.5IN (unmatched) |
 
-### Communication blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=08dc25&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0035](../functional_block_communication_i2c_pullups/example/example_0035/README.md) | [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R3 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
-
-### Sensor blocks
+<a name="circuit-2"></a>
+### Pullups · I²C · R2 · 10K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · LSM303DLHC](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=08dc25&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [lsm303dlhc](../../navigation/functional_block/sensor/motion/lsm303dlhc/README.md) / [example_0001](../functional_block_sensor_motion_lsm303dlhc/example/example_0001/README.md) | U1 LSM303DLHC (unmatched) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C2 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B2 · Pullups · I²C · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=08dc25&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0035](../functional_block_communication_i2c_pullups/example/example_0035/README.md) | [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R3 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
 
-### Analog blocks
+<a name="circuit-3"></a>
+### Motion sensor · U1 · LSM303DLHC
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=08dc25&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0017](../functional_block_analog_capacitor/example/example_0017/README.md) | [C5 0.22µF](https://oom.lt/electronic_capacitor_0805_220_nano_farad) |
-| [B5 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=08dc25&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0018](../functional_block_analog_capacitor/example/example_0018/README.md) | [C4 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B3 · Motion sensor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=08dc25&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [lsm303dlhc](../../navigation/functional_block/sensor/motion/lsm303dlhc/README.md) / [example_0001](../functional_block_sensor_motion_lsm303dlhc/example/example_0001/README.md)<br>↳ Local bypass · C2 10µF · 3.3V to GND<br>↳ Local bypass · C3 0.1uF · 3.3V to GND | U1 LSM303DLHC (unmatched) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C2 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+<a name="circuit-4"></a>
+### Capacitor · 0.22µF · 10µF
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Capacitor · C5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=08dc25&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0017](../functional_block_analog_capacitor/example/example_0017/README.md) | [C5 0.22µF](https://oom.lt/electronic_capacitor_0805_220_nano_farad) |
+| [B5 · Capacitor · C4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=08dc25&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0018](../functional_block_analog_capacitor/example/example_0018/README.md) | [C4 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

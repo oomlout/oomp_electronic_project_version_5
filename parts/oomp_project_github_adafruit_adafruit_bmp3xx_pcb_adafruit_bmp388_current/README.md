@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **11 of 13 eligible references (84.6%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 26 other references. The PCB contains 18 footprints. The last render placed 7 component models.
+OOMP matched **11 of 13 eligible references (84.6%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 26 other references. The PCB contains 18 footprints. The last render placed 7 component models. Check model coverage for U2, IC1, Q1, D2. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -77,43 +77,71 @@ The last fabrication report lists **234 DRC violations** (2 errors and 232 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=382387) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_bmp3xx_pcb_adafruit_bmp388_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [adafruit](../../navigation/board_pattern/sensor_breakout/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [example_0015](../board_pattern_sensor_breakout/example/example_0015/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit BMP388 modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit BMP388 modules">](oomp_normalized/presentation/module_square.svg)
 
-[Sensor](#sensor-blocks) | [Configuration](#configuration-blocks) | [Level translation](#level-translation-blocks) | [Power supply](#power-supply-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0237/README.md) |
+| [Component role](../component_role/README.md) | [Input bypass capacitor](../component_role_power_supply_input_bypass_capacitor/example/example_0136/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0207/README.md) · [Output bypass capacitor](../component_role_power_supply_output_bypass_capacitor/example/example_0138/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0181/README.md) |
 
-### Sensor blocks
+[Environmental sensor](#circuit-1) | [Chip select](#circuit-2) | [Resistor network](#circuit-3) | [I²C level shift](#circuit-4) | [Linear regulator](#circuit-5) | [Address bias](#circuit-6) | [Power and data header](#circuit-7)
+
+<a name="circuit-1"></a>
+### Environmental sensor · IC1 · BMP388
+
+The sensor measures environmental conditions and makes the readings available to the host.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Pressure sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=382387&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [bmp388](../../navigation/functional_block/sensor/environmental/bmp388/README.md) / [example_0001](../functional_block_sensor_environmental_bmp388/example/example_0001/README.md) | [IC1 BMP388](https://oom.lt/electronic_sensor_pressure_temperature_lga_10_bosch_bmp388) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B1 · Environmental sensor · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=382387&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [bmp388](../../navigation/functional_block/sensor/environmental/bmp388/README.md) / [example_0001](../functional_block_sensor_environmental_bmp388/example/example_0001/README.md)<br>↳ Local bypass · C2 0.1uF · 3.3V to GND | [IC1 BMP388](https://oom.lt/electronic_sensor_pressure_temperature_lga_10_bosch_bmp388) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
-### Configuration blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · CS bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=382387&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [chip_select](../../navigation/functional_block/configuration/chip_select/README.md) / [example_0008](../functional_block_configuration_chip_select/example/example_0008/README.md) | [D2 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
-| [B3 · Resistor array](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=382387&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0070](../functional_block_configuration_resistor_network/example/example_0070/README.md) | [R3 10K](https://oom.lt/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin) |
-| [B6 · Address bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=382387&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address_bias](../../navigation/functional_block/configuration/address_bias/README.md) / [example_0013](../functional_block_configuration_address_bias/example/example_0013/README.md) | [R4 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
-
-### Level translation blocks
+<a name="circuit-2"></a>
+### Chip select · D2 · 1N4148
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Bus translation](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=382387&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [mosfet](../../navigation/functional_block/level_translation/mosfet/README.md) / [dual_i2c](../../navigation/functional_block/level_translation/mosfet/dual_i2c/README.md) / [example_0013](../functional_block_level_translation_mosfet_dual_i2c/example/example_0013/README.md) | Q1 2N7002D (unmatched) |
+| [B2 · Chip select · D2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=382387&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [chip_select](../../navigation/functional_block/configuration/chip_select/README.md) / [example_0008](../functional_block_configuration_chip_select/example/example_0008/README.md) | [D2 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
 
-### Power supply blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B5 · MIC5225-3.3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=382387&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic522533](../../navigation/functional_block/power_supply/linear_regulator/mic522533/README.md) / [example_0003](../functional_block_power_supply_linear_regulator_mic522533/example/example_0003/README.md) | U2 MIC5225-3.3 (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
-
-### Connector blocks
+<a name="circuit-3"></a>
+### Resistor network · R3 · 10K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · BMP388 bus and interrupt](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=382387&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0314](../functional_block_connector_header/example/example_0314/README.md) | [JP1 HEADER-1X870MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+| [B3 · Resistor network · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=382387&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0070](../functional_block_configuration_resistor_network/example/example_0070/README.md) | [R3 10K](https://oom.lt/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin) |
+
+<a name="circuit-4"></a>
+### I²C level shift · Q1 · 2N7002D
+
+The MOSFET circuit connects signals that use different logic voltages.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · I²C level shift · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=382387&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [mosfet](../../navigation/functional_block/level_translation/mosfet/README.md) / [dual_i2c](../../navigation/functional_block/level_translation/mosfet/dual_i2c/README.md) / [example_0013](../functional_block_level_translation_mosfet_dual_i2c/example/example_0013/README.md) | Q1 2N7002D (unmatched) |
+
+<a name="circuit-5"></a>
+### Linear regulator · U2 · MIC5225-3.3
+
+A linear regulator reduces an input voltage to a regulated output.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=382387&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic522533](../../navigation/functional_block/power_supply/linear_regulator/mic522533/README.md) / [example_0003](../functional_block_power_supply_linear_regulator_mic522533/example/example_0003/README.md)<br>↳ Input bypass · C1 10uF · VIN to GND<br>↳ Output bypass · C3 10uF · 3.3V to GND | U2 MIC5225-3.3 (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+<a name="circuit-6"></a>
+### Address bias · R4 · 10K
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Address bias · R4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=382387&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address_bias](../../navigation/functional_block/configuration/address_bias/README.md) / [example_0013](../functional_block_configuration_address_bias/example/example_0013/README.md) | [R4 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+
+<a name="circuit-7"></a>
+### Power and data header · JP1 · 8 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Power and data header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=382387&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0314](../functional_block_connector_header/example/example_0314/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP1 HEADER-1X870MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

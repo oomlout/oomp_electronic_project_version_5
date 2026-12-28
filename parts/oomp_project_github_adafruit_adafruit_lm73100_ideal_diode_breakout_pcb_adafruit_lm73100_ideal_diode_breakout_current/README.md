@@ -57,34 +57,67 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ee6433) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_lm73100_ideal_diode_breakout_pcb_adafruit_lm73100_ideal_diode_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_switch](../../navigation/board_pattern/power_switch/README.md) / [ideal_diode](../../navigation/board_pattern/power_switch/ideal_diode/README.md) / [adafruit](../../navigation/board_pattern/power_switch/ideal_diode/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_switch](../../navigation/board_pattern/power_switch/README.md) / [ideal_diode](../../navigation/board_pattern/power_switch/ideal_diode/README.md) / [example_0002](../board_pattern_power_switch_ideal_diode/example/example_0002/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit LM73100 Ideal Diode Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit LM73100 Ideal Diode Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Power supply](#power-supply-blocks) | [Indicator](#indicator-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0770/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0855/README.md) |
 
-### Power supply blocks
+[Ideal diode](#circuit-1) | [Voltage divider](#circuit-2) | [Slew control](#circuit-3) | [Indicator](#circuit-4) | [Power and data header](#circuit-5) | [Terminal](#circuit-6) | [Current monitor](#circuit-7)
+
+<a name="circuit-1"></a>
+### Ideal diode · U1 · LM73100RPWR
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Ideal diode](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ee6433&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [ideal_diode](../../navigation/functional_block/power_supply/ideal_diode/README.md) / [lm73100](../../navigation/functional_block/power_supply/ideal_diode/lm73100/README.md) / [example_0001](../functional_block_power_supply_ideal_diode_lm73100/example/example_0001/README.md) | U1 LM73100RPWR (unmatched) · [C1 10uF/25V](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C2 10uF/25V](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
-| [B2 · Window thresholds](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ee6433&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [voltage_divider](../../navigation/functional_block/power_supply/voltage_divider/README.md) / [example_0005](../functional_block_power_supply_voltage_divider/example/example_0005/README.md) | [R1 1Meg](https://oom.lt/electronic_resistor_0603_1000000_ohm) · [R2 580K](https://oom.lt/electronic_resistor_0603_580000_ohm) (candidate) · [R3 87K](https://oom.lt/electronic_resistor_0603_87000_ohm) (candidate) |
-| [B3 · DVDT branch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ee6433&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [slew_control](../../navigation/functional_block/power_supply/slew_control/README.md) / [example_0001](../functional_block_power_supply_slew_control/example/example_0001/README.md) | [C3 22nF](https://oom.lt/electronic_capacitor_0603_22_nano_farad) · [R7 100](https://oom.lt/electronic_resistor_0603_100_ohm) |
-| [B8 · Current monitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ee6433&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [current_monitor](../../navigation/functional_block/power_supply/current_monitor/README.md) / [example_0001](../functional_block_power_supply_current_monitor/example/example_0001/README.md) | [R8 1.5K](https://oom.lt/electronic_resistor_0402_1500_ohm) |
+| [B1 · Ideal diode · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ee6433&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [ideal_diode](../../navigation/functional_block/power_supply/ideal_diode/README.md) / [lm73100](../../navigation/functional_block/power_supply/ideal_diode/lm73100/README.md) / [example_0001](../functional_block_power_supply_ideal_diode_lm73100/example/example_0001/README.md) | U1 LM73100RPWR (unmatched) · [C1 10uF/25V](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C2 10uF/25V](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
-### Indicator blocks
+<a name="circuit-2"></a>
+### Voltage divider · R1 · 1Meg
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ee6433&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0127](../functional_block_indicator_status_power/example/example_0127/README.md) | [D1 Green](https://oom.lt/electronic_led_0603_green) · [R4 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) · SJ1 SOLDERJUMPERCLOSED (unmatched) |
+| [B2 · Voltage divider · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ee6433&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [voltage_divider](../../navigation/functional_block/power_supply/voltage_divider/README.md) / [example_0005](../functional_block_power_supply_voltage_divider/example/example_0005/README.md) | [R1 1Meg](https://oom.lt/electronic_resistor_0603_1000000_ohm) · R2 580K (unmatched) · R3 87K (unmatched) |
 
-### Connector blocks
+<a name="circuit-3"></a>
+### Slew control · C3 · 22nF
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ee6433&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1187](../functional_block_connector_header/example/example_1187/README.md) | [JP1 HEADER-1X970MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_9_pin) |
-| [B6 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ee6433&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0138](../functional_block_connector_terminal/example/example_0138/README.md) | X1 3.5mm (unmatched) |
-| [B7 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ee6433&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0145](../functional_block_connector_terminal/example/example_0145/README.md) | X2 3.5mm (unmatched) |
+| [B3 · Slew control · C3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ee6433&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [slew_control](../../navigation/functional_block/power_supply/slew_control/README.md) / [example_0001](../functional_block_power_supply_slew_control/example/example_0001/README.md) | [C3 22nF](https://oom.lt/electronic_capacitor_0603_22_nano_farad) · [R7 100](https://oom.lt/electronic_resistor_0603_100_ohm) |
+
+<a name="circuit-4"></a>
+### Indicator · D1 · Green
+
+The indicator makes the state of a supply or signal visible.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Indicator · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ee6433&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0127](../functional_block_indicator_status_power/example/example_0127/README.md) | [D1 Green](https://oom.lt/electronic_led_0603_green) · [R4 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) · SJ1 SOLDERJUMPERCLOSED (unmatched) |
+
+<a name="circuit-5"></a>
+### Power and data header · JP1 · 9 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Power and data header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ee6433&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1187](../functional_block_connector_header/example/example_1187/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP1 HEADER-1X970MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_9_pin) |
+
+<a name="circuit-6"></a>
+### Terminal · 2 × 3.5mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Terminal · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ee6433&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0138](../functional_block_connector_terminal/example/example_0138/README.md) | X1 3.5mm (unmatched) |
+| [B7 · Terminal · X2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ee6433&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0145](../functional_block_connector_terminal/example/example_0145/README.md) | X2 3.5mm (unmatched) |
+
+<a name="circuit-7"></a>
+### Current monitor · R8 · 1.5K
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Current monitor · R8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ee6433&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [current_monitor](../../navigation/functional_block/power_supply/current_monitor/README.md) / [example_0001](../functional_block_power_supply_current_monitor/example/example_0001/README.md) | [R8 1.5K](https://oom.lt/electronic_resistor_0402_1500_ohm) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

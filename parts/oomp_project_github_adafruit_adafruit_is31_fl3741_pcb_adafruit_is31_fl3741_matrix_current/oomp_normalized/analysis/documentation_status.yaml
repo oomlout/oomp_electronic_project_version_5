@@ -7,15 +7,21 @@ function:
 function_source: inferred
 complexity: complex
 interface:
-- I2C
-form_factor:
-- Portrait
-block_part_id: []
-functional_blocks: pending
+- interface_digital_i2c
+form_factor: []
+block_part_id:
+- functional_block_analog_resistor
+- functional_block_configuration_address
+- functional_block_configuration_resistor_network
+- functional_block_connector_i2c_stemma_qt
+- functional_block_indicator_status
+- functional_block_lighting_driver_is31fl3741
+- functional_block_power_supply_bypass
+functional_blocks: available
 width: 39.0
 height: 51.08
 components: 150
-pins: 80
+pins: 15
 layers: 2
 tracks: 1925
 vias: 160
@@ -62,14 +68,17 @@ status:
     - parts/oomp_project_github_adafruit_adafruit_is31_fl3741_pcb_adafruit_is31_fl3741_matrix_current/oomp_normalized/mcp_assets/routing.json
     next_action: Cross-check connector numbering, signal roles and supplies against schematic pins.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_adafruit_adafruit_is31_fl3741_pcb_adafruit_is31_fl3741_matrix_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_adafruit_adafruit_is31_fl3741_pcb_adafruit_is31_fl3741_matrix_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_adafruit_adafruit_is31_fl3741_pcb_adafruit_is31_fl3741_matrix_current/oomp_normalized/presentation/previews/board.webp
     - parts/oomp_project_github_adafruit_adafruit_is31_fl3741_pcb_adafruit_is31_fl3741_matrix_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_adafruit_adafruit_is31_fl3741_pcb_adafruit_is31_fl3741_matrix_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -78,3 +87,11 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Portrait
+connector_standard:
+- connector_standard_i2c_stemma_qt
+component_role:
+- component_role_communication_i2c_address_strap
+board_pattern:
+- board_pattern_lighting_matrix

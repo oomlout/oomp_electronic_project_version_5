@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **11 of 15 eligible references (73.3%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 15 other references. The PCB contains 18 footprints. The last render placed 9 component models.
+OOMP matched **11 of 15 eligible references (73.3%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 15 other references. The PCB contains 18 footprints. The last render placed 9 component models. Check model coverage for U$1, FB2, FB1, Q1. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -79,31 +79,40 @@ The last fabrication report lists **232 DRC violations** (177 errors and 55 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8b0441) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_max9814_agc_microphone_pcb_adafruit_max9814_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [adafruit](../../navigation/board_pattern/audio/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0028](../board_pattern_audio/example/example_0028/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit MAX9814 modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit MAX9814 modules">](oomp_normalized/presentation/module_square.svg)
 
-[Audio](#audio-blocks) | [Connector](#connector-blocks) | [Power supply](#power-supply-blocks)
+[Microphone](#circuit-1) | [Amplifier](#circuit-2) | [Mic output and gain header](#circuit-3) | [Ferrite](#circuit-4)
 
-### Audio blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Electret input](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8b0441&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [microphone](../../navigation/functional_block/audio/microphone/README.md) / [example_0008](../functional_block_audio_microphone/example/example_0008/README.md) | Q1 CMA-4544PF-W (unmatched) · [R3 2.2K](https://oom.lt/electronic_resistor_0805_2200_ohm) · [C9 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
-| [B2 · MAX9814 control](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8b0441&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [example_0021](../functional_block_audio_amplifier/example/example_0021/README.md) | U$1 MAX9814TDFN14 (unmatched) · [R1 150k](https://oom.lt/electronic_resistor_0805_150000_ohm) · [R2 100k](https://oom.lt/electronic_resistor_0805_100000_ohm) · [C1 2.2uF](https://oom.lt/electronic_capacitor_0805_2_2_micro_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C5 2.2uF](https://oom.lt/electronic_capacitor_0805_2_2_micro_farad) · [C8 0.47uF](https://oom.lt/electronic_capacitor_0805_470_nano_farad) |
-
-### Connector blocks
+<a name="circuit-1"></a>
+### Microphone · Q1 · CMA-4544PF-W
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Mic output and gain](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8b0441&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0691](../functional_block_connector_header/example/example_0691/README.md) | [J2 HEADER-1X576MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+| [B1 · Microphone · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8b0441&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [microphone](../../navigation/functional_block/audio/microphone/README.md) / [example_0008](../functional_block_audio_microphone/example/example_0008/README.md) | Q1 CMA-4544PF-W (unmatched) · [R3 2.2K](https://oom.lt/electronic_resistor_0805_2200_ohm) · [C9 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
 
-### Power supply blocks
+<a name="circuit-2"></a>
+### Amplifier · U$1 · MAX9814TDFN14
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Ferrite](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8b0441&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [ferrite](../../navigation/functional_block/power_supply/ferrite/README.md) / [example_0063](../functional_block_power_supply_ferrite/example/example_0063/README.md) | FB1 FERRITE (unmatched) |
-| [B5 · Ferrite](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8b0441&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [ferrite](../../navigation/functional_block/power_supply/ferrite/README.md) / [example_0064](../functional_block_power_supply_ferrite/example/example_0064/README.md) | FB2 FERRITE (unmatched) |
+| [B2 · Amplifier · U$1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8b0441&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [example_0021](../functional_block_audio_amplifier/example/example_0021/README.md) | U$1 MAX9814TDFN14 (unmatched) · [R1 150k](https://oom.lt/electronic_resistor_0805_150000_ohm) · [R2 100k](https://oom.lt/electronic_resistor_0805_100000_ohm) · [C1 2.2uF](https://oom.lt/electronic_capacitor_0805_2_2_micro_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C5 2.2uF](https://oom.lt/electronic_capacitor_0805_2_2_micro_farad) · [C8 0.47uF](https://oom.lt/electronic_capacitor_0805_470_nano_farad) |
+
+<a name="circuit-3"></a>
+### Mic output and gain header · J2 · 5 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Mic output and gain header · J2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8b0441&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0691](../functional_block_connector_header/example/example_0691/README.md)<br>J2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/unclassified/header/2_54_mm/README.md) | [J2 HEADER-1X576MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+
+<a name="circuit-4"></a>
+### Ferrite · 2 × FERRITE
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Ferrite · FB1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8b0441&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [ferrite](../../navigation/functional_block/power_supply/ferrite/README.md) / [example_0063](../functional_block_power_supply_ferrite/example/example_0063/README.md) | FB1 FERRITE (unmatched) |
+| [B5 · Ferrite · FB2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8b0441&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [ferrite](../../navigation/functional_block/power_supply/ferrite/README.md) / [example_0064](../functional_block_power_supply_ferrite/example/example_0064/README.md) | FB2 FERRITE (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

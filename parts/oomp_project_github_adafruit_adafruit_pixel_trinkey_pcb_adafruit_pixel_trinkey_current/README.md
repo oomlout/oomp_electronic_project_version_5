@@ -55,58 +55,94 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=400ede) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_pixel_trinkey_pcb_adafruit_pixel_trinkey_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [usb](../../navigation/board_pattern/lighting/usb/README.md) / [adafruit](../../navigation/board_pattern/lighting/usb/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [usb](../../navigation/board_pattern/lighting/usb/README.md) / [example_0001](../board_pattern_lighting_usb/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit Pixel Trinkey modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Pixel Trinkey modules">](oomp_normalized/presentation/module_square.svg)
 
-[Level translation](#level-translation-blocks) | [Power supply](#power-supply-blocks) | [Controller](#controller-blocks) | [Connector](#connector-blocks) | [Indicator](#indicator-blocks) | [Programming](#programming-blocks) | [Test](#test-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [USB data](../interface_digital_usb/example/example_0098/README.md) · [SWD](../interface_programming_swd/example/example_0037/README.md) |
+| [Component role](../component_role/README.md) | [USB receptacle](../component_role_connector_usb_receptacle/example/example_0080/README.md) · [Input bypass capacitor](../component_role_power_supply_input_bypass_capacitor/example/example_0152/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0233/README.md) · [Output bypass capacitor](../component_role_power_supply_output_bypass_capacitor/example/example_0156/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0204/README.md) · [Reset switch](../component_role_programming_reset_switch/example/example_0086/README.md) |
 
-### Level translation blocks
+**Still to verify** · Verify IC2 74HCT2G34 against the 74LVC2G34 symbol before relying on logic compatibility.
+
+[74hct2g34](#circuit-1) | [Voltage sense](#circuit-2) | [Microcontroller](#circuit-3) | [Linear regulator](#circuit-4) | [Contact](#circuit-5) | [Terminal](#circuit-6) | [USB](#circuit-7) | [Addressable LED](#circuit-8) | [Reset](#circuit-9) | [Test contacts](#circuit-10)
+
+<a name="circuit-1"></a>
+### 74hct2g34 · IC2 · 74HCT2G34
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · 74hct2g34](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=400ede&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [74hct2g34](../../navigation/functional_block/level_translation/integrated/74hct2g34/README.md) / [example_0001](../functional_block_level_translation_integrated_74hct2g34/example/example_0001/README.md) | IC2 74HCT2G34 (unmatched) · [R1 100](https://oom.lt/electronic_resistor_0402_100_ohm) · [R2 100](https://oom.lt/electronic_resistor_0402_100_ohm) |
+| [B1 · 74hct2g34 · IC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=400ede&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [74hct2g34](../../navigation/functional_block/level_translation/integrated/74hct2g34/README.md) / [example_0001](../functional_block_level_translation_integrated_74hct2g34/example/example_0001/README.md) | IC2 74HCT2G34 (unmatched) · [R1 100](https://oom.lt/electronic_resistor_0402_100_ohm) · [R2 100](https://oom.lt/electronic_resistor_0402_100_ohm) |
 
-### Power supply blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Voltage sense](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=400ede&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [voltage_sense](../../navigation/functional_block/power_supply/voltage_sense/README.md) / [example_0003](../functional_block_power_supply_voltage_sense/example/example_0003/README.md) | [R3 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R4 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) |
-| [B4 · Ap2127](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=400ede&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [ap2127](../../navigation/functional_block/power_supply/linear_regulator/ap2127/README.md) / [example_0005](../functional_block_power_supply_linear_regulator_ap2127/example/example_0005/README.md) | [U1 AP2127K-3.3](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_diodes_ap2127k_3_3trg1) · [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C8 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
-
-### Controller blocks
+<a name="circuit-2"></a>
+### Voltage sense · R3 · 10K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Atsamd21e](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=400ede&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [atsamd21e](../../navigation/functional_block/controller/microcontroller/atsamd21e/README.md) / [example_0003](../functional_block_controller_microcontroller_atsamd21e/example/example_0003/README.md) | IC3 ATSAMD21E (unmatched) · [C4 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C5 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B2 · Voltage sense · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=400ede&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [voltage_sense](../../navigation/functional_block/power_supply/voltage_sense/README.md) / [example_0003](../functional_block_power_supply_voltage_sense/example/example_0003/README.md) | [R3 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R4 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) |
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B5 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=400ede&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0019](../functional_block_connector_contact/example/example_0019/README.md) | X1 JST_SH_V (unmatched) |
-| [B6 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=400ede&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0047](../functional_block_connector_terminal/example/example_0047/README.md) | [JP1 4p 2.54mm TERM](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) (candidate) |
-| [B7 · Usb](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=400ede&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0048](../functional_block_connector_usb/example/example_0048/README.md) | CN1 USB_A-UGO4DD (unmatched) |
-
-### Indicator blocks
+<a name="circuit-3"></a>
+### Microcontroller · IC3 · ATSAMD21E
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B8 · Addressable led](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=400ede&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [addressable_led](../../navigation/functional_block/indicator/addressable_led/README.md) / [example_0013](../functional_block_indicator_addressable_led/example/example_0013/README.md) | LED1 WS2812B_SK6805_1515 (unmatched) |
+| [B3 · Microcontroller · IC3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=400ede&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [atsamd21e](../../navigation/functional_block/controller/microcontroller/atsamd21e/README.md) / [example_0003](../functional_block_controller_microcontroller_atsamd21e/example/example_0003/README.md)<br>↳ Local bypass · C4 1uF · 3.3V to GND | IC3 ATSAMD21E (unmatched) · [C4 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C5 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
-### Programming blocks
+<a name="circuit-4"></a>
+### Linear regulator · U1 · AP2127K-3.3
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B9 · Reset](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=400ede&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0026](../functional_block_programming_reset/example/example_0026/README.md) | RESET0 RKB (unmatched) |
-
-### Test blocks
+A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B10 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=400ede&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0110](../functional_block_test_contact/example/example_0110/README.md) | SWC0 TPTP15R (unmatched) |
-| [B11 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=400ede&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0111](../functional_block_test_contact/example/example_0111/README.md) | RST0 TPTP16R (unmatched) |
-| [B12 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=400ede&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0112](../functional_block_test_contact/example/example_0112/README.md) | SWD0 TPTP16R (unmatched) |
+| [B4 · Linear regulator · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=400ede&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [ap2127](../../navigation/functional_block/power_supply/linear_regulator/ap2127/README.md) / [example_0005](../functional_block_power_supply_linear_regulator_ap2127/example/example_0005/README.md)<br>↳ Input bypass · C3 10uF · VBUS to GND<br>↳ Output bypass · C8 10uF · 3.3V to GND | [U1 AP2127K-3.3](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_diodes_ap2127k_3_3trg1) · [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C8 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+<a name="circuit-5"></a>
+### Contact · X1 · 3 pads · 1 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Contact · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=400ede&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0019](../functional_block_connector_contact/example/example_0019/README.md)<br>X1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [jst](../../navigation/functional_block/connector/unclassified/jst/README.md) / [sh](../../navigation/functional_block/connector/unclassified/jst/sh/README.md) / [1_mm](../../navigation/functional_block/connector/unclassified/jst/sh/1_mm/README.md) | X1 JST_SH_V (unmatched) |
+
+<a name="circuit-6"></a>
+### Terminal · JP1 · 4p 2.54mm TERM
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Terminal · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=400ede&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0047](../functional_block_connector_terminal/example/example_0047/README.md) | [JP1 4p 2.54mm TERM](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+
+<a name="circuit-7"></a>
+### USB · CN1 · USB_A-UGO4DD
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · USB · CN1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=400ede&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0048](../functional_block_connector_usb/example/example_0048/README.md) | CN1 USB_A-UGO4DD (unmatched) |
+
+<a name="circuit-8"></a>
+### Addressable LED · LED1 · WS2812B_SK6805_1515
+
+The LED receives colour and brightness data through its control input.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Addressable LED · LED1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=400ede&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [addressable_led](../../navigation/functional_block/indicator/addressable_led/README.md) / [example_0013](../functional_block_indicator_addressable_led/example/example_0013/README.md) | LED1 WS2812B_SK6805_1515 (unmatched) |
+
+<a name="circuit-9"></a>
+### Reset · RESET0 · RKB
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · Reset · RESET0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=400ede&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0026](../functional_block_programming_reset/example/example_0026/README.md) | RESET0 RKB (unmatched) |
+
+<a name="circuit-10"></a>
+### Test contacts · 2 × TPTP16R · TPTP15R
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · Test contacts · SWC0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=400ede&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0110](../functional_block_test_contact/example/example_0110/README.md) | SWC0 TPTP15R (unmatched) |
+| [B11 · Test contacts · RST0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=400ede&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0111](../functional_block_test_contact/example/example_0111/README.md) | RST0 TPTP16R (unmatched) |
+| [B12 · Test contacts · SWD0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=400ede&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0112](../functional_block_test_contact/example/example_0112/README.md) | SWD0 TPTP16R (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

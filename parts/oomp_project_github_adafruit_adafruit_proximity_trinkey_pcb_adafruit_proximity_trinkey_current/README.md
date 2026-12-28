@@ -53,69 +53,95 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abd199) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_proximity_trinkey_pcb_adafruit_proximity_trinkey_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_interface](../../navigation/board_pattern/sensor_interface/README.md) / [usb](../../navigation/board_pattern/sensor_interface/usb/README.md) / [adafruit](../../navigation/board_pattern/sensor_interface/usb/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_interface](../../navigation/board_pattern/sensor_interface/README.md) / [usb](../../navigation/board_pattern/sensor_interface/usb/README.md) / [example_0002](../board_pattern_sensor_interface_usb/example/example_0002/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit Proximity Trinkey modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Proximity Trinkey modules">](oomp_normalized/presentation/module_square.svg)
 
-[Indicator](#indicator-blocks) | [Communication](#communication-blocks) | [Controller](#controller-blocks) | [Power supply](#power-supply-blocks) | [Sensor](#sensor-blocks) | [Connector](#connector-blocks) | [Input](#input-blocks) | [Programming](#programming-blocks) | [Test](#test-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0688/README.md) · [USB data](../interface_digital_usb/example/example_0247/README.md) · [SWD](../interface_programming_swd/example/example_0101/README.md) |
+| [Component role](../component_role/README.md) | [I²C bus pull-up resistor](../component_role_communication_i2c_bus_pull_up_resistor/example/example_0318/README.md) · [USB receptacle](../component_role_connector_usb_receptacle/example/example_0192/README.md) · [Input bypass capacitor](../component_role_power_supply_input_bypass_capacitor/example/example_0390/README.md) · [Output bypass capacitor](../component_role_power_supply_output_bypass_capacitor/example/example_0419/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0549/README.md) · [Reset switch](../component_role_programming_reset_switch/example/example_0220/README.md) |
 
-### Indicator blocks
+[Addressable LED](#circuit-1) | [Pullups · I²C](#circuit-2) | [Microcontroller](#circuit-3) | [Linear regulator](#circuit-4) | [Optical sensor](#circuit-5) | [USB](#circuit-6) | [Touch](#circuit-7) | [3.3V rail bypass](#circuit-8) | [Reset](#circuit-9) | [Test contacts](#circuit-10)
+
+<a name="circuit-1"></a>
+### Addressable LED · LED2 · WS2812B3535
+
+The LED receives colour and brightness data through its control input.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Two pixels](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abd199&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [addressable_led](../../navigation/functional_block/indicator/addressable_led/README.md) / [example_0068](../functional_block_indicator_addressable_led/example/example_0068/README.md) | LED2 WS2812B3535 (unmatched) · LED1 WS2812B3535 (unmatched) |
+| [B1 · Addressable LED · LED2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abd199&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [addressable_led](../../navigation/functional_block/indicator/addressable_led/README.md) / [example_0068](../functional_block_indicator_addressable_led/example/example_0068/README.md) | LED2 WS2812B3535 (unmatched) · LED1 WS2812B3535 (unmatched) |
 
-### Communication blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abd199&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0055](../functional_block_communication_i2c_pullups/example/example_0055/README.md) | [R1 4.7K](https://oom.lt/electronic_resistor_0603_4700_ohm) · [R2 4.7K](https://oom.lt/electronic_resistor_0603_4700_ohm) |
-
-### Controller blocks
+<a name="circuit-2"></a>
+### Pullups · I²C · R1 · 4.7K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · ATSAMD21E](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abd199&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [atsamd21e](../../navigation/functional_block/controller/microcontroller/atsamd21e/README.md) / [example_0009](../functional_block_controller_microcontroller_atsamd21e/example/example_0009/README.md) | IC3 ATSAMD21E (unmatched) · [C5 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B2 · Pullups · I²C · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abd199&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0055](../functional_block_communication_i2c_pullups/example/example_0055/README.md) | [R1 4.7K](https://oom.lt/electronic_resistor_0603_4700_ohm) · [R2 4.7K](https://oom.lt/electronic_resistor_0603_4700_ohm) |
 
-### Power supply blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B4 · AP2112K-3.3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abd199&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [ap2112k](../../navigation/functional_block/power_supply/linear_regulator/ap2112k/README.md) / [example_0041](../functional_block_power_supply_linear_regulator_ap2112k/example/example_0041/README.md) | [U1 AP2112K-3.3](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) · [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C8 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
-| [B9 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abd199&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0752](../functional_block_power_supply_bypass/example/example_0752/README.md) | [C4 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
-
-### Sensor blocks
+<a name="circuit-3"></a>
+### Microcontroller · IC3 · ATSAMD21E
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · APDS-9960](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abd199&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [apds9960](../../navigation/functional_block/sensor/optical/apds9960/README.md) / [example_0005](../functional_block_sensor_optical_apds9960/example/example_0005/README.md) | [U3 APDS-9960](https://oom.lt/electronic_sensor_apds_9960_broadcom_apds_9960) |
+| [B3 · Microcontroller · IC3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abd199&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [atsamd21e](../../navigation/functional_block/controller/microcontroller/atsamd21e/README.md) / [example_0009](../functional_block_controller_microcontroller_atsamd21e/example/example_0009/README.md) | IC3 ATSAMD21E (unmatched) · [C5 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
-### Connector blocks
+<a name="circuit-4"></a>
+### Linear regulator · U1 · AP2112K-3.3
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B6 · Usb](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abd199&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0107](../functional_block_connector_usb/example/example_0107/README.md) | CN1 USB A (unmatched) |
-
-### Input blocks
+A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · Touch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abd199&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [touch](../../navigation/functional_block/input/touch/README.md) / [example_0004](../functional_block_input_touch/example/example_0004/README.md) | TP1 TESTPOINTROUND1.5MMNO (unmatched) |
-| [B8 · Touch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abd199&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [touch](../../navigation/functional_block/input/touch/README.md) / [example_0005](../functional_block_input_touch/example/example_0005/README.md) | TP2 TESTPOINTROUND1.5MMNO (unmatched) |
+| [B4 · Linear regulator · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abd199&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [ap2112k](../../navigation/functional_block/power_supply/linear_regulator/ap2112k/README.md) / [example_0041](../functional_block_power_supply_linear_regulator_ap2112k/example/example_0041/README.md)<br>↳ Input bypass · C3 10uF · VBUS to GND<br>↳ Output bypass · C8 10uF · 3.3V to GND | [U1 AP2112K-3.3](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) · [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C8 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
-### Programming blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B10 · Reset](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abd199&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0054](../functional_block_programming_reset/example/example_0054/README.md) | Q2 reset (unmatched) |
-
-### Test blocks
+<a name="circuit-5"></a>
+### Optical sensor · U3 · APDS-9960
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B11 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abd199&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0259](../functional_block_test_contact/example/example_0259/README.md) | SWC0 TPTP15R (unmatched) |
-| [B12 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abd199&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0260](../functional_block_test_contact/example/example_0260/README.md) | RST0 TPTP16R (unmatched) |
-| [B13 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abd199&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0261](../functional_block_test_contact/example/example_0261/README.md) | SWD0 TPTP16R (unmatched) |
+| [B5 · Optical sensor · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abd199&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [apds9960](../../navigation/functional_block/sensor/optical/apds9960/README.md) / [example_0005](../functional_block_sensor_optical_apds9960/example/example_0005/README.md) | [U3 APDS-9960](https://oom.lt/electronic_sensor_apds_9960_broadcom_apds_9960) |
+
+<a name="circuit-6"></a>
+### USB · CN1 · USB A
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · USB · CN1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abd199&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0107](../functional_block_connector_usb/example/example_0107/README.md) | CN1 USB A (unmatched) |
+
+<a name="circuit-7"></a>
+### Touch · 2 × TESTPOINTROUND1.5MMNO
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Touch · TP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abd199&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [touch](../../navigation/functional_block/input/touch/README.md) / [example_0004](../functional_block_input_touch/example/example_0004/README.md) | TP1 TESTPOINTROUND1.5MMNO (unmatched) |
+| [B8 · Touch · TP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abd199&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [touch](../../navigation/functional_block/input/touch/README.md) / [example_0005](../functional_block_input_touch/example/example_0005/README.md) | TP2 TESTPOINTROUND1.5MMNO (unmatched) |
+
+<a name="circuit-8"></a>
+### 3.3V rail bypass · C4 · 1uF
+
+A bypass capacitor sits between a rail and its return.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · 3.3V rail bypass · C4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abd199&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0752](../functional_block_power_supply_bypass/example/example_0752/README.md) | [C4 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+
+<a name="circuit-9"></a>
+### Reset · Q2 · reset
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · Reset · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abd199&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0054](../functional_block_programming_reset/example/example_0054/README.md) | Q2 reset (unmatched) |
+
+<a name="circuit-10"></a>
+### Test contacts · 2 × TPTP16R · TPTP15R
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B11 · Test contacts · SWC0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abd199&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0259](../functional_block_test_contact/example/example_0259/README.md) | SWC0 TPTP15R (unmatched) |
+| [B12 · Test contacts · RST0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abd199&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0260](../functional_block_test_contact/example/example_0260/README.md) | RST0 TPTP16R (unmatched) |
+| [B13 · Test contacts · SWD0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=abd199&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0261](../functional_block_test_contact/example/example_0261/README.md) | SWD0 TPTP16R (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

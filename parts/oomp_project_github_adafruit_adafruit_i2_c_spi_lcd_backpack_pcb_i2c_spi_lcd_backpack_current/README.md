@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **9 of 15 eligible references (60.0%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 30 other references. The PCB contains 23 footprints. The last render placed 9 component models.
+OOMP matched **9 of 15 eligible references (60.0%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 30 other references. The PCB contains 23 footprints. The last render placed 9 component models. Check model coverage for Q1, IC2, C1, CONTRAST0, IC1, J1.
 
 ### Matched parts
 
@@ -77,56 +77,77 @@ The last fabrication report lists **163 DRC violations** (9 errors and 154 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa8031) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_i2_c_spi_lcd_backpack_pcb_i2c_spi_lcd_backpack_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [adafruit](../../navigation/board_pattern/display_breakout/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [example_0025](../board_pattern_display_breakout/example/example_0025/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="I2C SPI LCD Backpack modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="I2C SPI LCD Backpack modules">](oomp_normalized/presentation/module_square.svg)
 
-[Communication](#communication-blocks) | [Configuration](#configuration-blocks) | [Drive](#drive-blocks) | [Analog](#analog-blocks) | [Connector](#connector-blocks) | [Logic](#logic-blocks) | [Power supply](#power-supply-blocks)
+[Io expander](#circuit-1) | [Mode](#circuit-2) | [Pullups · I²C](#circuit-3) | [Backlight](#circuit-4) | [Potentiometer](#circuit-5) | [Power and data header](#circuit-6) | [Terminal](#circuit-7) | [Shift register](#circuit-8) | [VCC rail bypass](#circuit-9)
 
-### Communication blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · LCD expander](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa8031&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [io_expander](../../navigation/functional_block/communication/io_expander/README.md) / [example_0001](../functional_block_communication_io_expander/example/example_0001/README.md) | IC1 MCP2300X/SO (unmatched) · A0 SJ (unmatched) · A1 SJ (unmatched) · A2 SJ (unmatched) · [R3 10k](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R2 10k](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R1 10k](https://oom.lt/electronic_resistor_0805_10000_ohm) |
-| [B3 · Clock and data](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa8031&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0082](../functional_block_communication_i2c_pullups/example/example_0082/README.md) | [R5 4.7k](https://oom.lt/electronic_resistor_0805_4700_ohm) · [R4 4.7k](https://oom.lt/electronic_resistor_0805_4700_ohm) |
-
-### Configuration blocks
+<a name="circuit-1"></a>
+### Io expander · IC1 · MCP2300X/SO
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · LCD interface](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa8031&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode](../../navigation/functional_block/configuration/mode/README.md) / [example_0044](../functional_block_configuration_mode/example/example_0044/README.md) | SPI0 SJ (unmatched) · [R6 10k](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B1 · Io expander · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa8031&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [io_expander](../../navigation/functional_block/communication/io_expander/README.md) / [example_0001](../functional_block_communication_io_expander/example/example_0001/README.md) | IC1 MCP2300X/SO (unmatched) · A0 SJ (unmatched) · A1 SJ (unmatched) · A2 SJ (unmatched) · [R3 10k](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R2 10k](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R1 10k](https://oom.lt/electronic_resistor_0805_10000_ohm) |
 
-### Drive blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B4 · LCD lighting](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa8031&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [backlight](../../navigation/functional_block/drive/backlight/README.md) / [npn_low_side](../../navigation/functional_block/drive/backlight/npn_low_side/README.md) / [example_0002](../functional_block_drive_backlight_npn_low_side/example/example_0002/README.md) | Q1 -NPN-SOT23-BECMMBT2222ALT1 (unmatched) · [R7 10k](https://oom.lt/electronic_resistor_0805_10000_ohm) |
-
-### Analog blocks
+<a name="circuit-2"></a>
+### Mode · SPI0 · SJ
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Potentiometer](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa8031&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [potentiometer](../../navigation/functional_block/analog/potentiometer/README.md) / [example_0008](../functional_block_analog_potentiometer/example/example_0008/README.md) | CONTRAST0 10K (unmatched) |
+| [B2 · Mode · SPI0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa8031&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode](../../navigation/functional_block/configuration/mode/README.md) / [example_0044](../functional_block_configuration_mode/example/example_0044/README.md) | SPI0 SJ (unmatched) · [R6 10k](https://oom.lt/electronic_resistor_0805_10000_ohm) |
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B6 · Four-bit LCD](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa8031&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1256](../functional_block_connector_header/example/example_1256/README.md) | [JP1 PINHD-1X16](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_16_pin) |
-| [B7 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa8031&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0146](../functional_block_connector_terminal/example/example_0146/README.md) | J1 1X5 (unmatched) |
-
-### Logic blocks
+<a name="circuit-3"></a>
+### Pullups · I²C · R5 · 4.7k
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B8 · Shift register](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa8031&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [shift_register](../../navigation/functional_block/logic/shift_register/README.md) / [example_0003](../functional_block_logic_shift_register/example/example_0003/README.md) | IC2 74LS595D (unmatched) |
+| [B3 · Pullups · I²C · R5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa8031&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0082](../functional_block_communication_i2c_pullups/example/example_0082/README.md) | [R5 4.7k](https://oom.lt/electronic_resistor_0805_4700_ohm) · [R4 4.7k](https://oom.lt/electronic_resistor_0805_4700_ohm) |
 
-### Power supply blocks
+<a name="circuit-4"></a>
+### Backlight · Q1 · -NPN-SOT23-BECMMBT2222ALT1
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B9 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa8031&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0797](../functional_block_power_supply_bypass/example/example_0797/README.md) | [C2 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
-| [B10 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa8031&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0798](../functional_block_power_supply_bypass/example/example_0798/README.md) | [C1 10uF](https://oom.lt/electronic_capacitor_3216_10_micro_farad) (candidate) |
+| [B4 · Backlight · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa8031&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [backlight](../../navigation/functional_block/drive/backlight/README.md) / [npn_low_side](../../navigation/functional_block/drive/backlight/npn_low_side/README.md) / [example_0002](../functional_block_drive_backlight_npn_low_side/example/example_0002/README.md) | Q1 -NPN-SOT23-BECMMBT2222ALT1 (unmatched) · [R7 10k](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+
+<a name="circuit-5"></a>
+### Potentiometer · CONTRAST0 · 10K
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Potentiometer · CONTRAST0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa8031&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [potentiometer](../../navigation/functional_block/analog/potentiometer/README.md) / [example_0008](../functional_block_analog_potentiometer/example/example_0008/README.md) | CONTRAST0 10K (unmatched) |
+
+<a name="circuit-6"></a>
+### Power and data header · JP1 · 16 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Power and data header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa8031&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1256](../functional_block_connector_header/example/example_1256/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP1 PINHD-1X16](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_16_pin) |
+
+<a name="circuit-7"></a>
+### Terminal · J1 · 1X5
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Terminal · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa8031&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0146](../functional_block_connector_terminal/example/example_0146/README.md) | J1 1X5 (unmatched) |
+
+<a name="circuit-8"></a>
+### Shift register · IC2 · 74LS595D
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Shift register · IC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa8031&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [shift_register](../../navigation/functional_block/logic/shift_register/README.md) / [example_0003](../functional_block_logic_shift_register/example/example_0003/README.md) | IC2 74LS595D (unmatched) |
+
+<a name="circuit-9"></a>
+### VCC rail bypass · 0.1uF · 10uF
+
+A bypass capacitor sits between a rail and its return.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · VCC rail bypass · C2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa8031&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0797](../functional_block_power_supply_bypass/example/example_0797/README.md) | [C2 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
+| [B10 · VCC rail bypass · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa8031&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0798](../functional_block_power_supply_bypass/example/example_0798/README.md) | C1 10uF (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

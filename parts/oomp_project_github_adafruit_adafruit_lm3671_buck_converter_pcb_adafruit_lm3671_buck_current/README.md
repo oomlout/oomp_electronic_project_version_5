@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **5 of 7 eligible references (71.4%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 13 other references. The PCB contains 10 footprints. The last render placed 4 component models.
+OOMP matched **5 of 7 eligible references (71.4%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 13 other references. The PCB contains 10 footprints. The last render placed 4 component models. Check model coverage for U1, L1. The match total includes 1 mounting hole. The component BOM excludes them.
 
 ### Matched parts
 
@@ -74,24 +74,38 @@ The last fabrication report lists **39 DRC violations** (12 errors and 27 warnin
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=006fa0) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_lm3671_buck_converter_pcb_adafruit_lm3671_buck_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [buck](../../navigation/board_pattern/power_converter/buck/README.md) / [adafruit](../../navigation/board_pattern/power_converter/buck/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [buck](../../navigation/board_pattern/power_converter/buck/README.md) / [example_0001](../board_pattern_power_converter_buck/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit LM3671 Buck modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit LM3671 Buck modules">](oomp_normalized/presentation/module_square.svg)
 
-[Power supply](#power-supply-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Input bypass capacitor](../component_role_power_supply_input_bypass_capacitor/example/example_0003/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0003/README.md) |
 
-### Power supply blocks
+[Switching converter](#circuit-1) | [Power and data header](#circuit-2) | [Enable](#circuit-3)
+
+<a name="circuit-1"></a>
+### Switching converter · U1 · LM3671MF-3.3/NOPB
+
+A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · LM3671](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=006fa0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [buck](../../navigation/functional_block/power_supply/switching_converter/buck/README.md) / [lm3671](../../navigation/functional_block/power_supply/switching_converter/buck/lm3671/README.md) / [example_0001](../functional_block_power_supply_switching_converter_buck_lm3671/example/example_0001/README.md) | U1 LM3671MF-3.3/NOPB (unmatched) · L1 2.2uH/NRH2412T2R2MNGH (unmatched) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C1 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) |
-| [B3 · Enable](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=006fa0&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [enable](../../navigation/functional_block/power_supply/enable/README.md) / [example_0001](../functional_block_power_supply_enable/example/example_0001/README.md) | [R1 100K](https://oom.lt/electronic_resistor_0805_100000_ohm) |
+| [B1 · Switching converter · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=006fa0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [buck](../../navigation/functional_block/power_supply/switching_converter/buck/README.md) / [lm3671](../../navigation/functional_block/power_supply/switching_converter/buck/lm3671/README.md) / [example_0001](../functional_block_power_supply_switching_converter_buck_lm3671/example/example_0001/README.md)<br>↳ Input bypass · C2 10uF · VIN to GND | U1 LM3671MF-3.3/NOPB (unmatched) · L1 2.2uH/NRH2412T2R2MNGH (unmatched) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C1 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) |
 
-### Connector blocks
+<a name="circuit-2"></a>
+### Power and data header · JP1 · 4 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=006fa0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0002](../functional_block_connector_header/example/example_0002/README.md) | [JP1 HEADER-1X4ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B2 · Power and data header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=006fa0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0002](../functional_block_connector_header/example/example_0002/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP1 HEADER-1X4ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+
+<a name="circuit-3"></a>
+### Enable · R1 · 100K
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Enable · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=006fa0&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [enable](../../navigation/functional_block/power_supply/enable/README.md) / [example_0001](../functional_block_power_supply_enable/example/example_0001/README.md) | [R1 100K](https://oom.lt/electronic_resistor_0805_100000_ohm) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

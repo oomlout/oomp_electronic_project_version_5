@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **10 of 12 eligible references (83.3%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 18 other references. The PCB contains 17 footprints. The last render placed 6 component models.
+OOMP matched **10 of 12 eligible references (83.3%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 18 other references. The PCB contains 17 footprints. The last render placed 6 component models. Check model coverage for U1, U2. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -73,29 +73,38 @@ The last fabrication report lists **39 DRC violations** (5 errors and 34 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=345eb1) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl377_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [adafruit](../../navigation/board_pattern/sensor_breakout/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [example_0012](../board_pattern_sensor_breakout/example/example_0012/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit ADXL377 modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit ADXL377 modules">](oomp_normalized/presentation/module_square.svg)
 
-[Sensor](#sensor-blocks) | [Power supply](#power-supply-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Input bypass capacitor](../component_role_power_supply_input_bypass_capacitor/example/example_0126/README.md) · [Output bypass capacitor](../component_role_power_supply_output_bypass_capacitor/example/example_0130/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0170/README.md) |
 
-### Sensor blocks
+[Motion sensor](#circuit-1) | [Linear regulator](#circuit-2) | [Power and data header](#circuit-3)
+
+<a name="circuit-1"></a>
+### Motion sensor · U1 · ADXL377
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Axis filters](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=345eb1&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [adxl377](../../navigation/functional_block/sensor/motion/adxl377/README.md) / [example_0001](../functional_block_sensor_motion_adxl377/example/example_0001/README.md) | U1 ADXL377 (unmatched) · [C3 0.01uF](https://oom.lt/electronic_capacitor_0805_10_nano_farad) · [C2 0.01uF](https://oom.lt/electronic_capacitor_0805_10_nano_farad) · [C1 0.01uF](https://oom.lt/electronic_capacitor_0805_10_nano_farad) |
+| [B1 · Motion sensor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=345eb1&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [adxl377](../../navigation/functional_block/sensor/motion/adxl377/README.md) / [example_0001](../functional_block_sensor_motion_adxl377/example/example_0001/README.md) | U1 ADXL377 (unmatched) · [C3 0.01uF](https://oom.lt/electronic_capacitor_0805_10_nano_farad) · [C2 0.01uF](https://oom.lt/electronic_capacitor_0805_10_nano_farad) · [C1 0.01uF](https://oom.lt/electronic_capacitor_0805_10_nano_farad) |
 
-### Power supply blocks
+<a name="circuit-2"></a>
+### Linear regulator · U2 · RT9193
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · RT9193](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=345eb1&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [rt9193](../../navigation/functional_block/power_supply/linear_regulator/rt9193/README.md) / [example_0001](../functional_block_power_supply_linear_regulator_rt9193/example/example_0001/README.md) | U2 RT9193 (unmatched) · [C4 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C5 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
-
-### Connector blocks
+A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Acceleration and self-test](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=345eb1&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0309](../functional_block_connector_header/example/example_0309/README.md) | [JP2 HEADER-1X770MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+| [B2 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=345eb1&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [rt9193](../../navigation/functional_block/power_supply/linear_regulator/rt9193/README.md) / [example_0001](../functional_block_power_supply_linear_regulator_rt9193/example/example_0001/README.md)<br>↳ Input bypass · C5 10µF · VIN to GND<br>↳ Output bypass · C4 10µF · 3.3V to GND | U2 RT9193 (unmatched) · [C4 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C5 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+<a name="circuit-3"></a>
+### Power and data header · JP2 · 7 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Power and data header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=345eb1&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0309](../functional_block_connector_header/example/example_0309/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP2 HEADER-1X770MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

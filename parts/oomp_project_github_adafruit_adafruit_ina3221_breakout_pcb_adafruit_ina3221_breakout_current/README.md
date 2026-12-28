@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **10 of 17 eligible references (58.8%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 53 other references. The PCB contains 54 footprints. The last render placed 8 component models.
+OOMP matched **10 of 17 eligible references (58.8%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 53 other references. The PCB contains 54 footprints. The last render placed 8 component models. Check model coverage for R5, IC1, J1, J2, R2, J3, R1. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -81,47 +81,82 @@ The last fabrication report lists **115 DRC violations** (44 errors and 71 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80cdc7) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_ina3221_breakout_pcb_adafruit_ina3221_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [current](../../navigation/board_pattern/sensor_breakout/current/README.md) / [adafruit](../../navigation/board_pattern/sensor_breakout/current/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [current](../../navigation/board_pattern/sensor_breakout/current/README.md) / [example_0001](../board_pattern_sensor_breakout_current/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit INA3221 Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit INA3221 Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Sensor](#sensor-blocks) | [Connector](#connector-blocks) | [Configuration](#configuration-blocks) | [Indicator](#indicator-blocks) | [Power supply](#power-supply-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0519/README.md) |
+| [Connector standard](../connector_standard/README.md) | [STEMMA QT](../connector_standard_i2c_stemma_qt/example/example_0133/README.md) |
+| [Component role](../component_role/README.md) | [Address strap](../component_role_communication_i2c_address_strap/example/example_0072/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0462/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0469/README.md) |
 
-### Sensor blocks
+[Current sensor](#circuit-1) | [I²C · JST SH](#circuit-2) | [Resistor network](#circuit-3) | [Current sensor](#circuit-4) | [Strap](#circuit-5) | [Address](#circuit-6) | [Status](#circuit-7) | [VCC rail bypass](#circuit-8)
+
+<a name="circuit-1"></a>
+### Current sensor · 3 × 0.05ohm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Shunt 1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80cdc7&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [current](../../navigation/functional_block/sensor/current/README.md) / [shunt](../../navigation/functional_block/sensor/current/shunt/README.md) / [example_0002](../functional_block_sensor_current_shunt/example/example_0002/README.md) | [R5 0.05ohm](https://oom.lt/electronic_resistor_1206_0_05_ohm) (candidate) · J1 3.5mm (unmatched) |
-| [B2 · Shunt 2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80cdc7&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [current](../../navigation/functional_block/sensor/current/README.md) / [shunt](../../navigation/functional_block/sensor/current/shunt/README.md) / [example_0003](../functional_block_sensor_current_shunt/example/example_0003/README.md) | [R1 0.05ohm](https://oom.lt/electronic_resistor_1206_0_05_ohm) (candidate) · J2 3.5mm (unmatched) |
-| [B3 · Shunt 3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80cdc7&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [current](../../navigation/functional_block/sensor/current/README.md) / [shunt](../../navigation/functional_block/sensor/current/shunt/README.md) / [example_0004](../functional_block_sensor_current_shunt/example/example_0004/README.md) | [R2 0.05ohm](https://oom.lt/electronic_resistor_1206_0_05_ohm) (candidate) · J3 3.5mm (unmatched) |
-| [B7 · INA3221](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80cdc7&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [current](../../navigation/functional_block/sensor/current/README.md) / [ina3221](../../navigation/functional_block/sensor/current/ina3221/README.md) / [example_0001](../functional_block_sensor_current_ina3221/example/example_0001/README.md) | IC1 INA3221 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B1 · Current sensor · R5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80cdc7&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [current](../../navigation/functional_block/sensor/current/README.md) / [shunt](../../navigation/functional_block/sensor/current/shunt/README.md) / [example_0002](../functional_block_sensor_current_shunt/example/example_0002/README.md) | R5 0.05ohm (unmatched) · J1 3.5mm (unmatched) |
+| [B2 · Current sensor · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80cdc7&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [current](../../navigation/functional_block/sensor/current/README.md) / [shunt](../../navigation/functional_block/sensor/current/shunt/README.md) / [example_0003](../functional_block_sensor_current_shunt/example/example_0003/README.md) | R1 0.05ohm (unmatched) · J2 3.5mm (unmatched) |
+| [B3 · Current sensor · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80cdc7&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [current](../../navigation/functional_block/sensor/current/README.md) / [shunt](../../navigation/functional_block/sensor/current/shunt/README.md) / [example_0004](../functional_block_sensor_current_shunt/example/example_0004/README.md) | R2 0.05ohm (unmatched) · J3 3.5mm (unmatched) |
 
-### Connector blocks
+<a name="circuit-2"></a>
+### I²C · JST SH · CONN3 · 4 pads · 1 mm
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B4 · I2C access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80cdc7&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [stemma_qt](../../navigation/functional_block/connector/i2c/stemma_qt/README.md) / [example_0098](../functional_block_connector_i2c_stemma_qt/example/example_0098/README.md) | [CONN3 STEMMA_I2C_QT](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) · [CONN4 STEMMA_I2C_QT](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) · [JP3 HEADER-1X15](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_15_pin) |
-
-### Configuration blocks
+This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Resistor array](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80cdc7&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0140](../functional_block_configuration_resistor_network/example/example_0140/README.md) | [R3 10K pack](https://oom.lt/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin) |
-| [B6 · Resistor array](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80cdc7&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0141](../functional_block_configuration_resistor_network/example/example_0141/README.md) | [R6 10K pack](https://oom.lt/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin) |
-| [B8 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80cdc7&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0180](../functional_block_configuration_strap/example/example_0180/README.md) | SJ1 SOLDERJUMPERCLOSED (unmatched) |
-| [B9 · Address](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80cdc7&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0083](../functional_block_configuration_address/example/example_0083/README.md) | A0 SOLDERJUMPERREFLOW_NOPASTE (unmatched) |
+| [B4 · I²C · JST SH · CONN3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80cdc7&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [stemma_qt](../../navigation/functional_block/connector/i2c/stemma_qt/README.md) / [example_0098](../functional_block_connector_i2c_stemma_qt/example/example_0098/README.md)<br>CONN3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [jst](../../navigation/functional_block/connector/i2c/jst/README.md) / [sh](../../navigation/functional_block/connector/i2c/jst/sh/README.md) / [1_mm](../../navigation/functional_block/connector/i2c/jst/sh/1_mm/README.md)<br>CONN4 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [jst](../../navigation/functional_block/connector/i2c/jst/README.md) / [sh](../../navigation/functional_block/connector/i2c/jst/sh/README.md) / [1_mm](../../navigation/functional_block/connector/i2c/jst/sh/1_mm/README.md)<br>JP3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [header](../../navigation/functional_block/connector/i2c/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/i2c/header/2_54_mm/README.md) | [CONN3 STEMMA_I2C_QT](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) · [CONN4 STEMMA_I2C_QT](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) · [JP3 HEADER-1X15](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_15_pin) |
 
-### Indicator blocks
+<a name="circuit-3"></a>
+### Resistor network · 2 × 10K pack
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B10 · Status](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80cdc7&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [example_0155](../functional_block_indicator_status/example/example_0155/README.md) | [D1 GREEN](https://oom.lt/electronic_led_0603_green) |
+| [B5 · Resistor network · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80cdc7&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0140](../functional_block_configuration_resistor_network/example/example_0140/README.md) | [R3 10K pack](https://oom.lt/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin) |
+| [B6 · Resistor network · R6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80cdc7&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0141](../functional_block_configuration_resistor_network/example/example_0141/README.md) | [R6 10K pack](https://oom.lt/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin) |
 
-### Power supply blocks
+<a name="circuit-4"></a>
+### Current sensor · IC1 · INA3221
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B11 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80cdc7&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0680](../functional_block_power_supply_bypass/example/example_0680/README.md) | [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B7 · Current sensor · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80cdc7&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [current](../../navigation/functional_block/sensor/current/README.md) / [ina3221](../../navigation/functional_block/sensor/current/ina3221/README.md) / [example_0001](../functional_block_sensor_current_ina3221/example/example_0001/README.md)<br>↳ Local bypass · C1 0.1uF · VCC to GND | IC1 INA3221 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+
+<a name="circuit-5"></a>
+### Strap · SJ1 · SOLDERJUMPERCLOSED
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Strap · SJ1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80cdc7&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0180](../functional_block_configuration_strap/example/example_0180/README.md) | SJ1 SOLDERJUMPERCLOSED (unmatched) |
+
+<a name="circuit-6"></a>
+### Address · A0 · SOLDERJUMPERREFLOW_NOPASTE
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · Address · A0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80cdc7&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0083](../functional_block_configuration_address/example/example_0083/README.md) | A0 SOLDERJUMPERREFLOW_NOPASTE (unmatched) |
+
+<a name="circuit-7"></a>
+### Status · D1 · GREEN
+
+The indicator makes the state of a supply or signal visible.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · Status · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80cdc7&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [example_0155](../functional_block_indicator_status/example/example_0155/README.md) | [D1 GREEN](https://oom.lt/electronic_led_0603_green) |
+
+<a name="circuit-8"></a>
+### VCC rail bypass · C2 · 10uF
+
+A bypass capacitor sits between a rail and its return.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B11 · VCC rail bypass · C2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80cdc7&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0680](../functional_block_power_supply_bypass/example/example_0680/README.md) | [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

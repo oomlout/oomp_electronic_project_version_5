@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **2 of 4 eligible references (50.0%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 6 other references. The PCB contains 9 footprints. The last render placed 0 component models.
+OOMP matched **2 of 4 eligible references (50.0%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 6 other references. The PCB contains 9 footprints. The last render placed 0 component models. Check model coverage for JP2, JP1. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -66,18 +66,19 @@ The last fabrication report lists **43 DRC violations** (2 errors and 41 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a9ec2f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_csi_or_dsi_cable_extender_thingy_for_raspberry_pi_dsi_csi_extender_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [adafruit](../../navigation/board_pattern/passive_adapter/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [example_0036](../board_pattern_passive_adapter/example/example_0036/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="DSI CSI Extender modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="DSI CSI Extender modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks)
+[Fpc](#circuit-1)
 
-### Connector blocks
+<a name="circuit-1"></a>
+### Fpc · 2 × HEADER-1X15_FPC1MM_PI
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Fpc](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a9ec2f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [fpc](../../navigation/functional_block/connector/fpc/README.md) / [example_0018](../functional_block_connector_fpc/example/example_0018/README.md) | JP1 HEADER-1X15_FPC1MM_PI (unmatched) |
-| [B2 · Fpc](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a9ec2f&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [fpc](../../navigation/functional_block/connector/fpc/README.md) / [example_0018](../functional_block_connector_fpc/example/example_0018/README.md) | JP2 HEADER-1X15_FPC1MM_PI (unmatched) |
+| [B1 · Fpc · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a9ec2f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [fpc](../../navigation/functional_block/connector/fpc/README.md) / [example_0018](../functional_block_connector_fpc/example/example_0018/README.md) | JP1 HEADER-1X15_FPC1MM_PI (unmatched) |
+| [B2 · Fpc · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a9ec2f&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [fpc](../../navigation/functional_block/connector/fpc/README.md) / [example_0018](../functional_block_connector_fpc/example/example_0018/README.md) | JP2 HEADER-1X15_FPC1MM_PI (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

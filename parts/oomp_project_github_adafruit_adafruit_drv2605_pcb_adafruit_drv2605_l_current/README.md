@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **7 of 8 eligible references (87.5%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 18 other references. The PCB contains 16 footprints. The last render placed 5 component models.
+OOMP matched **7 of 8 eligible references (87.5%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 18 other references. The PCB contains 16 footprints. The last render placed 5 component models. Check model coverage for U1. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -72,42 +72,54 @@ The last fabrication report lists **23 DRC violations** (2 errors and 21 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8684d9) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_drv2605_pcb_adafruit_drv2605_l_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [i2c](../../navigation/board_pattern/driver/i2c/README.md) / [adafruit](../../navigation/board_pattern/driver/i2c/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [i2c](../../navigation/board_pattern/driver/i2c/README.md) / [example_0006](../board_pattern_driver_i2c/example/example_0006/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit DRV2605 L modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit DRV2605 L modules">](oomp_normalized/presentation/module_square.svg)
 
-[Communication](#communication-blocks) | [Drive](#drive-blocks) | [Analog](#analog-blocks) | [Connector](#connector-blocks) | [Test](#test-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0541/README.md) |
+| [Component role](../component_role/README.md) | [I²C bus pull-up resistor](../component_role_communication_i2c_bus_pull_up_resistor/example/example_0249/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0488/README.md) |
 
-### Communication blocks
+[Pullups · I²C](#circuit-1) | [Haptic](#circuit-2) | [Capacitor](#circuit-3) | [I²C header](#circuit-4) | [Test contacts](#circuit-5)
+
+<a name="circuit-1"></a>
+### Pullups · I²C · R1 · 10K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8684d9&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0047](../functional_block_communication_i2c_pullups/example/example_0047/README.md) | [R1 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B1 · Pullups · I²C · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8684d9&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0047](../functional_block_communication_i2c_pullups/example/example_0047/README.md) | [R1 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
 
-### Drive blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · DRV2605LDGS](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8684d9&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [haptic](../../navigation/functional_block/drive/haptic/README.md) / [drv2605l](../../navigation/functional_block/drive/haptic/drv2605l/README.md) / [example_0002](../functional_block_drive_haptic_drv2605l/example/example_0002/README.md) | U1 DRV2605LDGS (unmatched) · [C2 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
-
-### Analog blocks
+<a name="circuit-2"></a>
+### Haptic · U1 · DRV2605LDGS
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8684d9&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0286](../functional_block_analog_capacitor/example/example_0286/README.md) | [C1 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
+| [B2 · Haptic · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8684d9&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [haptic](../../navigation/functional_block/drive/haptic/README.md) / [drv2605l](../../navigation/functional_block/drive/haptic/drv2605l/README.md) / [example_0002](../functional_block_drive_haptic_drv2605l/example/example_0002/README.md)<br>↳ Local bypass · C2 1uF · VIN to GND | U1 DRV2605LDGS (unmatched) · [C2 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B4 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8684d9&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0670](../functional_block_connector_header/example/example_0670/README.md) | [JP1 HEADER-1X576MIL_FULL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
-
-### Test blocks
+<a name="circuit-3"></a>
+### Capacitor · C1 · 1uF
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8684d9&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0036](../functional_block_test_contact/example/example_0036/README.md) | TP1 TESTPOINTPAD2MM (unmatched) |
-| [B6 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8684d9&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0037](../functional_block_test_contact/example/example_0037/README.md) | TP2 TESTPOINTPAD2MM (unmatched) |
+| [B3 · Capacitor · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8684d9&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0286](../functional_block_analog_capacitor/example/example_0286/README.md) | [C1 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
+
+<a name="circuit-4"></a>
+### I²C header · JP1 · 5 pads · 2.54 mm
+
+This connector exposes the I²C clock and data lines.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · I²C header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8684d9&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0670](../functional_block_connector_header/example/example_0670/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [header](../../navigation/functional_block/connector/i2c/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/i2c/header/2_54_mm/README.md) | [JP1 HEADER-1X576MIL_FULL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+
+<a name="circuit-5"></a>
+### Test contacts · 2 × TESTPOINTPAD2MM
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Test contacts · TP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8684d9&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0036](../functional_block_test_contact/example/example_0036/README.md) | TP1 TESTPOINTPAD2MM (unmatched) |
+| [B6 · Test contacts · TP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8684d9&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0037](../functional_block_test_contact/example/example_0037/README.md) | TP2 TESTPOINTPAD2MM (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

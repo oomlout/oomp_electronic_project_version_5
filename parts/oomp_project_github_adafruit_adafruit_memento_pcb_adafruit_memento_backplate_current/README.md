@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **4 of 4 eligible references (100.0%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 6 other references. The PCB contains 10 footprints. The last render placed 0 component models.
+OOMP matched **4 of 4 eligible references (100.0%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 6 other references. The PCB contains 10 footprints. The last render placed 0 component models. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -63,9 +63,9 @@ The last fabrication report lists **4 DRC violations** (4 errors and 0 warnings)
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=986f04) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_memento_pcb_adafruit_memento_backplate_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [non_electrical](../../navigation/board_pattern/non_electrical/README.md) / [mechanical](../../navigation/board_pattern/non_electrical/mechanical/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [non_electrical](../../navigation/board_pattern/non_electrical/README.md) / [mechanical](../../navigation/board_pattern/non_electrical/mechanical/README.md) / [example_0003](../board_pattern_non_electrical_mechanical/example/example_0003/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit MEMENTO Backplate modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit MEMENTO Backplate modules">](oomp_normalized/presentation/module_square.svg)
 
 Non-electrical board.
 <!-- square:end -->

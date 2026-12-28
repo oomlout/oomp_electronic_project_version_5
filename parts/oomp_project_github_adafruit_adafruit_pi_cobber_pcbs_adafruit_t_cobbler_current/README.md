@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **6 of 7 eligible references (85.7%)**. Those matches cover 2 distinct catalogue entries. The matcher excluded 2 other references. The PCB contains 8 footprints. The last render placed 2 component models.
+OOMP matched **6 of 7 eligible references (85.7%)**. Those matches cover 2 distinct catalogue entries. The matcher excluded 2 other references. The PCB contains 8 footprints. The last render placed 2 component models. Check model coverage for JP1. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -70,19 +70,26 @@ The last fabrication report lists **22 DRC violations** (4 errors and 18 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c389e3) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_pi_cobber_pcbs_adafruit_t_cobbler_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [i2c](../../navigation/board_pattern/passive_adapter/i2c/README.md) / [adafruit](../../navigation/board_pattern/passive_adapter/i2c/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [i2c](../../navigation/board_pattern/passive_adapter/i2c/README.md) / [example_0010](../board_pattern_passive_adapter_i2c/example/example_0010/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit T Cobbler modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit T Cobbler modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks)
+[Contact](#circuit-1) | [GPIO header](#circuit-2)
 
-### Connector blocks
+<a name="circuit-1"></a>
+### Contact · JP1 · PI
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c389e3&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0066](../functional_block_connector_contact/example/example_0066/README.md) | JP1 PI (unmatched) |
-| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c389e3&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1008](../functional_block_connector_header/example/example_1008/README.md) | [JP3 Left](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_13_pin) |
-| [B3 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c389e3&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1009](../functional_block_connector_header/example/example_1009/README.md) | [JP2 Right](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_13_pin) |
+| [B1 · Contact · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c389e3&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0066](../functional_block_connector_contact/example/example_0066/README.md) | JP1 PI (unmatched) |
+
+<a name="circuit-2"></a>
+### GPIO header · 2 × 13 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · GPIO header · JP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c389e3&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1008](../functional_block_connector_header/example/example_1008/README.md)<br>JP3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/gpio/header/2_54_mm/README.md) | [JP3 Left](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_13_pin) |
+| [B3 · GPIO header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c389e3&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1009](../functional_block_connector_header/example/example_1009/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/gpio/header/2_54_mm/README.md) | [JP2 Right](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_13_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

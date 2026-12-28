@@ -4,17 +4,11 @@ JP5,2,3.3V,"PCB net, function unverified",3.3V,front,9.0805,25.258
 JP5,3,5.0V,"PCB net, function unverified",5.0V,front,9.0805,22.718
 X1,1,SPK_LN,"PCB net, function unverified",SPK_LN,front,26.4,49.1805
 X1,2,SPK_LP,"PCB net, function unverified",SPK_LP,front,24.4,49.1805
-X1,NC1,—,No named connection in PCB,,front,28.8,54.3805
-X1,NC2,—,No named connection in PCB,,front,22.0,54.3805
 SENSE0,1,GND,Ground reference,GND,front,57.752,41.8
 SENSE0,2,VCC,"Supply rail, verify voltage and direction",VCC,front,57.752,43.8
 SENSE0,3,RSTEMMA,"PCB net, function unverified",RSTEMMA,front,57.752,45.8
-SENSE0,NC1,—,No named connection in PCB,,front,62.952,39.4
-SENSE0,NC2,—,No named connection in PCB,,front,62.952,48.2
 X5,1,SPK_RN,"PCB net, function unverified",SPK_RN,front,39.1,49.244
 X5,2,SPK_RP,"PCB net, function unverified",SPK_RP,front,37.1,49.244
-X5,NC1,—,No named connection in PCB,,front,41.5,54.444
-X5,NC2,—,No named connection in PCB,,front,34.7,54.444
 JP4,1,GND,Ground reference,GND,front,6.35,27.798
 JP4,2,3.3V,"PCB net, function unverified",3.3V,front,6.35,25.258
 JP4,3,5.0V,"PCB net, function unverified",5.0V,front,6.35,22.718
@@ -22,13 +16,89 @@ CONN3,1,GND,Ground reference,GND,front,11.2,51.065
 CONN3,2,3.3V,"PCB net, function unverified",3.3V,front,12.2,51.065
 CONN3,3,SDA,I2C data (inferred),SDA,front,13.2,51.065
 CONN3,4,SCL,I2C clock (inferred),SCL,front,14.2,51.065
-CONN3,MT1,—,No named connection in PCB,,front,9.9,54.965
-CONN3,MT2,—,No named connection in PCB,,front,15.5,54.965
+RPI1,1,3.3V,"PCB net, function unverified",3.3V,front,8.37,5.27
+RPI1,2,5.0V,"PCB net, function unverified",5.0V,front,8.37,2.73
+RPI1,3,SDA,I2C data (inferred),SDA,front,10.91,5.27
+RPI1,4,5.0V,"PCB net, function unverified",5.0V,front,10.91,2.73
+RPI1,5,SCL,I2C clock (inferred),SCL,front,13.45,5.27
+RPI1,6,GND,Ground reference,GND,front,13.45,2.73
+RPI1,7,FAN,"PCB net, function unverified",FAN,front,15.99,5.27
+RPI1,8,TXD,"PCB net, function unverified",TXD,front,15.99,2.73
+RPI1,9,GND,Ground reference,GND,front,18.53,5.27
+RPI1,10,RXD,"PCB net, function unverified",RXD,front,18.53,2.73
+RPI1,11,BUTTON,"PCB net, function unverified",BUTTON,front,21.07,5.27
+RPI1,12,I2S_BCLK,"PCB net, function unverified",I2S_BCLK,front,21.07,2.73
+RPI1,13,JOY_D,"PCB net, function unverified",JOY_D,front,23.61,5.27
+RPI1,14,GND,Ground reference,GND,front,23.61,2.73
+RPI1,15,JOY_L,"PCB net, function unverified",JOY_L,front,26.15,5.27
+RPI1,16,JOY_U,"PCB net, function unverified",JOY_U,front,26.15,2.73
+RPI1,17,3.3V,"PCB net, function unverified",3.3V,front,28.69,5.27
+RPI1,18,JOY_R,"PCB net, function unverified",JOY_R,front,28.69,2.73
+RPI1,19,TFT_MOSI,SPI controller data out (inferred),TFT_MOSI,front,31.23,5.27
+RPI1,20,GND,Ground reference,GND,front,31.23,2.73
+RPI1,21,SPI_MISO,SPI controller data in (inferred),SPI_MISO,front,33.77,5.27
+RPI1,22,TFT_DC,"PCB net, function unverified",TFT_DC,front,33.77,2.73
+RPI1,23,TFT_SCLK,"PCB net, function unverified",TFT_SCLK,front,36.31,5.27
+RPI1,24,TFT_CS,Chip select (inferred),TFT_CS,front,36.31,2.73
+RPI1,25,GND,Ground reference,GND,front,38.85,5.27
+RPI1,26,SPI_CE1,"PCB net, function unverified",SPI_CE1,front,38.85,2.73
+RPI1,27,EEDATA,"PCB net, function unverified",EEDATA,front,41.39,5.27
+RPI1,28,EECLK,"PCB net, function unverified",EECLK,front,41.39,2.73
+RPI1,29,LEDD,"PCB net, function unverified",LEDD,front,43.93,5.27
+RPI1,30,GND,Ground reference,GND,front,43.93,2.73
+RPI1,31,LEDC,"PCB net, function unverified",LEDC,front,46.47,5.27
+RPI1,32,PWM0,"PCB net, function unverified",PWM0,front,46.47,2.73
+RPI1,33,PWM1,"PCB net, function unverified",PWM1,front,49.01,5.27
+RPI1,34,GND,Ground reference,GND,front,49.01,2.73
+RPI1,35,I2S_LRCLK,"PCB net, function unverified",I2S_LRCLK,front,51.55,5.27
+RPI1,36,JOY_IN,"PCB net, function unverified",JOY_IN,front,51.55,2.73
+RPI1,37,LITE,"PCB net, function unverified",LITE,front,54.09,5.27
+RPI1,38,I2S_DIN,"PCB net, function unverified",I2S_DIN,front,54.09,2.73
+RPI1,39,GND,Ground reference,GND,front,56.63,5.27
+RPI1,40,I2S_DOUT,"PCB net, function unverified",I2S_DOUT,front,56.63,2.73
+RPI1,S1,3.3V,"PCB net, function unverified",3.3V,back,8.3696,6.151
+RPI1,S2,5.0V,"PCB net, function unverified",5.0V,back,8.3696,1.833
+RPI1,S3,SDA,I2C data (inferred),SDA,back,10.9096,6.151
+RPI1,S4,5.0V,"PCB net, function unverified",5.0V,back,10.9096,1.833
+RPI1,S5,SCL,I2C clock (inferred),SCL,back,13.4496,6.151
+RPI1,S6,GND,Ground reference,GND,back,13.4496,1.833
+RPI1,S7,FAN,"PCB net, function unverified",FAN,back,15.9896,6.151
+RPI1,S8,TXD,"PCB net, function unverified",TXD,back,15.9896,1.833
+RPI1,S9,GND,Ground reference,GND,back,18.5296,6.151
+RPI1,S10,RXD,"PCB net, function unverified",RXD,back,18.5296,1.833
+RPI1,S11,BUTTON,"PCB net, function unverified",BUTTON,back,21.0696,6.151
+RPI1,S12,I2S_BCLK,"PCB net, function unverified",I2S_BCLK,back,21.0696,1.833
+RPI1,S13,JOY_D,"PCB net, function unverified",JOY_D,back,23.6096,6.151
+RPI1,S14,GND,Ground reference,GND,back,23.6096,1.833
+RPI1,S15,JOY_L,"PCB net, function unverified",JOY_L,back,26.1496,6.151
+RPI1,S16,JOY_U,"PCB net, function unverified",JOY_U,back,26.1496,1.833
+RPI1,S17,3.3V,"PCB net, function unverified",3.3V,back,28.6896,6.151
+RPI1,S18,JOY_R,"PCB net, function unverified",JOY_R,back,28.6896,1.833
+RPI1,S19,TFT_MOSI,SPI controller data out (inferred),TFT_MOSI,back,31.2296,6.151
+RPI1,S20,GND,Ground reference,GND,back,31.2296,1.833
+RPI1,S21,SPI_MISO,SPI controller data in (inferred),SPI_MISO,back,33.7696,6.151
+RPI1,S22,TFT_DC,"PCB net, function unverified",TFT_DC,back,33.7696,1.833
+RPI1,S23,TFT_SCLK,"PCB net, function unverified",TFT_SCLK,back,36.3096,6.151
+RPI1,S24,TFT_CS,Chip select (inferred),TFT_CS,back,36.3096,1.833
+RPI1,S25,GND,Ground reference,GND,back,38.8496,6.151
+RPI1,S26,SPI_CE1,"PCB net, function unverified",SPI_CE1,back,38.8496,1.833
+RPI1,S27,EEDATA,"PCB net, function unverified",EEDATA,back,41.3896,6.151
+RPI1,S28,EECLK,"PCB net, function unverified",EECLK,back,41.3896,1.833
+RPI1,S29,LEDD,"PCB net, function unverified",LEDD,back,43.9296,6.151
+RPI1,S30,GND,Ground reference,GND,back,43.9296,1.833
+RPI1,S31,LEDC,"PCB net, function unverified",LEDC,back,46.4696,6.151
+RPI1,S32,PWM0,"PCB net, function unverified",PWM0,back,46.4696,1.833
+RPI1,S33,PWM1,"PCB net, function unverified",PWM1,back,49.0096,6.151
+RPI1,S34,GND,Ground reference,GND,back,49.0096,1.833
+RPI1,S35,I2S_LRCLK,"PCB net, function unverified",I2S_LRCLK,back,51.5496,6.151
+RPI1,S36,JOY_IN,"PCB net, function unverified",JOY_IN,back,51.5496,1.833
+RPI1,S37,LITE,"PCB net, function unverified",LITE,back,54.0896,6.151
+RPI1,S38,I2S_DIN,"PCB net, function unverified",I2S_DIN,back,54.0896,1.833
+RPI1,S39,GND,Ground reference,GND,back,56.6296,6.151
+RPI1,S40,I2S_DOUT,"PCB net, function unverified",I2S_DOUT,back,56.6296,1.833
 NEOPIX0,1,GND,Ground reference,GND,front,7.399,45.8
 NEOPIX0,2,VCC,"Supply rail, verify voltage and direction",VCC,front,7.399,43.8
 NEOPIX0,3,LSTEMMA,"PCB net, function unverified",LSTEMMA,front,7.399,41.8
-NEOPIX0,NC1,—,No named connection in PCB,,front,2.199,48.2
-NEOPIX0,NC2,—,No named connection in PCB,,front,2.199,39.4
 CONN1,1,SDA,I2C data (inferred),SDA,front,2.286,9.129
 CONN1,2,SCL,I2C clock (inferred),SCL,front,4.826,9.129
 CONN1,3,TXD,"PCB net, function unverified",TXD,front,7.366,9.129

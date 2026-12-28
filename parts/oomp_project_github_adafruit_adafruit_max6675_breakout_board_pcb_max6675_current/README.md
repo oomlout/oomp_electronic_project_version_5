@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **1 of 4 eligible references (25.0%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 14 other references. The PCB contains 11 footprints. The last render placed 1 component models.
+OOMP matched **1 of 4 eligible references (25.0%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 14 other references. The PCB contains 11 footprints. The last render placed 1 component model. Check model coverage for J1, C2, IC1.
 
 ### Matched parts
 
@@ -71,30 +71,39 @@ The last fabrication report lists **48 DRC violations** (2 errors and 46 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa2d6b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_max6675_breakout_board_pcb_max6675_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [adafruit](../../navigation/board_pattern/sensor_breakout/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [example_0048](../board_pattern_sensor_breakout/example/example_0048/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="MAX6675 Breakout modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="MAX6675 Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
-[Sensor](#sensor-blocks) | [Analog](#analog-blocks) | [Connector](#connector-blocks)
+[Thermocouple sensor](#circuit-1) | [Capacitor](#circuit-2) | [SPI header](#circuit-3) | [Terminal](#circuit-4)
 
-### Sensor blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · MAX6675](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa2d6b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [thermocouple](../../navigation/functional_block/sensor/thermocouple/README.md) / [max6675](../../navigation/functional_block/sensor/thermocouple/max6675/README.md) / [example_0001](../functional_block_sensor_thermocouple_max6675/example/example_0001/README.md) | IC1 MAX6675 (unmatched) |
-
-### Analog blocks
+<a name="circuit-1"></a>
+### Thermocouple sensor · IC1 · MAX6675
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Capacitor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa2d6b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0388](../functional_block_analog_capacitor/example/example_0388/README.md) | C2 C-USC0805K (unmatched) |
+| [B1 · Thermocouple sensor · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa2d6b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [thermocouple](../../navigation/functional_block/sensor/thermocouple/README.md) / [max6675](../../navigation/functional_block/sensor/thermocouple/max6675/README.md) / [example_0001](../functional_block_sensor_thermocouple_max6675/example/example_0001/README.md) | IC1 MAX6675 (unmatched) |
 
-### Connector blocks
+<a name="circuit-2"></a>
+### Capacitor · C2 · C-USC0805K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa2d6b&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0848](../functional_block_connector_header/example/example_0848/README.md) | [JP2 PINHD-1X5](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
-| [B4 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa2d6b&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0100](../functional_block_connector_terminal/example/example_0100/README.md) | J1 1X2-3.5MM (unmatched) |
+| [B2 · Capacitor · C2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa2d6b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0388](../functional_block_analog_capacitor/example/example_0388/README.md) | C2 C-USC0805K (unmatched) |
+
+<a name="circuit-3"></a>
+### SPI header · JP2 · 5 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · SPI header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa2d6b&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0848](../functional_block_connector_header/example/example_0848/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [spi](../../navigation/functional_block/connector/spi/README.md) / [header](../../navigation/functional_block/connector/spi/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/spi/header/2_54_mm/README.md) | [JP2 PINHD-1X5](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
+
+<a name="circuit-4"></a>
+### Terminal · J1 · 1X2-3.5MM
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Terminal · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa2d6b&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0100](../functional_block_connector_terminal/example/example_0100/README.md) | J1 1X2-3.5MM (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

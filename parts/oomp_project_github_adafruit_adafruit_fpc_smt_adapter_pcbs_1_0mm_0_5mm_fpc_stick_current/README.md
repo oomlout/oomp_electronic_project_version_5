@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **1 of 3 eligible references (33.3%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 5 other references. The PCB contains 7 footprints. The last render placed 1 component models.
+OOMP matched **1 of 3 eligible references (33.3%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 5 other references. The PCB contains 7 footprints. The last render placed 1 component model. Check model coverage for JP1, JP3.
 
 ### Matched parts
 
@@ -70,19 +70,26 @@ The last fabrication report lists **30 DRC violations** (20 errors and 10 warnin
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=64fa9f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_fpc_smt_adapter_pcbs_1_0mm_0_5mm_fpc_stick_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [adafruit](../../navigation/board_pattern/passive_adapter/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [example_0020](../board_pattern_passive_adapter/example/example_0020/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="1.0mm + 0.5mm FPC stick modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="1.0mm + 0.5mm FPC stick modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks)
+[Fpc](#circuit-1) | [Header](#circuit-2)
 
-### Connector blocks
+<a name="circuit-1"></a>
+### Fpc · HEADER-1X20FPC_0.5MM · HEADER-1X20FPC_1.0MM
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Fpc](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=64fa9f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [fpc](../../navigation/functional_block/connector/fpc/README.md) / [example_0012](../functional_block_connector_fpc/example/example_0012/README.md) | JP3 HEADER-1X20FPC_0.5MM (unmatched) |
-| [B2 · Fpc](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=64fa9f&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [fpc](../../navigation/functional_block/connector/fpc/README.md) / [example_0013](../functional_block_connector_fpc/example/example_0013/README.md) | JP1 HEADER-1X20FPC_1.0MM (unmatched) |
-| [B3 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=64fa9f&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0518](../functional_block_connector_header/example/example_0518/README.md) | [JP2 HEADER-1X20ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_20_pin) |
+| [B1 · Fpc · JP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=64fa9f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [fpc](../../navigation/functional_block/connector/fpc/README.md) / [example_0012](../functional_block_connector_fpc/example/example_0012/README.md) | JP3 HEADER-1X20FPC_0.5MM (unmatched) |
+| [B2 · Fpc · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=64fa9f&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [fpc](../../navigation/functional_block/connector/fpc/README.md) / [example_0013](../functional_block_connector_fpc/example/example_0013/README.md) | JP1 HEADER-1X20FPC_1.0MM (unmatched) |
+
+<a name="circuit-2"></a>
+### Header · JP2 · 20 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=64fa9f&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0518](../functional_block_connector_header/example/example_0518/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/unclassified/header/2_54_mm/README.md) | [JP2 HEADER-1X20ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_20_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

@@ -8,22 +8,20 @@ function:
 function_source: inferred
 complexity: moderate
 interface:
-- I2C
-form_factor:
-- STEMMA QT
-- Landscape
+- interface_digital_i2c
+form_factor: []
 block_part_id:
-- functional_block_connector_header_mode_adafruit_stemma_qt_design_4687d5acbb27097a_layout_06ca5300f78708e1
-- functional_block_connector_i2c_stemma_qt_adafruit_stemma_qt_design_dd050eeb5ef34172_layout_de5ba0bb1256c589
-- functional_block_indicator_status_power_adafruit_stemma_qt_design_20a5ef7d3bdedf01_layout_8a8855157e5ddeff
-- functional_block_level_translation_mosfet_dual_i2c_adafruit_stemma_qt_design_d9dada724857581f_layout_2b47b9cc2271a7b9
-- functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_adafruit_stemma_qt_design_e3421d849bccc305_layout_449732b9ce08e055
-- functional_block_sensor_motion_accelerometer_adxl343_adafruit_stemma_qt_design_eaf4e3377a40813d_layout_7ddcb87a1873ece7
+- functional_block_connector_header_mode
+- functional_block_connector_i2c_stemma_qt
+- functional_block_indicator_status_power
+- functional_block_level_translation_mosfet_dual_i2c
+- functional_block_power_supply_linear_regulator_3_3_volt_ap2112k
+- functional_block_sensor_motion_accelerometer_adxl343
 functional_blocks: available
 width: 25.4
 height: 17.78
 components: 14
-pins: 22
+pins: 18
 layers: 2
 tracks: 208
 vias: 26
@@ -101,3 +99,14 @@ applicability:
   Component identification: 1
   Decoupling detail: 5
   Power map: 2
+orientation:
+- Landscape
+connector_standard:
+- connector_standard_i2c_stemma_qt
+component_role:
+- component_role_indicator_led
+- component_role_power_supply_input_bypass_capacitor
+- component_role_power_supply_output_bypass_capacitor
+- component_role_power_supply_regulating_element
+board_pattern:
+- board_pattern_sensor_breakout_i2c

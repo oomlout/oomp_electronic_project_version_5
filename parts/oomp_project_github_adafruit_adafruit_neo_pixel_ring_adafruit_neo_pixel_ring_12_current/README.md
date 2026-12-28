@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **4 of 24 eligible references (16.7%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 7 other references. The PCB contains 27 footprints. The last render placed 0 component models.
+OOMP matched **4 of 24 eligible references (16.7%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 7 other references. The PCB contains 27 footprints. The last render placed 0 component models. Check model coverage for LED6, JP3, C9, LED11, C12, JP1, JP4, JP2, C6, C10, LED2, LED4, C2, C8, LED5, LED12, LED8, C3, LED3, C4, LED10, LED7, LED1, LED9.
 
 ### Matched parts
 
@@ -88,41 +88,62 @@ The last fabrication report lists **228 DRC violations** (15 errors and 213 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=178a0c) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_neo_pixel_ring_adafruit_neo_pixel_ring_12_current/functional_blocks.html)
 
-Proposed pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [addressable_led](../../navigation/board_pattern/lighting/addressable_led/README.md)
+Proposed pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [addressable_led](../../navigation/board_pattern/lighting/addressable_led/README.md) / [example_0002](../board_pattern_lighting_addressable_led/example/example_0002/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit Neo Pixel Ring 12 modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Neo Pixel Ring 12 modules">](oomp_normalized/presentation/module_square.svg)
 
 JP1 feeds LED1. Eleven links carry data to LED12 and JP2. JP3 and JP4 supply VDD and ground. Eight capacitors share the rails.
 
-[Light output](#indicator-blocks) | [Connections](#connector-blocks) | [Power](#power-supply-blocks)
+[Addressable LED](#circuit-1) | [Data only header](#circuit-2) | [Power header](#circuit-3) | [Return only header](#circuit-4) | [VDD rail bypass](#circuit-5)
 
-### Indicator blocks
+<a name="circuit-1"></a>
+### Addressable LED · LED1 · WS28115050
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Pixel chain](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=178a0c&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [addressable_led](../../navigation/functional_block/indicator/addressable_led/README.md) / [example_0005](../functional_block_indicator_addressable_led/example/example_0005/README.md) | LED1 WS28115050 (unmatched) · LED2 WS28115050 (unmatched) · LED3 WS28115050 (unmatched) · LED4 WS28115050 (unmatched) · LED5 WS28115050 (unmatched) · LED6 WS28115050 (unmatched) · LED7 WS28115050 (unmatched) · LED8 WS28115050 (unmatched) · LED9 WS28115050 (unmatched) · LED10 WS28115050 (unmatched) · LED11 WS28115050 (unmatched) · LED12 WS28115050 (unmatched) |
-
-### Connector blocks
+The LED receives colour and brightness data through its control input.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Input](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=178a0c&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0126](../functional_block_connector_header/example/example_0126/README.md) | [JP1 PINHD-1X1CB](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
-| [B3 · Output](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=178a0c&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0127](../functional_block_connector_header/example/example_0127/README.md) | [JP2 PINHD-1X1CB](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
-| [B4 · VDD](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=178a0c&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1018](../functional_block_connector_header/example/example_1018/README.md) | [JP3 PINHD-1X1CB](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
-| [B5 · GND](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=178a0c&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1017](../functional_block_connector_header/example/example_1017/README.md) | [JP4 PINHD-1X1CB](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+| [B1 · Addressable LED · LED1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=178a0c&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [addressable_led](../../navigation/functional_block/indicator/addressable_led/README.md) / [example_0005](../functional_block_indicator_addressable_led/example/example_0005/README.md) | LED1 WS28115050 (unmatched) · LED2 WS28115050 (unmatched) · LED3 WS28115050 (unmatched) · LED4 WS28115050 (unmatched) · LED5 WS28115050 (unmatched) · LED6 WS28115050 (unmatched) · LED7 WS28115050 (unmatched) · LED8 WS28115050 (unmatched) · LED9 WS28115050 (unmatched) · LED10 WS28115050 (unmatched) · LED11 WS28115050 (unmatched) · LED12 WS28115050 (unmatched) |
 
-### Power supply blocks
+<a name="circuit-2"></a>
+### Data only header · 2 × 1 pads
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=178a0c&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0101](../functional_block_power_supply_bypass/example/example_0101/README.md) | C10 C-EUC0603 (unmatched) |
-| [B7 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=178a0c&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0101](../functional_block_power_supply_bypass/example/example_0101/README.md) | C12 C-EUC0603 (unmatched) |
-| [B8 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=178a0c&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0101](../functional_block_power_supply_bypass/example/example_0101/README.md) | C2 C-EUC0603 (unmatched) |
-| [B9 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=178a0c&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0101](../functional_block_power_supply_bypass/example/example_0101/README.md) | C3 C-EUC0603 (unmatched) |
-| [B10 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=178a0c&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0101](../functional_block_power_supply_bypass/example/example_0101/README.md) | C4 C-EUC0603 (unmatched) |
-| [B11 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=178a0c&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0101](../functional_block_power_supply_bypass/example/example_0101/README.md) | C6 C-EUC0603 (unmatched) |
-| [B12 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=178a0c&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0101](../functional_block_power_supply_bypass/example/example_0101/README.md) | C8 C-EUC0603 (unmatched) |
-| [B13 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=178a0c&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0101](../functional_block_power_supply_bypass/example/example_0101/README.md) | C9 C-EUC0603 (unmatched) |
+| [B2 · Data only header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=178a0c&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0126](../functional_block_connector_header/example/example_0126/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) | [JP1 PINHD-1X1CB](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+| [B3 · Data only header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=178a0c&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0127](../functional_block_connector_header/example/example_0127/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) | [JP2 PINHD-1X1CB](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+
+<a name="circuit-3"></a>
+### Power header · JP3 · 1 pads
+
+The connector carries power.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Power header · JP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=178a0c&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1018](../functional_block_connector_header/example/example_1018/README.md)<br>JP3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [header](../../navigation/functional_block/connector/power/header/README.md) | [JP3 PINHD-1X1CB](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+
+<a name="circuit-4"></a>
+### Return only header · JP4 · 1 pads
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Return only header · JP4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=178a0c&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1017](../functional_block_connector_header/example/example_1017/README.md)<br>JP4 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [ground](../../navigation/functional_block/connector/ground/README.md) / [header](../../navigation/functional_block/connector/ground/header/README.md) | [JP4 PINHD-1X1CB](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+
+<a name="circuit-5"></a>
+### VDD rail bypass · 8 × C-EUC0603
+
+A bypass capacitor sits between a rail and its return.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · VDD rail bypass · C10](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=178a0c&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0101](../functional_block_power_supply_bypass/example/example_0101/README.md) | C10 C-EUC0603 (unmatched) |
+| [B7 · VDD rail bypass · C12](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=178a0c&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0101](../functional_block_power_supply_bypass/example/example_0101/README.md) | C12 C-EUC0603 (unmatched) |
+| [B8 · VDD rail bypass · C2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=178a0c&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0101](../functional_block_power_supply_bypass/example/example_0101/README.md) | C2 C-EUC0603 (unmatched) |
+| [B9 · VDD rail bypass · C3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=178a0c&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0101](../functional_block_power_supply_bypass/example/example_0101/README.md) | C3 C-EUC0603 (unmatched) |
+| [B10 · VDD rail bypass · C4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=178a0c&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0101](../functional_block_power_supply_bypass/example/example_0101/README.md) | C4 C-EUC0603 (unmatched) |
+| [B11 · VDD rail bypass · C6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=178a0c&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0101](../functional_block_power_supply_bypass/example/example_0101/README.md) | C6 C-EUC0603 (unmatched) |
+| [B12 · VDD rail bypass · C8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=178a0c&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0101](../functional_block_power_supply_bypass/example/example_0101/README.md) | C8 C-EUC0603 (unmatched) |
+| [B13 · VDD rail bypass · C9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=178a0c&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0101](../functional_block_power_supply_bypass/example/example_0101/README.md) | C9 C-EUC0603 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

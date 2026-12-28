@@ -7,16 +7,26 @@ function:
 function_source: inferred
 complexity: moderate
 interface:
-- I2C
-- UART
-form_factor:
-- Near square bounds
-block_part_id: []
-functional_blocks: pending
+- interface_digital_i2c
+- interface_digital_uart
+form_factor: []
+block_part_id:
+- functional_block_analog_diode
+- functional_block_battery_coin_cell
+- functional_block_communication_gnss_pa1010d
+- functional_block_configuration_resistor_network
+- functional_block_connector_header
+- functional_block_connector_i2c_stemma_qt
+- functional_block_indicator_status
+- functional_block_level_translation_mosfet_dual_i2c
+- functional_block_power_supply_bypass
+- functional_block_power_supply_ferrite
+- functional_block_power_supply_linear_regulator_ap2112k
+functional_blocks: available
 width: 25.4
 height: 25.4
 components: 17
-pins: 34
+pins: 30
 layers: 2
 tracks: 274
 vias: 51
@@ -56,7 +66,7 @@ status:
     - parts/oomp_project_github_adafruit_adafruit_pa1010_d_mini_gps_pcb_adafruit_pa1010_d_mini_gps_current/oomp_normalized/mcp_assets/layers.json
     next_action: Check printed dimensions and hole centres against the physical board.
   electrical:
-    state: partial
+    state: inferred
     evidence:
     - parts/oomp_project_github_adafruit_adafruit_pa1010_d_mini_gps_pcb_adafruit_pa1010_d_mini_gps_current/oomp_normalized/presentation/bom.csv
     - parts/oomp_project_github_adafruit_adafruit_pa1010_d_mini_gps_pcb_adafruit_pa1010_d_mini_gps_current/oomp_normalized/presentation/pinout.csv
@@ -64,16 +74,19 @@ status:
     - parts/oomp_project_github_adafruit_adafruit_pa1010_d_mini_gps_pcb_adafruit_pa1010_d_mini_gps_current/oomp_normalized/mcp_assets/schematic/netlist.json
     - parts/oomp_project_github_adafruit_adafruit_pa1010_d_mini_gps_pcb_adafruit_pa1010_d_mini_gps_current/oomp_normalized/mcp_assets/layers.json
     - parts/oomp_project_github_adafruit_adafruit_pa1010_d_mini_gps_pcb_adafruit_pa1010_d_mini_gps_current/oomp_normalized/mcp_assets/routing.json
-    next_action: Resolve blank pin nets against the schematic.
+    next_action: Cross-check connector numbering, signal roles and supplies against schematic pins.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_adafruit_adafruit_pa1010_d_mini_gps_pcb_adafruit_pa1010_d_mini_gps_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_adafruit_adafruit_pa1010_d_mini_gps_pcb_adafruit_pa1010_d_mini_gps_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_adafruit_adafruit_pa1010_d_mini_gps_pcb_adafruit_pa1010_d_mini_gps_current/oomp_normalized/presentation/previews/board.webp
     - parts/oomp_project_github_adafruit_adafruit_pa1010_d_mini_gps_pcb_adafruit_pa1010_d_mini_gps_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_adafruit_adafruit_pa1010_d_mini_gps_pcb_adafruit_pa1010_d_mini_gps_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -82,3 +95,13 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Near square bounds
+connector_standard:
+- connector_standard_i2c_stemma_qt
+component_role:
+- component_role_indicator_led
+- component_role_power_supply_input_bypass_capacitor
+- component_role_power_supply_regulating_element
+board_pattern:
+- board_pattern_gnss_i2c_uart

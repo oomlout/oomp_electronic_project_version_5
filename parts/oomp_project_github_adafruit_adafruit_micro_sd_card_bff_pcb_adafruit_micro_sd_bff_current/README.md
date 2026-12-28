@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **2 of 3 eligible references (66.7%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 23 other references. The PCB contains 20 footprints. The last render placed 0 component models.
+OOMP matched **2 of 3 eligible references (66.7%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 23 other references. The PCB contains 20 footprints. The last render placed 0 component models. Check model coverage for X1, JP1, JP3.
 
 ### Matched parts
 
@@ -69,25 +69,39 @@ The last fabrication report lists **111 DRC violations** (86 errors and 25 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=85709a) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_micro_sd_card_bff_pcb_adafruit_micro_sd_bff_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [memory](../../navigation/board_pattern/memory/README.md) / [spi](../../navigation/board_pattern/memory/spi/README.md) / [adafruit](../../navigation/board_pattern/memory/spi/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [memory](../../navigation/board_pattern/memory/README.md) / [spi](../../navigation/board_pattern/memory/spi/README.md) / [example_0002](../board_pattern_memory_spi/example/example_0002/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit micro SD BFF modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit micro SD BFF modules">](oomp_normalized/presentation/module_square.svg)
 
-[Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0537/README.md) · [SPI](../interface_digital_spi/example/example_0235/README.md) |
 
-### Configuration blocks
+[Chip select](#circuit-1) | [Header](#circuit-2) | [Microsd socket](#circuit-3)
+
+<a name="circuit-1"></a>
+### Chip select · SJ1 · SOLDERJUMPER
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · SD CS select](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=85709a&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [chip_select](../../navigation/functional_block/configuration/chip_select/README.md) / [example_0010](../functional_block_configuration_chip_select/example/example_0010/README.md) | SJ1 SOLDERJUMPER (unmatched) · SJ2 SOLDERJUMPERCLOSED (unmatched) · SJ3 SOLDERJUMPER (unmatched) · SJ4 SOLDERJUMPER (unmatched) · TP1 TESTPOINTPAD1MM (unmatched) |
+| [B1 · Chip select · SJ1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=85709a&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [chip_select](../../navigation/functional_block/configuration/chip_select/README.md) / [example_0010](../functional_block_configuration_chip_select/example/example_0010/README.md) | SJ1 SOLDERJUMPER (unmatched) · SJ2 SOLDERJUMPERCLOSED (unmatched) · SJ3 SOLDERJUMPER (unmatched) · SJ4 SOLDERJUMPER (unmatched) · TP1 TESTPOINTPAD1MM (unmatched) |
 
-### Connector blocks
+<a name="circuit-2"></a>
+### Header · 2 × HEADER-1X7_CASTEL
+
+A header exposes board signals on a row or grid of contacts.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=85709a&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0665](../functional_block_connector_header/example/example_0665/README.md) | [JP1 HEADER-1X7_CASTEL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
-| [B3 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=85709a&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0666](../functional_block_connector_header/example/example_0666/README.md) | [JP3 HEADER-1X7_CASTEL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
-| [B4 · Microsd socket](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=85709a&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [microsd_socket](../../navigation/functional_block/connector/microsd_socket/README.md) / [example_0003](../functional_block_connector_microsd_socket/example/example_0003/README.md) | X1 MicroSD (unmatched) |
+| [B2 · Header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=85709a&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0665](../functional_block_connector_header/example/example_0665/README.md) | [JP1 HEADER-1X7_CASTEL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+| [B3 · Header · JP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=85709a&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0666](../functional_block_connector_header/example/example_0666/README.md) | [JP3 HEADER-1X7_CASTEL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+
+<a name="circuit-3"></a>
+### Microsd socket · X1 · MicroSD
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Microsd socket · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=85709a&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [microsd_socket](../../navigation/functional_block/connector/microsd_socket/README.md) / [example_0003](../functional_block_connector_microsd_socket/example/example_0003/README.md) | X1 MicroSD (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

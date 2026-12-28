@@ -46,18 +46,25 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=60dc98) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_low_profile_micro_sd_to_sd_adapter_pcb_adafruit_pi_sd_card_adapter_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [sd](../../navigation/board_pattern/passive_adapter/sd/README.md) / [adafruit](../../navigation/board_pattern/passive_adapter/sd/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [sd](../../navigation/board_pattern/passive_adapter/sd/README.md) / [example_0002](../board_pattern_passive_adapter_sd/example/example_0002/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit Pi SD Card Adapter modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Pi SD Card Adapter modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks)
+[Microsd socket](#circuit-1) | [Sd card edge](#circuit-2)
 
-### Connector blocks
+<a name="circuit-1"></a>
+### Microsd socket · CN1 · MICROSD
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Microsd socket](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=60dc98&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [microsd_socket](../../navigation/functional_block/connector/microsd_socket/README.md) / [example_0002](../functional_block_connector_microsd_socket/example/example_0002/README.md) | CN1 MICROSD (unmatched) |
-| [B2 · Sd card edge](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=60dc98&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sd_card_edge](../../navigation/functional_block/connector/sd_card_edge/README.md) / [example_0001](../functional_block_connector_sd_card_edge/example/example_0001/README.md) | U$2 SDCARD_PCBCARRIERTDOCU (unmatched) |
+| [B1 · Microsd socket · CN1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=60dc98&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [microsd_socket](../../navigation/functional_block/connector/microsd_socket/README.md) / [example_0002](../functional_block_connector_microsd_socket/example/example_0002/README.md) | CN1 MICROSD (unmatched) |
+
+<a name="circuit-2"></a>
+### Sd card edge · U$2 · SDCARD_PCBCARRIERTDOCU
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Sd card edge · U$2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=60dc98&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sd_card_edge](../../navigation/functional_block/connector/sd_card_edge/README.md) / [example_0001](../functional_block_connector_sd_card_edge/example/example_0001/README.md) | U$2 SDCARD_PCBCARRIERTDOCU (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

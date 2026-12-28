@@ -54,31 +54,40 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c23608) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_max98306_class_d_amp_pcb_adafruit_max98306_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [adafruit](../../navigation/board_pattern/audio/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0039](../board_pattern_audio/example/example_0039/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit MAX98306 modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit MAX98306 modules">](oomp_normalized/presentation/module_square.svg)
 
-[Audio](#audio-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks)
+[Amplifier](#circuit-1) | [Mode](#circuit-2) | [Stereo inputs and gain header](#circuit-3) | [Terminal](#circuit-4)
 
-### Audio blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Stereo amplifier](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c23608&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [example_0031](../functional_block_audio_amplifier/example/example_0031/README.md) | U1 MAX98306ETD+T (unmatched) · [C2 1µF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C3 1µF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C4 1µF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C5 1µF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C1 0.1µF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C6 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [R5 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
-
-### Configuration blocks
+<a name="circuit-1"></a>
+### Amplifier · U1 · MAX98306ETD+T
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Gain selection](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c23608&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode](../../navigation/functional_block/configuration/mode/README.md) / [example_0032](../functional_block_configuration_mode/example/example_0032/README.md) | JP1 PINHD-2X4 (unmatched) · [R1 100K](https://oom.lt/electronic_resistor_0805_100000_ohm) · [R3 100K](https://oom.lt/electronic_resistor_0805_100000_ohm) · [R4 100K](https://oom.lt/electronic_resistor_0805_100000_ohm) |
+| [B1 · Amplifier · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c23608&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [example_0031](../functional_block_audio_amplifier/example/example_0031/README.md) | U1 MAX98306ETD+T (unmatched) · [C2 1µF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C3 1µF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C4 1µF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C5 1µF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C1 0.1µF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C6 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [R5 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
 
-### Connector blocks
+<a name="circuit-2"></a>
+### Mode · JP1 · PINHD-2X4
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Stereo inputs and gain](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c23608&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1003](../functional_block_connector_header/example/example_1003/README.md) | [JP3 HEADER-1X970MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_9_pin) |
-| [B4 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c23608&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0126](../functional_block_connector_terminal/example/example_0126/README.md) | J1 OUTL (unmatched) |
-| [B5 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c23608&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0127](../functional_block_connector_terminal/example/example_0127/README.md) | J2 OUTR (unmatched) |
+| [B2 · Mode · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c23608&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode](../../navigation/functional_block/configuration/mode/README.md) / [example_0032](../functional_block_configuration_mode/example/example_0032/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/unclassified/header/2_54_mm/README.md) / [dual_row](../../navigation/functional_block/connector/unclassified/header/2_54_mm/dual_row/README.md) | JP1 PINHD-2X4 (unmatched) · [R1 100K](https://oom.lt/electronic_resistor_0805_100000_ohm) · [R3 100K](https://oom.lt/electronic_resistor_0805_100000_ohm) · [R4 100K](https://oom.lt/electronic_resistor_0805_100000_ohm) |
+
+<a name="circuit-3"></a>
+### Stereo inputs and gain header · JP3 · 9 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Stereo inputs and gain header · JP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c23608&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1003](../functional_block_connector_header/example/example_1003/README.md)<br>JP3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/unclassified/header/2_54_mm/README.md) | [JP3 HEADER-1X970MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_9_pin) |
+
+<a name="circuit-4"></a>
+### Terminal · OUTL · OUTR
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Terminal · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c23608&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0126](../functional_block_connector_terminal/example/example_0126/README.md) | J1 OUTL (unmatched) |
+| [B5 · Terminal · J2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c23608&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0127](../functional_block_connector_terminal/example/example_0127/README.md) | J2 OUTR (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

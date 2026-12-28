@@ -49,29 +49,32 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9cd6a6) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_mi_cs_5524_gas_sensor_breakout_pcb_adafruit_mics_5524_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [adafruit](../../navigation/board_pattern/sensor_breakout/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [example_0046](../board_pattern_sensor_breakout/example/example_0046/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit MICS 5524 modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit MICS 5524 modules">](oomp_normalized/presentation/module_square.svg)
 
-[Sensor](#sensor-blocks) | [Power supply](#power-supply-blocks) | [Connector](#connector-blocks)
+[Gas sensor](#circuit-1) | [Load switch](#circuit-2) | [Power and data header](#circuit-3)
 
-### Sensor blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Gas sensor](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9cd6a6&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [gas](../../navigation/functional_block/sensor/gas/README.md) / [mics5524](../../navigation/functional_block/sensor/gas/mics5524/README.md) / [example_0001](../functional_block_sensor_gas_mics5524/example/example_0001/README.md) | U1 MiCS-5524 (unmatched) · [R1 82Ω 1%](https://oom.lt/electronic_resistor_0805_82_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
-
-### Power supply blocks
+<a name="circuit-1"></a>
+### Gas sensor · U1 · MiCS-5524
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Sensor supply](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9cd6a6&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [load_switch](../../navigation/functional_block/power_supply/load_switch/README.md) / [example_0011](../functional_block_power_supply_load_switch/example/example_0011/README.md) | Q1 DMG3415U (unmatched) · [R3 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B1 · Gas sensor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9cd6a6&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [gas](../../navigation/functional_block/sensor/gas/README.md) / [mics5524](../../navigation/functional_block/sensor/gas/mics5524/README.md) / [example_0001](../functional_block_sensor_gas_mics5524/example/example_0001/README.md) | U1 MiCS-5524 (unmatched) · [R1 82Ω 1%](https://oom.lt/electronic_resistor_0805_82_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
 
-### Connector blocks
+<a name="circuit-2"></a>
+### Load switch · Q1 · DMG3415U
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Gas signal and enable](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9cd6a6&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0762](../functional_block_connector_header/example/example_0762/README.md) | [JP2 HEADER-1X476MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B2 · Load switch · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9cd6a6&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [load_switch](../../navigation/functional_block/power_supply/load_switch/README.md) / [example_0011](../functional_block_power_supply_load_switch/example/example_0011/README.md) | Q1 DMG3415U (unmatched) · [R3 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+
+<a name="circuit-3"></a>
+### Power and data header · JP2 · 4 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Power and data header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9cd6a6&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0762](../functional_block_connector_header/example/example_0762/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP2 HEADER-1X476MIL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

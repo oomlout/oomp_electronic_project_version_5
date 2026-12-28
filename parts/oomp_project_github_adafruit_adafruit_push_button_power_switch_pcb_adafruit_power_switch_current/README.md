@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **8 of 12 eligible references (66.7%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 19 other references. The PCB contains 21 footprints. The last render placed 7 component models.
+OOMP matched **8 of 12 eligible references (66.7%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 19 other references. The PCB contains 21 footprints. The last render placed 7 component models. Check model coverage for Q2, IC1, LED0, Q1, S1.
 
 ### Matched parts
 
@@ -76,32 +76,51 @@ The last fabrication report lists **74 DRC violations** (19 errors and 55 warnin
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=745911) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_push_button_power_switch_pcb_adafruit_power_switch_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_switch](../../navigation/board_pattern/power_switch/README.md) / [adafruit](../../navigation/board_pattern/power_switch/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_switch](../../navigation/board_pattern/power_switch/README.md) / [example_0001](../board_pattern_power_switch/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit Power Switch modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Power Switch modules">](oomp_normalized/presentation/module_square.svg)
 
-[Power supply](#power-supply-blocks) | [Indicator](#indicator-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0371/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0415/README.md) |
 
-### Power supply blocks
+[Switch latch](#circuit-1) | [Shutdown](#circuit-2) | [Activity](#circuit-3) | [Power and data header](#circuit-4) | [Load switch](#circuit-5)
+
+<a name="circuit-1"></a>
+### Switch latch · IC1 · 4093DT
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Button latch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=745911&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switch_latch](../../navigation/functional_block/power_supply/switch_latch/README.md) / [example_0001](../functional_block_power_supply_switch_latch/example/example_0001/README.md) | IC1 4093DT (unmatched) · S1 40-XX-ROUND (unmatched) · [R2 100K](https://oom.lt/electronic_resistor_0805_100000_ohm) · [R3 100K](https://oom.lt/electronic_resistor_0805_100000_ohm) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
-| [B2 · Kill input](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=745911&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [shutdown](../../navigation/functional_block/power_supply/shutdown/README.md) / [example_0001](../functional_block_power_supply_shutdown/example/example_0001/README.md) | Q1 2N2222 (unmatched) · [R4 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) |
-| [B6 · Load switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=745911&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [load_switch](../../navigation/functional_block/power_supply/load_switch/README.md) / [example_0007](../functional_block_power_supply_load_switch/example/example_0007/README.md) | Q2 POWER PFET (unmatched) |
+| [B1 · Switch latch · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=745911&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switch_latch](../../navigation/functional_block/power_supply/switch_latch/README.md) / [example_0001](../functional_block_power_supply_switch_latch/example/example_0001/README.md) | IC1 4093DT (unmatched) · S1 40-XX-ROUND (unmatched) · [R2 100K](https://oom.lt/electronic_resistor_0805_100000_ohm) · [R3 100K](https://oom.lt/electronic_resistor_0805_100000_ohm) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
 
-### Indicator blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=745911&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0157](../functional_block_indicator_activity/example/example_0157/README.md) | [LED0 RED](https://oom.lt/electronic_led_0805_red) · [R1 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) |
-
-### Connector blocks
+<a name="circuit-2"></a>
+### Shutdown · Q1 · 2N2222
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=745911&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0570](../functional_block_connector_header/example/example_0570/README.md) | [CN1 1X4-CLEANBIG](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
-| [B5 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=745911&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0570](../functional_block_connector_header/example/example_0570/README.md) | [CN2 1X4-CLEANBIG](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B2 · Shutdown · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=745911&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [shutdown](../../navigation/functional_block/power_supply/shutdown/README.md) / [example_0001](../functional_block_power_supply_shutdown/example/example_0001/README.md) | Q1 2N2222 (unmatched) · [R4 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) |
+
+<a name="circuit-3"></a>
+### Activity · LED0 · RED
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Activity · LED0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=745911&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0157](../functional_block_indicator_activity/example/example_0157/README.md) | [LED0 RED](https://oom.lt/electronic_led_0805_red) · [R1 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) |
+
+<a name="circuit-4"></a>
+### Power and data header · 2 × 4 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Power and data header · CN1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=745911&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0570](../functional_block_connector_header/example/example_0570/README.md)<br>CN1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [CN1 1X4-CLEANBIG](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B5 · Power and data header · CN2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=745911&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0570](../functional_block_connector_header/example/example_0570/README.md)<br>CN2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [CN2 1X4-CLEANBIG](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+
+<a name="circuit-5"></a>
+### Load switch · Q2 · POWER PFET
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · Load switch · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=745911&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [load_switch](../../navigation/functional_block/power_supply/load_switch/README.md) / [example_0007](../functional_block_power_supply_load_switch/example/example_0007/README.md) | Q2 POWER PFET (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

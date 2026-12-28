@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **13 of 18 eligible references (72.2%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 34 other references. The PCB contains 30 footprints. The last render placed 8 component models.
+OOMP matched **13 of 18 eligible references (72.2%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 34 other references. The PCB contains 30 footprints. The last render placed 8 component models. Check model coverage for Q2, CN1, X1, R5, R2, U4. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -79,40 +79,69 @@ The last fabrication report lists **64 DRC violations** (22 errors and 42 warnin
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9df1fd) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_rp2350_hstx_to_dvi_adapter_pcb_adafruit_rp2350_hstx_to_dvi_adapter_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [host_shield](../../navigation/board_pattern/host_shield/README.md) / [dvi](../../navigation/board_pattern/host_shield/dvi/README.md) / [adafruit](../../navigation/board_pattern/host_shield/dvi/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [host_shield](../../navigation/board_pattern/host_shield/README.md) / [dvi](../../navigation/board_pattern/host_shield/dvi/README.md) / [example_0001](../board_pattern_host_shield_dvi/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit RP2350 HSTX to DVI Adapter modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit RP2350 HSTX to DVI Adapter modules">](oomp_normalized/presentation/module_square.svg)
 
-[Power supply](#power-supply-blocks) | [Configuration](#configuration-blocks) | [Level translation](#level-translation-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0631/README.md) |
+| [Component role](../component_role/README.md) | [Input bypass capacitor](../component_role_power_supply_input_bypass_capacitor/example/example_0354/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0494/README.md) |
 
-### Power supply blocks
+[Charge pump](#circuit-1) | [Voltage divider](#circuit-2) | [Resistor network](#circuit-3) | [I²C level shift](#circuit-4) | [Strap](#circuit-5) | [Flex](#circuit-6) | [Hdmi](#circuit-7)
+
+<a name="circuit-1"></a>
+### Charge pump · U4 · AP3602
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Charge pump](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9df1fd&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [charge_pump](../../navigation/functional_block/power_supply/charge_pump/README.md) / [example_0012](../functional_block_power_supply_charge_pump/example/example_0012/README.md) | U4 AP3602 (unmatched) · [C21 1uF/25V](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C16 10uF/16V](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C19 10uF/16V](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C26 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C28 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
-| [B2 · Voltage divider](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9df1fd&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [voltage_divider](../../navigation/functional_block/power_supply/voltage_divider/README.md) / [example_0003](../functional_block_power_supply_voltage_divider/example/example_0003/README.md) | [R3 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) · [R4 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) · SJ1 SOLDERJUMPER_CLOSED (unmatched) |
+| [B1 · Charge pump · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9df1fd&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [charge_pump](../../navigation/functional_block/power_supply/charge_pump/README.md) / [example_0012](../functional_block_power_supply_charge_pump/example/example_0012/README.md)<br>↳ Input bypass · C19 10uF/16V · 3.3V to GND<br>↳ Input bypass · C28 0.1uF · 3.3V to GND | U4 AP3602 (unmatched) · [C21 1uF/25V](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C16 10uF/16V](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C19 10uF/16V](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C26 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C28 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
-### Configuration blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B3 · Resistor array](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9df1fd&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0191](../functional_block_configuration_resistor_network/example/example_0191/README.md) | [R2 220 Pack](https://oom.lt/electronic_resistor_array_4_x_0603_convex_220_ohm_8_pin) (candidate) |
-| [B4 · Resistor array](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9df1fd&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0192](../functional_block_configuration_resistor_network/example/example_0192/README.md) | [R5 220 Pack](https://oom.lt/electronic_resistor_array_4_x_0603_convex_220_ohm_8_pin) (candidate) |
-| [B5 · Resistor array](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9df1fd&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0193](../functional_block_configuration_resistor_network/example/example_0193/README.md) | [R1 10K](https://oom.lt/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin) |
-| [B7 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9df1fd&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0232](../functional_block_configuration_strap/example/example_0232/README.md) | SJ2 SOLDERJUMPER_CLOSED (unmatched) |
-
-### Level translation blocks
+<a name="circuit-2"></a>
+### Voltage divider · R3 · 100K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Bus translation](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9df1fd&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [mosfet](../../navigation/functional_block/level_translation/mosfet/README.md) / [dual_i2c](../../navigation/functional_block/level_translation/mosfet/dual_i2c/README.md) / [example_0037](../functional_block_level_translation_mosfet_dual_i2c/example/example_0037/README.md) | [Q2 BSS138](https://oom.lt/electronic_transistor_sot_363_6_mosfet_n_channel_dual) |
+| [B2 · Voltage divider · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9df1fd&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [voltage_divider](../../navigation/functional_block/power_supply/voltage_divider/README.md) / [example_0003](../functional_block_power_supply_voltage_divider/example/example_0003/README.md) | [R3 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) · [R4 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) · SJ1 SOLDERJUMPER_CLOSED (unmatched) |
 
-### Connector blocks
+<a name="circuit-3"></a>
+### Resistor network · 2 × 220 Pack · 10K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B8 · Flex](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9df1fd&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [flex](../../navigation/functional_block/connector/flex/README.md) / [example_0008](../functional_block_connector_flex/example/example_0008/README.md) | CN1 22p BOTTOM 0.5mm FPC (unmatched) |
-| [B9 · Hdmi](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9df1fd&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [hdmi](../../navigation/functional_block/connector/hdmi/README.md) / [example_0005](../functional_block_connector_hdmi/example/example_0005/README.md) | X1 47151-0001 (unmatched) |
+| [B3 · Resistor network · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9df1fd&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0191](../functional_block_configuration_resistor_network/example/example_0191/README.md) | R2 220 Pack (unmatched) |
+| [B4 · Resistor network · R5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9df1fd&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0192](../functional_block_configuration_resistor_network/example/example_0192/README.md) | R5 220 Pack (unmatched) |
+| [B5 · Resistor network · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9df1fd&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0193](../functional_block_configuration_resistor_network/example/example_0193/README.md) | [R1 10K](https://oom.lt/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin) |
+
+<a name="circuit-4"></a>
+### I²C level shift · Q2 · BSS138
+
+The MOSFET circuit connects signals that use different logic voltages.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B6 · I²C level shift · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9df1fd&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [mosfet](../../navigation/functional_block/level_translation/mosfet/README.md) / [dual_i2c](../../navigation/functional_block/level_translation/mosfet/dual_i2c/README.md) / [example_0037](../functional_block_level_translation_mosfet_dual_i2c/example/example_0037/README.md) | [Q2 BSS138](https://oom.lt/electronic_transistor_sot_363_6_mosfet_n_channel_dual) |
+
+<a name="circuit-5"></a>
+### Strap · SJ2 · SOLDERJUMPER_CLOSED
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Strap · SJ2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9df1fd&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0232](../functional_block_configuration_strap/example/example_0232/README.md) | SJ2 SOLDERJUMPER_CLOSED (unmatched) |
+
+<a name="circuit-6"></a>
+### Flex · CN1 · 22p BOTTOM 0.5mm FPC
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · Flex · CN1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9df1fd&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [flex](../../navigation/functional_block/connector/flex/README.md) / [example_0008](../functional_block_connector_flex/example/example_0008/README.md) | CN1 22p BOTTOM 0.5mm FPC (unmatched) |
+
+<a name="circuit-7"></a>
+### Hdmi · X1 · 47151-0001
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B9 · Hdmi · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9df1fd&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [hdmi](../../navigation/functional_block/connector/hdmi/README.md) / [example_0005](../functional_block_connector_hdmi/example/example_0005/README.md) | X1 47151-0001 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

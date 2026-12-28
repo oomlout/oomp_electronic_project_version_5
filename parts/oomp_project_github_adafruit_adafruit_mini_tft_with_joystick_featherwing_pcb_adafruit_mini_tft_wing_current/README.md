@@ -53,70 +53,101 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_mini_tft_with_joystick_featherwing_pcb_adafruit_mini_tft_wing_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [spi](../../navigation/board_pattern/display_breakout/spi/README.md) / [adafruit](../../navigation/board_pattern/display_breakout/spi/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [spi](../../navigation/board_pattern/display_breakout/spi/README.md) / [example_0001](../board_pattern_display_breakout_spi/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit Mini TFT Wing modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Mini TFT Wing modules">](oomp_normalized/presentation/module_square.svg)
 
-[Display](#display-blocks) | [Communication](#communication-blocks) | [Controller](#controller-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks) | [Input](#input-blocks) | [Programming](#programming-blocks) | [Test](#test-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0003/README.md) · [SPI](../interface_digital_spi/example/example_0003/README.md) · [USB data](../interface_digital_usb/example/example_0003/README.md) · [SWD](../interface_programming_swd/example/example_0002/README.md) |
+| [Component role](../component_role/README.md) | [I²C bus pull-up resistor](../component_role_communication_i2c_bus_pull_up_resistor/example/example_0002/README.md) · [Reset switch](../component_role_programming_reset_switch/example/example_0003/README.md) |
 
-### Display blocks
+[Panel](#circuit-1) | [Pullups · I²C](#circuit-2) | [Microcontroller](#circuit-3) | [Chip select](#circuit-4) | [Signal link](#circuit-5) | [Strap](#circuit-6) | [Power and data header](#circuit-7) | [Switch](#circuit-8) | [Debug bias](#circuit-9) | [Reset](#circuit-10) | [Test contacts](#circuit-11)
+
+<a name="circuit-1"></a>
+### Panel · U$2 · DISP_LCD_0.9IN_160X80
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · TFT and light](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [panel](../../navigation/functional_block/display/panel/README.md) / [spi_tft](../../navigation/functional_block/display/panel/spi_tft/README.md) / [160x80](../../navigation/functional_block/display/panel/spi_tft/160x80/README.md) / [example_0001](../functional_block_display_panel_spi_tft_160x80/example/example_0001/README.md) | U$2 DISP_LCD_0.9IN_160X80 (unmatched) · [R1 10](https://oom.lt/electronic_resistor_0603_10_ohm) |
+| [B1 · Panel · U$2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [panel](../../navigation/functional_block/display/panel/README.md) / [spi_tft](../../navigation/functional_block/display/panel/spi_tft/README.md) / [160x80](../../navigation/functional_block/display/panel/spi_tft/160x80/README.md) / [example_0001](../functional_block_display_panel_spi_tft_160x80/example/example_0001/README.md) | U$2 DISP_LCD_0.9IN_160X80 (unmatched) · [R1 10](https://oom.lt/electronic_resistor_0603_10_ohm) |
 
-### Communication blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Bus pull-ups](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0001](../functional_block_communication_i2c_pullups/example/example_0001/README.md) | [R5 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R6 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
-
-### Controller blocks
+<a name="circuit-2"></a>
+### Pullups · I²C · R5 · 10K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · ATSAMD09D14A-MU](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [atsamd09d14amu](../../navigation/functional_block/controller/microcontroller/atsamd09d14amu/README.md) / [example_0001](../functional_block_controller_microcontroller_atsamd09d14amu/example/example_0001/README.md) | IC2 ATSAMD09D14A-MU (unmatched) |
+| [B2 · Pullups · I²C · R5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [pullups](../../navigation/functional_block/communication/i2c/pullups/README.md) / [example_0001](../functional_block_communication_i2c_pullups/example/example_0001/README.md) | [R5 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R6 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
 
-### Configuration blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B4 · Chip select](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [chip_select](../../navigation/functional_block/configuration/chip_select/README.md) / [example_0001](../functional_block_configuration_chip_select/example/example_0001/README.md) | SJ3 SOLDERJUMPER (unmatched) |
-| [B5 · Chip select](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [chip_select](../../navigation/functional_block/configuration/chip_select/README.md) / [example_0002](../functional_block_configuration_chip_select/example/example_0002/README.md) | SJ5 SOLDERJUMPER (unmatched) |
-| [B6 · Chip select](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [chip_select](../../navigation/functional_block/configuration/chip_select/README.md) / [example_0003](../functional_block_configuration_chip_select/example/example_0003/README.md) | SJ1 SOLDERJUMPER_CLOSED (unmatched) |
-| [B7 · Signal link](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [signal_link](../../navigation/functional_block/configuration/signal_link/README.md) / [example_0001](../functional_block_configuration_signal_link/example/example_0001/README.md) | SJ4 SOLDERJUMPER (unmatched) |
-| [B8 · Signal link](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [signal_link](../../navigation/functional_block/configuration/signal_link/README.md) / [example_0002](../functional_block_configuration_signal_link/example/example_0002/README.md) | SJ6 SOLDERJUMPER (unmatched) |
-| [B9 · Signal link](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [signal_link](../../navigation/functional_block/configuration/signal_link/README.md) / [example_0003](../functional_block_configuration_signal_link/example/example_0003/README.md) | SJ2 SOLDERJUMPER_CLOSED (unmatched) |
-| [B10 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0001](../functional_block_configuration_strap/example/example_0001/README.md) | SJ8 SOLDERJUMPER (unmatched) |
-| [B11 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0002](../functional_block_configuration_strap/example/example_0002/README.md) | SJ9 SOLDERJUMPER (unmatched) |
-
-### Connector blocks
+<a name="circuit-3"></a>
+### Microcontroller · IC2 · ATSAMD09D14A-MU
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B12 · Feather](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [feather](../../navigation/functional_block/connector/header/feather/README.md) / [example_0001](../functional_block_connector_header_feather/example/example_0001/README.md) | MS1 FEATHERWING (unmatched) |
+| [B3 · Microcontroller · IC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [atsamd09d14amu](../../navigation/functional_block/controller/microcontroller/atsamd09d14amu/README.md) / [example_0001](../functional_block_controller_microcontroller_atsamd09d14amu/example/example_0001/README.md) | IC2 ATSAMD09D14A-MU (unmatched) |
 
-### Input blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B13 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0001](../functional_block_input_switch/example/example_0001/README.md) | SW2 EVQQ (unmatched) |
-| [B14 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0002](../functional_block_input_switch/example/example_0002/README.md) | SW3 EVQQ (unmatched) |
-| [B15 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0003](../functional_block_input_switch/example/example_0003/README.md) | SW4 NAVSWITCHSKQUABAUE010 (unmatched) |
-
-### Programming blocks
+<a name="circuit-4"></a>
+### Chip select · 2 × SOLDERJUMPER · SOLDERJUMPER_CLOSED
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B16 · Debug bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [debug_bias](../../navigation/functional_block/programming/debug_bias/README.md) / [example_0001](../functional_block_programming_debug_bias/example/example_0001/README.md) | [R7 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) |
-| [B17 · Reset](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0001](../functional_block_programming_reset/example/example_0001/README.md) | SW1 KMR2 (unmatched) |
+| [B4 · Chip select · SJ3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [chip_select](../../navigation/functional_block/configuration/chip_select/README.md) / [example_0001](../functional_block_configuration_chip_select/example/example_0001/README.md) | SJ3 SOLDERJUMPER (unmatched) |
+| [B5 · Chip select · SJ5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [chip_select](../../navigation/functional_block/configuration/chip_select/README.md) / [example_0002](../functional_block_configuration_chip_select/example/example_0002/README.md) | SJ5 SOLDERJUMPER (unmatched) |
+| [B6 · Chip select · SJ1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [chip_select](../../navigation/functional_block/configuration/chip_select/README.md) / [example_0003](../functional_block_configuration_chip_select/example/example_0003/README.md) | SJ1 SOLDERJUMPER_CLOSED (unmatched) |
 
-### Test blocks
+<a name="circuit-5"></a>
+### Signal link · 2 × SOLDERJUMPER · SOLDERJUMPER_CLOSED
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B18 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B18)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0001](../functional_block_test_contact/example/example_0001/README.md) | TP1 TESTPOINTROUND2MM (unmatched) |
-| [B19 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0002](../functional_block_test_contact/example/example_0002/README.md) | TP2 TESTPOINTROUND2MM (unmatched) |
+| [B7 · Signal link · SJ4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [signal_link](../../navigation/functional_block/configuration/signal_link/README.md) / [example_0001](../functional_block_configuration_signal_link/example/example_0001/README.md) | SJ4 SOLDERJUMPER (unmatched) |
+| [B8 · Signal link · SJ6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [signal_link](../../navigation/functional_block/configuration/signal_link/README.md) / [example_0002](../functional_block_configuration_signal_link/example/example_0002/README.md) | SJ6 SOLDERJUMPER (unmatched) |
+| [B9 · Signal link · SJ2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [signal_link](../../navigation/functional_block/configuration/signal_link/README.md) / [example_0003](../functional_block_configuration_signal_link/example/example_0003/README.md) | SJ2 SOLDERJUMPER_CLOSED (unmatched) |
+
+<a name="circuit-6"></a>
+### Strap · 2 × SOLDERJUMPER
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · Strap · SJ8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0001](../functional_block_configuration_strap/example/example_0001/README.md) | SJ8 SOLDERJUMPER (unmatched) |
+| [B11 · Strap · SJ9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0002](../functional_block_configuration_strap/example/example_0002/README.md) | SJ9 SOLDERJUMPER (unmatched) |
+
+<a name="circuit-7"></a>
+### Power and data header · MS1 · 30 pads
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B12 · Power and data header · MS1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [feather](../../navigation/functional_block/connector/header/feather/README.md) / [example_0001](../functional_block_connector_header_feather/example/example_0001/README.md)<br>MS1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) | MS1 FEATHERWING (unmatched) |
+
+<a name="circuit-8"></a>
+### Switch · 2 × EVQQ · NAVSWITCHSKQUABAUE010
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B13 · Switch · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0001](../functional_block_input_switch/example/example_0001/README.md) | SW2 EVQQ (unmatched) |
+| [B14 · Switch · SW3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0002](../functional_block_input_switch/example/example_0002/README.md) | SW3 EVQQ (unmatched) |
+| [B15 · Switch · SW4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0003](../functional_block_input_switch/example/example_0003/README.md) | SW4 NAVSWITCHSKQUABAUE010 (unmatched) |
+
+<a name="circuit-9"></a>
+### Debug bias · R7 · 1k
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B16 · Debug bias · R7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [debug_bias](../../navigation/functional_block/programming/debug_bias/README.md) / [example_0001](../functional_block_programming_debug_bias/example/example_0001/README.md) | [R7 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+
+<a name="circuit-10"></a>
+### Reset · SW1 · KMR2
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B17 · Reset · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0001](../functional_block_programming_reset/example/example_0001/README.md) | SW1 KMR2 (unmatched) |
+
+<a name="circuit-11"></a>
+### Test contacts · 2 × TESTPOINTROUND2MM
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B18 · Test contacts · TP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B18)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0001](../functional_block_test_contact/example/example_0001/README.md) | TP1 TESTPOINTROUND2MM (unmatched) |
+| [B19 · Test contacts · TP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00503b&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0002](../functional_block_test_contact/example/example_0002/README.md) | TP2 TESTPOINTROUND2MM (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **2 of 13 eligible references (15.4%)**. Those matches cover 2 distinct catalogue entries. The matcher excluded 19 other references. The PCB contains 17 footprints. The last render placed 2 component models.
+OOMP matched **2 of 13 eligible references (15.4%)**. Those matches cover 2 distinct catalogue entries. The matcher excluded 19 other references. The PCB contains 17 footprints. The last render placed 2 component models. Check model coverage for X0, LEFT0, DOWN0, SELECT0, START0, Y0, B0, A0, UP0, RIGHT0, HEADER0.
 
 ### Matched parts
 
@@ -80,34 +80,50 @@ The last fabrication report lists **141 DRC violations** (0 errors and 141 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bfcb4b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_pi_grrl_pcb_pi_grrl_button_pcb_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [adafruit](../../navigation/board_pattern/input/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [example_0024](../board_pattern_input/example/example_0024/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Pi GRRL Button PCB modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Pi GRRL Button PCB modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks) | [Input](#input-blocks)
+[Power header](#circuit-1) | [Data only header](#circuit-2) | [Power and data header](#circuit-3) | [Switch](#circuit-4)
 
-### Connector blocks
+<a name="circuit-1"></a>
+### Power header · POWER0 · 2 pads · 2.54 mm
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bfcb4b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0988](../functional_block_connector_header/example/example_0988/README.md) | [POWER0 5V GND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
-| [B2 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bfcb4b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0989](../functional_block_connector_header/example/example_0989/README.md) | [BUMPERS0 PINHD-1X4](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
-| [B3 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bfcb4b&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0990](../functional_block_connector_header/example/example_0990/README.md) | HEADER0 PINHD-2X20 (unmatched) |
-
-### Input blocks
+The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bfcb4b&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0311](../functional_block_input_switch/example/example_0311/README.md) | A0 10-XX (unmatched) |
-| [B5 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bfcb4b&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0316](../functional_block_input_switch/example/example_0316/README.md) | B0 10-XX (unmatched) |
-| [B6 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bfcb4b&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0317](../functional_block_input_switch/example/example_0317/README.md) | DOWN0 10-XX (unmatched) |
-| [B7 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bfcb4b&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0318](../functional_block_input_switch/example/example_0318/README.md) | LEFT0 10-XX (unmatched) |
-| [B8 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bfcb4b&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0319](../functional_block_input_switch/example/example_0319/README.md) | RIGHT0 10-XX (unmatched) |
-| [B9 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bfcb4b&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0320](../functional_block_input_switch/example/example_0320/README.md) | SELECT0 10-XX (unmatched) |
-| [B10 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bfcb4b&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0312](../functional_block_input_switch/example/example_0312/README.md) | START0 10-XX (unmatched) |
-| [B11 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bfcb4b&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0313](../functional_block_input_switch/example/example_0313/README.md) | UP0 10-XX (unmatched) |
-| [B12 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bfcb4b&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0314](../functional_block_input_switch/example/example_0314/README.md) | X0 10-XX (unmatched) |
-| [B13 · Switch](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bfcb4b&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0315](../functional_block_input_switch/example/example_0315/README.md) | Y0 10-XX (unmatched) |
+| [B1 · Power header · POWER0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bfcb4b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0988](../functional_block_connector_header/example/example_0988/README.md)<br>POWER0 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [header](../../navigation/functional_block/connector/power/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power/header/2_54_mm/README.md) | [POWER0 5V GND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
+
+<a name="circuit-2"></a>
+### Data only header · BUMPERS0 · 4 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · Data only header · BUMPERS0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bfcb4b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0989](../functional_block_connector_header/example/example_0989/README.md)<br>BUMPERS0 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/data/header/2_54_mm/README.md) | [BUMPERS0 PINHD-1X4](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+
+<a name="circuit-3"></a>
+### Power and data header · HEADER0 · 2 × 20 · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Power and data header · HEADER0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bfcb4b&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0990](../functional_block_connector_header/example/example_0990/README.md)<br>HEADER0 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) / [dual_row](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/dual_row/README.md) | HEADER0 PINHD-2X20 (unmatched) |
+
+<a name="circuit-4"></a>
+### Switch · 10 × 10-XX
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Switch · A0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bfcb4b&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0311](../functional_block_input_switch/example/example_0311/README.md) | A0 10-XX (unmatched) |
+| [B5 · Switch · B0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bfcb4b&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0316](../functional_block_input_switch/example/example_0316/README.md) | B0 10-XX (unmatched) |
+| [B6 · Switch · DOWN0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bfcb4b&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0317](../functional_block_input_switch/example/example_0317/README.md) | DOWN0 10-XX (unmatched) |
+| [B7 · Switch · LEFT0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bfcb4b&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0318](../functional_block_input_switch/example/example_0318/README.md) | LEFT0 10-XX (unmatched) |
+| [B8 · Switch · RIGHT0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bfcb4b&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0319](../functional_block_input_switch/example/example_0319/README.md) | RIGHT0 10-XX (unmatched) |
+| [B9 · Switch · SELECT0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bfcb4b&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0320](../functional_block_input_switch/example/example_0320/README.md) | SELECT0 10-XX (unmatched) |
+| [B10 · Switch · START0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bfcb4b&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0312](../functional_block_input_switch/example/example_0312/README.md) | START0 10-XX (unmatched) |
+| [B11 · Switch · UP0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bfcb4b&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0313](../functional_block_input_switch/example/example_0313/README.md) | UP0 10-XX (unmatched) |
+| [B12 · Switch · X0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bfcb4b&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0314](../functional_block_input_switch/example/example_0314/README.md) | X0 10-XX (unmatched) |
+| [B13 · Switch · Y0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bfcb4b&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0315](../functional_block_input_switch/example/example_0315/README.md) | Y0 10-XX (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **8 of 10 eligible references (80.0%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 19 other references. The PCB contains 13 footprints. The last render placed 6 component models.
+OOMP matched **8 of 10 eligible references (80.0%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 19 other references. The PCB contains 13 footprints. The last render placed 6 component models. Check model coverage for IC1, IC2. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -73,29 +73,38 @@ The last fabrication report lists **41 DRC violations** (5 errors and 36 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=43ba0d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl326_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [adafruit](../../navigation/board_pattern/sensor_breakout/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [example_0019](../board_pattern_sensor_breakout/example/example_0019/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit ADXL326 modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit ADXL326 modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks) | [Sensor](#sensor-blocks) | [Power supply](#power-supply-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Input bypass capacitor](../component_role_power_supply_input_bypass_capacitor/example/example_0164/README.md) · [Output bypass capacitor](../component_role_power_supply_output_bypass_capacitor/example/example_0169/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0219/README.md) |
 
-### Connector blocks
+[Power and data header](#circuit-1) | [Motion sensor](#circuit-2) | [Linear regulator](#circuit-3)
+
+<a name="circuit-1"></a>
+### Power and data header · JP2 · 7 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Analog header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=43ba0d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0380](../functional_block_connector_header/example/example_0380/README.md) | [JP2 HEADER-1X7THICKER](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+| [B1 · Power and data header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=43ba0d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0380](../functional_block_connector_header/example/example_0380/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [JP2 HEADER-1X7THICKER](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
 
-### Sensor blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · ADXL33X?](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=43ba0d&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [accelerometer](../../navigation/functional_block/sensor/motion/accelerometer/README.md) / [adxl33x](../../navigation/functional_block/sensor/motion/accelerometer/adxl33x/README.md) / [example_0001](../functional_block_sensor_motion_accelerometer_adxl33x/example/example_0001/README.md) | IC1 ADXL33X (unmatched) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
-
-### Power supply blocks
+<a name="circuit-2"></a>
+### Motion sensor · IC1 · ADXL33X
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · LP298XS?](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=43ba0d&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [3_3_volt](../../navigation/functional_block/power_supply/linear_regulator/3_3_volt/README.md) / [lp298x](../../navigation/functional_block/power_supply/linear_regulator/3_3_volt/lp298x/README.md) / [example_0001](../functional_block_power_supply_linear_regulator_3_3_volt_lp298x/example/example_0001/README.md) | IC2 LP298XS (unmatched) · [C5 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B2 · Motion sensor · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=43ba0d&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [accelerometer](../../navigation/functional_block/sensor/motion/accelerometer/README.md) / [adxl33x](../../navigation/functional_block/sensor/motion/accelerometer/adxl33x/README.md) / [example_0001](../functional_block_sensor_motion_accelerometer_adxl33x/example/example_0001/README.md) | IC1 ADXL33X (unmatched) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
+
+<a name="circuit-3"></a>
+### Linear regulator · IC2 · LP298XS
+
+A linear regulator reduces an input voltage to a regulated output.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Linear regulator · IC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=43ba0d&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [3_3_volt](../../navigation/functional_block/power_supply/linear_regulator/3_3_volt/README.md) / [lp298x](../../navigation/functional_block/power_supply/linear_regulator/3_3_volt/lp298x/README.md) / [example_0001](../functional_block_power_supply_linear_regulator_3_3_volt_lp298x/example/example_0001/README.md)<br>↳ Input bypass · C5 10uF · +5V to GND<br>↳ Output bypass · C1 10uF · +3V3 to GND | IC2 LP298XS (unmatched) · [C5 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

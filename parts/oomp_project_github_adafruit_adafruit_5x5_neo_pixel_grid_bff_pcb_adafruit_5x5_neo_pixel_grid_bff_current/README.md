@@ -73,54 +73,74 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4f1814) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_5x5_neo_pixel_grid_bff_pcb_adafruit_5x5_neo_pixel_grid_bff_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [addressable_led](../../navigation/board_pattern/lighting/addressable_led/README.md) / [adafruit](../../navigation/board_pattern/lighting/addressable_led/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [addressable_led](../../navigation/board_pattern/lighting/addressable_led/README.md) / [example_0004](../board_pattern_lighting_addressable_led/example/example_0004/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit 5x5 Neo Pixel Grid BFF modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit 5x5 Neo Pixel Grid BFF modules">](oomp_normalized/presentation/module_square.svg)
 
-[Indicator](#indicator-blocks) | [Configuration](#configuration-blocks) | [Connector](#connector-blocks) | [Power supply](#power-supply-blocks) | [Protection](#protection-blocks) | [Test](#test-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0330/README.md) · [SPI](../interface_digital_spi/example/example_0146/README.md) |
 
-### Indicator blocks
+[Addressable LED](#circuit-1) | [Signal link](#circuit-2) | [Strap](#circuit-3) | [Castellated](#circuit-4) | [+5V rail bypass](#circuit-5) | [Series diode](#circuit-6) | [Test contacts](#circuit-7)
+
+<a name="circuit-1"></a>
+### Addressable LED · LED1 · WS2812B_SK6805_1515
+
+The LED receives colour and brightness data through its control input.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Pixel chain](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4f1814&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [addressable_led](../../navigation/functional_block/indicator/addressable_led/README.md) / [example_0018](../functional_block_indicator_addressable_led/example/example_0018/README.md) | LED1 WS2812B_SK6805_1515 (unmatched) · LED2 WS2812B_SK6805_1515 (unmatched) · LED3 WS2812B_SK6805_1515 (unmatched) · LED4 WS2812B_SK6805_1515 (unmatched) · LED5 WS2812B_SK6805_1515 (unmatched) · LED6 WS2812B_SK6805_1515 (unmatched) · LED7 WS2812B_SK6805_1515 (unmatched) · LED8 WS2812B_SK6805_1515 (unmatched) · LED9 WS2812B_SK6805_1515 (unmatched) · LED10 WS2812B_SK6805_1515 (unmatched) · LED11 WS2812B_SK6805_1515 (unmatched) · LED12 WS2812B_SK6805_1515 (unmatched) · LED13 WS2812B_SK6805_1515 (unmatched) · LED14 WS2812B_SK6805_1515 (unmatched) · LED15 WS2812B_SK6805_1515 (unmatched) · LED16 WS2812B_SK6805_1515 (unmatched) · LED17 WS2812B_SK6805_1515 (unmatched) · LED18 WS2812B_SK6805_1515 (unmatched) · LED19 WS2812B_SK6805_1515 (unmatched) · LED20 WS2812B_SK6805_1515 (unmatched) · LED21 WS2812B_SK6805_1515 (unmatched) · LED22 WS2812B_SK6805_1515 (unmatched) · LED23 WS2812B_SK6805_1515 (unmatched) · LED24 WS2812B_SK6805_1515 (unmatched) · LED25 WS2812B_SK6805_1515 (unmatched) |
+| [B1 · Addressable LED · LED1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4f1814&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [addressable_led](../../navigation/functional_block/indicator/addressable_led/README.md) / [example_0018](../functional_block_indicator_addressable_led/example/example_0018/README.md) | LED1 WS2812B_SK6805_1515 (unmatched) · LED2 WS2812B_SK6805_1515 (unmatched) · LED3 WS2812B_SK6805_1515 (unmatched) · LED4 WS2812B_SK6805_1515 (unmatched) · LED5 WS2812B_SK6805_1515 (unmatched) · LED6 WS2812B_SK6805_1515 (unmatched) · LED7 WS2812B_SK6805_1515 (unmatched) · LED8 WS2812B_SK6805_1515 (unmatched) · LED9 WS2812B_SK6805_1515 (unmatched) · LED10 WS2812B_SK6805_1515 (unmatched) · LED11 WS2812B_SK6805_1515 (unmatched) · LED12 WS2812B_SK6805_1515 (unmatched) · LED13 WS2812B_SK6805_1515 (unmatched) · LED14 WS2812B_SK6805_1515 (unmatched) · LED15 WS2812B_SK6805_1515 (unmatched) · LED16 WS2812B_SK6805_1515 (unmatched) · LED17 WS2812B_SK6805_1515 (unmatched) · LED18 WS2812B_SK6805_1515 (unmatched) · LED19 WS2812B_SK6805_1515 (unmatched) · LED20 WS2812B_SK6805_1515 (unmatched) · LED21 WS2812B_SK6805_1515 (unmatched) · LED22 WS2812B_SK6805_1515 (unmatched) · LED23 WS2812B_SK6805_1515 (unmatched) · LED24 WS2812B_SK6805_1515 (unmatched) · LED25 WS2812B_SK6805_1515 (unmatched) |
 
-### Configuration blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Signal link](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4f1814&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [signal_link](../../navigation/functional_block/configuration/signal_link/README.md) / [example_0015](../functional_block_configuration_signal_link/example/example_0015/README.md) | SJ2 SOLDERJUMPER (unmatched) |
-| [B3 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4f1814&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0119](../functional_block_configuration_strap/example/example_0119/README.md) | SJ3 SOLDERJUMPER (unmatched) |
-| [B4 · Strap](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4f1814&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0120](../functional_block_configuration_strap/example/example_0120/README.md) | SJ4 SOLDERJUMPERCLOSED (unmatched) |
-
-### Connector blocks
+<a name="circuit-2"></a>
+### Signal link · SJ2 · SOLDERJUMPER
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Castellated](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4f1814&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [castellated](../../navigation/functional_block/connector/castellated/README.md) / [example_0010](../functional_block_connector_castellated/example/example_0010/README.md) | [JP1 HEADER-1X7_CASTEL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) (candidate) |
-| [B6 · Castellated](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4f1814&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [castellated](../../navigation/functional_block/connector/castellated/README.md) / [example_0011](../functional_block_connector_castellated/example/example_0011/README.md) | [JP3 HEADER-1X7_CASTEL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) (candidate) |
+| [B2 · Signal link · SJ2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4f1814&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [signal_link](../../navigation/functional_block/configuration/signal_link/README.md) / [example_0015](../functional_block_configuration_signal_link/example/example_0015/README.md) | SJ2 SOLDERJUMPER (unmatched) |
 
-### Power supply blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B7 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4f1814&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0382](../functional_block_power_supply_bypass/example/example_0382/README.md) | [C1 10uF](https://oom.lt/electronic_capacitor_0603_10_micro_farad) |
-| [B8 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4f1814&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0382](../functional_block_power_supply_bypass/example/example_0382/README.md) | [C2 10uF](https://oom.lt/electronic_capacitor_0603_10_micro_farad) |
-| [B9 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4f1814&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0382](../functional_block_power_supply_bypass/example/example_0382/README.md) | [C3 10uF](https://oom.lt/electronic_capacitor_0603_10_micro_farad) |
-
-### Protection blocks
+<a name="circuit-3"></a>
+### Strap · SOLDERJUMPER · SOLDERJUMPERCLOSED
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B10 · Series diode](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4f1814&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [series_diode](../../navigation/functional_block/protection/series_diode/README.md) / [example_0001](../functional_block_protection_series_diode/example/example_0001/README.md) | [D1 MBR120](https://oom.lt/electronic_diode_schottky_sod_123) (candidate) |
+| [B3 · Strap · SJ3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4f1814&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0119](../functional_block_configuration_strap/example/example_0119/README.md) | SJ3 SOLDERJUMPER (unmatched) |
+| [B4 · Strap · SJ4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4f1814&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0120](../functional_block_configuration_strap/example/example_0120/README.md) | SJ4 SOLDERJUMPERCLOSED (unmatched) |
 
-### Test blocks
+<a name="circuit-4"></a>
+### Castellated · 2 × HEADER-1X7_CASTEL
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B11 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4f1814&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0151](../functional_block_test_contact/example/example_0151/README.md) | TP1 TESTPOINT_1X3 (unmatched) |
-| [B12 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4f1814&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0165](../functional_block_test_contact/example/example_0165/README.md) | TP3 TESTPOINT_MINUS (unmatched) |
-| [B13 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4f1814&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0152](../functional_block_test_contact/example/example_0152/README.md) | TP2 TESTPOINT_PLUS13 (unmatched) |
+| [B5 · Castellated · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4f1814&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [castellated](../../navigation/functional_block/connector/castellated/README.md) / [example_0010](../functional_block_connector_castellated/example/example_0010/README.md) | [JP1 HEADER-1X7_CASTEL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+| [B6 · Castellated · JP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4f1814&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [castellated](../../navigation/functional_block/connector/castellated/README.md) / [example_0011](../functional_block_connector_castellated/example/example_0011/README.md) | [JP3 HEADER-1X7_CASTEL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+
+<a name="circuit-5"></a>
+### +5V rail bypass · 3 × 10uF
+
+A bypass capacitor sits between a rail and its return.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · +5V rail bypass · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4f1814&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0382](../functional_block_power_supply_bypass/example/example_0382/README.md) | [C1 10uF](https://oom.lt/electronic_capacitor_0603_10_micro_farad) |
+| [B8 · +5V rail bypass · C2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4f1814&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0382](../functional_block_power_supply_bypass/example/example_0382/README.md) | [C2 10uF](https://oom.lt/electronic_capacitor_0603_10_micro_farad) |
+| [B9 · +5V rail bypass · C3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4f1814&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0382](../functional_block_power_supply_bypass/example/example_0382/README.md) | [C3 10uF](https://oom.lt/electronic_capacitor_0603_10_micro_farad) |
+
+<a name="circuit-6"></a>
+### Series diode · D1 · MBR120
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B10 · Series diode · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4f1814&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [series_diode](../../navigation/functional_block/protection/series_diode/README.md) / [example_0001](../functional_block_protection_series_diode/example/example_0001/README.md) | D1 MBR120 (unmatched) |
+
+<a name="circuit-7"></a>
+### Test contacts · TESTPOINT_1X3 · TESTPOINT_MINUS + 1 more
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B11 · Test contacts · TP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4f1814&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0151](../functional_block_test_contact/example/example_0151/README.md) | TP1 TESTPOINT_1X3 (unmatched) |
+| [B12 · Test contacts · TP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4f1814&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0165](../functional_block_test_contact/example/example_0165/README.md) | TP3 TESTPOINT_MINUS (unmatched) |
+| [B13 · Test contacts · TP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4f1814&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0152](../functional_block_test_contact/example/example_0152/README.md) | TP2 TESTPOINT_PLUS13 (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

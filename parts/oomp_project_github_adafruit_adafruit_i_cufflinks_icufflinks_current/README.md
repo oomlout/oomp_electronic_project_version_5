@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **0 of 3 eligible references (0.0%)**. Those matches cover 0 distinct catalogue entries. The matcher excluded 12 other references. The PCB contains 12 footprints. The last render placed 0 component models.
+OOMP matched **0 of 3 eligible references (0.0%)**. Those matches cover 0 distinct catalogue entries. The matcher excluded 12 other references. The PCB contains 12 footprints. The last render placed 0 component models. Check model coverage for IC1, LED1, R1.
 
 ### Matched parts
 
@@ -67,34 +67,43 @@ The last fabrication report lists **81 DRC violations** (4 errors and 77 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7fafdc) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_i_cufflinks_icufflinks_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [wearable](../../navigation/board_pattern/wearable/README.md) / [indicator](../../navigation/board_pattern/wearable/indicator/README.md) / [adafruit](../../navigation/board_pattern/wearable/indicator/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [wearable](../../navigation/board_pattern/wearable/README.md) / [indicator](../../navigation/board_pattern/wearable/indicator/README.md) / [example_0001](../board_pattern_wearable_indicator/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="iCufflinks modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="iCufflinks modules">](oomp_normalized/presentation/module_square.svg)
 
-[Indicator](#indicator-blocks) | [Controller](#controller-blocks) | [Test](#test-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0410/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0456/README.md) |
 
-### Indicator blocks
+**Still to verify** · Binary Eagle source. Exported schematic and copper only, original terminal groups unverified. Verify the enclosure outline before using these placements.
+
+[Activity](#circuit-1) | [Microcontroller](#circuit-2) | [Test contacts](#circuit-3)
+
+<a name="circuit-1"></a>
+### Activity · LED1 · LEDSMLK34
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7fafdc&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0175](../functional_block_indicator_activity/example/example_0175/README.md) | LED1 LEDSMLK34 (unmatched) · R1 R-US_R0805 (unmatched) |
+| [B1 · Activity · LED1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7fafdc&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0175](../functional_block_indicator_activity/example/example_0175/README.md) | LED1 LEDSMLK34 (unmatched) · R1 R-US_R0805 (unmatched) |
 
-### Controller blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · ATTINY10-MAHR](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7fafdc&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny10](../../navigation/functional_block/controller/microcontroller/attiny10/README.md) / [example_0001](../functional_block_controller_microcontroller_attiny10/example/example_0001/README.md) | IC1 ATTINY10-MAHR (unmatched) |
-
-### Test blocks
+<a name="circuit-2"></a>
+### Microcontroller · IC1 · ATTINY10-MAHR
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7fafdc&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0242](../functional_block_test_contact/example/example_0242/README.md) | GND0 TPTP10R (unmatched) |
-| [B4 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7fafdc&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0243](../functional_block_test_contact/example/example_0243/README.md) | PB2 TPTP10R (unmatched) |
-| [B5 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7fafdc&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0244](../functional_block_test_contact/example/example_0244/README.md) | RST0 TPTP10R (unmatched) |
-| [B6 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7fafdc&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0245](../functional_block_test_contact/example/example_0245/README.md) | TPICLK0 TPTP10R (unmatched) |
-| [B7 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7fafdc&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0246](../functional_block_test_contact/example/example_0246/README.md) | TPIDATA0 TPTP10R (unmatched) |
-| [B8 · Contact](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7fafdc&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0247](../functional_block_test_contact/example/example_0247/README.md) | VCC0 TPTP10R (unmatched) |
+| [B2 · Microcontroller · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7fafdc&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny10](../../navigation/functional_block/controller/microcontroller/attiny10/README.md) / [example_0001](../functional_block_controller_microcontroller_attiny10/example/example_0001/README.md) | IC1 ATTINY10-MAHR (unmatched) |
+
+<a name="circuit-3"></a>
+### Test contacts · 6 × TPTP10R
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Test contacts · GND0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7fafdc&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0242](../functional_block_test_contact/example/example_0242/README.md) | GND0 TPTP10R (unmatched) |
+| [B4 · Test contacts · PB2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7fafdc&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0243](../functional_block_test_contact/example/example_0243/README.md) | PB2 TPTP10R (unmatched) |
+| [B5 · Test contacts · RST0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7fafdc&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0244](../functional_block_test_contact/example/example_0244/README.md) | RST0 TPTP10R (unmatched) |
+| [B6 · Test contacts · TPICLK0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7fafdc&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0245](../functional_block_test_contact/example/example_0245/README.md) | TPICLK0 TPTP10R (unmatched) |
+| [B7 · Test contacts · TPIDATA0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7fafdc&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0246](../functional_block_test_contact/example/example_0246/README.md) | TPIDATA0 TPTP10R (unmatched) |
+| [B8 · Test contacts · VCC0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7fafdc&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [test](../../navigation/functional_block/test/README.md) / [contact](../../navigation/functional_block/test/contact/README.md) / [example_0247](../functional_block_test_contact/example/example_0247/README.md) | VCC0 TPTP10R (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

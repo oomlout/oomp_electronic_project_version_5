@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **5 of 7 eligible references (71.4%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 12 other references. The PCB contains 10 footprints. The last render placed 5 component models.
+OOMP matched **5 of 7 eligible references (71.4%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 12 other references. The PCB contains 10 footprints. The last render placed 5 component models. Check model coverage for D1, D2.
 
 ### Matched parts
 
@@ -72,28 +72,38 @@ The last fabrication report lists **6 DRC violations** (0 errors and 6 warnings)
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68b190) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_lm4040_voltage_reference_pcb_adafruit_lm4040_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [voltage_reference](../../navigation/board_pattern/voltage_reference/README.md) / [adafruit](../../navigation/board_pattern/voltage_reference/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [voltage_reference](../../navigation/board_pattern/voltage_reference/README.md) / [example_0001](../board_pattern_voltage_reference/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit LM4040 modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit LM4040 modules">](oomp_normalized/presentation/module_square.svg)
 
-[Analog](#analog-blocks) | [Connector](#connector-blocks)
+[Rail bias](#circuit-1) | [Shunt reference](#circuit-2) | [Power header](#circuit-3)
 
-### Analog blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B1 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68b190&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0284](../functional_block_analog_rail_bias/example/example_0284/README.md) | [R3 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
-| [B2 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68b190&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0285](../functional_block_analog_rail_bias/example/example_0285/README.md) | [R4 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
-| [B3 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68b190&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0286](../functional_block_analog_rail_bias/example/example_0286/README.md) | [R1 750](https://oom.lt/electronic_resistor_0805_750_ohm) |
-| [B4 · Rail bias](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68b190&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0287](../functional_block_analog_rail_bias/example/example_0287/README.md) | [R2 750](https://oom.lt/electronic_resistor_0805_750_ohm) |
-| [B5 · Lm4040](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68b190&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [shunt_reference](../../navigation/functional_block/analog/shunt_reference/README.md) / [lm4040](../../navigation/functional_block/analog/shunt_reference/lm4040/README.md) / [example_0001](../functional_block_analog_shunt_reference_lm4040/example/example_0001/README.md) | D1 LM4040AIM3-2.0/NOPB (unmatched) |
-| [B6 · Lm4040](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68b190&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [shunt_reference](../../navigation/functional_block/analog/shunt_reference/README.md) / [lm4040](../../navigation/functional_block/analog/shunt_reference/lm4040/README.md) / [example_0002](../functional_block_analog_shunt_reference_lm4040/example/example_0002/README.md) | D2 LM4040AIM3-4.1/NOPB (unmatched) |
-
-### Connector blocks
+<a name="circuit-1"></a>
+### Rail bias · 2 × 10K · 2 × 750
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · Header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68b190&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0528](../functional_block_connector_header/example/example_0528/README.md) | [JP1 HEADER-1X4ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
+| [B1 · Rail bias · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68b190&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0284](../functional_block_analog_rail_bias/example/example_0284/README.md) | [R3 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B2 · Rail bias · R4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68b190&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0285](../functional_block_analog_rail_bias/example/example_0285/README.md) | [R4 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B3 · Rail bias · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68b190&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0286](../functional_block_analog_rail_bias/example/example_0286/README.md) | [R1 750](https://oom.lt/electronic_resistor_0805_750_ohm) |
+| [B4 · Rail bias · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68b190&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0287](../functional_block_analog_rail_bias/example/example_0287/README.md) | [R2 750](https://oom.lt/electronic_resistor_0805_750_ohm) |
+
+<a name="circuit-2"></a>
+### Shunt reference · LM4040AIM3-2.0/NOPB · LM4040AIM3-4.1/NOPB
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Shunt reference · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68b190&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [shunt_reference](../../navigation/functional_block/analog/shunt_reference/README.md) / [lm4040](../../navigation/functional_block/analog/shunt_reference/lm4040/README.md) / [example_0001](../functional_block_analog_shunt_reference_lm4040/example/example_0001/README.md) | D1 LM4040AIM3-2.0/NOPB (unmatched) |
+| [B6 · Shunt reference · D2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68b190&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [shunt_reference](../../navigation/functional_block/analog/shunt_reference/README.md) / [lm4040](../../navigation/functional_block/analog/shunt_reference/lm4040/README.md) / [example_0002](../functional_block_analog_shunt_reference_lm4040/example/example_0002/README.md) | D2 LM4040AIM3-4.1/NOPB (unmatched) |
+
+<a name="circuit-3"></a>
+### Power header · JP1 · 4 pads · 2.54 mm
+
+The connector carries power.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · Power header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68b190&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0528](../functional_block_connector_header/example/example_0528/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power](../../navigation/functional_block/connector/power/README.md) / [header](../../navigation/functional_block/connector/power/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power/header/2_54_mm/README.md) | [JP1 HEADER-1X4ROUND](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

@@ -7,13 +7,16 @@ function:
 function_source: inferred
 complexity: complex
 interface:
-- I2C
-- SPI
-- UART
-form_factor:
-- Portrait
-block_part_id: []
-functional_blocks: pending
+- interface_digital_i2c
+- interface_digital_spi
+- interface_digital_uart
+form_factor: []
+block_part_id:
+- functional_block_connector_header
+- functional_block_connector_header_raspberry_pi
+- functional_block_connector_package_soic
+- functional_block_connector_terminal
+functional_blocks: available
 width: 56.0
 height: 85.0
 components: 15
@@ -93,14 +96,17 @@ status:
     - parts/oomp_project_github_adafruit_adafruit_prototyping_pi_plate_pcb_adafruit_proto_pi_plate_current/oomp_normalized/mcp_assets/routing.json
     next_action: Resolve blank pin nets against the schematic.
   explanation:
-    state: missing
-    evidence: []
-    next_action: Await the functional block analysis and diagram, then check their references.
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_adafruit_adafruit_prototyping_pi_plate_pcb_adafruit_proto_pi_plate_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_adafruit_adafruit_prototyping_pi_plate_pcb_adafruit_proto_pi_plate_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
   illustrations:
     state: partial
     evidence:
     - parts/oomp_project_github_adafruit_adafruit_prototyping_pi_plate_pcb_adafruit_proto_pi_plate_current/oomp_normalized/presentation/previews/survey.webp
     - parts/oomp_project_github_adafruit_adafruit_prototyping_pi_plate_pcb_adafruit_proto_pi_plate_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_adafruit_adafruit_prototyping_pi_plate_pcb_adafruit_proto_pi_plate_current/oomp_normalized/presentation/functional_blocks.png
     next_action: Assess pad and net evidence for an identification guide after the pilot.
   review:
     state: missing
@@ -109,3 +115,9 @@ status:
 applicability:
   sheet_annotations: pending
   outline_overlay: pending
+orientation:
+- Portrait
+connector_standard: []
+component_role: []
+board_pattern:
+- board_pattern_passive_adapter_prototype

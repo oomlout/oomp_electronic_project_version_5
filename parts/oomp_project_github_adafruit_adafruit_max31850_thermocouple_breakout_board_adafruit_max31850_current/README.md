@@ -52,36 +52,52 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b77209) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_max31850_thermocouple_breakout_board_adafruit_max31850_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [adafruit](../../navigation/board_pattern/sensor_breakout/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [example_0055](../board_pattern_sensor_breakout/example/example_0055/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit MAX31850 modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit MAX31850 modules">](oomp_normalized/presentation/module_square.svg)
 
-[Sensor](#sensor-blocks) | [Configuration](#configuration-blocks) | [Power supply](#power-supply-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Component role](../component_role/README.md) | [Input bypass capacitor](../component_role_power_supply_input_bypass_capacitor/example/example_0417/README.md) · [Output bypass capacitor](../component_role_power_supply_output_bypass_capacitor/example/example_0447/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0586/README.md) |
 
-### Sensor blocks
+[Thermocouple sensor](#circuit-1) | [Address](#circuit-2) | [Linear regulator](#circuit-3) | [One wire header](#circuit-4) | [Terminal](#circuit-5)
+
+<a name="circuit-1"></a>
+### Thermocouple sensor · U1 · MAX31850
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Thermocouple](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b77209&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [thermocouple](../../navigation/functional_block/sensor/thermocouple/README.md) / [max31850](../../navigation/functional_block/sensor/thermocouple/max31850/README.md) / [example_0001](../functional_block_sensor_thermocouple_max31850/example/example_0001/README.md) | U1 MAX31850 (unmatched) · FB1 Ferrite (unmatched) · FB2 Ferrite (unmatched) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
+| [B1 · Thermocouple sensor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b77209&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [thermocouple](../../navigation/functional_block/sensor/thermocouple/README.md) / [max31850](../../navigation/functional_block/sensor/thermocouple/max31850/README.md) / [example_0001](../functional_block_sensor_thermocouple_max31850/example/example_0001/README.md) | U1 MAX31850 (unmatched) · FB1 Ferrite (unmatched) · FB2 Ferrite (unmatched) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
 
-### Configuration blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Address links](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b77209&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0096](../functional_block_configuration_address/example/example_0096/README.md) | SJ1 SOLDERJUMPER_2WAY (unmatched) · SJ2 SOLDERJUMPER_2WAY (unmatched) · SJ3 SOLDERJUMPER_2WAY (unmatched) · SJ4 SOLDERJUMPER_2WAY (unmatched) |
-
-### Power supply blocks
+<a name="circuit-2"></a>
+### Address · SJ1 · SOLDERJUMPER_2WAY
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · MIC5225-3.3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b77209&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic522533](../../navigation/functional_block/power_supply/linear_regulator/mic522533/README.md) / [example_0003](../functional_block_power_supply_linear_regulator_mic522533/example/example_0003/README.md) | U2 MIC5225-3.3 (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B2 · Address · SJ1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b77209&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0096](../functional_block_configuration_address/example/example_0096/README.md) | SJ1 SOLDERJUMPER_2WAY (unmatched) · SJ2 SOLDERJUMPER_2WAY (unmatched) · SJ3 SOLDERJUMPER_2WAY (unmatched) · SJ4 SOLDERJUMPER_2WAY (unmatched) |
 
-### Connector blocks
+<a name="circuit-3"></a>
+### Linear regulator · U2 · MIC5225-3.3
+
+A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · 1-Wire and address links](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b77209&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0942](../functional_block_connector_header/example/example_0942/README.md) | [JP1 Breakout](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
-| [B5 · Terminal](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b77209&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0124](../functional_block_connector_terminal/example/example_0124/README.md) | X1 3.5mm (unmatched) |
+| [B3 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b77209&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic522533](../../navigation/functional_block/power_supply/linear_regulator/mic522533/README.md) / [example_0003](../functional_block_power_supply_linear_regulator_mic522533/example/example_0003/README.md)<br>↳ Input bypass · C1 10uF · VIN to GND<br>↳ Output bypass · C2 10uF · 3.3V to GND | U2 MIC5225-3.3 (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+
+<a name="circuit-4"></a>
+### One wire header · JP1 · 8 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · One wire header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b77209&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0942](../functional_block_connector_header/example/example_0942/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [one_wire](../../navigation/functional_block/connector/one_wire/README.md) / [header](../../navigation/functional_block/connector/one_wire/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/one_wire/header/2_54_mm/README.md) | [JP1 Breakout](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+
+<a name="circuit-5"></a>
+### Terminal · X1 · 3.5mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Terminal · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b77209&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [terminal](../../navigation/functional_block/connector/terminal/README.md) / [example_0124](../functional_block_connector_terminal/example/example_0124/README.md) | X1 3.5mm (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

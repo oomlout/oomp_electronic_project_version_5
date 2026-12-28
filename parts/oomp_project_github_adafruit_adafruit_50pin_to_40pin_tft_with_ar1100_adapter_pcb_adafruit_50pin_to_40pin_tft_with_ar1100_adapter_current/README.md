@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **14 of 23 eligible references (60.9%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 24 other references. The PCB contains 30 footprints. The last render placed 8 component models.
+OOMP matched **14 of 23 eligible references (60.9%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 24 other references. The PCB contains 30 footprints. The last render placed 8 component models. Check model coverage for X1, J2, Y1, LED1, FB4, FB2, IC1, LED2, FB1, FB3, J1. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -76,45 +76,71 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9d2db0) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_50pin_to_40pin_tft_with_ar1100_adapter_pcb_adafruit_50pin_to_40pin_tft_with_ar1100_adapter_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_adapter](../../navigation/board_pattern/display_adapter/README.md) / [parallel](../../navigation/board_pattern/display_adapter/parallel/README.md) / [adafruit](../../navigation/board_pattern/display_adapter/parallel/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_adapter](../../navigation/board_pattern/display_adapter/README.md) / [parallel](../../navigation/board_pattern/display_adapter/parallel/README.md) / [example_0002](../board_pattern_display_adapter_parallel/example/example_0002/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit 50pin to 40pin TFT with AR1100 Adapter modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit 50pin to 40pin TFT with AR1100 Adapter modules">](oomp_normalized/presentation/module_square.svg)
 
-[Input](#input-blocks) | [Indicator](#indicator-blocks) | [Clock](#clock-blocks) | [Connector](#connector-blocks) | [Power supply](#power-supply-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [USB data](../interface_digital_usb/example/example_0225/README.md) |
+| [Component role](../component_role/README.md) | [USB receptacle](../component_role_connector_usb_receptacle/example/example_0175/README.md) · [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0508/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0569/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0570/README.md) |
 
-### Input blocks
+[Touch](#circuit-1) | [Indicator](#circuit-2) | [Activity](#circuit-3) | [Resonator](#circuit-4) | [Fpc](#circuit-5) | [USB](#circuit-6) | [5.0V rail bypass](#circuit-7)
+
+<a name="circuit-1"></a>
+### Touch · IC1 · AR1100_SSOP
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · USB touch interface](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9d2db0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [touch](../../navigation/functional_block/input/touch/README.md) / [ar1100](../../navigation/functional_block/input/touch/ar1100/README.md) / [example_0005](../functional_block_input_touch_ar1100/example/example_0005/README.md) | IC1 AR1100_SSOP (unmatched) · FB1 Ferrite (unmatched) · FB2 Ferrite (unmatched) · FB3 Ferrite (unmatched) · FB4 Ferrite (unmatched) · [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C4 0.01uF](https://oom.lt/electronic_capacitor_0805_10_nano_farad) · C5 dnp (unmatched) · [C6 0.01uF](https://oom.lt/electronic_capacitor_0805_10_nano_farad) · C7 dnp (unmatched) · [R1 20K](https://oom.lt/electronic_resistor_0805_20000_ohm) |
+| [B1 · Touch · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9d2db0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [touch](../../navigation/functional_block/input/touch/README.md) / [ar1100](../../navigation/functional_block/input/touch/ar1100/README.md) / [example_0005](../functional_block_input_touch_ar1100/example/example_0005/README.md)<br>↳ Local bypass · C3 10uF · Net-(IC1-VUSB) to GND | IC1 AR1100_SSOP (unmatched) · FB1 Ferrite (unmatched) · FB2 Ferrite (unmatched) · FB3 Ferrite (unmatched) · FB4 Ferrite (unmatched) · [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C4 0.01uF](https://oom.lt/electronic_capacitor_0805_10_nano_farad) · C5 dnp (unmatched) · [C6 0.01uF](https://oom.lt/electronic_capacitor_0805_10_nano_farad) · C7 dnp (unmatched) · [R1 20K](https://oom.lt/electronic_resistor_0805_20000_ohm) |
 
-### Indicator blocks
+<a name="circuit-2"></a>
+### Indicator · LED1 · Green
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9d2db0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0077](../functional_block_indicator_status_power/example/example_0077/README.md) | [LED1 Green](https://oom.lt/electronic_led_0805_green) · [R3 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) |
-| [B3 · Indicator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9d2db0&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0223](../functional_block_indicator_activity/example/example_0223/README.md) | [LED2 red](https://oom.lt/electronic_led_0805_red) · [R2 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) |
-
-### Clock blocks
+The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Resonator](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9d2db0&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [resonator](../../navigation/functional_block/clock/resonator/README.md) / [example_0010](../functional_block_clock_resonator/example/example_0010/README.md) | Y1 12MHz (unmatched) |
+| [B2 · Indicator · LED1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9d2db0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0077](../functional_block_indicator_status_power/example/example_0077/README.md) | [LED1 Green](https://oom.lt/electronic_led_0805_green) · [R3 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) |
 
-### Connector blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B5 · Fpc](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9d2db0&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [fpc](../../navigation/functional_block/connector/fpc/README.md) / [example_0016](../functional_block_connector_fpc/example/example_0016/README.md) | J1 XF2-40-RARBT (unmatched) |
-| [B6 · Fpc](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9d2db0&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [fpc](../../navigation/functional_block/connector/fpc/README.md) / [example_0017](../functional_block_connector_fpc/example/example_0017/README.md) | J2 XF2-50-REV (unmatched) |
-| [B7 · Usb](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9d2db0&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0112](../functional_block_connector_usb/example/example_0112/README.md) | X1 USBMINIBLARGE (unmatched) |
-
-### Power supply blocks
+<a name="circuit-3"></a>
+### Activity · LED2 · red
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B8 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9d2db0&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0566](../functional_block_power_supply_bypass/example/example_0566/README.md) | [C2 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
-| [B9 · Bypass](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9d2db0&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0567](../functional_block_power_supply_bypass/example/example_0567/README.md) | [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B3 · Activity · LED2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9d2db0&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0223](../functional_block_indicator_activity/example/example_0223/README.md) | [LED2 red](https://oom.lt/electronic_led_0805_red) · [R2 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) |
+
+<a name="circuit-4"></a>
+### Resonator · Y1 · 12MHz
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Resonator · Y1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9d2db0&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [resonator](../../navigation/functional_block/clock/resonator/README.md) / [example_0010](../functional_block_clock_resonator/example/example_0010/README.md) | Y1 12MHz (unmatched) |
+
+<a name="circuit-5"></a>
+### Fpc · XF2-40-RARBT · XF2-50-REV
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Fpc · J1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9d2db0&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [fpc](../../navigation/functional_block/connector/fpc/README.md) / [example_0016](../functional_block_connector_fpc/example/example_0016/README.md) | J1 XF2-40-RARBT (unmatched) |
+| [B6 · Fpc · J2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9d2db0&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [fpc](../../navigation/functional_block/connector/fpc/README.md) / [example_0017](../functional_block_connector_fpc/example/example_0017/README.md) | J2 XF2-50-REV (unmatched) |
+
+<a name="circuit-6"></a>
+### USB · X1 · USBMINIBLARGE
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B7 · USB · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9d2db0&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0112](../functional_block_connector_usb/example/example_0112/README.md) | X1 USBMINIBLARGE (unmatched) |
+
+<a name="circuit-7"></a>
+### 5.0V rail bypass · 0.1uF · 10uF
+
+A bypass capacitor sits between a rail and its return.
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B8 · 5.0V rail bypass · C2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9d2db0&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0566](../functional_block_power_supply_bypass/example/example_0566/README.md) | [C2 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
+| [B9 · 5.0V rail bypass · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9d2db0&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0567](../functional_block_power_supply_bypass/example/example_0567/README.md) | [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

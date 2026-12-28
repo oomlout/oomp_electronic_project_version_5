@@ -45,19 +45,39 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=71320b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_learning_system_guides_itsy_bitsy_keybow_04_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [host_adapter](../../navigation/board_pattern/host_adapter/README.md) / [raspberry_pi](../../navigation/board_pattern/host_adapter/raspberry_pi/README.md) / [adafruit](../../navigation/board_pattern/host_adapter/raspberry_pi/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [host_adapter](../../navigation/board_pattern/host_adapter/README.md) / [raspberry_pi](../../navigation/board_pattern/host_adapter/raspberry_pi/README.md) / [example_0001](../board_pattern_host_adapter_raspberry_pi/example/example_0001/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Itsy Bitsy Keybow 04 modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Itsy Bitsy Keybow 04 modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²C](../interface_digital_i2c/example/example_0455/README.md) · [SPI](../interface_digital_spi/example/example_0205/README.md) · [UART](../interface_digital_uart/example/example_0241/README.md) |
+| [Connector standard](../connector_standard/README.md) | [Raspberry Pi 40-pin](../connector_standard_expansion_raspberry_pi_40_pin/example/example_0016/README.md) |
 
-### Connector blocks
+[I²C header](#circuit-1) | [SPI header](#circuit-2) | [Raspberry pi](#circuit-3)
+
+<a name="circuit-1"></a>
+### I²C header · JP6 · 14 pads · 2.54 mm
+
+This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · I²C access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=71320b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0553](../functional_block_connector_header/example/example_0553/README.md) | [JP6 HEADER-1X14](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_14_pin) |
-| [B2 · SPI access](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=71320b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0554](../functional_block_connector_header/example/example_0554/README.md) | [JP7 HEADER-1X14](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_14_pin) |
-| [B3 · Raspberry pi](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=71320b&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [raspberry_pi](../../navigation/functional_block/connector/raspberry_pi/README.md) / [example_0006](../functional_block_connector_raspberry_pi/example/example_0006/README.md) | RPI1 RASPBERRYPI_BPLUS_BONNETNODIM (unmatched) |
+| [B1 · I²C header · JP6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=71320b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0553](../functional_block_connector_header/example/example_0553/README.md)<br>JP6 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [i2c](../../navigation/functional_block/connector/i2c/README.md) / [header](../../navigation/functional_block/connector/i2c/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/i2c/header/2_54_mm/README.md) | [JP6 HEADER-1X14](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_14_pin) |
+
+<a name="circuit-2"></a>
+### SPI header · JP7 · 14 pads · 2.54 mm
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B2 · SPI header · JP7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=71320b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_0554](../functional_block_connector_header/example/example_0554/README.md)<br>JP7 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [spi](../../navigation/functional_block/connector/spi/README.md) / [header](../../navigation/functional_block/connector/spi/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/spi/header/2_54_mm/README.md) | [JP7 HEADER-1X14](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_14_pin) |
+
+<a name="circuit-3"></a>
+### Raspberry pi · RPI1 · RASPBERRYPI_BPLUS_BONNETNODIM
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Raspberry pi · RPI1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=71320b&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [raspberry_pi](../../navigation/functional_block/connector/raspberry_pi/README.md) / [example_0006](../functional_block_connector_raspberry_pi/example/example_0006/README.md) | RPI1 RASPBERRYPI_BPLUS_BONNETNODIM (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

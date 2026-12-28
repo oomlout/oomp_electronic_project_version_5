@@ -55,32 +55,52 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=96af0a) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_audio_bff_pcb_adafruit_audio_bff_pcb_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [adafruit](../../navigation/board_pattern/audio/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0031](../board_pattern_audio/example/example_0031/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit Audio BFF PCB modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Audio BFF PCB modules">](oomp_normalized/presentation/module_square.svg)
 
-[Audio](#audio-blocks) | [Memory](#memory-blocks) | [Connector](#connector-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [I²S](../interface_audio_i2s/example/example_0022/README.md) · [I²C](../interface_digital_i2c/example/example_0611/README.md) · [SPI](../interface_digital_spi/example/example_0263/README.md) |
+| [Component role](../component_role/README.md) | [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0546/README.md) |
 
-### Audio blocks
+[Output filter](#circuit-1) | [Amplifier](#circuit-2) | [Removable](#circuit-3) | [Audio](#circuit-4) | [Castellated](#circuit-5)
+
+<a name="circuit-1"></a>
+### Output filter · FB1 · Ferrite
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Speaker filter](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=96af0a&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [output_filter](../../navigation/functional_block/audio/output_filter/README.md) / [example_0013](../functional_block_audio_output_filter/example/example_0013/README.md) | FB1 Ferrite (unmatched) · FB2 Ferrite (unmatched) · [C6 220pF](https://oom.lt/electronic_capacitor_0402_220_pico_farad) · [C5 220pF](https://oom.lt/electronic_capacitor_0402_220_pico_farad) |
-| [B2 · MAX98357A](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=96af0a&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [example_0025](../functional_block_audio_amplifier/example/example_0025/README.md) | U1 MAX98357A (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [R2 1M](https://oom.lt/electronic_resistor_0402_1000000_ohm) · SJ1 SOLDERJUMPER_2WAY (unmatched) |
+| [B1 · Output filter · FB1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=96af0a&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [output_filter](../../navigation/functional_block/audio/output_filter/README.md) / [example_0013](../functional_block_audio_output_filter/example/example_0013/README.md) | FB1 Ferrite (unmatched) · FB2 Ferrite (unmatched) · [C6 220pF](https://oom.lt/electronic_capacitor_0402_220_pico_farad) · [C5 220pF](https://oom.lt/electronic_capacitor_0402_220_pico_farad) |
 
-### Memory blocks
-
-| Circuit and taxonomy | Components |
-|---|---|
-| [B3 · microSD socket](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=96af0a&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [removable](../../navigation/functional_block/memory/removable/README.md) / [example_0035](../functional_block_memory_removable/example/example_0035/README.md) | X1 MicroSD (unmatched) · [R1 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · [C3 1uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) |
-
-### Connector blocks
+<a name="circuit-2"></a>
+### Amplifier · U1 · MAX98357A
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Audio](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=96af0a&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [audio](../../navigation/functional_block/connector/audio/README.md) / [example_0014](../functional_block_connector_audio/example/example_0014/README.md) | U$12 CON_MOLEX_2P (unmatched) |
-| [B5 · Castellated](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=96af0a&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [castellated](../../navigation/functional_block/connector/castellated/README.md) / [example_0017](../functional_block_connector_castellated/example/example_0017/README.md) | [JP1 HEADER-1X7_CASTEL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) (candidate) |
-| [B6 · Castellated](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=96af0a&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [castellated](../../navigation/functional_block/connector/castellated/README.md) / [example_0018](../functional_block_connector_castellated/example/example_0018/README.md) | [JP3 HEADER-1X7_CASTEL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) (candidate) |
+| [B2 · Amplifier · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=96af0a&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [example_0025](../functional_block_audio_amplifier/example/example_0025/README.md)<br>↳ Local bypass · C1 0.1uF · +5V to GND<br>↳ Local bypass · C2 10uF · +5V to GND | U1 MAX98357A (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [R2 1M](https://oom.lt/electronic_resistor_0402_1000000_ohm) · SJ1 SOLDERJUMPER_2WAY (unmatched) |
+
+<a name="circuit-3"></a>
+### Removable · X1 · MicroSD
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B3 · Removable · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=96af0a&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [removable](../../navigation/functional_block/memory/removable/README.md) / [example_0035](../functional_block_memory_removable/example/example_0035/README.md) | X1 MicroSD (unmatched) · [R1 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · [C3 1uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) |
+
+<a name="circuit-4"></a>
+### Audio · U$12 · CON_MOLEX_2P
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Audio · U$12](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=96af0a&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [audio](../../navigation/functional_block/connector/audio/README.md) / [example_0014](../functional_block_connector_audio/example/example_0014/README.md) | U$12 CON_MOLEX_2P (unmatched) |
+
+<a name="circuit-5"></a>
+### Castellated · 2 × HEADER-1X7_CASTEL
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Castellated · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=96af0a&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [castellated](../../navigation/functional_block/connector/castellated/README.md) / [example_0017](../functional_block_connector_castellated/example/example_0017/README.md) | [JP1 HEADER-1X7_CASTEL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
+| [B6 · Castellated · JP3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=96af0a&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [castellated](../../navigation/functional_block/connector/castellated/README.md) / [example_0018](../functional_block_connector_castellated/example/example_0018/README.md) | [JP3 HEADER-1X7_CASTEL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

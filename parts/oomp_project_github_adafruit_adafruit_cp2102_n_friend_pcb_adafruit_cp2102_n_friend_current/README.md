@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **18 of 20 eligible references (90.0%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 27 other references. The PCB contains 25 footprints. The last render placed 16 component models.
+OOMP matched **18 of 20 eligible references (90.0%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 27 other references. The PCB contains 25 footprints. The last render placed 16 component models. Check model coverage for IC1, X2. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -79,37 +79,54 @@ The last fabrication report lists **73 DRC violations** (17 errors and 56 warnin
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa39e5) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_cp2102_n_friend_pcb_adafruit_cp2102_n_friend_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [usb_uart](../../navigation/board_pattern/usb_uart/README.md) / [adafruit](../../navigation/board_pattern/usb_uart/adafruit/README.md)
+Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [usb_uart](../../navigation/board_pattern/usb_uart/README.md) / [example_0004](../board_pattern_usb_uart/example/example_0004/README.md)
 
-[<img src="oomp_normalized/presentation/module_square.svg" width="440" alt="Adafruit CP2102N Friend modules">](oomp_normalized/presentation/module_square.svg)
+[<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit CP2102N Friend modules">](oomp_normalized/presentation/module_square.svg)
 
-[Connector](#connector-blocks) | [Communication](#communication-blocks) | [Power supply](#power-supply-blocks) | [Indicator](#indicator-blocks)
+| Browse | Evidence on this board |
+|---|---|
+| [Interface](../interface/README.md) | [UART](../interface_digital_uart/example/example_0359/README.md) · [USB data](../interface_digital_usb/example/example_0243/README.md) |
+| [Component role](../component_role/README.md) | [USB-C CC termination resistor](../component_role_connector_usb_cc_termination_resistor/example/example_0061/README.md) · [USB receptacle](../component_role_connector_usb_receptacle/example/example_0188/README.md) · [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/example/example_0548/README.md) · [Indicator LED](../component_role_indicator_led/example/example_0610/README.md) · [Local bypass capacitor](../component_role_power_supply_local_bypass_capacitor/example/example_0613/README.md) |
 
-### Connector blocks
+[USB-C](#circuit-1) | [Usb uart](#circuit-2) | [UART header](#circuit-3) | [Voltage divider](#circuit-4) | [Activity](#circuit-5)
+
+<a name="circuit-1"></a>
+### USB-C · X2 · USB_C
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · USB-C](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa39e5&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [type_c](../../navigation/functional_block/connector/usb/type_c/README.md) / [dual_rd](../../navigation/functional_block/connector/usb/type_c/dual_rd/README.md) / [example_0001](../functional_block_connector_usb_type_c_dual_rd/example/example_0001/README.md) | [X2 USB_C](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin) (candidate) · [R4 5.1K](https://oom.lt/electronic_resistor_0603_5100_ohm) · [R3 5.1K](https://oom.lt/electronic_resistor_0603_5100_ohm) |
-| [B3 · Serial header](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa39e5&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [uart_six](../../navigation/functional_block/connector/header/uart_six/README.md) / [example_0001](../functional_block_connector_header_uart_six/example/example_0001/README.md) | [JP1 FTDI](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
-| [B6 · Side headers](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa39e5&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [modem_control](../../navigation/functional_block/connector/header/modem_control/README.md) / [example_0001](../functional_block_connector_header_modem_control/example/example_0001/README.md) | [JP2 Modem](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) · [JP4 Control](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+| [B1 · USB-C · X2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa39e5&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [type_c](../../navigation/functional_block/connector/usb/type_c/README.md) / [dual_rd](../../navigation/functional_block/connector/usb/type_c/dual_rd/README.md) / [example_0001](../functional_block_connector_usb_type_c_dual_rd/example/example_0001/README.md) | X2 USB_C (unmatched) · [R4 5.1K](https://oom.lt/electronic_resistor_0603_5100_ohm) · [R3 5.1K](https://oom.lt/electronic_resistor_0603_5100_ohm) |
 
-### Communication blocks
+<a name="circuit-2"></a>
+### Usb uart · IC1 · CP2102N-24
 
-| Circuit and taxonomy | Components |
-|---|---|
-| [B2 · CP2102N](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa39e5&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_uart](../../navigation/functional_block/communication/usb_uart/README.md) / [cp2102n](../../navigation/functional_block/communication/usb_uart/cp2102n/README.md) / [example_0001](../functional_block_communication_usb_uart_cp2102n/example/example_0001/README.md) | IC1 CP2102N-24 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C5 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
-
-### Power supply blocks
+A USB-to-UART bridge connects a computer to a serial data interface.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · VBUS sense](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa39e5&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [voltage_divider](../../navigation/functional_block/power_supply/voltage_divider/README.md) / [vbus_detect](../../navigation/functional_block/power_supply/voltage_divider/vbus_detect/README.md) / [example_0001](../functional_block_power_supply_voltage_divider_vbus_detect/example/example_0001/README.md) | [R6 20K](https://oom.lt/electronic_resistor_0603_20000_ohm) · [R5 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) |
+| [B2 · Usb uart · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa39e5&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_uart](../../navigation/functional_block/communication/usb_uart/README.md) / [cp2102n](../../navigation/functional_block/communication/usb_uart/cp2102n/README.md) / [example_0001](../functional_block_communication_usb_uart_cp2102n/example/example_0001/README.md)<br>↳ Local bypass · C1 0.1uF · 3.3V to GND<br>↳ Local bypass · C3 10uF · 3.3V to GND | IC1 CP2102N-24 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C5 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
-### Indicator blocks
+<a name="circuit-3"></a>
+### UART header · 6 pads · 2.54 mm · 8 pads · 2.54 mm
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Activity](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa39e5&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [dual](../../navigation/functional_block/indicator/activity/dual/README.md) / [gpio](../../navigation/functional_block/indicator/activity/dual/gpio/README.md) / [example_0001](../functional_block_indicator_activity_dual_gpio/example/example_0001/README.md) | [D1 RED](https://oom.lt/electronic_led_0603_red) · [R1 20K](https://oom.lt/electronic_resistor_0603_20000_ohm) · [D2 GREEN](https://oom.lt/electronic_led_0603_green) · [R2 20K](https://oom.lt/electronic_resistor_0603_20000_ohm) |
+| [B3 · UART header · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa39e5&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [uart_six](../../navigation/functional_block/connector/header/uart_six/README.md) / [example_0001](../functional_block_connector_header_uart_six/example/example_0001/README.md)<br>JP1 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [uart](../../navigation/functional_block/connector/uart/README.md) / [header](../../navigation/functional_block/connector/uart/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/uart/header/2_54_mm/README.md) | [JP1 FTDI](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
+| [B6 · UART header · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa39e5&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [modem_control](../../navigation/functional_block/connector/header/modem_control/README.md) / [example_0001](../functional_block_connector_header_modem_control/example/example_0001/README.md)<br>JP2 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [uart](../../navigation/functional_block/connector/uart/README.md) / [header](../../navigation/functional_block/connector/uart/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/uart/header/2_54_mm/README.md)<br>JP4 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/gpio/header/2_54_mm/README.md) | [JP2 Modem](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) · [JP4 Control](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) |
+
+<a name="circuit-4"></a>
+### Voltage divider · R6 · 20K
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B4 · Voltage divider · R6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa39e5&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [voltage_divider](../../navigation/functional_block/power_supply/voltage_divider/README.md) / [vbus_detect](../../navigation/functional_block/power_supply/voltage_divider/vbus_detect/README.md) / [example_0001](../functional_block_power_supply_voltage_divider_vbus_detect/example/example_0001/README.md) | [R6 20K](https://oom.lt/electronic_resistor_0603_20000_ohm) · [R5 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) |
+
+<a name="circuit-5"></a>
+### Activity · D1 · RED
+
+| Circuit and taxonomy | Components |
+|---|---|
+| [B5 · Activity · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa39e5&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [dual](../../navigation/functional_block/indicator/activity/dual/README.md) / [gpio](../../navigation/functional_block/indicator/activity/dual/gpio/README.md) / [example_0001](../functional_block_indicator_activity_dual_gpio/example/example_0001/README.md) | [D1 RED](https://oom.lt/electronic_led_0603_red) · [R1 20K](https://oom.lt/electronic_resistor_0603_20000_ohm) · [D2 GREEN](https://oom.lt/electronic_led_0603_green) · [R2 20K](https://oom.lt/electronic_resistor_0603_20000_ohm) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->
