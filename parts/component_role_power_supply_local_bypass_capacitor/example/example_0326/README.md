@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Local bypass capacitor · Spark Fun HX711 Load Cell
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Local bypass capacitor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Local bypass capacitor](../../README.md)
 
 component_role_power_supply_local_bypass_capacitor · example_0326 · 5959c7
 
 Stores charge near an IC supply pin. Proximity suggests an association but cannot prove design intent.
 
-[Board overview](../../../oomp_project_github_sparkfun_hx711_load_cell_amplifier_spark_fun_hx711_load_cell_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout/example/example_0023/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_hx711_load_cell_amplifier_spark_fun_hx711_load_cell_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_hx711_load_cell_amplifier_spark_fun_hx711_load_cell_current/README.md) · [Board pattern](../../../board_pattern_sensor_load_cell/example/example_0005/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_hx711_load_cell_amplifier_spark_fun_hx711_load_cell_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

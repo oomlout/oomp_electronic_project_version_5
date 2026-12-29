@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Indicator LED · Adafruit BMP581 Temperature and Pressure Sensor
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
 
 component_role_indicator_led · example_0863 · ef5e47
 
 Shows power, activity or state.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_bmp5xx_temperature_and_pressure_sensor_pcb_adafruit_bmp581_temperature_and_pressure_sensor_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0307/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_bmp5xx_temperature_and_pressure_sensor_pcb_adafruit_bmp581_temperature_and_pressure_sensor_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_bmp5xx_temperature_and_pressure_sensor_pcb_adafruit_bmp581_temperature_and_pressure_sensor_current/README.md) · [Board pattern](../../../board_pattern_sensor_environmental_atmospheric_pressure/example/example_0027/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_bmp5xx_temperature_and_pressure_sensor_pcb_adafruit_bmp581_temperature_and_pressure_sensor_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

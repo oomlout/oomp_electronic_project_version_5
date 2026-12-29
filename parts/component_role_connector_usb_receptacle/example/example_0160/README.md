@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # USB receptacle · Spark Fun CP2103 Breakout
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Connector circuitry](../../../component_role_connector/README.md) / [USB connection](../../../component_role_connector_usb/README.md) / [USB receptacle](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Connector circuitry](../../../component_role_connector/README.md) / [USB connection](../../../component_role_connector_usb/README.md) / [USB receptacle](../../README.md)
 
 component_role_connector_usb_receptacle · example_0160 · 90b4c5
 

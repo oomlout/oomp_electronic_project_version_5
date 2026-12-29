@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Arduino Uno headers · Micro ATX
 
-[Atlas](../../../../navigation/atlas/README.md) / [Connector standard](../../../connector_standard/README.md) / [Expansion connectors](../../../connector_standard_expansion/README.md) / [Arduino Uno headers](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Connector standard](../../../connector_standard/README.md) / [Expansion connectors](../../../connector_standard_expansion/README.md) / [Arduino Uno headers](../../README.md)
 
 connector_standard_expansion_arduino_uno · example_0028 · db9253
 
 The separated digital, analog and supply header banks on the full-size Arduino layout.
 
-[Board overview](../../../oomp_project_github_sparkfun_stupid_arduinos_micro_atx_current/README.md) · [Board pattern](../../../board_pattern_unclassified_pcb_only/example/example_0031/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_stupid_arduinos_micro_atx_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_stupid_arduinos_micro_atx_current/README.md) · [Board pattern](../../../board_pattern/example/example_0036/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_stupid_arduinos_micro_atx_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 243.84 × 243.84 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

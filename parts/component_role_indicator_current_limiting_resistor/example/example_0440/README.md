@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # LED current-limiting resistor · Adafruit Micro Lipo
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [LED current-limiting resistor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [LED current-limiting resistor](../../README.md)
 
 component_role_indicator_current_limiting_resistor · example_0440 · 88053a
 
 Limits current flowing through an LED.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_micro_lipo_pcb_adafruit_micro_lipo_current/README.md) · [Board pattern](../../../board_pattern_battery_charger/example/example_0014/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_micro_lipo_pcb_adafruit_micro_lipo_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_micro_lipo_pcb_adafruit_micro_lipo_current/README.md) · [Board pattern](../../../board_pattern_power_battery_charger/example/example_0017/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_micro_lipo_pcb_adafruit_micro_lipo_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

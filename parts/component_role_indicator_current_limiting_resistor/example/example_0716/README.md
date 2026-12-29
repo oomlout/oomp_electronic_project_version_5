@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # LED current-limiting resistor · Adafruit ADT7410 STEMMA QT
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [LED current-limiting resistor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [LED current-limiting resistor](../../README.md)
 
 component_role_indicator_current_limiting_resistor · example_0716 · da5691
 
 Limits current flowing through an LED.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_adt7410_pcb_adafruit_adt7410_stemma_qt_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0282/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_adt7410_pcb_adafruit_adt7410_stemma_qt_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_adt7410_pcb_adafruit_adt7410_stemma_qt_current/README.md) · [Board pattern](../../../board_pattern_sensor_temperature_contact/example/example_0012/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_adt7410_pcb_adafruit_adt7410_stemma_qt_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

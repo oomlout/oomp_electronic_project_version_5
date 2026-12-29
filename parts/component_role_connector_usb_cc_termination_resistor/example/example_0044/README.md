@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # USB-C CC termination resistor · Adafruit USB Type C Downstream Breakout
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Connector circuitry](../../../component_role_connector/README.md) / [USB connection](../../../component_role_connector_usb/README.md) / [USB-C CC termination resistor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Connector circuitry](../../../component_role_connector/README.md) / [USB connection](../../../component_role_connector_usb/README.md) / [USB-C CC termination resistor](../../README.md)
 
 component_role_connector_usb_cc_termination_resistor · example_0044 · 6ac7f5
 
 Biases a configuration channel for connection detection.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_usb_c_downstream_breakout_adafruit_usb_type_c_downstream_breakout_current/README.md) · [Board pattern](../../../board_pattern_passive_adapter_usb/example/example_0005/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_usb_c_downstream_breakout_adafruit_usb_type_c_downstream_breakout_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_usb_c_downstream_breakout_adafruit_usb_type_c_downstream_breakout_current/README.md) · [Board pattern](../../../board_pattern_adapter_usb/example/example_0005/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_usb_c_downstream_breakout_adafruit_usb_type_c_downstream_breakout_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

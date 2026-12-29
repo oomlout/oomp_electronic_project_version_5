@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C bus pull-up resistor · DS1307 Rev B
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Bus configuration](../../../component_role_communication/README.md) / [I²C configuration](../../../component_role_communication_i2c/README.md) / [I²C bus pull-up resistor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Bus configuration](../../../component_role_communication/README.md) / [I²C configuration](../../../component_role_communication_i2c/README.md) / [I²C bus pull-up resistor](../../README.md)
 
 component_role_communication_i2c_bus_pull_up_resistor · example_0083 · 2ca178
 
 Returns an open-drain bus line to its high state.
 
-[Board overview](../../../oomp_project_github_adafruit_ds1307_breakout_board_ds1307_rev_b_current/README.md) · [Board pattern](../../../board_pattern_clock_realtime_i2c/example/example_0003/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_ds1307_breakout_board_ds1307_rev_b_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_ds1307_breakout_board_ds1307_rev_b_current/README.md) · [Board pattern](../../../board_pattern_clock_realtime/example/example_0006/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_ds1307_breakout_board_ds1307_rev_b_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

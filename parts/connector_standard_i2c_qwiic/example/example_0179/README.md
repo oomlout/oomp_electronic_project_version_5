@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Qwiic · SparkFun OpenScale - IoT
 
-[Atlas](../../../../navigation/atlas/README.md) / [Connector standard](../../../connector_standard/README.md) / [I²C connectors](../../../connector_standard_i2c/README.md) / [Qwiic](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Connector standard](../../../connector_standard/README.md) / [I²C connectors](../../../connector_standard_i2c/README.md) / [Qwiic](../../README.md)
 
 connector_standard_i2c_qwiic · example_0179 · b49130
 
 Named Qwiic connections on an I²C bus. Check the four contacts against the mating cable.
 
-[Board overview](../../../oomp_project_github_sparkfun_spark_fun_open_scale_io_t_spark_fun_open_scale_bt_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_load_cell/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spark_fun_open_scale_io_t_spark_fun_open_scale_bt_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_spark_fun_open_scale_io_t_spark_fun_open_scale_bt_current/README.md) · [Board pattern](../../../board_pattern_sensor_load_cell/example/example_0008/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spark_fun_open_scale_io_t_spark_fun_open_scale_bt_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 55.88 × 46.99 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

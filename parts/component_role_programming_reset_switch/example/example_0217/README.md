@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Reset switch · XBee Explorer USB
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Reset and programming](../../../component_role_programming/README.md) / [Reset switch](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Reset and programming](../../../component_role_programming/README.md) / [Reset switch](../../README.md)
 
 component_role_programming_reset_switch · example_0217 · ab2406
 

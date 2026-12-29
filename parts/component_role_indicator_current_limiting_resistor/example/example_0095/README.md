@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # LED current-limiting resistor · Lily Pad Rainbow LED
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [LED current-limiting resistor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [LED current-limiting resistor](../../README.md)
 
 component_role_indicator_current_limiting_resistor · example_0095 · 1e7d3b
 
 Limits current flowing through an LED.
 
-[Board overview](../../../oomp_project_github_sparkfun_lily_pad_led_rainbow_lily_pad_rainbow_led_current/README.md) · [Board pattern](../../../board_pattern_lighting_sewable/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_lily_pad_led_rainbow_lily_pad_rainbow_led_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_lily_pad_led_rainbow_lily_pad_rainbow_led_current/README.md) · [Board pattern](../../../board_pattern_lighting/example/example_0017/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_lily_pad_led_rainbow_lily_pad_rainbow_led_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

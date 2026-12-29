@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Qwiic · Spark Fun Color Sensor OPT4048
 
-[Atlas](../../../../navigation/atlas/README.md) / [Connector standard](../../../connector_standard/README.md) / [I²C connectors](../../../connector_standard_i2c/README.md) / [Qwiic](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Connector standard](../../../connector_standard/README.md) / [I²C connectors](../../../connector_standard_i2c/README.md) / [Qwiic](../../README.md)
 
 connector_standard_i2c_qwiic · example_0105 · 6d421f
 
 Named Qwiic connections on an I²C bus. Check the four contacts against the mating cable.
 
-[Board overview](../../../oomp_project_github_sparkfun_spark_fun_tristimulus_color_sensor_opt4048_spark_fun_color_sensor_opt4048_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0132/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spark_fun_tristimulus_color_sensor_opt4048_spark_fun_color_sensor_opt4048_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_spark_fun_tristimulus_color_sensor_opt4048_spark_fun_color_sensor_opt4048_current/README.md) · [Board pattern](../../../board_pattern_sensor_optical_colour/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spark_fun_tristimulus_color_sensor_opt4048_spark_fun_color_sensor_opt4048_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 25.4 × 25.4 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

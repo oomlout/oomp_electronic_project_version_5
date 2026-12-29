@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Raspberry Pi 40-pin · Adafruit Speaker Bonnet Original
 
-[Atlas](../../../../navigation/atlas/README.md) / [Connector standard](../../../connector_standard/README.md) / [Expansion connectors](../../../connector_standard_expansion/README.md) / [Raspberry Pi 40-pin](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Connector standard](../../../connector_standard/README.md) / [Expansion connectors](../../../connector_standard_expansion/README.md) / [Raspberry Pi 40-pin](../../README.md)
 
 connector_standard_expansion_raspberry_pi_40_pin · example_0015 · 6f5c5e
 

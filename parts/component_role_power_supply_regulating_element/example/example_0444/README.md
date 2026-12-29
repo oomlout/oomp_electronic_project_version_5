@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Regulating element · Spectacle Button Board
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Regulating element](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Regulating element](../../README.md)
 
 component_role_power_supply_regulating_element · example_0444 · 8e354e
 
 Maintains the output rail as the load changes.
 
-[Board overview](../../../oomp_project_github_sparkfun_spectacle_button_input_board_spectacle_button_board_current/README.md) · [Board pattern](../../../board_pattern_input/example/example_0019/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spectacle_button_input_board_spectacle_button_board_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_spectacle_button_input_board_spectacle_button_board_current/README.md) · [Board pattern](../../../board_pattern_input_button/example/example_0007/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spectacle_button_input_board_spectacle_button_board_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

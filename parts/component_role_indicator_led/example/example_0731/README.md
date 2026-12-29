@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Indicator LED · Spark Fun Proto Snap Lily Twinkle
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
 
 component_role_indicator_led · example_0731 · c6a3c4
 
 Shows power, activity or state.
 
-[Board overview](../../../oomp_project_github_sparkfun_lily_twinkle_proto_snap_spark_fun_proto_snap_lily_twinkle_current/README.md) · [Board pattern](../../../board_pattern_wearable_indicator/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_lily_twinkle_proto_snap_spark_fun_proto_snap_lily_twinkle_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_lily_twinkle_proto_snap_spark_fun_proto_snap_lily_twinkle_current/README.md) · [Board pattern](../../../board_pattern_lighting/example/example_0028/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_lily_twinkle_proto_snap_spark_fun_proto_snap_lily_twinkle_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

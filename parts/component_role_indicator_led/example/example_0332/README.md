@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Indicator LED · cryptocape
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
 
 component_role_indicator_led · example_0332 · 5ced6c
 
 Shows power, activity or state.
 
-[Board overview](../../../oomp_project_github_sparkfun_crypto_cape_cryptocape_current/README.md) · [Board pattern](../../../board_pattern_shield_security/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_crypto_cape_cryptocape_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_crypto_cape_cryptocape_current/README.md) · [Board pattern](../../../board_pattern_security/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_crypto_cape_cryptocape_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

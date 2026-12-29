@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Input bypass capacitor · Adafruit Wii Nunchuck Breakout Adapter
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Input bypass capacitor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Input bypass capacitor](../../README.md)
 
 component_role_power_supply_input_bypass_capacitor · example_0048 · 149ef8
 

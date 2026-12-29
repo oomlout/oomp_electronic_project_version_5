@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Indicator LED · Spark Fun Qwiic 12 Bit ADC 4 Channel ADS1015
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
 
 component_role_indicator_led · example_0851 · edd1bf
 
 Shows power, activity or state.
 
-[Board overview](../../../oomp_project_github_sparkfun_spark_fun_qwiic_12_bit_adc_4_channel_ads1015_spark_fun_qwiic_12_bit_adc_4_channel_ads1015_current/README.md) · [Board pattern](../../../board_pattern_analog_converter/example/example_0003/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spark_fun_qwiic_12_bit_adc_4_channel_ads1015_spark_fun_qwiic_12_bit_adc_4_channel_ads1015_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_spark_fun_qwiic_12_bit_adc_4_channel_ads1015_spark_fun_qwiic_12_bit_adc_4_channel_ads1015_current/README.md) · [Board pattern](../../../board_pattern_analog_adc/example/example_0015/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spark_fun_qwiic_12_bit_adc_4_channel_ads1015_spark_fun_qwiic_12_bit_adc_4_channel_ads1015_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

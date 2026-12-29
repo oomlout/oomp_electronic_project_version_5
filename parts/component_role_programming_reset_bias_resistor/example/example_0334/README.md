@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Reset bias resistor · SparkFun Fingerprint Sensor - FPC2534 (Qwiic)
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Reset and programming](../../../component_role_programming/README.md) / [Reset bias resistor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Reset and programming](../../../component_role_programming/README.md) / [Reset bias resistor](../../README.md)
 
 component_role_programming_reset_bias_resistor · example_0334 · eea23a
 

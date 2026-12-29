@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Arduino Uno headers · Spark Fun MIDI Shield
 
-[Atlas](../../../../navigation/atlas/README.md) / [Connector standard](../../../connector_standard/README.md) / [Expansion connectors](../../../connector_standard_expansion/README.md) / [Arduino Uno headers](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Connector standard](../../../connector_standard/README.md) / [Expansion connectors](../../../connector_standard_expansion/README.md) / [Arduino Uno headers](../../README.md)
 
 connector_standard_expansion_arduino_uno · example_0008 · 2528e1
 

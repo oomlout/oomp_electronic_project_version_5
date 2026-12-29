@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Indicator LED · ft231x breakout
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
 
 component_role_indicator_led · example_0315 · 597d60
 
 Shows power, activity or state.
 
-[Board overview](../../../oomp_project_github_sparkfun_ft231_x_breakout_ft231x_breakout_current/README.md) · [Board pattern](../../../board_pattern_usb_uart/example/example_0003/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_ft231_x_breakout_ft231x_breakout_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_ft231_x_breakout_ft231x_breakout_current/README.md) · [Board pattern](../../../board_pattern_interface_usb_uart/example/example_0016/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_ft231_x_breakout_ft231x_breakout_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

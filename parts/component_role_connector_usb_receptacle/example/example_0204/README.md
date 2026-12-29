@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # USB receptacle · Breakout Board for USB micro B
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Connector circuitry](../../../component_role_connector/README.md) / [USB connection](../../../component_role_connector_usb/README.md) / [USB receptacle](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Connector circuitry](../../../component_role_connector/README.md) / [USB connection](../../../component_role_connector_usb/README.md) / [USB receptacle](../../README.md)
 
 component_role_connector_usb_receptacle · example_0204 · b4374c
 
 Provides the physical USB connection.
 
-[Board overview](../../../oomp_project_github_sparkfun_usb_micro_b_breakout_board_breakout_board_for_usb_micro_b_current/README.md) · [Board pattern](../../../board_pattern_passive_adapter_usb/example/example_0007/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_usb_micro_b_breakout_board_breakout_board_for_usb_micro_b_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_usb_micro_b_breakout_board_breakout_board_for_usb_micro_b_current/README.md) · [Board pattern](../../../board_pattern_adapter_usb/example/example_0007/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_usb_micro_b_breakout_board_breakout_board_for_usb_micro_b_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Arduino Uno · lte cat m1 shield sara r4
 
-[Atlas](../../../../navigation/atlas/README.md) / [Form factor](../../../form_factor/README.md) / [Arduino formats](../../../form_factor_arduino/README.md) / [Arduino Uno](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Form factor](../../../form_factor/README.md) / [Arduino formats](../../../form_factor_arduino/README.md) / [Arduino Uno](../../README.md)
 
 form_factor_arduino_uno · example_0030 · e20525
 

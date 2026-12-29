@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Reset switch · Adafruit Terminal Pi Cowbell for Pico
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Reset and programming](../../../component_role_programming/README.md) / [Reset switch](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Reset and programming](../../../component_role_programming/README.md) / [Reset switch](../../README.md)
 
 component_role_programming_reset_switch · example_0122 · 5d81ff
 

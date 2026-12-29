@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Qwiic · Red VThing Plus
 
-[Atlas](../../../../navigation/atlas/README.md) / [Connector standard](../../../connector_standard/README.md) / [I²C connectors](../../../connector_standard_i2c/README.md) / [Qwiic](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Connector standard](../../../connector_standard/README.md) / [I²C connectors](../../../connector_standard_i2c/README.md) / [Qwiic](../../README.md)
 
 connector_standard_i2c_qwiic · example_0167 · a80b4f
 
 Named Qwiic connections on an I²C bus. Check the four contacts against the mating cable.
 
-[Board overview](../../../oomp_project_github_sparkfun_spark_fun_red_v_thing_plus_red_vthing_plus_current/README.md) · [Board pattern](../../../board_pattern_mcu_breakout/example/example_0017/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spark_fun_red_v_thing_plus_red_vthing_plus_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_spark_fun_red_v_thing_plus_red_vthing_plus_current/README.md) · [Board pattern](../../../board_pattern_mcu_fe310/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spark_fun_red_v_thing_plus_red_vthing_plus_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 58.42 × 22.86 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

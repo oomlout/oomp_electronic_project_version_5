@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Regulating element · LIS3 MDL + LSM6 DS3
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Regulating element](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Regulating element](../../README.md)
 
 component_role_power_supply_regulating_element · example_0060 · 130393
 
 Maintains the output rail as the load changes.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_lsm6_ds3_tr_c_lis3_mdl_pcb_lis3_mdl_lsm6_ds3_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0026/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_lsm6_ds3_tr_c_lis3_mdl_pcb_lis3_mdl_lsm6_ds3_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_lsm6_ds3_tr_c_lis3_mdl_pcb_lis3_mdl_lsm6_ds3_current/README.md) · [Board pattern](../../../board_pattern_sensor_motion_imu_nine_axis/example/example_0004/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_lsm6_ds3_tr_c_lis3_mdl_pcb_lis3_mdl_lsm6_ds3_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Local bypass capacitor · Adafruit 50pin to 40pin TFT with AR1100 Adapter
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Local bypass capacitor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Local bypass capacitor](../../README.md)
 
 component_role_power_supply_local_bypass_capacitor · example_0570 · 9d2db0
 
 Stores charge near an IC supply pin. Proximity suggests an association but cannot prove design intent.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_50pin_to_40pin_tft_with_ar1100_adapter_pcb_adafruit_50pin_to_40pin_tft_with_ar1100_adapter_current/README.md) · [Board pattern](../../../board_pattern_display_adapter_parallel/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_50pin_to_40pin_tft_with_ar1100_adapter_pcb_adafruit_50pin_to_40pin_tft_with_ar1100_adapter_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_50pin_to_40pin_tft_with_ar1100_adapter_pcb_adafruit_50pin_to_40pin_tft_with_ar1100_adapter_current/README.md) · [Board pattern](../../../board_pattern_display_tft/example/example_0028/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_50pin_to_40pin_tft_with_ar1100_adapter_pcb_adafruit_50pin_to_40pin_tft_with_ar1100_adapter_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

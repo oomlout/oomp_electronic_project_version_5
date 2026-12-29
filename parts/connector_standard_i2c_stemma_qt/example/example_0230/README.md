@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # STEMMA QT · Adafruit Pi Cowbell HSTX DVI
 
-[Atlas](../../../../navigation/atlas/README.md) / [Connector standard](../../../connector_standard/README.md) / [I²C connectors](../../../connector_standard_i2c/README.md) / [STEMMA QT](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Connector standard](../../../connector_standard/README.md) / [I²C connectors](../../../connector_standard_i2c/README.md) / [STEMMA QT](../../README.md)
 
 connector_standard_i2c_stemma_qt · example_0230 · e1d9e5
 
 Named STEMMA QT connections carrying I²C and power. Verify connector order and board voltage limits.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_pi_cow_bell_hstx_dvi_output_pcb_adafruit_pi_cowbell_hstx_dvi_current/README.md) · [Board pattern](../../../board_pattern_host_shield_dvi/example/example_0003/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_pi_cow_bell_hstx_dvi_output_pcb_adafruit_pi_cowbell_hstx_dvi_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_pi_cow_bell_hstx_dvi_output_pcb_adafruit_pi_cowbell_hstx_dvi_current/README.md) · [Board pattern](../../../board_pattern_display_dvi/example/example_0008/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_pi_cow_bell_hstx_dvi_output_pcb_adafruit_pi_cowbell_hstx_dvi_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 52.07 × 20.32 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

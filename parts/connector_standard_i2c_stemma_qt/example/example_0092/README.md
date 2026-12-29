@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # STEMMA QT · Adafruit Terminal Block BFF
 
-[Atlas](../../../../navigation/atlas/README.md) / [Connector standard](../../../connector_standard/README.md) / [I²C connectors](../../../connector_standard_i2c/README.md) / [STEMMA QT](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Connector standard](../../../connector_standard/README.md) / [I²C connectors](../../../connector_standard_i2c/README.md) / [STEMMA QT](../../README.md)
 
 connector_standard_i2c_stemma_qt · example_0092 · 5586cc
 
 Named STEMMA QT connections carrying I²C and power. Verify connector order and board voltage limits.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_terminal_block_bff_pcb_adafruit_terminal_block_bff_current/README.md) · [Board pattern](../../../board_pattern_battery_charger_terminal_breakout/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_terminal_block_bff_pcb_adafruit_terminal_block_bff_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_terminal_block_bff_pcb_adafruit_terminal_block_bff_current/README.md) · [Board pattern](../../../board_pattern_power_battery_charger/example/example_0011/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_terminal_block_bff_pcb_adafruit_terminal_block_bff_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 43.18 × 30.48 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Indicator LED · Spark Fun Qwiic To F Imager VL53 L5 CX
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
 
 component_role_indicator_led · example_0892 · f7782f
 
 Shows power, activity or state.
 
-[Board overview](../../../oomp_project_github_sparkfun_spark_fun_qwiic_to_f_imager_vl53_l5_cx_spark_fun_qwiic_to_f_imager_vl53_l5_cx_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0319/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spark_fun_qwiic_to_f_imager_vl53_l5_cx_spark_fun_qwiic_to_f_imager_vl53_l5_cx_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_spark_fun_qwiic_to_f_imager_vl53_l5_cx_spark_fun_qwiic_to_f_imager_vl53_l5_cx_current/README.md) · [Board pattern](../../../board_pattern_sensor_optical_distance_time_of_flight/example/example_0020/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spark_fun_qwiic_to_f_imager_vl53_l5_cx_spark_fun_qwiic_to_f_imager_vl53_l5_cx_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

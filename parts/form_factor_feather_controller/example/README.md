@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Feather controller examples
 
-[Atlas](../../../navigation/atlas/README.md) / [Form factor](../../form_factor/README.md) / [Feather formats](../../form_factor_feather/README.md) / [Feather controller](../README.md)
+[Navigation](../../../navigation/README.md) / [Form factor](../../form_factor/README.md) / [Feather formats](../../form_factor_feather/README.md) / [Feather controller](../README.md)
 
 The processor board provides the host side of the Feather expansion headers.
 

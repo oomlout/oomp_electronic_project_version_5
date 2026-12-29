@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Feather controller · Adafruit Feather 32u4 Bluefruit LE
 
-[Atlas](../../../../navigation/atlas/README.md) / [Form factor](../../../form_factor/README.md) / [Feather formats](../../../form_factor_feather/README.md) / [Feather controller](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Form factor](../../../form_factor/README.md) / [Feather formats](../../../form_factor_feather/README.md) / [Feather controller](../../README.md)
 
 form_factor_feather_controller · example_0030 · cfb632
 
 The processor board provides the host side of the Feather expansion headers.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_feather_32u4_bluefruit_le_pcb_adafruit_feather_32u4_bluefruit_le_current/README.md) · [Board pattern](../../../board_pattern_mcu_breakout_avr/example/example_0027/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_feather_32u4_bluefruit_le_pcb_adafruit_feather_32u4_bluefruit_le_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_feather_32u4_bluefruit_le_pcb_adafruit_feather_32u4_bluefruit_le_current/README.md) · [Board pattern](../../../board_pattern_mcu_avr/example/example_0052/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_feather_32u4_bluefruit_le_pcb_adafruit_feather_32u4_bluefruit_le_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 50.8 × 22.86 mm. The outline follows the saved PCB geometry.
 

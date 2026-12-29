@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Local bypass capacitor · Spark Fun TMP102 Qwiic
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Local bypass capacitor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Local bypass capacitor](../../README.md)
 
 component_role_power_supply_local_bypass_capacitor · example_0637 · ae3aed
 
 Stores charge near an IC supply pin. Proximity suggests an association but cannot prove design intent.
 
-[Board overview](../../../oomp_project_github_sparkfun_temperature_sensor_tmp102_qwiic_spark_fun_tmp102_qwiic_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0227/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_temperature_sensor_tmp102_qwiic_spark_fun_tmp102_qwiic_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_temperature_sensor_tmp102_qwiic_spark_fun_tmp102_qwiic_current/README.md) · [Board pattern](../../../board_pattern_sensor_temperature_contact/example/example_0008/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_temperature_sensor_tmp102_qwiic_spark_fun_tmp102_qwiic_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Reset switch · Gemma M0 Py Con
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Reset and programming](../../../component_role_programming/README.md) / [Reset switch](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Reset and programming](../../../component_role_programming/README.md) / [Reset switch](../../README.md)
 
 component_role_programming_reset_switch · example_0218 · ab3b8c
 
 Lets the user drive a reset input to its asserted level.
 
-[Board overview](../../../oomp_project_github_adafruit_circuit_python_badge_readme_gemma_m0_py_con_current/README.md) · [Board pattern](../../../board_pattern_mcu_breakout_wearable/example/example_0005/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_circuit_python_badge_readme_gemma_m0_py_con_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_circuit_python_badge_readme_gemma_m0_py_con_current/README.md) · [Board pattern](../../../board_pattern_mcu_samd/example/example_0016/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_circuit_python_badge_readme_gemma_m0_py_con_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

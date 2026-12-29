@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # STEMMA QT · Adafruit ADG729 Dual 1 to 4 Analog Switch
 
-[Atlas](../../../../navigation/atlas/README.md) / [Connector standard](../../../connector_standard/README.md) / [I²C connectors](../../../connector_standard_i2c/README.md) / [STEMMA QT](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Connector standard](../../../connector_standard/README.md) / [I²C connectors](../../../connector_standard_i2c/README.md) / [STEMMA QT](../../README.md)
 
 connector_standard_i2c_stemma_qt · example_0089 · 4fa532
 

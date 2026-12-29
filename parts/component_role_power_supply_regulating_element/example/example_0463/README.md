@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Regulating element · Spark Fun Mini FET Shield
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Regulating element](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Regulating element](../../README.md)
 
 component_role_power_supply_regulating_element · example_0463 · 939aad
 
 Maintains the output rail as the load changes.
 
-[Board overview](../../../oomp_project_github_sparkfun_mini_fet_shield_spark_fun_mini_fet_shield_current/README.md) · [Board pattern](../../../board_pattern_driver_shield_mosfet/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_mini_fet_shield_spark_fun_mini_fet_shield_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_mini_fet_shield_spark_fun_mini_fet_shield_current/README.md) · [Board pattern](../../../board_pattern_drive_mosfet/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_mini_fet_shield_spark_fun_mini_fet_shield_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

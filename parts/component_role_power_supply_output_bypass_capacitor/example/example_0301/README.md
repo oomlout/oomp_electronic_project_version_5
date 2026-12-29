@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Output bypass capacitor · Adafruit TS3 USB30 USB 1 to 2 Switch
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Output bypass capacitor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Output bypass capacitor](../../README.md)
 
 component_role_power_supply_output_bypass_capacitor · example_0301 · 7c4382
 
 Supplies short load transients on the output side.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_ts3_usb30_pcb_adafruit_ts3_usb30_usb_1_to_2_switch_current/README.md) · [Board pattern](../../../board_pattern_usb_switch/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_ts3_usb30_pcb_adafruit_ts3_usb30_usb_1_to_2_switch_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_ts3_usb30_pcb_adafruit_ts3_usb30_usb_1_to_2_switch_current/README.md) · [Board pattern](../../../board_pattern_interface_usb_switch/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_ts3_usb30_pcb_adafruit_ts3_usb30_usb_1_to_2_switch_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

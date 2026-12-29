@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Input bypass capacitor · Adafruit HTS221
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Input bypass capacitor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Input bypass capacitor](../../README.md)
 
 component_role_power_supply_input_bypass_capacitor · example_0422 · b94c7d
 
 Provides local charge at the supply input.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_hts221_pcb_adafruit_hts221_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0248/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_hts221_pcb_adafruit_hts221_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_hts221_pcb_adafruit_hts221_current/README.md) · [Board pattern](../../../board_pattern_sensor_environmental_humidity/example/example_0014/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_hts221_pcb_adafruit_hts221_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

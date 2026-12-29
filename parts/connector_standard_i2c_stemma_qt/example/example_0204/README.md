@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # STEMMA QT · Adafruit PC Joystick seesaw Breakout
 
-[Atlas](../../../../navigation/atlas/README.md) / [Connector standard](../../../connector_standard/README.md) / [I²C connectors](../../../connector_standard_i2c/README.md) / [STEMMA QT](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Connector standard](../../../connector_standard/README.md) / [I²C connectors](../../../connector_standard_i2c/README.md) / [STEMMA QT](../../README.md)
 
 connector_standard_i2c_stemma_qt · example_0204 · c39d42
 
 Named STEMMA QT connections carrying I²C and power. Verify connector order and board voltage limits.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_pc_joystick_to_seesaw_pcb_adafruit_pc_joystick_seesaw_breakout_current/README.md) · [Board pattern](../../../board_pattern_input_joystick_i2c/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_pc_joystick_to_seesaw_pcb_adafruit_pc_joystick_seesaw_breakout_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_pc_joystick_to_seesaw_pcb_adafruit_pc_joystick_seesaw_breakout_current/README.md) · [Board pattern](../../../board_pattern_input_joystick/example/example_0006/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_pc_joystick_to_seesaw_pcb_adafruit_pc_joystick_seesaw_breakout_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 40.64 × 25.4 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

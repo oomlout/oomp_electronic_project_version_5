@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Reset bias resistor · Qwiic LED Stick
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Reset and programming](../../../component_role_programming/README.md) / [Reset bias resistor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Reset and programming](../../../component_role_programming/README.md) / [Reset bias resistor](../../README.md)
 
 component_role_programming_reset_bias_resistor · example_0108 · 4eefaa
 
 Sets the reset line's resting voltage.
 
-[Board overview](../../../oomp_project_github_sparkfun_spark_fun_qwiic_led_stick_qwiic_led_stick_current/README.md) · [Board pattern](../../../board_pattern_lighting_controller_i2c/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spark_fun_qwiic_led_stick_qwiic_led_stick_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_spark_fun_qwiic_led_stick_qwiic_led_stick_current/README.md) · [Board pattern](../../../board_pattern_lighting_addressable_led/example/example_0018/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spark_fun_qwiic_led_stick_qwiic_led_stick_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

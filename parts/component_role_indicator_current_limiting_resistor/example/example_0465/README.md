@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # LED current-limiting resistor · Spark Fun Micro Pressure Sensor
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [LED current-limiting resistor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [LED current-limiting resistor](../../README.md)
 
 component_role_indicator_current_limiting_resistor · example_0465 · 900173
 
 Limits current flowing through an LED.
 
-[Board overview](../../../oomp_project_github_sparkfun_micro_pressure_sensor_spark_fun_micro_pressure_sensor_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0176/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_micro_pressure_sensor_spark_fun_micro_pressure_sensor_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_micro_pressure_sensor_spark_fun_micro_pressure_sensor_current/README.md) · [Board pattern](../../../board_pattern_sensor_environmental_fluid_pressure/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_micro_pressure_sensor_spark_fun_micro_pressure_sensor_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

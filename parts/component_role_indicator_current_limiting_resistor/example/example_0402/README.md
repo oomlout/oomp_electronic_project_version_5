@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # LED current-limiting resistor · Adafruit TSSP77038 IR Demodulator Breakout
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [LED current-limiting resistor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [LED current-limiting resistor](../../README.md)
 
 component_role_indicator_current_limiting_resistor · example_0402 · 7e0ec4
 
 Limits current flowing through an LED.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_tssp77038_ir_demodulator_breakout_pcb_adafruit_tssp77038_ir_demodulator_breakout_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout/example/example_0036/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_tssp77038_ir_demodulator_breakout_pcb_adafruit_tssp77038_ir_demodulator_breakout_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_tssp77038_ir_demodulator_breakout_pcb_adafruit_tssp77038_ir_demodulator_breakout_current/README.md) · [Board pattern](../../../board_pattern_sensor_optical_infrared_receiver/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_tssp77038_ir_demodulator_breakout_pcb_adafruit_tssp77038_ir_demodulator_breakout_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

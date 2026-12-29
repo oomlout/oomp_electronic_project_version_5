@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Input bypass capacitor
 
-[Atlas](../../navigation/atlas/README.md) / [Component role](../component_role/README.md) / [Supply and bypass](../component_role_power_supply/README.md) / [Input bypass capacitor](README.md)
+[Navigation](../../navigation/README.md) / [Component role](../component_role/README.md) / [Supply and bypass](../component_role_power_supply/README.md) / [Input bypass capacitor](README.md)
 
 Provides local charge at the supply input.
 

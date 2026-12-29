@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Input bypass capacitor · LCD TFT Breakout 1in8 128x160
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Input bypass capacitor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Input bypass capacitor](../../README.md)
 
 component_role_power_supply_input_bypass_capacitor · example_0297 · 82a1da
 
 Provides local charge at the supply input.
 
-[Board overview](../../../oomp_project_github_sparkfun_lcd_tft_breakout_1in8_128x160_lcd_tft_breakout_1in8_128x160_current/README.md) · [Board pattern](../../../board_pattern_display_breakout_spi/example/example_0024/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_lcd_tft_breakout_1in8_128x160_lcd_tft_breakout_1in8_128x160_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_lcd_tft_breakout_1in8_128x160_lcd_tft_breakout_1in8_128x160_current/README.md) · [Board pattern](../../../board_pattern_display_tft/example/example_0025/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_lcd_tft_breakout_1in8_128x160_lcd_tft_breakout_1in8_128x160_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

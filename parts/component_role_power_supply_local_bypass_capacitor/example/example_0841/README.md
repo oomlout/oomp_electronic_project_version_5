@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Local bypass capacitor · Particulate Matter Sensor BMV080
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Local bypass capacitor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Local bypass capacitor](../../README.md)
 
 component_role_power_supply_local_bypass_capacitor · example_0841 · eb536c
 
 Stores charge near an IC supply pin. Proximity suggests an association but cannot prove design intent.
 
-[Board overview](../../../oomp_project_github_sparkfun_spark_fun_particulate_matter_sensor_breakout_bmv080_particulate_matter_bmv080_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0306/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spark_fun_particulate_matter_sensor_breakout_bmv080_particulate_matter_bmv080_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_spark_fun_particulate_matter_sensor_breakout_bmv080_particulate_matter_bmv080_current/README.md) · [Board pattern](../../../board_pattern_sensor_environmental_particulate_matter/example/example_0003/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spark_fun_particulate_matter_sensor_breakout_bmv080_particulate_matter_bmv080_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

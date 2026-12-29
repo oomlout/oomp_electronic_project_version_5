@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Qwiic · CAP1203
 
-[Atlas](../../../../navigation/atlas/README.md) / [Connector standard](../../../connector_standard/README.md) / [I²C connectors](../../../connector_standard_i2c/README.md) / [Qwiic](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Connector standard](../../../connector_standard/README.md) / [I²C connectors](../../../connector_standard_i2c/README.md) / [Qwiic](../../README.md)
 
 connector_standard_i2c_qwiic · example_0040 · 25b6d0
 

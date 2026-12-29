@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Regulating element · Adafruit 1.47in 320x172 Round Rectangle TFT
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Regulating element](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Regulating element](../../README.md)
 
 component_role_power_supply_regulating_element · example_0590 · b8ff7a
 
 Maintains the output rail as the load changes.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_1_47in_320x172_round_rectangle_tft_pcb_adafruit_1_47in_320x172_round_rectangle_tft_current/README.md) · [Board pattern](../../../board_pattern_display_breakout_spi/example/example_0028/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_1_47in_320x172_round_rectangle_tft_pcb_adafruit_1_47in_320x172_round_rectangle_tft_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_1_47in_320x172_round_rectangle_tft_pcb_adafruit_1_47in_320x172_round_rectangle_tft_current/README.md) · [Board pattern](../../../board_pattern_display_tft/example/example_0034/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_1_47in_320x172_round_rectangle_tft_pcb_adafruit_1_47in_320x172_round_rectangle_tft_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

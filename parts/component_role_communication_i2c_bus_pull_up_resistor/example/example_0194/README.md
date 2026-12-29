@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C bus pull-up resistor · Digital Temperature Sensor Breakout TMP102
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Bus configuration](../../../component_role_communication/README.md) / [I²C configuration](../../../component_role_communication_i2c/README.md) / [I²C bus pull-up resistor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Bus configuration](../../../component_role_communication/README.md) / [I²C configuration](../../../component_role_communication_i2c/README.md) / [I²C bus pull-up resistor](../../README.md)
 
 component_role_communication_i2c_bus_pull_up_resistor · example_0194 · 69f007
 
 Returns an open-drain bus line to its high state.
 
-[Board overview](../../../oomp_project_github_sparkfun_digital_temperature_sensor_breakout_tmp102_digital_temperature_sensor_breakout_tmp102_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0125/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_digital_temperature_sensor_breakout_tmp102_digital_temperature_sensor_breakout_tmp102_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_digital_temperature_sensor_breakout_tmp102_digital_temperature_sensor_breakout_tmp102_current/README.md) · [Board pattern](../../../board_pattern_sensor_temperature_contact/example/example_0007/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_digital_temperature_sensor_breakout_tmp102_digital_temperature_sensor_breakout_tmp102_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

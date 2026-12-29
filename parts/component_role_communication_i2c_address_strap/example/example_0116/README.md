@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Address strap · Adafruit ICM20948
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Bus configuration](../../../component_role_communication/README.md) / [I²C configuration](../../../component_role_communication_i2c/README.md) / [Address strap](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Bus configuration](../../../component_role_communication/README.md) / [I²C configuration](../../../component_role_communication_i2c/README.md) / [Address strap](../../README.md)
 
 component_role_communication_i2c_address_strap · example_0116 · bc601f
 
 Selects a hardware bus address.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_icm20948_pcb_adafruit_icm20948_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0253/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_icm20948_pcb_adafruit_icm20948_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_icm20948_pcb_adafruit_icm20948_current/README.md) · [Board pattern](../../../board_pattern_sensor_motion_imu_nine_axis/example/example_0016/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_icm20948_pcb_adafruit_icm20948_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

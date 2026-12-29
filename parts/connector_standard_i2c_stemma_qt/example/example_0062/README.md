@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # STEMMA QT · Adafruit OLED 128x32 Mono I2 C STEMMA QT
 
-[Atlas](../../../../navigation/atlas/README.md) / [Connector standard](../../../connector_standard/README.md) / [I²C connectors](../../../connector_standard_i2c/README.md) / [STEMMA QT](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Connector standard](../../../connector_standard/README.md) / [I²C connectors](../../../connector_standard_i2c/README.md) / [STEMMA QT](../../README.md)
 
 connector_standard_i2c_stemma_qt · example_0062 · 346bad
 
 Named STEMMA QT connections carrying I²C and power. Verify connector order and board voltage limits.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_128x32_i2_c_oled_breakout_pcb_adafruit_oled_128x32_mono_i2_c_stemma_qt_current/README.md) · [Board pattern](../../../board_pattern_display_breakout/example/example_0007/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_128x32_i2_c_oled_breakout_pcb_adafruit_oled_128x32_mono_i2_c_stemma_qt_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_128x32_i2_c_oled_breakout_pcb_adafruit_oled_128x32_mono_i2_c_stemma_qt_current/README.md) · [Board pattern](../../../board_pattern_display_oled/example/example_0005/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_128x32_i2_c_oled_breakout_pcb_adafruit_oled_128x32_mono_i2_c_stemma_qt_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 33.02 × 21.59 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

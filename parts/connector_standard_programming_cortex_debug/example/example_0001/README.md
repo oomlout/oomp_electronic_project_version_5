@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Cortex debug · feather five
 
-[Atlas](../../../../navigation/atlas/README.md) / [Connector standard](../../../connector_standard/README.md) / [Programming connectors](../../../connector_standard_programming/README.md) / [Cortex debug](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Connector standard](../../../connector_standard/README.md) / [Programming connectors](../../../connector_standard_programming/README.md) / [Cortex debug](../../README.md)
 
 connector_standard_programming_cortex_debug · example_0001 · 03505a
 
 A compact two-by-five debug header. Inspect SWD or JTAG pin assignments and target reference.
 
-[Board overview](../../../oomp_project_github_adafruit_feather_risc_v_pcb_feather_five_current/README.md) · [Board pattern](../../../board_pattern_unclassified_pcb_only/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_feather_risc_v_pcb_feather_five_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_feather_risc_v_pcb_feather_five_current/README.md) · [Board pattern](../../../board_pattern/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_feather_risc_v_pcb_feather_five_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 50.8 × 22.86 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

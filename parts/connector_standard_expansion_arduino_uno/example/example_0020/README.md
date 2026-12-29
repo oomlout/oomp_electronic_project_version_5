@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Arduino Uno headers · Simultaneous RFID Tag Reader
 
-[Atlas](../../../../navigation/atlas/README.md) / [Connector standard](../../../connector_standard/README.md) / [Expansion connectors](../../../connector_standard_expansion/README.md) / [Arduino Uno headers](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Connector standard](../../../connector_standard/README.md) / [Expansion connectors](../../../connector_standard_expansion/README.md) / [Arduino Uno headers](../../README.md)
 
 connector_standard_expansion_arduino_uno · example_0020 · c0e8d2
 
 The separated digital, analog and supply header banks on the full-size Arduino layout.
 
-[Board overview](../../../oomp_project_github_sparkfun_simultaneous_rfid_tag_reader_simultaneous_rfid_tag_reader_current/README.md) · [Board pattern](../../../board_pattern_rfid_uart/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_simultaneous_rfid_tag_reader_simultaneous_rfid_tag_reader_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_simultaneous_rfid_tag_reader_simultaneous_rfid_tag_reader_current/README.md) · [Board pattern](../../../board_pattern_radio_rfid_reader/example/example_0003/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_simultaneous_rfid_tag_reader_simultaneous_rfid_tag_reader_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 77.47 × 53.34 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

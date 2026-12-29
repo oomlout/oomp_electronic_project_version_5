@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Local bypass capacitor · Spark Fun APDS 9960 RGB and Gesture Sensor
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Local bypass capacitor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Local bypass capacitor](../../README.md)
 
 component_role_power_supply_local_bypass_capacitor · example_0424 · 748e43
 
 Stores charge near an IC supply pin. Proximity suggests an association but cannot prove design intent.
 
-[Board overview](../../../oomp_project_github_sparkfun_apds_9960_rgb_and_gesture_sensor_hardware_spark_fun_apds_9960_rgb_and_gesture_sensor_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0144/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_apds_9960_rgb_and_gesture_sensor_hardware_spark_fun_apds_9960_rgb_and_gesture_sensor_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_apds_9960_rgb_and_gesture_sensor_hardware_spark_fun_apds_9960_rgb_and_gesture_sensor_current/README.md) · [Board pattern](../../../board_pattern_sensor_optical_gesture/example/example_0003/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_apds_9960_rgb_and_gesture_sensor_hardware_spark_fun_apds_9960_rgb_and_gesture_sensor_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

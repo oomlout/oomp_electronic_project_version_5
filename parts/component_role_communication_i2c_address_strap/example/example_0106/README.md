@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Address strap · ZX Gesture Sensor SMD
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Bus configuration](../../../component_role_communication/README.md) / [I²C configuration](../../../component_role_communication_i2c/README.md) / [Address strap](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Bus configuration](../../../component_role_communication/README.md) / [I²C configuration](../../../component_role_communication_i2c/README.md) / [Address strap](../../README.md)
 
 component_role_communication_i2c_address_strap · example_0106 · b1b4a6
 
 Selects a hardware bus address.
 
-[Board overview](../../../oomp_project_github_sparkfun_zx_gesture_sensor_smd_zx_gesture_sensor_smd_current/README.md) · [Board pattern](../../../board_pattern_interface_i2c/example/example_0012/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_zx_gesture_sensor_smd_zx_gesture_sensor_smd_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_zx_gesture_sensor_smd_zx_gesture_sensor_smd_current/README.md) · [Board pattern](../../../board_pattern_sensor_optical_gesture/example/example_0005/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_zx_gesture_sensor_smd_zx_gesture_sensor_smd_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

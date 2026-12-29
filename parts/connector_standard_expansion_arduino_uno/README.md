@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Arduino Uno headers
 
-[Atlas](../../navigation/atlas/README.md) / [Connector standard](../connector_standard/README.md) / [Expansion connectors](../connector_standard_expansion/README.md) / [Arduino Uno headers](README.md)
+[Navigation](../../navigation/README.md) / [Connector standard](../connector_standard/README.md) / [Expansion connectors](../connector_standard_expansion/README.md) / [Arduino Uno headers](README.md)
 
 The separated digital, analog and supply header banks on the full-size Arduino layout.
 

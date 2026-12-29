@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Input bypass capacitor · Serial Basic CH340G
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Input bypass capacitor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Input bypass capacitor](../../README.md)
 
 component_role_power_supply_input_bypass_capacitor · example_0492 · dac161
 
 Provides local charge at the supply input.
 
-[Board overview](../../../oomp_project_github_sparkfun_serial_basic_breakout_ch340_g_serial_basic_current/README.md) · [Board pattern](../../../board_pattern_usb_uart/example/example_0009/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_serial_basic_breakout_ch340_g_serial_basic_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_serial_basic_breakout_ch340_g_serial_basic_current/README.md) · [Board pattern](../../../board_pattern_interface_usb_uart/example/example_0023/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_serial_basic_breakout_ch340_g_serial_basic_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

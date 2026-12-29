@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # FeatherWing · Adafruit Ultimate GPS Feather Wing
 
-[Atlas](../../../../navigation/atlas/README.md) / [Form factor](../../../form_factor/README.md) / [Feather formats](../../../form_factor_feather/README.md) / [FeatherWing](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Form factor](../../../form_factor/README.md) / [Feather formats](../../../form_factor_feather/README.md) / [FeatherWing](../../README.md)
 
 form_factor_feather_wing · example_0019 · 806170
 
 An expansion board that mates with a Feather controller. Inspect stacking clearance.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_ultimate_gps_feather_wing_pcb_adafruit_ultimate_gps_feather_wing_current/README.md) · [Board pattern](../../../board_pattern_gps_shield_uart/example/example_0003/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_ultimate_gps_feather_wing_pcb_adafruit_ultimate_gps_feather_wing_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_ultimate_gps_feather_wing_pcb_adafruit_ultimate_gps_feather_wing_current/README.md) · [Board pattern](../../../board_pattern_gnss/example/example_0019/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_ultimate_gps_feather_wing_pcb_adafruit_ultimate_gps_feather_wing_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 50.8 × 22.86 mm. The outline follows the saved PCB geometry.
 

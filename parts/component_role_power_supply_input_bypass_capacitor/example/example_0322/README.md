@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Input bypass capacitor · SPI Flash
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Input bypass capacitor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Input bypass capacitor](../../README.md)
 
 component_role_power_supply_input_bypass_capacitor · example_0322 · 8fbeec
 
 Provides local charge at the supply input.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_spi_flash_breakout_pcb_spi_flash_current/README.md) · [Board pattern](../../../board_pattern_memory_spi/example/example_0003/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_spi_flash_breakout_pcb_spi_flash_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_spi_flash_breakout_pcb_spi_flash_current/README.md) · [Board pattern](../../../board_pattern_storage_flash/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_spi_flash_breakout_pcb_spi_flash_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # LED current-limiting resistor · Spark Fun Cryptographic Co processor ATECC608 A
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [LED current-limiting resistor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [LED current-limiting resistor](../../README.md)
 
 component_role_indicator_current_limiting_resistor · example_0685 · d2f3f0
 
 Limits current flowing through an LED.
 
-[Board overview](../../../oomp_project_github_sparkfun_spark_fun_cryptographic_co_processor_breakout_atecc608_a_qwiic_spark_fun_cryptographic_co_processor_atecc608_a_current/README.md) · [Board pattern](../../../board_pattern_security_module/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spark_fun_cryptographic_co_processor_breakout_atecc608_a_qwiic_spark_fun_cryptographic_co_processor_atecc608_a_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_spark_fun_cryptographic_co_processor_breakout_atecc608_a_qwiic_spark_fun_cryptographic_co_processor_atecc608_a_current/README.md) · [Board pattern](../../../board_pattern_security_authentication/example/example_0004/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spark_fun_cryptographic_co_processor_breakout_atecc608_a_qwiic_spark_fun_cryptographic_co_processor_atecc608_a_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

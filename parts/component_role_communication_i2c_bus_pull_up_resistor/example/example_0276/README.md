@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C bus pull-up resistor · Micro Mod Environmental
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Bus configuration](../../../component_role_communication/README.md) / [I²C configuration](../../../component_role_communication_i2c/README.md) / [I²C bus pull-up resistor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Bus configuration](../../../component_role_communication/README.md) / [I²C configuration](../../../component_role_communication_i2c/README.md) / [I²C bus pull-up resistor](../../README.md)
 
 component_role_communication_i2c_bus_pull_up_resistor · example_0276 · 92a57e
 
 Returns an open-drain bus line to its high state.
 
-[Board overview](../../../oomp_project_github_sparkfun_micro_mod_environmental_sensor_function_board_micro_mod_environmental_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0182/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_micro_mod_environmental_sensor_function_board_micro_mod_environmental_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_micro_mod_environmental_sensor_function_board_micro_mod_environmental_current/README.md) · [Board pattern](../../../board_pattern_sensor_environmental_multi_parameter/example/example_0006/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_micro_mod_environmental_sensor_function_board_micro_mod_environmental_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

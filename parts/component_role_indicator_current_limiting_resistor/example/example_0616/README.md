@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # LED current-limiting resistor · Qwiic GPIO
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [LED current-limiting resistor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [LED current-limiting resistor](../../README.md)
 
 component_role_indicator_current_limiting_resistor · example_0616 · bb13ba
 
 Limits current flowing through an LED.
 
-[Board overview](../../../oomp_project_github_sparkfun_qwiic_gpio_qwiic_gpio_current/README.md) · [Board pattern](../../../board_pattern_interface_i2c/example/example_0014/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_qwiic_gpio_qwiic_gpio_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_qwiic_gpio_qwiic_gpio_current/README.md) · [Board pattern](../../../board_pattern_interface_io_expander/example/example_0008/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_qwiic_gpio_qwiic_gpio_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

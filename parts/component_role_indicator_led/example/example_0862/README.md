@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Indicator LED · SparkFun Serial MP3 Player Shield - MY1690X-16S
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
 
 component_role_indicator_led · example_0862 · ef529a
 
 Shows power, activity or state.
 
-[Board overview](../../../oomp_project_github_sparkfun_spark_fun_serial_mp3_player_shield_my1690_x_spark_fun_serial_mp3_player_shield_my1690_x_current/README.md) · [Board pattern](../../../board_pattern_audio_shield_serial/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spark_fun_serial_mp3_player_shield_my1690_x_spark_fun_serial_mp3_player_shield_my1690_x_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_spark_fun_serial_mp3_player_shield_my1690_x_spark_fun_serial_mp3_player_shield_my1690_x_current/README.md) · [Board pattern](../../../board_pattern_audio_player/example/example_0006/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spark_fun_serial_mp3_player_shield_my1690_x_spark_fun_serial_mp3_player_shield_my1690_x_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

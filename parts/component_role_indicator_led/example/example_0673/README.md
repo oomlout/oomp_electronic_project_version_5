@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Indicator LED · Adafruit STHS34 PF80 IR Presence Sensor
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
 
 component_role_indicator_led · example_0673 · b7ddcd
 
 Shows power, activity or state.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_sths34_pf80_ir_presence_sensor_pcb_adafruit_sths34_pf80_ir_presence_sensor_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0246/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_sths34_pf80_ir_presence_sensor_pcb_adafruit_sths34_pf80_ir_presence_sensor_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_sths34_pf80_ir_presence_sensor_pcb_adafruit_sths34_pf80_ir_presence_sensor_current/README.md) · [Board pattern](../../../board_pattern_sensor_optical_infrared_presence/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_sths34_pf80_ir_presence_sensor_pcb_adafruit_sths34_pf80_ir_presence_sensor_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

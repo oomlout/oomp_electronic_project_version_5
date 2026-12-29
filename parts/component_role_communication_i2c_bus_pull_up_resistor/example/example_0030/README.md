@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C bus pull-up resistor · TMP006
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Bus configuration](../../../component_role_communication/README.md) / [I²C configuration](../../../component_role_communication_i2c/README.md) / [I²C bus pull-up resistor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Bus configuration](../../../component_role_communication/README.md) / [I²C configuration](../../../component_role_communication_i2c/README.md) / [I²C bus pull-up resistor](../../README.md)
 
 component_role_communication_i2c_bus_pull_up_resistor · example_0030 · 0d90bf
 
 Returns an open-drain bus line to its high state.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_tmp006_and_tmp007_pcb_tmp006_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0016/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_tmp006_and_tmp007_pcb_tmp006_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_tmp006_and_tmp007_pcb_tmp006_current/README.md) · [Board pattern](../../../board_pattern_sensor_temperature_infrared/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_tmp006_and_tmp007_pcb_tmp006_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

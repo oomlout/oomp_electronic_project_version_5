@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # USB connection
 
-[Atlas](../../navigation/atlas/README.md) / [Component role](../component_role/README.md) / [Connector circuitry](../component_role_connector/README.md) / [USB connection](README.md)
+[Navigation](../../navigation/README.md) / [Component role](../component_role/README.md) / [Connector circuitry](../component_role_connector/README.md) / [USB connection](README.md)
 
 The physical socket, configuration-channel bias and data-line protection around a USB port.
 

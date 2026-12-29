@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # AVR ISP · EL Sequencer
 
-[Atlas](../../../../navigation/atlas/README.md) / [Connector standard](../../../connector_standard/README.md) / [Programming connectors](../../../connector_standard_programming/README.md) / [AVR ISP](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Connector standard](../../../connector_standard/README.md) / [Programming connectors](../../../connector_standard_programming/README.md) / [AVR ISP](../../README.md)
 
 connector_standard_programming_avr_isp · example_0015 · 5cf2a6
 

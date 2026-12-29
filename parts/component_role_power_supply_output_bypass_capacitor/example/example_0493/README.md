@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Output bypass capacitor · picodvi
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Output bypass capacitor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Output bypass capacitor](../../README.md)
 
 component_role_power_supply_output_bypass_capacitor · example_0493 · caf987
 
 Supplies short load transients on the output side.
 
-[Board overview](../../../oomp_project_github_adafruit_pico_dvi_mini_board_picodvi_current/README.md) · [Board pattern](../../../board_pattern_display_controller_dvi/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_pico_dvi_mini_board_picodvi_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_pico_dvi_mini_board_picodvi_current/README.md) · [Board pattern](../../../board_pattern_display_dvi/example/example_0006/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_pico_dvi_mini_board_picodvi_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

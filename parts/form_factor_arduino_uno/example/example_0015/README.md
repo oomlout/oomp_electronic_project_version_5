@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Arduino Uno · cryptoshield
 
-[Atlas](../../../../navigation/atlas/README.md) / [Form factor](../../../form_factor/README.md) / [Arduino formats](../../../form_factor_arduino/README.md) / [Arduino Uno](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Form factor](../../../form_factor/README.md) / [Arduino formats](../../../form_factor_arduino/README.md) / [Arduino Uno](../../README.md)
 
 form_factor_arduino_uno · example_0015 · 7a87b0
 
 Boards and shields using the Uno or legacy full-size Arduino header arrangement. Check the gap between header banks.
 
-[Board overview](../../../oomp_project_github_sparkfun_crypto_shield_cryptoshield_current/README.md) · [Board pattern](../../../board_pattern_security_shield_i2c/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_crypto_shield_cryptoshield_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_crypto_shield_cryptoshield_current/README.md) · [Board pattern](../../../board_pattern_security/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_crypto_shield_cryptoshield_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 59.69 × 53.34 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

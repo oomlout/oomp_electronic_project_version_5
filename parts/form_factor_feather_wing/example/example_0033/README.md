@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # FeatherWing · PWMServo Featherwing
 
-[Atlas](../../../../navigation/atlas/README.md) / [Form factor](../../../form_factor/README.md) / [Feather formats](../../../form_factor_feather/README.md) / [FeatherWing](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Form factor](../../../form_factor/README.md) / [Feather formats](../../../form_factor_feather/README.md) / [FeatherWing](../../README.md)
 
 form_factor_feather_wing · example_0033 · bdef94
 
 An expansion board that mates with a Feather controller. Inspect stacking clearance.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_pwm_servo_feather_wing_pcb_pwmservo_featherwing_current/README.md) · [Board pattern](../../../board_pattern_servo_shield_i2c/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_pwm_servo_feather_wing_pcb_pwmservo_featherwing_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_pwm_servo_feather_wing_pcb_pwmservo_featherwing_current/README.md) · [Board pattern](../../../board_pattern_drive_servo/example/example_0006/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_pwm_servo_feather_wing_pcb_pwmservo_featherwing_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 50.8 × 22.86 mm. The outline follows the saved PCB geometry.
 

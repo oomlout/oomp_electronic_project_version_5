@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Output bypass capacitor
 
-[Atlas](../../navigation/atlas/README.md) / [Component role](../component_role/README.md) / [Supply and bypass](../component_role_power_supply/README.md) / [Output bypass capacitor](README.md)
+[Navigation](../../navigation/README.md) / [Component role](../component_role/README.md) / [Supply and bypass](../component_role_power_supply/README.md) / [Output bypass capacitor](README.md)
 
 Supplies short load transients on the output side.
 

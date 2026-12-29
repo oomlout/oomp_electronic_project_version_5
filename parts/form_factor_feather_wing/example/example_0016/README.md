@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # FeatherWing · Alpha Numeric Featherwing
 
-[Atlas](../../../../navigation/atlas/README.md) / [Form factor](../../../form_factor/README.md) / [Feather formats](../../../form_factor_feather/README.md) / [FeatherWing](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Form factor](../../../form_factor/README.md) / [Feather formats](../../../form_factor_feather/README.md) / [FeatherWing](../../README.md)
 
 form_factor_feather_wing · example_0016 · 7a1585
 
 An expansion board that mates with a Feather controller. Inspect stacking clearance.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_led_backpack_feather_wing_pcb_alpha_numeric_featherwing_current/README.md) · [Board pattern](../../../board_pattern_display_shield_i2c/example/example_0003/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_led_backpack_feather_wing_pcb_alpha_numeric_featherwing_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_led_backpack_feather_wing_pcb_alpha_numeric_featherwing_current/README.md) · [Board pattern](../../../board_pattern_display_alphanumeric/example/example_0003/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_led_backpack_feather_wing_pcb_alpha_numeric_featherwing_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 50.8 × 22.86 mm. The outline follows the saved PCB geometry.
 

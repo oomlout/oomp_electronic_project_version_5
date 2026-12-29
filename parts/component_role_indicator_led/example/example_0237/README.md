@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Indicator LED · Adafruit MAX44009 Lux Light Sensor
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
 
 component_role_indicator_led · example_0237 · 415090
 
 Shows power, activity or state.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_max44009_lux_light_sensor_pcb_adafruit_max44009_lux_light_sensor_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0076/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_max44009_lux_light_sensor_pcb_adafruit_max44009_lux_light_sensor_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_max44009_lux_light_sensor_pcb_adafruit_max44009_lux_light_sensor_current/README.md) · [Board pattern](../../../board_pattern_sensor_optical_ambient_light/example/example_0004/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_max44009_lux_light_sensor_pcb_adafruit_max44009_lux_light_sensor_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

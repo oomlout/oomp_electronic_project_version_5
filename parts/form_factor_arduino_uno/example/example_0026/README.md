@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Arduino Uno · Shield Card
 
-[Atlas](../../../../navigation/atlas/README.md) / [Form factor](../../../form_factor/README.md) / [Arduino formats](../../../form_factor_arduino/README.md) / [Arduino Uno](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Form factor](../../../form_factor/README.md) / [Arduino formats](../../../form_factor_arduino/README.md) / [Arduino Uno](../../README.md)
 
 form_factor_arduino_uno · example_0026 · ce97f9
 
 Boards and shields using the Uno or legacy full-size Arduino header arrangement. Check the gap between header banks.
 
-[Board overview](../../../oomp_project_github_sparkfun_stupid_arduinos_shield_card_current/README.md) · [Board pattern](../../../board_pattern_unclassified_pcb_only/example/example_0028/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_stupid_arduinos_shield_card_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_stupid_arduinos_shield_card_current/README.md) · [Board pattern](../../../board_pattern/example/example_0033/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_stupid_arduinos_shield_card_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 71.501 × 62.992 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

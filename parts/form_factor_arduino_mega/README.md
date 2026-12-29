@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Arduino Mega
 
-[Atlas](../../navigation/atlas/README.md) / [Form factor](../form_factor/README.md) / [Arduino formats](../form_factor_arduino/README.md) / [Arduino Mega](README.md)
+[Navigation](../../navigation/README.md) / [Form factor](../form_factor/README.md) / [Arduino formats](../form_factor_arduino/README.md) / [Arduino Mega](README.md)
 
 The extended Arduino board and shield arrangement with extra I/O banks.
 

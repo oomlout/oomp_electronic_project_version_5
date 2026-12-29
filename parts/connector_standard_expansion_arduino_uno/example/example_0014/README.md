@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Arduino Uno headers · Spark Fun Ardumoto
 
-[Atlas](../../../../navigation/atlas/README.md) / [Connector standard](../../../connector_standard/README.md) / [Expansion connectors](../../../connector_standard_expansion/README.md) / [Arduino Uno headers](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Connector standard](../../../connector_standard/README.md) / [Expansion connectors](../../../connector_standard_expansion/README.md) / [Arduino Uno headers](../../README.md)
 
 connector_standard_expansion_arduino_uno · example_0014 · 6efdcc
 
 The separated digital, analog and supply header banks on the full-size Arduino layout.
 
-[Board overview](../../../oomp_project_github_sparkfun_ardumoto_motor_driver_shield_spark_fun_ardumoto_current/README.md) · [Board pattern](../../../board_pattern_driver_motor/example/example_0003/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_ardumoto_motor_driver_shield_spark_fun_ardumoto_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_ardumoto_motor_driver_shield_spark_fun_ardumoto_current/README.md) · [Board pattern](../../../board_pattern_drive_motor/example/example_0012/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_ardumoto_motor_driver_shield_spark_fun_ardumoto_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 59.69 × 53.34 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

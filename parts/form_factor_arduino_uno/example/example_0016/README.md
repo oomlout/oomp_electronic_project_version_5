@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Arduino Uno · micro SD Shield
 
-[Atlas](../../../../navigation/atlas/README.md) / [Form factor](../../../form_factor/README.md) / [Arduino formats](../../../form_factor_arduino/README.md) / [Arduino Uno](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Form factor](../../../form_factor/README.md) / [Arduino formats](../../../form_factor_arduino/README.md) / [Arduino Uno](../../README.md)
 
 form_factor_arduino_uno · example_0016 · 85d77b
 
 Boards and shields using the Uno or legacy full-size Arduino header arrangement. Check the gap between header banks.
 
-[Board overview](../../../oomp_project_github_sparkfun_micro_sd_shield_micro_sd_shield_current/README.md) · [Board pattern](../../../board_pattern_storage_shield_spi/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_micro_sd_shield_micro_sd_shield_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_micro_sd_shield_micro_sd_shield_current/README.md) · [Board pattern](../../../board_pattern_storage_sd_card/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_micro_sd_shield_micro_sd_shield_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 53.34 × 59.69 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

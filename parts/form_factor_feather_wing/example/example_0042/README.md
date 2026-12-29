@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # FeatherWing · Adafruit USB Host Feather Wing
 
-[Atlas](../../../../navigation/atlas/README.md) / [Form factor](../../../form_factor/README.md) / [Feather formats](../../../form_factor_feather/README.md) / [FeatherWing](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Form factor](../../../form_factor/README.md) / [Feather formats](../../../form_factor_feather/README.md) / [FeatherWing](../../README.md)
 
 form_factor_feather_wing · example_0042 · fa5936
 

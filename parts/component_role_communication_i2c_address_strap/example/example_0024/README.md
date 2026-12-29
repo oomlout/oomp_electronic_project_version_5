@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Address strap · SparkFun 12-Bit Digital-to-Analog Converter Breakout - MCP4725 (Qwiic)
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Bus configuration](../../../component_role_communication/README.md) / [I²C configuration](../../../component_role_communication_i2c/README.md) / [Address strap](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Bus configuration](../../../component_role_communication/README.md) / [I²C configuration](../../../component_role_communication_i2c/README.md) / [Address strap](../../README.md)
 
 component_role_communication_i2c_address_strap · example_0024 · 2494f5
 
 Selects a hardware bus address.
 
-[Board overview](../../../oomp_project_github_sparkfun_spark_fun_qwiic_dac_mcp4725_mcp4725_breakout_qwiic_current/README.md) · [Board pattern](../../../board_pattern_analog_converter/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spark_fun_qwiic_dac_mcp4725_mcp4725_breakout_qwiic_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_spark_fun_qwiic_dac_mcp4725_mcp4725_breakout_qwiic_current/README.md) · [Board pattern](../../../board_pattern_analog_dac/example/example_0005/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spark_fun_qwiic_dac_mcp4725_mcp4725_breakout_qwiic_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

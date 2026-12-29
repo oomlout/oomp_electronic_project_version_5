@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # STEMMA QT · Adafruit TCS3448 14-Channel Light / Color Sensor Breakout - STEMMA QT / Qwiic
 
-[Atlas](../../../../navigation/atlas/README.md) / [Connector standard](../../../connector_standard/README.md) / [I²C connectors](../../../connector_standard_i2c/README.md) / [STEMMA QT](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Connector standard](../../../connector_standard/README.md) / [I²C connectors](../../../connector_standard_i2c/README.md) / [STEMMA QT](../../README.md)
 
 connector_standard_i2c_stemma_qt · example_0146 · 8cf001
 
 Named STEMMA QT connections carrying I²C and power. Verify connector order and board voltage limits.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_tcs3448_14_channel_light_color_sensor_breakout_pcb_adafruit_tcs3448_14_channel_light_color_sensor_breakout_rev_e_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0171/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_tcs3448_14_channel_light_color_sensor_breakout_pcb_adafruit_tcs3448_14_channel_light_color_sensor_breakout_rev_e_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_tcs3448_14_channel_light_color_sensor_breakout_pcb_adafruit_tcs3448_14_channel_light_color_sensor_breakout_rev_e_current/README.md) · [Board pattern](../../../board_pattern_sensor_optical_spectral/example/example_0004/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_tcs3448_14_channel_light_color_sensor_breakout_pcb_adafruit_tcs3448_14_channel_light_color_sensor_breakout_rev_e_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 25.4 × 17.78 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

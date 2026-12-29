@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # easyC · HX711 Load Cell qwiic
 
-[Atlas](../../../../navigation/atlas/README.md) / [Connector standard](../../../connector_standard/README.md) / [I²C connectors](../../../connector_standard_i2c/README.md) / [easyC](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Connector standard](../../../connector_standard/README.md) / [I²C connectors](../../../connector_standard_i2c/README.md) / [easyC](../../README.md)
 
 connector_standard_i2c_easyc · example_0010 · 29ad9a
 
 Named easyC connections on an I²C bus. Compare signal and power assignments with the host.
 
-[Board overview](../../../oomp_project_github_soldered_electronics_load_cell_ampfilier_hx711_board_qwiic_hardware_design_sensor_load_cell_hx711_qwiic_current/README.md) · [Board pattern](../../../board_pattern_sensor_interface_load_cell/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_soldered_electronics_load_cell_ampfilier_hx711_board_qwiic_hardware_design_sensor_load_cell_hx711_qwiic_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_soldered_electronics_load_cell_ampfilier_hx711_board_qwiic_hardware_design_sensor_load_cell_hx711_qwiic_current/README.md) · [Board pattern](../../../board_pattern_sensor_load_cell/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_soldered_electronics_load_cell_ampfilier_hx711_board_qwiic_hardware_design_sensor_load_cell_hx711_qwiic_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 38 × 22 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

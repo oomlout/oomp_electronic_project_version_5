@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Indicator LED · WiFly Shield
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
 
 component_role_indicator_led · example_0562 · 9b7230
 
 Shows power, activity or state.
 
-[Board overview](../../../oomp_project_github_sparkfun_wi_fly_shield_wifly_shield_current/README.md) · [Board pattern](../../../board_pattern_radio_shield_uart/example/example_0003/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_wi_fly_shield_wifly_shield_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_wi_fly_shield_wifly_shield_current/README.md) · [Board pattern](../../../board_pattern_radio/example/example_0013/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_wi_fly_shield_wifly_shield_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

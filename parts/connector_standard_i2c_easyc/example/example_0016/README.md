@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # easyC · Hall Effect Analog Output qwiic
 
-[Atlas](../../../../navigation/atlas/README.md) / [Connector standard](../../../connector_standard/README.md) / [I²C connectors](../../../connector_standard_i2c/README.md) / [easyC](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Connector standard](../../../connector_standard/README.md) / [I²C connectors](../../../connector_standard_i2c/README.md) / [easyC](../../README.md)
 
 connector_standard_i2c_easyc · example_0016 · 57dea1
 
 Named easyC connections on an I²C bus. Compare signal and power assignments with the host.
 
-[Board overview](../../../oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_analog_output_qwiic_hardware_design_sensor_hall_analog_qwiic_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0099/README.md) · [Source pins and placement](../../../oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_analog_output_qwiic_hardware_design_sensor_hall_analog_qwiic_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_analog_output_qwiic_hardware_design_sensor_hall_analog_qwiic_current/README.md) · [Board pattern](../../../board_pattern_sensor_magnetic_linear_hall/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_analog_output_qwiic_hardware_design_sensor_hall_analog_qwiic_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 22 × 22 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

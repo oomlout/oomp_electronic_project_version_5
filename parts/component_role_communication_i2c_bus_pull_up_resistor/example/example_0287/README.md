@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C bus pull-up resistor · APDS 9301 Breakout
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Bus configuration](../../../component_role_communication/README.md) / [I²C configuration](../../../component_role_communication_i2c/README.md) / [I²C bus pull-up resistor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Bus configuration](../../../component_role_communication/README.md) / [I²C configuration](../../../component_role_communication_i2c/README.md) / [I²C bus pull-up resistor](../../README.md)
 
 component_role_communication_i2c_bus_pull_up_resistor · example_0287 · 970b77
 
 Returns an open-drain bus line to its high state.
 
-[Board overview](../../../oomp_project_github_sparkfun_apds_9301_breakout_apds_9301_breakout_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0194/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_apds_9301_breakout_apds_9301_breakout_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_apds_9301_breakout_apds_9301_breakout_current/README.md) · [Board pattern](../../../board_pattern_sensor_optical_ambient_light/example/example_0015/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_apds_9301_breakout_apds_9301_breakout_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

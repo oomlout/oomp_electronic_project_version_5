@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Arduino Uno headers · lte cat m1 shield sara r4
 
-[Atlas](../../../../navigation/atlas/README.md) / [Connector standard](../../../connector_standard/README.md) / [Expansion connectors](../../../connector_standard_expansion/README.md) / [Arduino Uno headers](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Connector standard](../../../connector_standard/README.md) / [Expansion connectors](../../../connector_standard_expansion/README.md) / [Arduino Uno headers](../../README.md)
 
 connector_standard_expansion_arduino_uno · example_0030 · e20525
 

@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Arduino Uno · GPS Shield
 
-[Atlas](../../../../navigation/atlas/README.md) / [Form factor](../../../form_factor/README.md) / [Arduino formats](../../../form_factor_arduino/README.md) / [Arduino Uno](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Form factor](../../../form_factor/README.md) / [Arduino formats](../../../form_factor_arduino/README.md) / [Arduino Uno](../../README.md)
 
 form_factor_arduino_uno · example_0019 · b7e900
 
 Boards and shields using the Uno or legacy full-size Arduino header arrangement. Check the gap between header banks.
 
-[Board overview](../../../oomp_project_github_sparkfun_gps_shield_gps_shield_current/README.md) · [Board pattern](../../../board_pattern_gps_shield_uart/example/example_0005/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_gps_shield_gps_shield_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_gps_shield_gps_shield_current/README.md) · [Board pattern](../../../board_pattern_gnss/example/example_0027/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_gps_shield_gps_shield_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 59.69 × 53.34 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

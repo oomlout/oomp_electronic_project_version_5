@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Reset switch · adafruit flora mainboard 2
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Reset and programming](../../../component_role_programming/README.md) / [Reset switch](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Reset and programming](../../../component_role_programming/README.md) / [Reset switch](../../README.md)
 
 component_role_programming_reset_switch · example_0304 · f05299
 
 Lets the user drive a reset input to its asserted level.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_2_current/README.md) · [Board pattern](../../../board_pattern_mcu_breakout_wearable/example/example_0008/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_2_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_2_current/README.md) · [Board pattern](../../../board_pattern_mcu_avr/example/example_0058/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_2_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

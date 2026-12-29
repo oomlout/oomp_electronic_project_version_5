@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Indicator LED · Spark Fun EL Escudo Dos
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
 
 component_role_indicator_led · example_0778 · d70410
 
 Shows power, activity or state.
 
-[Board overview](../../../oomp_project_github_sparkfun_el_escudo_dos_spark_fun_el_escudo_dos_current/README.md) · [Board pattern](../../../board_pattern_host_shield_arduino_el/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_el_escudo_dos_spark_fun_el_escudo_dos_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_el_escudo_dos_spark_fun_el_escudo_dos_current/README.md) · [Board pattern](../../../board_pattern_lighting/example/example_0029/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_el_escudo_dos_spark_fun_el_escudo_dos_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

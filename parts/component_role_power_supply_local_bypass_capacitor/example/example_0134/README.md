@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Local bypass capacitor · Adafruit MLX90632 FIR Remote Temperature Sensor
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Local bypass capacitor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Local bypass capacitor](../../README.md)
 
 component_role_power_supply_local_bypass_capacitor · example_0134 · 24598f
 
 Stores charge near an IC supply pin. Proximity suggests an association but cannot prove design intent.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_mlx90632_fir_remote_thermal_temperature_sensor_pcb_adafruit_mlx90632_fir_remote_temperature_sensor_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0046/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_mlx90632_fir_remote_thermal_temperature_sensor_pcb_adafruit_mlx90632_fir_remote_temperature_sensor_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_mlx90632_fir_remote_thermal_temperature_sensor_pcb_adafruit_mlx90632_fir_remote_temperature_sensor_current/README.md) · [Board pattern](../../../board_pattern_sensor_temperature_infrared/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_mlx90632_fir_remote_thermal_temperature_sensor_pcb_adafruit_mlx90632_fir_remote_temperature_sensor_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Supply and bypass
 
-[Atlas](../../navigation/atlas/README.md) / [Component role](../component_role/README.md) / [Supply and bypass](README.md)
+[Navigation](../../navigation/README.md) / [Component role](../component_role/README.md) / [Supply and bypass](README.md)
 
 Trace the regulating device and capacitors from the input rail to the load.
 

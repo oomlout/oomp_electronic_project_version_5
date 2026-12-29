@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Reset switch · Proto Screw Shield
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Reset and programming](../../../component_role_programming/README.md) / [Reset switch](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Reset and programming](../../../component_role_programming/README.md) / [Reset switch](../../README.md)
 
 component_role_programming_reset_switch · example_0056 · 2b6715
 
 Lets the user drive a reset input to its asserted level.
 
-[Board overview](../../../oomp_project_github_sparkfun_proto_screw_shield_proto_screw_shield_current/README.md) · [Board pattern](../../../board_pattern_prototype_shield/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_proto_screw_shield_proto_screw_shield_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_proto_screw_shield_proto_screw_shield_current/README.md) · [Board pattern](../../../board_pattern_prototyping/example/example_0014/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_proto_screw_shield_proto_screw_shield_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

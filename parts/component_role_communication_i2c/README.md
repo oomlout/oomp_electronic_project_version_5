@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # I²C configuration
 
-[Atlas](../../navigation/atlas/README.md) / [Component role](../component_role/README.md) / [Bus configuration](../component_role_communication/README.md) / [I²C configuration](README.md)
+[Navigation](../../navigation/README.md) / [Component role](../component_role/README.md) / [Bus configuration](../component_role_communication/README.md) / [I²C configuration](README.md)
 
 Pull-ups and address links affect how devices share an I²C bus.
 

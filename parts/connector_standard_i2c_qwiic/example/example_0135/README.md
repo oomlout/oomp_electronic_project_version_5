@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Qwiic · Top p HAT
 
-[Atlas](../../../../navigation/atlas/README.md) / [Connector standard](../../../connector_standard/README.md) / [I²C connectors](../../../connector_standard_i2c/README.md) / [Qwiic](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Connector standard](../../../connector_standard/README.md) / [I²C connectors](../../../connector_standard_i2c/README.md) / [Qwiic](../../README.md)
 
 connector_standard_i2c_qwiic · example_0135 · 8a289e
 
 Named Qwiic connections on an I²C bus. Check the four contacts against the mating cable.
 
-[Board overview](../../../oomp_project_github_sparkfun_top_p_hat_top_p_hat_current/README.md) · [Board pattern](../../../board_pattern_shield_display_audio/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_top_p_hat_top_p_hat_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_top_p_hat_top_p_hat_current/README.md) · [Board pattern](../../../board_pattern/example/example_0024/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_top_p_hat_top_p_hat_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 85 × 56 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

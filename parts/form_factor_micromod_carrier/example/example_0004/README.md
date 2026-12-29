@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # MicroMod carrier · MM Qwiic Carrier Single
 
-[Atlas](../../../../navigation/atlas/README.md) / [Form factor](../../../form_factor/README.md) / [MicroMod](../../../form_factor_micromod/README.md) / [MicroMod carrier](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Form factor](../../../form_factor/README.md) / [MicroMod](../../../form_factor_micromod/README.md) / [MicroMod carrier](../../README.md)
 
 form_factor_micromod_carrier · example_0004 · 1ca519
 
 The carrier accepts a MicroMod card and routes its signals to peripherals.
 
-[Board overview](../../../oomp_project_github_sparkfun_micro_mod_qwiic_carrier_mm_qwiic_carrier_single_current/README.md) · [Board pattern](../../../board_pattern_carrier_micromod/example/example_0003/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_micro_mod_qwiic_carrier_mm_qwiic_carrier_single_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_micro_mod_qwiic_carrier_mm_qwiic_carrier_single_current/README.md) · [Board pattern](../../../board_pattern_adapter_carrier/example/example_0004/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_micro_mod_qwiic_carrier_mm_qwiic_carrier_single_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 80.01 × 35.56 mm. The outline follows the saved PCB geometry.
 

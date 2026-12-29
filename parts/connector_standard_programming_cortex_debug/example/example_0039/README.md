@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Cortex debug · Adafruit Py Badge
 
-[Atlas](../../../../navigation/atlas/README.md) / [Connector standard](../../../connector_standard/README.md) / [Programming connectors](../../../connector_standard_programming/README.md) / [Cortex debug](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Connector standard](../../../connector_standard/README.md) / [Programming connectors](../../../connector_standard_programming/README.md) / [Cortex debug](../../README.md)
 
 connector_standard_programming_cortex_debug · example_0039 · 8dc4e5
 
 A compact two-by-five debug header. Inspect SWD or JTAG pin assignments and target reference.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_py_badge_pcb_adafruit_py_badge_current/README.md) · [Board pattern](../../../board_pattern_controller_wearable/example/example_0005/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_py_badge_pcb_adafruit_py_badge_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_py_badge_pcb_adafruit_py_badge_current/README.md) · [Board pattern](../../../board_pattern_controller/example/example_0007/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_py_badge_pcb_adafruit_py_badge_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 85.7263 × 54.102 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

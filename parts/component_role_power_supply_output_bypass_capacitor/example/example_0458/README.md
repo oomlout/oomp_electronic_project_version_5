@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Output bypass capacitor · Adafruit MLX90393 QT
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Output bypass capacitor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Output bypass capacitor](../../README.md)
 
 component_role_power_supply_output_bypass_capacitor · example_0458 · bab5bb
 
 Supplies short load transients on the output side.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_mlx90393_pcb_adafruit_mlx90393_qt_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0251/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_mlx90393_pcb_adafruit_mlx90393_qt_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_mlx90393_pcb_adafruit_mlx90393_qt_current/README.md) · [Board pattern](../../../board_pattern_sensor_magnetic_field/example/example_0008/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_mlx90393_pcb_adafruit_mlx90393_qt_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # LED current-limiting resistor · Adafruit LIS3 MDL
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [LED current-limiting resistor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [LED current-limiting resistor](../../README.md)
 
 component_role_indicator_current_limiting_resistor · example_0757 · e84a77
 
 Limits current flowing through an LED.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_lis3_mdl_pcb_adafruit_lis3_mdl_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0303/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_lis3_mdl_pcb_adafruit_lis3_mdl_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_lis3_mdl_pcb_adafruit_lis3_mdl_current/README.md) · [Board pattern](../../../board_pattern_sensor_magnetic_field/example/example_0013/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_lis3_mdl_pcb_adafruit_lis3_mdl_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

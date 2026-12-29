@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Local bypass capacitor · TPM Module 14 Pin LPC
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Local bypass capacitor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Local bypass capacitor](../../README.md)
 
 component_role_power_supply_local_bypass_capacitor · example_0445 · 79e3a5
 
 Stores charge near an IC supply pin. Proximity suggests an association but cannot prove design intent.
 
-[Board overview](../../../oomp_project_github_electrolama_tpm_modules_tpm_module_14pin_lpc_current/README.md) · [Board pattern](../../../board_pattern_security_lpc/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_electrolama_tpm_modules_tpm_module_14pin_lpc_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_electrolama_tpm_modules_tpm_module_14pin_lpc_current/README.md) · [Board pattern](../../../board_pattern_security_tpm/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_electrolama_tpm_modules_tpm_module_14pin_lpc_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

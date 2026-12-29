@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Cortex debug · Tapestry
 
-[Atlas](../../../../navigation/atlas/README.md) / [Connector standard](../../../connector_standard/README.md) / [Programming connectors](../../../connector_standard_programming/README.md) / [Cortex debug](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Connector standard](../../../connector_standard/README.md) / [Programming connectors](../../../connector_standard_programming/README.md) / [Cortex debug](../../README.md)
 
 connector_standard_programming_cortex_debug · example_0062 · f1cf7e
 

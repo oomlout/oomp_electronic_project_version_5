@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # USB receptacle · Adafruit Circuit Playground
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Connector circuitry](../../../component_role_connector/README.md) / [USB connection](../../../component_role_connector_usb/README.md) / [USB receptacle](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Connector circuitry](../../../component_role_connector/README.md) / [USB connection](../../../component_role_connector_usb/README.md) / [USB receptacle](../../README.md)
 
 component_role_connector_usb_receptacle · example_0121 · 6c20dd
 
 Provides the physical USB connection.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_circuit_playground_pcb_adafruit_circuit_playground_current/README.md) · [Board pattern](../../../board_pattern_mcu_breakout_wearable/example/example_0004/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_circuit_playground_pcb_adafruit_circuit_playground_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_circuit_playground_pcb_adafruit_circuit_playground_current/README.md) · [Board pattern](../../../board_pattern_mcu_avr/example/example_0030/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_circuit_playground_pcb_adafruit_circuit_playground_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

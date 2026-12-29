@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # USB receptacle · feather ice40
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Connector circuitry](../../../component_role_connector/README.md) / [USB connection](../../../component_role_connector_usb/README.md) / [USB receptacle](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Connector circuitry](../../../component_role_connector/README.md) / [USB connection](../../../component_role_connector_usb/README.md) / [USB receptacle](../../README.md)
 
 component_role_connector_usb_receptacle · example_0045 · 26a310
 
 Provides the physical USB connection.
 
-[Board overview](../../../oomp_project_github_adafruit_feather_ice40_pcb_feather_ice40_current/README.md) · [Board pattern](../../../board_pattern_unclassified_pcb_only/example/example_0009/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_feather_ice40_pcb_feather_ice40_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_feather_ice40_pcb_feather_ice40_current/README.md) · [Board pattern](../../../board_pattern/example/example_0010/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_feather_ice40_pcb_feather_ice40_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

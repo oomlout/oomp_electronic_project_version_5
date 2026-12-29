@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # LED current-limiting resistor · Qwiic Multi Star
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [LED current-limiting resistor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [LED current-limiting resistor](../../README.md)
 
 component_role_indicator_current_limiting_resistor · example_0404 · 7e3bca
 
 Limits current flowing through an LED.
 
-[Board overview](../../../oomp_project_github_sparkfun_qwiic_multi_port_hardware_multi_star_5_points_qwiic_multi_star_current/README.md) · [Board pattern](../../../board_pattern_i2c_hub/example/example_0004/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_qwiic_multi_port_hardware_multi_star_5_points_qwiic_multi_star_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_qwiic_multi_port_hardware_multi_star_5_points_qwiic_multi_star_current/README.md) · [Board pattern](../../../board_pattern_interface_i2c_hub/example/example_0004/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_qwiic_multi_port_hardware_multi_star_5_points_qwiic_multi_star_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

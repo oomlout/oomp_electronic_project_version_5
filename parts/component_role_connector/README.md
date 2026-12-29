@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Connector circuitry
 
-[Atlas](../../navigation/atlas/README.md) / [Component role](../component_role/README.md) / [Connector circuitry](README.md)
+[Navigation](../../navigation/README.md) / [Component role](../component_role/README.md) / [Connector circuitry](README.md)
 
 Components at a physical interface, including connection detection and protection.
 

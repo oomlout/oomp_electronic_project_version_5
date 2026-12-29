@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Raspberry Pi 40-pin · Adafruit Pi TFT Plus 3.5in
 
-[Atlas](../../../../navigation/atlas/README.md) / [Connector standard](../../../connector_standard/README.md) / [Expansion connectors](../../../connector_standard_expansion/README.md) / [Raspberry Pi 40-pin](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Connector standard](../../../connector_standard/README.md) / [Expansion connectors](../../../connector_standard_expansion/README.md) / [Raspberry Pi 40-pin](../../README.md)
 
 connector_standard_expansion_raspberry_pi_40_pin · example_0012 · 5838b1
 
 A 2 × 20 GPIO expansion header. Compare the reference end, rail pins and signal numbering.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_pi_tft_3_5_plus_pcb_adafruit_pi_tft_plus_3_5in_current/README.md) · [Board pattern](../../../board_pattern_display_spi/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_pi_tft_3_5_plus_pcb_adafruit_pi_tft_plus_3_5in_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_pi_tft_3_5_plus_pcb_adafruit_pi_tft_plus_3_5in_current/README.md) · [Board pattern](../../../board_pattern_display_tft/example/example_0019/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_pi_tft_3_5_plus_pcb_adafruit_pi_tft_plus_3_5in_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 56.515 × 97.536 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

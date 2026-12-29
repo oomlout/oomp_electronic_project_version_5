@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Reset bias resistor · Spark Fun Pro Micro
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Reset and programming](../../../component_role_programming/README.md) / [Reset bias resistor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Reset and programming](../../../component_role_programming/README.md) / [Reset bias resistor](../../README.md)
 
 component_role_programming_reset_bias_resistor · example_0215 · 9b1a52
 
 Sets the reset line's resting voltage.
 
-[Board overview](../../../oomp_project_github_sparkfun_pro_micro_spark_fun_pro_micro_current/README.md) · [Board pattern](../../../board_pattern_mcu_breakout_avr/example/example_0019/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_pro_micro_spark_fun_pro_micro_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_pro_micro_spark_fun_pro_micro_current/README.md) · [Board pattern](../../../board_pattern_mcu_avr/example/example_0040/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_pro_micro_spark_fun_pro_micro_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

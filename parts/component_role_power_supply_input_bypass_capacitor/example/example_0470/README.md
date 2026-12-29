@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Input bypass capacitor · Spectacle Motion Board
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Input bypass capacitor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Input bypass capacitor](../../README.md)
 
 component_role_power_supply_input_bypass_capacitor · example_0470 · cfd3a9
 
 Provides local charge at the supply input.
 
-[Board overview](../../../oomp_project_github_sparkfun_spectacle_motion_board_spectacle_motion_board_current/README.md) · [Board pattern](../../../board_pattern_servo_controller/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spectacle_motion_board_spectacle_motion_board_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_spectacle_motion_board_spectacle_motion_board_current/README.md) · [Board pattern](../../../board_pattern_drive_servo/example/example_0007/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spectacle_motion_board_spectacle_motion_board_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

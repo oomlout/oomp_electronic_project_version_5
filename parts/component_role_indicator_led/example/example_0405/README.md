@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Indicator LED · sparkfun battery babysitter
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
 
 component_role_indicator_led · example_0405 · 72d352
 
 Shows power, activity or state.
 
-[Board overview](../../../oomp_project_github_sparkfun_battery_babysitter_sparkfun_battery_babysitter_current/README.md) · [Board pattern](../../../board_pattern_battery_charger_gauge/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_battery_babysitter_sparkfun_battery_babysitter_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_battery_babysitter_sparkfun_battery_babysitter_current/README.md) · [Board pattern](../../../board_pattern_power_battery_charger/example/example_0015/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_battery_babysitter_sparkfun_battery_babysitter_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

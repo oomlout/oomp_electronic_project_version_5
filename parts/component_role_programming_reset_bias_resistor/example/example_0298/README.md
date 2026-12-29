@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Reset bias resistor · Adafruit ADG728 1 to 8 Analog Matrix Switch
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Reset and programming](../../../component_role_programming/README.md) / [Reset bias resistor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Reset and programming](../../../component_role_programming/README.md) / [Reset bias resistor](../../README.md)
 
 component_role_programming_reset_bias_resistor · example_0298 · cf12e6
 

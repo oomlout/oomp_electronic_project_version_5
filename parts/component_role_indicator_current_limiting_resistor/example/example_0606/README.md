@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # LED current-limiting resistor · Tiny Programmer
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [LED current-limiting resistor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [LED current-limiting resistor](../../README.md)
 
 component_role_indicator_current_limiting_resistor · example_0606 · b8852d
 
 Limits current flowing through an LED.
 
-[Board overview](../../../oomp_project_github_sparkfun_tiny_avr_programmer_tiny_programmer_current/README.md) · [Board pattern](../../../board_pattern_programmer_avr/example/example_0003/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_tiny_avr_programmer_tiny_programmer_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_tiny_avr_programmer_tiny_programmer_current/README.md) · [Board pattern](../../../board_pattern_programming_avr/example/example_0003/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_tiny_avr_programmer_tiny_programmer_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

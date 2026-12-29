@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Indicator LED · Xbee shield
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
 
 component_role_indicator_led · example_0806 · dcfccf
 
 Shows power, activity or state.
 
-[Board overview](../../../oomp_project_github_sparkfun_xbee_shield_xbee_shield_current/README.md) · [Board pattern](../../../board_pattern_radio_shield_uart/example/example_0005/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_xbee_shield_xbee_shield_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_xbee_shield_xbee_shield_current/README.md) · [Board pattern](../../../board_pattern_radio_xbee/example/example_0008/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_xbee_shield_xbee_shield_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

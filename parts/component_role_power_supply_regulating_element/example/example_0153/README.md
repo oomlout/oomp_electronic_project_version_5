@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Regulating element · Adafruit SCD43
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Regulating element](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Regulating element](../../README.md)
 
 component_role_power_supply_regulating_element · example_0153 · 30c6a1
 
 Maintains the output rail as the load changes.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_scd_4x_pcb_adafruit_scd43_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0060/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_scd_4x_pcb_adafruit_scd43_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_scd_4x_pcb_adafruit_scd43_current/README.md) · [Board pattern](../../../board_pattern_sensor_environmental_carbon_dioxide/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_scd_4x_pcb_adafruit_scd43_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

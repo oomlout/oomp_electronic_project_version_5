@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Arduino Uno headers · Spark Fun Proto Shield Kit
 
-[Atlas](../../../../navigation/atlas/README.md) / [Connector standard](../../../connector_standard/README.md) / [Expansion connectors](../../../connector_standard_expansion/README.md) / [Arduino Uno headers](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Connector standard](../../../connector_standard/README.md) / [Expansion connectors](../../../connector_standard_expansion/README.md) / [Arduino Uno headers](../../README.md)
 
 connector_standard_expansion_arduino_uno · example_0031 · ef2504
 
 The separated digital, analog and supply header banks on the full-size Arduino layout.
 
-[Board overview](../../../oomp_project_github_sparkfun_arduino_proto_shield_bare_pcb_spark_fun_proto_shield_kit_current/README.md) · [Board pattern](../../../board_pattern_prototype_shield/example/example_0007/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_arduino_proto_shield_bare_pcb_spark_fun_proto_shield_kit_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_arduino_proto_shield_bare_pcb_spark_fun_proto_shield_kit_current/README.md) · [Board pattern](../../../board_pattern_prototyping/example/example_0020/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_arduino_proto_shield_bare_pcb_spark_fun_proto_shield_kit_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 53.34 × 68.58 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

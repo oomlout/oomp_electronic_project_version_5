@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # FeatherWing · floppy featherwing
 
-[Atlas](../../../../navigation/atlas/README.md) / [Form factor](../../../form_factor/README.md) / [Feather formats](../../../form_factor_feather/README.md) / [FeatherWing](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Form factor](../../../form_factor/README.md) / [Feather formats](../../../form_factor_feather/README.md) / [FeatherWing](../../README.md)
 
 form_factor_feather_wing · example_0014 · 6e57e9
 
 An expansion board that mates with a Feather controller. Inspect stacking clearance.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_floppy_pcb_floppy_featherwing_current/README.md) · [Board pattern](../../../board_pattern_passive_adapter_floppy/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_floppy_pcb_floppy_featherwing_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_floppy_pcb_floppy_featherwing_current/README.md) · [Board pattern](../../../board_pattern_adapter_floppy/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_floppy_pcb_floppy_featherwing_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 50.8 × 22.86 mm. The outline follows the saved PCB geometry.
 

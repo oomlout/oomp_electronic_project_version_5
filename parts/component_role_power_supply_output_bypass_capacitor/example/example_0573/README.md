@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Output bypass capacitor · Adafruit VEML6075
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Output bypass capacitor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Output bypass capacitor](../../README.md)
 
 component_role_power_supply_output_bypass_capacitor · example_0573 · e8b92a
 
 Supplies short load transients on the output side.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_veml6075_uv_sensor_pcb_adafruit_veml6075_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0305/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_veml6075_uv_sensor_pcb_adafruit_veml6075_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_veml6075_uv_sensor_pcb_adafruit_veml6075_current/README.md) · [Board pattern](../../../board_pattern_sensor_optical_ultraviolet/example/example_0011/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_veml6075_uv_sensor_pcb_adafruit_veml6075_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

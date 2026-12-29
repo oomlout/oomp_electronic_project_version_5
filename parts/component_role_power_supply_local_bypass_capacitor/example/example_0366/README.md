@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Local bypass capacitor · SparkFun nRF2401A Transceiver with Trace Antenna
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Local bypass capacitor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Local bypass capacitor](../../README.md)
 
 component_role_power_supply_local_bypass_capacitor · example_0366 · 64b767
 
 Stores charge near an IC supply pin. Proximity suggests an association but cannot prove design intent.
 
-[Board overview](../../../oomp_project_github_sparkfun_n_rf2401_a_transceiver_trace_antenna_n_rf2401_a_trace_current/README.md) · [Board pattern](../../../board_pattern_radio_synchronous/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_n_rf2401_a_transceiver_trace_antenna_n_rf2401_a_trace_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_n_rf2401_a_transceiver_trace_antenna_n_rf2401_a_trace_current/README.md) · [Board pattern](../../../board_pattern_radio/example/example_0009/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_n_rf2401_a_transceiver_trace_antenna_n_rf2401_a_trace_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

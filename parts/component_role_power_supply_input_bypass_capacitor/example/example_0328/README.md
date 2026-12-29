@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Input bypass capacitor · Micro Mod Environmental
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Input bypass capacitor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Input bypass capacitor](../../README.md)
 
 component_role_power_supply_input_bypass_capacitor · example_0328 · 92a57e
 
 Provides local charge at the supply input.
 
-[Board overview](../../../oomp_project_github_sparkfun_micro_mod_environmental_sensor_function_board_micro_mod_environmental_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0182/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_micro_mod_environmental_sensor_function_board_micro_mod_environmental_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_micro_mod_environmental_sensor_function_board_micro_mod_environmental_current/README.md) · [Board pattern](../../../board_pattern_sensor_environmental_multi_parameter/example/example_0006/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_micro_mod_environmental_sensor_function_board_micro_mod_environmental_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

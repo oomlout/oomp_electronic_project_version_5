@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Indicator LED · MG2639 Cellular Shield
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
 
 component_role_indicator_led · example_0878 · f40de6
 
 Shows power, activity or state.
 
-[Board overview](../../../oomp_project_github_sparkfun_mg2639_cellular_shield_mg2639_cellular_shield_current/README.md) · [Board pattern](../../../board_pattern_shield_cellular/example/example_0003/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_mg2639_cellular_shield_mg2639_cellular_shield_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_mg2639_cellular_shield_mg2639_cellular_shield_current/README.md) · [Board pattern](../../../board_pattern_radio_cellular/example/example_0011/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_mg2639_cellular_shield_mg2639_cellular_shield_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

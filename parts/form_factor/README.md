@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Form factor
 
-[Atlas](../../navigation/atlas/README.md) / [Form factor](README.md)
+[Navigation](../../navigation/README.md) / [Form factor](README.md)
 
 How a board fits a mechanical ecosystem. Compare outlines, mounting holes and connector placement before assuming fit.
 

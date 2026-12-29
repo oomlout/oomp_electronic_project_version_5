@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Raspberry Pi 40-pin · Adafruit Pi TFT 2.4in HAT
 
-[Atlas](../../../../navigation/atlas/README.md) / [Connector standard](../../../connector_standard/README.md) / [Expansion connectors](../../../connector_standard_expansion/README.md) / [Raspberry Pi 40-pin](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Connector standard](../../../connector_standard/README.md) / [Expansion connectors](../../../connector_standard_expansion/README.md) / [Raspberry Pi 40-pin](../../README.md)
 
 connector_standard_expansion_raspberry_pi_40_pin · example_0001 · 09231e
 
 A 2 × 20 GPIO expansion header. Compare the reference end, rail pins and signal numbering.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_pi_tft_2_4_inch_hat_pcb_adafruit_pi_tft_2_4in_hat_current/README.md) · [Board pattern](../../../board_pattern_display_shield_spi/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_pi_tft_2_4_inch_hat_pcb_adafruit_pi_tft_2_4in_hat_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_pi_tft_2_4_inch_hat_pcb_adafruit_pi_tft_2_4in_hat_current/README.md) · [Board pattern](../../../board_pattern_display_tft/example/example_0003/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_pi_tft_2_4_inch_hat_pcb_adafruit_pi_tft_2_4in_hat_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 56.5 × 65 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Reset switch · Adafruit Trinket 5 V
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Reset and programming](../../../component_role_programming/README.md) / [Reset switch](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Reset and programming](../../../component_role_programming/README.md) / [Reset switch](../../README.md)
 
 component_role_programming_reset_switch · example_0131 · 673278
 
 Lets the user drive a reset input to its asserted level.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_trinket_pcb_adafruit_trinket_5_v_current/README.md) · [Board pattern](../../../board_pattern_mcu_breakout_avr/example/example_0012/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_trinket_pcb_adafruit_trinket_5_v_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_trinket_pcb_adafruit_trinket_5_v_current/README.md) · [Board pattern](../../../board_pattern_mcu_avr/example/example_0027/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_trinket_pcb_adafruit_trinket_5_v_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

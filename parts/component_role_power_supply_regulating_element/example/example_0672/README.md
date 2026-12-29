@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Regulating element · Adafruit TMAG5273 A2 3 D Hall Effect Magnetometer Breakout
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Regulating element](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Regulating element](../../README.md)
 
 component_role_power_supply_regulating_element · example_0672 · d4ce5a
 
 Maintains the output rail as the load changes.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_tmag5273_3_d_hall_effect_magnetometer_breakout_pcb_adafruit_tmag5273_a2_3_d_hall_effect_magnetometer_breakout_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0277/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_tmag5273_3_d_hall_effect_magnetometer_breakout_pcb_adafruit_tmag5273_a2_3_d_hall_effect_magnetometer_breakout_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_tmag5273_3_d_hall_effect_magnetometer_breakout_pcb_adafruit_tmag5273_a2_3_d_hall_effect_magnetometer_breakout_current/README.md) · [Board pattern](../../../board_pattern_sensor_magnetic_field/example/example_0010/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_tmag5273_3_d_hall_effect_magnetometer_breakout_pcb_adafruit_tmag5273_a2_3_d_hall_effect_magnetometer_breakout_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

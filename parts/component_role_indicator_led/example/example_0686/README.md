@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Indicator LED · MCP73833 QFN
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
 
 component_role_indicator_led · example_0686 · bb025e
 
 Shows power, activity or state.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_mcp73833_pcb_mcp73833_qfn_current/README.md) · [Board pattern](../../../board_pattern_battery_charger/example/example_0019/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_mcp73833_pcb_mcp73833_qfn_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_mcp73833_pcb_mcp73833_qfn_current/README.md) · [Board pattern](../../../board_pattern_power_battery_charger/example/example_0025/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_mcp73833_pcb_mcp73833_qfn_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Output bypass capacitor · Shifting micro SD
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Output bypass capacitor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Output bypass capacitor](../../README.md)
 
 component_role_power_supply_output_bypass_capacitor · example_0531 · dc4543
 
 Supplies short load transients on the output side.
 
-[Board overview](../../../oomp_project_github_sparkfun_shifting_micro_sd_shifting_micro_sd_current/README.md) · [Board pattern](../../../board_pattern_memory_spi/example/example_0007/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_shifting_micro_sd_shifting_micro_sd_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_shifting_micro_sd_shifting_micro_sd_current/README.md) · [Board pattern](../../../board_pattern_storage/example/example_0004/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_shifting_micro_sd_shifting_micro_sd_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

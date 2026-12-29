@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Indicator LED · Adafruit MCP9601
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
 
 component_role_indicator_led · example_0340 · 5e5245
 
 Shows power, activity or state.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_mcp9601_pcb_adafruit_mcp9601_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0112/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_mcp9601_pcb_adafruit_mcp9601_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_mcp9601_pcb_adafruit_mcp9601_current/README.md) · [Board pattern](../../../board_pattern_sensor_temperature_thermocouple/example/example_0003/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_mcp9601_pcb_adafruit_mcp9601_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

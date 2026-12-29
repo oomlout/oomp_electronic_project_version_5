@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # USB-C CC termination resistor · Spark Fun RTK Express
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Connector circuitry](../../../component_role_connector/README.md) / [USB connection](../../../component_role_connector_usb/README.md) / [USB-C CC termination resistor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Connector circuitry](../../../component_role_connector/README.md) / [USB connection](../../../component_role_connector_usb/README.md) / [USB-C CC termination resistor](../../README.md)
 
 component_role_connector_usb_cc_termination_resistor · example_0079 · e8310f
 

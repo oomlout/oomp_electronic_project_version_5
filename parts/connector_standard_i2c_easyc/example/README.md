@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # easyC examples
 
-[Atlas](../../../navigation/atlas/README.md) / [Connector standard](../../connector_standard/README.md) / [I²C connectors](../../connector_standard_i2c/README.md) / [easyC](../README.md)
+[Navigation](../../../navigation/README.md) / [Connector standard](../../connector_standard/README.md) / [I²C connectors](../../connector_standard_i2c/README.md) / [easyC](../README.md)
 
 Named easyC connections on an I²C bus. Compare signal and power assignments with the host.
 

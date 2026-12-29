@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Arduino Uno examples
 
-[Atlas](../../../navigation/atlas/README.md) / [Form factor](../../form_factor/README.md) / [Arduino formats](../../form_factor_arduino/README.md) / [Arduino Uno](../README.md)
+[Navigation](../../../navigation/README.md) / [Form factor](../../form_factor/README.md) / [Arduino formats](../../form_factor_arduino/README.md) / [Arduino Uno](../README.md)
 
 Boards and shields using the Uno or legacy full-size Arduino header arrangement. Check the gap between header banks.
 

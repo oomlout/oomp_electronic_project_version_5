@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Indicator LED · Artemis Nano
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
 
 component_role_indicator_led · example_0052 · 0fc0e9
 
 Shows power, activity or state.
 
-[Board overview](../../../oomp_project_github_sparkfun_black_board_artemis_nano_artemis_nano_current/README.md) · [Board pattern](../../../board_pattern_mcu_breakout/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_black_board_artemis_nano_artemis_nano_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_black_board_artemis_nano_artemis_nano_current/README.md) · [Board pattern](../../../board_pattern_mcu/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_black_board_artemis_nano_artemis_nano_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

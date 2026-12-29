@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Reset switch
 
-[Atlas](../../navigation/atlas/README.md) / [Component role](../component_role/README.md) / [Reset and programming](../component_role_programming/README.md) / [Reset switch](README.md)
+[Navigation](../../navigation/README.md) / [Component role](../component_role/README.md) / [Reset and programming](../component_role_programming/README.md) / [Reset switch](README.md)
 
 Lets the user drive a reset input to its asserted level.
 

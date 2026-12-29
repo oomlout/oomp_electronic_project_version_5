@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Reset switch · Spark Fun LTE GNSS Breakout SARA R510 M8 S
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Reset and programming](../../../component_role_programming/README.md) / [Reset switch](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Reset and programming](../../../component_role_programming/README.md) / [Reset switch](../../README.md)
 
 component_role_programming_reset_switch · example_0083 · 3c01c2
 

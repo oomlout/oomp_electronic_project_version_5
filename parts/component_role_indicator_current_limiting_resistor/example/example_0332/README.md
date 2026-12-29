@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # LED current-limiting resistor · wavtrigger
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [LED current-limiting resistor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [LED current-limiting resistor](../../README.md)
 
 component_role_indicator_current_limiting_resistor · example_0332 · 68b822
 
 Limits current flowing through an LED.
 
-[Board overview](../../../oomp_project_github_sparkfun_wav_trigger_wavtrigger_current/README.md) · [Board pattern](../../../board_pattern_audio_playback/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_wav_trigger_wavtrigger_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_wav_trigger_wavtrigger_current/README.md) · [Board pattern](../../../board_pattern_audio_player/example/example_0005/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_wav_trigger_wavtrigger_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

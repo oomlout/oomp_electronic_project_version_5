@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Bus configuration
 
-[Atlas](../../navigation/atlas/README.md) / [Component role](../component_role/README.md) / [Bus configuration](README.md)
+[Navigation](../../navigation/README.md) / [Component role](../component_role/README.md) / [Bus configuration](README.md)
 
 Parts that bias a bus or select a device address.
 

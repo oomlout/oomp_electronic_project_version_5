@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Regulating element
 
-[Atlas](../../navigation/atlas/README.md) / [Component role](../component_role/README.md) / [Supply and bypass](../component_role_power_supply/README.md) / [Regulating element](README.md)
+[Navigation](../../navigation/README.md) / [Component role](../component_role/README.md) / [Supply and bypass](../component_role_power_supply/README.md) / [Regulating element](README.md)
 
 Maintains the output rail as the load changes.
 

@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Local bypass capacitor · Adafruit SHT31 Breakout
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Local bypass capacitor](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Supply and bypass](../../../component_role_power_supply/README.md) / [Local bypass capacitor](../../README.md)
 
 component_role_power_supply_local_bypass_capacitor · example_0342 · 5ccc33
 
 Stores charge near an IC supply pin. Proximity suggests an association but cannot prove design intent.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_sht31_sensor_breakout_pcb_adafruit_sht31_breakout_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0109/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_sht31_sensor_breakout_pcb_adafruit_sht31_breakout_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_sht31_sensor_breakout_pcb_adafruit_sht31_breakout_current/README.md) · [Board pattern](../../../board_pattern_sensor_environmental_humidity/example/example_0007/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_sht31_sensor_breakout_pcb_adafruit_sht31_breakout_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

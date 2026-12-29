@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Reset and programming
 
-[Atlas](../../navigation/atlas/README.md) / [Component role](../component_role/README.md) / [Reset and programming](README.md)
+[Navigation](../../navigation/README.md) / [Component role](../component_role/README.md) / [Reset and programming](README.md)
 
 Components that establish the reset state or let a user trigger a reset.
 

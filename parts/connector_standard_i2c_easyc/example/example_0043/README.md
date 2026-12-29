@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # easyC · MQ8 Breakout qwiic
 
-[Atlas](../../../../navigation/atlas/README.md) / [Connector standard](../../../connector_standard/README.md) / [I²C connectors](../../../connector_standard_i2c/README.md) / [easyC](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Connector standard](../../../connector_standard/README.md) / [I²C connectors](../../../connector_standard_i2c/README.md) / [easyC](../../README.md)
 
 connector_standard_i2c_easyc · example_0043 · f76a6c
 
 Named easyC connections on an I²C bus. Compare signal and power assignments with the host.
 
-[Board overview](../../../oomp_project_github_soldered_electronics_hydrogen_sensor_mq8_breakout_qwiic_hardware_design_sensor_gas_mq8_qwiic_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0318/README.md) · [Source pins and placement](../../../oomp_project_github_soldered_electronics_hydrogen_sensor_mq8_breakout_qwiic_hardware_design_sensor_gas_mq8_qwiic_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_soldered_electronics_hydrogen_sensor_mq8_breakout_qwiic_hardware_design_sensor_gas_mq8_qwiic_current/README.md) · [Board pattern](../../../board_pattern_sensor_gas_hydrogen/example/example_0003/README.md) · [Source pins and placement](../../../oomp_project_github_soldered_electronics_hydrogen_sensor_mq8_breakout_qwiic_hardware_design_sensor_gas_mq8_qwiic_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 22 × 54 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

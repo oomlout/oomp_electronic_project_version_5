@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Address strap · Spark Fun Mini Moto
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Bus configuration](../../../component_role_communication/README.md) / [I²C configuration](../../../component_role_communication_i2c/README.md) / [Address strap](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Bus configuration](../../../component_role_communication/README.md) / [I²C configuration](../../../component_role_communication_i2c/README.md) / [Address strap](../../README.md)
 
 component_role_communication_i2c_address_strap · example_0128 · d5fb5a
 
 Selects a hardware bus address.
 
-[Board overview](../../../oomp_project_github_sparkfun_mini_moto_spark_fun_mini_moto_current/README.md) · [Board pattern](../../../board_pattern_driver/example/example_0010/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_mini_moto_spark_fun_mini_moto_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_mini_moto_spark_fun_mini_moto_current/README.md) · [Board pattern](../../../board_pattern_drive_motor/example/example_0020/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_mini_moto_spark_fun_mini_moto_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

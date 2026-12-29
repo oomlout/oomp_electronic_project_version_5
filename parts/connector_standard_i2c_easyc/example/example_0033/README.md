@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # easyC · Slider Potentiometer easyC
 
-[Atlas](../../../../navigation/atlas/README.md) / [Connector standard](../../../connector_standard/README.md) / [I²C connectors](../../../connector_standard_i2c/README.md) / [easyC](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Connector standard](../../../connector_standard/README.md) / [I²C connectors](../../../connector_standard_i2c/README.md) / [easyC](../../README.md)
 
 connector_standard_i2c_easyc · example_0033 · a43969
 
 Named easyC connections on an I²C bus. Compare signal and power assignments with the host.
 
-[Board overview](../../../oomp_project_github_soldered_electronics_slider_potentiometer_breakout_with_easy_c_hardware_design_input_slider_potentiometer_easyc_current/README.md) · [Board pattern](../../../board_pattern_input_potentiometer_i2c/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_soldered_electronics_slider_potentiometer_breakout_with_easy_c_hardware_design_input_slider_potentiometer_easyc_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_soldered_electronics_slider_potentiometer_breakout_with_easy_c_hardware_design_input_slider_potentiometer_easyc_current/README.md) · [Board pattern](../../../board_pattern_input_potentiometer/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_soldered_electronics_slider_potentiometer_breakout_with_easy_c_hardware_design_input_slider_potentiometer_easyc_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 86 × 22 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

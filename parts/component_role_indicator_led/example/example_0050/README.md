@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Indicator LED · Adafruit MPU6050
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
 
 component_role_indicator_led · example_0050 · 0f9569
 
 Shows power, activity or state.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_mpu6050_pcb_adafruit_mpu6050_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0019/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_mpu6050_pcb_adafruit_mpu6050_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_mpu6050_pcb_adafruit_mpu6050_current/README.md) · [Board pattern](../../../board_pattern_sensor_motion_imu_six_axis/example/example_0003/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_mpu6050_pcb_adafruit_mpu6050_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 The sketch illustrates the general role. The table records this particular circuit.
 

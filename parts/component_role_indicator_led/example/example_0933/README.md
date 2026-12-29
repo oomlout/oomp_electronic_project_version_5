@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Indicator LED · Spark Fun MP3 Breakout VS1033 D
 
-[Atlas](../../../../navigation/atlas/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
 
 component_role_indicator_led · example_0933 · ffd8c6
 
