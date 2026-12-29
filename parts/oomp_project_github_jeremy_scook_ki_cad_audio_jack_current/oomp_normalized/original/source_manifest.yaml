@@ -1,0 +1,23 @@
+format: kicad
+upstream_repository: https://github.com/JeremySCook/KiCad.git
+upstream_commit: d8bb1a29afcdd14f81937dc0bbd75bf8794dd1b2
+upstream_ref: d8bb1a29afcdd14f81937dc0bbd75bf8794dd1b2
+upstream_design: audio-jack/audio-jack
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/JeremySCook/KiCad/d8bb1a29afcdd14f81937dc0bbd75bf8794dd1b2/audio-jack/audio-jack.kicad_pcb
+  sha256: c5f664e19dce444fd453b69fb4e752c123815da9020340f7e31150df65fcce6e
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/JeremySCook/KiCad/d8bb1a29afcdd14f81937dc0bbd75bf8794dd1b2/audio-jack/audio-jack.kicad_sch
+  sha256: 5c5938410f055d725266aa023b14bc8f35efbbdd504eb78ac0729202ea01628d
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/JeremySCook/KiCad/d8bb1a29afcdd14f81937dc0bbd75bf8794dd1b2/audio-jack/audio-jack.kicad_pro
+  sha256: d381799aa7bcda3d71d5e6cf64f08d3aaaec4b5a1828c36690f8b4b4f81b9331
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/JeremySCook/KiCad/d8bb1a29afcdd14f81937dc0bbd75bf8794dd1b2/README.md
+  sha256: dfccac02249cef5faeed1bd84c58c717d407c1101b3006c558fd5fedc54432c5
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/JeremySCook/KiCad/d8bb1a29afcdd14f81937dc0bbd75bf8794dd1b2/audio-jack/README.md
+  sha256: d2f17c52447cdda40ad260787e7387b6d9b2360037b0591b108c5f7b660827f1
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/sidoh/motor_driver_pcb.git
+upstream_commit: 1fb96846a6ef59ee8adff531baf7582de4963d93
+upstream_ref: 1fb96846a6ef59ee8adff531baf7582de4963d93
+upstream_design: blinds_motor_driver
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/sidoh/motor_driver_pcb/1fb96846a6ef59ee8adff531baf7582de4963d93/blinds_motor_driver.kicad_pcb
+  sha256: 5143868e4fa5b3b816beb36f43e47aa2969145d8a2efd3c1f910ffd7dcd7bdec
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/sidoh/motor_driver_pcb/1fb96846a6ef59ee8adff531baf7582de4963d93/blinds_motor_driver.sch
+  sha256: 42de0aa1f7e8f512a256401a9082e2a0acc063f9c7cd4dbb205eee687631a57e
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/sidoh/motor_driver_pcb/1fb96846a6ef59ee8adff531baf7582de4963d93/blinds_motor_driver.pro
+  sha256: 9c2a49b25d877e0f750f9c367d8e2297e4827972ec5803e188c91b7fdf2c95a9
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/sidoh/motor_driver_pcb/1fb96846a6ef59ee8adff531baf7582de4963d93/blinds_motor_driver-cache.lib
+  sha256: 1c3ee5e19d63128dc593766da1fc67c8aac248e1e096dfad400a27ccb284ee12
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/sidoh/motor_driver_pcb/1fb96846a6ef59ee8adff531baf7582de4963d93/README.md
+  sha256: 9111b6245d8de85e4fe32fe837a6333fa4036dc70de075250b273a7892211f80
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

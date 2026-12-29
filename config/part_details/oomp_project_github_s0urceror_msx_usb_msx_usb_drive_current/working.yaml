@@ -62,3 +62,658 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: a9a820cc0a93d67feb46ea42cef3dc768f76d9eb1ddb648d73124c66bb98d95d
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: b79b310d65b156c8d4ec56805005af71942cbd9ea485828ed4a92b96309a07cf
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: EPM7032_7064
+    footprint: MSX cartridge:PLCC44
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: AVR-JTAG-10
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_10_pin
+  - reference: C1
+    value: 100 uF
+    footprint: Capacitor_SMD:CP_Elec_6.3x5.4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: EDG1
+    value: MSX_CON
+    footprint: outline:msx-con-MSXCART
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U5
+    value: AM29f040
+    footprint: Package_DIP:DIP-32_W15.24mm_Socket
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 0.1 uF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C3
+    value: 0.1 uF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C2
+    value: 0.1 uF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: J2
+    value: Conn_02x08_Odd_Even
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_16_pin
+  status: ready
+  width: 88.9
+  height: 63.5635
+  thickness: 1.6
+  origin:
+  - 600.71
+  - -726.186
+  outline:
+  - - - 0.0
+      - 34.29
+    - - 0.0
+      - 50.546
+  - - - 0.0
+      - 34.29
+    - - 25.4
+      - 34.29
+  - - - 0.0
+      - 50.546
+    - - 12.065
+      - 50.546
+  - - - 12.065
+      - 50.546
+    - - 12.065
+      - 63.5635
+  - - - 12.065
+      - 63.5635
+    - - 12.3825
+      - 63.5635
+  - - - 12.3825
+      - 63.5635
+    - - 76.835
+      - 63.5635
+  - - - 17.78
+      - 42.365
+    - - 17.7757
+      - 42.4699
+    - - 17.7627
+      - 42.574
+    - - 17.7411
+      - 42.6768
+    - - 17.7112
+      - 42.7774
+    - - 17.673
+      - 42.8752
+    - - 17.6269
+      - 42.9695
+    - - 17.5732
+      - 43.0596
+    - - 17.5122
+      - 43.1451
+    - - 17.4444
+      - 43.2251
+    - - 17.3701
+      - 43.2994
+    - - 17.2901
+      - 43.3672
+    - - 17.2046
+      - 43.4282
+    - - 17.1145
+      - 43.4819
+    - - 17.0202
+      - 43.528
+    - - 16.9224
+      - 43.5662
+    - - 16.8218
+      - 43.5961
+    - - 16.719
+      - 43.6177
+    - - 16.6149
+      - 43.6307
+    - - 16.51
+      - 43.635
+    - - 16.51
+      - 43.635
+    - - 16.4051
+      - 43.6307
+    - - 16.301
+      - 43.6177
+    - - 16.1982
+      - 43.5961
+    - - 16.0976
+      - 43.5662
+    - - 15.9998
+      - 43.528
+    - - 15.9055
+      - 43.4819
+    - - 15.8154
+      - 43.4282
+    - - 15.7299
+      - 43.3672
+    - - 15.6499
+      - 43.2994
+    - - 15.5756
+      - 43.2251
+    - - 15.5078
+      - 43.1451
+    - - 15.4468
+      - 43.0596
+    - - 15.3931
+      - 42.9695
+    - - 15.347
+      - 42.8752
+    - - 15.3088
+      - 42.7774
+    - - 15.2789
+      - 42.6768
+    - - 15.2573
+      - 42.574
+    - - 15.2443
+      - 42.4699
+    - - 15.24
+      - 42.365
+    - - 15.24
+      - 42.365
+    - - 15.2443
+      - 42.2601
+    - - 15.2573
+      - 42.156
+    - - 15.2789
+      - 42.0532
+    - - 15.3088
+      - 41.9526
+    - - 15.347
+      - 41.8548
+    - - 15.3931
+      - 41.7605
+    - - 15.4468
+      - 41.6704
+    - - 15.5078
+      - 41.5849
+    - - 15.5756
+      - 41.5049
+    - - 15.6499
+      - 41.4306
+    - - 15.7299
+      - 41.3628
+    - - 15.8154
+      - 41.3018
+    - - 15.9055
+      - 41.2481
+    - - 15.9998
+      - 41.202
+    - - 16.0976
+      - 41.1638
+    - - 16.1982
+      - 41.1339
+    - - 16.301
+      - 41.1123
+    - - 16.4051
+      - 41.0993
+    - - 16.51
+      - 41.095
+    - - 16.51
+      - 41.095
+    - - 16.6149
+      - 41.0993
+    - - 16.719
+      - 41.1123
+    - - 16.8218
+      - 41.1339
+    - - 16.9224
+      - 41.1638
+    - - 17.0202
+      - 41.202
+    - - 17.1145
+      - 41.2481
+    - - 17.2046
+      - 41.3018
+    - - 17.2901
+      - 41.3628
+    - - 17.3701
+      - 41.4306
+    - - 17.4444
+      - 41.5049
+    - - 17.5122
+      - 41.5849
+    - - 17.5732
+      - 41.6704
+    - - 17.6269
+      - 41.7605
+    - - 17.673
+      - 41.8548
+    - - 17.7112
+      - 41.9526
+    - - 17.7411
+      - 42.0532
+    - - 17.7627
+      - 42.156
+    - - 17.7757
+      - 42.2601
+    - - 17.78
+      - 42.365
+  - - - 25.4
+      - 34.29
+    - - 25.4
+      - 0.0
+  - - - 73.66
+      - 47.564
+    - - 73.6557
+      - 47.6689
+    - - 73.6427
+      - 47.773
+    - - 73.6211
+      - 47.8758
+    - - 73.5912
+      - 47.9764
+    - - 73.553
+      - 48.0742
+    - - 73.5069
+      - 48.1685
+    - - 73.4532
+      - 48.2586
+    - - 73.3922
+      - 48.3441
+    - - 73.3244
+      - 48.4241
+    - - 73.2501
+      - 48.4984
+    - - 73.1701
+      - 48.5662
+    - - 73.0846
+      - 48.6272
+    - - 72.9945
+      - 48.6809
+    - - 72.9002
+      - 48.727
+    - - 72.8024
+      - 48.7652
+    - - 72.7018
+      - 48.7951
+    - - 72.599
+      - 48.8167
+    - - 72.4949
+      - 48.8297
+    - - 72.39
+      - 48.834
+    - - 72.39
+      - 48.834
+    - - 72.2851
+      - 48.8297
+    - - 72.181
+      - 48.8167
+    - - 72.0782
+      - 48.7951
+    - - 71.9776
+      - 48.7652
+    - - 71.8798
+      - 48.727
+    - - 71.7855
+      - 48.6809
+    - - 71.6954
+      - 48.6272
+    - - 71.6099
+      - 48.5662
+    - - 71.5299
+      - 48.4984
+    - - 71.4556
+      - 48.4241
+    - - 71.3878
+      - 48.3441
+    - - 71.3268
+      - 48.2586
+    - - 71.2731
+      - 48.1685
+    - - 71.227
+      - 48.0742
+    - - 71.1888
+      - 47.9764
+    - - 71.1589
+      - 47.8758
+    - - 71.1373
+      - 47.773
+    - - 71.1243
+      - 47.6689
+    - - 71.12
+      - 47.564
+    - - 71.12
+      - 47.564
+    - - 71.1243
+      - 47.4591
+    - - 71.1373
+      - 47.355
+    - - 71.1589
+      - 47.2522
+    - - 71.1888
+      - 47.1516
+    - - 71.227
+      - 47.0538
+    - - 71.2731
+      - 46.9595
+    - - 71.3268
+      - 46.8694
+    - - 71.3878
+      - 46.7839
+    - - 71.4556
+      - 46.7039
+    - - 71.5299
+      - 46.6296
+    - - 71.6099
+      - 46.5618
+    - - 71.6954
+      - 46.5008
+    - - 71.7855
+      - 46.4471
+    - - 71.8798
+      - 46.401
+    - - 71.9776
+      - 46.3628
+    - - 72.0782
+      - 46.3329
+    - - 72.181
+      - 46.3113
+    - - 72.2851
+      - 46.2983
+    - - 72.39
+      - 46.294
+    - - 72.39
+      - 46.294
+    - - 72.4949
+      - 46.2983
+    - - 72.599
+      - 46.3113
+    - - 72.7018
+      - 46.3329
+    - - 72.8024
+      - 46.3628
+    - - 72.9002
+      - 46.401
+    - - 72.9945
+      - 46.4471
+    - - 73.0846
+      - 46.5008
+    - - 73.1701
+      - 46.5618
+    - - 73.2501
+      - 46.6296
+    - - 73.3244
+      - 46.7039
+    - - 73.3922
+      - 46.7839
+    - - 73.4532
+      - 46.8694
+    - - 73.5069
+      - 46.9595
+    - - 73.553
+      - 47.0538
+    - - 73.5912
+      - 47.1516
+    - - 73.6211
+      - 47.2522
+    - - 73.6427
+      - 47.355
+    - - 73.6557
+      - 47.4591
+    - - 73.66
+      - 47.564
+  - - - 76.835
+      - 50.546
+    - - 88.9
+      - 50.546
+  - - - 76.835
+      - 63.5635
+    - - 76.835
+      - 50.546
+  - - - 88.9
+      - 0.0
+    - - 25.4
+      - 0.0
+  - - - 88.9
+      - 50.546
+    - - 88.9
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: TCK
+    net: TCK
+    description: PCB net, function unverified
+    side: front
+    x: 39.37
+    y: 7.62
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 39.37
+    y: 5.08
+  - reference: J1
+    pin: '3'
+    name: TDO
+    net: TDO
+    description: PCB net, function unverified
+    side: front
+    x: 41.91
+    y: 7.62
+  - reference: J1
+    pin: '4'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 41.91
+    y: 5.08
+  - reference: J1
+    pin: '5'
+    name: TMS
+    net: TMS
+    description: PCB net, function unverified
+    side: front
+    x: 44.45
+    y: 7.62
+  - reference: J1
+    pin: '6'
+    name: Net-(J1-Pad6)
+    net: Net-(J1-Pad6)
+    description: PCB net, function unverified
+    side: front
+    x: 44.45
+    y: 5.08
+  - reference: J1
+    pin: '7'
+    name: Net-(J1-Pad7)
+    net: Net-(J1-Pad7)
+    description: PCB net, function unverified
+    side: front
+    x: 46.99
+    y: 7.62
+  - reference: J1
+    pin: '8'
+    name: Net-(J1-Pad8)
+    net: Net-(J1-Pad8)
+    description: PCB net, function unverified
+    side: front
+    x: 46.99
+    y: 5.08
+  - reference: J1
+    pin: '9'
+    name: TDI
+    net: TDI
+    description: PCB net, function unverified
+    side: front
+    x: 49.53
+    y: 7.62
+  - reference: J1
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 49.53
+    y: 5.08
+  - reference: J2
+    pin: '1'
+    name: D7
+    net: D7
+    description: PCB net, function unverified
+    side: back
+    x: 22.86
+    y: 38.862
+  - reference: J2
+    pin: '2'
+    name: WR_
+    net: WR_
+    description: PCB net, function unverified
+    side: back
+    x: 22.86
+    y: 36.322
+  - reference: J2
+    pin: '3'
+    name: D6
+    net: D6
+    description: PCB net, function unverified
+    side: back
+    x: 20.32
+    y: 38.862
+  - reference: J2
+    pin: '4'
+    name: RD_
+    net: RD_
+    description: PCB net, function unverified
+    side: back
+    x: 20.32
+    y: 36.322
+  - reference: J2
+    pin: '5'
+    name: D5
+    net: D5
+    description: PCB net, function unverified
+    side: back
+    x: 17.78
+    y: 38.862
+  - reference: J2
+    pin: '6'
+    name: CS_
+    net: CS_
+    description: Chip select (inferred)
+    side: back
+    x: 17.78
+    y: 36.322
+  - reference: J2
+    pin: '7'
+    name: D4
+    net: D4
+    description: PCB net, function unverified
+    side: back
+    x: 15.24
+    y: 38.862
+  - reference: J2
+    pin: '8'
+    name: A0
+    net: A0
+    description: PCB net, function unverified
+    side: back
+    x: 15.24
+    y: 36.322
+  - reference: J2
+    pin: '9'
+    name: D3
+    net: D3
+    description: PCB net, function unverified
+    side: back
+    x: 12.7
+    y: 38.862
+  - reference: J2
+    pin: '10'
+    name: Net-(J2-Pad10)
+    net: Net-(J2-Pad10)
+    description: PCB net, function unverified
+    side: back
+    x: 12.7
+    y: 36.322
+  - reference: J2
+    pin: '11'
+    name: D2
+    net: D2
+    description: PCB net, function unverified
+    side: back
+    x: 10.16
+    y: 38.862
+  - reference: J2
+    pin: '12'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 10.16
+    y: 36.322
+  - reference: J2
+    pin: '13'
+    name: D1
+    net: D1
+    description: PCB net, function unverified
+    side: back
+    x: 7.62
+    y: 38.862
+  - reference: J2
+    pin: '14'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 7.62
+    y: 36.322
+  - reference: J2
+    pin: '15'
+    name: D0
+    net: D0
+    description: PCB net, function unverified
+    side: back
+    x: 5.08
+    y: 38.862
+  - reference: J2
+    pin: '16'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 5.08
+    y: 36.322
+# END generated CAD

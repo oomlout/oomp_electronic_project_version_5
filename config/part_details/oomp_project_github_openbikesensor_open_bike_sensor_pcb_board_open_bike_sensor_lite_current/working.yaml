@@ -75,3 +75,180 @@ hardware_evidence:
   url: https://raw.githubusercontent.com/openbikesensor/OpenBikeSensor_PCB_Board/d94101b586bf6bd09bd8b66c5c8d0a4fd252c5cc/README.md
   commit: d94101b586bf6bd09bd8b66c5c8d0a4fd252c5cc
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 7a49ece8313bb86fb0ee60872833b3a8fd57ab90b2027b495b6f171c376f1dd8
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 946e96c128ae2ae7f6d8a385cad92f8ea000dd3d1888d16113ddec1b1674e9d4
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J4
+    value: Button
+    footprint: Connector_JST:JST_EH_S2B-EH_1x02_P2.50mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: I^{2}C
+    footprint: Connector_JST:JST_PH_S4B-PH-K_1x04_P2.00mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: ESP32-DEVKIT-32C
+    footprint: OpenBikeSensor:ESP32-WROOM-30-THT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Sensor A
+    footprint: OpenBikeSensor:Connector_1x04
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Sensor B
+    footprint: OpenBikeSensor:Connector_1x04
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 28.448
+  height: 43.942
+  thickness: 1.6
+  origin:
+  - 49.971
+  - 48.749
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 28.448
+      - 0.0
+    - - 28.448
+      - 43.942
+    - - 0.0
+      - 43.942
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J4
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 15.474
+    y: 31.75
+  - reference: J4
+    pin: '2'
+    name: BUTTON1
+    net: BUTTON1
+    description: PCB net, function unverified
+    side: front
+    x: 12.974
+    y: 31.75
+  - reference: J3
+    pin: '1'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 17.224
+    y: 10.16
+  - reference: J3
+    pin: '2'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 15.224
+    y: 10.16
+  - reference: J3
+    pin: '3'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 13.224
+    y: 10.16
+  - reference: J3
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.224
+    y: 10.16
+  - reference: J1
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 16.764
+    y: 20.066
+  - reference: J1
+    pin: '2'
+    name: Trigger A
+    net: Trigger A
+    description: PCB net, function unverified
+    side: back
+    x: 16.764
+    y: 22.606
+  - reference: J1
+    pin: '3'
+    name: Echo A
+    net: Echo A
+    description: PCB net, function unverified
+    side: back
+    x: 16.764
+    y: 25.146
+  - reference: J1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 16.764
+    y: 27.686
+  - reference: J2
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 11.684
+    y: 27.686
+  - reference: J2
+    pin: '2'
+    name: Trigger B
+    net: Trigger B
+    description: PCB net, function unverified
+    side: back
+    x: 11.684
+    y: 25.146
+  - reference: J2
+    pin: '3'
+    name: Echo B
+    net: Echo B
+    description: PCB net, function unverified
+    side: back
+    x: 11.684
+    y: 22.606
+  - reference: J2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 11.684
+    y: 20.066
+# END generated CAD

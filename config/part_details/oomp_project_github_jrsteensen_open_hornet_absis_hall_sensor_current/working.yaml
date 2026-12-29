@@ -60,3 +60,143 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 00eba94761f1c7f1a0eee54a997b657f99d8a1d291fbda308cf1aca518937ade
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 90d955d58deca6e01b2532323ab68ec010013494287fbc1176e63cef2fbf005a
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 0.1uF
+    footprint: OH_Footprints:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: D1
+    value: ESD5Z5V0
+    footprint: OH_Footprints:D_SOD-523
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_tvs_sod_523
+  - reference: U1
+    value: MT6835GT
+    footprint: OH_Footprints:TSSOP-16_4.4x5mm_P0.65mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: JST_PH_01x06
+    footprint: OH_Footprints:JST_PH_S6B-PH-K_1x06_P2.00mm_Horizontal
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 20.0
+  height: 20.0
+  thickness: 1.6
+  origin:
+  - 162.847
+  - 88.298
+  outline:
+  - - - 0.0
+      - 20.0
+    - - 0.0
+      - 0.0
+  - - - 20.0
+      - 0.0
+    - - 20.0
+      - 20.0
+  - - - 20.0
+      - 20.0
+    - - 0.0
+      - 20.0
+  - - - 0.0
+      - 0.0
+    - - 20.0
+      - 0.0
+  holes:
+  - reference: MH4
+    role: mounting
+    x: 17.0
+    y: 3.0
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: unplated
+  - reference: MH3
+    role: mounting
+    x: 17.0
+    y: 17.0
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: unplated
+  - reference: MH1
+    role: mounting
+    x: 9.0
+    y: 3.0
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: unplated
+  - reference: MH2
+    role: mounting
+    x: 9.0
+    y: 17.0
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: VDD
+    net: VDD
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 3.0
+    y: 15.0
+  - reference: J1
+    pin: '2'
+    name: /MISO
+    net: /MISO
+    description: SPI controller data in (inferred)
+    side: back
+    x: 3.0
+    y: 13.0
+  - reference: J1
+    pin: '3'
+    name: /MOSI
+    net: /MOSI
+    description: SPI controller data out (inferred)
+    side: back
+    x: 3.0
+    y: 11.0
+  - reference: J1
+    pin: '4'
+    name: /SCK
+    net: /SCK
+    description: Serial clock (inferred)
+    side: back
+    x: 3.0
+    y: 9.0
+  - reference: J1
+    pin: '5'
+    name: /CSN
+    net: /CSN
+    description: PCB net, function unverified
+    side: back
+    x: 3.0
+    y: 7.0
+  - reference: J1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 3.0
+    y: 5.0
+# END generated CAD

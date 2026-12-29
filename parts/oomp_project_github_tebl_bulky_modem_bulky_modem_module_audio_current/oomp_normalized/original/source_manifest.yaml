@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/tebl/BulkyModem.git
+upstream_commit: c893de272a55cc21ec5741406988693ab88cebbe
+upstream_ref: c893de272a55cc21ec5741406988693ab88cebbe
+upstream_design: BulkyModem Module Audio/BulkyModem Module Audio
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20Module%20Audio/BulkyModem%20Module%20Audio.kicad_pcb
+  sha256: 4b59a327fd3a22c90e467c1e877ccd5c81cd16b0ca9124af08c4d03339856c62
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20Module%20Audio/BulkyModem%20Module%20Audio.kicad_sch
+  sha256: a2da9faa9f5f95eae812c143ccc0f79698195bcd03918e25c9c3f3433acd347d
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20Module%20Audio/BulkyModem%20Module%20Audio.kicad_pro
+  sha256: cd971499ef904bcae739673502bf181083bed7de52936279d884d40bbadb1703
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20Module%20Audio/fp-lib-table
+  sha256: 9b03aca3839f733af8a771757dde79480f98975f50e4bb04e5e0bf73f75579ea
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20Module%20Audio/sym-lib-table
+  sha256: 633212ea098d89cc47fbdef85772fa8b49ced1de4fcd6b8e2e2ae4428bea82c1
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/LICENSE
+  sha256: 94e4835c8760715a365cf7ec0c182d97d4d9b0b3538cff1b48eb6401c2888cff
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/README.md
+  sha256: 72fff19a7c2eba1f040f40c44202a781a9f6cc6bea88b59843873d5f446062b0
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - BulkyModem Module Audio/fp-lib-table
+  - BulkyModem Module Audio/sym-lib-table
+  footprints: 7
+  symbols: 13
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

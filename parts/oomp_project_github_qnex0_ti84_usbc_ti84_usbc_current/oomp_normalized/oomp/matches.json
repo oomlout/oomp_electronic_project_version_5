@@ -1,0 +1,339 @@
+{
+  "catalogue_sha256": "128504fd1476ded506855f595b5a998f47eb8f2e72c4021c806e5aff457eafdc",
+  "analysis_sha256": "00cf6cdfcd0eaf292635218d99bf44f1dec5134589861928474022ff5068fccf",
+  "pcb_sha256": "5027433491417069de6ea193307c226bd2847da7903ebe5765762f8184a0717e",
+  "references": {
+    "#FLG01": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "PWR_FLAG",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "#FLG02": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "PWR_FLAG",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "#FLG03": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "PWR_FLAG",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "#PWR01": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "GND",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "#PWR02": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "GND",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "#PWR03": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "GND",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "#PWR04": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "GND",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "#PWR05": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "+BATT",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "#PWR06": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "+BATT",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "C1": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_capacitor_0402_100_nano_farad",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_capacitor_0402_100_nano_farad",
+      "inferred": {
+        "kind": "capacitor",
+        "package_size": "0402",
+        "value": "0.1uF",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "J1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "electronic_connector_usb_c_surface_mount_16_pin",
+      "inferred": {
+        "kind": "connector",
+        "package_size": null,
+        "value": "USB_C_Receptacle_USB2.0",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic",
+          "score": 0.3826,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
+          "score": 0.3497,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073",
+          "score": 0.3466,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb",
+          "score": 0.3158,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+          "score": 0.3053,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    },
+    "J2": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "USB_OTG",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "R1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "electronic_resistor_0402_900000_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "0402",
+        "value": "900k",
+        "mpn": null
+      },
+      "reasons": [
+        "The exact normalized component is not present in the OOMP parts directory."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_820000_ohm",
+          "score": 0.7036,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_1000000_ohm",
+          "score": 0.7006,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_750000_ohm",
+          "score": 0.6764,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_680000_ohm",
+          "score": 0.6467,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_1200000_ohm",
+          "score": 0.6452,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        }
+      ]
+    },
+    "TP1": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "BATT",
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "U1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "TUSB320",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    }
+  }
+}

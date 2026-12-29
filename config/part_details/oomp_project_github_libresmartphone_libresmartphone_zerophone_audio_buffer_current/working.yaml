@@ -61,3 +61,144 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 99300030589b27e12f2beeea6a328328c2f78b4876fc2f3b8321f6009b2db1f3
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 2326a1d5eedf251d22438d73f396279d95632bbd9f916fa22f74aa3100bf6802
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: P1
+    value: INPUT_CONN
+    footprint: Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P2
+    value: OUTPUT_CONN
+    footprint: Pin_Headers:Pin_Header_Straight_1x04_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: NC7WZ16
+    footprint: TO_SOT_Packages_SMD:SOT-363_SC-70-6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: W1
+    value: MIC
+    footprint: Measurement_Points:Measurement_Point_Round-SMD-Pad_Small
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: W2
+    value: GND
+    footprint: Measurement_Points:Measurement_Point_Round-SMD-Pad_Small
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: C_Small
+    footprint: Capacitors_SMD:C_0805_HandSoldering
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: LM1117-2.5
+    footprint: TO_SOT_Packages_SMD:SOT-223
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 13.208
+  height: 10.668
+  thickness: 1.6
+  origin:
+  - 125.476
+  - 92.456
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 13.208
+      - 0.0
+  - - - 0.0
+      - 10.668
+    - - 0.0
+      - 0.0
+  - - - 13.208
+      - 0.0
+    - - 13.208
+      - 10.668
+  - - - 13.208
+      - 10.668
+    - - 0.0
+      - 10.668
+  holes: []
+  pins:
+  - reference: P1
+    pin: '1'
+    name: Net-(P1-Pad1)
+    net: Net-(P1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 11.684
+    y: 9.144
+  - reference: P1
+    pin: '2'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 11.684
+    y: 6.604
+  - reference: P1
+    pin: '3'
+    name: Net-(P1-Pad3)
+    net: Net-(P1-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 11.684
+    y: 4.064
+  - reference: P2
+    pin: '1'
+    name: Net-(P2-Pad1)
+    net: Net-(P2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 1.524
+    y: 9.144
+  - reference: P2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.524
+    y: 6.604
+  - reference: P2
+    pin: '3'
+    name: Net-(P2-Pad3)
+    net: Net-(P2-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 1.524
+    y: 4.064
+  - reference: P2
+    pin: '4'
+    name: Net-(P2-Pad4)
+    net: Net-(P2-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 1.524
+    y: 1.524
+# END generated CAD

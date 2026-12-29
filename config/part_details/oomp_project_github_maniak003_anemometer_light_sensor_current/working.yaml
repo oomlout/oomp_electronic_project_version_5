@@ -60,3 +60,141 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 533f2d4a065086774f8d2b62a24e4395cd13e2db759b6eb42e5d16ec53a94c65
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 7aeaebf635b5bce56e493034aef9982691889ee650d84202c9e8f280f80e3257
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 1uF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: D1
+    value: BH1750FVI
+    footprint: My-library:BH1750FVI
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn
+    footprint: My-library:ConnMini
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn
+    footprint: My-library:ConnMini
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: Conn
+    footprint: My-library:ConnMini
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: Conn
+    footprint: My-library:ConnMini
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 5.1k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_5100_ohm
+    candidate: null
+  - reference: R2
+    value: 5.1k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_5100_ohm
+    candidate: null
+  - reference: R3
+    value: 1k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_1000_ohm
+    candidate: null
+  status: ready
+  width: 8.99
+  height: 6.88
+  thickness: 1.6
+  origin:
+  - 28.0
+  - 43.51
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 8.99
+      - 0.0
+  - - - 0.0
+      - 6.88
+    - - 0.0
+      - 0.0
+  - - - 8.99
+      - 0.0
+    - - 8.99
+      - 6.88
+  - - - 8.99
+      - 6.88
+    - - 0.0
+      - 6.88
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: Net-(C2-Pad1)
+    net: Net-(C2-Pad1)
+    description: PCB net, function unverified
+    side: back
+    x: 1.17
+    y: 5.38
+  - reference: J2
+    pin: '1'
+    name: Net-(D1-Pad6)
+    net: Net-(D1-Pad6)
+    description: PCB net, function unverified
+    side: back
+    x: 6.66
+    y: 3.42
+  - reference: J3
+    pin: '1'
+    name: Net-(D1-Pad4)
+    net: Net-(D1-Pad4)
+    description: PCB net, function unverified
+    side: back
+    x: 6.55
+    y: 1.32
+  - reference: J4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 1.35
+    y: 1.41
+# END generated CAD

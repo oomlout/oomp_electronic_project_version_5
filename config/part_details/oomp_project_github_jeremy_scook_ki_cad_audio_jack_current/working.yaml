@@ -57,3 +57,290 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: b2f271e01ae203a24f76fa62dfb2ed7dfb60bfe85ec81f986ee71731cc4826f7
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: c5f664e19dce444fd453b69fb4e752c123815da9020340f7e31150df65fcce6e
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J5
+    value: Conn_01x03_Female
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: J4
+    value: Conn_01x03_Female
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: J1
+    value: AudioJack3_Dual_Ground_Switch
+    footprint: Connector_Audio:Jack_6.35mm_Neutrik_NMJ6HCD3_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x07_Female
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+    candidate: null
+  - reference: J3
+    value: AudioJack3_Dual_Ground_Switch
+    footprint: Connector_Audio:Jack_6.35mm_Neutrik_NMJ6HCD3_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 40.386
+  height: 30.48
+  thickness: 1.6
+  origin:
+  - 116.967
+  - 58.42
+  outline:
+  - - - 3.048
+      - 0.0
+    - - 0.0
+      - 3.048
+  - - - 0.0
+      - 27.432
+    - - 3.048
+      - 30.48
+  - - - 37.338
+      - 30.48
+    - - 3.048
+      - 30.48
+  - - - 40.386
+      - 3.048
+    - - 40.386
+      - 27.432
+  - - - 3.048
+      - 0.0
+    - - 37.338
+      - 0.0
+  - - - 0.0
+      - 27.432
+    - - 0.0
+      - 3.048
+  - - - 37.338
+      - 0.0
+    - - 40.386
+      - 3.048
+  - - - 37.338
+      - 30.48
+    - - 40.386
+      - 27.432
+  holes: []
+  pins:
+  - reference: J5
+    pin: '1'
+    name: Net-(J3-PadSN)
+    net: Net-(J3-PadSN)
+    description: PCB net, function unverified
+    side: front
+    x: 30.353
+    y: 1.143
+  - reference: J5
+    pin: '2'
+    name: Net-(J3-PadRN)
+    net: Net-(J3-PadRN)
+    description: PCB net, function unverified
+    side: front
+    x: 32.893
+    y: 1.143
+  - reference: J5
+    pin: '3'
+    name: Net-(J3-PadTN)
+    net: Net-(J3-PadTN)
+    description: PCB net, function unverified
+    side: front
+    x: 35.433
+    y: 1.143
+  - reference: J4
+    pin: '1'
+    name: Net-(J1-PadSN)
+    net: Net-(J1-PadSN)
+    description: PCB net, function unverified
+    side: front
+    x: 4.953
+    y: 1.143
+  - reference: J4
+    pin: '2'
+    name: Net-(J1-PadRN)
+    net: Net-(J1-PadRN)
+    description: PCB net, function unverified
+    side: front
+    x: 7.493
+    y: 1.143
+  - reference: J4
+    pin: '3'
+    name: Net-(J1-PadTN)
+    net: Net-(J1-PadTN)
+    description: PCB net, function unverified
+    side: front
+    x: 10.033
+    y: 1.143
+  - reference: J1
+    pin: R
+    name: Net-(JP1-Pad2)
+    net: Net-(JP1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 18.161
+    y: 18.161
+  - reference: J1
+    pin: RN
+    name: Net-(J1-PadRN)
+    net: Net-(J1-PadRN)
+    description: PCB net, function unverified
+    side: front
+    x: 1.931
+    y: 18.161
+  - reference: J1
+    pin: S
+    name: Net-(J1-PadS)
+    net: Net-(J1-PadS)
+    description: PCB net, function unverified
+    side: front
+    x: 18.161
+    y: 24.511
+  - reference: J1
+    pin: SN
+    name: Net-(J1-PadSN)
+    net: Net-(J1-PadSN)
+    description: PCB net, function unverified
+    side: front
+    x: 1.931
+    y: 24.511
+  - reference: J1
+    pin: T
+    name: Net-(JP2-Pad1)
+    net: Net-(JP2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 18.161
+    y: 11.811
+  - reference: J1
+    pin: TN
+    name: Net-(J1-PadTN)
+    net: Net-(J1-PadTN)
+    description: PCB net, function unverified
+    side: front
+    x: 1.931
+    y: 11.811
+  - reference: J2
+    pin: '1'
+    name: Net-(J1-PadS)
+    net: Net-(J1-PadS)
+    description: PCB net, function unverified
+    side: front
+    x: 12.573
+    y: 1.143
+  - reference: J2
+    pin: '2'
+    name: Net-(J2-Pad2)
+    net: Net-(J2-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 15.113
+    y: 1.143
+  - reference: J2
+    pin: '3'
+    name: Net-(J2-Pad3)
+    net: Net-(J2-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 17.653
+    y: 1.143
+  - reference: J2
+    pin: '4'
+    name: Net-(J2-Pad4)
+    net: Net-(J2-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 20.193
+    y: 1.143
+  - reference: J2
+    pin: '5'
+    name: Net-(J2-Pad5)
+    net: Net-(J2-Pad5)
+    description: PCB net, function unverified
+    side: front
+    x: 22.733
+    y: 1.143
+  - reference: J2
+    pin: '6'
+    name: Net-(J2-Pad6)
+    net: Net-(J2-Pad6)
+    description: PCB net, function unverified
+    side: front
+    x: 25.273
+    y: 1.143
+  - reference: J2
+    pin: '7'
+    name: Net-(J2-Pad7)
+    net: Net-(J2-Pad7)
+    description: PCB net, function unverified
+    side: front
+    x: 27.813
+    y: 1.143
+  - reference: J3
+    pin: R
+    name: Net-(J3-PadR)
+    net: Net-(J3-PadR)
+    description: PCB net, function unverified
+    side: front
+    x: 38.468
+    y: 18.161
+  - reference: J3
+    pin: RN
+    name: Net-(J3-PadRN)
+    net: Net-(J3-PadRN)
+    description: PCB net, function unverified
+    side: front
+    x: 22.238
+    y: 18.161
+  - reference: J3
+    pin: S
+    name: Net-(J2-Pad5)
+    net: Net-(J2-Pad5)
+    description: PCB net, function unverified
+    side: front
+    x: 38.468
+    y: 24.511
+  - reference: J3
+    pin: SN
+    name: Net-(J3-PadSN)
+    net: Net-(J3-PadSN)
+    description: PCB net, function unverified
+    side: front
+    x: 22.238
+    y: 24.511
+  - reference: J3
+    pin: T
+    name: Net-(J2-Pad7)
+    net: Net-(J2-Pad7)
+    description: PCB net, function unverified
+    side: front
+    x: 38.468
+    y: 11.811
+  - reference: J3
+    pin: TN
+    name: Net-(J3-PadTN)
+    net: Net-(J3-PadTN)
+    description: PCB net, function unverified
+    side: front
+    x: 22.238
+    y: 11.811
+# END generated CAD

@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/Ralim/PiPlay.git
+upstream_commit: 47e51ee18e5fe9e276e9c7846df868327af3f860
+upstream_ref: 47e51ee18e5fe9e276e9c7846df868327af3f860
+upstream_design: Electronics/AudioHAT/AudioHAT
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Ralim/PiPlay/47e51ee18e5fe9e276e9c7846df868327af3f860/Electronics/AudioHAT/AudioHAT.kicad_pcb
+  sha256: ca1b59ae23cd281a11ee7515363899f45851c245bdf4a3a2edef19884b3e0552
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Ralim/PiPlay/47e51ee18e5fe9e276e9c7846df868327af3f860/Electronics/AudioHAT/AudioHAT.sch
+  sha256: c5f3b0dbb17d136267cda0a9358ed6b94ee1a1c475f9707733cea932110ea3f9
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Ralim/PiPlay/47e51ee18e5fe9e276e9c7846df868327af3f860/Electronics/AudioHAT/AudioHAT.pro
+  sha256: d3d991136b603205e218fd7220026abb8f96a74659a25f042005be9080a3ddbc
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/Ralim/PiPlay/47e51ee18e5fe9e276e9c7846df868327af3f860/Electronics/AudioHAT/AudioHAT-cache.lib
+  sha256: ff75991ef6e8028a74afc0ea92ce666d76dc096eb56272bc2c454ced5b599a57
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/Ralim/PiPlay/47e51ee18e5fe9e276e9c7846df868327af3f860/README.md
+  sha256: 46b410616229685554b488cf84c14b24c76ab51bed16b5c7d8c19ef2fd24d487
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

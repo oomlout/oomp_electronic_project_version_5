@@ -57,3 +57,254 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 87da2f1b6b5a54f2f442e3f5d6678a64603b5283232585bb36dc5abe63eba21e
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 19ba8f5c47fbf053224454212f151f3b44a539ba485bd06d485af61d12f2861d
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: TP3
+    value: TestPoint
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: TP4
+    value: TestPoint
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: TP1
+    value: TestPoint
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: TP2
+    value: TestPoint
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: TP8
+    value: TestPoint
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Loongson EJTAG
+    footprint: Connector_IDC:IDC-Header_2x07_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: TP6
+    value: TestPoint
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: TP5
+    value: TestPoint
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x03_Socket
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: U1
+    value: RP2040-Zero
+    footprint: Rigo_Breakout_Board:RP2040-Zero
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: TP7
+    value: TestPoint
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 40.4
+  height: 29.8
+  thickness: 1.6
+  origin:
+  - 103.5
+  - 68.02
+  outline:
+  - - - 20.314
+      - 9.0
+    - - 0.0
+      - 9.0
+    - - 0.0
+      - 0.0
+    - - 40.4
+      - 0.0
+    - - 40.4
+      - 29.8
+    - - 0.0
+      - 29.8
+    - - 0.0
+      - 20.8
+    - - 20.314
+      - 20.8
+    - - 20.314
+      - 9.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: /TRST
+    net: /TRST
+    description: PCB net, function unverified
+    side: front
+    x: 32.5
+    y: 7.28
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 35.04
+    y: 7.28
+  - reference: J1
+    pin: '3'
+    name: /TDI
+    net: /TDI
+    description: PCB net, function unverified
+    side: front
+    x: 32.5
+    y: 9.82
+  - reference: J1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 35.04
+    y: 9.82
+  - reference: J1
+    pin: '5'
+    name: /TDO
+    net: /TDO
+    description: PCB net, function unverified
+    side: front
+    x: 32.5
+    y: 12.36
+  - reference: J1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 35.04
+    y: 12.36
+  - reference: J1
+    pin: '7'
+    name: /TMS
+    net: /TMS
+    description: PCB net, function unverified
+    side: front
+    x: 32.5
+    y: 14.9
+  - reference: J1
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 35.04
+    y: 14.9
+  - reference: J1
+    pin: '9'
+    name: /TCK
+    net: /TCK
+    description: PCB net, function unverified
+    side: front
+    x: 32.5
+    y: 17.44
+  - reference: J1
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 35.04
+    y: 17.44
+  - reference: J1
+    pin: '11'
+    name: /BRST
+    net: /BRST
+    description: PCB net, function unverified
+    side: front
+    x: 32.5
+    y: 19.98
+  - reference: J1
+    pin: '12'
+    name: unconnected-(J1-KEY-Pad12)
+    net: unconnected-(J1-KEY-Pad12)
+    description: No named connection in PCB
+    side: front
+    x: 35.04
+    y: 19.98
+  - reference: J1
+    pin: '13'
+    name: /DINT
+    net: /DINT
+    description: PCB net, function unverified
+    side: front
+    x: 32.5
+    y: 22.52
+  - reference: J1
+    pin: '14'
+    name: /VIO
+    net: /VIO
+    description: PCB net, function unverified
+    side: front
+    x: 35.04
+    y: 22.52
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.96
+    y: 3.1
+  - reference: J2
+    pin: '2'
+    name: /TXD
+    net: /TXD
+    description: PCB net, function unverified
+    side: front
+    x: 5.5
+    y: 3.1
+  - reference: J2
+    pin: '3'
+    name: /RXD
+    net: /RXD
+    description: PCB net, function unverified
+    side: front
+    x: 8.04
+    y: 3.1
+# END generated CAD

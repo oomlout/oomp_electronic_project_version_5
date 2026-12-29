@@ -57,3 +57,618 @@ hardware_intake:
   notices: 1
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 7380b6a8395bd630c7d6e34b42602da2487c3d9f3f433dcffa8374e8ced21eed
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 6fdfa0ff81dee0cacf707469a3f3247eed76cd7b311e2eef444074cbeb6d26b4
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C11
+    value: 100n
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: J2
+    value: Conn_01x03_Socket
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: C2
+    value: 47u
+    footprint: Resistor_SMD:R_1210_3225Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_1210_47_micro_farad
+  - reference: C3
+    value: 100n
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: U5
+    value: VTREF<->3V
+    footprint: Package_SO:TSSOP-8_3x3mm_P0.65mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U4
+    value: VTREF->3V
+    footprint: Package_SO:TSSOP-8_3x3mm_P0.65mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J5
+    value: Debug port
+    footprint: Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U6
+    value: RT9013-33GB
+    footprint: PCM_Package_TO_SOT_SMD_AKL:TSOT-23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: jtag
+    footprint: Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 100n
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C10
+    value: 100n
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: U1
+    value: RP2040-Zero
+    footprint: RP2040 Carrier:RP2040 Zero
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: 3V->VTREF
+    footprint: Package_SO:TSSOP-8_3x3mm_P0.65mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 41.7636
+  height: 30.2
+  thickness: 1.6
+  origin:
+  - 108.3414
+  - 66.295
+  outline:
+  - - - 0.0
+      - 0.9
+    - - 0.0031
+      - 0.8257
+    - - 0.0123
+      - 0.7519
+    - - 0.0275
+      - 0.6791
+    - - 0.0488
+      - 0.6078
+    - - 0.0758
+      - 0.5385
+    - - 0.1085
+      - 0.4716
+    - - 0.1466
+      - 0.4077
+    - - 0.1898
+      - 0.3472
+    - - 0.2378
+      - 0.2904
+    - - 0.2904
+      - 0.2378
+    - - 0.3472
+      - 0.1898
+    - - 0.4077
+      - 0.1466
+    - - 0.4716
+      - 0.1085
+    - - 0.5385
+      - 0.0758
+    - - 0.6078
+      - 0.0488
+    - - 0.6791
+      - 0.0275
+    - - 0.7519
+      - 0.0123
+    - - 0.8257
+      - 0.0031
+    - - 0.9
+      - 0.0
+  - - - 40.6656
+      - 23.214
+    - - 40.9272
+      - 23.2636
+  - - - 40.8636
+      - 30.2
+    - - 0.9
+      - 30.1636
+  - - - 0.0
+      - 0.9
+    - - 0.0
+      - 29.2636
+  - - - 40.6656
+      - 12.546
+    - - 40.8272
+      - 12.5636
+  - - - 40.9272
+      - 23.2636
+    - - 40.9963
+      - 23.2665
+    - - 41.0649
+      - 23.275
+    - - 41.1325
+      - 23.2892
+    - - 41.1988
+      - 23.3089
+    - - 41.2632
+      - 23.3341
+    - - 41.3253
+      - 23.3644
+    - - 41.3847
+      - 23.3998
+    - - 41.4409
+      - 23.44
+    - - 41.4937
+      - 23.4846
+    - - 41.5426
+      - 23.5335
+    - - 41.5872
+      - 23.5863
+    - - 41.6274
+      - 23.6425
+    - - 41.6628
+      - 23.7019
+    - - 41.6932
+      - 23.764
+    - - 41.7183
+      - 23.8284
+    - - 41.738
+      - 23.8947
+    - - 41.7522
+      - 23.9623
+    - - 41.7607
+      - 24.0309
+    - - 41.7636
+      - 24.1
+  - - - 40.8272
+      - 0.0
+    - - 40.9015
+      - 0.0031
+    - - 40.9753
+      - 0.0123
+    - - 41.0481
+      - 0.0275
+    - - 41.1194
+      - 0.0488
+    - - 41.1887
+      - 0.0758
+    - - 41.2556
+      - 0.1085
+    - - 41.3195
+      - 0.1466
+    - - 41.38
+      - 0.1898
+    - - 41.4368
+      - 0.2378
+    - - 41.4894
+      - 0.2904
+    - - 41.5374
+      - 0.3472
+    - - 41.5807
+      - 0.4077
+    - - 41.6187
+      - 0.4716
+    - - 41.6514
+      - 0.5385
+    - - 41.6784
+      - 0.6078
+    - - 41.6997
+      - 0.6791
+    - - 41.7149
+      - 0.7519
+    - - 41.7241
+      - 0.8257
+    - - 41.7272
+      - 0.9
+  - - - 41.7272
+      - 11.6636
+    - - 41.7272
+      - 0.9
+  - - - 41.7272
+      - 11.6636
+    - - 41.7241
+      - 11.7379
+    - - 41.7149
+      - 11.8117
+    - - 41.6997
+      - 11.8845
+    - - 41.6784
+      - 11.9558
+    - - 41.6514
+      - 12.0251
+    - - 41.6187
+      - 12.092
+    - - 41.5807
+      - 12.1559
+    - - 41.5374
+      - 12.2164
+    - - 41.4894
+      - 12.2732
+    - - 41.4368
+      - 12.3258
+    - - 41.38
+      - 12.3738
+    - - 41.3195
+      - 12.4171
+    - - 41.2556
+      - 12.4551
+    - - 41.1887
+      - 12.4878
+    - - 41.1194
+      - 12.5148
+    - - 41.0481
+      - 12.5361
+    - - 40.9753
+      - 12.5513
+    - - 40.9015
+      - 12.5605
+    - - 40.8272
+      - 12.5636
+  - - - 0.9
+      - 30.1636
+    - - 0.8257
+      - 30.1605
+    - - 0.7519
+      - 30.1513
+    - - 0.6791
+      - 30.1361
+    - - 0.6078
+      - 30.1148
+    - - 0.5385
+      - 30.0878
+    - - 0.4716
+      - 30.0551
+    - - 0.4077
+      - 30.0171
+    - - 0.3472
+      - 29.9738
+    - - 0.2904
+      - 29.9258
+    - - 0.2378
+      - 29.8732
+    - - 0.1898
+      - 29.8164
+    - - 0.1466
+      - 29.7559
+    - - 0.1085
+      - 29.692
+    - - 0.0758
+      - 29.6251
+    - - 0.0488
+      - 29.5558
+    - - 0.0275
+      - 29.4845
+    - - 0.0123
+      - 29.4117
+    - - 0.0031
+      - 29.3379
+    - - 0.0
+      - 29.2636
+  - - - 40.8272
+      - 0.0
+    - - 0.9
+      - 0.0
+  - - - 41.7636
+      - 29.3
+    - - 41.7605
+      - 29.3743
+    - - 41.7513
+      - 29.4481
+    - - 41.7361
+      - 29.5209
+    - - 41.7148
+      - 29.5922
+    - - 41.6878
+      - 29.6615
+    - - 41.6551
+      - 29.7284
+    - - 41.6171
+      - 29.7923
+    - - 41.5738
+      - 29.8528
+    - - 41.5258
+      - 29.9096
+    - - 41.4732
+      - 29.9622
+    - - 41.4164
+      - 30.0102
+    - - 41.3559
+      - 30.0534
+    - - 41.292
+      - 30.0915
+    - - 41.2251
+      - 30.1242
+    - - 41.1558
+      - 30.1512
+    - - 41.0845
+      - 30.1725
+    - - 41.0117
+      - 30.1877
+    - - 40.9379
+      - 30.1969
+    - - 40.8636
+      - 30.2
+  - - - 41.7636
+      - 24.1
+    - - 41.7636
+      - 29.3
+  - - - 20.8536
+      - 13.562
+    - - 20.8536
+      - 22.198
+  - - - 21.8696
+      - 23.214
+    - - 40.6656
+      - 23.214
+  - - - 40.6656
+      - 12.546
+    - - 21.8696
+      - 12.546
+  - - - 20.8536
+      - 13.562
+    - - 20.8571
+      - 13.4781
+    - - 20.8675
+      - 13.3948
+    - - 20.8847
+      - 13.3126
+    - - 20.9087
+      - 13.2321
+    - - 20.9392
+      - 13.1539
+    - - 20.9761
+      - 13.0784
+    - - 21.019
+      - 13.0063
+    - - 21.0678
+      - 12.938
+    - - 21.1221
+      - 12.8739
+    - - 21.1815
+      - 12.8145
+    - - 21.2456
+      - 12.7602
+    - - 21.3139
+      - 12.7114
+    - - 21.386
+      - 12.6685
+    - - 21.4615
+      - 12.6316
+    - - 21.5397
+      - 12.6011
+    - - 21.6202
+      - 12.5771
+    - - 21.7024
+      - 12.5599
+    - - 21.7857
+      - 12.5495
+    - - 21.8696
+      - 12.546
+  - - - 21.8696
+      - 23.214
+    - - 21.7857
+      - 23.2105
+    - - 21.7024
+      - 23.2001
+    - - 21.6202
+      - 23.1829
+    - - 21.5397
+      - 23.1589
+    - - 21.4615
+      - 23.1284
+    - - 21.386
+      - 23.0915
+    - - 21.3139
+      - 23.0486
+    - - 21.2456
+      - 22.9998
+    - - 21.1815
+      - 22.9455
+    - - 21.1221
+      - 22.8861
+    - - 21.0678
+      - 22.822
+    - - 21.019
+      - 22.7537
+    - - 20.9761
+      - 22.6816
+    - - 20.9392
+      - 22.6061
+    - - 20.9087
+      - 22.5279
+    - - 20.8847
+      - 22.4474
+    - - 20.8675
+      - 22.3652
+    - - 20.8571
+      - 22.2819
+    - - 20.8536
+      - 22.198
+  holes: []
+  pins:
+  - reference: J2
+    pin: '1'
+    name: +3.3V
+    net: +3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 16.3836
+    y: 3.3
+  - reference: J2
+    pin: '2'
+    name: VTREF
+    net: VTREF
+    description: PCB net, function unverified
+    side: front
+    x: 18.9236
+    y: 3.3
+  - reference: J2
+    pin: '3'
+    name: V1.8
+    net: V1.8
+    description: PCB net, function unverified
+    side: front
+    x: 21.4636
+    y: 3.3
+  - reference: J5
+    pin: '1'
+    name: INOUT_NRESET
+    net: INOUT_NRESET
+    description: PCB net, function unverified
+    side: front
+    x: 4.9636
+    y: 5.7
+  - reference: J5
+    pin: '2'
+    name: OUT_UART_RX
+    net: OUT_UART_RX
+    description: Serial receive (inferred)
+    side: front
+    x: 4.9636
+    y: 8.2
+  - reference: J5
+    pin: '3'
+    name: OUT_SWDIO
+    net: OUT_SWDIO
+    description: PCB net, function unverified
+    side: front
+    x: 4.9636
+    y: 10.7
+  - reference: J5
+    pin: '4'
+    name: OUT_SWDCLK
+    net: OUT_SWDCLK
+    description: PCB net, function unverified
+    side: front
+    x: 4.9636
+    y: 13.2
+  - reference: J5
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.9636
+    y: 15.7
+  - reference: J1
+    pin: '1'
+    name: unconnected-(J1-VTref-Pad1)
+    net: unconnected-(J1-VTref-Pad1)
+    description: No named connection in PCB
+    side: front
+    x: 8.6836
+    y: 27.1
+  - reference: J1
+    pin: '2'
+    name: OUT_SWDIO
+    net: OUT_SWDIO
+    description: PCB net, function unverified
+    side: front
+    x: 8.6836
+    y: 23.2
+  - reference: J1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.9536
+    y: 27.1
+  - reference: J1
+    pin: '4'
+    name: OUT_SWDCLK
+    net: OUT_SWDCLK
+    description: PCB net, function unverified
+    side: front
+    x: 9.9536
+    y: 23.2
+  - reference: J1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.2236
+    y: 27.1
+  - reference: J1
+    pin: '6'
+    name: INOUT_SWO
+    net: INOUT_SWO
+    description: PCB net, function unverified
+    side: front
+    x: 11.2236
+    y: 23.2
+  - reference: J1
+    pin: '7'
+    name: unconnected-(J1-KEY-Pad7)
+    net: unconnected-(J1-KEY-Pad7)
+    description: No named connection in PCB
+    side: front
+    x: 12.4936
+    y: 27.1
+  - reference: J1
+    pin: '8'
+    name: unconnected-(J1-NC{slash}TDI-Pad8)
+    net: unconnected-(J1-NC{slash}TDI-Pad8)
+    description: No named connection in PCB
+    side: front
+    x: 12.4936
+    y: 23.2
+  - reference: J1
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.7636
+    y: 27.1
+  - reference: J1
+    pin: '10'
+    name: INOUT_NRESET
+    net: INOUT_NRESET
+    description: PCB net, function unverified
+    side: front
+    x: 13.7636
+    y: 23.2
+# END generated CAD

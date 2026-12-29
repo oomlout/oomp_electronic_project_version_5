@@ -71,3 +71,436 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: f96e844a4fa67b522711d49d3aa5f151c2397bfca0216b4ab050ef485d03e07c
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 31497a9783aa13f742d3de837b2776352c38dfe21326518c8c1935f7d2a1d6f8
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: LS1
+    value: CMS-15113-078L100
+    footprint: PulseModules:Speaker_SameSky_CMS-15113-078L100_WiresUnderneath
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: PAM8302AAY
+    footprint: PulseModules:Diodes_U-DFN3030-8_TypeE
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 270k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_270000_ohm
+    candidate: null
+  - reference: J1
+    value: DF40C-34DP-0.4V(51)
+    footprint: Connector_Hirose_DF40:Hirose_DF40C-34DP-0.4V_2x17-1MP_P0.4mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 3.3nF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_3_3_nano_farad
+    candidate: null
+  - reference: C3
+    value: 10uF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_micro_farad
+    candidate: null
+  - reference: R1
+    value: 270k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_270000_ohm
+    candidate: null
+  - reference: C4
+    value: 1uF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: R4
+    value: 270k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_270000_ohm
+    candidate: null
+  - reference: C1
+    value: 3.3nF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_3_3_nano_farad
+    candidate: null
+  - reference: R2
+    value: 270k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_270000_ohm
+    candidate: null
+  status: ready
+  width: 12.19
+  height: 15.21
+  thickness: 1.0
+  origin:
+  - 152.38
+  - 139.07
+  outline:
+  - - - 0.0
+      - 0.4
+    - - 0.4
+      - 0.0
+  - - - 0.0
+      - 14.81
+    - - 0.0
+      - 0.4
+  - - - 0.4
+      - 0.0
+    - - 11.79
+      - 0.0
+  - - - 0.4
+      - 15.21
+    - - 0.0
+      - 14.81
+  - - - 11.79
+      - 0.0
+    - - 12.19
+      - 0.4
+  - - - 11.79
+      - 15.21
+    - - 0.4
+      - 15.21
+  - - - 12.19
+      - 0.4
+    - - 12.19
+      - 14.81
+  - - - 12.19
+      - 14.81
+    - - 11.79
+      - 15.21
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: unconnected-(J1-Pin_1-Pad1)
+    net: unconnected-(J1-Pin_1-Pad1)
+    description: No named connection in PCB
+    side: back
+    x: 1.22
+    y: 13.535
+  - reference: J1
+    pin: '2'
+    name: unconnected-(J1-Pin_2-Pad2)
+    net: unconnected-(J1-Pin_2-Pad2)
+    description: No named connection in PCB
+    side: back
+    x: 1.22
+    y: 10.825
+  - reference: J1
+    pin: '3'
+    name: +BATT
+    net: +BATT
+    description: PCB net, function unverified
+    side: back
+    x: 1.62
+    y: 13.535
+  - reference: J1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 1.62
+    y: 10.825
+  - reference: J1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 2.02
+    y: 13.535
+  - reference: J1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 2.02
+    y: 10.825
+  - reference: J1
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 2.42
+    y: 13.535
+  - reference: J1
+    pin: '8'
+    name: /AUD_L
+    net: /AUD_L
+    description: PCB net, function unverified
+    side: back
+    x: 2.42
+    y: 10.825
+  - reference: J1
+    pin: '9'
+    name: /AUD_R
+    net: /AUD_R
+    description: PCB net, function unverified
+    side: back
+    x: 2.82
+    y: 13.535
+  - reference: J1
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 2.82
+    y: 10.825
+  - reference: J1
+    pin: '11'
+    name: /AMP_EN
+    net: /AMP_EN
+    description: Enable (inferred)
+    side: back
+    x: 3.22
+    y: 13.535
+  - reference: J1
+    pin: '12'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 3.22
+    y: 10.825
+  - reference: J1
+    pin: '13'
+    name: unconnected-(J1-Pin_13-Pad13)
+    net: unconnected-(J1-Pin_13-Pad13)
+    description: No named connection in PCB
+    side: back
+    x: 3.62
+    y: 13.535
+  - reference: J1
+    pin: '14'
+    name: unconnected-(J1-Pin_14-Pad14)
+    net: unconnected-(J1-Pin_14-Pad14)
+    description: No named connection in PCB
+    side: back
+    x: 3.62
+    y: 10.825
+  - reference: J1
+    pin: '15'
+    name: unconnected-(J1-Pin_15-Pad15)
+    net: unconnected-(J1-Pin_15-Pad15)
+    description: No named connection in PCB
+    side: back
+    x: 4.02
+    y: 13.535
+  - reference: J1
+    pin: '16'
+    name: unconnected-(J1-Pin_16-Pad16)
+    net: unconnected-(J1-Pin_16-Pad16)
+    description: No named connection in PCB
+    side: back
+    x: 4.02
+    y: 10.825
+  - reference: J1
+    pin: '17'
+    name: unconnected-(J1-Pin_17-Pad17)
+    net: unconnected-(J1-Pin_17-Pad17)
+    description: No named connection in PCB
+    side: back
+    x: 4.42
+    y: 13.535
+  - reference: J1
+    pin: '18'
+    name: unconnected-(J1-Pin_18-Pad18)
+    net: unconnected-(J1-Pin_18-Pad18)
+    description: No named connection in PCB
+    side: back
+    x: 4.42
+    y: 10.825
+  - reference: J1
+    pin: '19'
+    name: unconnected-(J1-Pin_19-Pad19)
+    net: unconnected-(J1-Pin_19-Pad19)
+    description: No named connection in PCB
+    side: back
+    x: 4.82
+    y: 13.535
+  - reference: J1
+    pin: '20'
+    name: unconnected-(J1-Pin_20-Pad20)
+    net: unconnected-(J1-Pin_20-Pad20)
+    description: No named connection in PCB
+    side: back
+    x: 4.82
+    y: 10.825
+  - reference: J1
+    pin: '21'
+    name: unconnected-(J1-Pin_21-Pad21)
+    net: unconnected-(J1-Pin_21-Pad21)
+    description: No named connection in PCB
+    side: back
+    x: 5.22
+    y: 13.535
+  - reference: J1
+    pin: '22'
+    name: unconnected-(J1-Pin_22-Pad22)
+    net: unconnected-(J1-Pin_22-Pad22)
+    description: No named connection in PCB
+    side: back
+    x: 5.22
+    y: 10.825
+  - reference: J1
+    pin: '23'
+    name: unconnected-(J1-Pin_23-Pad23)
+    net: unconnected-(J1-Pin_23-Pad23)
+    description: No named connection in PCB
+    side: back
+    x: 5.62
+    y: 13.535
+  - reference: J1
+    pin: '24'
+    name: unconnected-(J1-Pin_24-Pad24)
+    net: unconnected-(J1-Pin_24-Pad24)
+    description: No named connection in PCB
+    side: back
+    x: 5.62
+    y: 10.825
+  - reference: J1
+    pin: '25'
+    name: unconnected-(J1-Pin_25-Pad25)
+    net: unconnected-(J1-Pin_25-Pad25)
+    description: No named connection in PCB
+    side: back
+    x: 6.02
+    y: 13.535
+  - reference: J1
+    pin: '26'
+    name: unconnected-(J1-Pin_26-Pad26)
+    net: unconnected-(J1-Pin_26-Pad26)
+    description: No named connection in PCB
+    side: back
+    x: 6.02
+    y: 10.825
+  - reference: J1
+    pin: '27'
+    name: unconnected-(J1-Pin_27-Pad27)
+    net: unconnected-(J1-Pin_27-Pad27)
+    description: No named connection in PCB
+    side: back
+    x: 6.42
+    y: 13.535
+  - reference: J1
+    pin: '28'
+    name: unconnected-(J1-Pin_28-Pad28)
+    net: unconnected-(J1-Pin_28-Pad28)
+    description: No named connection in PCB
+    side: back
+    x: 6.42
+    y: 10.825
+  - reference: J1
+    pin: '29'
+    name: unconnected-(J1-Pin_29-Pad29)
+    net: unconnected-(J1-Pin_29-Pad29)
+    description: No named connection in PCB
+    side: back
+    x: 6.82
+    y: 13.535
+  - reference: J1
+    pin: '30'
+    name: unconnected-(J1-Pin_30-Pad30)
+    net: unconnected-(J1-Pin_30-Pad30)
+    description: No named connection in PCB
+    side: back
+    x: 6.82
+    y: 10.825
+  - reference: J1
+    pin: '31'
+    name: unconnected-(J1-Pin_31-Pad31)
+    net: unconnected-(J1-Pin_31-Pad31)
+    description: No named connection in PCB
+    side: back
+    x: 7.22
+    y: 13.535
+  - reference: J1
+    pin: '32'
+    name: unconnected-(J1-Pin_32-Pad32)
+    net: unconnected-(J1-Pin_32-Pad32)
+    description: No named connection in PCB
+    side: back
+    x: 7.22
+    y: 10.825
+  - reference: J1
+    pin: '33'
+    name: unconnected-(J1-Pin_33-Pad33)
+    net: unconnected-(J1-Pin_33-Pad33)
+    description: No named connection in PCB
+    side: back
+    x: 7.62
+    y: 13.535
+  - reference: J1
+    pin: '34'
+    name: unconnected-(J1-Pin_34-Pad34)
+    net: unconnected-(J1-Pin_34-Pad34)
+    description: No named connection in PCB
+    side: back
+    x: 7.62
+    y: 10.825
+  - reference: J1
+    pin: MP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 0.745
+    y: 10.825
+  - reference: J1
+    pin: MP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 0.745
+    y: 13.535
+  - reference: J1
+    pin: MP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 8.095
+    y: 10.825
+  - reference: J1
+    pin: MP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 8.095
+    y: 13.535
+# END generated CAD

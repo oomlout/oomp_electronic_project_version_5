@@ -1,0 +1,817 @@
+{
+  "catalogue_sha256": "128504fd1476ded506855f595b5a998f47eb8f2e72c4021c806e5aff457eafdc",
+  "analysis_sha256": "6dade51c5accedb2c50facb6c9d843b33da7e9a63b3a63366a320dc6a918af2a",
+  "pcb_sha256": "8ad2d74e557fbf88f249e19d6ee6dc7b473d9385697fc133846ca455b3acb86f",
+  "references": {
+    "#PWR01": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "+5V",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "#PWR02": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "GND",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "C1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "capacitor",
+        "package_size": null,
+        "value": "33p",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_capacitor_0603_8_2_pico_farad",
+          "score": 0.2814,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0402_8_2_pico_farad",
+          "score": 0.279,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0805_8_2_pico_farad",
+          "score": 0.279,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0805_7_5_pico_farad",
+          "score": 0.2519,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0603_6_8_pico_farad",
+          "score": 0.2244,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        }
+      ]
+    },
+    "C2": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "capacitor",
+        "package_size": null,
+        "value": "100n",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_100_nano_farad_35_volt_avx_taja104k035rnej",
+          "score": 0.7046,
+          "reasons": [
+            "same component family",
+            "same normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0402_100_nano_farad",
+          "score": 0.2861,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0402_100_nano_farad_50_volt",
+          "score": 0.2847,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0402_10_nano_farad",
+          "score": 0.2839,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0402_22_nano_farad",
+          "score": 0.2839,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        }
+      ]
+    },
+    "D1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "diode",
+        "package_size": null,
+        "value": "D_Photo",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_diode_schottky_0402",
+          "score": 0.141,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f",
+          "score": 0.1349,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
+          "score": 0.134,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
+          "score": 0.13,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
+          "score": 0.13,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    },
+    "R1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "resistor",
+        "package_size": null,
+        "value": "15k",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_15000_ohm",
+          "score": 0.7034,
+          "reasons": [
+            "same component family",
+            "same normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_18000_ohm",
+          "score": 0.6463,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_12000_ohm",
+          "score": 0.6339,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_20000_ohm",
+          "score": 0.6125,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_22000_ohm",
+          "score": 0.5836,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        }
+      ]
+    },
+    "R2": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "resistor",
+        "package_size": null,
+        "value": "10k",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
+          "score": 0.7034,
+          "reasons": [
+            "same component family",
+            "same normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_12000_ohm",
+          "score": 0.648,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_8200_ohm",
+          "score": 0.6414,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_7500_ohm",
+          "score": 0.6143,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_6800_ohm",
+          "score": 0.5845,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        }
+      ]
+    },
+    "R3": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "resistor",
+        "package_size": null,
+        "value": "100k",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_100000_ohm",
+          "score": 0.705,
+          "reasons": [
+            "same component family",
+            "same normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_102000_ohm",
+          "score": 0.699,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_120000_ohm",
+          "score": 0.6496,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_82000_ohm",
+          "score": 0.6431,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_133000_ohm",
+          "score": 0.6183,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        }
+      ]
+    },
+    "R4": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "resistor",
+        "package_size": null,
+        "value": "10k",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
+          "score": 0.7034,
+          "reasons": [
+            "same component family",
+            "same normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_12000_ohm",
+          "score": 0.648,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_8200_ohm",
+          "score": 0.6414,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_7500_ohm",
+          "score": 0.6143,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_6800_ohm",
+          "score": 0.5845,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        }
+      ]
+    },
+    "R5": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "resistor",
+        "package_size": null,
+        "value": "1k",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_1000_ohm",
+          "score": 0.7018,
+          "reasons": [
+            "same component family",
+            "same normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_1200_ohm",
+          "score": 0.6464,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_1206_0_ohm",
+          "score": 0.6462,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_1206_1_ohm",
+          "score": 0.6462,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_1206_10_ohm",
+          "score": 0.6461,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        }
+      ]
+    },
+    "R6": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "resistor",
+        "package_size": null,
+        "value": "40k",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_39000_ohm",
+          "score": 0.694,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_47000_ohm",
+          "score": 0.6544,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_33000_ohm",
+          "score": 0.6432,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_53600_ohm",
+          "score": 0.6128,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_56000_ohm",
+          "score": 0.5994,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        }
+      ]
+    },
+    "R7": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "resistor",
+        "package_size": null,
+        "value": "10k",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
+          "score": 0.7034,
+          "reasons": [
+            "same component family",
+            "same normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_12000_ohm",
+          "score": 0.648,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_8200_ohm",
+          "score": 0.6414,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_7500_ohm",
+          "score": 0.6143,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_6800_ohm",
+          "score": 0.5845,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        }
+      ]
+    },
+    "R8": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "resistor",
+        "package_size": null,
+        "value": "1k",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_1000_ohm",
+          "score": 0.7018,
+          "reasons": [
+            "same component family",
+            "same normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_1200_ohm",
+          "score": 0.6464,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_1206_0_ohm",
+          "score": 0.6462,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_1206_1_ohm",
+          "score": 0.6462,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_1206_10_ohm",
+          "score": 0.6461,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        }
+      ]
+    },
+    "R9": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "resistor",
+        "package_size": null,
+        "value": "52k",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_53600_ohm",
+          "score": 0.6925,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_56000_ohm",
+          "score": 0.6792,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_47000_ohm",
+          "score": 0.6693,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_68000_ohm",
+          "score": 0.6184,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_39000_ohm",
+          "score": 0.6125,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        }
+      ]
+    },
+    "RV1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "resistor",
+        "package_size": null,
+        "value": "10k",
+        "mpn": null
+      },
+      "reasons": [
+        "PCB pad count or mounting type conflicts with the inferred part."
+      ],
+      "candidates": []
+    },
+    "U1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "MCP6004",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "W1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "Sgn_out",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "W2": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "Vcc",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "W3": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "Gnd",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    }
+  }
+}

@@ -59,3 +59,424 @@ hardware_evidence:
   url: https://raw.githubusercontent.com/SukkoPera/OpenC64MegaDrivePadAdapter/6dbf9bc21eb4a0caf33e8a00c8cce5551f5b7774/README.md
   commit: 6dbf9bc21eb4a0caf33e8a00c8cce5551f5b7774
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 82ddac6382a25289152680ac1ced120f39c007423ed20a820df6e4fc5b2978eb
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: eaca0849f5df4db957edb67e9f4c2cf813a43f1bcd4eb1402ac39faf2588ec51
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D1
+    value: 1N4148
+    footprint: Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: 1N4148
+    footprint: Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D3
+    value: 1N4148
+    footprint: Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D4
+    value: 1N4148
+    footprint: Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D5
+    value: 1N4148
+    footprint: Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: BC547
+    footprint: Package_TO_SOT_THT:TO-92_HandSolder
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 2.2k
+    footprint: Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 100k
+    footprint: Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 2.2k
+    footprint: Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J10
+    value: DB9_F_TO_C64
+    footprint: w_conn_d-sub:DB_9F
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J20
+    value: DB9_M_TO_PAD
+    footprint: w_conn_d-sub:DB_9M
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: CONN_02X03
+    footprint: OpenC64MegaDrivePadAdapter:PinHeader_2x03_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin
+    candidate: null
+  - reference: J3
+    value: CONN_02X03
+    footprint: OpenC64MegaDrivePadAdapter:PinHeader_2x03_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin
+    candidate: null
+  - reference: J1
+    value: CONN_01X02
+    footprint: OpenC64MegaDrivePadAdapter:PinHeader_1x02_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: J4
+    value: CONN_C64_AMI
+    footprint: OpenC64MegaDrivePadAdapter:PinHeader_1x03_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  status: ready
+  width: 47.752
+  height: 31.242
+  thickness: 1.6
+  origin:
+  - 145.034
+  - 88.138
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 47.752
+      - 0.0
+  - - - 0.0
+      - 31.242
+    - - 0.0
+      - 0.0
+  - - - 47.752
+      - 0.0
+    - - 47.752
+      - 31.242
+  - - - 47.752
+      - 31.242
+    - - 0.0
+      - 31.242
+  holes: []
+  pins:
+  - reference: J10
+    pin: '1'
+    name: /up
+    net: /up
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 21.1607
+  - reference: J10
+    pin: '2'
+    name: /down
+    net: /down
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 18.3921
+  - reference: J10
+    pin: '3'
+    name: /left
+    net: /left
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 15.621
+  - reference: J10
+    pin: '4'
+    name: /right
+    net: /right
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 12.8499
+  - reference: J10
+    pin: '5'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 10.16
+    y: 10.0813
+  - reference: J10
+    pin: '6'
+    name: /fire
+    net: /fire
+    description: PCB net, function unverified
+    side: front
+    x: 7.62
+    y: 19.7764
+  - reference: J10
+    pin: '7'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 7.62
+    y: 17.0053
+  - reference: J10
+    pin: '8'
+    name: /gnd
+    net: /gnd
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 14.2367
+  - reference: J10
+    pin: '9'
+    name: /pot_x
+    net: /pot_x
+    description: PCB net, function unverified
+    side: front
+    x: 7.62
+    y: 11.4656
+  - reference: J20
+    pin: '1'
+    name: /md_up
+    net: /md_up
+    description: PCB net, function unverified
+    side: front
+    x: 37.592
+    y: 21.1607
+  - reference: J20
+    pin: '2'
+    name: /md_down
+    net: /md_down
+    description: PCB net, function unverified
+    side: front
+    x: 37.592
+    y: 18.3921
+  - reference: J20
+    pin: '3'
+    name: /md_left
+    net: /md_left
+    description: PCB net, function unverified
+    side: front
+    x: 37.592
+    y: 15.621
+  - reference: J20
+    pin: '4'
+    name: /md_right
+    net: /md_right
+    description: PCB net, function unverified
+    side: front
+    x: 37.592
+    y: 12.8499
+  - reference: J20
+    pin: '5'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 37.592
+    y: 10.0813
+  - reference: J20
+    pin: '6'
+    name: /md_b/~{a}
+    net: /md_b/~{a}
+    description: PCB net, function unverified
+    side: front
+    x: 40.132
+    y: 19.7764
+  - reference: J20
+    pin: '7'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 40.132
+    y: 17.0053
+  - reference: J20
+    pin: '8'
+    name: /gnd
+    net: /gnd
+    description: Ground reference
+    side: front
+    x: 40.132
+    y: 14.2367
+  - reference: J20
+    pin: '9'
+    name: /md_c/~{st}
+    net: /md_c/~{st}
+    description: PCB net, function unverified
+    side: front
+    x: 40.132
+    y: 11.4656
+  - reference: J2
+    pin: '1'
+    name: /md_c/~{st}
+    net: /md_c/~{st}
+    description: PCB net, function unverified
+    side: front
+    x: 26.416
+    y: 26.67
+  - reference: J2
+    pin: '2'
+    name: Net-(D5-Pad1)
+    net: Net-(D5-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 23.876
+    y: 26.67
+  - reference: J2
+    pin: '3'
+    name: /md_c/~{st}
+    net: /md_c/~{st}
+    description: PCB net, function unverified
+    side: front
+    x: 26.416
+    y: 24.13
+  - reference: J2
+    pin: '4'
+    name: Net-(D4-Pad1)
+    net: Net-(D4-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 23.876
+    y: 24.13
+  - reference: J2
+    pin: '5'
+    name: /md_c/~{st}
+    net: /md_c/~{st}
+    description: PCB net, function unverified
+    side: front
+    x: 26.416
+    y: 21.59
+  - reference: J2
+    pin: '6'
+    name: Net-(J2-Pad6)
+    net: Net-(J2-Pad6)
+    description: PCB net, function unverified
+    side: front
+    x: 23.876
+    y: 21.59
+  - reference: J3
+    pin: '1'
+    name: /md_b/~{a}
+    net: /md_b/~{a}
+    description: PCB net, function unverified
+    side: front
+    x: 19.812
+    y: 26.67
+  - reference: J3
+    pin: '2'
+    name: Net-(D5-Pad1)
+    net: Net-(D5-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 17.272
+    y: 26.67
+  - reference: J3
+    pin: '3'
+    name: /md_b/~{a}
+    net: /md_b/~{a}
+    description: PCB net, function unverified
+    side: front
+    x: 19.812
+    y: 24.13
+  - reference: J3
+    pin: '4'
+    name: Net-(D4-Pad1)
+    net: Net-(D4-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 17.272
+    y: 24.13
+  - reference: J3
+    pin: '5'
+    name: /md_b/~{a}
+    net: /md_b/~{a}
+    description: PCB net, function unverified
+    side: front
+    x: 19.812
+    y: 21.59
+  - reference: J3
+    pin: '6'
+    name: Net-(J2-Pad6)
+    net: Net-(J2-Pad6)
+    description: PCB net, function unverified
+    side: front
+    x: 17.272
+    y: 21.59
+  - reference: J1
+    pin: '1'
+    name: /md_up
+    net: /md_up
+    description: PCB net, function unverified
+    side: front
+    x: 33.02
+    y: 26.67
+  - reference: J1
+    pin: '2'
+    name: Net-(D5-Pad1)
+    net: Net-(D5-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 30.48
+    y: 26.67
+  - reference: J4
+    pin: '1'
+    name: Net-(J2-Pad6)
+    net: Net-(J2-Pad6)
+    description: PCB net, function unverified
+    side: front
+    x: 25.4
+    y: 9.398
+  - reference: J4
+    pin: '2'
+    name: /pot_x
+    net: /pot_x
+    description: PCB net, function unverified
+    side: front
+    x: 25.4
+    y: 6.858
+  - reference: J4
+    pin: '3'
+    name: Net-(J4-Pad3)
+    net: Net-(J4-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 25.4
+    y: 4.318
+# END generated CAD

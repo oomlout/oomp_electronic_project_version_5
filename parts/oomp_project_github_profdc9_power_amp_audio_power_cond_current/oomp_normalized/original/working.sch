@@ -1,0 +1,1128 @@
+EESchema Schematic File Version 2
+LIBS:power
+LIBS:device
+LIBS:switches
+LIBS:relays
+LIBS:motors
+LIBS:transistors
+LIBS:conn
+LIBS:linear
+LIBS:regul
+LIBS:74xx
+LIBS:cmos4000
+LIBS:adc-dac
+LIBS:memory
+LIBS:xilinx
+LIBS:microcontrollers
+LIBS:dsp
+LIBS:microchip
+LIBS:analog_switches
+LIBS:motorola
+LIBS:texas
+LIBS:intel
+LIBS:audio
+LIBS:interface
+LIBS:digital-audio
+LIBS:philips
+LIBS:display
+LIBS:cypress
+LIBS:siliconi
+LIBS:opto
+LIBS:atmel
+LIBS:contrib
+LIBS:valves
+LIBS:transformer_cnv
+LIBS:PowerCond-cache
+EELAYER 25 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 1 1
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L Transformer_1P1Sdotted T1
+U 1 1 5F3E4980
+P 4150 3000
+F 0 "T1" H 4150 3250 50  0000 C CNN
+F 1 "Transformer_1P1Sdotted" H 4150 3350 50  0000 C CNN
+F 2 "PowerCond:GenericCMCL3" H 4150 3000 50  0001 C CNN
+F 3 "" H 4150 3000 50  0001 C CNN
+	1    4150 3000
+	0    1    1    0   
+$EndComp
+$Comp
+L Conn_01x02 J2
+U 1 1 5F3E49B6
+P 1750 3150
+F 0 "J2" H 1750 3250 50  0000 C CNN
+F 1 "Conn_01x02" H 1800 3350 50  0000 C CNN
+F 2 "PowerCond:TerminalBlock_bornier-2_P5.08mm_with_spade" H 1750 3150 50  0001 C CNN
+F 3 "" H 1750 3150 50  0001 C CNN
+F 4 "C395849" H 1750 3150 60  0001 C CNN "LCSC"
+	1    1750 3150
+	-1   0    0    1   
+$EndComp
+$Comp
+L D D1
+U 1 1 5F3E4A22
+P 2100 2900
+F 0 "D1" H 2100 3000 50  0000 C CNN
+F 1 "10A10" H 2100 2800 50  0000 C CNN
+F 2 "Diodes_THT:D_P600_R-6_P12.70mm_Horizontal" H 2100 2900 50  0001 C CNN
+F 3 "" H 2100 2900 50  0001 C CNN
+F 4 "C106904" H 2100 2900 60  0001 C CNN "LCSC"
+	1    2100 2900
+	0    1    1    0   
+$EndComp
+$Comp
+L Conn_01x02 J3
+U 1 1 5F3E4AAA
+P 1750 3950
+F 0 "J3" H 1750 4050 50  0000 C CNN
+F 1 "Conn_01x02" H 1750 3750 50  0000 C CNN
+F 2 "PowerCond:TerminalBlock_bornier-2_P5.08mm_with_spade" H 1750 3950 50  0001 C CNN
+F 3 "" H 1750 3950 50  0001 C CNN
+F 4 "C395849" H 1750 3950 60  0001 C CNN "LCSC"
+	1    1750 3950
+	-1   0    0    1   
+$EndComp
+$Comp
+L D D3
+U 1 1 5F3E4ACA
+P 2400 3500
+F 0 "D3" H 2400 3600 50  0000 C CNN
+F 1 "10A10" H 2400 3400 50  0000 C CNN
+F 2 "Diodes_THT:D_P600_R-6_P12.70mm_Horizontal" H 2400 3500 50  0001 C CNN
+F 3 "" H 2400 3500 50  0001 C CNN
+F 4 "C106904" H 2400 3500 60  0001 C CNN "LCSC"
+	1    2400 3500
+	0    1    1    0   
+$EndComp
+$Comp
+L Transformer_1P1Sdotted T2
+U 1 1 5F3E4B10
+P 4150 4000
+F 0 "T2" H 4150 4250 50  0000 C CNN
+F 1 "Transformer_1P1Sdotted" H 4150 4350 50  0000 C CNN
+F 2 "PowerCond:GenericCMCL3" H 4150 4000 50  0001 C CNN
+F 3 "" H 4150 4000 50  0001 C CNN
+	1    4150 4000
+	0    1    1    0   
+$EndComp
+$Comp
+L D D4
+U 1 1 5F3E4B54
+P 2400 4150
+F 0 "D4" H 2400 4250 50  0000 C CNN
+F 1 "10A10" H 2400 4050 50  0000 C CNN
+F 2 "Diodes_THT:D_P600_R-6_P12.70mm_Horizontal" H 2400 4150 50  0001 C CNN
+F 3 "" H 2400 4150 50  0001 C CNN
+F 4 "C106904" H 2400 4150 60  0001 C CNN "LCSC"
+	1    2400 4150
+	0    1    1    0   
+$EndComp
+$Comp
+L D D2
+U 1 1 5F3E4BBF
+P 2100 3500
+F 0 "D2" H 2100 3600 50  0000 C CNN
+F 1 "10A10" H 2100 3400 50  0000 C CNN
+F 2 "Diodes_THT:D_P600_R-6_P12.70mm_Horizontal" H 2100 3500 50  0001 C CNN
+F 3 "" H 2100 3500 50  0001 C CNN
+F 4 "C106904" H 2100 3500 60  0001 C CNN "LCSC"
+	1    2100 3500
+	0    1    1    0   
+$EndComp
+$Comp
+L D_Zener D6
+U 1 1 5F3E4ED5
+P 2900 3150
+F 0 "D6" H 2900 3250 50  0000 C CNN
+F 1 "1N4755A" H 2900 3050 50  0000 C CNN
+F 2 "Diodes_THT:D_DO-41_SOD81_P7.62mm_Horizontal" H 2900 3150 50  0001 C CNN
+F 3 "" H 2900 3150 50  0001 C CNN
+F 4 "C8043" H 2900 3150 60  0001 C CNN "LCSC"
+	1    2900 3150
+	0    1    1    0   
+$EndComp
+$Comp
+L D_Zener D5
+U 1 1 5F3E4F35
+P 2900 2800
+F 0 "D5" H 2900 2900 50  0000 C CNN
+F 1 "1N4755A" H 2900 2700 50  0000 C CNN
+F 2 "Diodes_THT:D_DO-41_SOD81_P7.62mm_Horizontal" H 2900 2800 50  0001 C CNN
+F 3 " " H 2900 2800 50  0001 C CNN
+F 4 "C8043" H 2900 2800 60  0001 C CNN "LCSC"
+	1    2900 2800
+	0    1    1    0   
+$EndComp
+$Comp
+L D_Zener D7
+U 1 1 5F3E4FD1
+P 2900 3800
+F 0 "D7" H 2900 3900 50  0000 C CNN
+F 1 "1N4755A" H 2900 3700 50  0000 C CNN
+F 2 "Diodes_THT:D_DO-41_SOD81_P7.62mm_Horizontal" H 2900 3800 50  0001 C CNN
+F 3 "" H 2900 3800 50  0001 C CNN
+F 4 "C8043" H 2900 3800 60  0001 C CNN "LCSC"
+	1    2900 3800
+	0    1    1    0   
+$EndComp
+$Comp
+L D_Zener D8
+U 1 1 5F3E500A
+P 2900 4150
+F 0 "D8" H 2900 4250 50  0000 C CNN
+F 1 "1N4755A" H 2900 4050 50  0000 C CNN
+F 2 "Diodes_THT:D_DO-41_SOD81_P7.62mm_Horizontal" H 2900 4150 50  0001 C CNN
+F 3 "" H 2900 4150 50  0001 C CNN
+F 4 "C8043" H 2900 4150 60  0001 C CNN "LCSC"
+	1    2900 4150
+	0    1    1    0   
+$EndComp
+$Comp
+L C C1
+U 1 1 5F3E50C0
+P 3200 2750
+F 0 "C1" H 3225 2850 50  0000 L CNN
+F 1 "1 uF" H 3225 2650 50  0000 L CNN
+F 2 "Capacitors_THT:C_Axial_L5.1mm_D3.1mm_P12.50mm_Horizontal" H 3238 2600 50  0001 C CNN
+F 3 "" H 3200 2750 50  0001 C CNN
+F 4 "C178471" H 3200 2750 60  0001 C CNN "LCSC"
+	1    3200 2750
+	1    0    0    -1  
+$EndComp
+$Comp
+L C C2
+U 1 1 5F3E52BA
+P 3200 3750
+F 0 "C2" H 3225 3850 50  0000 L CNN
+F 1 "1 uF" H 3225 3650 50  0000 L CNN
+F 2 "Capacitors_THT:C_Axial_L5.1mm_D3.1mm_P12.50mm_Horizontal" H 3238 3600 50  0001 C CNN
+F 3 "" H 3200 3750 50  0001 C CNN
+F 4 "C178471" H 3200 3750 60  0001 C CNN "LCSC"
+	1    3200 3750
+	1    0    0    -1  
+$EndComp
+$Comp
+L Conn_01x02 J1
+U 1 1 5F3E546D
+P 1750 2700
+F 0 "J1" H 1750 2800 50  0000 C CNN
+F 1 "Conn_01x02" H 1750 2500 50  0000 C CNN
+F 2 "PowerCond:TerminalBlock_bornier-2_P5.08mm_with_spade" H 1750 2700 50  0001 C CNN
+F 3 "" H 1750 2700 50  0001 C CNN
+F 4 "C395849" H 1750 2700 60  0001 C CNN "LCSC"
+	1    1750 2700
+	-1   0    0    1   
+$EndComp
+$Comp
+L Conn_01x02 J4
+U 1 1 5F3E557E
+P 1750 4400
+F 0 "J4" H 1750 4500 50  0000 C CNN
+F 1 "Conn_01x02" H 1750 4200 50  0000 C CNN
+F 2 "PowerCond:TerminalBlock_bornier-2_P5.08mm_with_spade" H 1750 4400 50  0001 C CNN
+F 3 "" H 1750 4400 50  0001 C CNN
+F 4 "C395849" H 1750 4400 60  0001 C CNN "LCSC"
+	1    1750 4400
+	-1   0    0    1   
+$EndComp
+$Comp
+L D_Zener D9
+U 1 1 5F3E5973
+P 5950 2850
+F 0 "D9" H 5950 2950 50  0000 C CNN
+F 1 "1N4755A" H 5950 2750 50  0000 C CNN
+F 2 "Diodes_THT:D_DO-41_SOD81_P7.62mm_Horizontal" H 5950 2850 50  0001 C CNN
+F 3 "" H 5950 2850 50  0001 C CNN
+F 4 "C8043" H 5950 2850 60  0001 C CNN "LCSC"
+	1    5950 2850
+	0    1    1    0   
+$EndComp
+$Comp
+L D_Zener D10
+U 1 1 5F3E59CE
+P 5950 3200
+F 0 "D10" H 5950 3300 50  0000 C CNN
+F 1 "1N4755A" H 5950 3100 50  0000 C CNN
+F 2 "Diodes_THT:D_DO-41_SOD81_P7.62mm_Horizontal" H 5950 3200 50  0001 C CNN
+F 3 "" H 5950 3200 50  0001 C CNN
+F 4 "C8043" H 5950 3200 60  0001 C CNN "LCSC"
+	1    5950 3200
+	0    1    1    0   
+$EndComp
+$Comp
+L D_Zener D11
+U 1 1 5F3E5B7D
+P 5950 3800
+F 0 "D11" H 5950 3900 50  0000 C CNN
+F 1 "1N4755A" H 5950 3700 50  0000 C CNN
+F 2 "Diodes_THT:D_DO-41_SOD81_P7.62mm_Horizontal" H 5950 3800 50  0001 C CNN
+F 3 "" H 5950 3800 50  0001 C CNN
+F 4 "C8043" H 5950 3800 60  0001 C CNN "LCSC"
+	1    5950 3800
+	0    1    1    0   
+$EndComp
+$Comp
+L D_Zener D12
+U 1 1 5F3E5C75
+P 5950 4200
+F 0 "D12" H 5950 4300 50  0000 C CNN
+F 1 "1N4755A" H 5950 4100 50  0000 C CNN
+F 2 "Diodes_THT:D_DO-41_SOD81_P7.62mm_Horizontal" H 5950 4200 50  0001 C CNN
+F 3 "" H 5950 4200 50  0001 C CNN
+F 4 "C8043" H 5950 4200 60  0001 C CNN "LCSC"
+	1    5950 4200
+	0    1    1    0   
+$EndComp
+$Comp
+L C C5
+U 1 1 5F3E5D97
+P 4650 2750
+F 0 "C5" H 4675 2850 50  0000 L CNN
+F 1 "1 uF" H 4675 2650 50  0000 L CNN
+F 2 "Capacitors_THT:C_Axial_L5.1mm_D3.1mm_P12.50mm_Horizontal" H 4688 2600 50  0001 C CNN
+F 3 "" H 4650 2750 50  0001 C CNN
+F 4 "C178471" H 4650 2750 60  0001 C CNN "LCSC"
+	1    4650 2750
+	1    0    0    -1  
+$EndComp
+$Comp
+L C C6
+U 1 1 5F3E5ED7
+P 4650 3750
+F 0 "C6" H 4675 3850 50  0000 L CNN
+F 1 "1 uF" H 4675 3650 50  0000 L CNN
+F 2 "Capacitors_THT:C_Axial_L5.1mm_D3.1mm_P12.50mm_Horizontal" H 4688 3600 50  0001 C CNN
+F 3 "" H 4650 3750 50  0001 C CNN
+F 4 "C178471" H 4650 3750 60  0001 C CNN "LCSC"
+	1    4650 3750
+	1    0    0    -1  
+$EndComp
+$Comp
+L Transformer_1P1Sdotted T3
+U 1 1 5F3E60C0
+P 5350 3000
+F 0 "T3" H 5350 3250 50  0000 C CNN
+F 1 "Transformer_1P1Sdotted" H 5350 3350 50  0000 C CNN
+F 2 "PowerCond:GenericCMCL3" H 5350 3000 50  0001 C CNN
+F 3 "" H 5350 3000 50  0001 C CNN
+F 4 "C249151" H 5350 3000 60  0001 C CNN "LCSC"
+	1    5350 3000
+	0    1    1    0   
+$EndComp
+$Comp
+L Transformer_1P1Sdotted T4
+U 1 1 5F3E65C9
+P 5350 4000
+F 0 "T4" H 5350 4250 50  0000 C CNN
+F 1 "Transformer_1P1Sdotted" H 5350 4350 50  0000 C CNN
+F 2 "PowerCond:GenericCMCL3" H 5350 4000 50  0001 C CNN
+F 3 "" H 5350 4000 50  0001 C CNN
+	1    5350 4000
+	0    1    1    0   
+$EndComp
+$Comp
+L C C7
+U 1 1 5F3E67DC
+P 6250 2750
+F 0 "C7" H 6275 2850 50  0000 L CNN
+F 1 "1 uF" H 6275 2650 50  0000 L CNN
+F 2 "Capacitors_THT:C_Axial_L5.1mm_D3.1mm_P12.50mm_Horizontal" H 6288 2600 50  0001 C CNN
+F 3 "" H 6250 2750 50  0001 C CNN
+F 4 "C178471" H 6250 2750 60  0001 C CNN "LCSC"
+	1    6250 2750
+	1    0    0    1   
+$EndComp
+$Comp
+L C C8
+U 1 1 5F3E695E
+P 6250 3750
+F 0 "C8" H 6275 3850 50  0000 L CNN
+F 1 "1 uF" H 6275 3650 50  0000 L CNN
+F 2 "Capacitors_THT:C_Axial_L5.1mm_D3.1mm_P12.50mm_Horizontal" H 6288 3600 50  0001 C CNN
+F 3 "" H 6250 3750 50  0001 C CNN
+F 4 "C178471" H 6250 3750 60  0001 C CNN "LCSC"
+	1    6250 3750
+	1    0    0    1   
+$EndComp
+$Comp
+L CP C9
+U 1 1 5F3E6AC5
+P 6650 3000
+F 0 "C9" H 6675 3100 50  0000 L CNN
+F 1 "100 uF" H 6675 2900 50  0000 L CNN
+F 2 "Capacitors_THT:CP_Radial_D14.0mm_P7.50mm" H 6688 2850 50  0001 C CNN
+F 3 "" H 6650 3000 50  0001 C CNN
+F 4 "C330940" H 6650 3000 60  0001 C CNN "LCSC"
+	1    6650 3000
+	1    0    0    -1  
+$EndComp
+Text Notes 7550 6950 0    60   ~ 0
+Power Condition PCB\nby Daniel Marks
+$Comp
+L CP C11
+U 1 1 5F3E6E13
+P 7100 3000
+F 0 "C11" H 7125 3100 50  0000 L CNN
+F 1 "100 uF" H 7125 2900 50  0000 L CNN
+F 2 "Capacitors_THT:CP_Radial_D14.0mm_P7.50mm" H 7138 2850 50  0001 C CNN
+F 3 "" H 7100 3000 50  0001 C CNN
+F 4 "C330940" H 7100 3000 60  0001 C CNN "LCSC"
+	1    7100 3000
+	1    0    0    -1  
+$EndComp
+$Comp
+L CP C10
+U 1 1 5F3E6F97
+P 6650 3950
+F 0 "C10" H 6675 4050 50  0000 L CNN
+F 1 "100 uF" H 6675 3850 50  0000 L CNN
+F 2 "Capacitors_THT:CP_Radial_D14.0mm_P7.50mm" H 6688 3800 50  0001 C CNN
+F 3 "" H 6650 3950 50  0001 C CNN
+F 4 "C330940" H 6650 3950 60  0001 C CNN "LCSC"
+	1    6650 3950
+	1    0    0    -1  
+$EndComp
+$Comp
+L CP C12
+U 1 1 5F3E7118
+P 7100 3950
+F 0 "C12" H 7125 4050 50  0000 L CNN
+F 1 "100 uF" H 7125 3850 50  0000 L CNN
+F 2 "Capacitors_THT:CP_Radial_D14.0mm_P7.50mm" H 7138 3800 50  0001 C CNN
+F 3 "" H 7100 3950 50  0001 C CNN
+F 4 "C330940" H 7100 3950 60  0001 C CNN "LCSC"
+	1    7100 3950
+	1    0    0    -1  
+$EndComp
+$Comp
+L CP C13
+U 1 1 5F3E729A
+P 7550 3000
+F 0 "C13" H 7575 3100 50  0000 L CNN
+F 1 "100 uF" H 7575 2900 50  0000 L CNN
+F 2 "Capacitors_THT:CP_Radial_D14.0mm_P7.50mm" H 7588 2850 50  0001 C CNN
+F 3 "" H 7550 3000 50  0001 C CNN
+F 4 "C330940" H 7550 3000 60  0001 C CNN "LCSC"
+	1    7550 3000
+	1    0    0    -1  
+$EndComp
+$Comp
+L CP C14
+U 1 1 5F3E7429
+P 7550 3950
+F 0 "C14" H 7575 4050 50  0000 L CNN
+F 1 "100 uF" H 7575 3850 50  0000 L CNN
+F 2 "Capacitors_THT:CP_Radial_D14.0mm_P7.50mm" H 7588 3800 50  0001 C CNN
+F 3 "" H 7550 3950 50  0001 C CNN
+F 4 "C330940" H 7550 3950 60  0001 C CNN "LCSC"
+	1    7550 3950
+	1    0    0    -1  
+$EndComp
+$Comp
+L Conn_01x02 J5
+U 1 1 5F3E75F7
+P 8500 2950
+F 0 "J5" H 8500 3050 50  0000 C CNN
+F 1 "Conn_01x02" H 8500 2750 50  0000 C CNN
+F 2 "PowerCond:TerminalBlock_bornier-2_P5.08mm_with_spade" H 8500 2950 50  0001 C CNN
+F 3 "" H 8500 2950 50  0001 C CNN
+F 4 "C395849" H 8500 2950 60  0001 C CNN "LCSC"
+	1    8500 2950
+	1    0    0    -1  
+$EndComp
+$Comp
+L Conn_01x02 J6
+U 1 1 5F3E7806
+P 8500 3900
+F 0 "J6" H 8500 4000 50  0000 C CNN
+F 1 "Conn_01x02" H 8500 3700 50  0000 C CNN
+F 2 "PowerCond:TerminalBlock_bornier-2_P5.08mm_with_spade" H 8500 3900 50  0001 C CNN
+F 3 "" H 8500 3900 50  0001 C CNN
+F 4 "C395849" H 8500 3900 60  0001 C CNN "LCSC"
+	1    8500 3900
+	1    0    0    -1  
+$EndComp
+$Comp
+L Conn_01x02 J7
+U 1 1 5F3E7A30
+P 8900 2950
+F 0 "J7" H 8900 3050 50  0000 C CNN
+F 1 "Conn_01x02" H 8900 2750 50  0000 C CNN
+F 2 "PowerCond:TerminalBlock_bornier-2_P5.08mm_with_spade" H 8900 2950 50  0001 C CNN
+F 3 "" H 8900 2950 50  0001 C CNN
+F 4 "C395849" H 8900 2950 60  0001 C CNN "LCSC"
+	1    8900 2950
+	1    0    0    -1  
+$EndComp
+$Comp
+L Conn_01x02 J8
+U 1 1 5F3E7C07
+P 8900 3900
+F 0 "J8" H 8900 4000 50  0000 C CNN
+F 1 "Conn_01x02" H 8900 3700 50  0000 C CNN
+F 2 "PowerCond:TerminalBlock_bornier-2_P5.08mm_with_spade" H 8900 3900 50  0001 C CNN
+F 3 "" H 8900 3900 50  0001 C CNN
+F 4 "C395849" H 8900 3900 60  0001 C CNN "LCSC"
+	1    8900 3900
+	1    0    0    -1  
+$EndComp
+$Comp
+L Conn_01x01 J9
+U 1 1 5F3C25A0
+P 3050 2000
+F 0 "J9" H 3050 2100 50  0000 C CNN
+F 1 "Conn_01x01" H 3050 1900 50  0000 C CNN
+F 2 "Connectors:1pin" H 3050 2000 50  0001 C CNN
+F 3 "" H 3050 2000 50  0001 C CNN
+	1    3050 2000
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Conn_01x01 J10
+U 1 1 5F3C2707
+P 3050 5250
+F 0 "J10" H 3050 5350 50  0000 C CNN
+F 1 "Conn_01x01" H 3050 5150 50  0000 C CNN
+F 2 "Connectors:1pin" H 3050 5250 50  0001 C CNN
+F 3 "" H 3050 5250 50  0001 C CNN
+	1    3050 5250
+	0    1    1    0   
+$EndComp
+$Comp
+L Conn_01x01 J11
+U 1 1 5F3C2811
+P 10200 2950
+F 0 "J11" H 10200 3050 50  0000 C CNN
+F 1 "Conn_01x01" H 10200 2850 50  0000 C CNN
+F 2 "Connectors:1pin" H 10200 2950 50  0001 C CNN
+F 3 "" H 10200 2950 50  0001 C CNN
+	1    10200 2950
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Conn_01x01 J12
+U 1 1 5F3C289E
+P 10200 3800
+F 0 "J12" H 10200 3900 50  0000 C CNN
+F 1 "Conn_01x01" H 10200 3700 50  0000 C CNN
+F 2 "Connectors:1pin" H 10200 3800 50  0001 C CNN
+F 3 "" H 10200 3800 50  0001 C CNN
+	1    10200 3800
+	0    1    1    0   
+$EndComp
+$Comp
+L C C15
+U 1 1 5F3CBB39
+P 3200 3250
+F 0 "C15" H 3225 3350 50  0000 L CNN
+F 1 "1 uF" H 3225 3150 50  0000 L CNN
+F 2 "Capacitors_THT:C_Axial_L5.1mm_D3.1mm_P12.50mm_Horizontal" H 3238 3100 50  0001 C CNN
+F 3 "" H 3200 3250 50  0001 C CNN
+F 4 "C178471" H 3200 3250 60  0001 C CNN "LCSC"
+	1    3200 3250
+	1    0    0    -1  
+$EndComp
+$Comp
+L C C16
+U 1 1 5F3CBDE8
+P 3200 4250
+F 0 "C16" H 3225 4350 50  0000 L CNN
+F 1 "1 uF" H 3225 4150 50  0000 L CNN
+F 2 "Capacitors_THT:C_Axial_L5.1mm_D3.1mm_P12.50mm_Horizontal" H 3238 4100 50  0001 C CNN
+F 3 "" H 3200 4250 50  0001 C CNN
+F 4 "C178471" H 3200 4250 60  0001 C CNN "LCSC"
+	1    3200 4250
+	1    0    0    -1  
+$EndComp
+$Comp
+L C_Small C18
+U 1 1 5F3FD855
+P 3700 3750
+F 0 "C18" H 3750 3950 50  0000 L CNN
+F 1 "1 nF" H 3750 3850 50  0000 L CNN
+F 2 "Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm" H 3700 3750 50  0001 C CNN
+F 3 "" H 3700 3750 50  0001 C CNN
+F 4 "C249151" H 3700 3750 60  0001 C CNN "LCSC"
+	1    3700 3750
+	1    0    0    -1  
+$EndComp
+$Comp
+L C_Small C17
+U 1 1 5F3FF030
+P 3700 2750
+F 0 "C17" H 3750 2950 50  0000 L CNN
+F 1 "1 nF" H 3750 2850 50  0000 L CNN
+F 2 "Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm" H 3700 2750 50  0001 C CNN
+F 3 "" H 3700 2750 50  0001 C CNN
+F 4 "C249151" H 3700 2750 60  0001 C CNN "LCSC"
+	1    3700 2750
+	1    0    0    -1  
+$EndComp
+$Comp
+L C_Small C19
+U 1 1 5F3FF67B
+P 4900 2750
+F 0 "C19" H 4950 2950 50  0000 L CNN
+F 1 "1 nF" H 4950 2850 50  0000 L CNN
+F 2 "Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm" H 4900 2750 50  0001 C CNN
+F 3 "" H 4900 2750 50  0001 C CNN
+	1    4900 2750
+	1    0    0    -1  
+$EndComp
+$Comp
+L C_Small C20
+U 1 1 5F3FFC1E
+P 4900 3750
+F 0 "C20" H 4950 3950 50  0000 L CNN
+F 1 "1 nF" H 4950 3850 50  0000 L CNN
+F 2 "Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm" H 4900 3750 50  0001 C CNN
+F 3 "" H 4900 3750 50  0001 C CNN
+F 4 "C249151" H 4900 3750 60  0001 C CNN "LCSC"
+	1    4900 3750
+	1    0    0    -1  
+$EndComp
+$Comp
+L C_Small C21
+U 1 1 5F40050C
+P 7950 2750
+F 0 "C21" H 8000 2950 50  0000 L CNN
+F 1 "1 nF" H 8000 2850 50  0000 L CNN
+F 2 "Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm" H 7950 2750 50  0001 C CNN
+F 3 "" H 7950 2750 50  0001 C CNN
+F 4 "C249151" H 7950 2750 60  0001 C CNN "LCSC"
+	1    7950 2750
+	1    0    0    -1  
+$EndComp
+$Comp
+L C_Small C22
+U 1 1 5F40078A
+P 7950 3750
+F 0 "C22" H 8000 3950 50  0000 L CNN
+F 1 "1 nF" H 8000 3850 50  0000 L CNN
+F 2 "Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm" H 7950 3750 50  0001 C CNN
+F 3 "" H 7950 3750 50  0001 C CNN
+F 4 "C249151" H 7950 3750 60  0001 C CNN "LCSC"
+	1    7950 3750
+	1    0    0    -1  
+$EndComp
+$Comp
+L C C25
+U 1 1 5F402C30
+P 4650 3250
+F 0 "C25" H 4675 3350 50  0000 L CNN
+F 1 "1 uF" H 4675 3150 50  0000 L CNN
+F 2 "Capacitors_THT:C_Axial_L5.1mm_D3.1mm_P12.50mm_Horizontal" H 4688 3100 50  0001 C CNN
+F 3 "" H 4650 3250 50  0001 C CNN
+F 4 "C178471" H 4650 3250 60  0001 C CNN "LCSC"
+	1    4650 3250
+	1    0    0    -1  
+$EndComp
+$Comp
+L C C26
+U 1 1 5F403404
+P 4650 4200
+F 0 "C26" H 4675 4300 50  0000 L CNN
+F 1 "1 uF" H 4675 4100 50  0000 L CNN
+F 2 "Capacitors_THT:C_Axial_L5.1mm_D3.1mm_P12.50mm_Horizontal" H 4688 4050 50  0001 C CNN
+F 3 "" H 4650 4200 50  0001 C CNN
+F 4 "C178471" H 4650 4200 60  0001 C CNN "LCSC"
+	1    4650 4200
+	1    0    0    -1  
+$EndComp
+$Comp
+L C C29
+U 1 1 5F4039C4
+P 6250 3250
+F 0 "C29" H 6275 3350 50  0000 L CNN
+F 1 "1 uF" H 6275 3150 50  0000 L CNN
+F 2 "Capacitors_THT:C_Axial_L5.1mm_D3.1mm_P12.50mm_Horizontal" H 6288 3100 50  0001 C CNN
+F 3 "" H 6250 3250 50  0001 C CNN
+F 4 "C178471" H 6250 3250 60  0001 C CNN "LCSC"
+	1    6250 3250
+	1    0    0    1   
+$EndComp
+$Comp
+L C C30
+U 1 1 5F403EF8
+P 6250 4250
+F 0 "C30" H 6275 4350 50  0000 L CNN
+F 1 "1 uF" H 6275 4150 50  0000 L CNN
+F 2 "Capacitors_THT:C_Axial_L5.1mm_D3.1mm_P12.50mm_Horizontal" H 6288 4100 50  0001 C CNN
+F 3 "" H 6250 4250 50  0001 C CNN
+F 4 "C178471" H 6250 4250 60  0001 C CNN "LCSC"
+	1    6250 4250
+	1    0    0    1   
+$EndComp
+$Comp
+L C_Small C23
+U 1 1 5F4045AF
+P 3700 3250
+F 0 "C23" H 3750 3150 50  0000 L CNN
+F 1 "1 nF" H 3750 3050 50  0000 L CNN
+F 2 "Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm" H 3700 3250 50  0001 C CNN
+F 3 "" H 3700 3250 50  0001 C CNN
+F 4 "C249151" H 3700 3250 60  0001 C CNN "LCSC"
+	1    3700 3250
+	1    0    0    -1  
+$EndComp
+$Comp
+L C_Small C24
+U 1 1 5F405C7A
+P 3700 4250
+F 0 "C24" H 3750 4150 50  0000 L CNN
+F 1 "1 nF" H 3750 4050 50  0000 L CNN
+F 2 "Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm" H 3700 4250 50  0001 C CNN
+F 3 "" H 3700 4250 50  0001 C CNN
+F 4 "C249151" H 3700 4250 60  0001 C CNN "LCSC"
+	1    3700 4250
+	1    0    0    -1  
+$EndComp
+$Comp
+L C_Small C27
+U 1 1 5F406842
+P 4900 3250
+F 0 "C27" H 4950 3150 50  0000 L CNN
+F 1 "1 nF" H 4950 3050 50  0000 L CNN
+F 2 "Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm" H 4900 3250 50  0001 C CNN
+F 3 "" H 4900 3250 50  0001 C CNN
+F 4 "C249151" H 4900 3250 60  0001 C CNN "LCSC"
+	1    4900 3250
+	1    0    0    -1  
+$EndComp
+$Comp
+L C_Small C28
+U 1 1 5F407172
+P 4900 4250
+F 0 "C28" H 5000 4150 50  0000 L CNN
+F 1 "1 nF" H 4950 4050 50  0000 L CNN
+F 2 "Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm" H 4900 4250 50  0001 C CNN
+F 3 "" H 4900 4250 50  0001 C CNN
+F 4 "C249151" H 4900 4250 60  0001 C CNN "LCSC"
+	1    4900 4250
+	1    0    0    -1  
+$EndComp
+$Comp
+L C_Small C31
+U 1 1 5F4079EC
+P 7950 3250
+F 0 "C31" H 8050 3150 50  0000 L CNN
+F 1 "1 nF" H 8000 3050 50  0000 L CNN
+F 2 "Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm" H 7950 3250 50  0001 C CNN
+F 3 "" H 7950 3250 50  0001 C CNN
+F 4 "C249151" H 7950 3250 60  0001 C CNN "LCSC"
+	1    7950 3250
+	1    0    0    -1  
+$EndComp
+$Comp
+L C_Small C32
+U 1 1 5F4082BF
+P 7950 4250
+F 0 "C32" H 8050 4150 50  0000 L CNN
+F 1 "1 nF" H 8000 4050 50  0000 L CNN
+F 2 "Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm" H 7950 4250 50  0001 C CNN
+F 3 "" H 7950 4250 50  0001 C CNN
+F 4 "C249151" H 7950 4250 60  0001 C CNN "LCSC"
+	1    7950 4250
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2600 3400 3950 3400
+Wire Wire Line
+	1950 2600 3950 2600
+Wire Wire Line
+	1950 3050 2100 3050
+Wire Wire Line
+	2400 2600 2400 3350
+Connection ~ 2400 2600
+Wire Wire Line
+	2400 3650 2400 4000
+Wire Wire Line
+	2400 3850 1950 3850
+Wire Wire Line
+	2650 3600 3950 3600
+Wire Wire Line
+	2650 3950 2650 3600
+Wire Wire Line
+	1950 3950 2650 3950
+Connection ~ 2400 3850
+Wire Wire Line
+	2400 4400 2400 4300
+Wire Wire Line
+	1950 4400 3950 4400
+Wire Wire Line
+	1950 3150 2600 3150
+Wire Wire Line
+	2600 3150 2600 3400
+Wire Wire Line
+	2100 3050 2100 3350
+Connection ~ 2100 3050
+Wire Wire Line
+	2100 4400 2100 3650
+Connection ~ 2400 4400
+Wire Wire Line
+	2900 2650 2900 2600
+Connection ~ 2900 2600
+Wire Wire Line
+	2900 3000 2900 2950
+Wire Wire Line
+	2900 3300 2900 3400
+Connection ~ 2900 3400
+Wire Wire Line
+	2900 4000 2900 3950
+Wire Wire Line
+	2900 3650 2900 3600
+Connection ~ 2900 3600
+Wire Wire Line
+	2900 4300 2900 4400
+Connection ~ 2900 4400
+Wire Wire Line
+	3200 2600 3200 2600
+Connection ~ 3200 2600
+Connection ~ 3200 3400
+Wire Wire Line
+	3200 3600 3200 3600
+Connection ~ 3200 3600
+Connection ~ 3200 4400
+Wire Wire Line
+	2250 3150 2250 2700
+Connection ~ 2250 3150
+Wire Wire Line
+	1950 4300 2250 4300
+Wire Wire Line
+	2250 4300 2250 3950
+Connection ~ 2250 3950
+Connection ~ 2100 4400
+Wire Wire Line
+	2100 2750 2100 2600
+Connection ~ 2100 2600
+Wire Wire Line
+	2250 2700 1950 2700
+Wire Wire Line
+	5950 3350 5950 3400
+Wire Wire Line
+	5550 3400 8700 3400
+Wire Wire Line
+	5950 2700 5950 2600
+Wire Wire Line
+	5550 2600 8700 2600
+Wire Wire Line
+	5950 3000 5950 3050
+Wire Wire Line
+	5550 3600 8700 3600
+Wire Wire Line
+	5950 3600 5950 3650
+Wire Wire Line
+	5950 4350 5950 4400
+Wire Wire Line
+	5550 4400 8700 4400
+Wire Wire Line
+	5950 4050 5950 3950
+Connection ~ 5950 2600
+Connection ~ 5950 3400
+Connection ~ 5950 3600
+Connection ~ 5950 4400
+Wire Wire Line
+	4350 2600 5150 2600
+Wire Wire Line
+	4350 3400 5150 3400
+Wire Wire Line
+	4350 3600 5150 3600
+Wire Wire Line
+	4350 4400 5150 4400
+Wire Wire Line
+	6250 2600 6250 2600
+Wire Wire Line
+	6250 3600 6250 3600
+Wire Wire Line
+	6650 2600 6650 2850
+Connection ~ 6250 2600
+Wire Wire Line
+	6650 3400 6650 3150
+Connection ~ 6250 3400
+Wire Wire Line
+	7100 2600 7100 2850
+Connection ~ 6650 2600
+Wire Wire Line
+	7100 3400 7100 3150
+Connection ~ 6650 3400
+Wire Wire Line
+	6650 3600 6650 3800
+Connection ~ 6250 3600
+Wire Wire Line
+	6650 4400 6650 4100
+Connection ~ 6250 4400
+Wire Wire Line
+	7100 3600 7100 3800
+Connection ~ 6650 3600
+Wire Wire Line
+	7100 4400 7100 4100
+Connection ~ 6650 4400
+Wire Wire Line
+	7550 2600 7550 2850
+Connection ~ 7100 2600
+Wire Wire Line
+	7550 3400 7550 3150
+Connection ~ 7100 3400
+Wire Wire Line
+	7550 3600 7550 3800
+Connection ~ 7100 3600
+Wire Wire Line
+	7550 4400 7550 4100
+Connection ~ 7100 4400
+Connection ~ 7550 2600
+Connection ~ 7550 3400
+Connection ~ 7550 3600
+Wire Wire Line
+	8700 2600 8700 2950
+Wire Wire Line
+	8700 3400 8700 3050
+Wire Wire Line
+	8700 3600 8700 3900
+Wire Wire Line
+	8700 4400 8700 4000
+Wire Wire Line
+	3200 2900 3200 3100
+Wire Wire Line
+	3200 3900 3200 4100
+Wire Wire Line
+	3050 3000 3200 3000
+Connection ~ 3200 3000
+Wire Wire Line
+	3050 4000 3200 4000
+Connection ~ 3200 4000
+Wire Wire Line
+	3050 4000 3050 5050
+Wire Wire Line
+	3700 3650 3700 3600
+Connection ~ 3700 3600
+Connection ~ 3700 4400
+Wire Wire Line
+	3050 2200 3050 3000
+Wire Wire Line
+	3700 2650 3700 2600
+Connection ~ 3700 2600
+Connection ~ 3700 3400
+Wire Wire Line
+	4650 2600 4650 2600
+Connection ~ 4650 2600
+Connection ~ 4650 3400
+Wire Wire Line
+	4900 2650 4900 2600
+Connection ~ 4900 2600
+Connection ~ 4900 3400
+Wire Wire Line
+	4650 3600 4650 3600
+Connection ~ 4650 3600
+Connection ~ 4650 4400
+Wire Wire Line
+	4900 3650 4900 3600
+Connection ~ 4900 3600
+Connection ~ 4900 4400
+Wire Wire Line
+	8300 2950 8300 2600
+Connection ~ 8300 2600
+Wire Wire Line
+	8300 3050 8300 3400
+Connection ~ 8300 3400
+Wire Wire Line
+	8300 3900 8300 3600
+Connection ~ 8300 3600
+Wire Wire Line
+	8300 4000 8300 4400
+Connection ~ 8300 4400
+Wire Wire Line
+	7950 2650 7950 2600
+Connection ~ 7950 2600
+Connection ~ 7950 3400
+Wire Wire Line
+	7950 3650 7950 3600
+Connection ~ 7950 3600
+Wire Wire Line
+	4650 3400 4650 3400
+Wire Wire Line
+	4650 2900 4650 3100
+Wire Wire Line
+	3050 2250 9600 2250
+Wire Wire Line
+	4500 2200 4500 3000
+Wire Wire Line
+	4500 3000 4650 3000
+Connection ~ 4650 3000
+Connection ~ 3050 2250
+Wire Wire Line
+	4650 4350 4650 4400
+Wire Wire Line
+	4650 3900 4650 4050
+Wire Wire Line
+	3050 4750 9600 4750
+Connection ~ 3050 4750
+Wire Wire Line
+	6250 3400 6250 3400
+Wire Wire Line
+	6250 2900 6250 3100
+Wire Wire Line
+	6100 3000 6450 3000
+Connection ~ 6250 3000
+Connection ~ 4500 2250
+Wire Wire Line
+	6250 4400 6250 4400
+Wire Wire Line
+	6250 3900 6250 4100
+Wire Wire Line
+	6100 4000 6500 4000
+Connection ~ 6250 4000
+Wire Wire Line
+	3700 3350 3700 3400
+Wire Wire Line
+	3700 2850 3700 3150
+Wire Wire Line
+	3600 2250 3600 3000
+Wire Wire Line
+	3600 3000 3700 3000
+Connection ~ 3700 3000
+Connection ~ 3600 2250
+Wire Wire Line
+	3700 4350 3700 4400
+Wire Wire Line
+	3700 3850 3700 4150
+Wire Wire Line
+	3700 4000 3600 4000
+Wire Wire Line
+	3600 4000 3600 4750
+Connection ~ 3600 4750
+Connection ~ 3700 4000
+Wire Wire Line
+	4900 3350 4900 3400
+Wire Wire Line
+	4900 2850 4900 3150
+Wire Wire Line
+	4800 2250 4800 3000
+Wire Wire Line
+	4800 3000 4900 3000
+Connection ~ 4900 3000
+Connection ~ 4800 2250
+Wire Wire Line
+	9600 4750 9600 2250
+Connection ~ 6100 4750
+Connection ~ 6100 2250
+Wire Wire Line
+	4900 3850 4900 4150
+Wire Wire Line
+	4900 4350 4900 4400
+Wire Wire Line
+	4900 4000 4800 4000
+Wire Wire Line
+	4800 4000 4800 4750
+Connection ~ 4800 4750
+Connection ~ 4900 4000
+Wire Wire Line
+	7950 3350 7950 3400
+Wire Wire Line
+	7950 2850 7950 3150
+Wire Wire Line
+	7950 3000 7850 3000
+Wire Wire Line
+	7850 3000 7850 2750
+Connection ~ 7950 3000
+Wire Wire Line
+	7950 4350 7950 4400
+Wire Wire Line
+	7950 3850 7950 4150
+Wire Wire Line
+	7950 3950 7850 3950
+Wire Wire Line
+	7850 3950 7850 4200
+Connection ~ 7950 3950
+Wire Wire Line
+	4650 4000 4500 4000
+Wire Wire Line
+	4500 4000 4500 4750
+Connection ~ 4500 4750
+Connection ~ 4650 4000
+Wire Wire Line
+	6500 4000 6500 4200
+Wire Wire Line
+	6500 4200 7850 4200
+Wire Wire Line
+	6450 3000 6450 2750
+Wire Wire Line
+	6450 2750 7850 2750
+$Comp
+L Jumper_NC_Small JP1
+U 1 1 5F3FEB2D
+P 6100 2450
+F 0 "JP1" H 6100 2530 50  0000 C CNN
+F 1 "Jumper_NC_Small" H 6110 2390 50  0000 C CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x02_Pitch2.54mm" H 6100 2450 50  0001 C CNN
+F 3 "" H 6100 2450 50  0001 C CNN
+	1    6100 2450
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Jumper_NC_Small JP2
+U 1 1 5F3FED37
+P 6100 4550
+F 0 "JP2" H 6100 4630 50  0000 C CNN
+F 1 "Jumper_NC_Small" H 6110 4490 50  0000 C CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x02_Pitch2.54mm" H 6100 4550 50  0001 C CNN
+F 3 "" H 6100 4550 50  0001 C CNN
+	1    6100 4550
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	6100 4450 6100 4000
+Wire Wire Line
+	6100 4650 6100 4750
+Wire Wire Line
+	6100 2350 6100 2250
+Wire Wire Line
+	6100 2550 6100 3000
+Connection ~ 7550 4400
+Connection ~ 7950 4400
+$Comp
+L R R1
+U 1 1 5F5F98B3
+P 8100 3000
+F 0 "R1" V 8180 3000 50  0000 C CNN
+F 1 "220k" V 8100 3000 50  0000 C CNN
+F 2 "Resistors_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal" V 8030 3000 50  0001 C CNN
+F 3 "" H 8100 3000 50  0001 C CNN
+	1    8100 3000
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8100 2850 8100 2600
+Connection ~ 8100 2600
+Wire Wire Line
+	8100 3150 8100 3400
+Connection ~ 8100 3400
+$Comp
+L R R2
+U 1 1 5F5FA14C
+P 8100 4000
+F 0 "R2" V 8180 4000 50  0000 C CNN
+F 1 "220k" V 8100 4000 50  0000 C CNN
+F 2 "Resistors_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal" V 8030 4000 50  0001 C CNN
+F 3 "" H 8100 4000 50  0001 C CNN
+	1    8100 4000
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8100 3850 8100 3600
+Connection ~ 8100 3600
+Wire Wire Line
+	8100 4150 8100 4400
+Connection ~ 8100 4400
+$EndSCHEMATC

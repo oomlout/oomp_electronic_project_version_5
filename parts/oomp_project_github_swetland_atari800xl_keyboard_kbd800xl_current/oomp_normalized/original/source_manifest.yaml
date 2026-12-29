@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/swetland/atari800xl-keyboard.git
+upstream_commit: a8d02ac3d4cf58a3c6f896226dee40b61647a2c6
+upstream_ref: a8d02ac3d4cf58a3c6f896226dee40b61647a2c6
+upstream_design: keyboard/kbd800xl
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/swetland/atari800xl-keyboard/a8d02ac3d4cf58a3c6f896226dee40b61647a2c6/keyboard/kbd800xl.kicad_pcb
+  sha256: 35f16ee227b0f81a85bc62b267cd0334ab227922cef744b3ec4cf2a8461addc8
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/swetland/atari800xl-keyboard/a8d02ac3d4cf58a3c6f896226dee40b61647a2c6/keyboard/kbd800xl.sch
+  sha256: f73f4f31367d21f299c33fea565ca876e134939036186e8047464b44f8006f4d
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/swetland/atari800xl-keyboard/a8d02ac3d4cf58a3c6f896226dee40b61647a2c6/keyboard/kbd800xl.pro
+  sha256: aeffe5ac836840c3965ab80258c05e0476377bd0f89d94a578c6aad52b46b049
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/swetland/atari800xl-keyboard/a8d02ac3d4cf58a3c6f896226dee40b61647a2c6/keyboard/kbd800xl-cache.lib
+  sha256: ea253507e2aaef7f8fc5c604bef03d2c8e9d91bd46de265b5f4da83f13ba1c58
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/swetland/atari800xl-keyboard/a8d02ac3d4cf58a3c6f896226dee40b61647a2c6/LICENSE
+  sha256: 76212d4beb2a573582d9199f36cb7261a6310bd786e769e19fdb0a7e74bad614
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/swetland/atari800xl-keyboard/a8d02ac3d4cf58a3c6f896226dee40b61647a2c6/README.md
+  sha256: 5ea9a7d5760a464636eb23cbcf239b852cceb5a60074216c77bf8950292c581d
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -59,3 +59,126 @@ hardware_intake:
   notices: 1
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 7c2d372e583ce16e594284eed809923c05047e32d9da2b48d187b02f99bdfe72
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 9915939e797cc9ce679f6ff191bf7e0cc606cd299eef04d6f315130ce8e3209e
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R2
+    value: 10k
+    footprint: Resistors_SMD:R_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R1
+    value: 330R
+    footprint: Resistors_SMD:R_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_330_ohm
+    candidate: null
+  - reference: U1
+    value: EE-SX1103
+    footprint: ok1hra:IR-EE-SX1103
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: 2N7002KT1G
+    footprint: TO_SOT_Packages_SMD:SOT-23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 10k
+    footprint: Resistors_SMD:R_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: P1
+    value: CONN_01X03
+    footprint: Pin_Headers:Pin_Header_Angled_1x03
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: REF**
+    value: Fiducial_1mm_Dia_2.54mm_Outer_CopperTop
+    footprint: Fiducials:Fiducial_1mm_Dia_2.54mm_Outer_CopperTop
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
+    candidate: null
+  - reference: REF**
+    value: Fiducial_1mm_Dia_2.54mm_Outer_CopperTop
+    footprint: Fiducials:Fiducial_1mm_Dia_2.54mm_Outer_CopperTop
+    side: front
+    status: matched
+    oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
+    candidate: null
+  status: ready
+  width: 20.5
+  height: 8.0
+  thickness: 1.6
+  origin:
+  - 0.0
+  - -8.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 20.5
+      - 0.0
+  - - - 0.0
+      - 8.0
+    - - 0.0
+      - 0.0
+  - - - 20.5
+      - 0.0
+    - - 20.5
+      - 8.0
+  - - - 20.5
+      - 8.0
+    - - 0.0
+      - 8.0
+  holes:
+  - reference: REF**
+    role: mounting
+    x: 7.5
+    y: 4.0
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  pins:
+  - reference: P1
+    pin: '1'
+    name: Net-(P1-Pad1)
+    net: Net-(P1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 4.0
+    y: 6.54
+  - reference: P1
+    pin: '2'
+    name: Net-(P1-Pad2)
+    net: Net-(P1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 4.0
+    y: 4.0
+  - reference: P1
+    pin: '3'
+    name: Net-(P1-Pad3)
+    net: Net-(P1-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 4.0
+    y: 1.46
+# END generated CAD

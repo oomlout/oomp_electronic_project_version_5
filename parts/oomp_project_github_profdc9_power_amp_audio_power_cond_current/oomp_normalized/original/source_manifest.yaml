@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/profdc9/PowerAmpAudio.git
+upstream_commit: dffb0a53e7d82e7e8dc0e3ae61a7c1828dfc2b66
+upstream_ref: dffb0a53e7d82e7e8dc0e3ae61a7c1828dfc2b66
+upstream_design: PowerCond/PowerCond
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/profdc9/PowerAmpAudio/dffb0a53e7d82e7e8dc0e3ae61a7c1828dfc2b66/PowerCond/PowerCond.kicad_pcb
+  sha256: 622c5416a7130650d9dc121e40a3a04351e5e5131df0df430c0bf4461bd0cf4b
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/profdc9/PowerAmpAudio/dffb0a53e7d82e7e8dc0e3ae61a7c1828dfc2b66/PowerCond/PowerCond.sch
+  sha256: 9ab7e00e50af5276eb8c97ddeba596d3a0958afb3e2d9bba2171f41da0e06175
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/profdc9/PowerAmpAudio/dffb0a53e7d82e7e8dc0e3ae61a7c1828dfc2b66/PowerCond/PowerCond.pro
+  sha256: 18a6a2c918e2aa9801f305378a5ec7041ce23b5a75f3d48dae25cbaf60793e61
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/profdc9/PowerAmpAudio/dffb0a53e7d82e7e8dc0e3ae61a7c1828dfc2b66/PowerCond/PowerCond-cache.lib
+  sha256: be9f16df147816cb09ef1a940160e410d08e45600676cd663b3db620c6017b7b
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/profdc9/PowerAmpAudio/dffb0a53e7d82e7e8dc0e3ae61a7c1828dfc2b66/README.md
+  sha256: 0e71bd4091f7434c6383d9827662d415abd89d5eaceb2bb6ca99721329e23b11
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

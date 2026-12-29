@@ -60,3 +60,178 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 3d1487d1651b5b1c2eb5e6bef746ed4aaec10f6f7ae37f1517ef8b3842815f78
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: efeeed2f4d83363c1a1a47f045329c4278597b138fcf92d9263fc20d15131c47
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: P1
+    value: CONN_01X03
+    footprint: Terminal_Blocks:TerminalBlock_Pheonix_MKDS1.5-3pol
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 100n
+    footprint: Capacitors_ThroughHole:C_Disc_D3_P2.5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 1K 1W
+    footprint: Resistors_ThroughHole:Resistor_Horizontal_RM15mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 1K 1W
+    footprint: Resistors_ThroughHole:Resistor_Horizontal_RM15mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 100n
+    footprint: Capacitors_ThroughHole:C_Disc_D3_P2.5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: Diode_Bridge
+    footprint: Diodes_ThroughHole:Diode_Bridge_18.5x5.5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 6800u
+    footprint: Capacitors_ThroughHole:C_Radial_D22_L41_P10
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C5
+    value: 6800u
+    footprint: Capacitors_ThroughHole:C_Radial_D22_L41_P10
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P2
+    value: CONN_01X03
+    footprint: Terminal_Blocks:TerminalBlock_Pheonix_MKDS1.5-3pol
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 51.816
+  height: 46.99
+  thickness: 1.6
+  origin:
+  - 119.126
+  - 21.59
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 51.816
+      - 0.0
+  - - - 0.0
+      - 46.99
+    - - 0.0
+      - 0.0
+  - - - 51.816
+      - 0.0
+    - - 51.816
+      - 46.99
+  - - - 51.816
+      - 46.99
+    - - 0.0
+      - 46.99
+  holes:
+  - reference: REF**
+    role: mounting
+    x: 48.26
+    y: 3.556
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: REF**
+    role: mounting
+    x: 48.26
+    y: 43.434
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: REF**
+    role: mounting
+    x: 3.556
+    y: 43.434
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: REF**
+    role: mounting
+    x: 3.556
+    y: 3.556
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  pins:
+  - reference: P1
+    pin: '1'
+    name: /-12VAC
+    net: /-12VAC
+    description: PCB net, function unverified
+    side: front
+    x: 31.811
+    y: 41.9938
+  - reference: P1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 36.811
+    y: 41.9938
+  - reference: P1
+    pin: '3'
+    name: /+12VAC
+    net: /+12VAC
+    description: PCB net, function unverified
+    side: front
+    x: 41.811
+    y: 41.9938
+  - reference: P2
+    pin: '1'
+    name: +15V
+    net: +15V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 41.656
+    y: 5.842
+  - reference: P2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 36.656
+    y: 5.842
+  - reference: P2
+    pin: '3'
+    name: -15V
+    net: -15V
+    description: PCB net, function unverified
+    side: front
+    x: 31.656
+    y: 5.842
+# END generated CAD

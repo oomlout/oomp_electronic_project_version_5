@@ -1,0 +1,29 @@
+format: kicad
+upstream_repository: https://github.com/murexrobotics/electrical.git
+upstream_commit: 7fcfe4ee71e1514080ec1bc95f309e7db78b61ad
+upstream_ref: 7fcfe4ee71e1514080ec1bc95f309e7db78b61ad
+upstream_design: fatpower/fatpower
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/fatpower/fatpower.kicad_pcb
+  sha256: 3e491cd8085eff0d6c95f0a11a135421cbcfce4c5620e6356c3896e122f1772b
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/fatpower/fatpower.kicad_sch
+  sha256: d024283924c61087766596e74f15937f0e4cc2db2065a8ef0dec538da4d7c60d
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/fatpower/fatpower.kicad_pro
+  sha256: c1134d7bdd4b77134d1688b24a07644f3d191876032b5678a21bd65f4e01c52f
+- path: 5VBuck.kicad_sch
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/fatpower/5VBuck.kicad_sch
+  sha256: ec5e9ad929f32cebd0b790b3c830c3554b98bdf3724810d16de377bb268df719
+- path: 3.3VBuck.kicad_sch
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/fatpower/3.3VBuck.kicad_sch
+  sha256: 70caa39924e75e1788497083475b398448fbd8a31dc40e15a4b55a16d72f9a98
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/LICENSE
+  sha256: c6fb20aff1699a2f629f59520f4490a14412107184ef20932aa0e11d25dfb0e1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/README.md
+  sha256: 529257da54188c0dd87735df4017e56ca3d5bf1bb0380749e3a82ff7ee6beda5
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

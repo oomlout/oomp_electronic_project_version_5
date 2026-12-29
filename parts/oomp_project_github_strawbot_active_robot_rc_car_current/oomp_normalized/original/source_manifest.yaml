@@ -1,0 +1,32 @@
+format: kicad
+upstream_repository: https://github.com/strawbot/ActiveRobot.git
+upstream_commit: 7f910d13cce083b4b9ccbdfd4f77224a22f02d0c
+upstream_ref: 7f910d13cce083b4b9ccbdfd4f77224a22f02d0c
+upstream_design: board-NanoRP2040/PCB/rc_car
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/strawbot/ActiveRobot/7f910d13cce083b4b9ccbdfd4f77224a22f02d0c/board-NanoRP2040/PCB/rc_car.kicad_pcb
+  sha256: f0ed3fd7eed70fdf680f29b63346b3e2366667df714f0791d8c968211aa38b47
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/strawbot/ActiveRobot/7f910d13cce083b4b9ccbdfd4f77224a22f02d0c/board-NanoRP2040/PCB/rc_car.kicad_sch
+  sha256: 35acdb1d248fc66cb1a1e55f77ab8acba0634c63a9e5427be29b158a6eaf4dec
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/strawbot/ActiveRobot/7f910d13cce083b4b9ccbdfd4f77224a22f02d0c/board-NanoRP2040/PCB/rc_car.kicad_pro
+  sha256: e34300c7203fe21502bae2de2925ec462a60aca79c3ec18d48109c8efbdae136
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/strawbot/ActiveRobot/7f910d13cce083b4b9ccbdfd4f77224a22f02d0c/board-NanoRP2040/PCB/fp-lib-table
+  sha256: 88f1e2561e61d8a14453b1ff845d6c1466bb35b24bd549d4aab6469def365aa7
+- path: local.pretty/Arduino_Nano_SMD.kicad_mod
+  source_url: https://raw.githubusercontent.com/strawbot/ActiveRobot/7f910d13cce083b4b9ccbdfd4f77224a22f02d0c/board-NanoRP2040/PCB/local.pretty/Arduino_Nano_SMD.kicad_mod
+  sha256: d008f69971a5b3c41efbcb92d0c1ee1994581382539d729d3cf9c2a6bb188c7e
+- path: local.pretty/BarrelJack_Kycon_LocPin.kicad_mod
+  source_url: https://raw.githubusercontent.com/strawbot/ActiveRobot/7f910d13cce083b4b9ccbdfd4f77224a22f02d0c/board-NanoRP2040/PCB/local.pretty/BarrelJack_Kycon_LocPin.kicad_mod
+  sha256: 7795a06b136866a84e1996f87fd699b9b68d0b433df2118ac30cb78631d49af4
+- path: local.pretty/SolderPads_1x04_P2.54mm.kicad_mod
+  source_url: https://raw.githubusercontent.com/strawbot/ActiveRobot/7f910d13cce083b4b9ccbdfd4f77224a22f02d0c/board-NanoRP2040/PCB/local.pretty/SolderPads_1x04_P2.54mm.kicad_mod
+  sha256: a694923f81f352677ac85ad6652b37a1c46b693bd196323ec19c429e60b06b2b
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/strawbot/ActiveRobot/7f910d13cce083b4b9ccbdfd4f77224a22f02d0c/README.md
+  sha256: 8066844c2c2a4c250c66156dc66fcbf2d7b9f260dfb176ea0a232d54acce2f53
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

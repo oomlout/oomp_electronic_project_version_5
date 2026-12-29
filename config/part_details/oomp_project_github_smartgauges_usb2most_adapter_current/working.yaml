@@ -60,3 +60,584 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 583c1fbbf919b10231372d08afaf7d6901b21bbb26a1813377fd1bd1dfa8028a
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: d6f200335b0b20c2573b2e68a2c8bc33f13d40d4cbc80de502c5a772057cfd73
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J10
+    value: Conn_01x02_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: J3
+    value: Conn_01x07_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+    candidate: null
+  - reference: J6
+    value: Conn_01x03_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: J7
+    value: Conn_01x03_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: J8
+    value: Conn_01x02_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: R1
+    value: '0'
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_0_ohm
+    candidate: null
+  - reference: R2
+    value: '0'
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_0_ohm
+    candidate: null
+  - reference: R3
+    value: '0'
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_0_ohm
+    candidate: null
+  - reference: J1
+    value: Conn_01x10_Male
+    footprint: adapter:IL-AG5-10P-S3L2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x10_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+    candidate: null
+  - reference: J9
+    value: Conn_01x04_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: J4
+    value: Conn_01x04_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: J5
+    value: Conn_01x10_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+    candidate: null
+  status: ready
+  width: 40.0
+  height: 70.0
+  thickness: 1.6
+  origin:
+  - 19.0
+  - 23.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 40.0
+      - 0.0
+  - - - 0.0
+      - 70.0
+    - - 0.0
+      - 0.0
+  - - - 40.0
+      - 0.0
+    - - 40.0
+      - 70.0
+  - - - 40.0
+      - 70.0
+    - - 0.0
+      - 70.0
+  holes:
+  - reference: J1
+    role: locating
+    x: 2.4
+    y: 24.5
+    drill_x: 1.7
+    drill_y: 1.7
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 2.4
+    y: 7.0
+    drill_x: 1.7
+    drill_y: 1.7
+    plating: unplated
+  pins:
+  - reference: J10
+    pin: '1'
+    name: ILLUM
+    net: ILLUM
+    description: PCB net, function unverified
+    side: front
+    x: 25.8
+    y: 36.5
+  - reference: J10
+    pin: '2'
+    name: ILLUM
+    net: ILLUM
+    description: PCB net, function unverified
+    side: front
+    x: 28.34
+    y: 36.5
+  - reference: J3
+    pin: '1'
+    name: 12V
+    net: 12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 8.3
+    y: 42.425
+  - reference: J3
+    pin: '2'
+    name: IGN
+    net: IGN
+    description: PCB net, function unverified
+    side: front
+    x: 8.3
+    y: 44.965
+  - reference: J3
+    pin: '3'
+    name: ILLUM
+    net: ILLUM
+    description: PCB net, function unverified
+    side: front
+    x: 8.3
+    y: 47.505
+  - reference: J3
+    pin: '4'
+    name: BACK
+    net: BACK
+    description: PCB net, function unverified
+    side: front
+    x: 8.3
+    y: 50.045
+  - reference: J3
+    pin: '5'
+    name: AND_TX
+    net: AND_TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 8.3
+    y: 52.585
+  - reference: J3
+    pin: '6'
+    name: AND_RX
+    net: AND_RX
+    description: Serial receive (inferred)
+    side: front
+    x: 8.3
+    y: 55.125
+  - reference: J3
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.3
+    y: 57.665
+  - reference: J6
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.3
+    y: 62.1
+  - reference: J6
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.84
+    y: 62.1
+  - reference: J6
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.38
+    y: 62.1
+  - reference: J7
+    pin: '1'
+    name: 12V
+    net: 12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 18.5
+    y: 30.5
+  - reference: J7
+    pin: '2'
+    name: 12V
+    net: 12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 21.04
+    y: 30.5
+  - reference: J7
+    pin: '3'
+    name: 12V
+    net: 12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 23.58
+    y: 30.5
+  - reference: J8
+    pin: '1'
+    name: IGN
+    net: IGN
+    description: PCB net, function unverified
+    side: front
+    x: 14.1
+    y: 36.5
+  - reference: J8
+    pin: '2'
+    name: IGN
+    net: IGN
+    description: PCB net, function unverified
+    side: front
+    x: 16.64
+    y: 36.5
+  - reference: J1
+    pin: '1'
+    name: 12V
+    net: 12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 11.0
+    y: 27.0
+  - reference: J1
+    pin: '2'
+    name: MS_H
+    net: MS_H
+    description: PCB net, function unverified
+    side: front
+    x: 11.0
+    y: 24.5
+  - reference: J1
+    pin: '3'
+    name: MS_L
+    net: MS_L
+    description: PCB net, function unverified
+    side: front
+    x: 11.0
+    y: 22.0
+  - reference: J1
+    pin: '4'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 11.0
+    y: 19.5
+  - reference: J1
+    pin: '5'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 11.0
+    y: 17.0
+  - reference: J1
+    pin: '6'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 11.0
+    y: 14.5
+  - reference: J1
+    pin: '7'
+    name: SWC
+    net: SWC
+    description: PCB net, function unverified
+    side: front
+    x: 11.0
+    y: 12.0
+  - reference: J1
+    pin: '8'
+    name: SWC_GND
+    net: SWC_GND
+    description: PCB net, function unverified
+    side: front
+    x: 11.0
+    y: 9.5
+  - reference: J1
+    pin: '9'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 11.0
+    y: 7.0
+  - reference: J1
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.0
+    y: 4.5
+  - reference: J2
+    pin: '1'
+    name: 12V
+    net: 12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 31.0
+    y: 27.0
+  - reference: J2
+    pin: '2'
+    name: MS_H
+    net: MS_H
+    description: PCB net, function unverified
+    side: front
+    x: 31.0
+    y: 24.46
+  - reference: J2
+    pin: '3'
+    name: MS_L
+    net: MS_L
+    description: PCB net, function unverified
+    side: front
+    x: 31.0
+    y: 21.92
+  - reference: J2
+    pin: '4'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 31.0
+    y: 19.38
+  - reference: J2
+    pin: '5'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 31.0
+    y: 16.84
+  - reference: J2
+    pin: '6'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 31.0
+    y: 14.3
+  - reference: J2
+    pin: '7'
+    name: SWC
+    net: SWC
+    description: PCB net, function unverified
+    side: front
+    x: 31.0
+    y: 11.76
+  - reference: J2
+    pin: '8'
+    name: SWC_GND
+    net: SWC_GND
+    description: PCB net, function unverified
+    side: front
+    x: 31.0
+    y: 9.22
+  - reference: J2
+    pin: '9'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 31.0
+    y: 6.68
+  - reference: J2
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 31.0
+    y: 4.14
+  - reference: J9
+    pin: '1'
+    name: HS_H
+    net: HS_H
+    description: PCB net, function unverified
+    side: front
+    x: 18.8
+    y: 57.7
+  - reference: J9
+    pin: '2'
+    name: HS_L
+    net: HS_L
+    description: PCB net, function unverified
+    side: front
+    x: 18.8
+    y: 60.24
+  - reference: J9
+    pin: '3'
+    name: KEY_H
+    net: KEY_H
+    description: PCB net, function unverified
+    side: front
+    x: 18.8
+    y: 62.78
+  - reference: J9
+    pin: '4'
+    name: KEY_L
+    net: KEY_L
+    description: PCB net, function unverified
+    side: front
+    x: 18.8
+    y: 65.32
+  - reference: J4
+    pin: '1'
+    name: LIN
+    net: LIN
+    description: PCB net, function unverified
+    side: front
+    x: 18.6
+    y: 42.6
+  - reference: J4
+    pin: '2'
+    name: IGN
+    net: IGN
+    description: PCB net, function unverified
+    side: front
+    x: 18.6
+    y: 45.14
+  - reference: J4
+    pin: '3'
+    name: ILLUM
+    net: ILLUM
+    description: PCB net, function unverified
+    side: front
+    x: 18.6
+    y: 47.68
+  - reference: J4
+    pin: '4'
+    name: BACK
+    net: BACK
+    description: PCB net, function unverified
+    side: front
+    x: 18.6
+    y: 50.22
+  - reference: J5
+    pin: '1'
+    name: LIN
+    net: LIN
+    description: PCB net, function unverified
+    side: front
+    x: 29.8
+    y: 42.7
+  - reference: J5
+    pin: '2'
+    name: IGN'
+    net: IGN'
+    description: PCB net, function unverified
+    side: front
+    x: 29.8
+    y: 45.24
+  - reference: J5
+    pin: '3'
+    name: ILLUM'
+    net: ILLUM'
+    description: PCB net, function unverified
+    side: front
+    x: 29.8
+    y: 47.78
+  - reference: J5
+    pin: '4'
+    name: BACK'
+    net: BACK'
+    description: PCB net, function unverified
+    side: front
+    x: 29.8
+    y: 50.32
+  - reference: J5
+    pin: '5'
+    name: AND_TX
+    net: AND_TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 29.8
+    y: 52.86
+  - reference: J5
+    pin: '6'
+    name: AND_RX
+    net: AND_RX
+    description: Serial receive (inferred)
+    side: front
+    x: 29.8
+    y: 55.4
+  - reference: J5
+    pin: '7'
+    name: HS_H
+    net: HS_H
+    description: PCB net, function unverified
+    side: front
+    x: 29.8
+    y: 57.94
+  - reference: J5
+    pin: '8'
+    name: HS_L
+    net: HS_L
+    description: PCB net, function unverified
+    side: front
+    x: 29.8
+    y: 60.48
+  - reference: J5
+    pin: '9'
+    name: KEY_H
+    net: KEY_H
+    description: PCB net, function unverified
+    side: front
+    x: 29.8
+    y: 63.02
+  - reference: J5
+    pin: '10'
+    name: KEY_L
+    net: KEY_L
+    description: PCB net, function unverified
+    side: front
+    x: 29.8
+    y: 65.56
+# END generated CAD

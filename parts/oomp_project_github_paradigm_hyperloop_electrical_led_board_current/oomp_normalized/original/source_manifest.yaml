@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/ParadigmHyperloop/electrical.git
+upstream_commit: 9b94465fd896fb0ce7bc8515da9f02cba181a714
+upstream_ref: 9b94465fd896fb0ce7bc8515da9f02cba181a714
+upstream_design: LEDBoard/Led_Board
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ParadigmHyperloop/electrical/9b94465fd896fb0ce7bc8515da9f02cba181a714/LEDBoard/Led_Board.kicad_pcb
+  sha256: 9b6c0449f7ab9b1fa8c160c25f9923c651577b1983f8fa50c8cbf2a7d36e89f3
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ParadigmHyperloop/electrical/9b94465fd896fb0ce7bc8515da9f02cba181a714/LEDBoard/Led_Board.sch
+  sha256: e98f43e408479cbbdd5acdeff3c5faffadd075e0f5533bb5042ea120bf818eb9
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ParadigmHyperloop/electrical/9b94465fd896fb0ce7bc8515da9f02cba181a714/LEDBoard/Led_Board.pro
+  sha256: 59763d2ac65351f5006ca63d4d67364aedad41cd15b751404b49b4783a647f80
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ParadigmHyperloop/electrical/9b94465fd896fb0ce7bc8515da9f02cba181a714/LEDBoard/Led_Board-cache.lib
+  sha256: 665bd3d5ec77df7d3819e2df9dc5a80c2b44713ef017379d1cde5522224deb16
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ParadigmHyperloop/electrical/9b94465fd896fb0ce7bc8515da9f02cba181a714/LICENSE
+  sha256: 976358bee0662e981b23856e8938c2e766204e79e59d865c710bd972f511cb4f
+- path: upstream/2-Readme.md
+  source_url: https://raw.githubusercontent.com/ParadigmHyperloop/electrical/9b94465fd896fb0ce7bc8515da9f02cba181a714/Readme.md
+  sha256: ce4ac77a829b636c61d22320b1ce7a04c24fee0ef6f57cc9e2433629f1a04df7
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

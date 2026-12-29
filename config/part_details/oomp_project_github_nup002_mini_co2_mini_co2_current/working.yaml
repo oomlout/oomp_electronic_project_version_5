@@ -57,3 +57,342 @@ hardware_evidence:
   url: https://raw.githubusercontent.com/nup002/miniCO2/18435916a31466d948cad7bc9421c2ec988724ad/readme.md
   commit: 18435916a31466d948cad7bc9421c2ec988724ad
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 267133a5cbe66b7c67947cd994ea173fefdd40968aae662ab547d992cc469eba
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: e4f70e29dce2db9762e653461089017edce6f3a812453210defe8d38768990a0
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U3
+    value: SCD40-D-R2
+    footprint: miniCO2:Sensirion_SCD4x-1EP_10.1x10.1mm_P1.25mm_EP4.8x4.8mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R7
+    value: 5.1k
+    footprint: Resistor_SMD:R_0201_0603Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0201_5100_ohm
+    candidate: null
+  - reference: R1
+    value: 5.1k
+    footprint: Resistor_SMD:R_0201_0603Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0201_5100_ohm
+    candidate: null
+  - reference: C7
+    value: 100nF
+    footprint: Capacitor_SMD:C_0201_0603Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0201_100_nano_farad
+  - reference: C2
+    value: 2.2uF
+    footprint: Capacitor_SMD:C_0201_0603Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0201_2_2_micro_farad
+  - reference: SW2
+    value: SW_Push
+    footprint: miniCO2:LS75C2D-T
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R6
+    value: 5.1k
+    footprint: Resistor_SMD:R_0201_0603Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0201_5100_ohm
+    candidate: null
+  - reference: D1
+    value: WS2812C-4020
+    footprint: miniCO2:WS2812C-4020
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P1
+    value: USB_C_Plug_USB2.0
+    footprint: miniCO2:U261-121N-4BS2S
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_usb_c_surface_mount_16_pin
+  - reference: SW1
+    value: SW_Push
+    footprint: miniCO2:LS75C2D-T
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 10uF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_micro_farad
+    candidate: null
+  - reference: C1
+    value: 2.2uF
+    footprint: Capacitor_SMD:C_0201_0603Metric
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0201_2_2_micro_farad
+  - reference: C8
+    value: 22uF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_22_micro_farad
+  - reference: D4
+    value: ESD9B5.0ST5G
+    footprint: Diode_SMD:D_SOD-923
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C5
+    value: 22uF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_22_micro_farad
+  - reference: C6
+    value: 22uF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_22_micro_farad
+  - reference: C3
+    value: 2.2uF
+    footprint: Capacitor_SMD:C_0201_0603Metric
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0201_2_2_micro_farad
+  - reference: U2
+    value: LM3281
+    footprint: Package_BGA:Texas_DSBGA-6_0.95x1.488mm_Layout2x3_P0.4mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U4
+    value: SIT1552AI-JE-DCC-32.768D
+    footprint: miniCO2:SiT1552CSP_0.84x1.54
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: L1
+    value: 0.47uH
+    footprint: Inductor_SMD:L_0603_1608Metric
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_inductor_0603_470_nano_henry
+  - reference: R4
+    value: 5.1k
+    footprint: Resistor_SMD:R_0201_0603Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0201_5100_ohm
+    candidate: null
+  - reference: D3
+    value: ESD9B3.3ST5G
+    footprint: Diode_SMD:D_SOD-923
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: F1
+    value: BSMD0402L-075
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_fuse_0402_resettable
+    candidate: null
+  - reference: U1
+    value: ESP32-C6-MINI-1/U
+    footprint: PCM_Espressif:ESP32-C6-MINI-1
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: ESD9B3.3ST5G
+    footprint: Diode_SMD:D_SOD-923
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 13.6
+  height: 19.375
+  thickness: 1.0
+  origin:
+  - 134.6219
+  - 78.9563
+  outline:
+  - - - 1.675
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 0.0
+      - 19.375
+    - - 13.6
+      - 19.375
+  - - - 13.6
+      - 0.0
+    - - 13.6
+      - 19.375
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 19.375
+  - - - 11.925
+      - 0.0
+    - - 13.6
+      - 0.0
+  - - - 1.675
+      - 3.25
+    - - 1.675
+      - 0.0
+  - - - 11.925
+      - 3.25
+    - - 11.925
+      - 0.0
+  - - - 1.675
+      - 3.25
+    - - 11.925
+      - 3.25
+  holes: []
+  pins:
+  - reference: P1
+    pin: A1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.05
+    y: 4.775
+  - reference: P1
+    pin: A2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 4.55
+    y: 4.775
+  - reference: P1
+    pin: A3
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 5.05
+    y: 4.775
+  - reference: P1
+    pin: A4
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.55
+    y: 4.775
+  - reference: P1
+    pin: A5
+    name: Net-(P1-CC)
+    net: Net-(P1-CC)
+    description: PCB net, function unverified
+    side: front
+    x: 8.05
+    y: 4.775
+  - reference: P1
+    pin: A6
+    name: D+
+    net: D+
+    description: PCB net, function unverified
+    side: front
+    x: 8.55
+    y: 4.775
+  - reference: P1
+    pin: A7
+    name: D-
+    net: D-
+    description: PCB net, function unverified
+    side: front
+    x: 9.05
+    y: 4.775
+  - reference: P1
+    pin: A12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.55
+    y: 4.775
+  - reference: P1
+    pin: B9
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 7.55
+    y: 4.775
+  - reference: P1
+    pin: B10
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 7.05
+    y: 4.775
+  - reference: P1
+    pin: B11
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 6.55
+    y: 4.775
+  - reference: P1
+    pin: B12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.05
+    y: 4.775
+  - reference: P1
+    pin: S1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.1
+    y: 4.75
+  - reference: P1
+    pin: S1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.5
+    y: 4.75
+# END generated CAD

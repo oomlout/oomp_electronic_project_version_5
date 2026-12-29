@@ -59,3 +59,657 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 3877422f81f4eab67547f790a71efde0a0e61fefd1702e1c1e9d918a9ba55c3b
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: fbb2e8562bd44abd57db3c16c5853e40b91d2ea4b7ef08e9c92e6f25fed77005
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: CH334R
+    footprint: Package_SO:QSOP-16_3.9x4.9mm_P0.635mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_usb_c_surface_mount_16_pin
+  - reference: J3
+    value: USB_A_Stacked
+    footprint: Connector_USB:USB_A_Wuerth_61400826021_Horizontal_Stacked
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 5k1
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_5100_ohm
+    candidate: null
+  - reference: J4
+    value: USB_C_Receptacle_USB2.0_14P
+    footprint: Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_usb_c_surface_mount_16_pin
+  - reference: C1
+    value: 100nF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: J2
+    value: USB_A_Stacked
+    footprint: Connector_USB:USB_A_Wuerth_61400826021_Horizontal_Stacked
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C5
+    value: 100nF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R2
+    value: 5k1
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_5100_ohm
+    candidate: null
+  - reference: Y1
+    value: 12MHz
+    footprint: Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm
+    side: front
+    status: matched
+    oomp_id: electronic_crystal_3225_surface_mount_4_pin_12_mhz_20_pf
+    candidate: null
+  - reference: C4
+    value: 10uF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_10_micro_farad
+    candidate: null
+  - reference: C6
+    value: 1uF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: J1
+    value: USB connector
+    footprint: usbhub:xkb_usb_c_male
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_usb_c_surface_mount_16_pin
+  - reference: R10
+    value: 1k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000_ohm
+    candidate: null
+  - reference: D2
+    value: Power
+    footprint: LED_SMD:LED_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  status: ready
+  width: 17.4092
+  height: 55.1
+  thickness: 1.6
+  origin:
+  - 119.7
+  - 45.6
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 17.4
+      - 0.0
+    - - 17.3584
+      - 39.7284
+    - - 14.0024
+      - 39.7284
+    - - 14.0532
+      - 49.1724
+    - - 17.4092
+      - 49.1724
+    - - 17.4092
+      - 55.1
+    - - 0.0
+      - 55.1
+    - - 0.0
+      - 0.0
+  holes:
+  - reference: J4
+    role: locating
+    x: 6.5
+    y: 43.51
+    drill_x: 0.65
+    drill_y: 0.65
+    plating: unplated
+  - reference: J4
+    role: locating
+    x: 6.5
+    y: 49.29
+    drill_x: 0.65
+    drill_y: 0.65
+    plating: unplated
+  pins:
+  - reference: J3
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 14.73
+    y: 22.57
+  - reference: J3
+    pin: '2'
+    name: /USB3_D-
+    net: /USB3_D-
+    description: PCB net, function unverified
+    side: front
+    x: 14.73
+    y: 25.07
+  - reference: J3
+    pin: '3'
+    name: /USB3_D+
+    net: /USB3_D+
+    description: PCB net, function unverified
+    side: front
+    x: 14.73
+    y: 27.07
+  - reference: J3
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 14.73
+    y: 29.57
+  - reference: J3
+    pin: '5'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 12.11
+    y: 22.57
+  - reference: J3
+    pin: '6'
+    name: /USB4_D-
+    net: /USB4_D-
+    description: PCB net, function unverified
+    side: front
+    x: 12.11
+    y: 25.07
+  - reference: J3
+    pin: '7'
+    name: /USB4_D+
+    net: /USB4_D+
+    description: PCB net, function unverified
+    side: front
+    x: 12.11
+    y: 27.07
+  - reference: J3
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.11
+    y: 29.57
+  - reference: J3
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.08
+    y: 19.5
+  - reference: J3
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.4
+    y: 19.5
+  - reference: J3
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.08
+    y: 32.64
+  - reference: J3
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.4
+    y: 32.64
+  - reference: J4
+    pin: A1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.945
+    y: 43.15
+  - reference: J4
+    pin: A4
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 7.945
+    y: 43.95
+  - reference: J4
+    pin: A5
+    name: Net-(J4-CC1)
+    net: Net-(J4-CC1)
+    description: PCB net, function unverified
+    side: front
+    x: 7.945
+    y: 45.15
+  - reference: J4
+    pin: A6
+    name: unconnected-(J4-D+-PadA6)
+    net: unconnected-(J4-D+-PadA6)
+    description: No named connection in PCB
+    side: front
+    x: 7.945
+    y: 46.15
+  - reference: J4
+    pin: A7
+    name: unconnected-(J4-D--PadA7)
+    net: unconnected-(J4-D--PadA7)
+    description: No named connection in PCB
+    side: front
+    x: 7.945
+    y: 46.65
+  - reference: J4
+    pin: A8
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 7.945
+    y: 47.65
+  - reference: J4
+    pin: A9
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 7.945
+    y: 48.85
+  - reference: J4
+    pin: A12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.945
+    y: 49.65
+  - reference: J4
+    pin: B1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.945
+    y: 49.65
+  - reference: J4
+    pin: B4
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 7.945
+    y: 48.85
+  - reference: J4
+    pin: B5
+    name: Net-(J4-CC2)
+    net: Net-(J4-CC2)
+    description: PCB net, function unverified
+    side: front
+    x: 7.945
+    y: 48.15
+  - reference: J4
+    pin: B6
+    name: unconnected-(J4-D+-PadB6)
+    net: unconnected-(J4-D+-PadB6)
+    description: No named connection in PCB
+    side: front
+    x: 7.945
+    y: 47.15
+  - reference: J4
+    pin: B7
+    name: unconnected-(J4-D--PadB7)
+    net: unconnected-(J4-D--PadB7)
+    description: No named connection in PCB
+    side: front
+    x: 7.945
+    y: 45.65
+  - reference: J4
+    pin: B8
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 7.945
+    y: 44.65
+  - reference: J4
+    pin: B9
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 7.945
+    y: 43.95
+  - reference: J4
+    pin: B12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.945
+    y: 43.15
+  - reference: J4
+    pin: S1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.03
+    y: 42.08
+  - reference: J4
+    pin: S1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.85
+    y: 42.08
+  - reference: J4
+    pin: S1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.03
+    y: 50.72
+  - reference: J4
+    pin: S1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.85
+    y: 50.72
+  - reference: J2
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 14.78
+    y: 5.2
+  - reference: J2
+    pin: '2'
+    name: /USB1_D-
+    net: /USB1_D-
+    description: PCB net, function unverified
+    side: front
+    x: 14.78
+    y: 7.7
+  - reference: J2
+    pin: '3'
+    name: /USB1_D+
+    net: /USB1_D+
+    description: PCB net, function unverified
+    side: front
+    x: 14.78
+    y: 9.7
+  - reference: J2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 14.78
+    y: 12.2
+  - reference: J2
+    pin: '5'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 12.16
+    y: 5.2
+  - reference: J2
+    pin: '6'
+    name: /USB2_D-
+    net: /USB2_D-
+    description: PCB net, function unverified
+    side: front
+    x: 12.16
+    y: 7.7
+  - reference: J2
+    pin: '7'
+    name: /USB2_D+
+    net: /USB2_D+
+    description: PCB net, function unverified
+    side: front
+    x: 12.16
+    y: 9.7
+  - reference: J2
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.16
+    y: 12.2
+  - reference: J2
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.13
+    y: 2.13
+  - reference: J2
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.45
+    y: 2.13
+  - reference: J2
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.13
+    y: 15.27
+  - reference: J2
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.45
+    y: 15.27
+  - reference: J5
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.7
+    y: 53.6
+  - reference: J5
+    pin: '2'
+    name: Net-(J1-SSRX-)
+    net: Net-(J1-SSRX-)
+    description: PCB net, function unverified
+    side: front
+    x: 13.16
+    y: 53.6
+  - reference: J5
+    pin: '3'
+    name: Net-(J1-SSRX+)
+    net: Net-(J1-SSRX+)
+    description: PCB net, function unverified
+    side: front
+    x: 10.62
+    y: 53.6
+  - reference: J5
+    pin: '4'
+    name: Net-(J1-SSTX-)
+    net: Net-(J1-SSTX-)
+    description: PCB net, function unverified
+    side: front
+    x: 8.08
+    y: 53.6
+  - reference: J5
+    pin: '5'
+    name: Net-(J1-SSTX+)
+    net: Net-(J1-SSTX+)
+    description: PCB net, function unverified
+    side: front
+    x: 5.54
+    y: 53.6
+  - reference: J1
+    pin: A1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.25
+    y: 41.7
+  - reference: J1
+    pin: A2
+    name: Net-(J1-SSTX+)
+    net: Net-(J1-SSTX+)
+    description: PCB net, function unverified
+    side: front
+    x: 12.25
+    y: 42.2
+  - reference: J1
+    pin: A3
+    name: Net-(J1-SSTX-)
+    net: Net-(J1-SSTX-)
+    description: PCB net, function unverified
+    side: front
+    x: 12.25
+    y: 42.7
+  - reference: J1
+    pin: A4
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 12.25
+    y: 43.2
+  - reference: J1
+    pin: A5
+    name: unconnected-(J1-CC1-PadA5)
+    net: unconnected-(J1-CC1-PadA5)
+    description: No named connection in PCB
+    side: front
+    x: 12.25
+    y: 45.7
+  - reference: J1
+    pin: A6
+    name: Net-(J1-D+)
+    net: Net-(J1-D+)
+    description: PCB net, function unverified
+    side: front
+    x: 12.25
+    y: 46.2
+  - reference: J1
+    pin: A7
+    name: Net-(J1-D-)
+    net: Net-(J1-D-)
+    description: PCB net, function unverified
+    side: front
+    x: 12.25
+    y: 46.7
+  - reference: J1
+    pin: A12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.25
+    y: 47.2
+  - reference: J1
+    pin: B9
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 12.25
+    y: 45.2
+  - reference: J1
+    pin: B10
+    name: Net-(J1-SSRX-)
+    net: Net-(J1-SSRX-)
+    description: PCB net, function unverified
+    side: front
+    x: 12.25
+    y: 44.7
+  - reference: J1
+    pin: B11
+    name: Net-(J1-SSRX+)
+    net: Net-(J1-SSRX+)
+    description: PCB net, function unverified
+    side: front
+    x: 12.25
+    y: 44.2
+  - reference: J1
+    pin: B12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.25
+    y: 43.7
+  - reference: J1
+    pin: SH
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.5
+    y: 48.75
+  - reference: J1
+    pin: SH
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.5
+    y: 40.15
+# END generated CAD

@@ -65,3 +65,193 @@ hardware_intake:
   notices: 5
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: d022d127e72e9fb513386b006034dea981c4e272cbc823406fce6b4c88640130
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 53fe13cb88c904abae9ef121e5c8c916bb2cc56f3d38ec260607fd64c07206c3
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: MK1
+    value: Mic_ICS-43434
+    footprint: NB3_ear:Mic_ICS-43434
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 0.1 uF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R1
+    value: 100k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100000_ohm
+    candidate: null
+  - reference: J2
+    value: Conn_02x03_Odd_Even
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical_SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_02x03_Odd_Even
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical_SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 20.0
+  height: 18.0
+  thickness: 1.6
+  origin:
+  - 141.08
+  - 98.275
+  outline:
+  - - - 20.0
+      - 17.0
+    - - 19.0
+      - 18.0
+  - - - 0.0
+      - 17.0
+    - - 0.0
+      - 1.0
+  - - - 19.0
+      - 0.0
+    - - 20.0
+      - 1.0
+  - - - 0.0
+      - 1.0
+    - - 1.0
+      - 0.0
+  - - - 19.0
+      - 18.0
+    - - 1.0
+      - 18.0
+  - - - 1.0
+      - 0.0
+    - - 19.0
+      - 0.0
+  - - - 20.0
+      - 1.0
+    - - 20.0
+      - 17.0
+  - - - 1.0
+      - 18.0
+    - - 0.0
+      - 17.0
+  holes:
+  - reference: MK1
+    role: locating
+    x: 10.0
+    y: 1.926
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  pins:
+  - reference: J2
+    pin: '1'
+    name: /SD
+    net: /SD
+    description: PCB net, function unverified
+    side: front
+    x: 12.54
+    y: 14.0
+  - reference: J2
+    pin: '2'
+    name: /SD
+    net: /SD
+    description: PCB net, function unverified
+    side: front
+    x: 12.54
+    y: 8.95
+  - reference: J2
+    pin: '3'
+    name: /WS
+    net: /WS
+    description: PCB net, function unverified
+    side: front
+    x: 15.08
+    y: 14.0
+  - reference: J2
+    pin: '4'
+    name: /WS
+    net: /WS
+    description: PCB net, function unverified
+    side: front
+    x: 15.08
+    y: 8.95
+  - reference: J2
+    pin: '5'
+    name: /LR
+    net: /LR
+    description: PCB net, function unverified
+    side: front
+    x: 17.62
+    y: 14.0
+  - reference: J2
+    pin: '6'
+    name: /LR
+    net: /LR
+    description: PCB net, function unverified
+    side: front
+    x: 17.62
+    y: 8.95
+  - reference: J1
+    pin: '1'
+    name: /SCK
+    net: /SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 2.38
+    y: 14.025
+  - reference: J1
+    pin: '2'
+    name: /SCK
+    net: /SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 2.38
+    y: 8.975
+  - reference: J1
+    pin: '3'
+    name: +3.3V
+    net: +3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 4.92
+    y: 14.025
+  - reference: J1
+    pin: '4'
+    name: +3.3V
+    net: +3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 4.92
+    y: 8.975
+  - reference: J1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.46
+    y: 14.025
+  - reference: J1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.46
+    y: 8.975
+# END generated CAD

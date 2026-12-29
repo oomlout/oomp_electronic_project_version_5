@@ -56,3 +56,279 @@ hardware_intake:
   notices: 1
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: afacc8bc4f7fb4f992e317332e0a2833ec966623bf85955abf9949fdfc8dc749
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: ba3a05eb8ce3f8aa91dd03e0dcb6d113a26346a195d854c0d18696fe29e3646f
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J2
+    value: bundeshülse
+    footprint: synkie_footprints:bundeshülse
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: N1
+    value: Housing
+    footprint: synkie_frontplate_footprints:Frontplate_10mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J6
+    value: +
+    footprint: synkie_frontplate_footprints:Banana2mm-Löthülse
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: gnd
+    footprint: synkie_frontplate_footprints:Banana2mm-Löthülse
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J5
+    value: Conn_01x03
+    footprint: Anyma06:Hirose_DF13-03P-1.25DSA_1x03_P1.25mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: Conn_01x03
+    footprint: synkie_footprints:Molex_KK-254_AE-6410-03A_1x03_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J7
+    value: '-'
+    footprint: synkie_frontplate_footprints:Banana2mm-Löthülse
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D4
+    value: LED
+    footprint: LED_SMD:LED_1206_3216Metric_ReverseMount_Hole1.8x2.4mm
+    side: back
+    status: matched
+    oomp_id: electronic_led_1206
+    candidate: null
+  - reference: F2
+    value: Polyfuse
+    footprint: synkie_footprints:L_1206_3216Metric_Pad1.42x1.75mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_fuse_1206_resettable
+    candidate: null
+  - reference: F1
+    value: Polyfuse
+    footprint: synkie_footprints:L_1206_3216Metric_Pad1.42x1.75mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_fuse_1206_resettable
+    candidate: null
+  - reference: R2
+    value: 2k
+    footprint: synkie_footprints:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_2000_ohm
+    candidate: null
+  - reference: J1
+    value: Conn_01x03
+    footprint: Connector_Molex:Molex_PicoBlade_53398-0371_1x03-1MP_P1.25mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 2k
+    footprint: synkie_footprints:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_2000_ohm
+    candidate: null
+  - reference: D1
+    value: LED
+    footprint: LED_SMD:LED_1206_3216Metric_ReverseMount_Hole1.8x2.4mm
+    side: back
+    status: matched
+    oomp_id: electronic_led_1206
+    candidate: null
+  - reference: C2
+    value: CP_Small
+    footprint: synkie_footprints:C_1206_3216Metric_Pad1.42x1.75mm_HandSolder
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: CP_Small
+    footprint: synkie_footprints:C_1206_3216Metric_Pad1.42x1.75mm_HandSolder
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 10.0254
+  height: 128.5
+  thickness: 1.6
+  origin:
+  - 101.048
+  - 36.213
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 10.0254
+      - 0.0
+    - - 10.0254
+      - 128.5
+    - - 0.0
+      - 128.5
+    - - 0.0
+      - 0.0
+  holes:
+  - reference: D4
+    role: locating
+    x: 5.0224
+    y: 43.035
+    drill_x: 1.8
+    drill_y: 2.4
+    plating: unplated
+  - reference: D1
+    role: locating
+    x: 5.0992
+    y: 83.2686
+    drill_x: 1.8
+    drill_y: 2.4
+    plating: unplated
+  pins:
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.152
+    y: 15.603
+  - reference: J6
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.1748
+    y: 51.7726
+  - reference: J3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.152
+    y: 63.355
+  - reference: J5
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.124
+    y: 96.883
+  - reference: J5
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.124
+    y: 98.133
+  - reference: J5
+    pin: '3'
+    name: -5V
+    net: -5V
+    description: PCB net, function unverified
+    side: front
+    x: 5.124
+    y: 99.383
+  - reference: J4
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.124
+    y: 106.535
+  - reference: J4
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.324
+    y: 109.075
+  - reference: J4
+    pin: '3'
+    name: -5V
+    net: -5V
+    description: PCB net, function unverified
+    side: front
+    x: 5.124
+    y: 111.615
+  - reference: J7
+    pin: '1'
+    name: -5V
+    net: -5V
+    description: PCB net, function unverified
+    side: front
+    x: 5.1748
+    y: 75.1406
+  - reference: J1
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 6.502
+    y: 31.937
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 6.502
+    y: 30.687
+  - reference: J1
+    pin: '3'
+    name: VDD
+    net: VDD
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 6.502
+    y: 29.437
+  - reference: J1
+    pin: MP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 3.752
+    y: 34.487
+  - reference: J1
+    pin: MP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 3.752
+    y: 26.887
+# END generated CAD

@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/loxodes/vna.git
+upstream_commit: 35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c
+upstream_ref: 35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c
+upstream_design: breakouts/powerdet_breakout/powerdet_breakout
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/powerdet_breakout/powerdet_breakout.kicad_pcb
+  sha256: 696a420df57a384570743edc11aa476b380d5f053867691311d5b87dcaeed6b1
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/powerdet_breakout/powerdet_breakout.sch
+  sha256: e611b9bc26a19a910bc9ba7dd1c8b055a73967f1130fe421e130674c5eaddb2b
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/powerdet_breakout/powerdet_breakout.pro
+  sha256: 9b3ed5e4e3f6f62702cc3f9a3e5948835a43ff789a8ec9bae4b330b7ac075e4b
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/powerdet_breakout/powerdet_breakout-cache.lib
+  sha256: 447001b6745a328b13768db92159693df6488cf9055b552f38f811b0f1f413af
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/README.md
+  sha256: 136fc6b2c0a662266c322d067de86e8b41f5d522781daf4dae85ebd8e84c98d6
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

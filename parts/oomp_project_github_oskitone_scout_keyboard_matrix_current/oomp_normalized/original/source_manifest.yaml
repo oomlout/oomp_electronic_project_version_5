@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/oskitone/scout.git
+upstream_commit: 7f529a6fd646feeabc3b510d2d32e65ce880b1fc
+upstream_ref: 7f529a6fd646feeabc3b510d2d32e65ce880b1fc
+upstream_design: kicad/keyboard_matrix/keyboard_matrix
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/oskitone/scout/7f529a6fd646feeabc3b510d2d32e65ce880b1fc/kicad/keyboard_matrix/keyboard_matrix.kicad_pcb
+  sha256: 47179b1ef03a7218a7f79ca68fe2059b248f1f25ccefd79e6dab678dfba0a5f9
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/oskitone/scout/7f529a6fd646feeabc3b510d2d32e65ce880b1fc/kicad/keyboard_matrix/keyboard_matrix.sch
+  sha256: 94355fbff247166f77e92b780ca84df364f510aa8b8aae91982644a310f48fab
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/oskitone/scout/7f529a6fd646feeabc3b510d2d32e65ce880b1fc/kicad/keyboard_matrix/keyboard_matrix.pro
+  sha256: 6e130a1092ea7ca6336552e742fa676cb54a9d53628ca09ef0d7e3c114974ee1
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/oskitone/scout/7f529a6fd646feeabc3b510d2d32e65ce880b1fc/kicad/keyboard_matrix/keyboard_matrix-cache.lib
+  sha256: cd79a16074070629d320443f4248913b9b12a1a8a65161303b0c65493ae25e69
+- path: upstream/1-license.txt
+  source_url: https://raw.githubusercontent.com/oskitone/scout/7f529a6fd646feeabc3b510d2d32e65ce880b1fc/license.txt
+  sha256: 075dad5e5fc96c27014fabc269f4f5732909cffd178a486f546d982b6cf86b74
+- path: upstream/2-readme.md
+  source_url: https://raw.githubusercontent.com/oskitone/scout/7f529a6fd646feeabc3b510d2d32e65ce880b1fc/readme.md
+  sha256: a9b0d370bda2098d4cabcca8556067f8bdf34af6d30560d1ae137dd56103f231
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

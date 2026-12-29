@@ -57,3 +57,78 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: dfd4141457dd456ee19aa258412b6c1681c0eca87a309f129a8a98e57ce39a2a
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: bd40d2391998f783437cb80d075d56a745cc3f38398347cf756e4f1c9385893b
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D1
+    value: SS54
+    footprint: Diode_SMD:D_SMC_Handsoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: SS54
+    footprint: Diode_SMD:D_SMC_Handsoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 470uF
+    footprint: Capacitor_SMD:CP_Elec_8x10.5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 5k
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_1206_5000_ohm
+  - reference: C1
+    value: 220u
+    footprint: Capacitor_SMD:CP_Elec_8x10.5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 100n
+    footprint: Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_100_nano_farad
+    candidate: null
+  - reference: R1
+    value: '270'
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_270_ohm
+    candidate: null
+  - reference: U2
+    value: LM2596S-ADJ
+    footprint: Package_TO_SOT_SMD:TO-263-5_TabPin3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: L1
+    value: 68uH
+    footprint: Inductor_SMD:L_12x12mm_H6mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: missing_outline
+  reason: No supported Edge.Cuts graphics in PCB
+# END generated CAD

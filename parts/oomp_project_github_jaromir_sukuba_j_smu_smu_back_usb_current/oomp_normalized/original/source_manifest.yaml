@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/jaromir-sukuba/J-SMU.git
+upstream_commit: 8b4889e6dd8c6e5fd25a52fa5fb4d7b18cbc77d1
+upstream_ref: 8b4889e6dd8c6e5fd25a52fa5fb4d7b18cbc77d1
+upstream_design: pcb/pcb_kicad/smu_back_comm_D3/smu_back_usb
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/jaromir-sukuba/J-SMU/8b4889e6dd8c6e5fd25a52fa5fb4d7b18cbc77d1/pcb/pcb_kicad/smu_back_comm_D3/smu_back_usb.kicad_pcb
+  sha256: 33626e89d7b1f8b29c7b301a3739933425d44e65de5da36db4c037ed2aab81e5
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/jaromir-sukuba/J-SMU/8b4889e6dd8c6e5fd25a52fa5fb4d7b18cbc77d1/pcb/pcb_kicad/smu_back_comm_D3/smu_back_usb.sch
+  sha256: d39f0e9c2887b72630e73d6487140a464443b2341636f8a953ae10d0a3a67af2
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/jaromir-sukuba/J-SMU/8b4889e6dd8c6e5fd25a52fa5fb4d7b18cbc77d1/pcb/pcb_kicad/smu_back_comm_D3/smu_back_usb.pro
+  sha256: 15d6a0cb81b7f94e70a65776cb754eead7320040b7d995c1ea5e418811efe1ad
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/jaromir-sukuba/J-SMU/8b4889e6dd8c6e5fd25a52fa5fb4d7b18cbc77d1/pcb/pcb_kicad/smu_back_comm_D3/smu_back_usb-cache.lib
+  sha256: 73492621b14d044039be0b32b4adf4c106c3396ce5bd5ff6d6cafd9ffe1c5fc5
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/jaromir-sukuba/J-SMU/8b4889e6dd8c6e5fd25a52fa5fb4d7b18cbc77d1/README.md
+  sha256: 13c8be1434a143914bc7cd18127aeb1379eb04e6ae3d36706e83cdb77edfbdfd
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

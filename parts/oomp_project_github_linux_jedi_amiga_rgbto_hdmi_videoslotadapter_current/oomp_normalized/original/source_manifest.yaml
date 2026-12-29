@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/LinuxJedi/AmigaRGBtoHDMI.git
+upstream_commit: b2a596d15c63f78ae89980b2047879d63fb7ab96
+upstream_ref: b2a596d15c63f78ae89980b2047879d63fb7ab96
+upstream_design: Legacy/Amiga2000CPLDSlot/videoslotadapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/LinuxJedi/AmigaRGBtoHDMI/b2a596d15c63f78ae89980b2047879d63fb7ab96/Legacy/Amiga2000CPLDSlot/videoslotadapter.kicad_pcb
+  sha256: 0f2c7d1ee72fe50dbb6395a48e5144211638a30d10591d3f10735104d288f348
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/LinuxJedi/AmigaRGBtoHDMI/b2a596d15c63f78ae89980b2047879d63fb7ab96/Legacy/Amiga2000CPLDSlot/videoslotadapter.sch
+  sha256: b3822ce48b30ea824114d43a5508aae620ac1bfc8a8b898ecc27af3f66a0ae81
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/LinuxJedi/AmigaRGBtoHDMI/b2a596d15c63f78ae89980b2047879d63fb7ab96/Legacy/Amiga2000CPLDSlot/videoslotadapter.pro
+  sha256: 2b9173e4e118e5c56f37adf84364a2930ce9b730fa650653ec599fa38ae5d1f8
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/LinuxJedi/AmigaRGBtoHDMI/b2a596d15c63f78ae89980b2047879d63fb7ab96/Legacy/Amiga2000CPLDSlot/videoslotadapter-cache.lib
+  sha256: 2964dda25dadb6508580412f3eabfb7161f070103a6d96e4472aba8650b97e48
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/LinuxJedi/AmigaRGBtoHDMI/b2a596d15c63f78ae89980b2047879d63fb7ab96/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/LinuxJedi/AmigaRGBtoHDMI/b2a596d15c63f78ae89980b2047879d63fb7ab96/Legacy/Amiga2000CPLDSlot/README.md
+  sha256: 14a8398c421b3b72304fad5c5c21d4694b14947fd29bf01768c4875ddf601bc9
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/LinuxJedi/AmigaRGBtoHDMI/b2a596d15c63f78ae89980b2047879d63fb7ab96/README.md
+  sha256: 1931298598ea3cf7d7f7d40877f36e20a2be569301ae83e6438a10620311c100
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

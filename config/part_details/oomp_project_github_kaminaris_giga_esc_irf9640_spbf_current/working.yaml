@@ -60,3 +60,181 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 30240b5dcab959cf9afa5f9144d184f7d8732f43fc566db4c9f7564ae1f8f657
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: aec1b872f0b779aef3f1b3240d57147b7d386844e7d5451f5d14907b8855c7a8
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J2
+    value: IN
+    footprint: GigaVescLibs:AMASS_XT30PW-F_1x02_P2.50mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: F1
+    value: Fuse
+    footprint: GigaVescLibs:XuchengElecC3131
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: POWER_SW
+    footprint: Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: OUT
+    footprint: GigaVescLibs:AMASS_XT30PW-F_1x02_P2.50mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q2
+    value: IRF9640SPBF
+    footprint: Package_TO_SOT_SMD:TO-263-2
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 100n
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R2
+    value: 200k
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_200000_ohm
+    candidate: null
+  - reference: Q1
+    value: MMBTA42
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 20k
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_20000_ohm
+    candidate: null
+  - reference: R4
+    value: 100k
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: R1
+    value: 100k
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: R5
+    value: 27k
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_27000_ohm
+    candidate: null
+  status: ready
+  width: 49.0
+  height: 18.0
+  thickness: 1.6
+  origin:
+  - 123.0
+  - 82.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 49.0
+      - 0.0
+    - - 49.0
+      - 18.0
+    - - 0.0
+      - 18.0
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J2
+    pin: '1'
+    name: -BATT
+    net: -BATT
+    description: PCB net, function unverified
+    side: front
+    x: 9.0
+    y: 11.5
+  - reference: J2
+    pin: '2'
+    name: +BATT
+    net: +BATT
+    description: PCB net, function unverified
+    side: front
+    x: 9.0
+    y: 6.5
+  - reference: J1
+    pin: '1'
+    name: -BATT
+    net: -BATT
+    description: PCB net, function unverified
+    side: front
+    x: 21.0
+    y: 14.5
+  - reference: J1
+    pin: '2'
+    name: Net-(J1-Pin_2)
+    net: Net-(J1-Pin_2)
+    description: PCB net, function unverified
+    side: front
+    x: 23.0
+    y: 14.5
+  - reference: J1
+    pin: '3'
+    name: Net-(J1-Pin_3)
+    net: Net-(J1-Pin_3)
+    description: PCB net, function unverified
+    side: front
+    x: 25.0
+    y: 14.5
+  - reference: J1
+    pin: '4'
+    name: Net-(J1-Pin_4)
+    net: Net-(J1-Pin_4)
+    description: PCB net, function unverified
+    side: front
+    x: 27.0
+    y: 14.5
+  - reference: J3
+    pin: '1'
+    name: -BATT
+    net: -BATT
+    description: PCB net, function unverified
+    side: front
+    x: 40.0
+    y: 6.5
+  - reference: J3
+    pin: '2'
+    name: +VSW
+    net: +VSW
+    description: PCB net, function unverified
+    side: front
+    x: 40.0
+    y: 11.5
+# END generated CAD

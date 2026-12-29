@@ -60,3 +60,764 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 99aa3659b043d104361176ec6c1d9e2fbf6e128ec0680c569b88cf78d9429f26
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 6c32ea00cf441841e444761a45a38a165c80573bad78a183cc74ae7e56055254
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J7
+    value: UART
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: D2
+    value: LED_Small
+    footprint: LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: U1
+    value: '~'
+    footprint: rp2040zero_fp:RP2040 Zero
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: SPARE
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_10_pin
+  - reference: D1
+    value: LL4148
+    footprint: Diode_SMD:D_MiniMELF
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J6
+    value: LCD
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+    candidate: null
+  - reference: J5
+    value: EXP
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+    candidate: null
+  - reference: R3
+    value: '100'
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_100_ohm
+    candidate: null
+  - reference: R4
+    value: '100'
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_100_ohm
+    candidate: null
+  - reference: R1
+    value: '100'
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_100_ohm
+    candidate: null
+  - reference: R5
+    value: R_US
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: '100'
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_100_ohm
+    candidate: null
+  - reference: J1
+    value: LPC
+    footprint: Connector_PinSocket_2.54mm:PinSocket_2x08_P2.54mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 42.86
+  height: 37.2574
+  thickness: 1.6
+  origin:
+  - 93.14
+  - 97.25
+  outline:
+  - - - 27.96
+      - 21.375
+    - - 27.96
+      - 1.4
+  - - - 37.685
+      - 0.0
+    - - 29.36
+      - 0.0
+  - - - 14.58
+      - 0.0
+    - - 14.6956
+      - 0.0048
+    - - 14.8104
+      - 0.0191
+    - - 14.9237
+      - 0.0428
+    - - 15.0346
+      - 0.0759
+    - - 15.1424
+      - 0.1179
+    - - 15.2463
+      - 0.1687
+    - - 15.3457
+      - 0.228
+    - - 15.4399
+      - 0.2952
+    - - 15.5282
+      - 0.37
+    - - 15.61
+      - 0.4518
+    - - 15.6848
+      - 0.5401
+    - - 15.752
+      - 0.6343
+    - - 15.8113
+      - 0.7337
+    - - 15.8621
+      - 0.8376
+    - - 15.9041
+      - 0.9454
+    - - 15.9372
+      - 1.0563
+    - - 15.9609
+      - 1.1696
+    - - 15.9752
+      - 1.2844
+    - - 15.98
+      - 1.4
+  - - - 42.86
+      - 35.85
+    - - 42.8552
+      - 35.9656
+    - - 42.8409
+      - 36.0804
+    - - 42.8172
+      - 36.1937
+    - - 42.7841
+      - 36.3046
+    - - 42.7421
+      - 36.4124
+    - - 42.6913
+      - 36.5163
+    - - 42.632
+      - 36.6157
+    - - 42.5648
+      - 36.7099
+    - - 42.49
+      - 36.7982
+    - - 42.4082
+      - 36.88
+    - - 42.3199
+      - 36.9548
+    - - 42.2257
+      - 37.022
+    - - 42.1263
+      - 37.0813
+    - - 42.0224
+      - 37.1321
+    - - 41.9146
+      - 37.1741
+    - - 41.8037
+      - 37.2072
+    - - 41.6904
+      - 37.2309
+    - - 41.5756
+      - 37.2452
+    - - 41.46
+      - 37.25
+  - - - 0.0
+      - 1.4
+    - - 0.0
+      - 35.85
+  - - - 1.4074
+      - 37.2574
+    - - 41.46
+      - 37.25
+  - - - 1.4074
+      - 37.2574
+    - - 1.4073
+      - 37.2574
+    - - 1.2912
+      - 37.2526
+    - - 1.1757
+      - 37.2382
+    - - 1.0619
+      - 37.2143
+    - - 0.9504
+      - 37.1812
+    - - 0.842
+      - 37.1389
+    - - 0.7375
+      - 37.0878
+    - - 0.6376
+      - 37.0282
+    - - 0.5429
+      - 36.9607
+    - - 0.4542
+      - 36.8855
+    - - 0.3719
+      - 36.8032
+    - - 0.2967
+      - 36.7145
+    - - 0.2291
+      - 36.6198
+    - - 0.1696
+      - 36.5199
+    - - 0.1185
+      - 36.4154
+    - - 0.0762
+      - 36.307
+    - - 0.043
+      - 36.1955
+    - - 0.0192
+      - 36.0817
+    - - 0.0048
+      - 35.9662
+    - - 0.0
+      - 35.8501
+    - - 0.0
+      - 35.85
+  - - - 15.98
+      - 1.4
+    - - 15.98
+      - 21.375
+  - - - 42.86
+      - 35.85
+    - - 42.86
+      - 4.025
+  - - - 17.38
+      - 22.775
+    - - 17.2644
+      - 22.7702
+    - - 17.1496
+      - 22.7559
+    - - 17.0363
+      - 22.7322
+    - - 16.9254
+      - 22.6991
+    - - 16.8176
+      - 22.6571
+    - - 16.7137
+      - 22.6063
+    - - 16.6143
+      - 22.547
+    - - 16.5201
+      - 22.4798
+    - - 16.4318
+      - 22.405
+    - - 16.35
+      - 22.3232
+    - - 16.2752
+      - 22.2349
+    - - 16.208
+      - 22.1407
+    - - 16.1487
+      - 22.0413
+    - - 16.0979
+      - 21.9374
+    - - 16.0559
+      - 21.8296
+    - - 16.0228
+      - 21.7187
+    - - 15.9991
+      - 21.6054
+    - - 15.9848
+      - 21.4906
+    - - 15.98
+      - 21.375
+  - - - 14.58
+      - 0.0
+    - - 1.4149
+      - 0.0101
+  - - - 27.96
+      - 1.4
+    - - 27.9648
+      - 1.2844
+    - - 27.9791
+      - 1.1696
+    - - 28.0028
+      - 1.0563
+    - - 28.0359
+      - 0.9454
+    - - 28.0779
+      - 0.8376
+    - - 28.1287
+      - 0.7337
+    - - 28.188
+      - 0.6343
+    - - 28.2552
+      - 0.5401
+    - - 28.33
+      - 0.4518
+    - - 28.4118
+      - 0.37
+    - - 28.5001
+      - 0.2952
+    - - 28.5943
+      - 0.228
+    - - 28.6937
+      - 0.1687
+    - - 28.7976
+      - 0.1179
+    - - 28.9054
+      - 0.0759
+    - - 29.0163
+      - 0.0428
+    - - 29.1296
+      - 0.0191
+    - - 29.2444
+      - 0.0048
+    - - 29.36
+      - 0.0
+  - - - 42.86
+      - 4.025
+    - - 37.685
+      - 0.0
+  - - - 17.38
+      - 22.775
+    - - 26.56
+      - 22.775
+  - - - 27.96
+      - 21.375
+    - - 27.9552
+      - 21.4906
+    - - 27.9409
+      - 21.6054
+    - - 27.9172
+      - 21.7187
+    - - 27.8841
+      - 21.8296
+    - - 27.8421
+      - 21.9374
+    - - 27.7913
+      - 22.0413
+    - - 27.732
+      - 22.1407
+    - - 27.6648
+      - 22.2349
+    - - 27.59
+      - 22.3232
+    - - 27.5082
+      - 22.405
+    - - 27.4199
+      - 22.4798
+    - - 27.3257
+      - 22.547
+    - - 27.2263
+      - 22.6063
+    - - 27.1224
+      - 22.6571
+    - - 27.0146
+      - 22.6991
+    - - 26.9037
+      - 22.7322
+    - - 26.7904
+      - 22.7559
+    - - 26.6756
+      - 22.7702
+    - - 26.56
+      - 22.775
+  - - - 0.0
+      - 1.4
+    - - 0.0058
+      - 1.2842
+    - - 0.0212
+      - 1.1693
+    - - 0.046
+      - 1.0561
+    - - 0.08
+      - 0.9453
+    - - 0.1231
+      - 0.8377
+    - - 0.175
+      - 0.734
+    - - 0.2352
+      - 0.635
+    - - 0.3034
+      - 0.5412
+    - - 0.3791
+      - 0.4534
+    - - 0.4618
+      - 0.3722
+    - - 0.5509
+      - 0.2981
+    - - 0.6458
+      - 0.2316
+    - - 0.7459
+      - 0.1731
+    - - 0.8505
+      - 0.1231
+    - - 0.9589
+      - 0.082
+    - - 1.0703
+      - 0.0499
+    - - 1.1839
+      - 0.0271
+    - - 1.2991
+      - 0.0138
+    - - 1.4024
+      - 0.01
+    - - 1.4149
+      - 0.0101
+  holes: []
+  pins:
+  - reference: J7
+    pin: '1'
+    name: /UART_RX
+    net: /UART_RX
+    description: Serial receive (inferred)
+    side: front
+    x: 16.82
+    y: 31.75
+  - reference: J7
+    pin: '2'
+    name: /UART_TX
+    net: /UART_TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 19.36
+    y: 31.75
+  - reference: J7
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 21.9
+    y: 31.75
+  - reference: J2
+    pin: '1'
+    name: /GPIO17
+    net: /GPIO17
+    description: PCB net, function unverified
+    side: front
+    x: 5.835
+    y: 13.325
+  - reference: J2
+    pin: '2'
+    name: /GPIO29
+    net: /GPIO29
+    description: PCB net, function unverified
+    side: front
+    x: 3.295
+    y: 13.325
+  - reference: J2
+    pin: '3'
+    name: /GPIO19
+    net: /GPIO19
+    description: PCB net, function unverified
+    side: front
+    x: 5.835
+    y: 10.785
+  - reference: J2
+    pin: '4'
+    name: /GPIO18
+    net: /GPIO18
+    description: PCB net, function unverified
+    side: front
+    x: 3.295
+    y: 10.785
+  - reference: J2
+    pin: '5'
+    name: /GPIO21
+    net: /GPIO21
+    description: PCB net, function unverified
+    side: front
+    x: 5.835
+    y: 8.245
+  - reference: J2
+    pin: '6'
+    name: /GPIO20
+    net: /GPIO20
+    description: PCB net, function unverified
+    side: front
+    x: 3.295
+    y: 8.245
+  - reference: J2
+    pin: '7'
+    name: /GPIO23
+    net: /GPIO23
+    description: PCB net, function unverified
+    side: front
+    x: 5.835
+    y: 5.705
+  - reference: J2
+    pin: '8'
+    name: /GPIO22
+    net: /GPIO22
+    description: PCB net, function unverified
+    side: front
+    x: 3.295
+    y: 5.705
+  - reference: J2
+    pin: '9'
+    name: /GPIO25
+    net: /GPIO25
+    description: PCB net, function unverified
+    side: front
+    x: 5.835
+    y: 3.165
+  - reference: J2
+    pin: '10'
+    name: /GPIO24
+    net: /GPIO24
+    description: PCB net, function unverified
+    side: front
+    x: 3.295
+    y: 3.165
+  - reference: J6
+    pin: '1'
+    name: /LCD_CSn2
+    net: /LCD_CSn2
+    description: PCB net, function unverified
+    side: front
+    x: 3.36
+    y: 17.67
+  - reference: J6
+    pin: '2'
+    name: /LCD_CSn1
+    net: /LCD_CSn1
+    description: PCB net, function unverified
+    side: front
+    x: 3.36
+    y: 20.21
+  - reference: J6
+    pin: '3'
+    name: /LCD_SCL
+    net: /LCD_SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 3.36
+    y: 22.75
+  - reference: J6
+    pin: '4'
+    name: /LCD_SDA
+    net: /LCD_SDA
+    description: I2C data (inferred)
+    side: front
+    x: 3.36
+    y: 25.29
+  - reference: J6
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.36
+    y: 27.83
+  - reference: J6
+    pin: '6'
+    name: +3.3V
+    net: +3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 3.36
+    y: 30.37
+  - reference: J6
+    pin: '7'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 3.36
+    y: 32.91
+  - reference: J5
+    pin: '1'
+    name: +3.3V
+    net: +3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 39.9
+    y: 34.75
+  - reference: J5
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 37.36
+    y: 34.75
+  - reference: J5
+    pin: '3'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 34.82
+    y: 34.75
+  - reference: J5
+    pin: '4'
+    name: Net-(EXSCL1-A)
+    net: Net-(EXSCL1-A)
+    description: PCB net, function unverified
+    side: front
+    x: 32.28
+    y: 34.75
+  - reference: J5
+    pin: '5'
+    name: Net-(EXSDA1-A)
+    net: Net-(EXSDA1-A)
+    description: PCB net, function unverified
+    side: front
+    x: 29.74
+    y: 34.75
+  - reference: J1
+    pin: '1'
+    name: /LCLK
+    net: /LCLK
+    description: PCB net, function unverified
+    side: back
+    x: 39.9
+    y: 23.79
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 37.36
+    y: 23.79
+  - reference: J1
+    pin: '3'
+    name: /LFRAME
+    net: /LFRAME
+    description: PCB net, function unverified
+    side: back
+    x: 39.9
+    y: 21.25
+  - reference: J1
+    pin: '4'
+    name: unconnected-(J1-Pin_4-Pad4)
+    net: unconnected-(J1-Pin_4-Pad4)
+    description: No named connection in PCB
+    side: back
+    x: 37.36
+    y: 21.25
+  - reference: J1
+    pin: '5'
+    name: /LRST
+    net: /LRST
+    description: PCB net, function unverified
+    side: back
+    x: 39.9
+    y: 18.71
+  - reference: J1
+    pin: '6'
+    name: Net-(D1-A)
+    net: Net-(D1-A)
+    description: PCB net, function unverified
+    side: back
+    x: 37.36
+    y: 18.71
+  - reference: J1
+    pin: '7'
+    name: Net-(J1-Pin_7)
+    net: Net-(J1-Pin_7)
+    description: PCB net, function unverified
+    side: back
+    x: 39.9
+    y: 16.17
+  - reference: J1
+    pin: '8'
+    name: Net-(J1-Pin_8)
+    net: Net-(J1-Pin_8)
+    description: PCB net, function unverified
+    side: back
+    x: 37.36
+    y: 16.17
+  - reference: J1
+    pin: '9'
+    name: /LPC 3.3
+    net: /LPC 3.3
+    description: PCB net, function unverified
+    side: back
+    x: 39.9
+    y: 13.63
+  - reference: J1
+    pin: '10'
+    name: Net-(J1-Pin_10)
+    net: Net-(J1-Pin_10)
+    description: PCB net, function unverified
+    side: back
+    x: 37.36
+    y: 13.63
+  - reference: J1
+    pin: '11'
+    name: Net-(J1-Pin_11)
+    net: Net-(J1-Pin_11)
+    description: PCB net, function unverified
+    side: back
+    x: 39.9
+    y: 11.09
+  - reference: J1
+    pin: '12'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 37.36
+    y: 11.09
+  - reference: J1
+    pin: '13'
+    name: /SCL
+    net: /SCL
+    description: I2C clock (inferred)
+    side: back
+    x: 39.9
+    y: 8.55
+  - reference: J1
+    pin: '14'
+    name: /SDA
+    net: /SDA
+    description: I2C data (inferred)
+    side: back
+    x: 37.36
+    y: 8.55
+  - reference: J1
+    pin: '15'
+    name: /LPC 3.3
+    net: /LPC 3.3
+    description: PCB net, function unverified
+    side: back
+    x: 39.9
+    y: 6.01
+  - reference: J1
+    pin: '16'
+    name: /SERIRQ
+    net: /SERIRQ
+    description: PCB net, function unverified
+    side: back
+    x: 37.36
+    y: 6.01
+# END generated CAD

@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "filename": "working.kicad_pro",
+    "version": 1
+  },
+  "board": {
+    "design_settings": {
+      "rules": {}
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.254,
+        "track_width": 0.254,
+        "via_diameter": 0.6858,
+        "via_drill": 0.3302,
+        "microvia_diameter": 0.127,
+        "microvia_drill": 0.0254
+      },
+      {
+        "name": "Audio Out",
+        "clearance": 0.254,
+        "track_width": 0.635,
+        "via_diameter": 0.6858,
+        "via_drill": 0.3302,
+        "microvia_diameter": 0.127,
+        "microvia_drill": 0.0254
+      },
+      {
+        "name": "Power",
+        "clearance": 0.254,
+        "track_width": 1.27,
+        "via_diameter": 0.6858,
+        "via_drill": 0.3302,
+        "microvia_diameter": 0.127,
+        "microvia_drill": 0.0254
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "Power",
+        "pattern": "+15V"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "-15V"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/+12VAC"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/-12VAC"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "GND"
+      }
+    ]
+  }
+}

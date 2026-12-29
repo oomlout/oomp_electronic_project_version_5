@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/profdc9/STM32surface.git
+upstream_commit: c622bd08038500ace3e1c6f4bac36e5ae8b0846e
+upstream_ref: c622bd08038500ace3e1c6f4bac36e5ae8b0846e
+upstream_design: STM32surface
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/profdc9/STM32surface/c622bd08038500ace3e1c6f4bac36e5ae8b0846e/STM32surface.kicad_pcb
+  sha256: c42e1d47966d0e36a2212c7738d0b8a6ffcae9c6efbd7959ea811e7e9146477d
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/profdc9/STM32surface/c622bd08038500ace3e1c6f4bac36e5ae8b0846e/STM32surface.sch
+  sha256: cd13c216370956ec9a11983a6b5bf3c7799134dcfe8f3a57089673c0a4560332
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/profdc9/STM32surface/c622bd08038500ace3e1c6f4bac36e5ae8b0846e/STM32surface.pro
+  sha256: f438fd4d38118b025c8d02f2451c341d61bf9f92b8b785dfbb88dd418dfb11b4
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/profdc9/STM32surface/c622bd08038500ace3e1c6f4bac36e5ae8b0846e/STM32surface-cache.lib
+  sha256: 5f07cd088124ef8552562e918da6cf3cc22880dae99046de5165f2e52f9597c2
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/profdc9/STM32surface/c622bd08038500ace3e1c6f4bac36e5ae8b0846e/README.md
+  sha256: a37bcd649c2f91d303d4f3bda22658448a03dd5744dd336cd8245697d2c894ef
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

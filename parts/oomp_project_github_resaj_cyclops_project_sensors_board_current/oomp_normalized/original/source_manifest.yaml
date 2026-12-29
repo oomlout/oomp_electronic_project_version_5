@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/Resaj/cyclops-project.git
+upstream_commit: 15583eaf2af22ef1a109b6a0995164a074b0d691
+upstream_ref: 15583eaf2af22ef1a109b6a0995164a074b0d691
+upstream_design: hw/Kicad/Sensors_board/Sensors_board
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Resaj/cyclops-project/15583eaf2af22ef1a109b6a0995164a074b0d691/hw/Kicad/Sensors_board/Sensors_board.kicad_pcb
+  sha256: d5ea2cb9bee0d5346c65dd3c613070f1e42135e4b39edd6aa438c69d9114eea4
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Resaj/cyclops-project/15583eaf2af22ef1a109b6a0995164a074b0d691/hw/Kicad/Sensors_board/Sensors_board.sch
+  sha256: be3158a77d3088ab009f9da7cc01cf953ecab19bc2ddf6436fe933b6f7203bb8
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Resaj/cyclops-project/15583eaf2af22ef1a109b6a0995164a074b0d691/hw/Kicad/Sensors_board/Sensors_board.pro
+  sha256: e6bf9f76c8edaf36ba5a2714c6dfe49e664df6309b9b8b5f2c51fc5da7bc748a
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/Resaj/cyclops-project/15583eaf2af22ef1a109b6a0995164a074b0d691/hw/Kicad/Sensors_board/Sensors_board-cache.lib
+  sha256: 58c2647d5e371a3e5b5b5b29d691b3be123d98d6ce6c0cea3e4b6c3b4a96a78c
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/Resaj/cyclops-project/15583eaf2af22ef1a109b6a0995164a074b0d691/README.md
+  sha256: b653d49d646c130c91563a60a90c225020ec20bf31d8827c76cbf08ae8fd8355
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/Resaj/cyclops-project/15583eaf2af22ef1a109b6a0995164a074b0d691/hw/Kicad/README.md
+  sha256: e6b70ef08e1711407f6f7cded2edd94f69b05dd79804dd73cd3f4ffcf898d187
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

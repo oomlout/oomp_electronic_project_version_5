@@ -1,0 +1,43 @@
+format: kicad
+upstream_repository: https://github.com/sadekbaroudi/vik.git
+upstream_commit: cd5d16e4cd9137a229fc673412a89d75f4e64553
+upstream_ref: cd5d16e4cd9137a229fc673412a89d75f4e64553
+upstream_design: pcb/per56-cirque-leds/scroll-wheel-trackpad
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/per56-cirque-leds/scroll-wheel-trackpad.kicad_pcb
+  sha256: 8aeacea9b801562bf888f63e383e9e2102dcd2cad1d82c37ee56b6cc19806c3b
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/per56-cirque-leds/scroll-wheel-trackpad.kicad_sch
+  sha256: ecc9d10210395c8053dff4cb8496b54c07eae3ddf9348022625dc8b4c27f95f6
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/per56-cirque-leds/scroll-wheel-trackpad.kicad_pro
+  sha256: f568d90598cb5133fb5846a79909e971e987a931202c47af32c128b260729ab8
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/per56-cirque-leds/fp-lib-table
+  sha256: 0b48363787015282adad0dadb6182d2d7be6b322db66d9d2c7c12e55de559944
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/per56-cirque-leds/sym-lib-table
+  sha256: 45843efa5418dcb40a9d420ce449a941e9322213cf7b5fc9e7b39c3e0940cf9c
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/LICENSE.md
+  sha256: b01f00ae213578d3da2a93297048dd40a26d6732a8707c7e4a0a93b0f4dc2805
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/README.md
+  sha256: 3dd46b81daa1738002702b5a099533743ddf9aacca6dd782819dec5c9f327922
+- path: upstream/3-LICENSE.md
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/LICENSE.md
+  sha256: 2275adb27f73891afd7130aabf455786923816dd75736d36f22cddb4b38f4796
+- path: upstream/4-README.md
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/per56-cirque-leds/README.md
+  sha256: 5bd71129a3aa8b885575c874d82e91c98c7369549e716e7b5ae914d723d99cc0
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - pcb/per56-cirque-leds/fp-lib-table
+  - pcb/per56-cirque-leds/sym-lib-table
+  footprints: 10
+  symbols: 22
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.
