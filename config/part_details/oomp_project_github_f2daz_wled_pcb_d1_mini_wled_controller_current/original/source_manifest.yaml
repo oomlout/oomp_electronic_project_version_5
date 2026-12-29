@@ -1,0 +1,38 @@
+format: kicad
+upstream_repository: https://github.com/f2daz/WLED_PCB_D1_Mini.git
+upstream_commit: 5fc3f6d5cbd09911925cd97d880d40ea84721bcb
+upstream_ref: 5fc3f6d5cbd09911925cd97d880d40ea84721bcb
+upstream_design: WLED_Controller
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/f2daz/WLED_PCB_D1_Mini/5fc3f6d5cbd09911925cd97d880d40ea84721bcb/WLED_Controller.kicad_pcb
+  sha256: b2454824f1b64f4912eab9e56713a4fcea6075b77427cd3cea7b628089426ef1
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/f2daz/WLED_PCB_D1_Mini/5fc3f6d5cbd09911925cd97d880d40ea84721bcb/WLED_Controller.sch
+  sha256: a39ac7ff835976d99f93a19bf98c650ae6e1fd2cb999054f8f301e561940b59b
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/f2daz/WLED_PCB_D1_Mini/5fc3f6d5cbd09911925cd97d880d40ea84721bcb/WLED_Controller.pro
+  sha256: 9e6e688a90437c1b8639bb790d1229c2cfc2c87736ded99de32114ccf3d5a92b
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/f2daz/WLED_PCB_D1_Mini/04498e3bdac727690c63af1c79e500f3ecf88336/WLED_Controller-cache.lib
+  sha256: 6a2296acc0dd437334bc25b76c6e7524728de13347fbaa27c5516908452e7eb4
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/f2daz/WLED_PCB_D1_Mini/5fc3f6d5cbd09911925cd97d880d40ea84721bcb/LICENSE
+  sha256: 34c1b96e3a7cce67d6b25b46937a80e7b577b8abbc865639a3baf8270e1b1846
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/f2daz/WLED_PCB_D1_Mini/5fc3f6d5cbd09911925cd97d880d40ea84721bcb/README.md
+  sha256: 2794d8e0269510f7ef89dacd697090256354edd85af7bf570de89d32bb776f23
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- The authored symbol cache comes from an earlier commit with identical PCB, schematic and project bytes. See its
+  separate source URL.
+- Review translated schematic and project settings against working.sch and working.pro.
+historical_cache:
+  commit: 04498e3bdac727690c63af1c79e500f3ecf88336
+  path: WLED_Controller-cache.lib
+  sha256: 6a2296acc0dd437334bc25b76c6e7524728de13347fbaa27c5516908452e7eb4
+  unchanged:
+    WLED_Controller.kicad_pcb: b2454824f1b64f4912eab9e56713a4fcea6075b77427cd3cea7b628089426ef1
+    WLED_Controller.sch: a39ac7ff835976d99f93a19bf98c650ae6e1fd2cb999054f8f301e561940b59b
+    WLED_Controller.pro: 9e6e688a90437c1b8639bb790d1229c2cfc2c87736ded99de32114ccf3d5a92b
+legacy_sheet: Eeschema 4

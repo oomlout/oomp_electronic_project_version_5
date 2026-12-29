@@ -1,0 +1,60 @@
+title: BreadboardPowerSupply_v2
+family: power_converter_linear
+pattern:
+- board_pattern
+- power
+- converter
+- linear
+note: The diode bridge feeds a fixed regulator. The two LEDs indicate voltage before and after the switch.
+check: The other breadboard design in this collection has two regulators and individual rail selectors. Check unspecified
+  passive and diode values.
+nodes:
+- - power_supply/rectifier
+  - Barrel input and bridge
+  - - J1
+    - D1
+    - D2
+    - D3
+    - D4
+    - C1
+  - Four diodes connect the two jack contacts to Vin and V−. C1 spans the rectified supply.
+- - power_supply/linear_regulator
+  - LM7805 regulator
+  - - U1
+    - C2
+    - DS5
+    - R1
+  - U1 drives Vout1 and its indicator independently of the output switch.
+- - connector/power
+  - Switched output
+  - - SW1
+    - J2
+    - J3
+    - DS6
+    - R2
+  - The switch connects Vout1 to both output headers on Vout2.
+edges:
+- - 0
+  - 1
+  - Input
+  - /Vin
+  - /V-
+- - 1
+  - 2
+  - Output
+  - /Vout1
+nested:
+  B2:
+  - module: indicator
+    label: Regulated rail
+    refs:
+    - DS5
+    - R1
+    note: DS5 and R1 follow Vout1.
+  B3:
+  - module: indicator
+    label: Switched rail
+    refs:
+    - DS6
+    - R2
+    note: DS6 and R2 follow Vout2.

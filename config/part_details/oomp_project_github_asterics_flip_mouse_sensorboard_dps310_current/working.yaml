@@ -1,0 +1,324 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: asterics
+taxonomy_5: flip_mouse
+project_github_user: asterics
+project_github_repository: FLipMouse
+project_github_url: https://github.com/asterics/FLipMouse
+project_git_url: https://github.com/asterics/FLipMouse.git
+project_git_ref: c203799654618bcb83c3f494659c512ccf8068e1
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware/PCB-design/sensorboard_DPS310
+project_file_basename: sensorboard_DPS310
+project_file_path: Hardware/PCB-design/sensorboard_DPS310/sensorboard_DPS310
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: sensorboard_dps310
+taxonomy_7: current
+project_board: sensorboard_dps310
+project_board_name: sensorboard_DPS310
+project_board_url: https://github.com/asterics/FLipMouse/blob/c203799654618bcb83c3f494659c512ccf8068e1/Hardware/PCB-design/sensorboard_DPS310/sensorboard_DPS310.kicad_pcb
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  - DPS310.kicad_sym
+  - pad.pretty/edge_pin.kicad_mod
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: 77ab6a965200
+  linked_cad: true
+  batch: 4
+hardware_evidence:
+  licence: CC-BY-SA-4.0
+  scope: Hardware and documentation. GPL applies to software.
+  source: upstream/1-LICENSE
+  line: 7
+  evidence: The CC BY-SA 4.0 license applies to all hardware design files, documentation and all images.
+  sha256: 223dc963f7db9b7d50fe637d47fe70b8bae297d18704851ab4e45251bf1a1542
+  url: https://raw.githubusercontent.com/asterics/FLipMouse/c203799654618bcb83c3f494659c512ccf8068e1/LICENSE
+  commit: c203799654618bcb83c3f494659c512ccf8068e1
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: f98d618f9ad99b89a02bac9c8802e7a8fe9ca93274173b2b1257bbd2ea451644
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 92fcbc9cf6100b956ac0198b5d4ee4cad40db712e6862a288ffffa5c58bc4b94
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C3
+    value: 100n
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: J5
+    value: Conn_01x01
+    footprint: pad:edge_pin
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 1u
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: R1
+    value: ' 10k'
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C2
+    value: 100n
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: J4
+    value: Conn_01x01
+    footprint: pad:edge_pin
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 10k
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: J1
+    value: Conn_01x01
+    footprint: pad:edge_pin
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: DPS310
+    footprint: Package_LGA:Bosch_LGA-8_2x2.5mm_P0.65mm_ClockwisePinNumbering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x01
+    footprint: pad:edge_pin
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: Conn_01x01
+    footprint: pad:edge_pin
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 15.0
+  height: 16.5
+  thickness: 1.6
+  origin:
+  - 130.0
+  - 114.5
+  outline:
+  - - - 0.0
+      - 16.5
+    - - 15.0
+      - 16.5
+  - - - 12.375
+      - 0.4
+    - - 12.375
+      - 4.3
+  - - - 3.025
+      - 0.0
+    - - 2.65
+      - 0.4
+  - - - 2.65
+      - 4.2
+    - - 2.6541
+      - 4.3
+    - - 2.6541
+      - 4.3003
+    - - 2.6499
+      - 4.4007
+    - - 2.6375
+      - 4.5003
+    - - 2.6169
+      - 4.5986
+    - - 2.5882
+      - 4.6948
+    - - 2.5517
+      - 4.7884
+    - - 2.5075
+      - 4.8786
+    - - 2.4561
+      - 4.9649
+    - - 2.3978
+      - 5.0466
+    - - 2.3328
+      - 5.1232
+    - - 2.2618
+      - 5.1942
+    - - 2.1852
+      - 5.2591
+    - - 2.1035
+      - 5.3174
+    - - 2.0172
+      - 5.3688
+    - - 1.927
+      - 5.4129
+    - - 1.8334
+      - 5.4494
+    - - 1.7372
+      - 5.4781
+    - - 1.6389
+      - 5.4987
+    - - 1.5392
+      - 5.5111
+    - - 1.4389
+      - 5.5152
+    - - 1.4389
+      - 5.5152
+  - - - 13.5735
+      - 5.4985
+    - - 13.4746
+      - 5.4944
+    - - 13.3763
+      - 5.4822
+    - - 13.2793
+      - 5.4619
+    - - 13.1844
+      - 5.4336
+    - - 13.0921
+      - 5.3976
+    - - 13.0031
+      - 5.3541
+    - - 12.918
+      - 5.3034
+    - - 12.8374
+      - 5.2458
+    - - 12.7618
+      - 5.1818
+    - - 12.6917
+      - 5.1117
+    - - 12.6277
+      - 5.0362
+    - - 12.5702
+      - 4.9555
+    - - 12.5195
+      - 4.8704
+    - - 12.4759
+      - 4.7814
+    - - 12.4399
+      - 4.6892
+    - - 12.4117
+      - 4.5942
+    - - 12.3913
+      - 4.4973
+    - - 12.3791
+      - 4.399
+    - - 12.375
+      - 4.3
+  - - - 15.0
+      - 16.5
+    - - 15.0
+      - 5.5
+  - - - 13.5735
+      - 5.5
+    - - 15.0
+      - 5.5
+  - - - 0.0
+      - 16.5
+    - - 0.0
+      - 5.5
+  - - - 0.0
+      - 5.5
+    - - 1.4389
+      - 5.5152
+  - - - 11.975
+      - 0.0
+    - - 12.375
+      - 0.4
+  - - - 3.025
+      - 0.0
+    - - 11.975
+      - 0.0
+  - - - 2.65
+      - 4.2
+    - - 2.65
+      - 0.4
+  holes: []
+  pins:
+  - reference: J5
+    pin: '1'
+    name: /SCL
+    net: /SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 11.5
+    y: 2.4
+  - reference: J4
+    pin: '1'
+    name: /SDA
+    net: /SDA
+    description: I2C data (inferred)
+    side: front
+    x: 9.5
+    y: 2.4
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.5
+    y: 2.4
+  - reference: J2
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.5
+    y: 2.4
+  - reference: J3
+    pin: '1'
+    name: Net-(J3-Pin_1)
+    net: Net-(J3-Pin_1)
+    description: PCB net, function unverified
+    side: front
+    x: 7.5
+    y: 2.4
+# END generated CAD

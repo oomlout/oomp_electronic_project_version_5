@@ -78,6 +78,8 @@ def _single_header_axes(footprint, kind):
             or pad_groups(footprint) != {'1':[0j]}):
         raise ValueError('Expected a centred 1 mm header drill')
     layer = 'F.SilkS' if kind == '1X01' else 'F.Fab'
+    if kind == 'PINHEADER_1X01_P2.54MM_VERTICAL' and sx.value(footprint,'layer') == 'B.Cu':
+        layer = 'B.Fab'
     lines = [p for p in sx.children(footprint,'fp_line') if sx.value(p,'layer') == layer]
     if len(lines) != (8 if kind == '1X01' else 5):
         raise ValueError('Unexpected single header outline')
@@ -107,7 +109,8 @@ def registration(master, placed, identifier=''):
     back = sx.value(placed, 'layer') == 'B.Cu'
     if (identifier == 'electronic_connector_header_2_54_mm_pitch_through_hole_1_pin'
             and footprint in ('1X01','PINHEADER_1X01_P2.54MM_VERTICAL')
-            and sx.value(placed,'layer')=='F.Cu' and str(master[1])==identifier):
+            and (sx.value(placed,'layer')=='F.Cu' or back and footprint=='PINHEADER_1X01_P2.54MM_VERTICAL')
+            and str(master[1])==identifier):
         return fit_pads(_single_header_axes(master,'master'),_single_header_axes(placed,footprint))
     if identifier == JST_SH4 and footprint in ('JST_SH4', 'JST04_1MM_RA'):
         return fit_pads(sh4_centres(pad_groups(master)), sh4_centres(groups), back)
@@ -208,6 +211,35 @@ def part_model(parts, identifier, binding=None):
     return master, models, inputs, '' if models else 'No model assigned by OOMP'
 
 
+def _hand_solder_fit(parts, identifier, master, placed):
+    """Use the catalogue's hand-solder land pattern only for the same model and placement."""
+    families = {
+        'R_0603_HANDSOLDERING': r'electronic_resistor_0603_[0-9_]+ohm',
+        'C_0805_HANDSOLDERING': r'electronic_capacitor_0805_[0-9_]+(?:pico|nano|micro)_farad',
+    }
+    required = families.get(str(placed[1]).split(':')[-1].upper())
+    if not required or not re.fullmatch(required,identifier):
+        raise ValueError('Unreviewed hand-solder body')
+    library = inside(parts,identifier+'/data/kicad')
+    machine = inside(library,'machine_solder/'+identifier+'.kicad_mod')
+    hand = inside(library,'hand_solder/'+identifier+'.kicad_mod')
+    if not hand.is_file() or not machine.is_file() or sx.parse(machine.read_text('utf8')) != master:
+        raise ValueError('Missing machine or hand-solder footprint')
+    alternate = sx.parse(hand.read_text('utf8'))
+    nodes = sx.children(master,'model')
+    if not nodes or sx.children(alternate,'model') != nodes:
+        raise ValueError('Model or transform differs across land patterns')
+    for fp in (master,alternate,placed):
+        pads = sx.children(fp,'pad')
+        if (len(pads) != 2 or {pad[1] for pad in pads} != {'1','2'}
+                or any(pad[2]!='smd' for pad in pads)):
+            raise ValueError('Expect exactly two numbered SMD terminals')
+        positions = pad_groups(fp)
+        if abs(positions['1'][0]+positions['2'][0])>1e-6:
+            raise ValueError('Off-centre SMD lands')
+    return registration(alternate,placed,identifier)
+
+
 def model_inputs(board, model_parts):
     if model_parts is None or not Path(model_parts).is_dir():
         raise FileNotFoundError('Blender assembly requires the electronics parts directory; use --model-parts')
@@ -261,7 +293,16 @@ def prepare_board(board, parts, target):
             row.update(status='missing_model', reason=reason)
             continue
         try:
-            delta, spin, residual = registration(master, fp, identifier)
+            try:
+                delta, spin, residual = registration(master, fp, identifier)
+            except ValueError as original:
+                if identifier in bindings:
+                    raise
+                try:
+                    delta, spin, residual = _hand_solder_fit(parts, identifier, master, fp)
+                except ValueError:
+                    raise original
+                row['registration_footprint'] = 'hand_solder'
         except ValueError as error:
             row.update(status='placement_review', reason=str(error))
             continue

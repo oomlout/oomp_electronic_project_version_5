@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/jpconstantineau/NRF52-Board.git
+upstream_commit: 9920f663311e9f3d2c9d60dabb2dcbbb2d85e006
+upstream_ref: 9920f663311e9f3d2c9d60dabb2dcbbb2d85e006
+upstream_design: BlueMacro_LED_Tester/BlueMacro_LED_Tester
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/BlueMacro_LED_Tester/BlueMacro_LED_Tester.kicad_pcb
+  sha256: a10e02d166f02e97ee8dc9a522dda1c6cdc0756bd99c0ca53303cf2a978dc4ae
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/BlueMacro_LED_Tester/BlueMacro_LED_Tester.sch
+  sha256: a3450f4a742705b4bbd42c8bea21e498ce15bed0bfc1af99bbf1fb470297f822
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/BlueMacro_LED_Tester/BlueMacro_LED_Tester.pro
+  sha256: 89fa55a72e7ff715e2cf991e020aedf8527dfcaf19fd56dddd69eb0267a16e94
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/BlueMacro_LED_Tester/BlueMacro_LED_Tester-cache.lib
+  sha256: 404b4d51f544cdfbc05c7ea76b92688d6c0cb0da701dc6a78ef823a78249e093
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/LICENSE
+  sha256: 49f4fe5f5c49277f16cc364a941e98af33917166dfc4ded832dc817e78c578fc
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/README.md
+  sha256: b1da47b794841e27823e5e135e3dd0b478021a2c76b089dc000e9d12d60f90fe
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

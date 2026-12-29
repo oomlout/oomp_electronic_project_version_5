@@ -1,0 +1,175 @@
+title: soil-moisture-sensor
+family: sensor_moisture_soil
+pattern:
+- board_pattern
+- sensor
+- moisture
+- soil
+note: Proposed from the project description and CAD evidence including SENSOR-IN. Preliminary roles from component
+  identifiers, pad groups and placement.
+check: Confirm functional roles, device identity and assembly options from the source.
+nodes:
+- - controller/microcontroller/atmega328
+  - ATmega328P-AU
+  - - U1
+  - controller
+- - analog/capacitor
+  - Capacitor
+  - - C1
+  - 100nF
+- - analog/capacitor
+  - Capacitor
+  - - C2
+  - 1uF
+- - analog/capacitor
+  - Capacitors · +BATT
+  - - C4
+    - C3
+  - 2 positions share +BATT and GND. Both the sheet and copper agree on the grouping.
+- - analog/diode
+  - Diode
+  - - D1
+  - D_Schottky
+- - analog/rail_bias
+  - Rail bias
+  - - R2
+  - 510K
+- - analog/resistor
+  - Resistor
+  - - R1
+  - 10K
+- - analog/resistor
+  - Resistor
+  - - R4
+  - 10K
+- - clock/crystal
+  - Crystal
+  - - Y1
+  - Resonator
+- - communication/radio
+  - Radio
+  - - U2
+  - NRF24L01_Breakout
+- - connector/header
+  - Header
+  - - J1
+  - AVR ISP
+- - connector/header
+  - Header
+  - - J2
+  - FTDI
+- - input/switch
+  - Switch
+  - - SW1
+  - SW_Push
+- - programming/reset_bias
+  - Reset bias
+  - - R3
+  - 10K
+- - unresolved/device
+  - Device
+  - - U3
+  - ATSHA204A
+- - unresolved/device
+  - Device
+  - - BT1
+  - Battery_Cell
+- - unresolved/device
+  - Device
+  - - Sensor1
+  - Conn_01x01
+edges:
+- - 0
+  - 3
+  - +BATT
+  - +BATT
+- - 0
+  - 7
+  - 2 nets
+  - +BATT
+  - Net-(U1-PC3)
+- - 0
+  - 9
+  - 6 nets
+  - +BATT
+  - CE
+  - CSN
+  - MISO
+  - MOSI
+  - SCK
+- - 0
+  - 10
+  - 5 nets
+  - +BATT
+  - MISO
+  - MOSI
+  - RESET
+  - SCK
+- - 0
+  - 11
+  - 3 nets
+  - +BATT
+  - RX
+  - TX
+- - 0
+  - 13
+  - 2 nets
+  - +BATT
+  - RESET
+- - 0
+  - 14
+  - 2 nets
+  - +BATT
+  - Net-(U1-PC3)
+- - 0
+  - 15
+  - +BATT
+  - +BATT
+- - 4
+  - 6
+  - /Sensor_Track
+  - /Sensor_Track
+- - 4
+  - 16
+  - /Sensor_Track
+  - /Sensor_Track
+- - 1
+  - 11
+  - Net-(J2-Pin_6)
+  - Net-(J2-Pin_6)
+- - 0
+  - 8
+  - 2 nets
+  - Net-(U1-XTAL1/PB6)
+  - Net-(U1-XTAL2/PB7)
+- - 0
+  - 1
+  - RESET
+  - RESET
+- - 0
+  - 12
+  - RESET
+  - RESET
+- - 0
+  - 6
+  - SENSOR-IN
+  - SENSOR-IN
+- - 0
+  - 2
+  - SENSOR-OUT
+  - SENSOR-OUT
+- - 0
+  - 4
+  - SENSOR-OUT
+  - SENSOR-OUT
+- - 0
+  - 5
+  - SENSOR-OUT
+  - SENSOR-OUT
+nested: {}
+units: {}
+derivation:
+  method: terminal evidence
+  source_key: d58a94fc80ec
+  pattern_signal: SENSOR-IN
+  parallel_groups: 1

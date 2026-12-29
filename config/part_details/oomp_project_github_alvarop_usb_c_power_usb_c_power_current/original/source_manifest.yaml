@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/alvarop/usb_c_power.git
+upstream_commit: 1cfc0e7961c2fcb53f0b5a8183ec999609418b8a
+upstream_ref: 1cfc0e7961c2fcb53f0b5a8183ec999609418b8a
+upstream_design: usb_c_power
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/alvarop/usb_c_power/1cfc0e7961c2fcb53f0b5a8183ec999609418b8a/usb_c_power.kicad_pcb
+  sha256: b324afd95d4d46a15a3d74340138d4021834e1b03a6533520f7dfee394861f79
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/alvarop/usb_c_power/1cfc0e7961c2fcb53f0b5a8183ec999609418b8a/usb_c_power.sch
+  sha256: 0bd2861e16bd37d1d4967015f307d0b11c295b239a7436b0790357ff7816e055
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/alvarop/usb_c_power/1cfc0e7961c2fcb53f0b5a8183ec999609418b8a/usb_c_power.pro
+  sha256: 16fc0863a64135623c24d0ed57472cf5d75c8329dda3ced4f578a7180c7a8b5c
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/alvarop/usb_c_power/1cfc0e7961c2fcb53f0b5a8183ec999609418b8a/usb_c_power-cache.lib
+  sha256: ba7832d6f4e574d9fac5f2ba6b36edb49a9609ed02b4a682ca9f336090a58bd1
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/alvarop/usb_c_power/1cfc0e7961c2fcb53f0b5a8183ec999609418b8a/LICENSE
+  sha256: eeecc593866fa1c3b80189c7e3dc0ceb77740557fa92f81771f891cc54c579cb
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/alvarop/usb_c_power/1cfc0e7961c2fcb53f0b5a8183ec999609418b8a/README.md
+  sha256: 440965d412d7836f0ba2596be1c3ea196ba2860e819e556929c45e8e93e50441
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

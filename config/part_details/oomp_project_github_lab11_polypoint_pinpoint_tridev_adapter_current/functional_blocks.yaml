@@ -1,0 +1,111 @@
+title: pinpoint_tridev_adapter
+family: adapter
+pattern:
+- board_pattern
+- adapter
+note: The adapter accepts differential reference and pulse signals with selectable paths to two SMA connectors.
+check: The RJ45 carries timing and power. Check the source pin map and the selection links before connecting equipment.
+nodes:
+- - connector/rj45
+  - Differential timing input
+  - - J1
+    - P7
+  - J1 carries two differential pairs and VDD. P7 shares VDD and ground.
+- - power_supply/switching_converter/buck
+  - AOZ1282CI buck stage
+  - - U1
+    - C1
+    - C2
+    - C4
+    - R1
+    - R3
+    - R4
+    - D1
+    - L1
+  - U1 switches the inductor node. The filtered output feeds the MAX8877.
+- - power_supply/regulator
+  - MAX8877 regulator
+  - - U2
+    - C3
+    - C5
+  - U2 provides V3P3 for both receivers and P6.
+- - clock/receiver
+  - Reference receiver
+  - - U3
+    - C7
+    - R2
+  - U3 receives IN_REF with 100 Ω across the pair. Its output reaches P2.
+- - clock/receiver
+  - PPS receiver
+  - - U4
+    - C8
+    - R5
+  - U4 receives IN_PPS with 100 Ω across the pair. Its output reaches P5.
+- - connector/coaxial
+  - SMA signal selection
+  - - P1
+    - P2
+    - P3
+    - P5
+    - C6
+  - The centre contacts of the two SMA ports lead to three-pin headers. C6 couples one option to P6.
+- - connector/header/power_data
+  - Expansion ports
+  - - P4
+    - P6
+  - P6 shares the signal options with P2 and P5 and one other contact with P4.
+edges:
+- - 0
+  - 1
+  - Input
+  - VDD
+- - 1
+  - 2
+  - Filtered supply
+  - Net-(C4-Pad1)
+- - 0
+  - 3
+  - Reference
+  - /IN_REF+
+  - /IN_REF-
+- - 0
+  - 4
+  - Pulse
+  - /IN_PPS+
+  - /IN_PPS-
+- - 2
+  - 3
+  - Rail
+  - V3P3
+- - 2
+  - 4
+  - Rail
+  - V3P3
+- - 3
+  - 5
+  - Reference
+  - Net-(P2-Pad3)
+- - 4
+  - 5
+  - PPS
+  - Net-(P5-Pad3)
+- - 5
+  - 6
+  - Options
+  - Net-(C6-Pad1)
+  - Net-(P5-Pad2)
+nested:
+  B2:
+  - module: feedback
+    label: Feedback divider
+    refs:
+    - R3
+    - R4
+    note: The midpoint returns to U1.
+  B6:
+  - module: configuration
+    label: Selection headers
+    refs:
+    - P2
+    - P5
+    note: Each three-pin header has an SMA, receiver and expansion path.

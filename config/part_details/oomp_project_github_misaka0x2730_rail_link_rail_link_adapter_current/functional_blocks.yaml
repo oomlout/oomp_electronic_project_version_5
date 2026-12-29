@@ -1,0 +1,56 @@
+title: RailLink_Adapter
+family: adapter_debug
+pattern:
+- board_pattern
+- adapter
+- debug
+note: A passive adapter distributes RailLink signals to several debug connector formats.
+check: Check the RXD and TDI mapping before using J6. A 20-pin connector does not imply all ETM pins are routed.
+nodes:
+- - connector/debug
+  - RailLink port
+  - - J1
+  - The RailLink connector exposes reference voltage, reset, debug signals and RXD.
+- - connector/debug
+  - Cortex debug ports
+  - - J2
+    - J5
+  - The 10- and 20-pin formats share debug signals.
+- - connector/debug
+  - Standard JTAG port
+  - - J4
+  - The JTAG header shares the target reference and scan signals.
+- - connector/debug
+  - Compact probe ports
+  - - J3
+    - J7
+  - Both compact interfaces share reset, TMS and TCK. J3 also carries TDO.
+- - connector/uart/header
+  - UART port
+  - - J6
+  - The UART header carries RXD and the shared TDI line.
+edges:
+- - 0
+  - 1
+  - Debug
+  - /TCK
+  - /TMS
+  - /Vtref
+- - 0
+  - 2
+  - Debug
+  - /TCK
+  - /TMS
+  - /Vtref
+- - 0
+  - 3
+  - Debug
+  - /TCK
+  - /TMS
+  - /Vtref
+- - 0
+  - 4
+  - Serial
+  - /RXD
+  - /TDI
+nested: {}

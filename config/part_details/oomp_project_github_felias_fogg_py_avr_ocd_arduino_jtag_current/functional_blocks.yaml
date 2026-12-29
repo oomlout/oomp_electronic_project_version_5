@@ -1,0 +1,37 @@
+title: arduino-jtag
+family: programming_adapter
+pattern:
+- board_pattern
+- programming
+- adapter
+note: The Arduino JTAG adapter maps the same four debug signals onto two pin groups. No active level translator
+  is present.
+check: The shared signal names establish continuity. Check the pin sequence of each supported host.
+nodes:
+- - programming/debugger
+  - AVR JTAG port
+  - - J1
+  - The ten-contact connector exposes TCK, TMS, TDO, TDI, reset and voltage reference.
+- - connector/header/gpio
+  - Arduino signal contacts
+  - - MA1
+    - LA1
+  - Two alternative pin groups connect to the JTAG signal lines.
+- - connector/header/power
+  - Reference and reset
+  - - MV1
+    - LV1
+  - These headers route ground, VREF and reset to J1.
+edges:
+- - 0
+  - 1
+  - JTAG
+  - Net-(J1-TCK)
+  - Net-(J1-TMS)
+  - Net-(J1-TDO)
+  - Net-(J1-TDI)
+- - 0
+  - 2
+  - Reference
+  - Net-(J1-VREF)
+nested: {}

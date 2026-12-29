@@ -1,0 +1,120 @@
+title: Motor
+family: controller_autopilot
+pattern:
+- board_pattern
+- controller
+- autopilot
+note: The pypilot interface board connects an Arduino Nano to an external motor bridge, display, serial link and
+  feedback sensors.
+check: The power bridge and display are external. Check the serial levels and sensor ranges before connection. No
+  steering or motor tests were performed.
+nodes:
+- - controller/microcontroller/arduino_nano
+  - Nano controller interface
+  - - A1
+    - C1
+  - The Nano module position receives voltage, current, temperature and rudder signals. It drives the display and
+    external bridge.
+- - connector/display
+  - TFT interface
+  - - J2
+    - R1
+    - R2
+    - R3
+    - R4
+    - R5
+    - R6
+    - R7
+    - R8
+    - R9
+    - R10
+  - Five resistor dividers feed the display connector from CS, SCK, MOSI, A0_DC and RESET.
+- - connector/uart/header
+  - Serial and supply
+  - - J3
+  - J3 exposes SERIAL_TX, SERIAL_RX, +5V and ground. No RS-232 voltage translator appears here.
+- - connector/header/power_data
+  - External H-bridge port
+  - - J4
+    - R11
+    - R12
+    - R13
+    - R14
+  - J4 carries the two PWM signals and enable for the external IBT-2.
+- - analog/divider
+  - Battery sensing
+  - - J1
+    - R15
+    - R16
+  - R15 and R16 divide +BATT into VOLTAGE_SENSE.
+- - connector/header/data
+  - Temperature sensors
+  - - J5
+    - J6
+    - R17
+    - R18
+  - Each of the temperature inputs has a 4.7 kΩ pull-up to 5 V.
+- - connector/header/power_data
+  - Rudder position
+  - - J7
+  - The sensor connection carries +5V, the position signal and ground.
+edges:
+- - 0
+  - 1
+  - Display
+  - /CS
+  - /SCK
+  - /MOSI
+  - /A0_DC
+  - /RESET
+- - 0
+  - 2
+  - Serial
+  - /SERIAL_RX
+  - /SERIAL_TX
+- - 0
+  - 3
+  - Bridge
+  - /H_LPWM
+  - /H_RPWM
+  - /H_ENABLE
+  - /CURRENT_SENSE_1
+  - /CURRENT_SENSE_2
+- - 0
+  - 4
+  - Battery
+  - /VOLTAGE_SENSE
+- - 0
+  - 5
+  - Temperatures
+  - /TEMP_MOTOR
+  - /TEMP_CNTRL
+- - 0
+  - 6
+  - Rudder
+  - /RUDDER_SENSE
+nested:
+  B2:
+  - module: divider
+    label: Logic dividers
+    refs:
+    - R1
+    - R2
+    - R3
+    - R4
+    - R5
+    - R6
+    - R7
+    - R8
+    - R9
+    - R10
+    note: Each line has a 1 kΩ series resistor and 2.2 kΩ to ground.
+  B4:
+  - module: divider
+    label: Current inputs
+    refs:
+    - R11
+    - R12
+    - R13
+    - R14
+    note: Two dividers feed the current sense channels from J4.

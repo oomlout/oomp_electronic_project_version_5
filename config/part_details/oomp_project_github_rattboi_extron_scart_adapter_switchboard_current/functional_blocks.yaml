@@ -1,0 +1,73 @@
+title: switchboard
+family: input_switch
+pattern:
+- board_pattern
+- input
+- switch
+note: Twelve independent switch connections feed a controller module alongside two chain headers.
+check: No further named PCB destinations were found for J17 to J20. Verify the module and chain protocol separately.
+nodes:
+- - controller/esp32
+  - HiLetGo controller
+  - - U1
+  - The module connects to twelve separate switch contacts and two shared signal pairs.
+- - connector/gpio/header
+  - Switch contacts
+  - - J1
+    - J2
+    - J3
+    - J4
+    - J5
+    - J6
+    - J7
+    - J8
+    - J9
+    - J10
+    - J11
+    - J12
+  - Each contact pair connects a distinct controller pin to an external switch and ground.
+- - connector/header/power_data
+  - Powered signal pair
+  - - J13
+    - J16
+  - The two headers share PWR, ground and two signal lines.
+- - connector/header/data
+  - Chain ports
+  - - J14
+    - J15
+  - Chain In and Chain Out share ground and two signals.
+- - connector/header
+  - Single contacts
+  - - J17
+    - J18
+    - J19
+    - J20
+  - Four individual pads have separate single-contact net labels.
+edges:
+- - 0
+  - 1
+  - Switches
+  - Net-(J1-Pad1)
+  - Net-(J2-Pad1)
+  - Net-(J3-Pad1)
+  - Net-(J4-Pad1)
+  - Net-(J5-Pad1)
+  - Net-(J6-Pad1)
+  - Net-(J7-Pad1)
+  - Net-(J8-Pad1)
+  - Net-(J9-Pad1)
+  - Net-(J10-Pad1)
+  - Net-(J11-Pad1)
+  - Net-(J12-Pad1)
+- - 0
+  - 2
+  - Powered pair
+  - PWR
+  - Net-(J13-Pad2)
+  - Net-(J13-Pad3)
+- - 0
+  - 3
+  - Chain
+  - Net-(J14-Pad1)
+  - Net-(J14-Pad3)
+nested: {}

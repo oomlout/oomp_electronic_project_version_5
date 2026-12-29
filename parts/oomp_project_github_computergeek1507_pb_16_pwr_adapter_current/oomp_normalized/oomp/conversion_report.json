@@ -1,0 +1,76 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "8374d50234589366dd7af5569955fe19761739401ec554f3619c7827370f1e77",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-zfo8iaa6\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "9d539c13f22c8cff96fa51d39794a414a8a0702f8427ae1bd49a62a65e992b0d",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-zfo8iaa6\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "54a7b116759fb7d98d310a11b1dc83bd81578316a9f4c767de20c7d8c4aa0ecc",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-zfo8iaa6\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    },
+    "source_eagle.sch": {
+      "sha256": "fa4fb4cedfdb66089c1ebe1f4ad20606deb4dbad09480d9b55ec50b239422c2f",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-zfo8iaa6\\oomp_project_input\\data\\source_eagle.sch"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "dba953a2be8c37d3ce89017a4326feefe58636c4deccfcec97d42345b29d6658",
+    "working.kicad_sch": "58effcdc6737c8aa09aaa5d9824013f3f877b31ed94ccd218adfec8509166976",
+    "working.kicad_pro": "54a7b116759fb7d98d310a11b1dc83bd81578316a9f4c767de20c7d8c4aa0ecc",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 2,
+    "symbols_converted": 0,
+    "symbols_skipped": 2
+  },
+  "footprints": [
+    {
+      "reference": "J1",
+      "source": "TerminalBlock_MetzConnect:TerminalBlock_MetzConnect_Type701_RT11L02HGLU_1x02_P6.35mm_Horizontal",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "TB1",
+      "source": "Barrier_Blocks:BARRIER_BLOCK_1ROW_2POS_P9.5MM",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "TB1"
+      ],
+      "source": "cache:Barrier_Blocks_BARRIER_BLOCK_1ROW_2POS",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J1"
+      ],
+      "source": "cache:Connector_Screw_Terminal_01x02",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 2,
+    "netlist_nets": 2,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

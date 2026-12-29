@@ -1,0 +1,99 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "fd7faac95669affd3d6e356482c6167bad844ef66d60fbdfb032405d75cb9669",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-s22u8tgm\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "c6754820277a921e238a19a3caeb3433e0e83a771b7de4527179c012202f6c73",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-s22u8tgm\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "6854e14c4ed2ad9917477caf5a12dd6a124027c7eeff78e09ebd7560247a0010",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-s22u8tgm\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "26cfe43da9ab66362e5a95c1794ab3eaf12be094c1d3e780c9d29215c5d4e9ea",
+    "working.kicad_sch": "a3c798acdd637e32c7103496de4bd157b162a9768a45cf8ef3511b54711378bd",
+    "working.kicad_pro": "6854e14c4ed2ad9917477caf5a12dd6a124027c7eeff78e09ebd7560247a0010",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 2,
+    "symbols_converted": 0,
+    "symbols_skipped": 5
+  },
+  "footprints": [
+    {
+      "reference": "USB1",
+      "source": "_mykicadlib:USB-A_Plug_THT_U-USBAR04P-M001",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "USB2",
+      "source": "_mykicadlib:USB-A_Receptacle_THT_USB-A-TH_USB-M-40",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "USB2"
+      ],
+      "source": "_mykicadlib:USB-A_Receptacle_THT_905-251A1011D10100",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0101"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#FLG02"
+      ],
+      "source": "power:PWR_FLAG",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "USB1"
+      ],
+      "source": "_mykicadlib:USB-A_Plug_THT_U-USBAR04P-M001",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0107"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 2,
+    "netlist_nets": 5,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/Misaka0x2730/RailLink.git
+upstream_commit: c119ce450d1b288c6161bd9b2cdca6e969b49c87
+upstream_ref: c119ce450d1b288c6161bd9b2cdca6e969b49c87
+upstream_design: hardware-adapter/source/RailLink_Adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Misaka0x2730/RailLink/c119ce450d1b288c6161bd9b2cdca6e969b49c87/hardware-adapter/source/RailLink_Adapter.kicad_pcb
+  sha256: af176e6b4260de6b760688e2c61df5bb79809d7764cd9cc2602dd4b4a0dcb19e
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Misaka0x2730/RailLink/c119ce450d1b288c6161bd9b2cdca6e969b49c87/hardware-adapter/source/RailLink_Adapter.sch
+  sha256: f1d1210c812a3a98d0412805ad352783388800a7827b9f3185a9ba8935e251a7
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Misaka0x2730/RailLink/c119ce450d1b288c6161bd9b2cdca6e969b49c87/hardware-adapter/source/RailLink_Adapter.pro
+  sha256: ae57db10fcf02a6abb51cd59e73e3eac04e418c69ef36d9e125ae41e59ffebcd
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/Misaka0x2730/RailLink/c119ce450d1b288c6161bd9b2cdca6e969b49c87/hardware-adapter/source/RailLink_Adapter-cache.lib
+  sha256: 56cd7002f10d6745f486ca41ca0010c0a5dead8366864e97c690f052d8f1cd47
+- path: upstream/1-LICENCE
+  source_url: https://raw.githubusercontent.com/Misaka0x2730/RailLink/c119ce450d1b288c6161bd9b2cdca6e969b49c87/LICENCE
+  sha256: eeecc593866fa1c3b80189c7e3dc0ceb77740557fa92f81771f891cc54c579cb
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/Misaka0x2730/RailLink/c119ce450d1b288c6161bd9b2cdca6e969b49c87/README.md
+  sha256: 12420482434255b0e7373edd9169a3eaf7265f7bd45ee6adb4bb1c10abc30609
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

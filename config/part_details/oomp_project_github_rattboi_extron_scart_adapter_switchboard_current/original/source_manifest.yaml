@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/rattboi/extron-scart-adapter.git
+upstream_commit: a0f44c16d5cdbea34fb9cc3a2054053ce73e4d98
+upstream_ref: a0f44c16d5cdbea34fb9cc3a2054053ce73e4d98
+upstream_design: esp32-switcher/pcb/switchboard
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/rattboi/extron-scart-adapter/a0f44c16d5cdbea34fb9cc3a2054053ce73e4d98/esp32-switcher/pcb/switchboard.kicad_pcb
+  sha256: 040eb235a1fd657d04648d8308b2fc001a54c2391fc3ddd38fd9c1ed97dfb52d
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/rattboi/extron-scart-adapter/a0f44c16d5cdbea34fb9cc3a2054053ce73e4d98/esp32-switcher/pcb/switchboard.sch
+  sha256: 8c1fe6074b0c61a5d638afba7851be5cd5651f07a3a6bc2ced22530785ccfb41
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/rattboi/extron-scart-adapter/a0f44c16d5cdbea34fb9cc3a2054053ce73e4d98/esp32-switcher/pcb/switchboard.pro
+  sha256: a78ec1575c049813bcfa022fa2ca45cc077fcd311ef8c99e69b1adbed46c4135
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/rattboi/extron-scart-adapter/a0f44c16d5cdbea34fb9cc3a2054053ce73e4d98/esp32-switcher/pcb/switchboard-cache.lib
+  sha256: df4e3285a0f42bfca17665dde2e657a1301105b19ccba0f200155eb6feaf0bd6
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/rattboi/extron-scart-adapter/a0f44c16d5cdbea34fb9cc3a2054053ce73e4d98/README.md
+  sha256: ef0d49393cd752d56d60352c23f085fe05c6011b4f1d3187f7e5addb1b6b1ebb
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/rattboi/extron-scart-adapter/a0f44c16d5cdbea34fb9cc3a2054053ce73e4d98/esp32-switcher/README.md
+  sha256: 4b9cbdd5479c578df367cae7140472af5b510974550d857763b4aa0883c8b202
+- path: upstream/3-license
+  source_url: https://raw.githubusercontent.com/rattboi/extron-scart-adapter/a0f44c16d5cdbea34fb9cc3a2054053ce73e4d98/license
+  sha256: 94e4835c8760715a365cf7ec0c182d97d4d9b0b3538cff1b48eb6401c2888cff
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

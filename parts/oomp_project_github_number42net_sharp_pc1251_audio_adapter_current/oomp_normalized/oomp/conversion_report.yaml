@@ -1,0 +1,90 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: c7d2ff5f850fcf8032afe9c116847237c450199f5308033fe8d373be0d188027
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-y66e2110\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 4039652a72ec49ceec125aada7d4270cf5024b2ac5113299501395da9c3c7e06
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-y66e2110\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: cb16593c4d064b6f6b378e38d680522142ca910097e2732b782a330f03245ed1
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-y66e2110\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: cd2855032c8e1fc423edc86927075292bcde3420308254e9679cf84dc9bfe86d
+  working.kicad_sch: ea15cda361e204fbe7aecd80006718a428934557df54e984608ee7a298ee2bd8
+  working.kicad_pro: cb16593c4d064b6f6b378e38d680522142ca910097e2732b782a330f03245ed1
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 6
+  symbols_converted: 1
+  symbols_skipped: 4
+footprints:
+- reference: R1
+  source: Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: Connector_Audio:Jack_3.5mm_CUI_SJ1-3535NG_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J3
+  source: Connector_Audio:Jack_3.5mm_CUI_SJ1-3535NG_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+- reference: Q1
+  source: Package_TO_SOT_THT:TO-92_Inline
+  status: skipped
+  reason: No approved OOMP match.
+- reference: REF**
+  source: Symbol:OSHW-Logo2_7.3x6mm_SilkScreen
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: Connector_PinHeader_2.54mm:PinHeader_1x11_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_11_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: ffcf39a4-594e-4d7e-b6ef-81aaca462d62
+symbols:
+- references:
+  - R1
+  source: Device:R
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - Q1
+  source: Transistor_BJT:BC327
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: Connector:AudioJack3_SwitchTR
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J3
+  source: Connector:AudioJack3_SwitchTR
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector_Generic:Conn_01x11
+  status: converted
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_11_pin
+  target: OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_11_pin
+  linked_uuid: b11739aa-c51c-404f-8c2e-59cd1b49ab38
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 5
+  netlist_nets: 12
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

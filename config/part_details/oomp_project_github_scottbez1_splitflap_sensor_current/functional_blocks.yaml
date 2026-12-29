@@ -1,0 +1,30 @@
+title: sensor
+family: sensor_magnetic_hall_switch
+pattern:
+- board_pattern
+- sensor
+- magnetic
+- hall_switch
+note: The AH3391Q magnetic switch connects directly to a three-contact port.
+check: The source uses automatic net names. Check pin numbering and external bias before use.
+nodes:
+- - sensor/magnetic/hall_switch
+  - AH3391Q sensor
+  - - U100
+  - The three sensor contacts route directly to P100.
+- - connector/header/power_data
+  - Sensor port
+  - - P100
+  - Each of the three connector contacts has a separate net.
+- - physical/mounting
+  - M4 mounting hole
+  - - H1
+  - H1 is a mounting hole with a numbered pad. Its schematic pin is explicitly unconnected.
+edges:
+- - 0
+  - 1
+  - Sensor
+  - Net-(P100-Pad1)
+  - Net-(P100-Pad2)
+  - Net-(P100-Pad3)
+nested: {}

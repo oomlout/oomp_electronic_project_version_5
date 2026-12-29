@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/CoreElectronics/CE-PiicoDev-Adapter-for-Raspberry-Pi.git
+upstream_commit: 46dac225de1ddcb074ff6a4a7dc9bc8e792e821d
+upstream_ref: 46dac225de1ddcb074ff6a4a7dc9bc8e792e821d
+upstream_design: PCB/PiicoDev-Raspberry-Pi-Adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-PiicoDev-Adapter-for-Raspberry-Pi/46dac225de1ddcb074ff6a4a7dc9bc8e792e821d/PCB/PiicoDev-Raspberry-Pi-Adapter.kicad_pcb
+  sha256: ac1d63e2cb6be61d1c15e8f7a41493bba412010ebefded75033d2573bdb81c11
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-PiicoDev-Adapter-for-Raspberry-Pi/46dac225de1ddcb074ff6a4a7dc9bc8e792e821d/PCB/PiicoDev-Raspberry-Pi-Adapter.sch
+  sha256: d76dad17214772cc01241fdd87fcc677e0bd304ac53c5a633589afc8b4677dac
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-PiicoDev-Adapter-for-Raspberry-Pi/46dac225de1ddcb074ff6a4a7dc9bc8e792e821d/PCB/PiicoDev-Raspberry-Pi-Adapter.pro
+  sha256: ab107969afb34ab42ccee4cabae555a22ed01725aa2986675a9ef693653bb9be
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-PiicoDev-Adapter-for-Raspberry-Pi/46dac225de1ddcb074ff6a4a7dc9bc8e792e821d/PCB/PiicoDev-Raspberry-Pi-Adapter-cache.lib
+  sha256: c60a1d908613a4309334c4876e755aa84c6282ef3feb094528407934f08f3880
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-PiicoDev-Adapter-for-Raspberry-Pi/46dac225de1ddcb074ff6a4a7dc9bc8e792e821d/LICENSE.md
+  sha256: bcfef27ea2201d896509bb069f787c4deb07265e1e79e040287c97498c823aed
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-PiicoDev-Adapter-for-Raspberry-Pi/46dac225de1ddcb074ff6a4a7dc9bc8e792e821d/README.md
+  sha256: b42273354cf758de9f023aa1f22e897aca57ce5ec207ecf48afcad3ecb9b41d7
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

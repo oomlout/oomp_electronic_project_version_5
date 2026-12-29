@@ -1,0 +1,97 @@
+# BulkyMIDI-32 Audio Switch FP1
+
+[Board explorer](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_tebl_bulky_midi_32_bulky_midi_32_audio_switch_fp1_current/board_explorer.html) · [Interactive BOM](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_tebl_bulky_midi_32_bulky_midi_32_audio_switch_fp1_current/data/interactivehtmlbom/ibom.html) · [Schematic](oomp_normalized/presentation/data/generated_data/src/schematic.svg) · [OOBB holder catalogue](https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5)
+
+<!-- oomp:reference:start -->
+## Board reference
+
+[Printable A4](oomp_normalized/presentation/board_reference.pdf) · [All sheets](oomp_normalized/presentation/contact_sheet.pdf) · [Dimensions](oomp_normalized/presentation/images/dimensions_a4.pdf) · [Connector guide](oomp_normalized/presentation/images/pinout.pdf) · [Pin table](oomp_normalized/presentation/pinout.csv) · [Parts list](oomp_normalized/presentation/bom.csv) · [Survey](oomp_normalized/presentation/survey.png) · [AI notes](README_AI.md)
+
+AI-assisted CAD reference. Check connector functions and orientation against the hardware.
+
+| Board | Drawing | Connectors |
+| :---: | :---: | :---: |
+| [![Overview](oomp_normalized/presentation/previews/contact_sheet.webp)](oomp_normalized/presentation/contact_sheet.png) | [![Dimensions](oomp_normalized/presentation/previews/dimensions_a4.webp)](oomp_normalized/presentation/images/dimensions_a4.png) | [![Pinout](oomp_normalized/presentation/previews/pinout.webp)](oomp_normalized/presentation/images/pinout.png) |
+<!-- oomp:reference:end -->
+
+
+## OOMP component placement
+
+[![OOMP component placement](oomp_normalized/presentation/previews/board.webp)](oomp_normalized/presentation/data/generated_data/src/board.png)
+
+## Other board views
+
+| Back placement | Mechanical drawing |
+| :---: | :---: |
+| [![Back placement](oomp_normalized/presentation/previews/board_bottom.webp)](oomp_normalized/presentation/data/generated_data/src/board_bottom.png) | [![Mechanical drawing](oomp_normalized/presentation/previews/board_mechanical.webp)](oomp_normalized/presentation/data/generated_data/src/board_mechanical.png) |
+
+## Component matching
+
+OOMP matched **0 of 4 eligible references (0.0%)**. Those matches cover 0 distinct catalogue entries. The matcher excluded 3 other references. The PCB contains 5 footprints. Assembly placement coverage is unavailable.
+
+### Matched parts
+
+| Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
+| --- | ---: | --- | --- | --- |
+| — | 0 | — | No accepted matches | — |
+
+### Unmatched parts
+
+| Reference | Source value | Footprint | Why the match failed |
+| --- | --- | --- | --- |
+| M1 | Mounting_Pin | mounting:M3_pin | No supported OOMP component family could be inferred. |
+| M2 | Mounting_Pin | mounting:M3_pin | No supported OOMP component family could be inferred. |
+| M3 | Mounting_Pin | mounting:M3_pin | No supported OOMP component family could be inferred. |
+| M4 | Mounting_Pin | mounting:M3_pin | No supported OOMP component family could be inferred. |
+
+[Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
+
+## Conversion and fabrication
+
+Conversion validation **passed**. The netlist check reports that component values/UUIDs and named-net pin memberships match exactly. [Conversion validation](oomp_normalized/oomp/validation.json)
+
+Fabrication outputs have not been generated.
+
+[Original KICAD files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/tebl/BulkyMIDI-32)
+
+
+<!-- square:start -->
+## Inside the board
+
+[board_pattern_non_electrical_mechanical](../board_pattern_non_electrical_mechanical/README.md)
+
+[![Board modules](oomp_normalized/presentation/module_square.svg)](oomp_normalized/presentation/module_square.svg)
+
+[Pattern comparison](oomp_normalized/presentation/pattern.svg) · [Linked KiCad project](oomp_normalized/oomp/working.kicad_pro) · [Model checks](oomp_normalized/oomp/model_references.json)
+
+| Function | Circuit | References |
+|---|---|---|
+| [Grounded mounting positions](oomp_normalized/presentation/modules/B1.svg) | [functional_block_physical_mounting](../functional_block_physical_mounting/README.md) | M1, M2, M3, M4 |
+
+**Legacy conversion notes**
+
+- KiCad reported a board format conversion warning. Check the original zone fills before manufacture.
+- Cache-based schematic translation. Review legacy project settings and text positioning.
+
+[Source at 7e11589d5d](https://github.com/tebl/BulkyMIDI-32/tree/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad) · [Source manifest](../../config/part_details/oomp_project_github_tebl_bulky_midi_32_bulky_midi_32_audio_switch_fp1_current/original/source_manifest.yaml) · [CAD validation](oomp_normalized/oomp/validation.json)
+
+Model registration found 0 placements, 0 missing models and 0 placements to review. 4 footprints remain unmatched.
+
+Original design from [tebl/BulkyMIDI-32](https://github.com/tebl/BulkyMIDI-32). OOMP adds normalized KiCad files, component links, diagrams and analysis. The pinned originals and upstream notices are preserved.
+
+[1-LICENSE](../../config/part_details/oomp_project_github_tebl_bulky_midi_32_bulky_midi_32_audio_switch_fp1_current/original/upstream/1-LICENSE) · [2-README.md](../../config/part_details/oomp_project_github_tebl_bulky_midi_32_bulky_midi_32_audio_switch_fp1_current/original/upstream/2-README.md)
+<!-- square:end -->
+
+<!-- catalogue-blocks:start -->
+## Functional blocks
+
+The audio switch front plate provides four mounting connections to ground. The audio switching circuit is on a separate assembly.
+
+[![Functional overview](oomp_normalized/presentation/functional_blocks.png)](oomp_normalized/presentation/functional_blocks.pdf)
+
+1 blocks · 4 terminals · proposed
+
+[Open locally](oomp_normalized/presentation/functional_blocks.html) · [PDF](oomp_normalized/presentation/functional_blocks.pdf) · [Analysis](oomp_normalized/analysis/functional_blocks.yaml)
+
+Inspect the legacy footprint conversion and zone fill. A net assignment does not establish continuity through mounting hardware. KiCad reported a board format conversion warning. Check the original zone fills before manufacture. Cache-based schematic translation. Review legacy project settings and text positioning.
+<!-- catalogue-blocks:end -->

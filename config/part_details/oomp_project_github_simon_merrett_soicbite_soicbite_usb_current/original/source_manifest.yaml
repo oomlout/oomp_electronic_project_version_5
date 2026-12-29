@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/SimonMerrett/SOICbite.git
+upstream_commit: ef1ad26febff8ace92e256f7026b4203fd2161e5
+upstream_ref: ef1ad26febff8ace92e256f7026b4203fd2161e5
+upstream_design: adaptors/SOICbite_USB/SOICbite_USB
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/SimonMerrett/SOICbite/ef1ad26febff8ace92e256f7026b4203fd2161e5/adaptors/SOICbite_USB/SOICbite_USB.kicad_pcb
+  sha256: 1f7504b80e1105393222154d158c0eff22637bf2f1a0983c59cac832bb3cab31
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/SimonMerrett/SOICbite/ef1ad26febff8ace92e256f7026b4203fd2161e5/adaptors/SOICbite_USB/SOICbite_USB.sch
+  sha256: 989f5abfa8cb8c5cf4eb390a9021dbaa7bb5ded78fa76931bbcb24f457a31500
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/SimonMerrett/SOICbite/ef1ad26febff8ace92e256f7026b4203fd2161e5/adaptors/SOICbite_USB/SOICbite_USB.pro
+  sha256: 89fa55a72e7ff715e2cf991e020aedf8527dfcaf19fd56dddd69eb0267a16e94
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/SimonMerrett/SOICbite/ef1ad26febff8ace92e256f7026b4203fd2161e5/adaptors/SOICbite_USB/SOICbite_USB-cache.lib
+  sha256: 5177a5bb748c6df043e963d75d2f12ac72a78cf698cbf0fb84e71973e3f99a6b
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/SimonMerrett/SOICbite/ef1ad26febff8ace92e256f7026b4203fd2161e5/LICENSE
+  sha256: f075c5857f948a2a8288a1e26a101fad34644c9e33d6476ba2e923b26d0dd75d
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/SimonMerrett/SOICbite/ef1ad26febff8ace92e256f7026b4203fd2161e5/README.md
+  sha256: 21177fa16569e83fe9855090ea3780327d1a761cfbce9f4fd300f4ddb1f74e6e
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/SimonMerrett/SOICbite/ef1ad26febff8ace92e256f7026b4203fd2161e5/adaptors/README.md
+  sha256: 4efbc0d65a3393f009bfb1a20513e4e60622f8872f7795a2c2f65ca021284df1
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

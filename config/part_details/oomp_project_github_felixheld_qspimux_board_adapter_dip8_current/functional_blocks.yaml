@@ -1,0 +1,31 @@
+title: board-adapter-DIP8
+family: interface_bus_adapter
+pattern:
+- board_pattern
+- interface
+- bus_adapter
+note: A passive adapter changes the contact arrangement of a quad serial memory bus. No memory or multiplexer IC
+  is fitted on this board.
+check: Confirm the pin 1 marking and the required supply voltage against the external device.
+nodes:
+- - connector/header/power_data
+  - Dual-row serial memory header
+  - - J102
+  - The eight contacts carry four I/O lines, chip select, clock and both supply connections.
+- - connector/header/power_data
+  - DIP8 contact rows
+  - - J101
+    - J103
+  - J101 carries IO1, IO2, ground and chip select. J103 carries IO0, IO3, clock and VCC.
+edges:
+- - 0
+  - 1
+  - Memory bus
+  - /VCC
+  - /~CS
+  - /IO3_~HOLD
+  - /IO1_DO
+  - /CLK
+  - /IO2_~WP
+  - /IO0_DI
+nested: {}

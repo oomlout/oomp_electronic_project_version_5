@@ -287,14 +287,17 @@ def resume_prior(rows,first):
     put(pending,keys)
     while keys:
         selected=[known[k] for k in keys[:25]]
-        with queue_lock(D,wait=True):
-            for raw in selected:
+        # Keep the supervisor exclusive, but let integration update the ledger
+        # between boards. A long repair batch used to starve the ready queue.
+        for raw in selected:
+            with queue_lock(D,wait=True):
                 if (D/'stop_after_board').exists():return False
                 v=receipt(raw)
                 if v['revision_sha']!=raw['revision_sha'] or v['key']!=raw['key']:raise ValueError('Recovery drift')
                 cli=os.environ.get('KICAD_IMPORT_CLI' if v['path'].endswith('.brd') else 'KICAD_STABLE_CLI')
                 if cli:os.environ['KICAD_CLI']=cli
                 local(v)
+        with queue_lock(D,wait=True):
             # These three checks examine every sealed board across every group.
             shared=None
             for group in sorted({r['batch'] for r in selected}):

@@ -1,0 +1,186 @@
+title: STM32F4_REV2
+family: mcu_stm32
+pattern:
+- board_pattern
+- mcu
+- stm32
+note: An STM32F405 controller combines protected USB, serial expansion and SWD with an onboard buck supply.
+check: Check the two input paths, boot selection and debug port orientation against the original design.
+nodes:
+- - controller/stm32
+  - STM32F405 controller
+  - - U2
+    - SW1
+    - R7
+    - C5
+    - C6
+    - C7
+    - C8
+    - C9
+    - C10
+    - C11
+    - C12
+    - C13
+    - C14
+    - L2
+    - D4
+    - R9
+  - The processor connects USB, UART, I²C, SWD and a status LED.
+- - connector/power
+  - Power inputs
+  - - J1
+    - Q1
+    - D1
+    - F1
+    - FB1
+  - The 12 V terminal path and the 5 V USB diode path meet ahead of F1.
+- - power_supply/switching_converter/buck
+  - MP2359 regulator
+  - - U1
+    - C1
+    - C2
+    - C3
+    - C4
+    - R1
+    - R2
+    - R3
+    - R4
+    - R5
+    - L1
+    - D2
+    - D3
+    - R6
+  - The buck stage produces +3V3 for the logic rail.
+- - connector/usb/micro
+  - Protected USB
+  - - J5
+    - U3
+  - USBLC6-2SC6 connects the connector pair to USB_D+ and USB_D−.
+- - clock/crystal
+  - 16 MHz crystal
+  - - Y1
+    - C15
+    - C16
+    - R8
+  - HSE_OUT connects to the crystal through R8.
+- - connector/i2c/header
+  - I²C header
+  - - J3
+    - R10
+    - R11
+  - Each bus line has a 2.2 kΩ pull-up to +3V3.
+- - connector/uart/header
+  - USART3 header
+  - - J4
+  - J4 exposes USART3 plus the logic rail and return.
+- - connector/debug
+  - SWD port
+  - - J2
+  - J2 exposes SWDIO, SWCLK, SWO and reset.
+- - mechanical/mounting
+  - Grounded mounting pads
+  - - H1
+    - H2
+    - H3
+    - H4
+  - All four mounting pads connect to ground.
+edges:
+- - 0
+  - 2
+  - Supply
+  - +3V3
+- - 1
+  - 2
+  - Input
+  - BUCK_IN
+- - 3
+  - 1
+  - USB supply
+  - +5V
+- - 0
+  - 3
+  - USB
+  - USB_D+
+  - USB_D-
+- - 0
+  - 4
+  - Clock
+  - HSE_IN
+  - HSE_OUT
+- - 0
+  - 5
+  - I²C
+  - I2C1_SDA
+  - I2C1_SCL
+- - 0
+  - 6
+  - Serial
+  - USART3_TX
+  - USART3_RX
+- - 0
+  - 7
+  - Debug
+  - SWCLK
+  - SWDIO
+  - SWO
+  - NRST
+nested:
+  B1:
+  - module: configuration
+    label: Boot selection
+    refs:
+    - SW1
+    - R7
+    note: SW1 selects the BOOT0 level through R7.
+  - module: filter
+    label: Analogue supply
+    refs:
+    - C11
+    - C12
+    - L2
+    note: L2 separates the analogue supply from +3V3.
+  - module: indicator
+    label: Status LED
+    refs:
+    - D4
+    - R9
+    note: LED_STATUS drives a blue LED with a series resistor.
+  - module: bypass
+    label: Supply capacitors
+    refs:
+    - C5
+    - C6
+    - C7
+    - C8
+    - C9
+    - C10
+    - C13
+    - C14
+    note: Six capacitors bypass +3V3. C13 and C14 each connect a separate processor pin to ground.
+  B2:
+  - module: filter
+    label: Fused input
+    refs:
+    - F1
+    - FB1
+    note: The fuse and bead feed BUCK_IN.
+  B3:
+  - module: feedback
+    label: Output feedback
+    refs:
+    - R3
+    - R4
+    - R5
+    note: The divider feeds BUCK_FB.
+  - module: configuration
+    label: Enable divider
+    refs:
+    - R1
+    - R2
+    note: The divider sets BUCK_EN from BUCK_IN.
+  - module: indicator
+    label: Power LED
+    refs:
+    - D3
+    - R6
+    note: A red LED indicates the output rail.

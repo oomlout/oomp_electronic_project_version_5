@@ -1,0 +1,120 @@
+title: Open2327RomAdapter
+family: adapter
+pattern:
+- board_pattern
+- adapter
+note: Proposed from the project description and CAD evidence including CONN_A12. Preliminary roles from component
+  identifiers, pad groups and placement.
+check: Confirm functional roles, device identity and assembly options from the source.
+nodes:
+- - analog/rail_bias
+  - Rail bias
+  - - R1
+  - 10k
+- - analog/rail_bias
+  - Rail bias
+  - - R2
+  - 10k
+- - analog/rail_bias
+  - Rail bias
+  - - R3
+  - 10k
+- - analog/rail_bias
+  - Rail bias
+  - - R4
+  - 10k
+- - configuration/strap
+  - Strap
+  - - JP1
+  - JUMPER_4K_SW
+- - connector/contact
+  - Contact
+  - - P99
+  - OSHW_LOGO
+- - connector/header
+  - Header
+  - - P1
+  - Conn_01x04
+- - test/contact
+  - Contact
+  - - J1
+  - CONN_A12
+- - unresolved/device
+  - Device
+  - - U1
+  - 2364_SOCKET
+- - unresolved/device
+  - Device
+  - - U2
+  - '27128'
+edges:
+- - 3
+  - 4
+  - Net-(J1-Pin_1)
+  - Net-(J1-Pin_1)
+- - 3
+  - 7
+  - Net-(J1-Pin_1)
+  - Net-(J1-Pin_1)
+- - 3
+  - 9
+  - Net-(J1-Pin_1)
+  - Net-(J1-Pin_1)
+- - 4
+  - 8
+  - Net-(JP1-B)
+  - Net-(JP1-B)
+- - 2
+  - 6
+  - Net-(P1-Pin_2)
+  - Net-(P1-Pin_2)
+- - 2
+  - 9
+  - Net-(P1-Pin_2)
+  - Net-(P1-Pin_2)
+- - 1
+  - 6
+  - Net-(P1-Pin_3)
+  - Net-(P1-Pin_3)
+- - 1
+  - 9
+  - Net-(P1-Pin_3)
+  - Net-(P1-Pin_3)
+- - 0
+  - 6
+  - Net-(P1-Pin_4)
+  - Net-(P1-Pin_4)
+- - 0
+  - 9
+  - Net-(P1-Pin_4)
+  - Net-(P1-Pin_4)
+- - 8
+  - 9
+  - 21 nets
+  - Net-(U1-A0)
+  - Net-(U1-A1)
+  - Net-(U1-A10)
+  - Net-(U1-A11)
+  - Net-(U1-A2)
+  - Net-(U1-A3)
+  - Net-(U1-A4)
+  - Net-(U1-A5)
+  - Net-(U1-A6)
+  - Net-(U1-A7)
+  - Net-(U1-A8)
+  - Net-(U1-A9)
+  - Net-(U1-D0)
+  - Net-(U1-D1)
+  - Net-(U1-D2)
+  - Net-(U1-D3)
+  - Net-(U1-D4)
+  - Net-(U1-D5)
+  - Net-(U1-D6)
+  - Net-(U1-D7)
+  - Net-(U1-~{CE})
+nested: {}
+units: {}
+derivation:
+  method: terminal evidence
+  source_key: c4298abcdf92
+  pattern_signal: CONN_A12

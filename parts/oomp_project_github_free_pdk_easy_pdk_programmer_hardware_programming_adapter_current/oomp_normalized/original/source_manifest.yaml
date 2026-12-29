@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/free-pdk/easy-pdk-programmer-hardware.git
+upstream_commit: 9bb62c64328e3968737b244c970d66c3570f6f59
+upstream_ref: 9bb62c64328e3968737b244c970d66c3570f6f59
+upstream_design: adapter-pcbs/kicad-source/programming-adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/free-pdk/easy-pdk-programmer-hardware/9bb62c64328e3968737b244c970d66c3570f6f59/adapter-pcbs/kicad-source/programming-adapter.kicad_pcb
+  sha256: fd0a192032a13e0e4299cd8486a5bec82a26d30a942ca9edfd59dba4d286ddb4
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/free-pdk/easy-pdk-programmer-hardware/9bb62c64328e3968737b244c970d66c3570f6f59/adapter-pcbs/kicad-source/programming-adapter.sch
+  sha256: 27fabb01b722f328d5d9cb665a83920fc146c9589ada03aeb288d58801466a3a
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/free-pdk/easy-pdk-programmer-hardware/9bb62c64328e3968737b244c970d66c3570f6f59/adapter-pcbs/kicad-source/programming-adapter.pro
+  sha256: 890e36f689450cd818cce61f3b5eec5a9a07c9004c502b5aa02a5e8ca3e8a4a0
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/free-pdk/easy-pdk-programmer-hardware/9bb62c64328e3968737b244c970d66c3570f6f59/adapter-pcbs/kicad-source/programming-adapter-cache.lib
+  sha256: 0b616d0a745aaaa743f4e73808ad89d9f9d97c149f3b00abc822064fc2ab5de8
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/free-pdk/easy-pdk-programmer-hardware/9bb62c64328e3968737b244c970d66c3570f6f59/LICENSE
+  sha256: 5d4eb25d495da0b00df5db5d4a51e7b2059854f611d333c24d334ab10667d810
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/free-pdk/easy-pdk-programmer-hardware/9bb62c64328e3968737b244c970d66c3570f6f59/README.md
+  sha256: 39c3871872172295be2da9dda8bd024d46f8779694a36358d16f25a770db03e2
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/free-pdk/easy-pdk-programmer-hardware/9bb62c64328e3968737b244c970d66c3570f6f59/adapter-pcbs/README.md
+  sha256: 0e7ee47418cc42a317a2b015aae63999b108ea679ede6b134e446044c5541097
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

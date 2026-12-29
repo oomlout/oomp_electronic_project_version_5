@@ -6,6 +6,8 @@ Explore open hardware one board at a time. Follow a trace, find a component in t
 
 For local model training, see [KiCad fundamentals and starter workflows](dataset_generator/fundamentals/README.md) and [KiCad with OOMP](boards/kicad_with_oomp/README.md).
 
+To [fill missing studio renders on a GPU computer](BUILDING.md#fill-missing-studio-renders-on-a-gpu-computer), preview with `action_render_run.bat --dry-run`, then run `action_render_run.bat`. Only the finished board PNGs go back into the checkout.
+
 **[Browse all projects](navigation/oomp/project/github/README.md)** · **[Match coverage](report/matching_coverage.md)** · **[Open a board explorer][explorer]** · **[Try an interactive BOM][bom]** · **[Find boards by component][usage]**
 
 [![Eight PCB assemblies rendered together in Blender, with a round Circuit Playground Express on the left, Bus Pirate 5 in the centre and Metro RP2350 on the right](docs/project-gallery.png)](docs/project-gallery.png)

@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/scottbez1/splitflap.git
+upstream_commit: 87b17c531ca57b0bf10e86754e9d6b404b11a131
+upstream_ref: 87b17c531ca57b0bf10e86754e9d6b404b11a131
+upstream_design: electronics/sensor/sensor
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/scottbez1/splitflap/87b17c531ca57b0bf10e86754e9d6b404b11a131/electronics/sensor/sensor.kicad_pcb
+  sha256: 93eac025dfa55a531b62062353749dce198ce5f34f1d8adda65370d2717f307c
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/scottbez1/splitflap/87b17c531ca57b0bf10e86754e9d6b404b11a131/electronics/sensor/sensor.sch
+  sha256: 72cd117f137f50e926060933300423fb0965268e6ea853afd4161cb8453c08ff
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/scottbez1/splitflap/87b17c531ca57b0bf10e86754e9d6b404b11a131/electronics/sensor/sensor.pro
+  sha256: 90a79214957743f110540ed8bf79eedeb11adfa19c850176fd653df9338a0884
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/scottbez1/splitflap/87b17c531ca57b0bf10e86754e9d6b404b11a131/electronics/sensor/sensor-cache.lib
+  sha256: 1818c240885aac5c3a5aa7f592870d06e135b0a4a14abd2dfc474606c79de6dc
+- path: upstream/1-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/scottbez1/splitflap/87b17c531ca57b0bf10e86754e9d6b404b11a131/LICENSE.txt
+  sha256: 565ac5d46931a4f542c995f9643e7899e81602e33018adc85a823962413694fb
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/scottbez1/splitflap/87b17c531ca57b0bf10e86754e9d6b404b11a131/README.md
+  sha256: 7b0eee627ed4c665c597b3607d87a84037a507a6d195897b16f073cde9223d5b
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

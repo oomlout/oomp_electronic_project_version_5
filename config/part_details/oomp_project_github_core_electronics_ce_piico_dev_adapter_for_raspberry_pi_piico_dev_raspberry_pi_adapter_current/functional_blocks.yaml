@@ -1,0 +1,51 @@
+title: PiicoDev Raspberry Pi adapter
+family: piicodev_i2c
+pattern:
+- board_pattern
+- adapter
+- i2c
+note: The four I2C ports share a pair of series resistors with a selectable pull-up network.
+check: Verify pin 1 orientation and the total pull-up load across the connected boards.
+nodes:
+- - connector/header/gpio
+  - Raspberry Pi header
+  - J1
+  - Connects the host GPIO and supply rails.
+- - connector/i2c/piicodev
+  - Four PiicoDev ports
+  - J2 J3 J4 J5
+  - All four ports share one I2C bus.
+- - connector/header/gpio
+  - Prototyping header
+  - J6
+  - Breaks out serial, I2C, SPI, GPIO and power.
+- - communication/i2c/pullups
+  - I2C pull-ups
+  - JP1 R1 R2
+  - The solder jumper connects both bias resistors to +3V3.
+- - communication/i2c/series
+  - Series resistors
+  - R3 R4
+  - Each I2C line passes through a 120 ohm resistor.
+nested: {}
+edges:
+- - 0
+  - 2
+  - GPIO
+  - /TX
+  - /RX
+- - 0
+  - 4
+  - Host
+  - /SDA
+  - /SCL
+- - 4
+  - 1
+  - Bus
+  - /SDA_R
+  - /SCL_R
+- - 3
+  - 1
+  - Pull-ups
+  - /SDA_R
+  - /SCL_R

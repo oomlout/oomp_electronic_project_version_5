@@ -16,6 +16,10 @@ The [shared publication pass](boards/build/catalogue/README.md) follows the indi
 
 ## Render changed matches
 
+For image-only work on a second Windows PC, use [action_render_run.bat](action_render_run.bat). [Setup and options](BUILDING.md#fill-missing-studio-renders-on-a-gpu-computer) · [Discovery](boards/build/render_run/working.py) · [Worker](boards/build/render_run/worker.py)
+
+Preview with `.\action_render_run.bat --dry-run`. Run `.\action_render_run.bat --limit 1` to test the GPU, then repeat without a limit. Each launch rescans board IDs and validates studio PNGs independently of local queues. Inspect `queue.json`, `run.log` and per-board `results.jsonl` under the printed `C:\oomp_board_render\run-*` directory. Only `oomp_normalized/presentation/images/pcb_studio.png` returns to each board. Leave all other updates to the normal regeneration.
+
 `make_all.bat` runs matching with Blender deferred. The match publisher saves `render_pending` in each board’s local `data_not_in_git/published_sha256.json` when the PCB or component placements change. With no render checkpoint it compares the previous match decisions, queuing first matches and changed decisions. A new explanation alone does not trigger Blender.
 
 - `action_render_queued.bat --list` shows pending boards and reasons.

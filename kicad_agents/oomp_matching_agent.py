@@ -1331,6 +1331,16 @@ def _conflicting_package(fields, pcb, proposed):
     """Withhold inferred parts when the physical evidence contradicts the label."""
     sources = [normalize_text(str(name).split(':')[-1])
                for name in (fields['footprint'], pcb.get('library_id', '')) if name]
+    if proposed == KNOWN_PART_ALIASES['lm393']:
+        if (any(re.match(r'^(?:p?dip|tssop|msop|vssop)_?8(?:_|$)', name) for name in sources)
+                or any(p.get('type') == 'thru_hole' for p in pcb.get('pads', []))):
+            return 'LM393 value alone cannot override a package incompatible with SOIC-8.'
+    if re.fullmatch(r'electronic_connector_header_2_54_mm_pitch_through_hole_(?:dual_row_)?\d+_pin', proposed or ''):
+        if any(re.match(r'^pin_?socket_\d+x\d+_p2_54mm(?:_|$)', name) for name in sources):
+            return 'The board uses a pin socket. A pin header alone does not establish the correct mating part.'
+    if (proposed == 'electronic_connector_header_2_54_mm_pitch_through_hole_1_pin'
+            and set(sources) & {'1x01large', '1x01_2_1_mm'}):
+        return 'Oversized single terminal. A one-pin header and a wire connection are not interchangeable.'
     if proposed == 'electronic_diode_schottky_sod_323_bat54w':
         pins = {str(p['number']) for p in pcb.get('pads', []) if p.get('number')}
         if len(pins) > 2 or any(re.search(r'(?:^|_)sot_?23(?:_|$)', n) for n in sources):
@@ -1434,6 +1444,17 @@ def match_component(index, component, overrides=None, blocked=None):
     conflict = _conflicting_package(fields, pcb, proposed_id)
     if conflict:
         result.update(proposed_oomp_id=None, reasons=[conflict])
+        if proposed_id == KNOWN_PART_ALIASES['lm393']:
+            candidate = 'electronic_ic_comparator_dual_differential_comparator_dip_8_texas_instruments_lm393p'
+            pads = pcb.get('pads', [])
+            if (candidate in index.by_id and normalize_text(fields['value']) == 'lm393'
+                    and not fields.get('mpn') and not fields.get('manufacturer')
+                    and normalize_text(pcb.get('library_id', '').split(':')[-1]) == 'dip_8_w7_62mm'
+                    and len(pads) == 8 and all(p.get('type') == 'thru_hole' for p in pads)
+                    and {str(p.get('number')) for p in pads} == set('12345678')):
+                result['inferred'].update(kind='ic', package_size='dip_8')
+                result['candidates'] = [dict(oomp_id=candidate, score=0.0,
+                    reasons=['LM393 family and DIP-8 footprint agree. Verify the manufacturer and ordering suffix.'])]
         return result
 
     from boards.matching.structured.working import exact_order

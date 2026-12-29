@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="14.0000 14.0000 28.2560 28.2560">
+<defs>
+<style>
+.page { fill: var(--brd-page, #FFFFFF); }
+.board { fill: var(--brd-board-fill, #FFFFFF); stroke: var(--brd-board-outline, #000000); stroke-width: 0.35; }
+.edge-cut { fill: none; stroke: var(--brd-board-outline, #000000); stroke-width: 0.25; }
+.component { fill: var(--brd-component-fill, #FFFFFF); stroke: var(--brd-component-outline, #000000); stroke-width: 0.18; }
+.mechanical-pad { fill: var(--brd-page, #FFFFFF); stroke: var(--brd-component-outline, #000000); stroke-width: 0.18; }
+.mounting-hole { fill: var(--brd-page, #FFFFFF); stroke: var(--brd-component-outline, #000000); stroke-width: 0.22; }
+.reference { fill: var(--brd-text, #000000); font-family: Arial, sans-serif; font-size: 0.72px; text-anchor: middle; paint-order: stroke; stroke: var(--brd-plate, #FFFFFF); stroke-width: 0.35px; }
+.indicator-plate { fill: var(--brd-plate, #FFFFFF); fill-opacity: .55; }
+.indicator-text { fill: var(--brd-plate-text, #000000); }
+</style>
+</defs>
+<rect class="page" x="14.0000" y="14.0000" width="28.2560" height="28.2560" />
+<rect class="board" x="20.0000" y="20.0000" width="16.2560" height="16.2560" rx="1.0" />
+<polyline class="edge-cut" points="20.0000,20.0000 36.2560,20.0000" />
+<polyline class="edge-cut" points="20.0000,36.2560 20.0000,20.0000" />
+<polyline class="edge-cut" points="20.0000,36.2560 36.2560,36.2560" />
+<polyline class="edge-cut" points="36.2560,20.0000 36.2560,36.2560" />
+<g class="board-component" data-reference="H1" data-oomp-id="" tabindex="0" transform="translate(24.5720 24.5720) rotate(0.0000)">
+<rect class="component" x="-4.0750" y="-4.0750" width="8.1500" height="8.1500" rx="0.2" />
+</g>
+<g class="board-component" data-reference="P100" data-oomp-id="" tabindex="0" transform="translate(33.2080 33.2080) rotate(90.0000)">
+<rect class="component" x="-1.2750" y="-1.2750" width="2.5500" height="7.6300" rx="0.2" />
+</g>
+<g class="indicator" transform="translate(24.5720 24.5720)"><rect class="indicator-plate" x="-2.5770" y="-0.8948" width="5.1540" height="1.5031" rx="0.0864" stroke="none" /><text class="indicator-text" x="0" y="-0.2756" font-family="Arial, sans-serif" font-size="0.7200" font-weight="bold" text-anchor="middle">H1</text><text class="indicator-text" x="0" y="0.4176" font-family="Arial, sans-serif" font-size="0.4752" text-anchor="middle">MountingHole_Pad</text></g>
+<g class="indicator" transform="translate(30.6680 33.2080)"><rect class="indicator-plate" x="-1.0388" y="-0.7506" width="2.0776" height="1.2608" rx="0.0725" stroke="none" /><text class="indicator-text" x="0" y="-0.2312" font-family="Arial, sans-serif" font-size="0.6039" font-weight="bold" text-anchor="middle">P100</text><text class="indicator-text" x="0" y="0.3503" font-family="Arial, sans-serif" font-size="0.3986" text-anchor="middle">SENSOR</text></g>
+</svg>

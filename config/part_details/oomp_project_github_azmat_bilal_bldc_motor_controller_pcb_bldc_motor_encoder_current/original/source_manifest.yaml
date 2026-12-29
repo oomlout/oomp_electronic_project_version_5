@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/azmat-bilal/bldc_motor_controller_pcb.git
+upstream_commit: ee8133caa957dda887f4f3855280872919aadb35
+upstream_ref: ee8133caa957dda887f4f3855280872919aadb35
+upstream_design: bldc_motor_encoder/bldc_motor_encoder
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/azmat-bilal/bldc_motor_controller_pcb/ee8133caa957dda887f4f3855280872919aadb35/bldc_motor_encoder/bldc_motor_encoder.kicad_pcb
+  sha256: a984aaeb7ef4a77299f21964068c70316bfd39291bab9157ec8ca8bc74132fed
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/azmat-bilal/bldc_motor_controller_pcb/ee8133caa957dda887f4f3855280872919aadb35/bldc_motor_encoder/bldc_motor_encoder.sch
+  sha256: 2f8521728ce5b6f5e8d8e944abb82ea48166a2e15d00bb3778617787759ef61b
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/azmat-bilal/bldc_motor_controller_pcb/ee8133caa957dda887f4f3855280872919aadb35/bldc_motor_encoder/bldc_motor_encoder.pro
+  sha256: 91b3ae38dc8a2439a0be283e34c64be34231d6a9268dcf39742ef3b4e7d4bd89
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/azmat-bilal/bldc_motor_controller_pcb/ee8133caa957dda887f4f3855280872919aadb35/bldc_motor_encoder/bldc_motor_encoder-cache.lib
+  sha256: d4da0b3407b04e8a59ff54f7522318b9b5e044ee5c4fbab28d43cc02f6204905
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/azmat-bilal/bldc_motor_controller_pcb/ee8133caa957dda887f4f3855280872919aadb35/LICENSE
+  sha256: a4b4e718bc43e348efa1489296387bd2a926f29f848ce1c7d77327d6df23cc9d
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/azmat-bilal/bldc_motor_controller_pcb/ee8133caa957dda887f4f3855280872919aadb35/README.md
+  sha256: d0cb7e2687c009e4da45478ae42467e4765bd3eaddc379b08fdc5f94fb71f73f
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -1,0 +1,58 @@
+title: WLED_Controller
+family: lighting_controller
+pattern:
+- board_pattern
+- lighting
+- controller
+note: Proposed from the project description and CAD evidence including SN74AHCT125N. Preliminary roles from component
+  identifiers, pad groups and placement.
+check: Confirm functional roles, device identity and assembly options from the source.
+nodes:
+- - analog/resistor
+  - Resistor
+  - - R1
+  - 330Ω
+- - connector/terminal
+  - Terminal
+  - - J2
+  - Screw_Terminal_01x02
+- - connector/terminal
+  - Terminal
+  - - J1
+  - Screw_Terminal_01x04
+- - power_supply/bypass
+  - Bypass
+  - - C1
+  - 1000µF
+- - unresolved/device
+  - Device
+  - - U2
+  - SN74AHCT125N
+- - unresolved/device
+  - Device
+  - - U1
+  - WeMos D1 mini
+edges:
+- - 2
+  - 4
+  - Net-(J1-Pin_2)
+  - Net-(J1-Pin_2)
+- - 0
+  - 2
+  - Net-(J1-Pin_3)
+  - Net-(J1-Pin_3)
+- - 4
+  - 5
+  - 2 nets
+  - Net-(U1-D3)
+  - Net-(U1-D4)
+- - 0
+  - 4
+  - Net-(U2-4Y)
+  - Net-(U2-4Y)
+nested: {}
+units: {}
+derivation:
+  method: terminal evidence
+  source_key: 11cda595d6c5
+  pattern_signal: SN74AHCT125N

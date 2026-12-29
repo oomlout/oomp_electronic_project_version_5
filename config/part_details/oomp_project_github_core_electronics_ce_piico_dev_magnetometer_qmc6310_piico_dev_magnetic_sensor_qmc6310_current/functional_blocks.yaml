@@ -1,0 +1,76 @@
+title: PiicoDev QMC6310
+family: magnetometer
+pattern:
+- board_pattern
+- sensor
+- magnetic
+- compass
+note: Two PiicoDev sockets and a header share a 3.3 V I²C bus. JP2 sets the pull-up connection. JP1 controls the
+  indicator.
+check: Check the solder bridges before connecting multiple boards in parallel. The source shows the circuit and
+  does not verify the fitted options.
+nodes:
+- - sensor/magnetic/qmc6310
+  - QMC6310
+  - U1 R4 C1 C2 C3
+  - R4 separates the device SDA contact from the external bus. SCL is direct.
+- - connector/i2c/piicodev
+  - PiicoDev sockets
+  - J1 J2
+  - JST SH connectors repeat ground, +3V3, SDA and SCL.
+- - connector/i2c/header
+  - Bus header
+  - J3
+  - J3 exposes the same four signals.
+- - communication/i2c/pullups
+  - Selectable pull-ups
+  - JP2 R2 R3
+  - R2 biases SCL and R3 biases SDA. JP2 connects the bias network to +3V3.
+- - indicator/status/power
+  - Power indicator
+  - D1 R1 JP1
+  - R1 limits LED current. JP1 disconnects the indicator from +3V3.
+edges:
+- - 0
+  - 1
+  - Bus
+  - /SDA
+  - /SCL
+- - 1
+  - 2
+  - Bus
+  - /SDA
+  - /SCL
+- - 3
+  - 1
+  - Bias
+  - /SDA
+  - /SCL
+- - 1
+  - 4
+  - Power
+  - +3V3
+nested:
+  B1:
+  - module: series_resistor
+    label: SDA series resistance
+    refs:
+    - R4
+    note: 120 Ω in the SDA path.
+  - module: bypass
+    label: Supply bypass
+    refs:
+    - C2
+    note: Connected between +3V3 and ground.
+  - module: filter
+    label: Sensor capacitors
+    refs:
+    - C1
+    - C3
+    note: Parallel capacitors on the same local U1 net.
+  B5:
+  - module: enable
+    label: LED link
+    refs:
+    - JP1
+    note: Solder bridge in series with R1.

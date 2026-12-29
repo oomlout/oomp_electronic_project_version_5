@@ -6,6 +6,84 @@ from boards.cad.features.working import fabricated_contact_reason
 
 
 class CatalogueMatching(unittest.TestCase):
+    def test_lm393_through_hole_is_not_soic(self):
+        from kicad_agents.oomp_matching_agent import match_component, KNOWN_PART_ALIASES
+        soic=KNOWN_PART_ALIASES['lm393']
+        dip='electronic_ic_comparator_dual_differential_comparator_dip_8_texas_instruments_lm393p'
+        index=SimpleNamespace(by_id={soic:{},dip:{}})
+        for ref in ('U1','U2'):
+            symbol=dict(library_id='Comparator:LM393',properties={'Value':'LM393','Footprint':'Package_DIP:DIP-8_W7.62mm'})
+            pcb=dict(library_id='Package_DIP:DIP-8_W7.62mm',pads=[dict(number=str(i),type='thru_hole') for i in range(1,9)])
+            component=dict(reference=ref,schematic=dict(units=[symbol]),pcb=pcb)
+            result=match_component(index,component)
+            self.assertFalse(result['accepted'])
+            self.assertIsNone(result['proposed_oomp_id'])
+            self.assertEqual(result['candidates'][0]['oomp_id'],dip)
+            self.assertTrue(match_component(index,component,{ref:dip})['accepted'])
+            pcb['pads'].pop()
+            self.assertFalse(match_component(index,component)['candidates'])
+            pcb['library_id']=symbol['properties']['Footprint']='Package_SO:SOIC-8_3.9x4.9mm_P1.27mm'
+            self.assertFalse(match_component(index,component)['accepted'])
+            pcb['pads']=[dict(number=str(i),type='smd') for i in range(1,9)]
+            self.assertEqual(match_component(index,component)['oomp_id'],soic)
+
+    def test_pin_socket_cannot_accept_generic_pin_header(self):
+        from kicad_agents.oomp_matching_agent import _conflicting_package
+        for name,count in [('PinSocket_2x06_P2.54mm_PMOD','dual_row_12'),('PinSocket_2x02_P2.54mm_Vertical','4')]:
+            part='electronic_connector_header_2_54_mm_pitch_through_hole_'+count+'_pin'
+            self.assertIn('pin socket',_conflicting_package(dict(footprint=''),dict(library_id=name),part))
+            self.assertFalse(_conflicting_package(dict(footprint=''),dict(library_id=name.replace('Socket','Header')),part))
+            self.assertFalse(_conflicting_package(dict(footprint=''),dict(library_id=name),part+'_socket_vendor'))
+
+    def test_oversize_single_terminal_is_not_standard_header(self):
+        from kicad_agents.oomp_matching_agent import _conflicting_package
+        part='electronic_connector_header_2_54_mm_pitch_through_hole_1_pin'
+        for name in ('1X01LARGE','1X01_2_1_MM'):
+            self.assertIn('Oversized',_conflicting_package(dict(footprint=''),dict(library_id=name),part))
+        self.assertFalse(_conflicting_package(dict(footprint=''),dict(library_id='1X01'),part))
+
+    def test_hand_solder_land_pattern_requires_identical_models_and_centres(self):
+        import tempfile
+        from pathlib import Path
+        from kicad_agents import kicad_sexpr as sx
+        from kicad_agents.oomp_assembly import _hand_solder_fit, registration
+        name='electronic_resistor_0603_10000_ohm'
+        def body(identifier,half,model='R.step'):
+            return ['footprint',sx.q(identifier),['layer',sx.q('F.Cu')],
+                    ['pad',sx.q('1'),'smd','rect',['at',str(-half),'0']],
+                    ['pad',sx.q('2'),'smd','rect',['at',str(half),'0']],['model',sx.q(model)]]
+        with tempfile.TemporaryDirectory() as tmp:
+            parts=Path(tmp)
+            def write(kind,fp):
+                path=parts/name/'data/kicad'/kind/(name+'.kicad_mod')
+                path.parent.mkdir(parents=True,exist_ok=True)
+                path.write_text(sx.document(fp),encoding='utf8')
+                return sx.parse(path.read_text('utf8'))
+            machine=write('machine_solder',body(name,.825))
+            write('hand_solder',body(name,.9125))
+            target=body('R_0603_HandSoldering',1.1)
+            with self.assertRaises(ValueError):registration(machine,target,name)
+            self.assertEqual(_hand_solder_fit(parts,name,machine,target)[2],.1875)
+            with self.assertRaises(ValueError):_hand_solder_fit(parts,name,machine,body('R_0603_HandSoldering',1.35))
+            write('hand_solder',body(name,.9125,'other.step'))
+            with self.assertRaises(ValueError):_hand_solder_fit(parts,name,machine,target)
+            write('hand_solder',body(name,.9125))
+            target[3][4][1]='-1'
+            with self.assertRaises(ValueError):_hand_solder_fit(parts,name,machine,target)
+
+    def test_reverse_single_header_requires_reverse_fabrication_outline(self):
+        from kicad_agents.oomp_assembly import registration
+        name='electronic_connector_header_2_54_mm_pitch_through_hole_1_pin'
+        def outline(part,side):
+            points=[(-1.27,-1.27),(-1.27,.635),(-.635,1.27),(1.27,1.27),(1.27,-1.27)]
+            return ['footprint',part,['layer',side+'.Cu'],['pad','1','thru_hole','rect',['at','0','0'],['drill','1']]]+ \
+                [['fp_line',['start',*a],['end',*b],['layer',side+'.Fab']] for a,b in zip(points,points[1:]+points[:1])]
+        master=outline(name,'F')
+        actual=outline('PinHeader_1x01_P2.54mm_Vertical','B')
+        self.assertEqual(registration(master,actual,name),(0j,0,0))
+        actual[-1][-1][1]='F.Fab'
+        with self.assertRaises(ValueError):registration(master,actual,name)
+
     def test_package_contradictions_do_not_accept_exact_value(self):
         from kicad_agents.oomp_matching_agent import match_component,proposed_oomp_id
         for ref,symbol,value,fp,reason in [

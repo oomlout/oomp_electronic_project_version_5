@@ -1,0 +1,63 @@
+title: rgb_oled_0.95in
+family: display_oled
+pattern:
+- board_pattern
+- display
+- oled
+note: A Pmod header connects an RGB OLED and controls its dedicated boost supply.
+check: Confirm the legacy project settings and panel pin numbering before reuse.
+nodes:
+- - display/oled
+  - UG-9664HDDAG01 OLED
+  - - U2
+    - R3
+    - C4
+  - The OLED uses serial clock, data, chip select, reset and data/command lines. R3 and C4 terminate dedicated panel
+    pins.
+- - connector/spi
+  - Pmod interface
+  - - J1
+  - J1 carries SPI signals, the converter enable line and the 3.3 V supply.
+- - power_supply/boost
+  - LMR62014 boost converter
+  - - U1
+    - R1
+    - R2
+    - L1
+    - D1
+    - C1
+    - C2
+    - C3
+  - The inductor and Schottky diode feed the panel rail labelled +15V.
+edges:
+- - 0
+  - 1
+  - SPI
+  - /SCK
+  - /MOSI
+  - /CS
+  - /DC
+  - /RESET
+- - 0
+  - 2
+  - Panel supply
+  - +15V
+- - 1
+  - 2
+  - Enable
+  - /VDDEN
+nested:
+  B3:
+  - module: filter
+    label: Feedback divider
+    refs:
+    - R1
+    - R2
+    - C2
+    note: The feedback node joins both resistors, the capacitor and U1.
+  - module: bypass
+    label: Rail capacitors
+    refs:
+    - C1
+    - C3
+    note: C1 bypasses the input and C3 the boosted rail.

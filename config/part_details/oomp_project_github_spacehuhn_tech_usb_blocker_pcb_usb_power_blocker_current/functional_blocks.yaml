@@ -1,0 +1,24 @@
+title: USB-Power-Blocker
+family: adapter_usb
+pattern:
+- board_pattern
+- adapter
+- usb
+note: The power blocker passes USB data and ground while leaving supply contacts disconnected.
+check: Verify the actual connector pinout. This is not galvanic isolation.
+nodes:
+- - connector/usb
+  - First USB port
+  - - USB1
+  - The copper connects the two data lines and ground.
+- - connector/usb
+  - Second USB port
+  - - USB2
+  - The same three nets appear on USB2. There is no shared VBUS net.
+edges:
+- - 0
+  - 1
+  - Data
+  - /D+
+  - /D-
+nested: {}

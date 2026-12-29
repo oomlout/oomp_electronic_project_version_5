@@ -1,0 +1,143 @@
+title: Switch-N-Sense
+family: power_battery
+pattern:
+- board_pattern
+- power
+- battery
+note: The driver controls two switched high-side paths and a precharge branch. Parallel shunts connect the return
+  rails.
+check: Check switching sequence, external controls and ratings in the source design. This analysis does not establish
+  safe operating limits.
+nodes:
+- - power_supply/battery
+  - BQ76200 gate driver
+  - - U1
+    - C1
+    - C2
+    - C5
+    - R8
+    - R9
+    - R12
+    - R13
+  - U1 connects the three enable signals to gate networks for charge, discharge and precharge.
+- - power_switch/mosfet
+  - Charge and discharge switches
+  - - Q1
+    - Q2
+    - Q3
+    - Q4
+    - R10
+    - R11
+  - Two MOSFET pairs share CHG+ between battery and load.
+- - power_switch/mosfet
+  - Precharge path
+  - - Q5
+    - R5
+    - R6
+    - R7
+  - Q5 connects LOAD+ to three parallel resistors returning to CHG+.
+- - connector/power
+  - Battery and load terminals
+  - - P2
+    - P3
+    - P4
+    - P5
+    - D1
+    - D2
+    - C3
+    - C4
+    - C6
+    - C7
+  - The single-contact terminals expose the battery and load rails.
+- - analog/current_sense
+  - Return shunts
+  - - R1
+    - R2
+  - Two parallel 2 mΩ shunts connect LOAD− to ground.
+- - connector/header/power_data
+  - Switch and sense control
+  - - P6
+    - R14
+    - R15
+    - R16
+    - RT1
+  - P6 exposes enable lines, temperature sensing and rail connections.
+edges:
+- - 0
+  - 1
+  - Gate drives
+  - /CHG_G
+  - /DSG_G
+- - 0
+  - 2
+  - Precharge
+  - /PCHG_G
+- - 1
+  - 2
+  - Charge rail
+  - /CHG+
+- - 1
+  - 3
+  - Power
+  - /BAT+
+  - /LOAD+
+- - 3
+  - 4
+  - Return
+  - /LOAD-
+- - 0
+  - 5
+  - Enables
+  - /CHG_EN
+  - /DSG_EN
+  - /PCHG_EN
+- - 4
+  - 5
+  - Sense
+  - /LOAD-
+nested:
+  B1:
+  - module: filter
+    label: Voltage sense networks
+    refs:
+    - C2
+    - R8
+    - R13
+    - C5
+    note: Separate RC branches connect to BAT+ and LOAD+.
+  B2:
+  - module: switch
+    label: Charge pair
+    refs:
+    - Q1
+    - Q3
+    - R10
+    note: Both gates share CHG_G.
+  - module: switch
+    label: Discharge pair
+    refs:
+    - Q2
+    - Q4
+    - R11
+    note: Both gates share DSG_G.
+  B4:
+  - module: protection
+    label: Transient suppression
+    refs:
+    - D1
+    - D2
+    note: D1 spans the battery rails. D2 spans the load rails.
+  - module: filter
+    label: Capacitor pairs
+    refs:
+    - C3
+    - C4
+    - C6
+    - C7
+    note: Series capacitor pairs span BAT+ to LOAD+ and LOAD+ to LOAD−.
+  B6:
+  - module: sensor
+    label: Temperature sensing
+    refs:
+    - RT1
+    note: RT1 spans two P6 contacts.

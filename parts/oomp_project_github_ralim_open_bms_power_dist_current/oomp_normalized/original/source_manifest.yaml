@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/Ralim/Open-BMS.git
+upstream_commit: 0b4dc80f8bb9b302abc8adb197ef20ba944d12d1
+upstream_ref: 0b4dc80f8bb9b302abc8adb197ef20ba944d12d1
+upstream_design: Electronics/Power Dist/Power Dist
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Ralim/Open-BMS/0b4dc80f8bb9b302abc8adb197ef20ba944d12d1/Electronics/Power%20Dist/Power%20Dist.kicad_pcb
+  sha256: 39a214a72915d177669a890a14d68eb52ca6e7a5f76375596368d725133b02b4
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Ralim/Open-BMS/0b4dc80f8bb9b302abc8adb197ef20ba944d12d1/Electronics/Power%20Dist/Power%20Dist.sch
+  sha256: 9129320ec5ed3bb60018277f187c14e244df6faee42b9019f27ef220c3af7b24
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Ralim/Open-BMS/0b4dc80f8bb9b302abc8adb197ef20ba944d12d1/Electronics/Power%20Dist/Power%20Dist.pro
+  sha256: 41db8436f28ab4055b34251b9617b0afacccf68b71530402cf09f62573045da8
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/Ralim/Open-BMS/0b4dc80f8bb9b302abc8adb197ef20ba944d12d1/Electronics/Power%20Dist/Power%20Dist-cache.lib
+  sha256: 3118c3ab0fbb843b4d87a311173bab3499bc06846578e531b4443044e1c31428
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/Ralim/Open-BMS/0b4dc80f8bb9b302abc8adb197ef20ba944d12d1/LICENSE.md
+  sha256: b05eebde7eb547c2313927bf07352feaa013197499c4ce68d55cc3ff10e6582c
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/Ralim/Open-BMS/0b4dc80f8bb9b302abc8adb197ef20ba944d12d1/README.md
+  sha256: 8dadfc9e9709da6c9434be2250d635690c9624833c2ff4c42890797c51c065a7
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

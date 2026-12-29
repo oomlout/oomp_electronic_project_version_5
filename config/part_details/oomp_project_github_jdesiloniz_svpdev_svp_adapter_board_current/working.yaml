@@ -1,0 +1,497 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: jdesiloniz
+taxonomy_5: svpdev
+project_github_user: jdesiloniz
+project_github_repository: svpdev
+project_github_url: https://github.com/jdesiloniz/svpdev
+project_git_url: https://github.com/jdesiloniz/svpdev.git
+project_git_ref: 043ea7211d2dc416eaf6d826b448f06802f8158a
+project_sparse_checkout: true
+project_version: current
+project_file_folder: boards/svp-adapter-board
+project_file_basename: svp-adapter-board
+project_file_path: boards/svp-adapter-board/svp-adapter-board
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: svp_adapter_board
+taxonomy_7: current
+project_board: svp_adapter_board
+project_board_name: svp-adapter-board
+project_board_url: https://github.com/jdesiloniz/svpdev/blob/043ea7211d2dc416eaf6d826b448f06802f8158a/boards/svp-adapter-board/svp-adapter-board.kicad_pcb
+project_legacy_kicad_sources:
+- boards/svp-adapter-board/svp-adapter-board.pro
+- boards/svp-adapter-board/svp-adapter-board.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - working-cache.lib
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  - upstream/3-README.md
+  - upstream/4-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: 5caa94c04dd5
+  linked_cad: true
+  batch: 11
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 452ae37656d555df2b0dd5f1cc32fecedd4b9d50c682de02b6d71b585b4bcca2
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 11f981c4e299645e63a056fee1b26a9ff667e36c8fdc64e168f34429c2cd8cb8
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: ROM_CONN_COUNTER_CLOCKWISE
+    footprint: Connector_PinSocket_2.54mm:PinSocket_2x22_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_44_pin
+  - reference: U2
+    value: ROM_PINS
+    footprint: svp-adapter-board:VR_ROM_CASTELL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 67.88
+  height: 61.72
+  thickness: 1.6
+  origin:
+  - 47.55
+  - 39.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 67.85
+      - 0.0
+  - - - 0.0
+      - 19.8
+    - - 0.0
+      - 0.0
+  - - - 23.14
+      - 19.8
+    - - 0.0
+      - 19.8
+  - - - 26.21
+      - 33.22
+    - - 26.51
+      - 33.22
+  - - - 26.21
+      - 61.72
+    - - 26.21
+      - 33.22
+  - - - 26.21
+      - 61.72
+    - - 41.81
+      - 61.72
+  - - - 26.51
+      - 23.22
+    - - 23.14
+      - 19.8
+  - - - 26.51
+      - 33.22
+    - - 26.51
+      - 23.22
+  - - - 41.51
+      - 33.22
+    - - 41.51
+      - 23.22
+  - - - 41.81
+      - 33.22
+    - - 41.51
+      - 33.22
+  - - - 41.81
+      - 61.72
+    - - 41.81
+      - 33.22
+  - - - 45.63
+      - 19.8
+    - - 41.51
+      - 23.22
+  - - - 67.85
+      - 0.0
+    - - 67.88
+      - 19.8
+  - - - 67.88
+      - 19.8
+    - - 45.63
+      - 19.8
+  holes: []
+  pins:
+  - reference: U1
+    pin: '1'
+    name: /D4
+    net: /D4
+    description: PCB net, function unverified
+    side: front
+    x: 7.27
+    y: 3.82
+  - reference: U1
+    pin: '2'
+    name: /A18
+    net: /A18
+    description: PCB net, function unverified
+    side: front
+    x: 7.27
+    y: 6.36
+  - reference: U1
+    pin: '3'
+    name: /D12
+    net: /D12
+    description: PCB net, function unverified
+    side: front
+    x: 9.81
+    y: 3.82
+  - reference: U1
+    pin: '4'
+    name: /A17
+    net: /A17
+    description: PCB net, function unverified
+    side: front
+    x: 9.81
+    y: 6.36
+  - reference: U1
+    pin: '5'
+    name: /D5
+    net: /D5
+    description: PCB net, function unverified
+    side: front
+    x: 12.35
+    y: 3.82
+  - reference: U1
+    pin: '6'
+    name: /A7
+    net: /A7
+    description: PCB net, function unverified
+    side: front
+    x: 12.35
+    y: 6.36
+  - reference: U1
+    pin: '7'
+    name: /D13
+    net: /D13
+    description: PCB net, function unverified
+    side: front
+    x: 14.89
+    y: 3.82
+  - reference: U1
+    pin: '8'
+    name: /A6
+    net: /A6
+    description: PCB net, function unverified
+    side: front
+    x: 14.89
+    y: 6.36
+  - reference: U1
+    pin: '9'
+    name: /D6
+    net: /D6
+    description: PCB net, function unverified
+    side: front
+    x: 17.43
+    y: 3.82
+  - reference: U1
+    pin: '10'
+    name: /A5
+    net: /A5
+    description: PCB net, function unverified
+    side: front
+    x: 17.43
+    y: 6.36
+  - reference: U1
+    pin: '11'
+    name: /D14
+    net: /D14
+    description: PCB net, function unverified
+    side: front
+    x: 19.97
+    y: 3.82
+  - reference: U1
+    pin: '12'
+    name: /A4
+    net: /A4
+    description: PCB net, function unverified
+    side: front
+    x: 19.97
+    y: 6.36
+  - reference: U1
+    pin: '13'
+    name: /D7
+    net: /D7
+    description: PCB net, function unverified
+    side: front
+    x: 22.51
+    y: 3.82
+  - reference: U1
+    pin: '14'
+    name: /D15
+    net: /D15
+    description: PCB net, function unverified
+    side: front
+    x: 22.51
+    y: 6.36
+  - reference: U1
+    pin: '15'
+    name: /A3
+    net: /A3
+    description: PCB net, function unverified
+    side: front
+    x: 25.05
+    y: 3.82
+  - reference: U1
+    pin: '16'
+    name: /A2
+    net: /A2
+    description: PCB net, function unverified
+    side: front
+    x: 25.05
+    y: 6.36
+  - reference: U1
+    pin: '17'
+    name: /BYTE#
+    net: /BYTE#
+    description: PCB net, function unverified
+    side: front
+    x: 27.59
+    y: 3.82
+  - reference: U1
+    pin: '18'
+    name: /A1
+    net: /A1
+    description: PCB net, function unverified
+    side: front
+    x: 27.59
+    y: 6.36
+  - reference: U1
+    pin: '19'
+    name: /A16
+    net: /A16
+    description: PCB net, function unverified
+    side: front
+    x: 30.13
+    y: 3.82
+  - reference: U1
+    pin: '20'
+    name: /A0
+    net: /A0
+    description: PCB net, function unverified
+    side: front
+    x: 30.13
+    y: 6.36
+  - reference: U1
+    pin: '21'
+    name: /A15
+    net: /A15
+    description: PCB net, function unverified
+    side: front
+    x: 32.67
+    y: 3.82
+  - reference: U1
+    pin: '22'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 32.67
+    y: 6.36
+  - reference: U1
+    pin: '23'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 35.21
+    y: 3.82
+  - reference: U1
+    pin: '24'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 35.21
+    y: 6.36
+  - reference: U1
+    pin: '25'
+    name: /OE#
+    net: /OE#
+    description: PCB net, function unverified
+    side: front
+    x: 37.75
+    y: 3.82
+  - reference: U1
+    pin: '26'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 37.75
+    y: 6.36
+  - reference: U1
+    pin: '27'
+    name: /D0
+    net: /D0
+    description: PCB net, function unverified
+    side: front
+    x: 40.29
+    y: 3.82
+  - reference: U1
+    pin: '28'
+    name: /A14
+    net: /A14
+    description: PCB net, function unverified
+    side: front
+    x: 40.29
+    y: 6.36
+  - reference: U1
+    pin: '29'
+    name: /D8
+    net: /D8
+    description: PCB net, function unverified
+    side: front
+    x: 42.83
+    y: 3.82
+  - reference: U1
+    pin: '30'
+    name: /A13
+    net: /A13
+    description: PCB net, function unverified
+    side: front
+    x: 42.83
+    y: 6.36
+  - reference: U1
+    pin: '31'
+    name: /D1
+    net: /D1
+    description: PCB net, function unverified
+    side: front
+    x: 45.37
+    y: 3.82
+  - reference: U1
+    pin: '32'
+    name: /A12
+    net: /A12
+    description: PCB net, function unverified
+    side: front
+    x: 45.37
+    y: 6.36
+  - reference: U1
+    pin: '33'
+    name: /D9
+    net: /D9
+    description: PCB net, function unverified
+    side: front
+    x: 47.91
+    y: 3.82
+  - reference: U1
+    pin: '34'
+    name: /A11
+    net: /A11
+    description: PCB net, function unverified
+    side: front
+    x: 47.91
+    y: 6.36
+  - reference: U1
+    pin: '35'
+    name: /D2
+    net: /D2
+    description: PCB net, function unverified
+    side: front
+    x: 50.45
+    y: 3.82
+  - reference: U1
+    pin: '36'
+    name: /A10
+    net: /A10
+    description: PCB net, function unverified
+    side: front
+    x: 50.45
+    y: 6.36
+  - reference: U1
+    pin: '37'
+    name: /D10
+    net: /D10
+    description: PCB net, function unverified
+    side: front
+    x: 52.99
+    y: 3.82
+  - reference: U1
+    pin: '38'
+    name: /A9
+    net: /A9
+    description: PCB net, function unverified
+    side: front
+    x: 52.99
+    y: 6.36
+  - reference: U1
+    pin: '39'
+    name: /D3
+    net: /D3
+    description: PCB net, function unverified
+    side: front
+    x: 55.53
+    y: 3.82
+  - reference: U1
+    pin: '40'
+    name: /A8
+    net: /A8
+    description: PCB net, function unverified
+    side: front
+    x: 55.53
+    y: 6.36
+  - reference: U1
+    pin: '41'
+    name: /D11
+    net: /D11
+    description: PCB net, function unverified
+    side: front
+    x: 58.07
+    y: 3.82
+  - reference: U1
+    pin: '42'
+    name: /A19
+    net: /A19
+    description: PCB net, function unverified
+    side: front
+    x: 58.07
+    y: 6.36
+  - reference: U1
+    pin: '43'
+    name: /CS#
+    net: /CS#
+    description: Chip select (inferred)
+    side: front
+    x: 60.61
+    y: 3.82
+  - reference: U1
+    pin: '44'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 60.61
+    y: 6.36
+# END generated CAD

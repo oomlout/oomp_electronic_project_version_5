@@ -1,0 +1,585 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: f2daz
+taxonomy_5: wled_pcb_d1_mini
+project_github_user: f2daz
+project_github_repository: WLED_PCB_D1_Mini
+project_github_url: https://github.com/f2daz/WLED_PCB_D1_Mini
+project_git_url: https://github.com/f2daz/WLED_PCB_D1_Mini.git
+project_git_ref: 5fc3f6d5cbd09911925cd97d880d40ea84721bcb
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: WLED_Controller
+project_file_path: WLED_Controller
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: wled_controller
+taxonomy_7: current
+project_board: wled_controller
+project_board_name: WLED_Controller
+project_board_url: https://github.com/f2daz/WLED_PCB_D1_Mini/blob/5fc3f6d5cbd09911925cd97d880d40ea84721bcb/WLED_Controller.kicad_pcb
+project_legacy_kicad_sources:
+- WLED_Controller.pro
+- WLED_Controller.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - working-cache.lib
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - The authored symbol cache comes from an earlier commit with identical PCB, schematic and project bytes. See
+    its separate source URL.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: 11cda595d6c5
+  linked_cad: true
+  batch: 8
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 37073710d2abee3b9dc2d3492fb29b72476243915c795f49a09136be2f891cdd
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: fe4edab2bcf672b1ec5a505034a702d3026a504d9fdd41f3efa93462ebf360eb
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 1000µF
+    footprint: Capacitor_THT:C_Radial_D10.0mm_H20.0mm_P5.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 330Ω
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: SN74AHCT125N
+    footprint: Package_DIP:DIP-14_W7.62mm_LongPads
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Screw_Terminal_01x04
+    footprint: TerminalBlock:TerminalBlock_bornier-4_P5.08mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Screw_Terminal_01x02
+    footprint: TerminalBlock:TerminalBlock_bornier-2_P5.08mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: WeMos D1 mini
+    footprint: Module:WEMOS_D1_mini_light
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 49.53
+  height: 35.56
+  thickness: 1.6
+  origin:
+  - 88.9
+  - 59.69
+  outline:
+  - - - 0.0
+      - 1.27
+    - - 0.0
+      - 1.27
+    - - 0.0043
+      - 1.1651
+    - - 0.0173
+      - 1.061
+    - - 0.0389
+      - 0.9582
+    - - 0.0688
+      - 0.8576
+    - - 0.107
+      - 0.7598
+    - - 0.1531
+      - 0.6655
+    - - 0.2068
+      - 0.5754
+    - - 0.2678
+      - 0.4899
+    - - 0.3356
+      - 0.4099
+    - - 0.4099
+      - 0.3356
+    - - 0.4899
+      - 0.2678
+    - - 0.5754
+      - 0.2068
+    - - 0.6655
+      - 0.1531
+    - - 0.7598
+      - 0.107
+    - - 0.8576
+      - 0.0688
+    - - 0.9582
+      - 0.0389
+    - - 1.061
+      - 0.0173
+    - - 1.1651
+      - 0.0043
+    - - 1.27
+      - 0.0
+    - - 1.27
+      - 0.0
+  - - - 0.0
+      - 34.29
+    - - 0.0
+      - 1.27
+  - - - 1.27
+      - 0.0
+    - - 5.08
+      - 0.0
+  - - - 1.27
+      - 35.56
+    - - 1.27
+      - 35.56
+    - - 1.1651
+      - 35.5557
+    - - 1.061
+      - 35.5427
+    - - 0.9582
+      - 35.5211
+    - - 0.8576
+      - 35.4912
+    - - 0.7598
+      - 35.453
+    - - 0.6655
+      - 35.4069
+    - - 0.5754
+      - 35.3532
+    - - 0.4899
+      - 35.2922
+    - - 0.4099
+      - 35.2244
+    - - 0.3356
+      - 35.1501
+    - - 0.2678
+      - 35.0701
+    - - 0.2068
+      - 34.9846
+    - - 0.1531
+      - 34.8945
+    - - 0.107
+      - 34.8002
+    - - 0.0688
+      - 34.7024
+    - - 0.0389
+      - 34.6018
+    - - 0.0173
+      - 34.499
+    - - 0.0043
+      - 34.3949
+    - - 0.0
+      - 34.29
+    - - 0.0
+      - 34.29
+  - - - 5.08
+      - 0.0
+    - - 5.08
+      - 0.0
+    - - 5.1849
+      - 0.0043
+    - - 5.289
+      - 0.0173
+    - - 5.3918
+      - 0.0389
+    - - 5.4924
+      - 0.0688
+    - - 5.5902
+      - 0.107
+    - - 5.6845
+      - 0.1531
+    - - 5.7746
+      - 0.2068
+    - - 5.8601
+      - 0.2678
+    - - 5.9401
+      - 0.3356
+    - - 6.0144
+      - 0.4099
+    - - 6.0822
+      - 0.4899
+    - - 6.1432
+      - 0.5754
+    - - 6.1969
+      - 0.6655
+    - - 6.243
+      - 0.7598
+    - - 6.2812
+      - 0.8576
+    - - 6.3111
+      - 0.9582
+    - - 6.3327
+      - 1.061
+    - - 6.3457
+      - 1.1651
+    - - 6.35
+      - 1.27
+    - - 6.35
+      - 1.27
+  - - - 6.35
+      - 1.27
+    - - 6.35
+      - 6.35
+  - - - 7.62
+      - 7.62
+    - - 7.62
+      - 7.62
+    - - 7.5151
+      - 7.6157
+    - - 7.411
+      - 7.6027
+    - - 7.3082
+      - 7.5811
+    - - 7.2076
+      - 7.5512
+    - - 7.1098
+      - 7.513
+    - - 7.0155
+      - 7.4669
+    - - 6.9254
+      - 7.4132
+    - - 6.8399
+      - 7.3522
+    - - 6.7599
+      - 7.2844
+    - - 6.6856
+      - 7.2101
+    - - 6.6178
+      - 7.1301
+    - - 6.5568
+      - 7.0446
+    - - 6.5031
+      - 6.9545
+    - - 6.457
+      - 6.8602
+    - - 6.4188
+      - 6.7624
+    - - 6.3889
+      - 6.6618
+    - - 6.3673
+      - 6.559
+    - - 6.3543
+      - 6.4549
+    - - 6.35
+      - 6.35
+    - - 6.35
+      - 6.35
+  - - - 7.62
+      - 7.62
+    - - 20.32
+      - 7.62
+  - - - 21.59
+      - 1.27
+    - - 21.59
+      - 1.27
+    - - 21.5943
+      - 1.1651
+    - - 21.6073
+      - 1.061
+    - - 21.6289
+      - 0.9582
+    - - 21.6588
+      - 0.8576
+    - - 21.697
+      - 0.7598
+    - - 21.7431
+      - 0.6655
+    - - 21.7968
+      - 0.5754
+    - - 21.8578
+      - 0.4899
+    - - 21.9256
+      - 0.4099
+    - - 21.9999
+      - 0.3356
+    - - 22.0799
+      - 0.2678
+    - - 22.1654
+      - 0.2068
+    - - 22.2555
+      - 0.1531
+    - - 22.3498
+      - 0.107
+    - - 22.4476
+      - 0.0688
+    - - 22.5482
+      - 0.0389
+    - - 22.651
+      - 0.0173
+    - - 22.7551
+      - 0.0043
+    - - 22.86
+      - 0.0
+    - - 22.86
+      - 0.0
+  - - - 21.59
+      - 6.35
+    - - 21.59
+      - 6.35
+    - - 21.5857
+      - 6.4549
+    - - 21.5727
+      - 6.559
+    - - 21.5511
+      - 6.6618
+    - - 21.5212
+      - 6.7624
+    - - 21.483
+      - 6.8602
+    - - 21.4369
+      - 6.9545
+    - - 21.3832
+      - 7.0446
+    - - 21.3222
+      - 7.1301
+    - - 21.2544
+      - 7.2101
+    - - 21.1801
+      - 7.2844
+    - - 21.1001
+      - 7.3522
+    - - 21.0146
+      - 7.4132
+    - - 20.9245
+      - 7.4669
+    - - 20.8302
+      - 7.513
+    - - 20.7324
+      - 7.5512
+    - - 20.6318
+      - 7.5811
+    - - 20.529
+      - 7.6027
+    - - 20.4249
+      - 7.6157
+    - - 20.32
+      - 7.62
+    - - 20.32
+      - 7.62
+  - - - 21.59
+      - 6.35
+    - - 21.59
+      - 1.27
+  - - - 22.86
+      - 0.0
+    - - 46.99
+      - 0.0
+  - - - 46.99
+      - 0.0
+    - - 48.26
+      - 0.0
+  - - - 46.99
+      - 35.56
+    - - 1.27
+      - 35.56
+  - - - 48.26
+      - 0.0
+    - - 48.26
+      - 0.0
+    - - 48.3649
+      - 0.0043
+    - - 48.469
+      - 0.0173
+    - - 48.5718
+      - 0.0389
+    - - 48.6724
+      - 0.0688
+    - - 48.7702
+      - 0.107
+    - - 48.8645
+      - 0.1531
+    - - 48.9546
+      - 0.2068
+    - - 49.0401
+      - 0.2678
+    - - 49.1201
+      - 0.3356
+    - - 49.1944
+      - 0.4099
+    - - 49.2622
+      - 0.4899
+    - - 49.3232
+      - 0.5754
+    - - 49.3769
+      - 0.6655
+    - - 49.423
+      - 0.7598
+    - - 49.4612
+      - 0.8576
+    - - 49.4911
+      - 0.9582
+    - - 49.5127
+      - 1.061
+    - - 49.5257
+      - 1.1651
+    - - 49.53
+      - 1.27
+    - - 49.53
+      - 1.27
+  - - - 48.26
+      - 35.56
+    - - 46.99
+      - 35.56
+  - - - 49.53
+      - 1.27
+    - - 49.53
+      - 34.29
+  - - - 49.53
+      - 34.29
+    - - 49.53
+      - 34.29
+    - - 49.5257
+      - 34.3949
+    - - 49.5127
+      - 34.499
+    - - 49.4911
+      - 34.6018
+    - - 49.4612
+      - 34.7024
+    - - 49.423
+      - 34.8002
+    - - 49.3769
+      - 34.8945
+    - - 49.3232
+      - 34.9846
+    - - 49.2622
+      - 35.0701
+    - - 49.1944
+      - 35.1501
+    - - 49.1201
+      - 35.2244
+    - - 49.0401
+      - 35.2922
+    - - 48.9546
+      - 35.3532
+    - - 48.8645
+      - 35.4069
+    - - 48.7702
+      - 35.453
+    - - 48.6724
+      - 35.4912
+    - - 48.5718
+      - 35.5211
+    - - 48.469
+      - 35.5427
+    - - 48.3649
+      - 35.5557
+    - - 48.26
+      - 35.56
+    - - 48.26
+      - 35.56
+  holes:
+  - reference: REF**
+    role: mounting
+    x: 35.56
+    y: 3.81
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: REF**
+    role: mounting
+    x: 35.56
+    y: 31.75
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: REF**
+    role: mounting
+    x: 3.81
+    y: 31.75
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: REF**
+    role: mounting
+    x: 3.81
+    y: 3.81
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 43.18
+    y: 3.81
+  - reference: J1
+    pin: '2'
+    name: Net-(J1-Pad2)
+    net: Net-(J1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 43.18
+    y: 8.89
+  - reference: J1
+    pin: '3'
+    name: Net-(J1-Pad3)
+    net: Net-(J1-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 43.18
+    y: 13.97
+  - reference: J1
+    pin: '4'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 43.18
+    y: 19.05
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 43.18
+    y: 26.67
+  - reference: J2
+    pin: '2'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 43.18
+    y: 31.75
+# END generated CAD

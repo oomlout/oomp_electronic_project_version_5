@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/MickMad/HiFiAudioCodecModule.git
+upstream_commit: d657f18d5f5902ce40647446b40a03cc39384498
+upstream_ref: d657f18d5f5902ce40647446b40a03cc39384498
+upstream_design: kicad/HiFiAudioCodecModule
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/MickMad/HiFiAudioCodecModule/d657f18d5f5902ce40647446b40a03cc39384498/kicad/HiFiAudioCodecModule.kicad_pcb
+  sha256: b200bd2631d0d4735e718dd6ff88ce2cbed8048c8c34bf3e8a3ebb3f296e92a6
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/MickMad/HiFiAudioCodecModule/d657f18d5f5902ce40647446b40a03cc39384498/kicad/HiFiAudioCodecModule.sch
+  sha256: 8bace32fa034234972c6ab467a19326e6cbf3c9352957c1801b1c3df841ebd77
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/MickMad/HiFiAudioCodecModule/d657f18d5f5902ce40647446b40a03cc39384498/kicad/HiFiAudioCodecModule.pro
+  sha256: 622752765f2e4bb067bf0bc2a8fb53aa031019da4c5ab854a46f119385abbb3c
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/MickMad/HiFiAudioCodecModule/d657f18d5f5902ce40647446b40a03cc39384498/kicad/HiFiAudioCodecModule-cache.lib
+  sha256: f4b0ca3dfee50078b591f26f99a0d87bcbd9e0e5d1a3a7ffcd2b42c2edd7702c
+- path: upstream/1-LICENCE.txt
+  source_url: https://raw.githubusercontent.com/MickMad/HiFiAudioCodecModule/d657f18d5f5902ce40647446b40a03cc39384498/LICENCE.txt
+  sha256: 60142a73e57a208d178a74fd43ad37badaa95d552108c13c614d8c1e26c4c366
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/MickMad/HiFiAudioCodecModule/d657f18d5f5902ce40647446b40a03cc39384498/README.md
+  sha256: b5a332ecdbe3536590ded500b0ae91e92bbc911b32cae3787017b3642344095e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

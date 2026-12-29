@@ -1,0 +1,27 @@
+title: SOICbite_USB
+family: adapter_usb
+pattern:
+- board_pattern
+- adapter
+- usb
+note: A Micro USB connector fans out to a two-row IDC and a five-contact header.
+check: Verify contact orientation before connecting a fixture.
+nodes:
+- - connector/usb/micro
+  - Micro USB
+  - - J1
+  - J1 exposes the USB pair, ID, +5V and ground.
+- - connector/header/power_data
+  - IDC and header
+  - - J2
+    - J3
+  - Both ports share the same USB and ID lines.
+edges:
+- - 0
+  - 1
+  - USB
+  - /USB+
+  - /USB-
+  - /USB_ID
+  - +5V
+nested: {}

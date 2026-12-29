@@ -1,0 +1,319 @@
+title: programming-adapter
+family: programming_adapter
+pattern:
+- board_pattern
+- programming
+- adapter
+note: Proposed from the project description and CAD evidence including Conn_01x08. Preliminary roles from component
+  identifiers, pad groups and placement.
+check: Confirm functional roles, device identity and assembly options from the source.
+nodes:
+- - connector/header
+  - Header
+  - - J1
+  - Conn_01x08
+- - connector/header
+  - Header
+  - - J10
+  - Conn_01x08
+- - connector/header
+  - Header
+  - - J11
+  - Conn_01x08
+- - connector/header
+  - Header
+  - - J12
+  - Conn_01x08
+- - connector/header
+  - Header
+  - - J13
+  - Conn_01x08
+- - connector/header
+  - Header
+  - - J14
+  - Conn_01x08
+- - connector/header
+  - Header
+  - - J15
+  - Conn_01x08
+- - connector/header
+  - Header
+  - - J16
+  - Conn_01x08
+- - connector/header
+  - Header
+  - - J17
+  - Conn_01x08
+- - connector/header
+  - Header
+  - - J18
+  - Conn_01x08
+- - connector/header
+  - Header
+  - - J19
+  - Conn_01x08
+- - connector/header
+  - Header
+  - - J2
+  - Conn_01x08
+- - connector/header
+  - Header
+  - - J20
+  - Conn_01x08
+- - connector/header
+  - Header
+  - - J21
+  - Conn_01x08
+- - connector/header
+  - Header
+  - - J22
+  - Conn_01x08
+- - connector/header
+  - Header
+  - - J23
+  - Conn_01x08
+- - connector/header
+  - Header
+  - - J24
+  - Conn_01x08
+- - connector/header
+  - Header
+  - - J25
+  - Conn_01x08
+- - connector/header
+  - Header
+  - - J26
+  - Conn_01x08
+- - connector/header
+  - Header
+  - - J27
+  - Conn_01x08
+- - connector/header
+  - Header
+  - - J28
+  - Conn_01x08
+- - connector/header
+  - Header
+  - - J3
+  - Conn_01x08
+- - connector/header
+  - Header
+  - - J4
+  - Conn_01x08
+- - connector/header
+  - Header
+  - - J5
+  - Conn_01x08
+- - connector/header
+  - Header
+  - - J6
+  - Conn_01x08
+- - connector/header
+  - Header
+  - - J7
+  - Conn_01x08
+- - connector/header
+  - Header
+  - - J8
+  - Conn_01x08
+- - connector/header
+  - Header
+  - - J9
+  - Conn_01x08
+edges:
+- - 13
+  - 17
+  - 2 nets
+  - /GND1
+  - /MOSI
+- - 14
+  - 18
+  - 2 nets
+  - /GND2
+  - /PA4
+- - 17
+  - 19
+  - /ICPCK1
+  - /ICPCK1
+- - 18
+  - 20
+  - /ICPCK2
+  - /ICPCK2
+- - 13
+  - 15
+  - /ICPDA1
+  - /ICPDA1
+- - 16
+  - 20
+  - 2 nets
+  - /ICPDA2
+  - /Vdd2
+- - 15
+  - 19
+  - 2 nets
+  - /VPP1
+  - /Vdd1
+- - 14
+  - 16
+  - /Vpp2
+  - /Vpp2
+- - 0
+  - 21
+  - 8 nets
+  - Net-(J1-Pin_1)
+  - Net-(J1-Pin_2)
+  - Net-(J1-Pin_3)
+  - Net-(J1-Pin_4)
+  - Net-(J1-Pin_5)
+  - Net-(J1-Pin_6)
+  - Net-(J1-Pin_7)
+  - Net-(J1-Pin_8)
+- - 1
+  - 24
+  - 8 nets
+  - Net-(J10-Pin_1)
+  - Net-(J10-Pin_2)
+  - Net-(J10-Pin_3)
+  - Net-(J10-Pin_4)
+  - Net-(J10-Pin_5)
+  - Net-(J10-Pin_6)
+  - Net-(J10-Pin_7)
+  - Net-(J10-Pin_8)
+- - 1
+  - 26
+  - 8 nets
+  - Net-(J10-Pin_1)
+  - Net-(J10-Pin_2)
+  - Net-(J10-Pin_3)
+  - Net-(J10-Pin_4)
+  - Net-(J10-Pin_5)
+  - Net-(J10-Pin_6)
+  - Net-(J10-Pin_7)
+  - Net-(J10-Pin_8)
+- - 2
+  - 4
+  - 8 nets
+  - Net-(J11-Pin_1)
+  - Net-(J11-Pin_2)
+  - Net-(J11-Pin_3)
+  - Net-(J11-Pin_4)
+  - Net-(J11-Pin_5)
+  - Net-(J11-Pin_6)
+  - Net-(J11-Pin_7)
+  - Net-(J11-Pin_8)
+- - 2
+  - 6
+  - 8 nets
+  - Net-(J11-Pin_1)
+  - Net-(J11-Pin_2)
+  - Net-(J11-Pin_3)
+  - Net-(J11-Pin_4)
+  - Net-(J11-Pin_5)
+  - Net-(J11-Pin_6)
+  - Net-(J11-Pin_7)
+  - Net-(J11-Pin_8)
+- - 2
+  - 8
+  - 8 nets
+  - Net-(J11-Pin_1)
+  - Net-(J11-Pin_2)
+  - Net-(J11-Pin_3)
+  - Net-(J11-Pin_4)
+  - Net-(J11-Pin_5)
+  - Net-(J11-Pin_6)
+  - Net-(J11-Pin_7)
+  - Net-(J11-Pin_8)
+- - 2
+  - 10
+  - 8 nets
+  - Net-(J11-Pin_1)
+  - Net-(J11-Pin_2)
+  - Net-(J11-Pin_3)
+  - Net-(J11-Pin_4)
+  - Net-(J11-Pin_5)
+  - Net-(J11-Pin_6)
+  - Net-(J11-Pin_7)
+  - Net-(J11-Pin_8)
+- - 3
+  - 5
+  - 8 nets
+  - Net-(J12-Pin_1)
+  - Net-(J12-Pin_2)
+  - Net-(J12-Pin_3)
+  - Net-(J12-Pin_4)
+  - Net-(J12-Pin_5)
+  - Net-(J12-Pin_6)
+  - Net-(J12-Pin_7)
+  - Net-(J12-Pin_8)
+- - 3
+  - 7
+  - 8 nets
+  - Net-(J12-Pin_1)
+  - Net-(J12-Pin_2)
+  - Net-(J12-Pin_3)
+  - Net-(J12-Pin_4)
+  - Net-(J12-Pin_5)
+  - Net-(J12-Pin_6)
+  - Net-(J12-Pin_7)
+  - Net-(J12-Pin_8)
+- - 9
+  - 12
+  - 8 nets
+  - Net-(J18-Pin_1)
+  - Net-(J18-Pin_2)
+  - Net-(J18-Pin_3)
+  - Net-(J18-Pin_4)
+  - Net-(J18-Pin_5)
+  - Net-(J18-Pin_6)
+  - Net-(J18-Pin_7)
+  - Net-(J18-Pin_8)
+- - 11
+  - 22
+  - 8 nets
+  - Net-(J2-Pin_1)
+  - Net-(J2-Pin_2)
+  - Net-(J2-Pin_3)
+  - Net-(J2-Pin_4)
+  - Net-(J2-Pin_5)
+  - Net-(J2-Pin_6)
+  - Net-(J2-Pin_7)
+  - Net-(J2-Pin_8)
+- - 11
+  - 23
+  - 8 nets
+  - Net-(J2-Pin_1)
+  - Net-(J2-Pin_2)
+  - Net-(J2-Pin_3)
+  - Net-(J2-Pin_4)
+  - Net-(J2-Pin_5)
+  - Net-(J2-Pin_6)
+  - Net-(J2-Pin_7)
+  - Net-(J2-Pin_8)
+- - 11
+  - 25
+  - 8 nets
+  - Net-(J2-Pin_1)
+  - Net-(J2-Pin_2)
+  - Net-(J2-Pin_3)
+  - Net-(J2-Pin_4)
+  - Net-(J2-Pin_5)
+  - Net-(J2-Pin_6)
+  - Net-(J2-Pin_7)
+  - Net-(J2-Pin_8)
+- - 11
+  - 27
+  - 8 nets
+  - Net-(J2-Pin_1)
+  - Net-(J2-Pin_2)
+  - Net-(J2-Pin_3)
+  - Net-(J2-Pin_4)
+  - Net-(J2-Pin_5)
+  - Net-(J2-Pin_6)
+  - Net-(J2-Pin_7)
+  - Net-(J2-Pin_8)
+nested: {}
+units: {}
+derivation:
+  method: terminal evidence
+  source_key: 362ce48b3072
+  pattern_signal: Conn_01x08

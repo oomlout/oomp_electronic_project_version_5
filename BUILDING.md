@@ -91,6 +91,51 @@ the studio image and update the README, or `readme` to refresh it from existing
 files. If the local match analysis was removed from `data_not_in_git/`,
 run `match` to recreate it for rendering.
 
+### Fill missing studio renders on a GPU computer
+
+Run [action_render_run.bat](action_render_run.bat) on the Windows computer with
+the GPU. Use the project checkout that should receive the PNGs. The launcher
+does no Git operations or synchronization between computers.
+
+Install Python 3.12 or later with Pillow and PyYAML (`py -3 -m pip install Pillow PyYAML`),
+KiCad CLI with 3D models, and Blender with Cycles. Provide a read-only
+`oomp_electronic_version_5` checkout beside this project or use an existing
+`component_catalog` checkout. The worker never installs or updates that library.
+Use `BLENDER_CLI`, `KICAD_CLI` and `OOMP_KICAD_3DMODEL_DIR` for nonstandard locations.
+
+```powershell
+.\action_render_run.bat --dry-run
+.\action_render_run.bat --limit 1
+.\action_render_run.bat
+```
+
+Each launch scans `config/part_details` and `parts` by exact board folder ID.
+Missing or unreadable studio PNGs need a render. The saved
+`oomp_normalized/oomp/matches.json` must match the SHA-256 of
+`oomp_normalized/original_converted/working.kicad_pcb`. No local workbook,
+prepared scene or queue entry is required. A readable PNG is preserved even
+if matches have changed. To replace one, use `--board <full-board-id> --force`.
+Using `--force` alone selects every eligible board.
+
+The preview checks files and tool locations without launching the worker.
+A normal run with work available starts the generated `worker.bat` automatically
+and waits for it. Cycles selects a supported GPU and logs its name. To select a
+backend use `--device OPTIX`, `CUDA`, `HIP` or `ONEAPI`. Use `--device CPU` for an
+explicit CPU run. The default stops if Blender cannot find a supported GPU.
+
+Each run has a new `C:\oomp_board_render\run-*` directory. See `queue.json` for the
+selected IDs, input hashes and blocked boards, `run.log` for progress and errors,
+and `results.jsonl` for each attempted board's outcome, timing, device, model
+counts and successful image hash. Work files are temporary. Rerun the launcher
+after interruptions or failures to discover remaining and newly added boards.
+The exit code is nonzero for blocked boards, failed renders or setup errors.
+
+The worker checks the new PNG and its dimensions, then rechecks the PCB, matches
+and destination before publishing only
+`parts/<id>/oomp_normalized/presentation/images/pcb_studio.png`.
+Documentation, coverage, render checkpoints and local queue records stay untouched.
+The usual build handles those separately.
+
 ### What triggers a render
 
 `action_render.bat` checks the converted PCB, component placements, model files

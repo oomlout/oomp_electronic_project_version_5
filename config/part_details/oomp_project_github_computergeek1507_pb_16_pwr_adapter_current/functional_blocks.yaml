@@ -1,0 +1,24 @@
+title: PWR_ADAPTER
+family: adapter_terminal
+pattern:
+- board_pattern
+- adapter
+- terminal
+note: A passive two-contact adapter routes power from TB1 to J1 using copper pours.
+check: The source labels the nets by number. Check polarity at the connectors and the original zone fills.
+nodes:
+- - connector/power
+  - Terminal input
+  - - TB1
+  - The two power contacts connect to the corresponding output nets.
+- - connector/power
+  - Power output
+  - - J1
+  - J1 carries both connections without regulation or active circuitry.
+edges:
+- - 0
+  - 1
+  - Power
+  - /Pin1
+  - /Pin2
+nested: {}

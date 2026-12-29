@@ -1,0 +1,54 @@
+title: bldc_motor_encoder
+family: input_encoder
+pattern:
+- board_pattern
+- input
+- encoder
+note: The BLDC encoder board exposes an AS5047P through a header and two JST sockets.
+check: Review the unlabelled signal contacts against the electrical pin map.
+nodes:
+- - sensor/magnetic/encoder
+  - AS5047P angle sensor
+  - - U1
+    - C1
+    - C2
+  - The magnetic encoder shares its supply with two bypass capacitors.
+- - connector/header/data
+  - Five-contact breakout
+  - - J1
+  - Carries the three shared signal lines, supply and return.
+- - connector/jst
+  - Paired JST sockets
+  - - J2
+    - J3
+  - The six-contact sockets share three signal lines with J1.
+- - test/point
+  - Access pads
+  - - TP1
+    - TP2
+    - TP3
+    - TP4
+    - TP5
+    - TP6
+  - The pads expose supply and other sensor signals.
+edges:
+- - 0
+  - 1
+  - Power
+  - VDD
+- - 0
+  - 2
+  - Power
+  - VDD
+- - 0
+  - 3
+  - Supply
+  - VDD
+nested:
+  B1:
+  - module: bypass
+    label: Local bypass
+    refs:
+    - C1
+    - C2
+    note: C1 and C2 filter VDD.

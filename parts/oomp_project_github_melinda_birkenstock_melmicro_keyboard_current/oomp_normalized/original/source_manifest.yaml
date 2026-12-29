@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/MelindaBirkenstock/melmicro.git
+upstream_commit: 31b7cc00dc6d6f84d26017653b0276c177c681f7
+upstream_ref: 31b7cc00dc6d6f84d26017653b0276c177c681f7
+upstream_design: keyboard
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/MelindaBirkenstock/melmicro/31b7cc00dc6d6f84d26017653b0276c177c681f7/keyboard.kicad_pcb
+  sha256: 2c39c1e8797aa73f1a882da3f2ae285c9aee74c9b1f951224c04d66a98ccaff6
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/MelindaBirkenstock/melmicro/31b7cc00dc6d6f84d26017653b0276c177c681f7/keyboard.sch
+  sha256: fe4d61f5a018a1636d03ac664d5c79dd52ba8f5ccc22c57c27708ae5731fa659
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/MelindaBirkenstock/melmicro/31b7cc00dc6d6f84d26017653b0276c177c681f7/keyboard.pro
+  sha256: 1b74f467043fa72f5b575d08b1f6843978b541dd93bbd86beccf2b9273b4ebed
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/MelindaBirkenstock/melmicro/31b7cc00dc6d6f84d26017653b0276c177c681f7/keyboard-cache.lib
+  sha256: bd7be72ae72f29e1fbe76d9878ce68381ed40ad9dc084877e62da361d4cd3a84
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/MelindaBirkenstock/melmicro/31b7cc00dc6d6f84d26017653b0276c177c681f7/LICENSE
+  sha256: 3d6ea0be0f168c3ff1795c781876abb6c44739c355420101c05b246bdd67be42
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/MelindaBirkenstock/melmicro/31b7cc00dc6d6f84d26017653b0276c177c681f7/README.md
+  sha256: 18428f43eb81b55e2c10faea8ee549eec1d748f0d5a072f6415d1bad355fa09c
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/LibreSolar/uext-esp32.git
+upstream_commit: 88536c9cf315edaf3f659d0002938bb2ed0cd3a3
+upstream_ref: 88536c9cf315edaf3f659d0002938bb2ed0cd3a3
+upstream_design: UEXT_ESP32
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/LibreSolar/uext-esp32/88536c9cf315edaf3f659d0002938bb2ed0cd3a3/UEXT_ESP32.kicad_pcb
+  sha256: bcd5bbaeb0627344f463283b09ccd6cafd68c785ef784f35ff49f2d18d6f5f75
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/LibreSolar/uext-esp32/88536c9cf315edaf3f659d0002938bb2ed0cd3a3/UEXT_ESP32.sch
+  sha256: 05dc65b24640a66bec36b6218f8d774f17ef0e22150ef7c8b6c231180e79de26
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/LibreSolar/uext-esp32/88536c9cf315edaf3f659d0002938bb2ed0cd3a3/UEXT_ESP32.pro
+  sha256: befa3b281a2a32c4f63e6e11dcaef38d8df4856dcf4330ba82171cfd7e87714c
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/LibreSolar/uext-esp32/88536c9cf315edaf3f659d0002938bb2ed0cd3a3/UEXT_ESP32-cache.lib
+  sha256: e6f552082869a5e4a611a95f5dcec02d3d3490d23b88ad91832f1bf3729d7a2f
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/LibreSolar/uext-esp32/88536c9cf315edaf3f659d0002938bb2ed0cd3a3/LICENSE
+  sha256: f68d5a3f2bcfd9d310380132048d079898d0b67c7e457bfc3ee60397b6a3c8bd
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/LibreSolar/uext-esp32/88536c9cf315edaf3f659d0002938bb2ed0cd3a3/README.md
+  sha256: 29cc5b05799998109e72dd2b2daeaba7177430b90c32ba9f26f7009da866d1bb
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

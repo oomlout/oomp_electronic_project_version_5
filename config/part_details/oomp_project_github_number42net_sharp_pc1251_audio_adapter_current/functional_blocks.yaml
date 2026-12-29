@@ -1,0 +1,52 @@
+title: audio-adapter
+family: audio
+pattern:
+- board_pattern
+- audio
+note: Proposed from the project description and CAD evidence including Audio In. Preliminary roles from component
+  identifiers, pad groups and placement.
+check: Confirm functional roles, device identity and assembly options from the source.
+nodes:
+- - analog/rail_bias
+  - Rail bias
+  - - R1
+  - 10K
+- - analog/transistor
+  - Transistor
+  - - Q1
+  - BC327
+- - connector/header
+  - Header
+  - - J1
+  - Conn_01x11
+- - input/switch
+  - Switch
+  - - J2
+  - In
+- - input/switch
+  - Switch
+  - - J3
+  - Out
+edges:
+- - 1
+  - 3
+  - /Audio In
+  - /Audio In
+- - 2
+  - 4
+  - /Audio Out
+  - /Audio Out
+- - 1
+  - 2
+  - Net-(J1-Pin_1)
+  - Net-(J1-Pin_1)
+- - 0
+  - 1
+  - Net-(Q1-C)
+  - Net-(Q1-C)
+nested: {}
+units: {}
+derivation:
+  method: terminal evidence
+  source_key: 995c1be62063
+  pattern_signal: Audio In

@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/pms67/STM32F4-Reference-PCB.git
+upstream_commit: e0d1d8de53d43a6b82d834afdee54867cc44e89b
+upstream_ref: e0d1d8de53d43a6b82d834afdee54867cc44e89b
+upstream_design: STM32F4_REV2
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/pms67/STM32F4-Reference-PCB/e0d1d8de53d43a6b82d834afdee54867cc44e89b/STM32F4_REV2.kicad_pcb
+  sha256: 2ea95580a42cf9b917a8d2fee8f18bfa3f69e32837296c0ce9fe6c3b1a72a197
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/pms67/STM32F4-Reference-PCB/e0d1d8de53d43a6b82d834afdee54867cc44e89b/STM32F4_REV2.sch
+  sha256: dc8fcb8dea314b98c87ff0d3770d6d6eea213ae154c00c3fbadd973439ac05b6
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/pms67/STM32F4-Reference-PCB/e0d1d8de53d43a6b82d834afdee54867cc44e89b/STM32F4_REV2.pro
+  sha256: b178462a669973cc021378d1c8826f901638321f26922768ef28a484171cd377
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/pms67/STM32F4-Reference-PCB/e0d1d8de53d43a6b82d834afdee54867cc44e89b/STM32F4_REV2-cache.lib
+  sha256: ae6a250225aa294d137685f9f470c8ec344ed7d6fc9cc5b95d057eb8741b493e
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/pms67/STM32F4-Reference-PCB/e0d1d8de53d43a6b82d834afdee54867cc44e89b/LICENSE
+  sha256: e05ba71750ca1f266d1c7e69e9e089c6743c515c93469e45772329de6d8befd0
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/pms67/STM32F4-Reference-PCB/e0d1d8de53d43a6b82d834afdee54867cc44e89b/README.md
+  sha256: ad824bd7a0ff67aeed3c52706dc236648abfa87976526606c83e67b3af4c86ee
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

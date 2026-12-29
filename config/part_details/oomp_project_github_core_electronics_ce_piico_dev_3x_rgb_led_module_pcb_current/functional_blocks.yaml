@@ -1,0 +1,74 @@
+title: PiicoDev 3× RGB
+family: piicodev_addressable_led
+pattern:
+- board_pattern
+- lighting
+- addressable_led
+note: The ATtiny accepts I2C commands and connects to the first of three cascaded pixels.
+check: Check switch settings, pixel order and upstream LED variant. Firmware behaviour has not been tested.
+nodes:
+- - controller/microcontroller/avr
+  - ATtiny806
+  - U1 C1
+  - Bridges the PiicoDev bus to a serial LED chain.
+- - connector/i2c/piicodev
+  - PiicoDev sockets
+  - J1 J2
+  - Both ports share power, ground, clock and data.
+- - programming/updi
+  - Programming header
+  - J3
+  - Combines UPDI with power and the two I2C lines.
+- - communication/i2c/pullups
+  - I2C pull-ups
+  - JP2 R2 R3
+  - The solder jumper connects both bias resistors to +3V3.
+- - configuration/address/switch
+  - Address inputs
+  - SW1 JP3 JP5
+  - Two switch poles and two solder links ground address inputs.
+- - indicator/status
+  - Status LED
+  - D1 R1
+  - R1 limits current from the PWR_LED signal.
+- - lighting/addressable_led
+  - Three RGB pixels
+  - D2 D3 D4
+  - D2 receives DIN, then sends data to D3 followed by D4.
+nested:
+  B1:
+  - module: bypass
+    label: Supply bypass
+    refs:
+    - C1
+    note: C1 connects the MCU supply to ground.
+edges:
+- - 0
+  - 1
+  - Bus
+  - /SDA
+  - /SCL
+- - 0
+  - 3
+  - Bus
+  - /SDA
+  - /SCL
+- - 0
+  - 2
+  - Program
+  - /UPDI
+- - 0
+  - 4
+  - Address
+  - /ADD1
+  - /ADD2
+  - /ADD3
+  - /ADD4
+- - 0
+  - 5
+  - Status
+  - /PWR_LED
+- - 0
+  - 6
+  - Data
+  - /DIN

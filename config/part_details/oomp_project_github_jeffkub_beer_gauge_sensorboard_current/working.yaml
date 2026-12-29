@@ -1,0 +1,411 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: jeffkub
+taxonomy_5: beer_gauge
+project_github_user: jeffkub
+project_github_repository: beer-gauge
+project_github_url: https://github.com/jeffkub/beer-gauge
+project_git_url: https://github.com/jeffkub/beer-gauge.git
+project_git_ref: ec4dd06c508aca71930bf60e22829dfb8133f0ac
+project_sparse_checkout: true
+project_version: current
+project_file_folder: sensorboard
+project_file_basename: sensorboard
+project_file_path: sensorboard/sensorboard
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: sensorboard
+taxonomy_7: current
+project_board: sensorboard
+project_board_name: sensorboard
+project_board_url: https://github.com/jeffkub/beer-gauge/blob/ec4dd06c508aca71930bf60e22829dfb8133f0ac/sensorboard/sensorboard.kicad_pcb
+project_legacy_kicad_sources:
+- sensorboard/sensorboard.pro
+- sensorboard/sensorboard.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - working-cache.lib
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: daebf308677c
+  linked_cad: true
+  batch: 11
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: bc5be3fcdf03475757e3b59068fd5ef252ba8d3e3e65bece95b2d2bb1343dd08
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: b1dc1a91ecf91e4e44816ea7016f5c7e321f994076daad775b03dfa5df169bbf
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 2.2u
+    footprint: Capacitors_SMD:C_0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_2_2_micro_farad
+    candidate: null
+  - reference: C2
+    value: 2.2u
+    footprint: Capacitors_SMD:C_0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_2_2_micro_farad
+    candidate: null
+  - reference: C3
+    value: 0.1u
+    footprint: Capacitors_SMD:C_0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C4
+    value: 0.1u
+    footprint: Capacitors_SMD:C_0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: P1
+    value: CONN_01X04
+    footprint: footprint:0855025005
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 4.7k
+    footprint: Resistors_SMD:R_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: R4
+    value: 4.7k
+    footprint: Resistors_SMD:R_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: U1
+    value: LP38691
+    footprint: Housings_DFN_QFN:DFN-6-1EP_3x3mm_Pitch0.95mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: MCP9808
+    footprint: Housings_DFN_QFN:DFN-8-1EP_3x2mm_Pitch0.5mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: ABPMANN030PG2A3
+    footprint: footprint:ABPMANN030PG2A3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 31.75
+  height: 38.1
+  thickness: 1.6
+  origin:
+  - 136.525
+  - 101.6
+  outline:
+  - - - 0.0
+      - 3.81
+    - - 0.0
+      - 34.29
+  - - - 0.0
+      - 3.81
+    - - 0.0
+      - 3.81
+    - - 0.013
+      - 3.4954
+    - - 0.052
+      - 3.1829
+    - - 0.1166
+      - 2.8747
+    - - 0.2064
+      - 2.5729
+    - - 0.3209
+      - 2.2795
+    - - 0.4592
+      - 1.9966
+    - - 0.6204
+      - 1.7261
+    - - 0.8034
+      - 1.4698
+    - - 1.0069
+      - 1.2296
+    - - 1.2296
+      - 1.0069
+    - - 1.4698
+      - 0.8034
+    - - 1.7261
+      - 0.6204
+    - - 1.9966
+      - 0.4592
+    - - 2.2795
+      - 0.3209
+    - - 2.5729
+      - 0.2064
+    - - 2.8747
+      - 0.1166
+    - - 3.1829
+      - 0.052
+    - - 3.4954
+      - 0.013
+    - - 3.81
+      - 0.0
+    - - 3.81
+      - 0.0
+  - - - 3.81
+      - 38.1
+    - - 3.81
+      - 38.1
+    - - 3.4954
+      - 38.087
+    - - 3.1829
+      - 38.048
+    - - 2.8747
+      - 37.9834
+    - - 2.5729
+      - 37.8936
+    - - 2.2795
+      - 37.7791
+    - - 1.9966
+      - 37.6408
+    - - 1.7261
+      - 37.4796
+    - - 1.4698
+      - 37.2966
+    - - 1.2296
+      - 37.0931
+    - - 1.0069
+      - 36.8704
+    - - 0.8034
+      - 36.6302
+    - - 0.6204
+      - 36.3739
+    - - 0.4592
+      - 36.1034
+    - - 0.3209
+      - 35.8205
+    - - 0.2064
+      - 35.5271
+    - - 0.1166
+      - 35.2253
+    - - 0.052
+      - 34.9171
+    - - 0.013
+      - 34.6046
+    - - 0.0
+      - 34.29
+    - - 0.0
+      - 34.29
+  - - - 3.81
+      - 38.1
+    - - 27.94
+      - 38.1
+  - - - 27.94
+      - 0.0
+    - - 3.81
+      - 0.0
+  - - - 27.94
+      - 0.0
+    - - 27.94
+      - 0.0
+    - - 28.2546
+      - 0.013
+    - - 28.5671
+      - 0.052
+    - - 28.8753
+      - 0.1166
+    - - 29.1771
+      - 0.2064
+    - - 29.4705
+      - 0.3209
+    - - 29.7534
+      - 0.4592
+    - - 30.0239
+      - 0.6204
+    - - 30.2802
+      - 0.8034
+    - - 30.5204
+      - 1.0069
+    - - 30.7431
+      - 1.2296
+    - - 30.9466
+      - 1.4698
+    - - 31.1296
+      - 1.7261
+    - - 31.2908
+      - 1.9966
+    - - 31.4291
+      - 2.2795
+    - - 31.5436
+      - 2.5729
+    - - 31.6334
+      - 2.8747
+    - - 31.698
+      - 3.1829
+    - - 31.737
+      - 3.4954
+    - - 31.75
+      - 3.81
+    - - 31.75
+      - 3.81
+  - - - 31.75
+      - 34.29
+    - - 31.75
+      - 34.29
+    - - 31.737
+      - 34.6046
+    - - 31.698
+      - 34.9171
+    - - 31.6334
+      - 35.2253
+    - - 31.5436
+      - 35.5271
+    - - 31.4291
+      - 35.8205
+    - - 31.2908
+      - 36.1034
+    - - 31.1296
+      - 36.3739
+    - - 30.9466
+      - 36.6302
+    - - 30.7431
+      - 36.8704
+    - - 30.5204
+      - 37.0931
+    - - 30.2802
+      - 37.2966
+    - - 30.0239
+      - 37.4796
+    - - 29.7534
+      - 37.6408
+    - - 29.4705
+      - 37.7791
+    - - 29.1771
+      - 37.8936
+    - - 28.8753
+      - 37.9834
+    - - 28.5671
+      - 38.048
+    - - 28.2546
+      - 38.087
+    - - 27.94
+      - 38.1
+    - - 27.94
+      - 38.1
+  - - - 31.75
+      - 34.29
+    - - 31.75
+      - 3.81
+  holes:
+  - reference: REF**
+    role: mounting
+    x: 3.81
+    y: 34.29
+    drill_x: 2.7
+    drill_y: 2.7
+    plating: plated
+  - reference: REF**
+    role: mounting
+    x: 27.94
+    y: 34.29
+    drill_x: 2.7
+    drill_y: 2.7
+    plating: plated
+  - reference: REF**
+    role: mounting
+    x: 27.94
+    y: 3.81
+    drill_x: 2.7
+    drill_y: 2.7
+    plating: plated
+  - reference: REF**
+    role: mounting
+    x: 3.81
+    y: 3.81
+    drill_x: 2.7
+    drill_y: 2.7
+    plating: plated
+  pins:
+  - reference: P1
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 13.97
+    y: 19.895
+  - reference: P1
+    pin: '2'
+    name: /I2C_SCL
+    net: /I2C_SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 15.24
+    y: 19.895
+  - reference: P1
+    pin: '3'
+    name: /I2C_SDA
+    net: /I2C_SDA
+    description: I2C data (inferred)
+    side: front
+    x: 16.51
+    y: 19.895
+  - reference: P1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 17.78
+    y: 19.895
+  - reference: P1
+    pin: '5'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 9.83
+    y: 30.22
+  - reference: P1
+    pin: '5'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 21.92
+    y: 30.22
+# END generated CAD

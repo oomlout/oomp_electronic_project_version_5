@@ -460,6 +460,20 @@ RULES.extend([
  ('power/distribution', '^reCamera\\ gimbal\\ power\\ v1\\.0\\ OSHW\\-reCamera\\-Series$', '24V_IN'),
 ])
 
+# A source-specific title and a CAD signal are both required for these exceptions.
+RULES.extend([
+ ('power/protection', '^crowbar\\ C\\-BISCUIT$', 'BT137S'),
+ ('audio', '^audio\\ ym2413$', 'LM386'),
+ ('audio/codec', '^usb_audio\\ USB_L_Band_TX$', 'PCM2902C'),
+ ('input/keyboard', '^amkey\\-usb\\ xwhatits\\-capsense\\-controller$', 'DAC101S101'),
+ ('drive/servo', '^Arduino\\-Nano\\-Board\\ SolarTracker$', 'HORIZONTAL_SERVO'),
+ ('audio/amplifier', '^Poncho\\ EDU\\ CIAA\\ Amp\\ Audio\\ Ponchos$', 'LM386'),
+ ('mcu/esp8266', '^usb_8285\\ espusb$', 'ESP8285'),
+ ('drive/servo', '^motor\\ DirectServo$', 'STSPIN32F0'),
+ ('sensor/optical', '^wiimote\\-ir\\-sensor\\-inline\\ pixart\\-sensor\\-adapter$', 'wiimote-pixart-camera|SG3225CAN'),
+ ('controller/multisensor', '^SensorBoard\\ CatSat$', 'DHT22'),
+])
+
 def recommend(v,doc):
     paths=read(ROOT/'config/functional_blocks/pattern_membership.yaml')
     text=' '.join(' '.join((c.get(k) or '').rsplit(':',1)[-1] for k in ('symbol','value','footprint')) for c in doc['components'].values())

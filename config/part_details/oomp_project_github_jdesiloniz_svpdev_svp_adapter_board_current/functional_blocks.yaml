@@ -1,0 +1,61 @@
+title: svp-adapter-board
+family: interface_bus_adapter
+pattern:
+- board_pattern
+- interface
+- bus_adapter
+note: A passive SVP ROM bus adapter carries twenty address lines and sixteen data lines between two connector footprints.
+check: Check orientation against the SVP board and inspect U2 pins 1 and 44 before reuse.
+nodes:
+- - connector/board_to_board
+  - Counterclockwise ROM connection
+  - - U1
+  - The ROM interface carries the address and data buses, byte selection, output enable, chip select and supply.
+- - connector/header/data
+  - External ROM pins
+  - - U2
+  - The pin adapter brings the bus to the external interface. No flash IC is populated here.
+edges:
+- - 0
+  - 1
+  - ROM bus
+  - /A0
+  - /A1
+  - /A2
+  - /A3
+  - /A4
+  - /A5
+  - /A6
+  - /A7
+  - /A8
+  - /A9
+  - /A10
+  - /A11
+  - /A12
+  - /A13
+  - /A14
+  - /A15
+  - /A16
+  - /A17
+  - /A18
+  - /A19
+  - /D0
+  - /D1
+  - /D2
+  - /D3
+  - /D4
+  - /D5
+  - /D6
+  - /D7
+  - /D8
+  - /D9
+  - /D10
+  - /D11
+  - /D12
+  - /D13
+  - /D14
+  - /D15
+  - /BYTE#
+  - /CS#
+  - /OE#
+nested: {}

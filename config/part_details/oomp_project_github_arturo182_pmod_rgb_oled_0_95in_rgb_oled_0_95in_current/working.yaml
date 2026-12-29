@@ -1,0 +1,459 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: arturo182
+taxonomy_5: pmod_rgb_oled_0_95in
+project_github_user: arturo182
+project_github_repository: pmod_rgb_oled_0.95in
+project_github_url: https://github.com/arturo182/pmod_rgb_oled_0.95in
+project_git_url: https://github.com/arturo182/pmod_rgb_oled_0.95in.git
+project_git_ref: 4ea941c61aa86c28e7ba964b222716347af83c43
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: rgb_oled_0.95in
+project_file_path: rgb_oled_0.95in
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: rgb_oled_0_95in
+taxonomy_7: current
+project_board: rgb_oled_0_95in
+project_board_name: rgb_oled_0.95in
+project_board_url: https://github.com/arturo182/pmod_rgb_oled_0.95in/blob/4ea941c61aa86c28e7ba964b222716347af83c43/rgb_oled_0.95in.kicad_pcb
+project_legacy_kicad_sources:
+- rgb_oled_0.95in.pro
+- rgb_oled_0.95in.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - working-cache.lib
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: 0279bb72a3f5
+  linked_cad: true
+  batch: 4
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 58b2101fc3cbcea5dc3069ae723903b14841413140eccdbaf370446f3a601f2c
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: c9a7ce4956eb84d15e33852a2f065534b3f51957e5a4415634307e70d3e274f6
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: PMOD
+    footprint: Connector_PinHeader_2.54mm_Extra:PMODHeader_2x06_P2.54mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: UG-9664HDDAG01
+    footprint: Display_Graphics_Extra:UG-9664HDDAG01
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 4.7uF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_4_7_micro_farad
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C3
+    value: 4.7uF 16V
+    footprint: Capacitor_SMD:C_1206_3216Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_1206_4_7_micro_farad
+    candidate: null
+  - reference: C4
+    value: 4.7uF 16V
+    footprint: Capacitor_SMD:C_1206_3216Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_1206_4_7_micro_farad
+    candidate: null
+  - reference: D1
+    value: MBR0520LT1G
+    footprint: Diode_SMD:D_SOD-123
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_123
+  - reference: L1
+    value: 10uH, 0.48A
+    footprint: Inductor_SMD:L_1210_3225Metric
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 147k
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0603_147000_ohm
+  - reference: R2
+    value: 13.3k
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0603_13300_ohm
+  - reference: R3
+    value: 510K
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_510000_ohm
+    candidate: null
+  - reference: U1
+    value: LMR62014
+    footprint: Package_TO_SOT_SMD:SOT-23-5
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 39.0
+  height: 25.0
+  thickness: 1.6
+  origin:
+  - 96.9
+  - 83.0
+  outline:
+  - - - 0.0
+      - 1.0
+    - - 0.0
+      - 24.0
+  - - - 0.0
+      - 1.0
+    - - 0.0
+      - 1.0
+    - - 0.0034
+      - 0.9174
+    - - 0.0136
+      - 0.8354
+    - - 0.0306
+      - 0.7545
+    - - 0.0542
+      - 0.6753
+    - - 0.0842
+      - 0.5983
+    - - 0.1205
+      - 0.5241
+    - - 0.1628
+      - 0.4531
+    - - 0.2109
+      - 0.3858
+    - - 0.2643
+      - 0.3227
+    - - 0.3227
+      - 0.2643
+    - - 0.3858
+      - 0.2109
+    - - 0.4531
+      - 0.1628
+    - - 0.5241
+      - 0.1205
+    - - 0.5983
+      - 0.0842
+    - - 0.6753
+      - 0.0542
+    - - 0.7545
+      - 0.0306
+    - - 0.8354
+      - 0.0136
+    - - 0.9174
+      - 0.0034
+    - - 1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+  - - - 1.0
+      - 25.0
+    - - 1.0
+      - 25.0
+    - - 0.9174
+      - 24.9966
+    - - 0.8354
+      - 24.9864
+    - - 0.7545
+      - 24.9694
+    - - 0.6753
+      - 24.9458
+    - - 0.5983
+      - 24.9158
+    - - 0.5241
+      - 24.8795
+    - - 0.4531
+      - 24.8372
+    - - 0.3858
+      - 24.7891
+    - - 0.3227
+      - 24.7357
+    - - 0.2643
+      - 24.6773
+    - - 0.2109
+      - 24.6142
+    - - 0.1628
+      - 24.5469
+    - - 0.1205
+      - 24.4759
+    - - 0.0842
+      - 24.4017
+    - - 0.0542
+      - 24.3247
+    - - 0.0306
+      - 24.2455
+    - - 0.0136
+      - 24.1646
+    - - 0.0034
+      - 24.0826
+    - - 0.0
+      - 24.0
+    - - 0.0
+      - 24.0
+  - - - 1.0
+      - 25.0
+    - - 38.0
+      - 25.0
+  - - - 38.0
+      - 0.0
+    - - 1.0
+      - 0.0
+  - - - 38.0
+      - 0.0
+    - - 38.0
+      - 0.0
+    - - 38.0826
+      - 0.0034
+    - - 38.1646
+      - 0.0136
+    - - 38.2455
+      - 0.0306
+    - - 38.3247
+      - 0.0542
+    - - 38.4017
+      - 0.0842
+    - - 38.4759
+      - 0.1205
+    - - 38.5469
+      - 0.1628
+    - - 38.6142
+      - 0.2109
+    - - 38.6773
+      - 0.2643
+    - - 38.7357
+      - 0.3227
+    - - 38.7891
+      - 0.3858
+    - - 38.8372
+      - 0.4531
+    - - 38.8795
+      - 0.5241
+    - - 38.9158
+      - 0.5983
+    - - 38.9458
+      - 0.6753
+    - - 38.9694
+      - 0.7545
+    - - 38.9864
+      - 0.8354
+    - - 38.9966
+      - 0.9174
+    - - 39.0
+      - 1.0
+    - - 39.0
+      - 1.0
+  - - - 39.0
+      - 24.0
+    - - 39.0
+      - 24.0
+    - - 38.9966
+      - 24.0826
+    - - 38.9864
+      - 24.1646
+    - - 38.9694
+      - 24.2455
+    - - 38.9458
+      - 24.3247
+    - - 38.9158
+      - 24.4017
+    - - 38.8795
+      - 24.4759
+    - - 38.8372
+      - 24.5469
+    - - 38.7891
+      - 24.6142
+    - - 38.7357
+      - 24.6773
+    - - 38.6773
+      - 24.7357
+    - - 38.6142
+      - 24.7891
+    - - 38.5469
+      - 24.8372
+    - - 38.4759
+      - 24.8795
+    - - 38.4017
+      - 24.9158
+    - - 38.3247
+      - 24.9458
+    - - 38.2455
+      - 24.9694
+    - - 38.1646
+      - 24.9864
+    - - 38.0826
+      - 24.9966
+    - - 38.0
+      - 25.0
+    - - 38.0
+      - 25.0
+  - - - 39.0
+      - 24.0
+    - - 39.0
+      - 1.0
+  holes:
+  - reference: U2
+    role: locating
+    x: 17.2
+    y: 22.412
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  - reference: U2
+    role: locating
+    x: 33.2
+    y: 22.412
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: /CS
+    net: /CS
+    description: Chip select (inferred)
+    side: front
+    x: 6.6
+    y: 6.15
+  - reference: J1
+    pin: '2'
+    name: /MOSI
+    net: /MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 6.6
+    y: 8.69
+  - reference: J1
+    pin: '3'
+    name: Net-(J1-Pad3)
+    net: Net-(J1-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 6.6
+    y: 11.23
+  - reference: J1
+    pin: '4'
+    name: /SCK
+    net: /SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 6.6
+    y: 13.77
+  - reference: J1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.6
+    y: 16.31
+  - reference: J1
+    pin: '6'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 6.6
+    y: 18.85
+  - reference: J1
+    pin: '7'
+    name: /DC
+    net: /DC
+    description: PCB net, function unverified
+    side: front
+    x: 4.06
+    y: 6.15
+  - reference: J1
+    pin: '8'
+    name: /RESET
+    net: /RESET
+    description: Reset (inferred)
+    side: front
+    x: 4.06
+    y: 8.69
+  - reference: J1
+    pin: '9'
+    name: /VDDEN
+    net: /VDDEN
+    description: PCB net, function unverified
+    side: front
+    x: 4.06
+    y: 11.23
+  - reference: J1
+    pin: '10'
+    name: Net-(J1-Pad10)
+    net: Net-(J1-Pad10)
+    description: PCB net, function unverified
+    side: front
+    x: 4.06
+    y: 13.77
+  - reference: J1
+    pin: '11'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.06
+    y: 16.31
+  - reference: J1
+    pin: '12'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 4.06
+    y: 18.85
+# END generated CAD

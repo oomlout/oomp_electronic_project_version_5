@@ -1,0 +1,32 @@
+title: Power Dist
+family: power_distribution
+pattern:
+- board_pattern
+- power
+- distribution
+note: Five two-pin and five four-pin connectors distribute common rails without active conversion.
+check: Verify the external source and connector polarity. The board provides no regulation for 1S or 2S.
+nodes:
+- - connector/power
+  - Two-pin power taps
+  - - J101
+    - J102
+    - J103
+    - J104
+    - J109
+  - Each connector exposes 12V and GND.
+- - connector/power
+  - Four-pin power taps
+  - - J105
+    - J106
+    - J107
+    - J108
+    - J110
+  - Each four-pin connector adds the 1S and 2S rails to 12V and GND.
+edges:
+- - 0
+  - 1
+  - Shared supply
+  - /12V
+  - /GND
+nested: {}

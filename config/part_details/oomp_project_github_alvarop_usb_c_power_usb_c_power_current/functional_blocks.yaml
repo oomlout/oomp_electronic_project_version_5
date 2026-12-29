@@ -1,0 +1,91 @@
+title: usb_c_power
+family: power_converter_usb_pd
+pattern:
+- board_pattern
+- power
+- converter
+- usb_pd
+note: The CYPD3177 controls the switch feeding the two-contact output.
+check: The recorded DNP positions select operating options. Confirm the actual population before use.
+nodes:
+- - communication/usb/power_delivery
+  - CYPD3177 sink controller
+  - - U1
+    - C1
+    - C2
+    - C3
+    - C4
+    - R1
+    - R2
+    - R3
+    - R4
+    - R5
+    - R6
+    - R7
+    - R8
+  - Monitors both CC pins and provides the switch enable.
+- - connector/usb/type_c
+  - USB-C power input
+  - - J1
+    - C5
+    - C7
+    - C8
+  - Input capacitor and two CC filters connect to J1.
+- - power_supply/load_switch
+  - DC output switch
+  - - Q1
+    - R9
+    - R12
+    - R13
+    - D2
+    - C6
+  - The IRF9358 and gate network switch the path from VBUS_IN to DC_OUT.
+- - connector/terminal
+  - Output terminal
+  - - J2
+  - Brings out DC_OUT and ground.
+- - indicator/status
+  - Controller LED
+  - - D1
+    - R10
+  - R10 connects the controller to the red LED.
+edges:
+- - 0
+  - 1
+  - CC
+  - /CC1
+  - /CC2
+- - 0
+  - 2
+  - Enable
+  - /VBUS_FET_EN
+- - 2
+  - 3
+  - Output
+  - /DC_OUT
+nested:
+  B1:
+  - module: configuration
+    label: Voltage limits
+    refs:
+    - R1
+    - R2
+    - R3
+    - R4
+    note: The VBUS_MIN and VBUS_MAX settings include unpopulated options.
+  - module: configuration_current
+    label: Current settings
+    refs:
+    - R5
+    - R6
+    - R7
+    - R8
+    note: Current selection uses ISNK_COARSE and ISNK_FINE.
+  - module: bypass
+    label: Local filtering
+    refs:
+    - C1
+    - C2
+    - C3
+    - C4
+    note: Local bypass on +3V3 and +1V8.

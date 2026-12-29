@@ -1,0 +1,110 @@
+title: HiFiAudioCodecModule
+family: audio_codec
+pattern:
+- board_pattern
+- audio
+- codec
+note: The AK4558EN connects serial audio and a control bus to a stereo analogue header.
+check: Distinguish digital GND from GNDA and check the address straps and external reference clock.
+nodes:
+- - audio/codec
+  - AK4558EN codec
+  - - U1
+    - C1
+    - C2
+    - C3
+    - C4
+    - C5
+    - C6
+  - U1 links serial audio to left and right analogue channels.
+- - connector/header/data
+  - Digital audio and control
+  - - P1
+    - P2
+    - R5
+    - R6
+  - P1 exposes data and clocks. P2 carries control, PDN and supply connections.
+- - configuration/jumper
+  - Address straps
+  - - JP1
+    - JP2
+    - R7
+    - R8
+  - Each address line is pulled up and can be linked to ground.
+- - audio/input
+  - Stereo inputs
+  - - C7
+    - C8
+  - Two 10 µF capacitors couple the input pair.
+- - audio/output
+  - Stereo outputs
+  - - C9
+    - C10
+    - R1
+    - R2
+    - R3
+    - R4
+  - Both channels have a coupling capacitor, series resistor and resistor to analogue ground.
+- - connector/header/data
+  - Analogue header
+  - - P3
+  - The header groups the four audio paths with AVDD and GNDA.
+edges:
+- - 0
+  - 1
+  - Digital audio
+  - LRCK
+  - BICK
+  - SDTO
+  - SDTI
+  - MCKI
+  - SDA
+  - SCL
+- - 0
+  - 2
+  - Address
+  - CAD0
+  - CAD1
+- - 0
+  - 3
+  - Input
+  - LIN
+  - RIN
+- - 0
+  - 4
+  - Output
+  - LOUT
+  - ROUT
+- - 3
+  - 5
+  - Input pair
+  - LIN-CON
+  - RIN-CON
+- - 4
+  - 5
+  - Output pair
+  - LOUT-CON
+  - ROUT-CON
+nested:
+  B1:
+  - module: bypass
+    label: Analogue bypass
+    refs:
+    - C2
+    - C3
+    - C5
+    note: These capacitors connect AVDD and VCOM to GNDA.
+  - module: bypass
+    label: Digital bypass
+    refs:
+    - C1
+    - C4
+    - C6
+    note: VDD and VDD18 have separate capacitors to GND.
+  B2:
+  - module: bias
+    label: Bus pull-ups
+    refs:
+    - R5
+    - R6
+    note: SDA and SCL each have a 1 kΩ pull-up.

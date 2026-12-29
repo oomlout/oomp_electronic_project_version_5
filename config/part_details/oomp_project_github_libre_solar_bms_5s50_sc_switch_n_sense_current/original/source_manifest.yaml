@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/LibreSolar/bms-5s50-sc.git
+upstream_commit: b5f47a07253341b1e37ca70cdcb32048ffebe7a9
+upstream_ref: b5f47a07253341b1e37ca70cdcb32048ffebe7a9
+upstream_design: power-pcb/Switch-N-Sense
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/LibreSolar/bms-5s50-sc/b5f47a07253341b1e37ca70cdcb32048ffebe7a9/power-pcb/Switch-N-Sense.kicad_pcb
+  sha256: 8718e644bf774ea0e1ea82645e046f78524876395626bc280cb4aacb7d7cc4b8
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/LibreSolar/bms-5s50-sc/b5f47a07253341b1e37ca70cdcb32048ffebe7a9/power-pcb/Switch-N-Sense.sch
+  sha256: 3547dbd30766bbc56154953325bc36581a5488df5c4e24f70deb9b54485098b6
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/LibreSolar/bms-5s50-sc/b5f47a07253341b1e37ca70cdcb32048ffebe7a9/power-pcb/Switch-N-Sense.pro
+  sha256: a9fbe43a3632fcf341d16374be82ca74c00cfc437878bee85b02008e27e3a71a
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/LibreSolar/bms-5s50-sc/b5f47a07253341b1e37ca70cdcb32048ffebe7a9/power-pcb/Switch-N-Sense-cache.lib
+  sha256: 2418b0a930e1bae82b65042beb7ad30d9aa881a22443536c920f2d564d7b23d3
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/LibreSolar/bms-5s50-sc/b5f47a07253341b1e37ca70cdcb32048ffebe7a9/LICENSE
+  sha256: 9348ddfd44da5a127c59141981954746a860ec8e03e0412cf3af7134af0f97e2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/LibreSolar/bms-5s50-sc/b5f47a07253341b1e37ca70cdcb32048ffebe7a9/README.md
+  sha256: d4022fb648d5c50082f11e06f9f22e05dad0b2c84048258628164cae932010d4
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

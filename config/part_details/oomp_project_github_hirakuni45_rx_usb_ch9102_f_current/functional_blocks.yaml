@@ -1,0 +1,136 @@
+title: USB_CH9102F
+family: interface_usb_uart
+pattern:
+- board_pattern
+- interface
+- usb_uart
+note: The CH9102F USB serial interface offers two serial headers, separate status contacts and a selectable rail.
+check: Verify output voltage, switch position and active-low signal names against the target device. No serial traffic
+  was tested.
+nodes:
+- - communication/usb_uart
+  - CH9102F bridge
+  - - U1
+    - C2
+    - C3
+    - C5
+  - The USB pair terminates at U1. Serial signals and modem control lines leave on two headers.
+- - connector/usb/type_c
+  - USB-C input
+  - - J1
+    - R2
+    - R3
+    - J2
+  - J1 routes D+ and D− to U1. J2 exposes the two SBU contacts.
+- - power_supply/regulator
+  - Selectable supply
+  - - U2
+    - SW1
+    - F1
+    - C1
+    - C4
+    - R1
+    - D1
+  - F1 feeds +5V. SW1 selects between that rail and the NJU7223 regulator output.
+- - connector/uart/header
+  - Full serial port
+  - - J3
+  - J3 exposes RXD, TXD, modem controls, ground and the selected supply.
+- - connector/uart/header
+  - Compact serial port
+  - - J9
+  - J9 shares RXD, TXD, RTS, CTS, ground and the selected supply with J3.
+- - connector/gpio/header
+  - GPIO and activity LEDs
+  - - J4
+    - D2
+    - D3
+    - R4
+    - R5
+  - J4 exposes five GPIO lines. Its first two contacts share the red indicator branches.
+- - connector/header/data
+  - Status and reset access
+  - - J5
+    - J6
+    - J7
+    - J8
+  - Separate connections expose SUSPEND, /SUSPEND, /ACT and /RST.
+edges:
+- - 0
+  - 1
+  - USB
+  - Net-(U1-D+)
+  - Net-(U1-D-)
+- - 1
+  - 2
+  - Fuse input
+  - Net-(F1-Pad1)
+- - 0
+  - 2
+  - Rail
+  - Net-(D2-A)
+  - +5V
+- - 0
+  - 3
+  - Serial
+  - /RXD
+  - /TXD
+  - //CTS
+  - //RTS
+- - 0
+  - 4
+  - Serial
+  - /RXD
+  - /TXD
+- - 0
+  - 5
+  - GPIO
+  - Net-(J4-Pin_1)
+  - Net-(J4-Pin_2)
+  - Net-(J4-Pin_3)
+  - Net-(J4-Pin_4)
+  - Net-(J4-Pin_5)
+- - 0
+  - 6
+  - Control
+  - Net-(J5-Pin_1)
+  - Net-(J6-Pin_1)
+  - Net-(J7-Pin_1)
+  - Net-(J8-Pin_1)
+nested:
+  B1:
+  - module: bypass
+    label: Supply bypass
+    refs:
+    - C2
+    - C3
+    - C5
+    note: The bypasses connect to the selected rail, V3 and +5V.
+  B2:
+  - module: configuration
+    label: CC pull-downs
+    refs:
+    - R2
+    - R3
+    note: The CC pins each have a 5.1 kΩ pull-down.
+  B3:
+  - module: indicator
+    label: Fused power
+    refs:
+    - R1
+    - D1
+    note: The blue LED indicates the fused input.
+  - module: protection
+    label: Input fuse
+    refs:
+    - F1
+    note: F1 is in series with the USB supply.
+  B6:
+  - module: indicator
+    label: GPIO indicators
+    refs:
+    - D2
+    - D3
+    - R4
+    - R5
+    note: Each LED has a 2 kΩ series resistor.

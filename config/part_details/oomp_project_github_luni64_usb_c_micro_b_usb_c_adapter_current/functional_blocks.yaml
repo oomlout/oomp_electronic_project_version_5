@@ -1,0 +1,45 @@
+title: USB_C adapter
+family: adapter_usb
+pattern:
+- board_pattern
+- adapter
+- usb
+note: A passive Type-C to Micro-B adapter passes the data pair and VBUS through and exposes both CC signals.
+check: Verify the connector genders and intended cable usage. No protocol or charging tests were performed.
+nodes:
+- - connector/usb/type_c
+  - USB-C connection
+  - - J1
+    - R1
+    - R2
+  - The two CC contacts each have a 5.1 kΩ resistor to ground.
+- - connector/usb/micro_b
+  - Micro-B connection
+  - - J4
+  - The Micro-B connection shares power and both USB data nets with J1.
+- - connector/header/power_data
+  - CC and supply access
+  - - J2
+    - J3
+  - J2 exposes CC2 and VBUS. J3 exposes CC1 and ground.
+edges:
+- - 0
+  - 1
+  - USB
+  - DP
+  - DN
+  - VBUS
+- - 0
+  - 2
+  - CC access
+  - /CC1
+  - /CC2
+  - VBUS
+nested:
+  B1:
+  - module: configuration
+    label: CC termination
+    refs:
+    - R1
+    - R2
+    note: R1 biases CC2 and R2 biases CC1.

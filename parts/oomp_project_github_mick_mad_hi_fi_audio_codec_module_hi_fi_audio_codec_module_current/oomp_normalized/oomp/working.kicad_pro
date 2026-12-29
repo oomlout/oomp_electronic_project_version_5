@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "filename": "working.kicad_pro",
+    "version": 1
+  },
+  "board": {
+    "design_settings": {
+      "rules": {}
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.1524,
+        "track_width": 0.1524,
+        "via_diameter": 0.508,
+        "via_drill": 0.3302,
+        "microvia_diameter": 0.3556,
+        "microvia_drill": 0.254
+      },
+      {
+        "name": "PWR",
+        "clearance": 0.1524,
+        "track_width": 0.3048,
+        "via_diameter": 0.5842,
+        "via_drill": 0.3302,
+        "microvia_diameter": 0.3556,
+        "microvia_drill": 0.254
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "PWR",
+        "pattern": "AVDD"
+      },
+      {
+        "netclass": "PWR",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "PWR",
+        "pattern": "GNDA"
+      },
+      {
+        "netclass": "PWR",
+        "pattern": "VCOM"
+      },
+      {
+        "netclass": "PWR",
+        "pattern": "VDD"
+      },
+      {
+        "netclass": "PWR",
+        "pattern": "VDD18"
+      }
+    ]
+  }
+}

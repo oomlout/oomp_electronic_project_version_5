@@ -1,0 +1,71 @@
+title: PiicoDev BME280
+family: piicodev_multi_parameter
+pattern:
+- board_pattern
+- sensor
+- environmental
+- multi_parameter
+note: J3 supports a second interface. The chip select and SDO options distinguish this circuit from the four-pin
+  magnetic breakouts.
+check: R1 and R2 are labelled 10k. Resolve the different value in the source note before assembly.
+nodes:
+- - sensor/environmental/bme280
+  - BME280
+  - U1 C1 C2
+  - Measures pressure, temperature and humidity.
+- - connector/i2c/piicodev
+  - PiicoDev sockets
+  - J1 J2
+  - Both ports share power, ground, clock and data.
+- - connector/i2c/header
+  - I2C and SPI header
+  - J3
+  - Adds chip select and SDO to the four bus contacts.
+- - communication/i2c/pullups
+  - I2C pull-ups
+  - JP1 R1 R2
+  - The solder jumper connects both bias resistors to +3V3.
+- - configuration/address/switch
+  - Address selection
+  - SW1 R5
+  - SW1 grounds SDO to change the address. R5 biases it high.
+- - configuration/strap
+  - I2C mode
+  - JP3 R4
+  - JP3 connects the chip select pull-up for I2C operation.
+- - indicator/status/power
+  - Power indicator
+  - D1 R3 JP2
+  - The solder bridge disconnects the LED and its series resistor.
+nested:
+  B1:
+  - module: bypass
+    label: Supply bypass
+    refs:
+    - C1
+    - C2
+    note: Local capacitors filter +3V3 at the sensor.
+edges:
+- - 0
+  - 1
+  - Bus
+  - /SCK_SCL
+  - /SDI_SDA
+- - 0
+  - 2
+  - Bus
+  - /SCK_SCL
+  - /SDI_SDA
+- - 0
+  - 3
+  - Bus
+  - /SCK_SCL
+  - /SDI_SDA
+- - 0
+  - 4
+  - SDO
+  - /SDO_ADR
+- - 1
+  - 6
+  - Supply
+  - +3V3

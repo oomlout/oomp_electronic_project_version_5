@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/jdesiloniz/svpdev.git
+upstream_commit: 043ea7211d2dc416eaf6d826b448f06802f8158a
+upstream_ref: 043ea7211d2dc416eaf6d826b448f06802f8158a
+upstream_design: boards/svp-adapter-board/svp-adapter-board
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/jdesiloniz/svpdev/043ea7211d2dc416eaf6d826b448f06802f8158a/boards/svp-adapter-board/svp-adapter-board.kicad_pcb
+  sha256: 3d81633ec214bf0d3d366d8aa2494f29e27ce054e81aa9315afbb38b62dcb7b6
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/jdesiloniz/svpdev/043ea7211d2dc416eaf6d826b448f06802f8158a/boards/svp-adapter-board/svp-adapter-board.sch
+  sha256: 060fb0ed4e5eaa6ba9351fa4e54a1b3a4847a9e6d41347f624a7095d0ef92ce4
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/jdesiloniz/svpdev/043ea7211d2dc416eaf6d826b448f06802f8158a/boards/svp-adapter-board/svp-adapter-board.pro
+  sha256: 39742aa1ee31bd7c4551ac3989d6322f7792a8499c751f5d0d144e6f314eb1b7
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/jdesiloniz/svpdev/043ea7211d2dc416eaf6d826b448f06802f8158a/boards/svp-adapter-board/svp-adapter-board-cache.lib
+  sha256: b6b281d2edf9832cf46753713d8291ee421e55bc2049d176d5ebfeba9ae8293e
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/jdesiloniz/svpdev/043ea7211d2dc416eaf6d826b448f06802f8158a/LICENSE
+  sha256: a301b558d115b7b1848eafa96f657c79879b96fafba62c5adc076ec779b75248
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/jdesiloniz/svpdev/043ea7211d2dc416eaf6d826b448f06802f8158a/README.md
+  sha256: 8ad9d7112315d8841786e7b17fd4abf6ac1c099115ecd4eaccbde83ec7d3b5fe
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/jdesiloniz/svpdev/043ea7211d2dc416eaf6d826b448f06802f8158a/boards/README.md
+  sha256: a859f4ac0e11d60008315877567a6e0c2dae576d2d898d873c26ae6d52613b4b
+- path: upstream/4-README.md
+  source_url: https://raw.githubusercontent.com/jdesiloniz/svpdev/043ea7211d2dc416eaf6d826b448f06802f8158a/boards/svp-adapter-board/README.md
+  sha256: 686277822d535dd07a9655696c10e01ca1c86ec23d2528cc1d16432788b78afb
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -1,0 +1,87 @@
+title: keyboard
+family: mcu_avr
+pattern:
+- board_pattern
+- mcu
+- avr
+note: A USB-capable AVR carrier exposes two banks of pins. The layout includes two ATmega32U4 package choices.
+check: Confirm the population option and the R3 and R4 source values of 22k before assembly. The board itself does
+  not show a keyboard matrix.
+nodes:
+- - controller/avr
+  - ATmega32U4 footprint options
+  - - U1
+    - U2
+    - C3
+    - C4
+    - C5
+    - C6
+    - C7
+    - R1
+    - R6
+  - The two package options share the same clock, supply and port signals.
+- - clock/crystal
+  - Crystal circuit
+  - - Y1
+    - C1
+    - C2
+  - The crystal and two 22 pF capacitors connect to XTAL1 and XTAL2.
+- - connector/usb/type_c
+  - USB-C port
+  - - USB1
+    - R2
+    - R3
+    - R4
+    - R5
+    - F1
+  - The port feeds +5V through F1 and routes data through R3 and R4.
+- - connector/gpio/header
+  - Port headers
+  - - J1
+    - J2
+  - Two headers expose the shared AVR port signals. J2 also carries RESET and +5V.
+edges:
+- - 0
+  - 1
+  - Clock
+  - XTAL1
+  - XTAL2
+- - 0
+  - 2
+  - USB
+  - R+
+  - R-
+  - +5V
+- - 0
+  - 3
+  - Ports
+  - PB1
+  - PD0
+  - PF4
+  - PC6
+  - PE6
+  - RESET
+nested:
+  B1:
+  - module: bypass
+    label: Rail bypass
+    refs:
+    - C3
+    - C4
+    - C5
+    - C6
+    - C7
+    note: C7 serves UCAP and the other capacitors serve +5V.
+  - module: configuration
+    label: Reset and boot
+    refs:
+    - R1
+    - R6
+    note: R1 pulls RESET high. R6 pulls HWB low.
+  B3:
+  - module: configuration
+    label: CC pull-downs
+    refs:
+    - R2
+    - R5
+    note: Each CC branch has a 5.1 kΩ pull-down.

@@ -1,0 +1,199 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 47cb20957148d9978037f3a2af2da06b6acfcdfd56fa3f775c7798278c0ac53b
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-ns8w0t2i\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 4c3798a236a7fda4f3c0bb69b2886b2264173b6564418fb17b09426848b7659a
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-ns8w0t2i\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: a32da2a835cd08717ea0d84476e893f863b95864a9efc752e54e3bab6dc9bf57
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-ns8w0t2i\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 05dc65b24640a66bec36b6218f8d774f17ef0e22150ef7c8b6c231180e79de26
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-ns8w0t2i\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 0269ddc04d5aa1bb30489e991d653afb97277170881693f062a2c8486770ea4e
+  working.kicad_sch: 22fe1fe87b834cff917425e5c5826cfb47506be8015da5b32adea581bf06e039
+  working.kicad_pro: a32da2a835cd08717ea0d84476e893f863b95864a9efc752e54e3bab6dc9bf57
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 10
+  symbols_converted: 0
+  symbols_skipped: 18
+footprints:
+- reference: C1
+  source: LibreSolar:C_0805_2012
+  status: skipped
+  oomp_id: electronic_capacitor_0805_10_micro_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005bd1e218
+- reference: U1
+  source: RF_Module:ESP32-WROOM-32
+  status: skipped
+  reason: No approved OOMP match.
+- reference: Q1
+  source: LibreSolar:SOT-23
+  status: skipped
+  reason: No approved OOMP match.
+- reference: Q2
+  source: LibreSolar:SOT-23
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: LibreSolar:R_0603_1608
+  status: skipped
+  oomp_id: electronic_resistor_0603_10000_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005c8341e8
+- reference: R2
+  source: LibreSolar:R_0603_1608
+  status: skipped
+  oomp_id: electronic_resistor_0603_10000_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005c8341f9
+- reference: J2
+  source: Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005c834617
+- reference: LOGO2
+  source: Symbol:OSHW-Logo_5.7x6mm_SilkScreen
+  status: skipped
+  reason: No approved OOMP match.
+- reference: LOGO1
+  source: LibreSolar:LIBRESOLAR_LOGO
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: Connector_PinSocket_2.54mm:PinSocket_2x05_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - C1
+  source: cache:Project_C
+  status: skipped
+  oomp_id: electronic_capacitor_0805_10_micro_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 03510c3b-bbb8-5cb1-8f21-0375c30ed910
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR04'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR09'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR08'
+  source: cache:power_+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: cache:power_+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0101'
+  source: cache:power_+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: cache:Project_ESP32-WROOM-32D
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - LOGO1
+  source: cache:Project_LibreSolar_Logo
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - LOGO2
+  source: cache:Graphic_Logo_Open_Hardware_Small
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: cache:Project_UEXT
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: cache:Connector_Generic_Conn_01x06
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 6a7aac8d-3ef7-59e5-bd12-9cfe09b3694e
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR05'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: cache:power_+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - Q1
+  source: cache:Transistor_BJT_MMBT3904
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: cache:Project_R
+  status: skipped
+  oomp_id: electronic_resistor_0603_10000_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: d5905d89-5344-541a-aad7-15f828ac2883
+  file: kicad_file.kicad_sch
+- references:
+  - Q2
+  source: cache:Transistor_BJT_MMBT3904
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R2
+  source: cache:Project_R
+  status: skipped
+  oomp_id: electronic_resistor_0603_10000_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: de909bd1-b972-5a4d-9683-d537bcb4e181
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 10
+  netlist_nets: 43
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

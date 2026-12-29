@@ -1,0 +1,49 @@
+title: USB
+family: adapter_usb
+pattern:
+- board_pattern
+- adapter
+- usb
+note: The adapter provides a protected USB 2 connection on a four-pin header.
+check: Verify the breakout pin order. The CC resistors do not imply USB power negotiation.
+nodes:
+- - connector/usb/type_c
+  - USB-C receptacle
+  - - J1
+    - R1
+    - R2
+    - FB1
+  - USB 2 data and +5V route to CONN2. A ferrite bead connects shield to ground.
+- - protection/usb
+  - USB protection
+  - - D1
+  - The PRTR5V0U2X connects both data lines to a shared protection network.
+- - connector/header/power_data
+  - USB breakout
+  - - CONN2
+  - The four contacts carry DP, DM, +5V and ground.
+- - mechanical/mounting
+  - Grounded mounts
+  - - H1
+    - H2
+  - Both mounting pads connect to ground.
+edges:
+- - 0
+  - 1
+  - USB
+  - /USB_DP
+  - /USB_DM
+- - 1
+  - 2
+  - USB
+  - /USB_DP
+  - /USB_DM
+  - +5V
+nested:
+  B1:
+  - module: configuration
+    label: CC pull-downs
+    refs:
+    - R1
+    - R2
+    note: The two CC pins have independent 5.1 kΩ pull-downs.

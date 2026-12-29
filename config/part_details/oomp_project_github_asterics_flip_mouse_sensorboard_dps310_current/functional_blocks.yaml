@@ -1,0 +1,103 @@
+title: sensorboard_DPS310
+family: sensor_environmental_atmospheric_pressure
+pattern:
+- board_pattern
+- sensor
+- environmental
+- atmospheric_pressure
+note: Proposed from the project description and CAD evidence including DPS310. Preliminary roles from component
+  identifiers, pad groups and placement.
+check: Confirm functional roles, device identity and assembly options from the source.
+nodes:
+- - communication/i2c/pullups
+  - Bus pull-ups
+  - - R1
+    - R2
+  - Check rail and enable links
+- - sensor/environmental/dps310
+  - DPS310
+  - - U2
+    - C2
+    - C3
+    - C1
+  - Local bypass inferred
+- - connector/contact
+  - Contact
+  - - J1
+  - Conn_01x01
+- - connector/contact
+  - Contact
+  - - J2
+  - Conn_01x01
+- - connector/contact
+  - Contact
+  - - J3
+  - Conn_01x01
+- - connector/contact
+  - Contact
+  - - J4
+  - Conn_01x01
+- - connector/contact
+  - Contact
+  - - J5
+  - Conn_01x01
+- - test/contact
+  - Contact
+  - - TP1
+  - TestPoint
+edges:
+- - 0
+  - 1
+  - 2 nets
+  - /SCL
+  - /SDA
+- - 0
+  - 6
+  - /SCL
+  - /SCL
+- - 0
+  - 5
+  - /SDA
+  - /SDA
+- - 4
+  - 7
+  - Net-(J3-Pin_1)
+  - Net-(J3-Pin_1)
+nested:
+  B1:
+  - module: communication_i2c_pullup
+    label: R1
+    refs:
+    - R1
+    note: /SDA · VCC
+  - module: communication_i2c_pullup
+    label: R2
+    refs:
+    - R2
+    note: /SCL · VCC
+  B2:
+  - module: sensor_environmental_dps310
+    label: U2
+    refs:
+    - U2
+    note: /SCL · /SDA · GND · VCC
+  - module: power_supply_bypass
+    label: C2
+    refs:
+    - C2
+    note: GND · VCC
+  - module: power_supply_bypass
+    label: C3
+    refs:
+    - C3
+    note: GND · VCC
+  - module: power_supply_bypass
+    label: C1
+    refs:
+    - C1
+    note: GND · VCC
+units: {}
+derivation:
+  method: terminal evidence
+  source_key: 77ab6a965200
+  pattern_signal: DPS310

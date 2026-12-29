@@ -1,0 +1,52 @@
+title: UEXT_ESP32
+family: mcu_esp32
+pattern:
+- board_pattern
+- mcu
+- esp32
+note: The ESP32 module connects an external UEXT serial interface to a separate programming header and automatic
+  boot circuit.
+check: Check the host wiring and supply rating. No firmware behaviour is assumed.
+nodes:
+- - controller/microcontroller/esp32
+  - ESP32 radio module
+  - - U1
+    - C1
+  - The ESP32-WROOM-32D connects separate UEXT and FTDI serial pairs. C1 bypasses 3.3 V.
+- - connector/uart/header
+  - UEXT interface
+  - - J1
+  - The UEXT connector carries UART, GPIO0, GPIO2 and reset with the supply rails.
+- - connector/uart/header
+  - FTDI programming port
+  - - J2
+  - J2 carries the programming serial pair and the two control outputs RTS and DTR.
+- - programming/boot
+  - Automatic boot selection
+  - - Q1
+    - Q2
+    - R1
+    - R2
+  - The two transistors connect the RTS and DTR pair to reset and GPIO0.
+edges:
+- - 0
+  - 1
+  - UEXT
+  - /UEXT_TX
+  - /UEXT_RX
+- - 0
+  - 2
+  - Programming
+  - /FTDI_RX
+  - /FTDI_TX
+- - 2
+  - 3
+  - Handshake
+  - /RTS
+  - /DTR
+- - 3
+  - 0
+  - Boot
+  - /RESET
+  - /GPIO0
+nested: {}

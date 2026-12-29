@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/jeffkub/beer-gauge.git
+upstream_commit: ec4dd06c508aca71930bf60e22829dfb8133f0ac
+upstream_ref: ec4dd06c508aca71930bf60e22829dfb8133f0ac
+upstream_design: sensorboard/sensorboard
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/jeffkub/beer-gauge/ec4dd06c508aca71930bf60e22829dfb8133f0ac/sensorboard/sensorboard.kicad_pcb
+  sha256: 3befa6b706414b58649ed2ff4dfda2aa61b146835e37068ceaf4b1d4b6e916d4
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/jeffkub/beer-gauge/ec4dd06c508aca71930bf60e22829dfb8133f0ac/sensorboard/sensorboard.sch
+  sha256: d0655bbadd840da4399e1d77a5f40e21c476d83cc61cabd2f96566879c688a32
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/jeffkub/beer-gauge/ec4dd06c508aca71930bf60e22829dfb8133f0ac/sensorboard/sensorboard.pro
+  sha256: 5666ad84fdd64d6e9a3f5568cf2de76c446a10a52383ca9564bc1e1ad115b638
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/jeffkub/beer-gauge/ec4dd06c508aca71930bf60e22829dfb8133f0ac/sensorboard/sensorboard-cache.lib
+  sha256: 1886e3d39d283366650047c1411ff71428015225263c27b7b3f6690053bb6dc2
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/jeffkub/beer-gauge/ec4dd06c508aca71930bf60e22829dfb8133f0ac/LICENSE
+  sha256: 50202db37281cf7f817999814499521096b6402851612bfc40eb60d2360f2fe5
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/jeffkub/beer-gauge/ec4dd06c508aca71930bf60e22829dfb8133f0ac/README.md
+  sha256: fef588e0c482004662411381e9eefd9e48b7e5205226a4234204ed89eb55ddbf
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

@@ -1,0 +1,277 @@
+title: BlueMacro_LED_Tester
+family: test_fixture
+pattern:
+- board_pattern
+- test
+- fixture
+note: The BlueMacro LED tester connects 27 independent LED and resistor branches and two switches to a Micro module
+  footprint.
+check: Resistors are labelled R. Confirm their values, the intended module and its output current limits before
+  use.
+nodes:
+- - connector/board_to_board
+  - Micro module interface
+  - - U1
+  - The module position collects all 27 separate LED branches and the two switches.
+- - indicator/led_array
+  - 27 LED test channels
+  - - D1
+    - R1
+    - D2
+    - R2
+    - D3
+    - R3
+    - D4
+    - R4
+    - D5
+    - R5
+    - D6
+    - R6
+    - D7
+    - R7
+    - D8
+    - R8
+    - D9
+    - R9
+    - D10
+    - R10
+    - D11
+    - R11
+    - D12
+    - R12
+    - D13
+    - R13
+    - D14
+    - R14
+    - D15
+    - R15
+    - D16
+    - R16
+    - D17
+    - R17
+    - D18
+    - R18
+    - D19
+    - R19
+    - D20
+    - R20
+    - D21
+    - R21
+    - D22
+    - R22
+    - D23
+    - R23
+    - D24
+    - R24
+    - D25
+    - R25
+    - D26
+    - R26
+    - D27
+    - R27
+  - Each of the 27 LEDs has a dedicated resistor between its anode and the module connector. The returns share ground.
+- - input/button
+  - Two switch inputs
+  - - SW1
+    - SW2
+  - Each pushbutton grounds a separate input on U1.
+edges:
+- - 0
+  - 1
+  - LED channels
+  - Net-(R1-Pad2)
+  - Net-(R2-Pad2)
+  - Net-(R3-Pad2)
+  - Net-(R4-Pad2)
+  - Net-(R5-Pad2)
+  - Net-(R6-Pad2)
+  - Net-(R7-Pad2)
+  - Net-(R8-Pad2)
+  - Net-(R9-Pad2)
+  - Net-(R10-Pad2)
+  - Net-(R11-Pad2)
+  - Net-(R12-Pad2)
+  - Net-(R13-Pad2)
+  - Net-(R14-Pad2)
+  - Net-(R15-Pad2)
+  - Net-(R16-Pad2)
+  - Net-(R17-Pad2)
+  - Net-(R18-Pad2)
+  - Net-(R19-Pad2)
+  - Net-(R20-Pad2)
+  - Net-(R21-Pad2)
+  - Net-(R22-Pad2)
+  - Net-(R23-Pad2)
+  - Net-(R24-Pad2)
+  - Net-(R25-Pad2)
+  - Net-(R26-Pad2)
+  - Net-(R27-Pad2)
+- - 0
+  - 2
+  - Switches
+  - Net-(SW1-Pad2)
+  - Net-(SW2-Pad1)
+nested:
+  B2:
+  - module: indicator
+    label: LED 1
+    refs:
+    - D1
+    - R1
+    note: R1 is in series with D1.
+  - module: indicator
+    label: LED 2
+    refs:
+    - D2
+    - R2
+    note: R2 is in series with D2.
+  - module: indicator
+    label: LED 3
+    refs:
+    - D3
+    - R3
+    note: R3 is in series with D3.
+  - module: indicator
+    label: LED 4
+    refs:
+    - D4
+    - R4
+    note: R4 is in series with D4.
+  - module: indicator
+    label: LED 5
+    refs:
+    - D5
+    - R5
+    note: R5 is in series with D5.
+  - module: indicator
+    label: LED 6
+    refs:
+    - D6
+    - R6
+    note: R6 is in series with D6.
+  - module: indicator
+    label: LED 7
+    refs:
+    - D7
+    - R7
+    note: R7 is in series with D7.
+  - module: indicator
+    label: LED 8
+    refs:
+    - D8
+    - R8
+    note: R8 is in series with D8.
+  - module: indicator
+    label: LED 9
+    refs:
+    - D9
+    - R9
+    note: R9 is in series with D9.
+  - module: indicator
+    label: LED 10
+    refs:
+    - D10
+    - R10
+    note: R10 is in series with D10.
+  - module: indicator
+    label: LED 11
+    refs:
+    - D11
+    - R11
+    note: R11 is in series with D11.
+  - module: indicator
+    label: LED 12
+    refs:
+    - D12
+    - R12
+    note: R12 is in series with D12.
+  - module: indicator
+    label: LED 13
+    refs:
+    - D13
+    - R13
+    note: R13 is in series with D13.
+  - module: indicator
+    label: LED 14
+    refs:
+    - D14
+    - R14
+    note: R14 is in series with D14.
+  - module: indicator
+    label: LED 15
+    refs:
+    - D15
+    - R15
+    note: R15 is in series with D15.
+  - module: indicator
+    label: LED 16
+    refs:
+    - D16
+    - R16
+    note: R16 is in series with D16.
+  - module: indicator
+    label: LED 17
+    refs:
+    - D17
+    - R17
+    note: R17 is in series with D17.
+  - module: indicator
+    label: LED 18
+    refs:
+    - D18
+    - R18
+    note: R18 is in series with D18.
+  - module: indicator
+    label: LED 19
+    refs:
+    - D19
+    - R19
+    note: R19 is in series with D19.
+  - module: indicator
+    label: LED 20
+    refs:
+    - D20
+    - R20
+    note: R20 is in series with D20.
+  - module: indicator
+    label: LED 21
+    refs:
+    - D21
+    - R21
+    note: R21 is in series with D21.
+  - module: indicator
+    label: LED 22
+    refs:
+    - D22
+    - R22
+    note: R22 is in series with D22.
+  - module: indicator
+    label: LED 23
+    refs:
+    - D23
+    - R23
+    note: R23 is in series with D23.
+  - module: indicator
+    label: LED 24
+    refs:
+    - D24
+    - R24
+    note: R24 is in series with D24.
+  - module: indicator
+    label: LED 25
+    refs:
+    - D25
+    - R25
+    note: R25 is in series with D25.
+  - module: indicator
+    label: LED 26
+    refs:
+    - D26
+    - R26
+    note: R26 is in series with D26.
+  - module: indicator
+    label: LED 27
+    refs:
+    - D27
+    - R27
+    note: R27 is in series with D27.

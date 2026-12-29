@@ -1,0 +1,170 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 2056d9abdf98ec7c90fe73a2a0071e3bccb767b34f5a8a9a465297cf7eba2738
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-5pdlvmn1\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: e8d0d876a05f6d9e286ba720862312ead20d15862025b0ab0f0916b4af44f603
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-5pdlvmn1\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: d0eabd7c3dc6ef6d039451d38f210d56b9600a67f15847273f9189c9d0690db3
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-5pdlvmn1\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 30ea0ec825bc6d45717a9728fbcfccf71ff27a353ed2a8d68bf411fd155fb120
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-5pdlvmn1\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 630e86be8624020c1a7debfea0956e6247b43a8d8af66cdf5cdcdc0f48610c3c
+  working.kicad_sch: 8728e86b98db0c0544fcae86d191730ece5fbb39d809355aabfc14bf07d4e110
+  working.kicad_pro: d0eabd7c3dc6ef6d039451d38f210d56b9600a67f15847273f9189c9d0690db3
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 9
+  symbols_converted: 0
+  symbols_skipped: 16
+footprints:
+- reference: P1
+  source: Socket_Arduino_Nano:Socket_Strip_Arduino_1x15
+  status: skipped
+  reason: No approved OOMP match.
+- reference: P2
+  source: Socket_Arduino_Nano:Socket_Strip_Arduino_1x15
+  status: skipped
+  reason: No approved OOMP match.
+- reference: P3
+  source: Socket_Arduino_Nano:1pin_Nano
+  status: skipped
+  reason: No approved OOMP match.
+- reference: P4
+  source: Socket_Arduino_Nano:1pin_Nano
+  status: skipped
+  reason: No approved OOMP match.
+- reference: P5
+  source: Socket_Arduino_Nano:1pin_Nano
+  status: skipped
+  reason: No approved OOMP match.
+- reference: P6
+  source: Socket_Arduino_Nano:1pin_Nano
+  status: skipped
+  reason: No approved OOMP match.
+- reference: Q1
+  source: TO_SOT_Packages_SMD:SOT-23
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: Resistors_SMD:R_1206
+  status: skipped
+  oomp_id: electronic_resistor_1206_200_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-0000587c621b
+- reference: U1
+  source: JST_Connector:ph-connectorJST1x3
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - P3
+  source: cache:CONN_01X01
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - P4
+  source: cache:CONN_01X01
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - P5
+  source: cache:CONN_01X01
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - P6
+  source: cache:CONN_01X01
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - P1
+  source: cache:CONN_01X15
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - P2
+  source: cache:CONN_01X15
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: cache:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: cache:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: cache:+5V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR04'
+  source: cache:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - Q1
+  source: cache:2N7002
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: cache:R
+  status: skipped
+  oomp_id: electronic_resistor_1206_200_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 9305ab3a-372a-57ed-a1bd-1484d3ca33ae
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR05'
+  source: cache:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR06'
+  source: cache:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR07'
+  source: cache:+5V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: cache:2mm_1x3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 9
+  netlist_nets: 33
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

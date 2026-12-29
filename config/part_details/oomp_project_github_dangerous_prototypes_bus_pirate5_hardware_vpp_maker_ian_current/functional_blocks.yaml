@@ -1,0 +1,144 @@
+title: VPP Maker 1 REV6
+family: power_converter_boost
+pattern:
+- board_pattern
+- power
+- converter
+- boost
+note: The host supplies PWM to a discrete boost circuit. The board exposes both VPP and a separately switched VPP
+  output.
+check: Check connector orientation, voltage levels and fitted options before reuse.
+nodes:
+- - connector/header/gpio
+  - Host interface
+  - - J1
+    - J2
+  - Ten positions carry supply, return and signal connections. Read the individual net labels for pin functions.
+- - indicator/status/power
+  - Input indicator
+  - - D1
+    - R1
+  - R1 and D1 are connected across VOUT and ground.
+- - power_supply/switching_converter/boost
+  - VPP boost
+  - - Q4
+    - L1
+    - D2
+    - D3
+    - C13
+    - C14
+    - C15
+  - Q4 switches the L1 junction under VPP_PWM control. D2 feeds the VPP reservoir.
+- - analog/voltage_divider
+  - VPP feedback
+  - - R22
+    - R24
+    - D4
+  - R22 and R24 divide VPP for VPP_ADC. D4 shunts the sense node to ground.
+- - power_supply/load_switch
+  - VPP output control
+  - - Q1
+    - Q2
+    - Q3
+    - R23
+    - R25
+    - R27
+    - R28
+    - R29
+  - VPP_HIGH operates Q3 and Q1. VPP_LOW operates Q2 through R29.
+- - connector/header/gpio
+  - Target header
+  - - J4
+  - Eight positions expose VPP, VPP_SW, VOUT, ground and IO4 through IO7.
+nested:
+  B3:
+  - module: input_filter
+    label: Input bypass
+    refs:
+    - C13
+    - C14
+    note: Input bypass. Confirm fitted options against the board.
+  - module: output_filter
+    label: Reservoir and clamp
+    refs:
+    - C15
+    - D3
+    note: Reservoir and clamp. Confirm fitted options against the board.
+  B5:
+  - module: high_side
+    label: High side drive
+    refs:
+    - Q1
+    - Q3
+    - R23
+    - R25
+    - R27
+    note: High side drive. Confirm fitted options against the board.
+  - module: discharge
+    label: Low side path
+    refs:
+    - Q2
+    - R28
+    - R29
+    note: Low side path. Confirm fitted options against the board.
+edges:
+- - 0
+  - 1
+  - VOUT
+  - VOUT
+- - 0
+  - 2
+  - Shared nets
+  - VOUT
+  - VPP_PWM
+- - 1
+  - 2
+  - VOUT
+  - VOUT
+- - 0
+  - 3
+  - VPP_ADC
+  - VPP_ADC
+- - 2
+  - 3
+  - VPP
+  - VPP
+- - 0
+  - 4
+  - Shared nets
+  - VPP_HIGH
+  - VPP_LOW
+- - 2
+  - 4
+  - VPP
+  - VPP
+- - 3
+  - 4
+  - VPP
+  - VPP
+- - 0
+  - 5
+  - Shared nets
+  - IO4
+  - IO5
+  - IO6
+  - IO7
+  - VOUT
+- - 1
+  - 5
+  - VOUT
+  - VOUT
+- - 2
+  - 5
+  - Shared nets
+  - VOUT
+  - VPP
+- - 3
+  - 5
+  - VPP
+  - VPP
+- - 4
+  - 5
+  - Shared nets
+  - VPP
+  - VPP_SW

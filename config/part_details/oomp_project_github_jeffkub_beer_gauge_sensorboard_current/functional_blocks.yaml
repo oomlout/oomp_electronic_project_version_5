@@ -1,0 +1,58 @@
+title: sensorboard
+family: sensor_environmental_multi_parameter
+pattern:
+- board_pattern
+- sensor
+- environmental
+- multi_parameter
+note: This I2C board combines temperature and pressure sensing on a regulated 3.3 V rail.
+check: Confirm external I2C pull-ups and sensor addresses. Bypass assignment is based on the shared rail.
+nodes:
+- - connector/i2c/header
+  - I2C and power
+  - - P1
+    - R1
+    - R2
+  - The header supplies 5 V and carries the I2C bus. Both pull-up positions are labelled DNP.
+- - power_supply/regulator
+  - LP38691 regulator
+  - - U1
+    - C1
+    - C2
+  - The regulator supplies 3.3 V to both sensors. C1 bypasses the input and C2 the output.
+- - sensor/temperature
+  - MCP9808 temperature
+  - - U2
+    - C3
+    - R3
+  - U2 shares SDA and SCL with the pressure sensor. R3 connects a separate signal to 3.3 V.
+- - sensor/pressure
+  - ABP pressure sensor
+  - - U3
+    - C4
+    - R4
+  - The ABPMANN030PG2A3 uses the same bus. R4 biases its separate signal.
+edges:
+- - 0
+  - 1
+  - 5 V
+  - +5V
+- - 0
+  - 2
+  - Temperature
+  - /I2C_SCL
+  - /I2C_SDA
+- - 0
+  - 3
+  - Pressure
+  - /I2C_SCL
+  - /I2C_SDA
+- - 1
+  - 2
+  - Supply
+  - +3V3
+- - 1
+  - 3
+  - Supply
+  - +3V3
+nested: {}

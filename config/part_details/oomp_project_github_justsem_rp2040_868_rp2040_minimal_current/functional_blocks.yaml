@@ -1,0 +1,123 @@
+title: RP2040_minimal
+family: mcu_rp2040
+pattern:
+- board_pattern
+- mcu
+- rp2040
+note: An RP2040 with QSPI flash and a crystal exposes GPIO, analogue inputs and debugging on two pin banks.
+check: Check header orientation and the flash-select strap before use. R2 is marked DNF.
+nodes:
+- - controller/rp2040
+  - RP2040 core
+  - - U3
+    - C5
+    - C6
+    - C7
+    - C8
+    - C9
+    - C10
+    - C11
+    - C12
+    - C13
+    - C14
+    - C15
+    - C16
+  - The RP2040 connects to both pin banks, external serial flash, the 12 MHz clock and USB.
+- - memory/flash
+  - QSPI boot flash
+  - - U2
+    - J2
+    - R1
+    - R2
+    - C17
+  - The W25Q128JVS shares four data lines, clock and select with U3.
+- - clock/crystal
+  - 12 MHz crystal
+  - - Y1
+    - R5
+    - C2
+    - C3
+  - Y1 connects to XIN and to XOUT via R5. C2 and C3 form the load network.
+- - connector/usb/micro
+  - Micro USB
+  - - J1
+    - R3
+    - R4
+  - The two USB signal traces pass through separate 27 Ω resistors.
+- - power_supply/regulator
+  - NCP1117 regulator
+  - - U1
+    - C1
+    - C4
+  - The regulator connects VBUS to +3V3 with a capacitor on each rail.
+- - connector/gpio/header
+  - GPIO and debug headers
+  - - J3
+    - J4
+  - J3 carries GPIO0–15 and J4 carries GPIO16–29, RUN, SWD and SWCLK.
+edges:
+- - 0
+  - 1
+  - QSPI
+  - /QSPI_SCLK
+  - /QSPI_SS
+  - /QSPI_SD0
+  - /QSPI_SD1
+  - /QSPI_SD2
+  - /QSPI_SD3
+- - 0
+  - 2
+  - Clock
+  - /XIN
+  - /XOUT
+- - 0
+  - 3
+  - USB
+  - Net-(R3-Pad2)
+  - Net-(R4-Pad2)
+- - 3
+  - 4
+  - Input
+  - VBUS
+- - 4
+  - 0
+  - Logic
+  - +3V3
+- - 0
+  - 5
+  - GPIO and debug
+  - /GPIO0
+  - /GPIO29_ADC3
+  - /SWCLK
+  - /SWD
+  - /RUN
+nested:
+  B1:
+  - module: bypass
+    label: Core rail
+    refs:
+    - C6
+    - C7
+    - C8
+    note: These three capacitors bridge +1V1 to ground.
+  - module: bypass
+    label: 3.3 V bypass
+    refs:
+    - C5
+    - C9
+    - C10
+    - C11
+    - C12
+    - C13
+    - C14
+    - C15
+    - C16
+    note: Each capacitor bridges +3V3 to ground.
+  B2:
+  - module: configuration
+    label: Boot selection
+    refs:
+    - J2
+    - R1
+    - R2
+    note: J2 can ground the select line through R1. R2 is marked DNF.
