@@ -9,6 +9,8 @@ Source · sparkfun · 347e59 · complete
 
 [Record](working.yaml) · [Analysis](../../../oomp_project_github_sparkfun_bus_pirate_bus_piratea_current/oomp_normalized/analysis/functional_blocks.yaml)
 
+Original format and interface labels · adapter · interface
+
 ## Inside this example
 
 Select a block number to see its numbered circuit example and source references.

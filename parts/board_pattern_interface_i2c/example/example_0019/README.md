@@ -9,6 +9,8 @@ Source · sparkfun · eea23a · partial
 
 [Record](working.yaml) · [Analysis](../../../oomp_project_github_sparkfun_spark_fun_qwiic_fingerprint_sensor_fpc2534_spark_fun_qwiic_fingerprint_sensor_fpc2534_current/oomp_normalized/analysis/functional_blocks.yaml)
 
+Original format and interface labels · i2c · interface
+
 ## Inside this example
 
 Select a block number to see its numbered circuit example and source references.

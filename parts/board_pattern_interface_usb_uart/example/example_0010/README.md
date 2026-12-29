@@ -9,6 +9,8 @@ Source · adafruit · d13797 · complete
 
 [Record](working.yaml) · [Analysis](../../../oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_a_rev_a/oomp_normalized/analysis/functional_blocks.yaml)
 
+Original format and interface labels · interface · uart · usb
+
 ## Inside this example
 
 Select a block number to see its numbered circuit example and source references.

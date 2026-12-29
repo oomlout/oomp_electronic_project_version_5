@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: e88a4ba9a567e9ff4135d31ac69ff0ffa69b7838bb456f121a7fc6dbfd725ee2
+  input_sha256: 5130a4c81a1f2a25e74bae23782fa92f161dac556fd12cd6ebbdb25111fe2fcc
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: d468077a7c2f317996ef842d17b90d159af383682dca58af957876d449afc805
   units: mm
@@ -68,22 +68,15 @@ cad:
     value: Serial Select
     footprint: working-import-fps:SWITCH_DPDT_SMD_AYZ0202
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: null
-  - reference: JP2
-    value: SJ1
-    footprint: working-import-fps:SMT-JUMPER_2_NO_NO-SILK
-    side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
     candidate: null
   - reference: D2
     value: B340A
     footprint: working-import-fps:SMA-DIODE
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f
     candidate: null
   - reference: U3
     value: ESD Diode
@@ -102,13 +95,6 @@ cad:
   - reference: U4
     value: Nano
     footprint: working-import-fps:NANO_MODULE
-    side: front
-    status: unmatched
-    oomp_id: null
-    candidate: null
-  - reference: SJ2
-    value: ''
-    footprint: working-import-fps:SMT-JUMPER_2_NO_NO-SILK
     side: front
     status: unmatched
     oomp_id: null
@@ -194,8 +180,8 @@ cad:
     value: TXB0104
     footprint: working-import-fps:SO14
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_interface_bidirectional_level_translator_4_bit_soic_14_texas_instruments_txb0104d
     candidate: null
   - reference: B1
     value: ARDUINO_UNO_SHIELD

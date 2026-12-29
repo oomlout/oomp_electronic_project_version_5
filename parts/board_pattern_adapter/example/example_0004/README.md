@@ -9,6 +9,8 @@ Source · sparkfun · 7fec50 · complete
 
 [Record](working.yaml) · [Analysis](../../../oomp_project_github_sparkfun_audio_jack_breakout_spark_fun_audio_jack_breakout_current/oomp_normalized/analysis/functional_blocks.yaml)
 
+Original format and interface labels · adapter
+
 ## Inside this example
 
 Select a block number to see its numbered circuit example and source references.

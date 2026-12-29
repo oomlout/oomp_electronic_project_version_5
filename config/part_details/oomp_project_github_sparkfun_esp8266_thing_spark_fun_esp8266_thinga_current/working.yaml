@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 907941f7603921edf5017343df37dba83a546563fec13cb5ae7bd72452c6b4f7
+  input_sha256: 48787d27214ba703612120fe3faf38262f7987b2f8e9113b2d8080915088f6e4
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 529855319e66a30c548904904996c8ccaed1dc01bd0ded4344ad1733c8b73489
   units: mm
@@ -112,13 +112,6 @@ cad:
     side: front
     status: matched
     oomp_id: electronic_resistor_0603_10000_ohm
-    candidate: null
-  - reference: SJ3
-    value: ''
-    footprint: working-import-fps:PTH-JUMPER-NC_BOTTOM_NO_SILK
-    side: front
-    status: unmatched
-    oomp_id: null
     candidate: null
   - reference: C5
     value: 4.7uF
@@ -285,8 +278,8 @@ cad:
     value: 2.5A/30V
     footprint: working-import-fps:SOT23-3
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7
     candidate: null
   - reference: JP2
     value: LiPo
@@ -329,13 +322,6 @@ cad:
     side: back
     status: matched
     oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
-    candidate: null
-  - reference: SJ4
-    value: ''
-    footprint: working-import-fps:PAD-JUMPER-2-NO_YES_SILK
-    side: back
-    status: unmatched
-    oomp_id: null
     candidate: null
   - reference: JP4
     value: FTDI_BASICPTH

@@ -17,4 +17,13 @@
 | [example_0010](example_0010/README.md) | Lily Pad Protoboard Small · b9cbac | sparkfun | complete |
 | [example_0011](example_0011/README.md) | Lily Pad Simple Snap Proto Board · d586fb | sparkfun | complete |
 | [example_0012](example_0012/README.md) | SIK DIP board · f65a9d | sparkfun | complete |
+| [example_0013](example_0013/README.md) | Proto Screwshield · 2336c5 | adafruit | complete |
+| [example_0014](example_0014/README.md) | Proto Screw Shield · 2b6715 | sparkfun | complete |
+| [example_0015](example_0015/README.md) | Adafruit Perma Proto Bonnet · 87c9c7 | adafruit | complete |
+| [example_0016](example_0016/README.md) | Adafruit Ha D Proto HAT · 951afc | adafruit | complete |
+| [example_0017](example_0017/README.md) | Spark Fun Proto Shield Kit · d7dd06 | sparkfun | complete |
+| [example_0018](example_0018/README.md) | Adafruit Perma Proto Pi Quarter Size · dc5b34 | adafruit | partial |
+| [example_0019](example_0019/README.md) | BBB Breakout Cape · ee108f | sparkfun | complete |
+| [example_0020](example_0020/README.md) | Spark Fun Proto Shield Kit · ef2504 | sparkfun | complete |
+| [example_0021](example_0021/README.md) | Adafruit Proto Shield · fd2db5 | adafruit | complete |
 <!-- pattern-examples:end -->

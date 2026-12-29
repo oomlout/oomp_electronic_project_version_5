@@ -1,5 +1,5 @@
 <!-- pattern-examples:start -->
-# Programming adapter examples
+# Adapter examples
 
 [Pattern](../README.md)
 

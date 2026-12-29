@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Component role
 
-[Atlas](../atlas/README.md) / [Component role](../../parts/component_role/README.md)
+[Navigation](../README.md) / [Component role](../../parts/component_role/README.md)
 
 The job a component performs within one circuit. The same part can serve different roles on different nets.
 

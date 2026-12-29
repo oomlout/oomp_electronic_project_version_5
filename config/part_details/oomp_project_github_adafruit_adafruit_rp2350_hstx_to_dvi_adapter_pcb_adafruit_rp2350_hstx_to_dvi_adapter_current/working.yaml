@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 66d1b61a4d4446a7a6bfa4b8b3e3be95e88a346225c93997242646811e2ba453
+  input_sha256: 18638c6ab43ec3a715ee9605edf95d7ed676ccedba0e3ecb6896fa117cc80fd4
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: bbdeee49a218cac4b9acf8b6720bc47a885dd97e2be1068d7bfecaa7df5aa551
   units: mm
@@ -124,16 +124,16 @@ cad:
     value: 220 Pack
     footprint: working-import-fps:RESPACK_4X0603
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_array_4_x_0603_convex_220_ohm_8_pin
+    status: matched
+    oomp_id: electronic_resistor_array_4_x_0603_convex_220_ohm_8_pin
+    candidate: null
   - reference: R2
     value: 220 Pack
     footprint: working-import-fps:RESPACK_4X0603
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_array_4_x_0603_convex_220_ohm_8_pin
+    status: matched
+    oomp_id: electronic_resistor_array_4_x_0603_convex_220_ohm_8_pin
+    candidate: null
   - reference: C26
     value: 0.1uF
     footprint: working-import-fps:0603-NO
@@ -145,8 +145,8 @@ cad:
     value: AP3602
     footprint: working-import-fps:SOT23-6
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_power_management_charge_pump_regulated_converter_sot_23_6_diodes_incorporated_ap3602aktr_g1
     candidate: null
   status: ready
   width: 25.4

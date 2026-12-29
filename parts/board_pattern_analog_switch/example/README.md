@@ -1,5 +1,5 @@
 <!-- pattern-examples:start -->
-# Analog switch examples
+# Switch examples
 
 [Pattern](../README.md)
 

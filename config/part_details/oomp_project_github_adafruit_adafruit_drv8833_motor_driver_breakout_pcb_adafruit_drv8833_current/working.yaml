@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 4cc3d30d81c73174a7906451d4dcdc4f6856aa8e3877fecc6087bcacc4695409
+  input_sha256: c7bf79ae36aca6d7c889fe1d8e321cf8bf02532330d3384ec55574278cfe36be
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 503f323422298ce6d6347f6a2e9f72be5479bcf12d921b685260fe02700d4601
   units: mm
@@ -54,9 +54,9 @@ cad:
     value: 0.2Ω
     footprint: working-import-fps:_1206
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_1206_0_2_ohm
+    status: matched
+    oomp_id: electronic_resistor_1206_0_2_ohm
+    candidate: null
   - reference: JP3
     value: ''
     footprint: working-import-fps:1X02_ROUND
@@ -96,9 +96,9 @@ cad:
     value: 0.2Ω
     footprint: working-import-fps:_1206
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_1206_0_2_ohm
+    status: matched
+    oomp_id: electronic_resistor_1206_0_2_ohm
+    candidate: null
   - reference: J1
     value: VMOTORIN
     footprint: working-import-fps:TERMBLOCK_1X2-3.5MM
@@ -124,8 +124,8 @@ cad:
     value: DRV8833PWPR
     footprint: working-import-fps:HTSSOP16
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_driver_dual_h_bridge_motor_htssop_16_texas_instruments_drv8833pwpr
     candidate: null
   - reference: JP5
     value: ''

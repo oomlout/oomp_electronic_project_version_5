@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Feather formats
 
-[Atlas](../../atlas/README.md) / [Form factor](../../../parts/form_factor/README.md) / [Feather formats](../../../parts/form_factor_feather/README.md)
+[Navigation](../../README.md) / [Form factor](../../../parts/form_factor/README.md) / [Feather formats](../../../parts/form_factor_feather/README.md)
 
 Controller boards and add-ons that share the Feather header arrangement.
 

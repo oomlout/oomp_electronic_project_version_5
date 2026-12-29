@@ -174,20 +174,13 @@ connector_overrides:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: f4f519da8961755e8da37e007ab9df7f9e59db29579fcf68503030886b2b0d6b
+  input_sha256: 107fbb543f92dbefedcba599982f2734a387f53e55d1567666c2e524bf1d3b7e
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: f4aabba11a06a8b18d03f40da9ac105beffa2486e13f416c22c177f940d06cae
   units: mm
   coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
   match_source: current
   components:
-  - reference: GPIO13
-    value: ''
-    footprint: working-import-fps:PAD-1.5X2.0
-    side: front
-    status: unmatched
-    oomp_id: null
-    candidate: null
   - reference: U2
     value: STMPE610
     footprint: working-import-fps:QFN16_3MM
@@ -216,26 +209,12 @@ cad:
     status: matched
     oomp_id: electronic_diode_switching_sod_323_onsemi_1n4148ws
     candidate: null
-  - reference: GPIO5
-    value: ''
-    footprint: working-import-fps:PAD-1.5X2.0
-    side: front
-    status: unmatched
-    oomp_id: null
-    candidate: null
   - reference: C4
     value: 0.1uF
     footprint: working-import-fps:0805-NO
     side: front
     status: matched
     oomp_id: electronic_capacitor_0805_100_nano_farad
-    candidate: null
-  - reference: GPIO20
-    value: ''
-    footprint: working-import-fps:PAD-1.5X2.0
-    side: front
-    status: unmatched
-    oomp_id: null
     candidate: null
   - reference: R2
     value: '100'
@@ -276,8 +255,8 @@ cad:
     value: CAT24C32
     footprint: working-import-fps:SOIC8_150MIL
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_memory_serial_eeprom_32_kilobit_soic_8_onsemi_cat24c32wi_gt3
     candidate: null
   - reference: R12
     value: 3.9K
@@ -299,13 +278,6 @@ cad:
     side: front
     status: matched
     oomp_id: electronic_resistor_0805_100_ohm
-    candidate: null
-  - reference: GPIO19
-    value: ''
-    footprint: working-import-fps:PAD-1.5X2.0
-    side: front
-    status: unmatched
-    oomp_id: null
     candidate: null
   - reference: Q2
     value: BSS138
@@ -334,41 +306,6 @@ cad:
     side: front
     status: matched
     oomp_id: electronic_resistor_0805_10000_ohm
-    candidate: null
-  - reference: GPIO12
-    value: ''
-    footprint: working-import-fps:PAD-1.5X2.0
-    side: front
-    status: unmatched
-    oomp_id: null
-    candidate: null
-  - reference: GPIO6
-    value: ''
-    footprint: working-import-fps:PAD-1.5X2.0
-    side: front
-    status: unmatched
-    oomp_id: null
-    candidate: null
-  - reference: GPIO21
-    value: ''
-    footprint: working-import-fps:PAD-1.5X2.0
-    side: front
-    status: unmatched
-    oomp_id: null
-    candidate: null
-  - reference: GPIO16
-    value: ''
-    footprint: working-import-fps:PAD-1.5X2.0
-    side: front
-    status: unmatched
-    oomp_id: null
-    candidate: null
-  - reference: GPIO26
-    value: ''
-    footprint: working-import-fps:PAD-1.5X2.0
-    side: front
-    status: unmatched
-    oomp_id: null
     candidate: null
   - reference: IC5
     value: AXP803

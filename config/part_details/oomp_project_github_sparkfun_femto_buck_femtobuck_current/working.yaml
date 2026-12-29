@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: a94e5de069a234f884b20574839b777487705939b5a81e4db9938e02d32e11df
+  input_sha256: 9ec101a43bcbdec00497396f1b339152a21e787483350cf57c16c9e6f54fee28
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 1696375e433a6bdfbde329a7428449d26e6c89279b3682edb9600a4e8c465f78
   units: mm
@@ -75,9 +75,9 @@ cad:
     value: 0.3R
     footprint: working-import-fps:0805
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0805_0_3_ohm
+    status: matched
+    oomp_id: electronic_resistor_0805_0_3_ohm
+    candidate: null
   - reference: L1
     value: 33µH/±20%/1.4A
     footprint: working-import-fps:SRN6045
@@ -103,29 +103,22 @@ cad:
     value: 0.3R
     footprint: working-import-fps:0805
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0805_0_3_ohm
+    status: matched
+    oomp_id: electronic_resistor_0805_0_3_ohm
+    candidate: null
   - reference: D1
     value: MBRA140
     footprint: working-import-fps:SMA-DIODE
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: null
-  - reference: SJ2
-    value: NO Jumper
-    footprint: working-import-fps:SMT-JUMPER_2_NO_NO-SILK
-    side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_diode_schottky_sma_onsemi_mbra140t3g
     candidate: null
   - reference: U1
     value: AL8860
     footprint: working-import-fps:SOT23-5
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_driver_buck_led_tsot_25_diodes_incorporated_al8860wt_7
     candidate: null
   status: ready
   width: 10.16

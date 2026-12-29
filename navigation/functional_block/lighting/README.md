@@ -7,8 +7,7 @@
 
 ## More specific functions
 
-- [Addressable](addressable/README.md)
-- [Addressable led](addressable_led/README.md)
+- [Addressable LED](addressable_led/README.md)
 - [Driver](driver/README.md)
 - [Illumination](illumination/README.md)
 - [Led](led/README.md)

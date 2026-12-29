@@ -8,7 +8,6 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
 REPORT = ROOT / "report/board_atlas"
-NAV = ROOT / "navigation/atlas"
 CONFIG = ROOT / "config/board_atlas"
 DEFS = ROOT / "config/part_details"
 INDEX = ROOT / "build/mcp/catalog.json"

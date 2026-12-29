@@ -4,7 +4,7 @@
 
 Choose a board name for its component table or a block number for the interactive square.
 
-[Backlight](#backlight) · [Backlight bias](#backlight-bias) · [Contrast](#contrast) · [Controller](#controller) · [Driver](#driver) · [E paper](#e-paper) · [Eink](#eink) · [Lcd](#lcd) · [Led bar](#led-bar) · [Led driver](#led-driver) · [Led matrix](#led-matrix) · [Oled](#oled) · [Panel](#panel) · [Receiver](#receiver) · [Segment](#segment) · [Seven segment](#seven-segment) · [Vfd](#vfd) · [Video overlay](#video-overlay)
+[Backlight](#backlight) · [Backlight bias](#backlight-bias) · [Contrast](#contrast) · [Controller](#controller) · [Driver](#driver) · [E paper](#e-paper) · [Lcd](#lcd) · [Led bar](#led-bar) · [Led driver](#led-driver) · [Led matrix](#led-matrix) · [Oled](#oled) · [Panel](#panel) · [Receiver](#receiver) · [Segment](#segment) · [Seven segment](#seven-segment) · [Vfd](#vfd) · [Video overlay](#video-overlay)
 
 ## Backlight
 
@@ -66,14 +66,6 @@ Choose a board name for its component table or a block number for the interactiv
 
 | Board | Blocks |
 |---|---|
-| [Adafruit Mag Tag 2.9in · f32d71](../../../parts/oomp_project_github_adafruit_adafruit_mag_tag_pcbs_adafruit_mag_tag_2_9in_current/README.md#inside-the-board) | [B10](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f32d71&block=B10) |
-
-## Eink
-
-[functional_block](../../../navigation/functional_block/README.md) / [display](../../../navigation/functional_block/display/README.md) / [eink](../../../navigation/functional_block/display/eink/README.md)
-
-| Board | Blocks |
-|---|---|
 | [Adafruit 1.54in e Ink Breakout · 0ab7f0](../../../parts/oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_1_54in_e_ink_breakout_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0ab7f0&block=B1) |
 | [Adafruit 1.54in e Ink Breakout with EYESPI · 4b0ba4](../../../parts/oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_1_54in_e_ink_breakout_with_eyespi_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4b0ba4&block=B1) |
 | [Adafruit 2.13in e Ink Bonnet · 480f35](../../../parts/oomp_project_github_adafruit_adafruit_2_13in_e_ink_bonnet_pcb_adafruit_2_13in_e_ink_bonnet_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=480f35&block=B1) |
@@ -87,6 +79,7 @@ Choose a board name for its component table or a block number for the interactiv
 | [Adafruit E Ink Bonnet for Raspberry Pi · 0b993b](../../../parts/oomp_project_github_adafruit_adafruit_e_ink_bonnet_for_raspberry_pi_pcb_adafruit_e_ink_bonnet_for_raspberry_pi_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0b993b&block=B1) |
 | [Adafruit e Ink Breakout Friend · b95aa8](../../../parts/oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_e_ink_breakout_friend_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b95aa8&block=B1) |
 | [Adafruit e Ink Feather Friend · 7ed2bc](../../../parts/oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_e_ink_feather_friend_current/README.md#inside-the-board) | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7ed2bc&block=B5) |
+| [Adafruit Mag Tag 2.9in · f32d71](../../../parts/oomp_project_github_adafruit_adafruit_mag_tag_pcbs_adafruit_mag_tag_2_9in_current/README.md#inside-the-board) | [B10](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f32d71&block=B10) |
 | [Circuit Playground Tri color E Ink Gizmo · e11881](../../../parts/oomp_project_github_adafruit_adafruit_circuit_playground_tri_color_e_ink_gizmo_pcb_circuit_playground_tri_color_e_ink_gizmo_current/README.md#inside-the-board) | [B2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e11881&block=B2) |
 
 ## Lcd

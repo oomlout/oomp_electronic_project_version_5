@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Addressable led
+# Addressable LED
 
 [functional_block](../../README.md) / [indicator](../README.md) / [addressable_led](README.md)
 

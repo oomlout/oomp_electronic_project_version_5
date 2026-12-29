@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # SPI
 
-[Atlas](../../../atlas/README.md) / [Interface](../../../../parts/interface/README.md) / [Digital buses](../../../../parts/interface_digital/README.md) / [SPI](../../../../parts/interface_digital_spi/README.md)
+[Navigation](../../../README.md) / [Interface](../../../../parts/interface/README.md) / [Digital buses](../../../../parts/interface_digital/README.md) / [SPI](../../../../parts/interface_digital_spi/README.md)
 
 A clock and one or two data lines move serial data. Check chip select and read or write direction.
 

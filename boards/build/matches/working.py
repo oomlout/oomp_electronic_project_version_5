@@ -41,7 +41,7 @@ def square_links(section, references):
     return re.sub(r"(?m)^(\| \[B[^|\n]*<br>[^|\n]* \| )([^|\n]*)( \|)$", block, section)
 
 
-def refresh_matches(board):
+def refresh_matches(board, *, include_studio=False):
     norm = board / "oomp_normalized"
     path = board / "README.md"
     raw = path.read_bytes()
@@ -60,6 +60,12 @@ def refresh_matches(board):
         end = body.index("\n", body.index(EVIDENCE, start))
         return body[start:end]
 
+    if include_studio and "images/pcb_studio.png" not in text:
+        studio = next((line for line in rendered.splitlines() if "images/pcb_studio.png" in line), None)
+        if studio:
+            marker = "<!-- oomp:reference:start -->"
+            at = text.index(marker) if marker in text else text.index(BEGIN)
+            text = text[:at] + studio + "\n\n" + text[at:]
     before = section(text)
     # Never remove intervening prose, manual headings, or independently generated content.
     for line in before.splitlines():

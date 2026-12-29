@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Cortex debug
 
-[Atlas](../../../atlas/README.md) / [Connector standard](../../../../parts/connector_standard/README.md) / [Programming connectors](../../../../parts/connector_standard_programming/README.md) / [Cortex debug](../../../../parts/connector_standard_programming_cortex_debug/README.md)
+[Navigation](../../../README.md) / [Connector standard](../../../../parts/connector_standard/README.md) / [Programming connectors](../../../../parts/connector_standard_programming/README.md) / [Cortex debug](../../../../parts/connector_standard_programming_cortex_debug/README.md)
 
 A compact two-by-five debug header. Inspect SWD or JTAG pin assignments and target reference.
 

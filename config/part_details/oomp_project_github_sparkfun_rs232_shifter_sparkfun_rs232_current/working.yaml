@@ -44,7 +44,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 8e7f3e291f7b2b5c3e4e5df804077428677f7852aa77ef88a004fa60d713aeba
+  input_sha256: 3d5b5d9f5b0a2dd328226e18426bb605ad42f381ac25dca1d231939372998431
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 9629bc071d34cdf15cee2a4bce67d5f93d330a345791f8fd3ea991271644bd28
   units: mm
@@ -55,9 +55,9 @@ cad:
     value: 10uF
     footprint: working-import-fps:EIA3216
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt
+    status: matched
+    oomp_id: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj
+    candidate: null
   - reference: R1
     value: 10K
     footprint: working-import-fps:0603-RES
@@ -83,9 +83,9 @@ cad:
     value: BAS16
     footprint: working-import-fps:SOD-323
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_diode_schottky_sod_323
+    status: matched
+    oomp_id: electronic_diode_switching_sod_323_vishay_bas16ws_e3_08
+    candidate: null
   - reference: D4
     value: Red
     footprint: working-import-fps:LED-1206

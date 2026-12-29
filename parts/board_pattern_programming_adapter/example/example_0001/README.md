@@ -9,6 +9,8 @@ Source · sparkfun · d278ad · complete
 
 [Record](working.yaml) · [Analysis](../../../oomp_project_github_sparkfun_isp_pogo_board_isp_pogo_board_current/oomp_normalized/analysis/functional_blocks.yaml)
 
+Original format and interface labels · adapter
+
 ## Inside this example
 
 Select a block number to see its numbered circuit example and source references.

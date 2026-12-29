@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Address strap
 
-[Atlas](../../../../atlas/README.md) / [Component role](../../../../../parts/component_role/README.md) / [Bus configuration](../../../../../parts/component_role_communication/README.md) / [I²C configuration](../../../../../parts/component_role_communication_i2c/README.md) / [Address strap](../../../../../parts/component_role_communication_i2c_address_strap/README.md)
+[Navigation](../../../../README.md) / [Component role](../../../../../parts/component_role/README.md) / [Bus configuration](../../../../../parts/component_role_communication/README.md) / [I²C configuration](../../../../../parts/component_role_communication_i2c/README.md) / [Address strap](../../../../../parts/component_role_communication_i2c_address_strap/README.md)
 
 Selects a hardware bus address.
 

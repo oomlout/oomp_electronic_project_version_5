@@ -127,7 +127,7 @@ def publish_navigation(records=None,write=True):
     after=rest.split(end,1)[1] if sep else ''
     sample=records['functional_block']['representative']
     section='\n'.join([start,'## [Board patterns](board_pattern/README.md)','',
-        '[MCU breakouts](board_pattern/mcu_breakout/README.md) · [Sensor breakouts](board_pattern/sensor_breakout/README.md)','',
+        '[MCUs](board_pattern/mcu/README.md) · [Sensors](board_pattern/sensor/README.md) · [E-paper](board_pattern/display/e_paper/README.md)','',
         '## [Functional blocks](functional_block/README.md)','',
         f'[<img src="../{sample["preview"]}" alt="Example circuit" width="370">](functional_block/README.md)','',end])
     output(root,before.rstrip()+'\n\n'+section+after.rstrip()+'\n')

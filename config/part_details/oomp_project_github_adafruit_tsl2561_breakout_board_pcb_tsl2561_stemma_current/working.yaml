@@ -43,20 +43,13 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 644253d7b1c0449f21b13a6a1d93df932e7517b1946c7cb904db5034b9c45cfe
+  input_sha256: 19642ba631bbc432fca1b0a7072a4114929e063393c89460e372b47563aba987
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 0eef6421753c1c134f8ca087675ae0cf9465817ee2f0fc6741cf5a0ee0680e26
   units: mm
   coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
   match_source: current
   components:
-  - reference: GND_PAD0
-    value: SEWTAP-ALLIGATOR
-    footprint: working-import-fps:SEWALLI
-    side: front
-    status: matched
-    oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
-    candidate: null
   - reference: C2
     value: 10uF
     footprint: working-import-fps:0805-NO
@@ -71,20 +64,6 @@ cad:
     status: matched
     oomp_id: electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin
     candidate: null
-  - reference: SCL_PAD0
-    value: SEWTAP-ALLIGATOR
-    footprint: working-import-fps:SEWALLI
-    side: front
-    status: matched
-    oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
-    candidate: null
-  - reference: VIN_PAD0
-    value: SEWTAP-ALLIGATOR
-    footprint: working-import-fps:SEWALLI
-    side: front
-    status: matched
-    oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
-    candidate: null
   - reference: C1
     value: 10uF
     footprint: working-import-fps:0805-NO
@@ -92,19 +71,12 @@ cad:
     status: matched
     oomp_id: electronic_capacitor_0805_10_micro_farad
     candidate: null
-  - reference: SDA_PAD0
-    value: SEWTAP-ALLIGATOR
-    footprint: working-import-fps:SEWALLI
-    side: front
-    status: matched
-    oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
-    candidate: null
   - reference: U2
     value: MIC5225-3.3
     footprint: working-import-fps:SOT23-5
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr
     candidate: null
   - reference: X1
     value: STEMMA_I2C_RASMT
@@ -126,7 +98,7 @@ cad:
     side: front
     status: unmatched
     oomp_id: null
-    candidate: null
+    candidate: electronic_transistor_sot_363_dual_mosfet_n_channel_enhancement_mode_60_volt_onsemi_2n7002dw
   status: ready
   width: 25.4
   height: 25.4

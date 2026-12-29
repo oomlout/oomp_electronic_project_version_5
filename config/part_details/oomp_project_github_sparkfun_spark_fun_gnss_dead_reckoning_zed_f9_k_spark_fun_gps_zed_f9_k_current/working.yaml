@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: a27ccaead372dafe4d8c9db2c5fd88b61cffd6e98504f0a7125129881548fe74
+  input_sha256: 92afc5d3ffa6b83c6a50a83e91126d1c99dce9338b35398710d1cdfb020ceff3
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 4a2325fd2693a871c0f7da9f3de9e542bee59f2bac1cd8080cd54f7ded24bfce
   units: mm
@@ -89,9 +89,9 @@ cad:
     value: '910'
     footprint: working-import-fps:0603
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0603_910_ohm
+    status: matched
+    oomp_id: electronic_resistor_0603_910_ohm
+    candidate: null
   - reference: J6
     value: ''
     footprint: working-import-fps:1X09_NO_SILK
@@ -180,9 +180,9 @@ cad:
     value: '910'
     footprint: working-import-fps:0603
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0603_910_ohm
+    status: matched
+    oomp_id: electronic_resistor_0603_910_ohm
+    candidate: null
   - reference: E1
     value: ANTENNA-SMA-GROUNDEDEDGE_SMA
     footprint: working-import-fps:SMA-EDGE
@@ -238,7 +238,7 @@ cad:
     side: front
     status: unmatched
     oomp_id: null
-    candidate: electronic_diode_schottky_sod_323
+    candidate: electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115
   - reference: R21
     value: '27'
     footprint: working-import-fps:0603
@@ -425,8 +425,8 @@ cad:
     value: PESD0402-0402
     footprint: working-import-fps:0402
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_diode_esd_0402_littelfuse_pesd0402
     candidate: null
   - reference: C10
     value: 1.0uF

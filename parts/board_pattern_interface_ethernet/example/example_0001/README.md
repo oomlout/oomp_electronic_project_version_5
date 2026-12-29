@@ -9,6 +9,8 @@ Source · sparkfun · 7eda92 · complete
 
 [Record](working.yaml) · [Analysis](../../../oomp_project_github_sparkfun_spark_fun_micro_mod_single_pair_ethernet_function_board_adin1110_spark_fun_micro_mod_function_adin1110_current/oomp_normalized/analysis/functional_blocks.yaml)
 
+Original format and interface labels · interface
+
 ## Inside this example
 
 Select a block number to see its numbered circuit example and source references.

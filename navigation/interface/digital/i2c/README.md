@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # I²C
 
-[Atlas](../../../atlas/README.md) / [Interface](../../../../parts/interface/README.md) / [Digital buses](../../../../parts/interface_digital/README.md) / [I²C](../../../../parts/interface_digital_i2c/README.md)
+[Navigation](../../../README.md) / [Interface](../../../../parts/interface/README.md) / [Digital buses](../../../../parts/interface_digital/README.md) / [I²C](../../../../parts/interface_digital_i2c/README.md)
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 

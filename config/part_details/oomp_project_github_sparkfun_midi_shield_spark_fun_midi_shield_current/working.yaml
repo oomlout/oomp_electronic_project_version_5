@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: e809c3c5a5a9723954e6826114fe8af4d537aa1338fe7e5bff872f7d798fe215
+  input_sha256: d04f83e9314ea3adf7eacca86f12fbf119b6a504c2fe16b1569923425b93bff0
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 83919c9d41167b4137da13154f8a712ad2a8daee3a66a3da8217f3b9afaf87c2
   units: mm
@@ -63,7 +63,7 @@ cad:
     side: front
     status: unmatched
     oomp_id: null
-    candidate: null
+    candidate: electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
   - reference: S1
     value: Reset
     footprint: working-import-fps:TACTILE-SWITCH-SMD
@@ -82,15 +82,15 @@ cad:
     value: MBRA140
     footprint: working-import-fps:SMA-DIODE
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_diode_schottky_sma_onsemi_mbra140t3g
     candidate: null
   - reference: RV2
     value: 10k
     footprint: working-import-fps:ALPS_POT
     side: front
-    status: matched
-    oomp_id: mechanical_mounting_hole_1_mm_round_plated
+    status: unmatched
+    oomp_id: null
     candidate: null
   - reference: R5
     value: '330'
@@ -117,8 +117,8 @@ cad:
     value: 10k
     footprint: working-import-fps:ALPS_POT
     side: front
-    status: matched
-    oomp_id: mechanical_mounting_hole_1_mm_round_plated
+    status: unmatched
+    oomp_id: null
     candidate: null
   - reference: J2
     value: MIDI OUT
@@ -166,8 +166,8 @@ cad:
     value: 74AHC1G125
     footprint: working-import-fps:SOT23-5
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125
     candidate: null
   - reference: R3
     value: '220'
@@ -194,34 +194,6 @@ cad:
     value: SWITCH-MOMENTARY-212MM
     footprint: working-import-fps:TACTILE-PTH-12MM
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: null
-  - reference: SJ7
-    value: JUMPER-PAD-2-NOYES_SILK
-    footprint: working-import-fps:PAD-JUMPER-2-NO_YES_SILK
-    side: back
-    status: unmatched
-    oomp_id: null
-    candidate: null
-  - reference: SJ6
-    value: JUMPER-PAD-2-NOYES_SILK
-    footprint: working-import-fps:PAD-JUMPER-2-NO_YES_SILK
-    side: back
-    status: unmatched
-    oomp_id: null
-    candidate: null
-  - reference: SJ4
-    value: JUMPER-PAD-2-NOYES_SILK
-    footprint: working-import-fps:PAD-JUMPER-2-NO_YES_SILK
-    side: back
-    status: unmatched
-    oomp_id: null
-    candidate: null
-  - reference: SJ5
-    value: JUMPER-PAD-2-NOYES_SILK
-    footprint: working-import-fps:PAD-JUMPER-2-NO_YES_SILK
-    side: back
     status: unmatched
     oomp_id: null
     candidate: null

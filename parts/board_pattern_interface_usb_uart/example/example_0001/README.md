@@ -9,6 +9,8 @@ Source · sparkfun · 120de7 · complete
 
 [Record](working.yaml) · [Analysis](../../../oomp_project_github_sparkfun_cp2102_breakout_cp2102_usb_to_serial_breakout_current/oomp_normalized/analysis/functional_blocks.yaml)
 
+Original format and interface labels · interface · uart · usb
+
 ## Inside this example
 
 Select a block number to see its numbered circuit example and source references.

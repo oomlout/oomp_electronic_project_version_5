@@ -9,6 +9,8 @@ Source · sparkfun · fa03be · complete
 
 [Record](working.yaml) · [Analysis](../../../oomp_project_github_sparkfun_micro_mod_function_ethernet_w5500_micro_mod_ethernet_function_board_w5500_current/oomp_normalized/analysis/functional_blocks.yaml)
 
+Original format and interface labels · interface
+
 ## Inside this example
 
 Select a block number to see its numbered circuit example and source references.

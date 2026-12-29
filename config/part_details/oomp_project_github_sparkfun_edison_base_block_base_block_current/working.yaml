@@ -485,7 +485,7 @@ connector_overrides:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 253f2e97f05a50a334dd8e69122e332d0faedf94ce68c1ec881ae25bd56e7145
+  input_sha256: cac241c37260256a695e469b80cf6ab93497f43d5c714a8d8c18737d747bf707
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 7e27fb7bff1d65f971766ea8123a15b51710b44570725af264fb8b8fa1195ba5
   units: mm
@@ -538,9 +538,9 @@ cad:
     value: '287'
     footprint: working-import-fps:0603-RES
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0603_287_ohm
+    status: matched
+    oomp_id: electronic_resistor_0603_287_ohm
+    candidate: null
   - reference: R7
     value: '100'
     footprint: working-import-fps:0603-RES
@@ -580,8 +580,8 @@ cad:
     value: ''
     footprint: working-import-fps:SMA-DIODE
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_diode_schottky_sma_onsemi_mbra140t3g
     candidate: null
   - reference: U$1
     value: MIC2039
@@ -636,8 +636,8 @@ cad:
     value: TPS62065
     footprint: working-import-fps:WSON-8-PAD
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_power_management_buck_converter_adjustable_wson_8_2x2_mm_texas_instruments_tps62065dsgt
     candidate: null
   - reference: JP1
     value: USB_MICROB
@@ -741,8 +741,8 @@ cad:
     value: EDISON_CONNECTOR_FULLHEADER
     footprint: working-import-fps:DF40C-70DP-0.4(51)
     side: back
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_connector_df40_0_4_mm_pitch_surface_mount_70_pin_plug_hirose_df40c_70dp_0_4v_51
     candidate: null
   - reference: E1
     value: EDISON_CONNECTOR_FULLMOUNTING_HOLES

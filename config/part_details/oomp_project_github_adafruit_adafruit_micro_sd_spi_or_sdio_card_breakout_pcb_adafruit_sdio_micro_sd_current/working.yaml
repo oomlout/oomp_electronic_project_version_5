@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 724c56eeaa81631761bb4f0fc239fad7c1d600750106d5e93e8c8a6437528e0f
+  input_sha256: a9273fc8526de6e764a618ca305437a9e83c1af8e8946bdb8cac8fc2579f6718
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 0d5be31292150ee7fdc8bb27297ded912bfe1e36da2ea7f26a1be4e15b49996e
   units: mm
@@ -68,9 +68,9 @@ cad:
     value: 47K
     footprint: working-import-fps:RESPACK_4X0603
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_array_4_x_0603_convex_47000_ohm_8_pin
+    status: matched
+    oomp_id: electronic_resistor_array_4_x_0603_convex_47000_ohm_8_pin
+    candidate: null
   - reference: C1
     value: 10uF
     footprint: working-import-fps:0805-NO

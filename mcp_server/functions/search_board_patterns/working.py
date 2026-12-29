@@ -13,7 +13,7 @@ def working(
     limit: int = 10,
 ) -> dict:
     """Discover board patterns, co-occurring functions or concrete designs.
-    group_by is pattern, function or board. Filter by pattern prefix like sensor_breakout/i2c,
+    group_by is pattern, function or board. Filter by a purpose such as sensor/environmental,
     vendor, complete/partial/non-electrical status, board-wide query words, or an exact indexed
     component token. functions requires ALL listed IDs or paths (e.g. sensor and power_supply)
     on one board. Function groups show other functions on those boards, or blocks containing

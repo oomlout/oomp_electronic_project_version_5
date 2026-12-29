@@ -190,15 +190,13 @@ def main():
         .rstrip(b";\r\n")
     )
     sheet = Image.new("RGB", (1976, 1324), INK)
-    for i, (k, bid, label) in enumerate(
-        [
-            ("d42e21", "B4", "I²C sensor breakout"),
-            ("6e8748", "B5", "Magnetic sensor array"),
-        ]
-    ):
+    from ..common.working import CONFIG, read
+    labels = read(CONFIG / "sensor_measurements.yaml")
+    for i, (k, bid) in enumerate([("d42e21", "B4"), ("6e8748", "B5")]):
         row = index[k]
         d = load_analysis(row)
         c = published()[k]
+        label = labels["/".join(c["pattern"][1:])]["title"]
         images = [
             board_section(read_board(row), lib["samples"].get(k), row["status"], c)[1],
             pattern_svg("_".join(c["pattern"]), label),

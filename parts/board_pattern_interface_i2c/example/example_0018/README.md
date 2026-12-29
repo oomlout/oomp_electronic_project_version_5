@@ -9,6 +9,8 @@ Source · adafruit · df79ad · complete
 
 [Record](working.yaml) · [Analysis](../../../oomp_project_github_adafruit_adafruit_qt_3_v_to_5_v_level_booster_pcb_adafruit_stemma_qt_booster_breakout_current/oomp_normalized/analysis/functional_blocks.yaml)
 
+Original format and interface labels · i2c · interface
+
 ## Inside this example
 
 Select a block number to see its numbered circuit example and source references.

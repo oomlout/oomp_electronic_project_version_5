@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Indicator LED
 
-[Atlas](../../../atlas/README.md) / [Component role](../../../../parts/component_role/README.md) / [Indication](../../../../parts/component_role_indicator/README.md) / [Indicator LED](../../../../parts/component_role_indicator_led/README.md)
+[Navigation](../../../README.md) / [Component role](../../../../parts/component_role/README.md) / [Indication](../../../../parts/component_role_indicator/README.md) / [Indicator LED](../../../../parts/component_role_indicator_led/README.md)
 
 Shows power, activity or state.
 

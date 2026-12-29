@@ -54,7 +54,7 @@
 - [Expansion](expansion/README.md)
 - [Feather](feather/README.md)
 - [Floppy](floppy/README.md)
-- [Gnss](gnss/README.md)
+- [GNSS](gnss/README.md)
 - [GPIO](gpio/README.md)
 - [I²C spi seven](i2c_spi_seven/README.md)
 - [Io](io/README.md)

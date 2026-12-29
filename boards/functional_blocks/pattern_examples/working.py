@@ -2,7 +2,7 @@
 
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
-import csv, json, re
+import csv, io, json, re
 from ..examples.working import (
     PARTS,
     NAV,
@@ -17,6 +17,7 @@ from ..examples.working import (
     ROOT,
 )
 from ..patterns.identity import addresses
+from ..common.working import CONFIG, read
 from ..circuits.working import published
 from project_config import PAGES_URL
 
@@ -56,6 +57,7 @@ def tree():
             title=lib["boards"][k][0],
             status=boards[k]["status"],
             address=folder,
+            facets=c["pattern_facets"],
             source_pattern="_".join(c.get("source_pattern", path)),
         )
         if c.get("assignment_basis"):
@@ -68,6 +70,40 @@ def tree():
     for rows in direct.values():
         rows.sort(key=lambda r: r["address"])
     return members, children, direct
+
+
+def board_list(folder, rows):
+    """Compare all descendants without duplicating their technical parts."""
+    ordered = sorted(rows, key=lambda r: (r["title"].casefold(), r["board"]))
+    tags = sorted({f for r in rows for f in r["facets"]})
+    lines = ["# Sensor boards", "", "[Sensor family](README.md) · " +
+             " · ".join(f"[{title(tag)}](#{tag})" for tag in tags), "",
+             "Format and bus labels come from the original classification. A missing label does not rule out an interface. Check the connector and schematic on the board page.", ""]
+    for tag in [None, *tags]:
+        selected = [r for r in ordered if not tag or tag in r["facets"]]
+        lines += [f"## {tag or 'All sensors'}", "", f"{len(selected):,} boards", "",
+                  "| Board | Pattern example | Source labels |", "|---|---|---|"]
+        for r in selected:
+            ref = link(folder, PARTS / r["project"] / "README.md")
+            example = link(folder, PARTS / r["address"] / "README.md")
+            family = r["address"].split("/")[0].removeprefix("board_pattern_")
+            lines.append(f"| [{clean(r['title'])} · {r['board']}]({ref}) | [{family}]({example}) | {', '.join(r['facets']) or '—'} |")
+        lines.append("")
+    return "\n".join(lines)
+
+
+def crosswalk(circuits, verify):
+    from ..patterns.identity import REGISTRY
+    rows = io.StringIO(newline="")
+    writer = csv.writer(rows, lineterminator="\n")
+    writer.writerow(["short", "source_pattern", "previous_example", "current_example"])
+    for key, old in sorted(json.loads(REGISTRY.read_bytes()).items()):
+        code = key.split("/")[1]
+        if code in circuits:
+            c = circuits[code]
+            if old != c["pattern_example"]:
+                writer.writerow([code, "_".join(c["source_pattern"]), old, c["pattern_example"]])
+    return write(ROOT / "report/functional_blocks/pattern_moves.csv", rows.getvalue(), verify)
 
 
 def managed(file, body, verify):
@@ -95,6 +131,19 @@ def publish(specs, verify=False):
 
     members, children, direct = tree()
     circuits = published()
+    measurements = {
+        ("board_pattern", *name.split("/")): info
+        for name, info in read(CONFIG / "sensor_measurements.yaml").items()
+    }
+    require(measurements.keys() <= members.keys(), measurements.keys() - members.keys())
+    require(all(p in measurements for p in members if p[1:2] == ("sensor",) and len(p) >= 4),
+            "Missing sensor measurement description")
+
+    def display_name(path):
+        if path in measurements:
+            return measurements[path]["title"]
+        return specs.get("_".join(path), {}).get("name_readable", title(path[-1]))
+
     lib = json.loads(
         (ROOT / "report/functional_blocks/squares/index.js")
         .read_bytes()
@@ -112,16 +161,18 @@ def publish(specs, verify=False):
         nav = NAV.joinpath(*path)
         rows = members[path]
         local = direct.get(path, [])
+        sub = sorted(children.get(path, ()))
+        compare = bool(sub and path[1:2] == ("sensor",) and len(path) >= 3)
         sample = min(
-            local or rows,
+            rows if len(path) == 1 or compare else local or rows,
             key=lambda r: (
                 r["board"] != "d42e21",
+                compare and r in local,
                 r["status"] != "complete",
                 r["board"],
             ),
         )
-        label = specs.get(key, {}).get("name_readable", title(path[-1]))
-        sub = sorted(children.get(path, ()))
+        label = display_name(path)
         summary = dict(
             id=key,
             kind="board_pattern",
@@ -132,6 +183,8 @@ def publish(specs, verify=False):
             board_count=len(rows),
             **{f"taxonomy_{i}": v for i, v in enumerate(path, 1)},
         )
+        if path in measurements:
+            summary.update(name_readable=label, description=measurements[path]["description"])
         n = write(
             folder / ("catalogue.yaml" if key in specs else "working.yaml"),
             encode(summary),
@@ -139,6 +192,8 @@ def publish(specs, verify=False):
         )
         if key in specs:
             n += write(folder / "working.yaml", encode(specs[key]), verify)
+        if key == "board_pattern_sensor":
+            n += managed(folder / "boards.md", board_list(folder, rows), verify)
         # A branch includes the same descendants as its Markdown board count.
         diagram = pattern_svg(key, label, [circuits[r["board"]] for r in rows])
         n += write(folder / "pattern.svg", diagram, verify)
@@ -152,6 +207,8 @@ def publish(specs, verify=False):
                 ),
                 "",
             ]
+            if path in measurements:
+                md.extend([measurements[path]["description"], ""])
             if key in specs:
                 spec = specs[key]
                 md.extend([spec["description"], ""])
@@ -189,11 +246,36 @@ def publish(specs, verify=False):
                     "",
                 ]
             )
+            if key == "board_pattern_sensor":
+                index = link(base, folder / "boards.md")
+                md += [f"[All {len(rows)} sensor boards]({index}) · [I²C]({index}#i2c) · [SPI]({index}#spi) · [Shields]({index}#shield) · [Adapters]({index}#adapter)", ""]
+            if compare:
+                md += ["## Browse by measurement", "",
+                       f"[Compare all {len(rows)} boards]({link(base, folder / 'example/README.md')})", "",
+                       "| Measurement | Boards |", "|---|---:|"]
+                for p in sorted(sub, key=display_name):
+                    md.append(f"| [{display_name(p)}]({link(base, NAV.joinpath(*p, 'README.md'))}) | {len(members[p])} |")
+                if local:
+                    md.append(f"| Broader classification | {len(local)} |")
+                md.append("")
+            elif sub:
+                md += ["## " + ("Browse by purpose" if len(path) == 1 else "More specific patterns"), ""]
+                md.extend(
+                    f"- [{display_name(p)}]({link(base, NAV.joinpath(*p, 'README.md'))}) · {len(members[p])}"
+                    for p in sub
+                )
+                md.append("")
+            if len(path) == 1:
+                md += [f"[Previous example addresses]({link(base, ROOT / 'report/functional_blocks/pattern_moves.csv')})", ""]
             if local:
-                md.extend(frequency(base, local, circuits))
+                if len(path) > 1 and not compare:
+                    md.extend(frequency(base, local, circuits))
+                heading = "Awaiting classification" if len(path) == 1 else "Examples"
+                if compare:
+                    heading = "Broader classification"
                 md.extend(
                     [
-                        f"## [Examples · {len(local):,}]({link(base, folder / 'example/README.md')})",
+                        f"## [{heading} · {len(local):,}]({link(base, folder / 'example/README.md')})",
                         "",
                     ]
                 )
@@ -202,12 +284,6 @@ def publish(specs, verify=False):
                         f"- [{r['address'].split('/')[-1]}]({link(base, PARTS / r['address'] / 'README.md')}) · {clean(r['title'])} · {r['board']}"
                     )
                 md.append("")
-            if sub:
-                md += ["## More specific patterns", ""]
-                md.extend(
-                    f"- [{title(p[-1])}]({link(base, NAV.joinpath(*p, 'README.md'))}) · {len(members[p])}"
-                    for p in sub
-                )
             body = "\n".join(md)
             n += managed(base / "README.md", body, verify)
             if key in specs:
@@ -216,9 +292,9 @@ def publish(specs, verify=False):
         n += managed(folder / "README_AI.md", ai, verify)
         if key in specs:
             n += managed(folder / "CATALOGUE_AI.md", ai, verify)
-        if local:
+        if local or compare:
             lines = [
-                "# " + label + " examples",
+                "# " + (label + " examples" if len(path) > 1 else "Boards awaiting classification"),
                 "",
                 "[Pattern](../README.md)",
                 "",
@@ -251,13 +327,27 @@ def publish(specs, verify=False):
                 ]
                 if r.get("assignment_basis"):
                     body += ["", r["assignment_basis"]]
+                if r["facets"]:
+                    body += ["", "Original format and interface labels · " + " · ".join(r["facets"])]
+                if r["board"] == "abac98":
+                    body += ["", "The project name and silkscreen say BMP280. The owner confirmed BME280 and a footprint ID error, so this example is grouped with multi-parameter sensors."]
+                if r["board"] == "2e25e9":
+                    body += ["", "UART adapter for an external PMS7003. The board provides power conversion and connector access. The particulate sensor is external."]
                 body += board_contents(out, circuits[r["board"]], lookup[r["board"]])
                 n += managed(out / "README.md", "\n".join(body), verify)
+            if compare:
+                lines = [f"# {label} · {len(rows)} boards", "", "[Pattern](../README.md)", "",
+                         "| Measurement | Board example | Source | Review |", "|---|---|---|---|"]
+                for r in sorted(rows, key=lambda r: (r["address"].split("/")[0], r["title"].casefold(), r["board"])):
+                    target = tuple(circuits[r["board"]]["pattern"])
+                    name = display_name(target) if target != path else "Broader classification"
+                    example = link(folder / "example", PARTS / r["address"] / "README.md")
+                    lines.append(f"| {name} | [{clean(r['title'])} · {r['board']}]({example}) | {r['vendor']} | {r['status']} |")
             n += managed(folder / "example/README.md", "\n".join(lines), verify)
         return n
 
     with ThreadPoolExecutor(10) as pool:
-        count = sum(pool.map(family, sorted(members)))
+        count = crosswalk(circuits, verify) + sum(pool.map(family, sorted(members)))
     print(
         len(members),
         "technical board patterns,",

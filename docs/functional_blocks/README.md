@@ -23,7 +23,7 @@ Choose a board below or follow a function to the boards that use it. The board p
 | [Control](control/README.md) | 5 | 5 | Reset |
 | [Controller](controller/README.md) | 442 | 452 | Microcontroller, Module, Pwm, Fpga |
 | [Data conversion](data_conversion/README.md) | 1 | 1 | Adc |
-| [Display](display/README.md) | 161 | 213 | Panel, Led driver, Segment, Backlight |
+| [Display](display/README.md) | 161 | 213 | Panel, Led driver, Segment, E paper |
 | [Drive](drive/README.md) | 143 | 257 | Motor, Series resistor, Backlight, Triac |
 | [Illumination](illumination/README.md) | 1 | 1 | Led |
 | [Indicator](indicator/README.md) | 1123 | 2734 | Activity, Status, Addressable led, Rgb led |
@@ -31,7 +31,7 @@ Choose a board below or follow a function to the boards that use it. The board p
 | [Interface](interface/README.md) | 6 | 6 | Io expander, Usb switch, Optocoupler, Usb storage |
 | [Isolation](isolation/README.md) | 6 | 6 | Optocoupler |
 | [Level translation](level_translation/README.md) | 372 | 532 | Mosfet, Integrated, Diode, Bus channel |
-| [Lighting](lighting/README.md) | 64 | 553 | Led, Addressable led, Addressable, Led driver |
+| [Lighting](lighting/README.md) | 64 | 553 | Led, Addressable led, Led driver, Illumination |
 | [Logic](logic/README.md) | 85 | 111 | Buffer, Shift register, Inverter, Bus transceiver |
 | [Mechanical](mechanical/README.md) | 4 | 12 | Fiducial, Mounting |
 | [Memory](memory/README.md) | 265 | 316 | Removable, Flash, Eeprom, Sram |

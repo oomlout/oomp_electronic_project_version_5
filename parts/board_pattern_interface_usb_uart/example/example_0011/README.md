@@ -9,6 +9,8 @@ Source · sparkfun · ff5855 · partial
 
 [Record](working.yaml) · [Analysis](../../../oomp_project_github_sparkfun_edison_base_block_base_block_current/oomp_normalized/analysis/functional_blocks.yaml)
 
+Original format and interface labels · interface · uart · usb
+
 ## Inside this example
 
 Select a block number to see its numbered circuit example and source references.

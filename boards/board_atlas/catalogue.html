@@ -27,8 +27,8 @@ table{background:white;border-collapse:collapse;width:100%;margin-bottom:16px}th
 summary{cursor:pointer}details{font-size:13px}details p{margin-top:7px}
 </style>
 <header><div><small>OOMP &nbsp; / &nbsp; CAD reference library</small><h1>Board atlas</h1></div>
-<nav><a href="README.md">Browse groups</a><a href="../../report/board_atlas/README.md">Coverage</a>
-<a href="../../report/board_atlas/contact.png">Pilot sheets</a><button type="button" id="pilot">Show pilot</button></nav></header>
+<nav><a href="catalogue.md">Browse groups</a><a href="README.md">Coverage</a>
+<a href="contact.png">Pilot sheets</a><button type="button" id="pilot">Show pilot</button></nav></header>
 <form id="form">
 <label>Search the collection<input id="search" type="search" placeholder="Board name, IC marking, component ID, revision or block part ID"></label>
 <div id="filters"></div>
@@ -74,7 +74,7 @@ function card(r,i){
  '<nav>'+Object.entries({atlas:'Atlas PDF',reference:'Reference',sheets:'Schematic',bom:'BOM',pinout:'Pins',diagram:'Blocks',status:'Status'}).map(([k,t])=>link(r,k,t)).join('')+'</nav></article>';
 }
 function render(){
- const filters=Object.keys(labels).filter(k=>$(k).value), words=$('search').value.trim().toLowerCase().split(/\s+/);
+ const filters=Object.keys(labels).filter(k=>$(k).value), words=$('search').value.trim().toLowerCase().replace(/\be[ _-]?(?:ink|paper)\b/g,'e_paper').split(/\s+/);
  const found=rows.map((r,i)=>i).filter(i=>(!pilot||rows[i].assets.atlas)&&words.every(w=>haystack[i].includes(w))&&
  filters.every(k=>list(rows[i],k).includes($(k).value)));
  $('count').textContent=found.length.toLocaleString()+' boards'+(found.length?'  /  page '+(page+1)+' of '+Math.ceil(found.length/size):'');

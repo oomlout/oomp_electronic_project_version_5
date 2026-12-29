@@ -81,6 +81,14 @@ def working(query: str="", board: str="", pattern: str="", category: str="",
     if registry.is_file():
         info=registry.stat()
         aliases=_shard(registry,info.st_mtime_ns,info.st_size)
+    from boards.functional_blocks.mcp.working import catalogue as patterns, pattern_prefix, pattern_boards
+    current = patterns()[0] if (ROOT/'report/functional_blocks/squares/index.js').is_file() else {}
+    prefix = pattern_prefix(pattern)
+    selected_boards = pattern_boards(current, prefix) if current and prefix else None
+    retired = ROOT / 'config/functional_blocks/retired_block_examples.json'
+    if part and retired.exists():
+        previous = part.removeprefix("parts/").removesuffix("/README.md")
+        part = json.loads(retired.read_bytes()).get(previous, part)
     matches=[]
     tokens=query.casefold().split()
     selected=decisions.get(key) or pilots.get(board)
@@ -100,7 +108,12 @@ def working(query: str="", board: str="", pattern: str="", category: str="",
             continue
         if category and row['category']!=category.lower():
             continue
-        if pattern and not (row.get('pattern') or '').startswith(pattern):
+        pattern_record = current.get(row['board'])
+        if pattern_record:
+            row=dict(row,pattern=pattern_record['pattern'],recorded_pattern=pattern_record['recorded_pattern'])
+        if selected_boards is not None and row['board'] not in selected_boards:
+            continue
+        if not current and prefix and not (row.get("pattern") or "").startswith(prefix):
             continue
         info=decisions.get(row['board']) or pilots.get(row['board'])
         phase=info['status'] if info and info['project_id']==row['project'] else 'unverified'

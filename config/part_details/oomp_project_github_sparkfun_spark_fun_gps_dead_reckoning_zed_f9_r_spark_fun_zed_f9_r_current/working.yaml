@@ -44,7 +44,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 1cc8b4578962e53f5de1b64cc880d751b0895885d6b6a6269640f25d78a9503a
+  input_sha256: 01feddb084b2b59d8490df33907b6704e523021f6da7fa24437d2d59ea24071e
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 8911594bd9e41d2553cf7ab6c903ada597c6cc0a6d6bf19cfeaa3d40318c7c3f
   units: mm
@@ -216,9 +216,9 @@ cad:
     value: '910'
     footprint: working-import-fps:0603
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0603_910_ohm
+    status: matched
+    oomp_id: electronic_resistor_0603_910_ohm
+    candidate: null
   - reference: C1
     value: 0.1uF
     footprint: working-import-fps:0402-TIGHT
@@ -300,9 +300,9 @@ cad:
     value: '910'
     footprint: working-import-fps:0603
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0603_910_ohm
+    status: matched
+    oomp_id: electronic_resistor_0603_910_ohm
+    candidate: null
   - reference: C9
     value: 1.0uF
     footprint: working-import-fps:0402-TIGHT
@@ -330,7 +330,7 @@ cad:
     side: front
     status: unmatched
     oomp_id: null
-    candidate: electronic_diode_schottky_sod_323
+    candidate: electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115
   - reference: C6
     value: 0.1uF
     footprint: working-import-fps:0402-TIGHT
@@ -412,8 +412,8 @@ cad:
     value: PESD0402-0402
     footprint: working-import-fps:0402
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_diode_esd_0402_littelfuse_pesd0402
     candidate: null
   - reference: R12
     value: '33'

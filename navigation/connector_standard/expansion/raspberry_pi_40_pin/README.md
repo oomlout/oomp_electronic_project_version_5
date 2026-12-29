@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Raspberry Pi 40-pin
 
-[Atlas](../../../atlas/README.md) / [Connector standard](../../../../parts/connector_standard/README.md) / [Expansion connectors](../../../../parts/connector_standard_expansion/README.md) / [Raspberry Pi 40-pin](../../../../parts/connector_standard_expansion_raspberry_pi_40_pin/README.md)
+[Navigation](../../../README.md) / [Connector standard](../../../../parts/connector_standard/README.md) / [Expansion connectors](../../../../parts/connector_standard_expansion/README.md) / [Raspberry Pi 40-pin](../../../../parts/connector_standard_expansion_raspberry_pi_40_pin/README.md)
 
 A 2 × 20 GPIO expansion header. Compare the reference end, rail pins and signal numbering.
 

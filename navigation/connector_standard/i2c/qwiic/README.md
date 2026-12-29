@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Qwiic
 
-[Atlas](../../../atlas/README.md) / [Connector standard](../../../../parts/connector_standard/README.md) / [I²C connectors](../../../../parts/connector_standard_i2c/README.md) / [Qwiic](../../../../parts/connector_standard_i2c_qwiic/README.md)
+[Navigation](../../../README.md) / [Connector standard](../../../../parts/connector_standard/README.md) / [I²C connectors](../../../../parts/connector_standard_i2c/README.md) / [Qwiic](../../../../parts/connector_standard_i2c_qwiic/README.md)
 
 Named Qwiic connections on an I²C bus. Check the four contacts against the mating cable.
 

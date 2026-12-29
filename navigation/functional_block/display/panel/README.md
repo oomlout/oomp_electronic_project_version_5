@@ -18,7 +18,7 @@
 
 - [Ili9325](ili9325/README.md)
 - [Ili9341](ili9341/README.md)
-- [Oled](oled/README.md)
+- [OLED](oled/README.md)
 - [Sh1107](sh1107/README.md)
 - [Spi tft](spi_tft/README.md)
 - [St7735](st7735/README.md)
@@ -26,5 +26,5 @@
 - [St7789](st7789/README.md)
 - [St778913](st778913/README.md)
 - [St778919](st778919/README.md)
-- [Tft](tft/README.md)
+- [TFT](tft/README.md)
 <!-- block-examples:end -->

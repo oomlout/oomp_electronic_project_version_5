@@ -55,7 +55,7 @@ def trail(folder, path, tree):
     levels = path.split("/")
     paths = ["/".join(levels[:i]) for i in range(1, len(levels) + 1)]
     return " / ".join(
-        [link(folder, NAV / "atlas/README.md", "Atlas")]
+        [link(folder, NAV / "README.md", "Navigation")]
         + [link(folder, PARTS / ident(p) / "README.md", tree[p]["name"]) for p in paths]
     )
 

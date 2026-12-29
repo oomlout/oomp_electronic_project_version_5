@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Indication
 
-[Atlas](../../atlas/README.md) / [Component role](../../../parts/component_role/README.md) / [Indication](../../../parts/component_role_indicator/README.md)
+[Navigation](../../README.md) / [Component role](../../../parts/component_role/README.md) / [Indication](../../../parts/component_role_indicator/README.md)
 
 Components that display a board state and set the indicator current.
 

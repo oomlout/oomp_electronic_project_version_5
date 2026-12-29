@@ -1,10 +1,10 @@
 # Board atlas for Terra
 
-[Offline catalogue](../../navigation/atlas/index.html) · [Browse by group](../../navigation/atlas/README.md) · [Coverage](../../report/board_atlas/README.md) · [Pilot pages](../../report/board_atlas/contact.png) · [Pilot findings](../../report/board_atlas/pilot.md)
+[Offline catalogue](../../report/board_atlas/index.html) · [Browse by group](../../report/board_atlas/catalogue.md) · [Coverage](../../report/board_atlas/README.md) · [Pilot pages](../../report/board_atlas/contact.png) · [Pilot findings](../../report/board_atlas/pilot.md)
 
 ## Part families and evidence
 
-The [Markdown atlas](../../navigation/atlas/README.md) links to four independent hierarchies. The [offline catalogue](../../navigation/atlas/index.html) can combine their filters. A board may appear under several branches. Counts at each level use distinct project IDs.
+The four part families live directly under [navigation](../../navigation/README.md). Keep the [filter tables](../../report/board_atlas/catalogue.md) and search under reports so they do not duplicate the taxonomy. The [offline catalogue](../../report/board_atlas/index.html) can combine their filters. A board may appear under several branches. Counts at each level use distinct project IDs.
 
 | Family | Evidence rule | Limits |
 |---|---|---|

@@ -44,7 +44,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 5e2b322d77cb7a4f2c0ae66154232c7db54800a0a088ee7076bdb2eae2a2ecfc
+  input_sha256: 3e1659cdb6bb63db4e7a14178a57f7ba0e0102f52ec06814e97769ceb46aedc8
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 95de8490a22c7c7046a09e344cd3ac9dc3c07c04bda6002bc0143e88d56332af
   units: mm
@@ -83,9 +83,9 @@ cad:
     value: 10uF
     footprint: working-import-fps:EIA3216
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt
+    status: matched
+    oomp_id: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj
+    candidate: null
   - reference: R4
     value: '390'
     footprint: working-import-fps:0603-RES
@@ -272,8 +272,8 @@ cad:
     value: MBRA140
     footprint: working-import-fps:SMA-DIODE
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_diode_schottky_sma_onsemi_mbra140t3g
     candidate: null
   - reference: JP5
     value: ARDUINO_R3_NOISPLOCKING

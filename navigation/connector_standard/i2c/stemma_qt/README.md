@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # STEMMA QT
 
-[Atlas](../../../atlas/README.md) / [Connector standard](../../../../parts/connector_standard/README.md) / [I²C connectors](../../../../parts/connector_standard_i2c/README.md) / [STEMMA QT](../../../../parts/connector_standard_i2c_stemma_qt/README.md)
+[Navigation](../../../README.md) / [Connector standard](../../../../parts/connector_standard/README.md) / [I²C connectors](../../../../parts/connector_standard_i2c/README.md) / [STEMMA QT](../../../../parts/connector_standard_i2c_stemma_qt/README.md)
 
 Named STEMMA QT connections carrying I²C and power. Verify connector order and board voltage limits.
 

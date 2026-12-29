@@ -9,6 +9,8 @@ Source · adafruit · c66af0 · complete
 
 [Record](working.yaml) · [Analysis](../../../oomp_project_github_adafruit_adafruit_ltc4316_pcb_adafruit_ltc4316_current/oomp_normalized/analysis/functional_blocks.yaml)
 
+Original format and interface labels · i2c · interface
+
 ## Inside this example
 
 Select a block number to see its numbered circuit example and source references.

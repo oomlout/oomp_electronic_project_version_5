@@ -1,12 +1,12 @@
 <!-- pattern-examples:start -->
-# Programming adapter
+# Adapter
 
-[board_pattern](../../navigation/board_pattern/README.md) / [programming_adapter](../../navigation/board_pattern/programming_adapter/README.md)
+[board_pattern](../../navigation/board_pattern/README.md) / [programming](../../navigation/board_pattern/programming/README.md) / [adapter](../../navigation/board_pattern/programming/adapter/README.md)
 
 <!-- square:start -->
-[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/programming_adapter/README.md) · [AI notes](README_AI.md)
+[1 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/programming/adapter/README.md) · [AI notes](README_AI.md)
 
-[<img src="pattern.svg" width="390" alt="Programming adapter observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_isp_pogo_board_isp_pogo_board_current/oomp_normalized/presentation/module_square.svg" width="390" alt="d278ad board example">](example/example_0001/README.md)
+[<img src="pattern.svg" width="390" alt="Adapter observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_isp_pogo_board_isp_pogo_board_current/oomp_normalized/presentation/module_square.svg" width="390" alt="d278ad board example">](example/example_0001/README.md)
 
 <!-- square:end -->
 

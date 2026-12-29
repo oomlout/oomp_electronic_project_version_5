@@ -44,20 +44,13 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: d32ad40c22efbfe59db0d2fa7c3b04592f3a14245e026b9028c50265ef0eb8cb
+  input_sha256: b3fb1623cf535c4c0d5ef7a6a0f870d3145dcbcbd3bd68834cc407315f05988a
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 6bc52f01931d7ba9ef2c91b58a1dee3c6dca4b510c4e9ca4c9969a9e61638a85
   units: mm
   coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
   match_source: current
   components:
-  - reference: SJ2
-    value: SOLDERJUMPERNC
-    footprint: APDS_9960:SJ_2S
-    side: front
-    status: unmatched
-    oomp_id: null
-    candidate: null
   - reference: U1
     value: APDS-9960
     footprint: APDS_9960:APDS-9960
@@ -113,13 +106,6 @@ cad:
     side: front
     status: matched
     oomp_id: electronic_resistor_0603_4700_ohm
-    candidate: null
-  - reference: SJ1
-    value: SOLDERJUMPER_2WAYPASTE1&2&3
-    footprint: APDS_9960:SJ_3_PASTE1&2&3
-    side: front
-    status: unmatched
-    oomp_id: null
     candidate: null
   status: ready
   width: 15.24

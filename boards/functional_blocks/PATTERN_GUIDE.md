@@ -1,12 +1,28 @@
 # How to classify an OOMP board
 
-Proposed review guide · [Illustrated examples](../../report/functional_blocks/proposals/patterns/README.md) · [Current harvest procedure](AGENTS.md)
+[Live patterns](../../navigation/board_pattern/README.md) · [Assignments](../../config/functional_blocks/pattern_membership.yaml) · [Current harvest procedure](AGENTS.md)
+
+Use one of the 24 purpose families. Within sensor, group by the measurement. A shield, an adapter and a breakout may sit together. A dedicated transducer interface belongs under sensor even if the sensing element is external. Record that explicitly, as with the [PMS7003 adapter](../../parts/board_pattern_sensor_environmental_particulate_matter/example/example_0001/README.md). A generic ADC stays in analog unless its inputs and intended use support a dedicated measurement.
+
+Use `display/e_paper` for E Ink and e-paper, `lighting/addressable_led` for commandable light arrays and `interface/usb_uart` for USB serial bridges. Use `clock/realtime` for RTC modules and `drive/relay` for relay boards. Keep the processor family under MCU. Preserve USB type, I²C, SPI, host format and original vendor as separate evidence. Do not classify a controller as lighting merely because it has a status pixel.
+
+Assign each short ID once in the membership file. Keep uncertain projects in `review`. Preserve harvested source names, example reservations and reviewed evidence. Run the [shared build](../build/catalogue/README.md) and compare the resulting pattern counts, links and MCP results.
 
 Start with this sentence and fill in the three blanks.
 
 > A user connects ___ to ___ so that ___.
 
 The last blank describes the board’s main job. The other two describe its external contract. Write them before looking at the old category. A name like “NeoPixel FeatherWing” mixes a product line and a shape. “Turns a host data stream into individually controlled lights” is a testable description.
+
+## Choose a sensor measurement
+
+Use the [measurement definitions](../../config/functional_blocks/sensor_measurements.yaml) and [one assignment per board](../../config/functional_blocks/pattern_membership.yaml). Start with the physical quantity the user needs. Add a method only when it helps compare implementations. The [environmental](../../navigation/board_pattern/sensor/environmental/README.md) and [optical](../../navigation/board_pattern/sensor/optical/README.md) pages show the resulting groups.
+
+- Compare BMP384 boards under atmospheric pressure and BME680 boards under multi-parameter environment. Keep temperature-only instruments under temperature. A temperature reference on a scale leaves the board under load cell.
+- Compare light intensity, colour, spectral response and UV separately. Use optical → distance → time of flight for optical flight-time ranging. Keep ultrasonic ranging separate. Use heart rate for pulse monitors and temperature for infrared thermometers.
+- Separate CO₂ measurement from estimated CO₂ equivalent. Use the [Winsen MQ guide](https://www.winsen-sensor.com/mq-sensor.html) to check nominal gas targets against the actual model. Cross-sensitivity means the category alone cannot establish selectivity.
+- When evidence only supports the parent, assign there. Record disputed identities and external sensing heads. An inherited role can be absent when the element is external.
+- On a move, keep the historical example number reserved. Regenerate the square index, pattern pages and navigation. Check both parent and leaf searches, the comparison table and the [address crosswalk](../../report/functional_blocks/pattern_moves.csv).
 
 ## What belongs where
 
@@ -75,12 +91,12 @@ A host can command the light from one or more individually addressable pixels on
 
 | When the evidence shows | Choose or investigate | Watch for |
 |---|---|---|
-| A sensing element whose readings reach an external SDA/SCL pair | Sensor breakout, I²C | An I²C configuration port on a different product |
-| A USB bridge ending in accessible TX and RX | Communication, USB to UART | A USB programmer serving an onboard MCU only |
+| A sensing element whose readings reach an external SDA/SCL pair | Sensor by measurement, with an I²C interface | An I²C configuration port on a different product |
+| A USB bridge ending in accessible TX and RX | Interface, USB to UART | A USB programmer serving an onboard MCU only |
 | A regulated rail exported as the product output | Power, regulator or converter | A sensor’s local 3.3 V regulator |
-| Motor supply and logic drive a motor winding output | Motion, motor driver | An MCU that merely produces PWM |
+| Motor supply and logic drive a motor winding output | Drive, motor | An MCU that merely produces PWM |
 | Pixel data generation, buffering and external strip outputs | Lighting, pixel controller | An onboard test LED |
-| Broadly exposed programmable I/O and programming controls | Compute, MCU breakout | A fixed-purpose sensor board containing firmware |
+| Broadly exposed programmable I/O and programming controls | MCU by processor family | A fixed-purpose sensor board containing firmware |
 
 ## Reusable evidence packet
 

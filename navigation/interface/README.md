@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Interface
 
-[Atlas](../atlas/README.md) / [Interface](../../parts/interface/README.md)
+[Navigation](../README.md) / [Interface](../../parts/interface/README.md)
 
 The signals a board uses to exchange data or accept programming. A bus can be internal to the PCB.
 

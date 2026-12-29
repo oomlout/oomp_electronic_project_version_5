@@ -39,14 +39,13 @@ def nice(s):
 
 
 def trail(folder, path):
-    from ..examples.working import lookup
+    from ..examples.working import canonical, lookup
 
     address = lookup().get("_".join(path))
     if address:
-        parent, _, example = address.split("/")
-        stop = next(i for i in range(1, len(path)) if "_".join(path[:i]) == parent)
+        example = address.split("/")[-1]
         return (
-            trail(folder, path[:stop])
+            trail(folder, canonical(path))
             + " / "
             + f"[{example}]({rel(folder, ROOT / 'parts' / address / 'README.md')})"
         )
@@ -86,7 +85,7 @@ def board_section(d, sample, status, projection=None):
     folder = ROOT / "parts" / d["id"]
     circuit = projection or published()[k]
     modules = circuit["groups"]
-    pattern = [p["name"] for p in sample["pattern"]] if sample else circuit["pattern"]
+    pattern = circuit["pattern"]
     blocks = {b["id"]: b for b in d["blocks"]}
     pic = "oomp_normalized/presentation/module_square.svg"
     url = PAGES_URL + "/parts/" + d["id"] + "/functional_blocks.html"
@@ -99,14 +98,9 @@ def board_section(d, sample, status, projection=None):
     if pattern:
         lines.extend(
             [
-                ("Proposed pattern" if sample else "Recorded pattern")
+                ("Board pattern" if len(pattern) > 1 else "Pattern awaiting review")
                 + " · "
                 + trail(folder, pattern)
-                + (
-                    " · Recorded " + trail(folder, circuit["pattern"])
-                    if pattern != circuit["pattern"]
-                    else ""
-                )
                 + f" / [{circuit['pattern_example'].split('/')[-1]}]({rel(folder, ROOT / 'parts' / circuit['pattern_example'] / 'README.md')})",
                 "",
             ]
@@ -222,7 +216,17 @@ def update_board(row, samples, circuits=None):
     page = folder / "README.md"
     old = page.read_bytes().decode("utf8")
     pic = folder / "oomp_normalized/presentation/module_square.svg"
-    return store(page, marked(old, content), old) + store(pic, image)
+    updated = marked(old, content)
+    if "<!-- oomp:blocks:start -->" in updated:
+        address = (circuits or published())[d["short"]]["pattern_example"]
+        start, _, text = updated.partition("<!-- oomp:blocks:start -->")
+        section, end, rest = text.partition("<!-- oomp:blocks:end -->")
+        if not end:
+            raise ValueError(page)
+        section = re.sub(r"\[Board pattern\]\(\.\./board_pattern[\w/]+/README.md\)",
+                         f"[Board pattern](../{address}/README.md)", section)
+        updated = start + "<!-- oomp:blocks:start -->" + section + end + rest
+    return store(page, updated, old) + store(pic, image)
 
 
 def main():

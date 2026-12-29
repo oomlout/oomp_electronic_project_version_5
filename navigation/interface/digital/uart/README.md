@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # UART
 
-[Atlas](../../../atlas/README.md) / [Interface](../../../../parts/interface/README.md) / [Digital buses](../../../../parts/interface_digital/README.md) / [UART](../../../../parts/interface_digital_uart/README.md)
+[Navigation](../../../README.md) / [Interface](../../../../parts/interface/README.md) / [Digital buses](../../../../parts/interface_digital/README.md) / [UART](../../../../parts/interface_digital_uart/README.md)
 
 TX and RX carry serial data. Check whose perspective the pin names use.
 

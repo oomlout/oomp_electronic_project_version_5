@@ -1,4 +1,4 @@
-"""Build one board or all configured boards locally. No commits or pushes."""
+"""Build one board or the catalogue. Git sync requires --commit-in-stages."""
 from argparse import ArgumentParser
 from datetime import datetime
 from concurrent.futures import ProcessPoolExecutor
@@ -7,10 +7,13 @@ import re
 
 from boards.definitions.working import definition_path, identifier, read
 from project_config import ROOT
+from boards.build.monitor import working as monitor
 
 
 def log(message):
-    print(f"[{datetime.now():%H:%M:%S}] {message}", flush=True)
+    line = f"[{datetime.now():%H:%M:%S}] {message}"
+    monitor.record(line)
+    print(line, flush=True)
 
 
 def build(root, key, *, fetch=False, full=False, assets_only=False, cad_exports=False, force=False):
@@ -70,6 +73,7 @@ def build(root, key, *, fetch=False, full=False, assets_only=False, cad_exports=
 
 
 def _one(job):
+    monitor.check_stop()
     root, key, options = job
     try:
         return key, build(root, key, **options)
@@ -101,13 +105,23 @@ def build_all(root, *, catalogue_only=False, **options):
                 if status not in ("current", "ready"):
                     failed.append((key, status))
         log(f"Finished {len(definitions)} boards, {len(failed)} need attention")
+        if not options.get("assets_only"):
+            from boards.build.render_queue.working import partition
+            pending, _ = partition(root / "parts" / p.parent.name for p in definitions)
+            log(f"{len(pending)} boards queued for Blender | action_render_queued.bat")
     for key, reason in failed:
         log(f"    {key} | {reason}")
     if any(reason != "missing_outline" for _,reason in failed):
+        from boards.build.matches.index.working import generate
+        monitor.check_stop()
+        generate(root)
         log("Shared publication paused. Repair failed board builds and rerun make.bat all.")
         return 1
     from boards.build.catalogue.working import generate_catalogue
+    monitor.check_stop()
     generate_catalogue(root, log)
+    if failed:
+        log(f"Catalogue finished with {len(failed)} missing board outlines. See report/board_assets.md. Exit code 1.")
     return int(bool(failed))
 
 
@@ -116,20 +130,40 @@ def main():
     parser.add_argument("board", help="OOMP project ID under config/part_details or all")
     modes = parser.add_mutually_exclusive_group()
     modes.add_argument("--full", action="store_true", help="Run the full pipeline including Blender and KiCad exports")
+    modes.add_argument("--skip-render", action="store_true", help="Check conversion, match and refresh documentation without Blender or KiCad exports (default)")
     modes.add_argument("--assets-only", action="store_true", help="Use saved conversion and match data")
     modes.add_argument("--catalogue-only", action="store_true", help="Resume the shared diagrams, navigation, documentation and checks for all boards")
     parser.add_argument("--cad-exports", action="store_true", help="Also export STEP models, checks and KiCad views")
     parser.add_argument("--fetch", action="store_true", help="Retrieve an absent source set from its declared GitHub ref")
     parser.add_argument("--force", action="store_true", help="Rebuild reference files, optional exports and matching")
+    parser.add_argument("--commit-in-stages", action="store_true",
+                        help="Run action_commit_in_stages.ps1 after make_all, even on errors")
     args = parser.parse_args()
+    if args.commit_in_stages and (args.board.lower() != "all" or not args.skip_render):
+        parser.error("--commit-in-stages requires all --skip-render")
+    if args.skip_render and args.cad_exports:
+        parser.error("--skip-render excludes --cad-exports")
     if args.catalogue_only and (args.board.lower()!="all" or args.cad_exports or args.fetch or args.force):
         parser.error("--catalogue-only is for make.bat all with saved board outputs")
     if args.fetch and args.assets_only:
         parser.error("Fetching inputs requires conversion. Omit --assets-only.")
     options = vars(args)
+    commit = options.pop("commit_in_stages")
+    if options.pop("skip_render"):
+        log("Skipping Blender and KiCad exports. Keeping existing renders and refreshing board documentation.")
     key = options.pop("board")
     if key.lower() == "all":
-        return build_all(ROOT, **options)
+        with monitor.session(ROOT):
+            try:
+                if commit:
+                    from boards.build.commit.working import build_and_sync
+                    return build_and_sync(ROOT, lambda: build_all(ROOT, **options), log)
+                result = build_all(ROOT, **options)
+            except (monitor.StopRequested, KeyboardInterrupt):
+                log("Stopped at a safe point. Run watch_make_all.bat to resume.")
+                return 130
+            log(f"Local build finished with exit code {result}.")
+            return result
     options.pop("catalogue_only")
     status = build(ROOT, key, **options)
     return int(status not in ("current", "ready"))

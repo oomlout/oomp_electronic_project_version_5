@@ -62,7 +62,7 @@ def overview():
         and not any(n.startswith(k + "_") for n in totals)
     )
     lines = [
-        "## [Explore the board atlas](navigation/atlas/README.md)",
+        "## [Explore the board catalogue](navigation/README.md)",
         "",
         f"Browse {len(data['boards']):,} projects. The CAD and project records support at least one of these classifications for {count:,} boards. One board can appear in several groups.",
         "",
@@ -97,7 +97,9 @@ def overview():
         )
     lines += [
         "",
-        "[![Board outlines, named contacts and component roles](report/board_atlas/categories.png)](navigation/atlas/README.md)",
+        "[![Board outlines, named contacts and component roles](report/board_atlas/categories.png)](report/board_atlas/categories.png)",
+        "",
+        "[Filter and compare boards](report/board_atlas/catalogue.md) · [Documentation coverage](report/board_atlas/README.md)",
         "",
         f"The [{roles} role sketches](report/board_atlas/component_roles.png) illustrate typical circuits. Board examples list the actual reference, pins and nets in Markdown. Check fit, voltage and pin order before reusing a design.",
     ]
@@ -131,6 +133,7 @@ def pipeline(root, rows):
     if Path(root) != ROOT:
         raise ValueError("Run from the project checkout")
     fb = "boards.functional_blocks."
+    yield "Rank projects by component match coverage", ("boards.build.matches.index.working",)
     yield "Reindex saved boards for the atlas", refresh_mcp
     yield "Register technical functions and stable example IDs", register
     yield (
@@ -144,6 +147,7 @@ def pipeline(root, rows):
         "Generate pattern summaries, example pages and navigation",
         (fb + "pattern_examples.working",),
     )
+    yield "Archive retired pattern and block examples", (fb + "patterns.archive.working",)
     yield "Build the reference guides and their contact sheet", pilot
     yield (
         "Generate classifications, examples, board squares and Markdown",

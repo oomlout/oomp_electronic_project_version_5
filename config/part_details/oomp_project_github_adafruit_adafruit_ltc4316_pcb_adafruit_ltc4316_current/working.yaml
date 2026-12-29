@@ -49,7 +49,7 @@ project_products:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 726c41e9219e3a1e38038442b6fd487fb631fa8afd494120a77ec0927176879d
+  input_sha256: 868984b89b68c7efe28f8922e4d5b7da83407697f26a4589589cb889cba23e0e
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 85a8f7976f68d985877b067d9a91fe585911c1229cdba452508e18cf713afaff
   units: mm
@@ -109,9 +109,9 @@ cad:
     value: 280K
     footprint: working-import-fps:0603-NO
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0603_280000_ohm
+    status: matched
+    oomp_id: electronic_resistor_0603_280000_ohm
+    candidate: null
   - reference: CONN4
     value: STEMMA_I2C_QT
     footprint: working-import-fps:JST_SH4
@@ -137,9 +137,9 @@ cad:
     value: 86.6K
     footprint: working-import-fps:0603-NO
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0603_86600_ohm
+    status: matched
+    oomp_id: electronic_resistor_0603_86600_ohm
+    candidate: null
   - reference: SW1
     value: SMT_2DIP
     footprint: working-import-fps:DIPSWITCH_2PIN

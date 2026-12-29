@@ -46,7 +46,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 4b33a6895178f22e1e0c8046a7138036d1fcf289a2c3ff4ae4cdee899d491c87
+  input_sha256: 37c64adf76f7035f5c9e04112ee42f0ccd6dc94e860c1617bf29a63a056cff9a
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 689e503cb1ed0951720dbed1f8146254f0205d316d577455a462e93b88c279df
   units: mm
@@ -134,16 +134,16 @@ cad:
     value: 3.3nH
     footprint: working-import-fps:C0402
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_inductor_0402_3_3_nano_henry
+    status: matched
+    oomp_id: electronic_inductor_0402_3_3_nano_henry
+    candidate: null
   - reference: C3
     value: 33nF
     footprint: working-import-fps:0402-CAP
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_capacitor_0402_33_nano_farad
+    status: matched
+    oomp_id: electronic_capacitor_0402_33_nano_farad
+    candidate: null
   - reference: C9
     value: 1nF
     footprint: working-import-fps:0402-CAP

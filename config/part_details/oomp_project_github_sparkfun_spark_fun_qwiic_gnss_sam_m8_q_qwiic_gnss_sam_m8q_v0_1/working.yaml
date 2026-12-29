@@ -49,7 +49,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 1436168ea841263c67404a5fa2505df692311787a46f2d87ddeff69372e211e2
+  input_sha256: a2b98348d142ad6d1f5b32ae2959bf2fc8490d61102a428ff5bb2121924a0f3d
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: ede4b7ad917f62caab08bf11a4c7e77ecbe89177f1e1d3964672ced69b1078dc
   units: mm
@@ -97,13 +97,6 @@ cad:
     side: front
     status: matched
     oomp_id: electronic_battery_coin_cell_6_8_mm_maxell_ml414h
-    candidate: null
-  - reference: TP3
-    value: 0.75mm
-    footprint: SparkFun-Connector:TestPoint-1.0mm
-    side: front
-    status: unmatched
-    oomp_id: null
     candidate: null
   - reference: J1
     value: Qwiic_RA
@@ -235,9 +228,9 @@ cad:
     value: PMEG4005EJ
     footprint: SparkFun-Semiconductor-Standard:SOD-323
     side: front
-    status: matched
-    oomp_id: electronic_diode_schottky_sod_323_bat54w
-    candidate: null
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115
   - reference: C1
     value: 1.0uF
     footprint: SparkFun-Capacitor:C_0603_1608Metric
@@ -258,13 +251,6 @@ cad:
     side: front
     status: matched
     oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
-    candidate: null
-  - reference: TP1
-    value: TestPoint_0.75mm
-    footprint: SparkFun-Connector:TestPoint-1.0mm
-    side: front
-    status: unmatched
-    oomp_id: null
     candidate: null
   - reference: U1
     value: SAM-M8Q

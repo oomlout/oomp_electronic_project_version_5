@@ -59,7 +59,7 @@
 - [Attiny841](attiny841/README.md)
 - [Attiny85](attiny85/README.md)
 - [Attiny8520](attiny8520/README.md)
-- [Avr](avr/README.md)
+- [AVR](avr/README.md)
 - [Ch32v203](ch32v203/README.md)
 - [Ch549g](ch549g/README.md)
 - [CH552](ch552/README.md)

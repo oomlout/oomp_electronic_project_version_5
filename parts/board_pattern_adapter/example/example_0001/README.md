@@ -9,6 +9,8 @@ Source · sparkfun · 049b61 · complete
 
 [Record](working.yaml) · [Analysis](../../../oomp_project_github_sparkfun_sparkfun_blocks_template_block_template_current/oomp_normalized/analysis/functional_blocks.yaml)
 
+Original format and interface labels · adapter
+
 ## Inside this example
 
 Select a block number to see its numbered circuit example and source references.

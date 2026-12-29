@@ -485,7 +485,7 @@ connector_overrides:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 78e7d8e928b560af1f8d1fcde3082f1087ef65d10db157e754ef3a35c2ef99b6
+  input_sha256: 5113779dabb681aeaa38110810b9ed1350b91e19aab5cac1332cccfecf0494f0
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: fddbbc3f7678a1ea8f4d33b4feb713098873be5f4e56cc658d8811fe73c6c98b
   units: mm
@@ -545,23 +545,23 @@ cad:
     value: MBRA140
     footprint: working-import-fps:SMA-DIODE
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_diode_schottky_sma_onsemi_mbra140t3g
     candidate: null
   - reference: U1
     value: TB6612FNG
     footprint: working-import-fps:SSOP24
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_driver_dual_h_bridge_ssop_24_toshiba_tb6612fng_o_c_8_el
     candidate: null
   - reference: C1
     value: 10uF
     footprint: working-import-fps:EIA3216
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt
+    status: matched
+    oomp_id: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj
+    candidate: null
   - reference: C3
     value: 0.1uF
     footprint: working-import-fps:0603-CAP
@@ -601,8 +601,8 @@ cad:
     value: EDISON_CONNECTOR_FULLHEADER
     footprint: working-import-fps:DF40C-70DP-0.4(51)
     side: back
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_connector_df40_0_4_mm_pitch_surface_mount_70_pin_plug_hirose_df40c_70dp_0_4v_51
     candidate: null
   status: ready
   width: 30.48

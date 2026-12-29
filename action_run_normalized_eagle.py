@@ -17,6 +17,7 @@ from pathlib import Path
 
 import yaml
 
+from boards.build.render_queue import working as render_queue
 from project_config import ROOT, COMPONENT_PARTS, COMPONENT_INDEX, ensure_components
 from kicad_agents.kicad_cli import find_kicad_cli, supports_project_import
 from kicad_agents.normalized_readme import board_readme
@@ -28,6 +29,7 @@ from kicad_agents.workbook_stages import WorkbookStages
 
 
 MATCH_OUTPUTS = ('oomp/matches.json', 'presentation/part_counts.json', 'presentation/unmatched_parts.json')
+MATCH_PENDING = 'match_refresh.pending'
 
 
 def checksum(file):
@@ -253,7 +255,7 @@ def matches_committed_output(path, digest):
 
 
 def publish_outputs(board, run, published=('original_converted', 'oomp', 'presentation', 'README.md'),
-                    *, inputs=None, checkpoint_pending=False):
+                    *, inputs=None, checkpoint_pending=False, render_action=None):
     normalized = board/'oomp_normalized'
     destinations = {name: (board if name == 'README.md' else normalized)/name for name in published}
     def digest(path):
@@ -285,6 +287,13 @@ def publish_outputs(board, run, published=('original_converted', 'oomp', 'presen
             current[name] = new
     if published == MATCH_OUTPUTS:
         current['match_needs_checkpoint'] = checkpoint_pending
+    if render_action == 'match':
+        render_queue.plan(board, current, load_json(run/'publish/oomp/matches.json'),
+                          run/'workbook/data/generated_data/project.json')
+    elif render_action == 'setup':
+        current[render_queue.PENDING] = 'prepared scene'
+    elif render_action == 'full':
+        current.pop(render_queue.PENDING, None)
     if inputs is not None:
         current.update(conversion_inputs=inputs, conversion_needs_checkpoint=checkpoint_pending)
     backup = run/'previous'
@@ -335,6 +344,8 @@ def matched_analysis(board, converted, matches, *, with_coverage=False, files=No
 
 
 def match_is_current(board, files):
+    if (board/'data_not_in_git'/MATCH_PENDING).exists():
+        return False
     normalized = board/'oomp_normalized'
     published = load_json(board/'data_not_in_git/published_sha256.json', {})
     for name in MATCH_OUTPUTS:
@@ -684,6 +695,8 @@ def run_action(board, mode, checkpoints=None, files=None, *, force=False):
             result = render_prepared_scene(board, scratch, files=files, force=force)
             if result == 'current':
                 refresh_reference(board)
+            if result != 'skipped':
+                render_queue.complete(board)
             return result
         inputs = conversion_inputs(board) if mode in ('convert', 'full', 'setup') else None
         ledger = scratch/'published_sha256.json'
@@ -702,6 +715,8 @@ def run_action(board, mode, checkpoints=None, files=None, *, force=False):
             if checkpoints:
                 checkpoint_call(checkpoints.resume)
             build_action(board, mode, scratch, inputs, checkpoint_pending=bool(checkpoints))
+            if mode in ('match', 'full', 'setup'):
+                (scratch/MATCH_PENDING).unlink(missing_ok=True)
         if checkpoints:
             if mode == 'match':
                 record_stage_checkpoint(board, checkpoints, 'match_needs_checkpoint')
@@ -805,7 +820,8 @@ def render_prepared_scene(board, scratch, *, files=None, force=False):
         except StaleMatches as error:
             progress(f'Skipped render | {error}', indent=4)
             return 'skipped'
-        if not previous and scene_hash and coverage_hash:
+        pending = load_json(render_queue.ledger(board), {}).get(render_queue.PENDING)
+        if not previous and scene_hash and coverage_hash and pending in (None, 'prepared scene'):
             paths.extend(map(Path, dependencies['paths']))
             published = load_json(scratch/'published_sha256.json', {}).get('presentation', {})
             if (published.get('coverage.json') == coverage_hash and
@@ -856,6 +872,16 @@ def render_prepared_scene(board, scratch, *, files=None, force=False):
         if not (normalized/name).is_file():
             progress(f'Skipped README refresh | missing {name}', indent=4)
             return 'current' if current else None
+    # Catalogue pages combine several generators with authored notes. Replace only
+    # the match section and refresh the existing reference artwork in place.
+    readme = board/'README.md'
+    page = readme.read_text(encoding='utf-8') if readme.is_file() else ''
+    if '<!-- square:start -->' in page and '## Component matching' in page:
+        from boards.build.matches.working import refresh_matches
+        refresh_matches(board, include_studio=True)
+        if not current:
+            refresh_reference(board)
+        return 'current' if current else None
     if current:
         content = board_readme(normalized/'original', normalized, load_json(normalized/coverage))
         readme = board/'README.md'
@@ -970,7 +996,7 @@ def build_action(board, mode, scratch, inputs, checkpoint_pending=False):
     with activity('Publishing ' + mode + ' outputs', indent=4):
         if mode in ('full', 'setup'):
             collect_outputs(board, run, work)
-            publish_outputs(board, run, inputs=inputs)
+            publish_outputs(board, run, inputs=inputs, render_action=mode)
             refresh_reference(board)
             if mode == 'setup':
                 scene.replace(scratch/'studio.blend')
@@ -978,7 +1004,11 @@ def build_action(board, mode, scratch, inputs, checkpoint_pending=False):
             return
         if mode == 'match':
             collect_matches(publish, work)
-            publish_outputs(board, run, MATCH_OUTPUTS, checkpoint_pending=checkpoint_pending)
+            publish_outputs(board, run, MATCH_OUTPUTS, checkpoint_pending=checkpoint_pending,
+                            render_action=mode)
+            reason = load_json(render_queue.ledger(board)).get(render_queue.PENDING)
+            progress(f'Queued for rendering | {reason}' if reason else
+                     'No render queued | placement decisions unchanged', indent=4)
             refresh_cad_record(board)
             return
         names = ('presentation',)
@@ -1021,7 +1051,9 @@ def main():
         raise SystemExit(conversion_queue())
     if args.board == 'all' and mode == 'render':
         boards = sorted(part for part in (ROOT/'parts').glob('oomp_project_*') if part.is_dir())
-        raise SystemExit(logged_queue(boards, mode))
+        pending, others = render_queue.partition(boards)
+        progress(f'Checking {len(pending)} queued boards first, then {len(others)} other boards')
+        raise SystemExit(logged_queue(pending + others, mode))
     all_matches = args.board == 'all' and mode in ('match', 'clear-match')
     if not all_matches and (not args.board.startswith('oomp_project_') or Path(args.board).name != args.board):
         parser.error('Expected a single project folder name')

@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Expansion connectors
 
-[Atlas](../../atlas/README.md) / [Connector standard](../../../parts/connector_standard/README.md) / [Expansion connectors](../../../parts/connector_standard_expansion/README.md)
+[Navigation](../../README.md) / [Connector standard](../../../parts/connector_standard/README.md) / [Expansion connectors](../../../parts/connector_standard_expansion/README.md)
 
 Pin banks that transfer signals and power between a host and an expansion board.
 

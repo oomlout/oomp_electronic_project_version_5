@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Lcd
+# LCD
 
 [functional_block](../../README.md) / [display](../README.md) / [lcd](README.md)
 

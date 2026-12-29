@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Raspberry Pi formats
 
-[Atlas](../../atlas/README.md) / [Form factor](../../../parts/form_factor/README.md) / [Raspberry Pi formats](../../../parts/form_factor_raspberry_pi/README.md)
+[Navigation](../../README.md) / [Form factor](../../../parts/form_factor/README.md) / [Raspberry Pi formats](../../../parts/form_factor_raspberry_pi/README.md)
 
 Expansion boards for the Raspberry Pi host. Compare header positions and board edges.
 

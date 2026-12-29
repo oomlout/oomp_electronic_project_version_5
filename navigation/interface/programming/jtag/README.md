@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # JTAG
 
-[Atlas](../../../atlas/README.md) / [Interface](../../../../parts/interface/README.md) / [Programming and debug](../../../../parts/interface_programming/README.md) / [JTAG](../../../../parts/interface_programming_jtag/README.md)
+[Navigation](../../../README.md) / [Interface](../../../../parts/interface/README.md) / [Programming and debug](../../../../parts/interface_programming/README.md) / [JTAG](../../../../parts/interface_programming_jtag/README.md)
 
 Test clock and mode select control the serial test chain. Check the data paths as well.
 

@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: f5bb9eeff034c9f1d512a64cbdbb60924b0caf8b5be0ce74255c7fe95ad6589b
+  input_sha256: 38a919b1477e0f8d5fb73e3df80b638268d5a7101023e47880a13f02b640d2e5
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 93cf8082c043167cf86709cffb2de1a3872c10f76dd618107a4d6fcf0cccb775
   units: mm
@@ -152,8 +152,8 @@ cad:
     value: PESD0402-0402
     footprint: working-import-fps:0402
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_diode_esd_0402_littelfuse_pesd0402
     candidate: null
   - reference: C8
     value: 47pF
@@ -208,9 +208,9 @@ cad:
     value: '910'
     footprint: working-import-fps:0603
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0603_910_ohm
+    status: matched
+    oomp_id: electronic_resistor_0603_910_ohm
+    candidate: null
   - reference: J6
     value: ''
     footprint: working-import-fps:1X09_NO_SILK
@@ -329,7 +329,7 @@ cad:
     side: front
     status: unmatched
     oomp_id: null
-    candidate: electronic_diode_schottky_sod_323
+    candidate: electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115
   - reference: U4
     value: UHS_INVERTER_SCHMITT_TRIGGERSIP6
     footprint: working-import-fps:SIP6_MICROPAK2
@@ -460,9 +460,9 @@ cad:
     value: '910'
     footprint: working-import-fps:0603
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0603_910_ohm
+    status: matched
+    oomp_id: electronic_resistor_0603_910_ohm
+    candidate: null
   status: ready
   width: 43.18
   height: 50.8

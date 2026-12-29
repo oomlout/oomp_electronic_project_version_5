@@ -2,10 +2,12 @@
 
 import csv
 import json
+import re
 from collections import Counter, defaultdict
 from functools import lru_cache
 
 from mcp_server.storage.working import ROOT, page
+from ..patterns.classification.working import canonical_block
 
 REPORT = ROOT / "report/functional_blocks"
 CAT = REPORT / "harvest/catalogue"
@@ -69,9 +71,14 @@ def _catalogue(stamp):
                 "title": title,
                 "vendor": owner,
                 "pattern": pattern,
+                "pattern_lineage": ["_".join(path[:n]) for n in range(1, len(path)+1)],
+                "source_lineage": ["_".join(circuit["source_pattern"][:n])
+                                   for n in range(1, len(circuit.get("source_pattern", []))+1)],
                 "pattern_example": circuit.get("pattern_example"),
                 "recorded_pattern": recorded,
-                "proposed_pattern": proposed,
+                "proposed_pattern": proposed if proposed != pattern else None,
+                "pattern_facets": circuit.get("pattern_facets", []),
+                "classification_pending": len(path) == 1,
                 "status": status,
                 "pilot": pilot,
                 "reason": row["reason"],
@@ -111,6 +118,8 @@ def brief(board):
             "vendor",
             "pattern",
             "pattern_example",
+            "pattern_facets",
+            "classification_pending",
             "proposed_pattern",
             "status",
             "pilot",
@@ -161,7 +170,8 @@ def summary():
         "boards": len(boards),
         "status": dict(Counter(r["status"] for r in boards.values())),
         "blocks": sum(b["blocks"] for b in boards.values()),
-        "patterns": len({b["pattern"] for b in boards.values() if b["pattern"]}),
+        "patterns": len({b["pattern"] for b in boards.values() if b["pattern"] and not b["classification_pending"]}),
+        "awaiting_classification": sum(b["classification_pending"] for b in boards.values()),
         "proposed_rule_examples": len(catalogue()[2]),
         "tools": [
             "search_board_patterns",
@@ -173,9 +183,11 @@ def summary():
 
 
 def function_id(value):
-    return "functional_block_" + value.replace("/", "_").removeprefix(
+    name = "functional_block_" + value.replace("/", "_").removeprefix(
         "functional_block_"
     )
+    name = re.sub(r"^functional_block_display_e_?(?:ink|paper)(?=_|$)", "functional_block_display_e_paper", name)
+    return re.sub(r"^functional_block_lighting_addressable(?!_led)(?=_|$)", "functional_block_lighting_addressable_led", name)
 
 
 def ancestry(path):
@@ -202,7 +214,8 @@ def _index(stamp):
                 raise ValueError(
                     "Mismatched functional block index. Refresh the harvest outputs."
                 )
-            ancestors = ancestry(row["path"])
+            current = canonical_block(["functional_block", *row["path"].split("/")])
+            ancestors = ancestry("/".join(current[1:]))
             # Searchable views point back to the same numbered occurrence.
             # Keep the physical design as the final item for grouping and counts.
             extra = []
@@ -235,6 +248,8 @@ def _index(stamp):
                 board["project"],
                 key,
                 board["pattern"] or "",
+                board["recorded_pattern"] or "",
+                *board["pattern_facets"],
                 board["proposed_pattern"] or "",
                 *functions,
                 *(s for *_, values, label in occurrences for s in (*values, label)),
@@ -242,6 +257,21 @@ def _index(stamp):
         )
         result[key] = functions, occurrences, text.casefold().replace("_", " ")
     return result
+
+
+def pattern_prefix(pattern):
+    prefix = pattern.lower().replace("/", "_").replace("-", "_").removeprefix("board_pattern_")
+    if re.fullmatch(r"(?:display_)?e_?(ink|paper)", prefix):
+        prefix = "display_e_paper"
+    if prefix in ("lighting_addressable", "lighting_shield_addressable"):
+        prefix = "lighting_addressable_led"
+    return "board_pattern_" + prefix if prefix and prefix != "board_pattern" else prefix
+
+
+def pattern_boards(records, prefix):
+    """Match complete levels. Historical spellings only apply to retired paths."""
+    live = {k for k, row in records.items() if prefix in row["pattern_lineage"]}
+    return live or {k for k, row in records.items() if prefix in row["source_lineage"]}
 
 
 def search(
@@ -252,10 +282,10 @@ def search(
         raise ValueError("group_by must be pattern, function or board")
     if status and status not in {r["status"] for r in records.values()}:
         raise ValueError("Use complete, partial or non-electrical")
-    terms = query.casefold().replace("_", " ").replace("/", " ").split()
+    terms = re.sub(r"\be[ _-]?(?:ink|paper)\b", "e paper", query.casefold().replace("_", " ").replace("/", " ")).split()
     required = {function_id(s) for s in functions or []}
-    prefix = pattern.replace("/", "_").removeprefix("board_pattern_")
-    prefix = "board_pattern_" + prefix if prefix else ""
+    prefix = pattern_prefix(pattern)
+    matching = pattern_boards(records, prefix) if prefix else None
     index = _index(version(SUMMARY, SQUARES, PILOTS, EXAMPLES, SEARCH))
     selected = 0
     groups = defaultdict(list)
@@ -268,14 +298,7 @@ def search(
             and board["status"] != status
         ):
             continue
-        if prefix and not any(
-            p == prefix or (p or "").startswith(prefix + "_")
-            for p in (
-                board["pattern"],
-                board["proposed_pattern"],
-                board["recorded_pattern"],
-            )
-        ):
+        if matching is not None and key not in matching:
             continue
         if not required <= families or not all(t in text for t in terms):
             continue
@@ -289,7 +312,7 @@ def search(
             for block, path, part, layout, _, _ in hits:
                 groups[path[-1]].append((key, block, part, layout))
         elif group_by == "pattern":
-            groups[board["proposed_pattern"] or board["pattern"]].append(
+            groups[board["pattern"]].append(
                 (key, None, None, None)
             )
         else:

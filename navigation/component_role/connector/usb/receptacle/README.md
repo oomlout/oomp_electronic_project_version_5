@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # USB receptacle
 
-[Atlas](../../../../atlas/README.md) / [Component role](../../../../../parts/component_role/README.md) / [Connector circuitry](../../../../../parts/component_role_connector/README.md) / [USB connection](../../../../../parts/component_role_connector_usb/README.md) / [USB receptacle](../../../../../parts/component_role_connector_usb_receptacle/README.md)
+[Navigation](../../../../README.md) / [Component role](../../../../../parts/component_role/README.md) / [Connector circuitry](../../../../../parts/component_role_connector/README.md) / [USB connection](../../../../../parts/component_role_connector_usb/README.md) / [USB receptacle](../../../../../parts/component_role_connector_usb_receptacle/README.md)
 
 Provides the physical USB connection.
 

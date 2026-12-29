@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Digital buses
 
-[Atlas](../../atlas/README.md) / [Interface](../../../parts/interface/README.md) / [Digital buses](../../../parts/interface_digital/README.md)
+[Navigation](../../README.md) / [Interface](../../../parts/interface/README.md) / [Digital buses](../../../parts/interface_digital/README.md)
 
 Compare the clock, data and control lines that carry digital information.
 

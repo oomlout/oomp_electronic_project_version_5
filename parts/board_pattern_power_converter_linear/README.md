@@ -1,10 +1,10 @@
 <!-- pattern-examples:start -->
 # Linear
 
-[board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [linear](../../navigation/board_pattern/power_converter/linear/README.md)
+[board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [converter](../../navigation/board_pattern/power/converter/README.md) / [linear](../../navigation/board_pattern/power/converter/linear/README.md)
 
 <!-- square:start -->
-[3 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/power_converter/linear/README.md) · [AI notes](README_AI.md)
+[3 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/power/converter/linear/README.md) · [AI notes](README_AI.md)
 
 [<img src="pattern.svg" width="390" alt="Linear observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_breadboard_power_supply_stick_3_3_v_1_8_v_spark_fun_breadboard_power_supply_3_3_1_8_smd_current/oomp_normalized/presentation/module_square.svg" width="390" alt="037203 board example">](example/example_0001/README.md)
 

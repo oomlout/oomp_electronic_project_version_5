@@ -49,7 +49,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 419b32c0f81d6f81b731b17db42f513ba565a36b23bf7e7dbaa20d974657ebf7
+  input_sha256: 857c070582e59a34879e20ae82b232b3d2da7794ab6201d6a50cc92e48c6ad2a
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 1db7fc8a9518b5ce461ba37bbc175b8b90741a35fd9dd0a4720320e37801a033
   units: mm
@@ -102,8 +102,8 @@ cad:
     value: reset
     footprint: working-import-fps:BTN_KMR2_4.6X2.8
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_switch_tactile_surface_mount_ck_kmr221nglfs
     candidate: null
   - reference: JP1
     value: ''
@@ -132,7 +132,7 @@ cad:
     side: front
     status: unmatched
     oomp_id: null
-    candidate: electronic_connector_usb_c_surface_mount_16_pin
+    candidate: electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12
   - reference: C8
     value: 22uF
     footprint: working-import-fps:0805-NO
@@ -151,8 +151,8 @@ cad:
     value: BOOT0
     footprint: working-import-fps:BTN_KMR2_4.6X2.8
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_switch_tactile_surface_mount_ck_kmr221nglfs
     candidate: null
   - reference: C5
     value: .1uF
@@ -175,27 +175,13 @@ cad:
     status: matched
     oomp_id: electronic_capacitor_0402_1_micro_farad
     candidate: null
-  - reference: VBAT0
-    value: ''
-    footprint: working-import-fps:TESTPOINT_PLUS_1X3MM
-    side: back
-    status: unmatched
-    oomp_id: null
-    candidate: null
-  - reference: GND0
-    value: ''
-    footprint: working-import-fps:TESTPOINT_MINUS_1X3MM
-    side: back
-    status: unmatched
-    oomp_id: null
-    candidate: null
   - reference: D1
     value: '  NSR0320'
     footprint: working-import-fps:SOD-323_MINI
     side: back
     status: unmatched
     oomp_id: null
-    candidate: electronic_diode_schottky_sod_323
+    candidate: electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g
   - reference: C9
     value: 1.2pF
     footprint: working-import-fps:_0402NO
@@ -228,9 +214,9 @@ cad:
     value: 2.2nH
     footprint: working-import-fps:_0402
     side: back
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_inductor_0402_2_2_nano_henry
+    status: matched
+    oomp_id: electronic_inductor_0402_2_2_nano_henry
+    candidate: null
   - reference: C3
     value: 1uF
     footprint: working-import-fps:_0402NO
@@ -293,7 +279,7 @@ cad:
     side: back
     status: unmatched
     oomp_id: null
-    candidate: electronic_diode_schottky_sod_323
+    candidate: electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g
   - reference: R1
     value: 10K
     footprint: working-import-fps:_0402NO

@@ -1,0 +1,44 @@
+<!-- pattern-examples:start -->
+# F9 P Carrier Board · example_0014
+
+[board_pattern_adapter_carrier](../../README.md) · [Compare examples](../README.md) · [Project](../../../oomp_project_github_sparkfun_micro_mod_gnss_f9_p_carrier_board_f9_p_carrier_board_current/README.md#inside-the-board) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c66d18)
+
+[<img src="../../../oomp_project_github_sparkfun_micro_mod_gnss_f9_p_carrier_board_f9_p_carrier_board_current/oomp_normalized/presentation/module_square.svg" width="540" alt="c66d18 modules">](../../../oomp_project_github_sparkfun_micro_mod_gnss_f9_p_carrier_board_f9_p_carrier_board_current/README.md#inside-the-board)
+
+Source · sparkfun · c66d18 · partial
+
+[Record](working.yaml) · [Analysis](../../../oomp_project_github_sparkfun_micro_mod_gnss_f9_p_carrier_board_f9_p_carrier_board_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+## Inside this example
+
+Select a block number to see its numbered circuit example and source references.
+
+| Function | Implementation | Blocks |
+|---|---|---|
+| [USB configuration](../../../../navigation/functional_block/connector/usb/README.md) | 2 × USB_C_2-LAYER_PADS | [B1](../../../functional_block_connector_usb/example/example_0341/README.md), [B2](../../../functional_block_connector_usb/example/example_0342/README.md) |
+| [I²C · JST](../../../../navigation/functional_block/connector/i2c/jst/1_mm/README.md) | J5 · 4 pads · 1 mm | [B3](../../../functional_block_connector_i2c_qwiic/example/example_0160/README.md) |
+| [Resistor network](../../../../navigation/functional_block/configuration/resistor_network/README.md) | 3 × 33 | [B4](../../../functional_block_configuration_resistor_network/example/example_0366/README.md), [B5](../../../functional_block_configuration_resistor_network/example/example_0367/README.md), [B6](../../../functional_block_configuration_resistor_network/example/example_0368/README.md) |
+| [Activity](../../../../navigation/functional_block/indicator/activity/README.md) | 3 × BLUE | [B7](../../../functional_block_indicator_activity/example/example_0838/README.md), [B8](../../../functional_block_indicator_activity/example/example_0839/README.md), [B9](../../../functional_block_indicator_activity/example/example_0840/README.md) |
+| [Indicator](../../../../navigation/functional_block/indicator/status/power/README.md) | 2 × RED | [B10](../../../functional_block_indicator_status_power/example/example_0320/README.md), [B11](../../../functional_block_indicator_status_power/example/example_0321/README.md) |
+| [Linear regulator](../../../../navigation/functional_block/power_supply/linear_regulator/README.md) | U5 · AP7361C-33<br>Input bypass C1 · Input bypass C13 · Input bypass C2 | [B12](../../../functional_block_power_supply_linear_regulator/example/example_0105/README.md) |
+| [Capacitor](../../../../navigation/functional_block/analog/capacitor/README.md) | C8 · 47pF | [B13](../../../functional_block_analog_capacitor/example/example_1543/README.md) |
+| [Diode](../../../../navigation/functional_block/analog/diode/README.md) | 3 × 3A/10V/280mV · 0.5A/40V/420mV + 2 more | [B14](../../../functional_block_analog_diode/example/example_0542/README.md), [B15](../../../functional_block_analog_diode/example/example_0543/README.md), [B16](../../../functional_block_analog_diode/example/example_0544/README.md), [B17](../../../functional_block_analog_diode/example/example_0545/README.md), [B18](../../../functional_block_analog_diode/example/example_0546/README.md), [B19](../../../functional_block_analog_diode/example/example_0547/README.md) |
+| [Rail bias](../../../../navigation/functional_block/analog/rail_bias/README.md) | 2 × 100k · 10k + 1 more | [B20](../../../functional_block_analog_rail_bias/example/example_1842/README.md), [B21](../../../functional_block_analog_rail_bias/example/example_1843/README.md), [B22](../../../functional_block_analog_rail_bias/example/example_1844/README.md), [B23](../../../functional_block_analog_rail_bias/example/example_1845/README.md) |
+| [Resistor](../../../../navigation/functional_block/analog/resistor/README.md) | 2 × 27OHM · 1k + 2 more | [B24](../../../functional_block_analog_resistor/example/example_1135/README.md), [B25](../../../functional_block_analog_resistor/example/example_1136/README.md), [B26](../../../functional_block_analog_resistor/example/example_1137/README.md), [B27](../../../functional_block_analog_resistor/example/example_1138/README.md), [B28](../../../functional_block_analog_resistor/example/example_1139/README.md) |
+| [Backup](../../../../navigation/functional_block/battery/backup/README.md) | ML414H · ML414H_IV01E_BATTERY | [B29](../../../functional_block_battery_backup/example/example_0022/README.md), [B30](../../../functional_block_battery_backup/example/example_0023/README.md) |
+| [Gnss](../../../../navigation/functional_block/communication/gnss/README.md) | U1 · U-BLOX_ZED-F9P<br>Local bypass C4 (inferred) | [B31](../../../functional_block_communication_gnss/example/example_0019/README.md), [B45](../../../functional_block_power_supply_bypass/example/example_1316/README.md) |
+| [Strap](../../../../navigation/functional_block/configuration/strap/README.md) | 3 × JUMPER-SMT_2_NO_SILK · JUMPER-COMBO_2_NC_TRACE | [B32](../../../functional_block_configuration_strap/example/example_0947/README.md), [B33](../../../functional_block_configuration_strap/example/example_0948/README.md), [B34](../../../functional_block_configuration_strap/example/example_0949/README.md), [B35](../../../functional_block_configuration_strap/example/example_0950/README.md) |
+| [Coax](../../../../navigation/functional_block/connector/coax/README.md) | ANTENNA-SMA-GROUNDEDEDGE_SMA · U.FL | [B36](../../../functional_block_connector_coax/example/example_0025/README.md), [B37](../../../functional_block_connector_coax/example/example_0026/README.md) |
+| [Electrical standoff](../../../../navigation/functional_block/connector/electrical_standoff/README.md) | H5 · STAND-OFF-REFLOW-M2.5_2.5MM_TALL | [B38](../../../functional_block_connector_electrical_standoff/example/example_0023/README.md) |
+| [GPIO header](../../../../navigation/functional_block/connector/gpio/header/2_54_mm/README.md) | J7 · 6 pads · 2.54 mm | [B39](../../../functional_block_connector_header/example/example_2650/README.md) |
+| [UART header](../../../../navigation/functional_block/connector/uart/header/2_54_mm/README.md) | J9 · 6 pads · 2.54 mm | [B40](../../../functional_block_connector_header/example/example_2651/README.md) |
+| [SWD header](../../../../navigation/functional_block/connector/swd/header/1_27_mm/dual_row/README.md) | J8 · 2 × 5 · 1.27 mm | [B41](../../../functional_block_connector_header_swd/example/example_0037/README.md) |
+| [Micromod](../../../../navigation/functional_block/connector/socket/micromod/README.md) | J6 · MICROMOD-2222-C | [B42](../../../functional_block_connector_socket_micromod/example/example_0009/README.md) |
+| [Switch](../../../../navigation/functional_block/input/switch/README.md) | S2 · BOOT | [B43](../../../functional_block_input_switch/example/example_0678/README.md) |
+| [3.3V rail bypass](../../../../navigation/functional_block/power_supply/bypass/README.md) | 2 × 0.1uF · 0.22uF + 1 more | [B44](../../../functional_block_power_supply_bypass/example/example_1315/README.md), [B46](../../../functional_block_power_supply_bypass/example/example_1317/README.md), [B47](../../../functional_block_power_supply_bypass/example/example_1318/README.md), [B48](../../../functional_block_power_supply_bypass/example/example_1319/README.md) |
+| [Ferrite](../../../../navigation/functional_block/power_supply/ferrite/README.md) | FB1 · FERRITE_BEAD-120_OHM-0402T | [B49](../../../functional_block_power_supply_ferrite/example/example_0154/README.md) |
+| [Reset](../../../../navigation/functional_block/programming/reset/README.md) | S1 · Reset | [B50](../../../functional_block_programming_reset/example/example_0198/README.md) |
+| [Overcurrent](../../../../navigation/functional_block/protection/overcurrent/README.md) | F2 · 6V/2A | [B51](../../../functional_block_protection_overcurrent/example/example_0071/README.md) |
+| [Transient suppression](../../../../navigation/functional_block/protection/transient_suppression/README.md) | PESD0402 · PRTR5V0U2F | [B52](../../../functional_block_protection_transient_suppression/example/example_0092/README.md), [B53](../../../functional_block_protection_transient_suppression/example/example_0093/README.md) |
+| [Test contacts](../../../../navigation/functional_block/test/contact/README.md) | 3 × TEST-POINT3X5 | [B54](../../../functional_block_test_contact/example/example_1038/README.md), [B55](../../../functional_block_test_contact/example/example_1039/README.md), [B56](../../../functional_block_test_contact/example/example_1040/README.md) |
+<!-- pattern-examples:end -->

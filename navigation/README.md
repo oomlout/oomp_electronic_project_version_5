@@ -1,7 +1,7 @@
 # OOMP navigation
 
 
-[Board atlas](atlas/README.md) · [Board patterns](board_pattern/README.md) · [Functional blocks](functional_block/README.md)
+[Projects](oomp/project/github/README.md) · [Board patterns](board_pattern/README.md) · [Functional blocks](functional_block/README.md)
 
 [Interfaces](interface/README.md) · [Form factors](form_factor/README.md) · [Connector standards](connector_standard/README.md) · [Component roles](component_role/README.md)
 
@@ -19,7 +19,7 @@ Generated from the populated OOMP taxonomy by Roboclick and Jinja.
 <!-- oomp-modules:start -->
 ## [Board patterns](board_pattern/README.md)
 
-[MCU breakouts](board_pattern/mcu_breakout/README.md) · [Sensor breakouts](board_pattern/sensor_breakout/README.md)
+[MCUs](board_pattern/mcu/README.md) · [Sensors](board_pattern/sensor/README.md) · [E-paper](board_pattern/display/e_paper/README.md)
 
 ## [Functional blocks](functional_block/README.md)
 

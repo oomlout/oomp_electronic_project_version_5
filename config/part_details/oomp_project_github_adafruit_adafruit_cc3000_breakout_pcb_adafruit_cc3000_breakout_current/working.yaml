@@ -44,7 +44,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 62c1ee8df5815fd4af5fa6458ba0837e7d4ed61b4f484b0ada4ffde12200ca44
+  input_sha256: bbaf40c42f839083131320cb58772b88d44bfcd28e616c53adcb5e1c8de15454
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 9ff85fc29e71bb165f555453d3b1b7bfe0ab514e9e5346815d705c4ca44ff878
   units: mm
@@ -76,9 +76,9 @@ cad:
     value: 2.2nH
     footprint: working-import-fps:_0402
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_inductor_0402_2_2_nano_henry
+    status: matched
+    oomp_id: electronic_inductor_0402_2_2_nano_henry
+    candidate: null
   - reference: FB1
     value: ''
     footprint: working-import-fps:_0805MP
@@ -132,8 +132,8 @@ cad:
     value: 74HC4050D
     footprint: working-import-fps:SOIC16
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653
     candidate: null
   - reference: C7
     value: 10µF

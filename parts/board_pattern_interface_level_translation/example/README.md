@@ -13,4 +13,7 @@
 | [example_0006](example_0006/README.md) | Adafruit TXB0104 · 82a7cf | adafruit | complete |
 | [example_0007](example_0007/README.md) | Logic Level Converter · 8acd85 | sparkfun | complete |
 | [example_0008](example_0008/README.md) | TXS0108 Breakout · ee0387 | sparkfun | complete |
+| [example_0009](example_0009/README.md) | TXB0104 breakout · 7b50df | sparkfun | complete |
+| [example_0010](example_0010/README.md) | Spark Fun Level Translator PCA9306 · 9f54c2 | sparkfun | complete |
+| [example_0011](example_0011/README.md) | Adafruit QT 5 3 V Shifter · de6f60 | adafruit | complete |
 <!-- pattern-examples:end -->

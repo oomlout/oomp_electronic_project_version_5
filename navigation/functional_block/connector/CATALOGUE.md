@@ -66,7 +66,7 @@ Choose a use or browse by physical format. Both routes lead to the same numbered
 - [Flex](flex/README.md)
 - [Floppy](floppy/README.md)
 - [Fpc](fpc/README.md)
-- [Hdmi](hdmi/README.md)
+- [HDMI](hdmi/README.md)
 - [Header](header/README.md)
 - [Host](host/README.md)
 - [I²C](i2c/README.md)

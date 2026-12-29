@@ -57,7 +57,9 @@ def generate_catalogue(root, log):
     rows = inventory(root)
     total = time.monotonic()
     timings = []
+    from boards.build.monitor.working import check_stop
     for name, action in pipeline(root, rows):
+        check_stop()
         log("Catalogue | " + name)
         start = time.monotonic()
         if isinstance(action, tuple):

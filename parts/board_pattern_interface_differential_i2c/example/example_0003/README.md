@@ -9,6 +9,8 @@ Source · sparkfun · af47ff · complete
 
 [Record](working.yaml) · [Analysis](../../../oomp_project_github_sparkfun_qwiic_bus_end_point_spark_fun_qwiic_bus_endpoint_current/oomp_normalized/analysis/functional_blocks.yaml)
 
+Original format and interface labels · i2c · interface
+
 ## Inside this example
 
 Select a block number to see its numbered circuit example and source references.

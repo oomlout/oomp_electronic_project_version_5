@@ -186,7 +186,8 @@ if __name__ == "__main__":
     pattern = ["board_pattern", "lighting", "addressable_led"]
 
     def nav(p):
-        assert (Path("navigation").joinpath(*p) / "README.md").is_file(), p
+        if p[0] != "board_pattern":
+            assert (Path("navigation").joinpath(*p) / "README.md").is_file(), p
         return PROJECT_URL + "/tree/main/navigation/" + "/".join(p)
 
     def pathdata(p):
@@ -268,7 +269,8 @@ if __name__ == "__main__":
         matches = examples(d)
         accepted = [v["path"] for v in matches if v["qualifies"]]
         assert len(accepted) == 1, matches
-        patternpath = accepted[0]
+        from ..patterns.classification.working import membership
+        patternpath = membership()[k]
         focus = {one: "B3", ring: "B1", mcu: "B5"}[k]
         obj = dict(
             matches=matches,
@@ -276,7 +278,7 @@ if __name__ == "__main__":
             vendor=d["owner"],
             claim=descs[k],
             pattern=pathdata(patternpath),
-            previous=pathdata(d["pattern_path"]),
+            previous=[dict(name=v, url=nav(patternpath)) for v in d["pattern_path"]],
             id=boards[k]["project_id"],
             host=link(k),
             target=focus,

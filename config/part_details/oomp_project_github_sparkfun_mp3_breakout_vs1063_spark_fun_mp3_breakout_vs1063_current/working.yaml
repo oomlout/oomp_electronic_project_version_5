@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: ed975f063caced1bbb9efb81228dee1b2aad4956e62e67b2af746c2af5b0f58d
+  input_sha256: 391adeb6660018a834fed3170cb8854845d0a07ba0a0b22a9d0f33e790d71f25
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: ff591ee91e13bd9ff697f0676910c838feb0cf6ac26aad7e7194c676960c8d72
   units: mm
@@ -208,9 +208,9 @@ cad:
     value: '20'
     footprint: working-import-fps:0402-RES
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0402_20_ohm
+    status: matched
+    oomp_id: electronic_resistor_0402_20_ohm
+    candidate: null
   - reference: R10
     value: 100k
     footprint: working-import-fps:0402-RES
@@ -295,13 +295,6 @@ cad:
     status: matched
     oomp_id: electronic_capacitor_0402_10_nano_farad
     candidate: null
-  - reference: JP4
-    value: ''
-    footprint: working-import-fps:SJ_2S
-    side: front
-    status: unmatched
-    oomp_id: null
-    candidate: null
   - reference: C1
     value: 10uF
     footprint: working-import-fps:EIA3216
@@ -362,9 +355,9 @@ cad:
     value: '20'
     footprint: working-import-fps:0402-RES
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0402_20_ohm
+    status: matched
+    oomp_id: electronic_resistor_0402_20_ohm
+    candidate: null
   - reference: JP3
     value: ''
     footprint: working-import-fps:1X07
@@ -397,9 +390,9 @@ cad:
     value: 47nF
     footprint: working-import-fps:0402-CAP
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_capacitor_0402_47_nano_farad
+    status: matched
+    oomp_id: electronic_capacitor_0402_47_nano_farad
+    candidate: null
   - reference: C4
     value: 10uF
     footprint: working-import-fps:EIA3216
@@ -593,22 +586,6 @@ cad:
     side: front
     x: 8.89
     y: 34.29
-  - reference: JP4
-    pin: '1'
-    name: GND
-    net: GND
-    description: Ground reference
-    side: front
-    x: 8.4781
-    y: 17.78
-  - reference: JP4
-    pin: '2'
-    name: AGND
-    net: AGND
-    description: Ground reference
-    side: front
-    x: 9.3019
-    y: 17.78
   - reference: JP3
     pin: '1'
     name: LINEIN

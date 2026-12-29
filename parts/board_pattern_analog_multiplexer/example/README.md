@@ -1,5 +1,5 @@
 <!-- pattern-examples:start -->
-# Analog multiplexer examples
+# Multiplexer examples
 
 [Pattern](../README.md)
 

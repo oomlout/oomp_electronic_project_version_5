@@ -5,7 +5,8 @@ import json
 import os
 import re
 
-from .files import ATLAS, CONFIG, DEFS, NAV, REPORT, ROOT, STATUS, base, digest, load
+from .files import ATLAS, CONFIG, DEFS, REPORT, ROOT, STATUS, base, digest, load
+from .publish import FIELDS
 from .survey import AXES, STATES
 
 
@@ -20,7 +21,7 @@ def verify(rows):
     require(len(ids) == len(expected) and set(ids) == expected, "Definition coverage")
     with (REPORT/"boards.csv").open(encoding="utf8", newline="") as stream:
         require([r["id"] for r in csv.DictReader(stream)] == ids, "CSV mismatch")
-    page = (NAV/"index.html").read_text("utf8")
+    page = (REPORT/"index.html").read_text("utf8")
     cards = json.loads(page.split('id="data">', 1)[1].split("</script>", 1)[0])
     require(Counter(c["id"] for c in cards) == Counter(ids), "Search coverage")
     targets = set()
@@ -35,12 +36,15 @@ def verify(rows):
         if anchor:
             require('id="'+anchor+'"' in pages[target], (target, anchor))
 
-    pages = {p: p.read_text("utf8") for p in [*NAV.rglob("*.md"), REPORT/"README.md"]}
+    paths = [REPORT/"README.md", REPORT/"catalogue.md"]
+    for field in FIELDS:
+        paths.extend((REPORT/field).glob("*.md"))
+    pages = {p: p.read_text("utf8") for p in paths}
     for file, body in pages.items():
         for path in re.findall(r"\]\(([^)]+)\)", body):
             link(file.parent, path)
     for path in re.findall(r'href="([^"]+)"', page.split("<script", 1)[0]):
-        link(NAV, path)
+        link(REPORT, path)
     for card in cards:
         require("page" in card["assets"] and "thumbnail" in card["assets"], card["id"])
         for path in card["assets"].values():

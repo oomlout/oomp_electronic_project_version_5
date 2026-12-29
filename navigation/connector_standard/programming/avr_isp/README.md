@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # AVR ISP
 
-[Atlas](../../../atlas/README.md) / [Connector standard](../../../../parts/connector_standard/README.md) / [Programming connectors](../../../../parts/connector_standard_programming/README.md) / [AVR ISP](../../../../parts/connector_standard_programming_avr_isp/README.md)
+[Navigation](../../../README.md) / [Connector standard](../../../../parts/connector_standard/README.md) / [Programming connectors](../../../../parts/connector_standard_programming/README.md) / [AVR ISP](../../../../parts/connector_standard_programming_avr_isp/README.md)
 
 A six-position programming header with SPI, reset, reference and return positions. Check pin one and any unused supply contact.
 

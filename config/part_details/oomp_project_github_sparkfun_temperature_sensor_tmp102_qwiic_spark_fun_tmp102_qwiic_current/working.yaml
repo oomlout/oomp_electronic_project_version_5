@@ -49,7 +49,7 @@ project_products:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: cc327cb5e5b3e09e21606894afacfe481efafa6ec75d57437b61d1a4dc02b283
+  input_sha256: 3d1efbc9fb69199db05780214730d65ede29b9b018bec326f2d9b875e4bedc7e
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 61ad166eda7e2ffa1726d9a665a7fd46b62b6f03a1dd0bf1ddeb44edce290715
   units: mm
@@ -116,8 +116,8 @@ cad:
     value: TMP102
     footprint: working-import-fps:SOT563
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_sensor_temperature_sot_563_texas_instruments_tmp102aidrlr
     candidate: null
   - reference: C1
     value: 0.1uF
@@ -132,13 +132,6 @@ cad:
     side: front
     status: matched
     oomp_id: electronic_resistor_0603_4700_ohm
-    candidate: null
-  - reference: JP2
-    value: ''
-    footprint: working-import-fps:SMT-JUMPER_3_NO_NO-SILK
-    side: back
-    status: unmatched
-    oomp_id: null
     candidate: null
   status: ready
   width: 25.4

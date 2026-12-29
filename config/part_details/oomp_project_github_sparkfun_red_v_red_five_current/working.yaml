@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: f81c2f0091c81380ee95ab8725c96bfa47f703d6603f1e778ecc4664263a80e9
+  input_sha256: a7606336c916f2ec1b89ff81d3ccddf9a5149d38c565590fdf9936bec9740afe
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 7812920877aa19e121d9676785a08945af2d4f092333150d782f2499f68a6aba
   units: mm
@@ -85,13 +85,6 @@ cad:
     status: matched
     oomp_id: electronic_capacitor_0603_100_nano_farad
     candidate: null
-  - reference: JP1
-    value: JUMPER-SMT_2_NO_NO-SILK
-    footprint: working-import-fps:SMT-JUMPER_2_NO_NO-SILK
-    side: front
-    status: unmatched
-    oomp_id: null
-    candidate: null
   - reference: C13
     value: 10uF
     footprint: working-import-fps:0603
@@ -124,8 +117,8 @@ cad:
     value: AP2127K-1.8V
     footprint: working-import-fps:SOT23-5
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_power_management_linear_voltage_regulator_1_8_volt_sot_23_5_diodes_incorporated_ap2127k_1_8trg1
     candidate: null
   - reference: C18
     value: 0.1uF
@@ -194,9 +187,9 @@ cad:
     value: '715'
     footprint: working-import-fps:0603
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0603_715_ohm
+    status: matched
+    oomp_id: electronic_resistor_0603_715_ohm
+    candidate: null
   - reference: C21
     value: 0.1uF
     footprint: working-import-fps:0603
@@ -309,13 +302,6 @@ cad:
     status: matched
     oomp_id: electronic_resistor_0603_10000_ohm
     candidate: null
-  - reference: I2C0
-    value: JUMPER-SMT_3_NO_NO-SILK
-    footprint: working-import-fps:SMT-JUMPER_3_NO_NO-SILK
-    side: front
-    status: unmatched
-    oomp_id: null
-    candidate: null
   - reference: C9
     value: 1.0uF
     footprint: working-import-fps:0603
@@ -341,9 +327,9 @@ cad:
     value: 10uF
     footprint: working-import-fps:EIA3216
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt
+    status: matched
+    oomp_id: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj
+    candidate: null
   - reference: R7
     value: 100k
     footprint: working-import-fps:0603
@@ -383,9 +369,9 @@ cad:
     value: '240'
     footprint: working-import-fps:0603
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0603_240_ohm
+    status: matched
+    oomp_id: electronic_resistor_0603_240_ohm
+    candidate: null
   - reference: C7
     value: 10uF
     footprint: working-import-fps:0603
@@ -420,7 +406,7 @@ cad:
     side: front
     status: unmatched
     oomp_id: null
-    candidate: null
+    candidate: electronic_ic_power_management_linear_voltage_regulator_adjustable_sot_223_3_texas_instruments_lm1117impx_adj_nopb
   - reference: J4
     value: QWIIC
     footprint: working-import-fps:JST04_1MM_RA
@@ -495,9 +481,9 @@ cad:
     value: 10uF
     footprint: working-import-fps:EIA3216
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt
+    status: matched
+    oomp_id: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj
+    candidate: null
   - reference: J5
     value: CORTEX_JTAG_DEBUG_PTH_NS
     footprint: working-import-fps:2X5-PTH-1.27MM-NO_SILK

@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # I²S
 
-[Atlas](../../../atlas/README.md) / [Interface](../../../../parts/interface/README.md) / [Audio](../../../../parts/interface_audio/README.md) / [I²S](../../../../parts/interface_audio_i2s/README.md)
+[Navigation](../../../README.md) / [Interface](../../../../parts/interface/README.md) / [Audio](../../../../parts/interface_audio/README.md) / [I²S](../../../../parts/interface_audio_i2s/README.md)
 
 Bit clock and word select frame digital audio. Check the data pin and clock source.
 

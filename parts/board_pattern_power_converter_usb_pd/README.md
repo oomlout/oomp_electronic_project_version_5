@@ -1,10 +1,10 @@
 <!-- pattern-examples:start -->
 # USB pd
 
-[board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [usb_pd](../../navigation/board_pattern/power_converter/usb_pd/README.md)
+[board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [converter](../../navigation/board_pattern/power/converter/README.md) / [usb_pd](../../navigation/board_pattern/power/converter/usb_pd/README.md)
 
 <!-- square:start -->
-[3 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/power_converter/usb_pd/README.md) · [AI notes](README_AI.md)
+[3 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/power/converter/usb_pd/README.md) · [AI notes](README_AI.md)
 
 [<img src="pattern.svg" width="390" alt="USB pd observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_usb_type_c_pd_switchable_pcb_adafruit_usb_type_c_pd_switchable_current/oomp_normalized/presentation/module_square.svg" width="390" alt="5be84f board example">](example/example_0001/README.md)
 

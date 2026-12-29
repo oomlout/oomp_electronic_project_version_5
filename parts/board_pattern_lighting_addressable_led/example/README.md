@@ -1,5 +1,5 @@
 <!-- pattern-examples:start -->
-# Addressable led examples
+# Addressable LED examples
 
 [Pattern](../README.md)
 
@@ -20,4 +20,23 @@
 | [example_0013](example_0013/README.md) | Lumenati 3x3 · dd607c | sparkfun | complete |
 | [example_0014](example_0014/README.md) | Lumenati 8 Stick · eb0c83 | sparkfun | complete |
 | [example_0015](example_0015/README.md) | Lumenati 90 L · fd6705 | sparkfun | complete |
+| [example_0016](example_0016/README.md) | Lu Mini 8 X8 · 08649f | sparkfun | complete |
+| [example_0017](example_0017/README.md) | Adafruit Neo Matrix 8x8 SK6812 · 276bef | adafruit | partial |
+| [example_0018](example_0018/README.md) | Qwiic LED Stick · 4eefaa | sparkfun | complete |
+| [example_0019](example_0019/README.md) | Adafruit Neo Matrix 8x8 · 581097 | adafruit | complete |
+| [example_0020](example_0020/README.md) | Adafruit Dot Star 2020 8x8 Matrix · 656b0b | adafruit | complete |
+| [example_0021](example_0021/README.md) | Adafruit MEMENTO Camera LED Ring · 67295b | adafruit | complete |
+| [example_0022](example_0022/README.md) | Lu Mini 1 Inch · 7aa9d2 | sparkfun | complete |
+| [example_0023](example_0023/README.md) | Adafruit Breadboard Neo Pixel · 9795d8 | adafruit | complete |
+| [example_0024](example_0024/README.md) | Spark Funws2812b Breakout · 9cb623 | sparkfun | complete |
+| [example_0025](example_0025/README.md) | Adafruit Neo Pixel Feather Wing · a2b68b | adafruit | complete |
+| [example_0026](example_0026/README.md) | Adafruit Dot Star Wing · aa1677 | adafruit | complete |
+| [example_0027](example_0027/README.md) | Lu Mini 3 Inch · b0c79b | sparkfun | complete |
+| [example_0028](example_0028/README.md) | Adafruit Neo Jewel 7 · c4add0 | adafruit | complete |
+| [example_0029](example_0029/README.md) | Adafruit Neo Jewel 7 SK6812 · c5903d | adafruit | complete |
+| [example_0030](example_0030/README.md) | Adafruit Neo Pixel Ring 16 B · d31c0e | adafruit | complete |
+| [example_0031](example_0031/README.md) | Spark Fun Lily Pixel · e8843d | sparkfun | complete |
+| [example_0032](example_0032/README.md) | Lu Mini 2 Inch · f31d9d | sparkfun | complete |
+| [example_0033](example_0033/README.md) | Adafruit Neo Pixel Shield · fbdae9 | adafruit | complete |
+| [example_0034](example_0034/README.md) | Adafruit Neo Pixel JST SH Breakout · fbeecc | adafruit | complete |
 <!-- pattern-examples:end -->

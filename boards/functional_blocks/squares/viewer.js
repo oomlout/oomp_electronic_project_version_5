@@ -65,7 +65,7 @@ function trail(path, component = false) {
     if (address) {
         const [family, , number] = address.split('/');
         const stop = path.findIndex((_, i) => path.slice(0, i + 1).join('_') === family);
-        return trail(path.slice(0, stop + 1)) + ' / ' + link(L.repo + '/tree/main/parts/' + address, number);
+        return trail(L.renamed?.[path.join('/')] || path.slice(0, stop + 1)) + ' / ' + link(L.repo + '/tree/main/parts/' + address, number);
     }
     return '<span class="path">' + path.map((v, i) => {
         const prefix = path.slice(0, i + 1);
@@ -173,7 +173,7 @@ function inspect(id = '', ref = -1) {
         if (g) s += '<p>' + button('z' + groups.indexOf(g), 'Enlarge ' + g.name + ' ↗') + '</p>';
         s += '<p>' + esc(sample?.claim || board.note) + '</p>';
         if (sample) {
-            s += '<small>Proposed classification · ' + link(nav(circuit.pattern), 'Recorded pattern') + '</small>';
+            s += '<small>Rule checks · ' + link(nav(circuit.pattern), 'Board pattern') + '</small>';
             for (const rule of sample.matches) {
                 s += '<details ' + (rule.qualifies ? 'open' : '') + '><summary>' + esc(rule.name) + (rule.qualifies ? ' · qualifies' : ' · incomplete') + '</summary>';
                 for (const [name, ids] of Object.entries(rule.checks)) s += '<div class="row">' + esc(nice(name)) + '<span>' + (ids.length ? ids.map(v => button('b' + v, v)).join('') : 'Unverified') + '</span></div>';
@@ -270,7 +270,7 @@ function start() {
     board = pages[key];
     sample = L.samples[key];
     blocks = Object.fromEntries(board.blocks.map(b => [b.id, b]));
-    pattern = sample ? sample.pattern.map(p => p.name) : circuit.pattern.length ? circuit.pattern : ['board_pattern'];
+    pattern = circuit.pattern;
     groups = circuit.groups;
     document.title = board.title + ' · OOMP';
     $('message').hidden = true;
@@ -294,11 +294,11 @@ document.addEventListener('click', e => {
 });
 window.addEventListener('hashchange', partList);
 $('search').addEventListener('input', e => {
-    const q = e.target.value.toLowerCase().trim().replace(/[\s/]+/g, '_'),
+    const q = e.target.value.toLowerCase().trim().replace(/[\s/]+/g, '_').replace(/e[_-]?(?:ink|paper)$/, 'e_paper'),
         r = $('results');
     r.hidden = !q;
     if (!q) return;
-    const items = Object.entries(L.boards).filter(([k, [title, , path]]) => (k + '_' + title + '_' + path.join('_')).toLowerCase().replaceAll(' ', '_').includes(q));
+    const items = Object.entries(L.boards).filter(([k, [title, , path]]) => (k + '_' + title + '_' + path.join('_') + '_' + (L.circuits[k].source_pattern || []).join('_')).toLowerCase().replaceAll(' ', '_').includes(q));
     const designs = Object.entries(L.designs).filter(([path]) => (path + '/' + L.examples[path]).replaceAll('/', '_').toLowerCase().includes(q));
     r.innerHTML = '<strong>' + items.length + ' boards · ' + designs.length + ' designs</strong>' + items.slice(0, 40).map(([k, [t]]) => link(pageUrl(k), t + ' · ' + k)).join('') +
         designs.slice(0, 60).map(([p, refs]) => link(pageUrl(...refs[0]), L.examples[p])).join('');

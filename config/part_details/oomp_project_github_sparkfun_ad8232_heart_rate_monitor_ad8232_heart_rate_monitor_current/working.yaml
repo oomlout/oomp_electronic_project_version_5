@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: d6177c3f48a4d0580302749948e49793e6d79b986909fe4fe477431c9c8fca03
+  input_sha256: 4c9f2fcc05867d7b5ad14bf6818ec440fd82c38a9e5f5f0b9337e0e3dd971d36
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 6bf7ac3b9042b4ddb9a2b22b0fdc932229769b868aa2b5f1f45f46d8d7b0f7e9
   units: mm
@@ -68,9 +68,9 @@ cad:
     value: 1.4M
     footprint: working-import-fps:0603-RES
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0603_1400000_ohm
+    status: matched
+    oomp_id: electronic_resistor_0603_1400000_ohm
+    candidate: null
   - reference: D1
     value: RED
     footprint: working-import-fps:LED-0603
@@ -222,9 +222,9 @@ cad:
     value: 360k
     footprint: working-import-fps:0603-RES
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0603_360000_ohm
+    status: matched
+    oomp_id: electronic_resistor_0603_360000_ohm
+    candidate: null
   - reference: C1
     value: 1.5nF
     footprint: working-import-fps:0603-CAP

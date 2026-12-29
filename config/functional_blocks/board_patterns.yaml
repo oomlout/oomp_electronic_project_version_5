@@ -2,8 +2,8 @@
 - path: [board_pattern]
   title: Board patterns
   description: Reusable arrangements of functional blocks for a complete board.
-- path: [board_pattern, mcu_breakout]
-  title: MCU breakout
+- path: [board_pattern, mcu]
+  title: MCU
   description: Exposes a microcontroller's I/O for use in another circuit.
   examples:
     - board: 59779d
@@ -13,15 +13,15 @@
       connections: {A0: [U1, JP6], D2: [U1, JP7]}
   required: [functional_block_controller_microcontroller, functional_block_connector]
   optional: [functional_block_power_supply, functional_block_programming, functional_block_clock, functional_block_indicator, functional_block_communication_usb_uart]
-- path: [board_pattern, sensor_breakout]
-  title: Sensor breakout
-  description: Makes a sensor accessible to a host through an external connection.
-  required: [functional_block_sensor, functional_block_connector]
+- path: [board_pattern, sensor]
+  title: Sensor
+  description: Measures a physical quantity or connects a dedicated external transducer. Check whether the sensing element is fitted or external.
   optional: [functional_block_power_supply, functional_block_level_translation, functional_block_indicator]
-- path: [board_pattern, sensor_breakout, i2c]
-  title: I²C sensor breakout
-  description: Exposes the sensor over SDA and SCL. Check pull-ups, supply levels and address selection against the schematic.
-  interface: i2c
+- path: [board_pattern, sensor, environmental]
+  source_path: [board_pattern, sensor_breakout, i2c]
+  title: Environmental sensor
+  description: Measures ambient conditions such as humidity or barometric pressure. Check the sensing element, its supply and the host connections.
+  required: [functional_block_sensor, functional_block_connector]
   optional: [functional_block_connector_i2c]
   examples:
     - board: a1aca7
@@ -59,6 +59,11 @@
       note: U2 regulates the sensor rail. Q2 connects the two QT sockets to the sensor bus on the 3.3 V side.
       components: {IC1: BME680, Q2: BSS138, U2: AP2112K-3.3}
       connections: {SCK/SCL: [CONN3, CONN4, Q2], SDI/SDA: [CONN3, CONN4, Q2], SCK_3V: [Q2, IC1], SDI_3V: [Q2, IC1]}
+- path: [board_pattern, sensor, motion]
+  title: Motion sensor
+  description: Measures movement or orientation. Compare the sensing axes and exposed signals.
+  required: [functional_block_sensor, functional_block_connector]
+  examples:
     - board: 6afc22
       title: Adafruit ADXL345 STEMMA QT
       note: Both QT sockets connect through Q2. The board name says ADXL345 while the schematic and BOM identify U1 as ADXL343. Verify the fitted device.

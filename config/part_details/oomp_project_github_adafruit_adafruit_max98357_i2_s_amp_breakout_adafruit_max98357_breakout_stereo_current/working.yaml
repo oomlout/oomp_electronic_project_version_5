@@ -49,7 +49,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 2c3cd2ad021718b5c02e327f7c6a416b0e06b9dea9dcaa4a5a4385f3d061db12
+  input_sha256: 9bb000b61ee4d65131476395d4728ea137892017d3366b979cff0957a12c8901
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: f7bb29990c7a06c180d76cf83c34b989b780e6ffe0bc1102f2612cc5fea0c565
   units: mm
@@ -109,15 +109,15 @@ cad:
     value: 487K
     footprint: working-import-fps:0603-NO
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0603_487000_ohm
+    status: matched
+    oomp_id: electronic_resistor_0603_487000_ohm
+    candidate: null
   - reference: LEFTAMP0
     value: MAX98357A
     footprint: working-import-fps:QFN16_3MM
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_amplifier_class_d_i2s_mono_tqfn_16_maxim_integrated_max98357aete_t
     candidate: null
   - reference: C5
     value: 220pF
@@ -172,8 +172,8 @@ cad:
     value: MAX98357A
     footprint: working-import-fps:QFN16_3MM
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_amplifier_class_d_i2s_mono_tqfn_16_maxim_integrated_max98357aete_t
     candidate: null
   - reference: FB3
     value: Ferrite

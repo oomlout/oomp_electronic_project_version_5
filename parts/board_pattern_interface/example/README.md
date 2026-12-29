@@ -18,4 +18,9 @@
 | [example_0011](example_0011/README.md) | Adafruit Pi Stemma QT Breakout · ebf53f | adafruit | complete |
 | [example_0012](example_0012/README.md) | Spark Fun Opto Isolator Breakout · ecd2e3 | sparkfun | complete |
 | [example_0013](example_0013/README.md) | Adafruit SEN6x Breakout · fdb77b | adafruit | complete |
+| [example_0014](example_0014/README.md) | Spark Fun RN 52 Breakout · 2f9318 | sparkfun | complete |
+| [example_0015](example_0015/README.md) | electric imp breakout · 424502 | sparkfun | complete |
+| [example_0016](example_0016/README.md) | Spark Fun Vernier Interface Shield · 46b6bf | sparkfun | complete |
+| [example_0017](example_0017/README.md) | UART Block · 754d32 | sparkfun | complete |
+| [example_0018](example_0018/README.md) | Electric Imp imp002 Breakout · b0afee | sparkfun | complete |
 <!-- pattern-examples:end -->

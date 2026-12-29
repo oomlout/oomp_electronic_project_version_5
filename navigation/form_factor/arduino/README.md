@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Arduino formats
 
-[Atlas](../../atlas/README.md) / [Form factor](../../../parts/form_factor/README.md) / [Arduino formats](../../../parts/form_factor_arduino/README.md)
+[Navigation](../../README.md) / [Form factor](../../../parts/form_factor/README.md) / [Arduino formats](../../../parts/form_factor_arduino/README.md)
 
 Compare controller and expansion footprints in the Arduino family.
 

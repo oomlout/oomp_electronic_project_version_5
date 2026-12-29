@@ -49,7 +49,7 @@ project_products:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 224c4023d37dc5dcd65f8d9d8452e288d2e9211a0e135757ec1aa84d2e1e441c
+  input_sha256: aa07ca33a0655f569729edf33443c157e34fcdf0a86cfc09282a0428baf67d2b
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: a5679ef62bfb538315ba606dd519f1af5fd95c79d8502950d9bbc3ad5d56adb6
   units: mm
@@ -62,13 +62,6 @@ cad:
     side: front
     status: matched
     oomp_id: electronic_resistor_0603_4700_ohm
-    candidate: null
-  - reference: JP1
-    value: JUMPER-SMT_3_2-NC_PASTE_NO-SILK
-    footprint: working-import-fps:SMT-JUMPER_3_2-NC_PASTE_NO-SILK
-    side: front
-    status: unmatched
-    oomp_id: null
     candidate: null
   - reference: J1
     value: ''
@@ -102,9 +95,9 @@ cad:
     value: 10uF
     footprint: working-import-fps:EIA3216
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt
+    status: matched
+    oomp_id: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj
+    candidate: null
   - reference: R2
     value: 4.7k
     footprint: working-import-fps:0603
@@ -118,13 +111,6 @@ cad:
     side: front
     status: matched
     oomp_id: electronic_capacitor_0603_100_nano_farad
-    candidate: null
-  - reference: JP3
-    value: JUMPER-SMT_2_NC_PASTE_NO-SILK
-    footprint: working-import-fps:SMT-JUMPER_2_NC_PASTE_NO-SILK
-    side: front
-    status: unmatched
-    oomp_id: null
     candidate: null
   - reference: R4
     value: 10k

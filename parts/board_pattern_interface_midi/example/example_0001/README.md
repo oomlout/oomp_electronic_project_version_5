@@ -9,6 +9,8 @@ Source · sparkfun · 2528e1 · complete
 
 [Record](working.yaml) · [Analysis](../../../oomp_project_github_sparkfun_midi_shield_spark_fun_midi_shield_current/oomp_normalized/analysis/functional_blocks.yaml)
 
+Original format and interface labels · interface
+
 ## Inside this example
 
 Select a block number to see its numbered circuit example and source references.

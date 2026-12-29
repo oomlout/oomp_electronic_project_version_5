@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # UPDI
 
-[Atlas](../../../atlas/README.md) / [Interface](../../../../parts/interface/README.md) / [Programming and debug](../../../../parts/interface_programming/README.md) / [UPDI](../../../../parts/interface_programming_updi/README.md)
+[Navigation](../../../README.md) / [Interface](../../../../parts/interface/README.md) / [Programming and debug](../../../../parts/interface_programming/README.md) / [UPDI](../../../../parts/interface_programming_updi/README.md)
 
 A single programming data line reaches a compatible target. Verify its reference and return pins.
 

@@ -9,6 +9,8 @@ Source · sparkfun · 090baa · complete
 
 [Record](working.yaml) · [Analysis](../../../oomp_project_github_sparkfun_spark_fun_differential_i2_c_breakout_pca9615_qwiic_spark_fun_differential_i2_c_breakout_pca9615_qwiic_current/oomp_normalized/analysis/functional_blocks.yaml)
 
+Original format and interface labels · i2c · interface
+
 ## Inside this example
 
 Select a block number to see its numbered circuit example and source references.

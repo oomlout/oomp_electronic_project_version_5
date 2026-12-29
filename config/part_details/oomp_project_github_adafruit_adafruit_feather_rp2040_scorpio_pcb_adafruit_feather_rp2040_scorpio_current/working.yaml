@@ -49,7 +49,7 @@ project_products:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 3b593949dccd16a9ccde97113f49fe97e622398d7af56f282daaf7ce0da41f8f
+  input_sha256: b2cc318401b16ea3c8363d16fa6005f8fd62c4b47f9a92ffed6fd7a9ef386f79
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 5ab42a748485de0c2ec86958e9eb041e077695dd47b983a1c9fa9136170e4104
   units: mm
@@ -62,13 +62,13 @@ cad:
     side: front
     status: unmatched
     oomp_id: null
-    candidate: electronic_diode_schottky_sod_323
+    candidate: electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g
   - reference: U4
     value: 74AHCT245
     footprint: working-import-fps:20-DHVQFN
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_logic_octal_bus_transceiver_tri_state_dhvqfn_20_nexperia_74ahct245bq_115
     candidate: null
   - reference: R11
     value: 1K
@@ -263,9 +263,9 @@ cad:
     value: USB Type C
     footprint: working-import-fps:USB_C_CUSB31-CFM2AX-01-X
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_connector_usb_c_surface_mount_16_pin
+    status: matched
+    oomp_id: electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12
+    candidate: null
   - reference: CONN1
     value: STEMMA_I2C_QTRA
     footprint: working-import-fps:JST_SH4_RA
@@ -291,8 +291,8 @@ cad:
     value: KMR2
     footprint: working-import-fps:BTN_KMR2_4.6X2.8
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_switch_tactile_surface_mount_ck_kmr221nglfs
     candidate: null
   - reference: R14
     value: 100 Pack
@@ -396,8 +396,8 @@ cad:
     value: KMR2
     footprint: working-import-fps:BTN_KMR2_4.6X2.8
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_switch_tactile_surface_mount_ck_kmr221nglfs
     candidate: null
   - reference: JP3
     value: ''
@@ -417,8 +417,8 @@ cad:
     value: MCP73831T-2ACI/OT
     footprint: working-import-fps:SOT23-5
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot
     candidate: null
   - reference: L0
     value: RED

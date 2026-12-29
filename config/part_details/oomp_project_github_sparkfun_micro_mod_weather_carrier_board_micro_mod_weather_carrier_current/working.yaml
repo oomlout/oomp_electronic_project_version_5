@@ -44,7 +44,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 91814ab50184d8a363a74aa6b89cd0e4703392741ad33050c0e6d388d019be3e
+  input_sha256: 9b7e997a99292e77e488a12d0709a7902f9e289c4496de6637280f05ddef42f4
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: ea7153d8d99d4311cb4fb35b1673aa8de9dade84e27cfacb762680e32c2bbc01
   units: mm
@@ -62,9 +62,9 @@ cad:
     value: 10uF
     footprint: working-import-fps:EIA3216
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt
+    status: matched
+    oomp_id: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj
+    candidate: null
   - reference: D9
     value: 250mA/100V
     footprint: working-import-fps:SOD-323
@@ -482,8 +482,8 @@ cad:
     value: BME280
     footprint: working-import-fps:LGA-8-2.5X2.5
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_sensor_humidity_pressure_temperature_lga_8_bosch_sensortec_bme280
     candidate: null
   - reference: J2
     value: JTAG

@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 3485240d3ad0381cb00ee5b9cfca729213156e58eb459f65d8c03c78b1727e0c
+  input_sha256: 72b42a2f786d86669a56080fa5755657aa7fd9eab59d0d3197e9fa0fd45a6b5c
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: d240218b1e19e00097941cd5a2c087be7b6823cda346a3f28b6ae7af52b13afe
   units: mm
@@ -127,13 +127,6 @@ cad:
     status: unmatched
     oomp_id: null
     candidate: null
-  - reference: R1
-    value: DNP
-    footprint: AXIAL-0.3EZ
-    side: front
-    status: unmatched
-    oomp_id: null
-    candidate: mechanical_mounting_hole_0_9_mm_round_plated
   - reference: J10
     value: ''
     footprint: 1X02_POKEHOME
@@ -257,8 +250,8 @@ cad:
     value: TXB0104
     footprint: TSSOP14
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_interface_bidirectional_level_translator_4_bit_tssop_14_texas_instruments_txb0104pwr
     candidate: null
   status: ready
   width: 60.96

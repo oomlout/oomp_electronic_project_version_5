@@ -1,11 +1,20 @@
 
 param(
     [int]$BatchSize = 10000,
-    [string]$Remote = "origin"
+    [string]$Remote = "origin",
+    [string]$StopFile = ""
 )
 
 $ErrorActionPreference = "Stop"
 
+function Test-BatchStop {
+    if ($StopFile -and (Test-Path -LiteralPath $StopFile)) {
+        Write-Host "Stopped before the next Git operation."
+        exit 130
+    }
+}
+
+Test-BatchStop
 # Confirm we're inside a Git repository
 git rev-parse --is-inside-work-tree *> $null
 if ($LASTEXITCODE -ne 0) {
@@ -28,6 +37,7 @@ if ((Test-Path "$GitDir/MERGE_HEAD") -or
 
 # Push existing commits first, so batching starts
 # from a clean remote state.
+Test-BatchStop
 Write-Host "Pushing existing commits..." -ForegroundColor Cyan
 git push $Remote $Branch
 if ($LASTEXITCODE -ne 0) {
@@ -71,12 +81,14 @@ Write-Host "Processing $TotalBatches batches of up to $BatchSize files (commit +
 
 # Ensure batching is strict even if something was already staged before running.
 # This only resets the index (staging area), not working-tree file contents.
+Test-BatchStop
 git reset
 if ($LASTEXITCODE -ne 0) {
     throw "Failed to reset index before batch processing."
 }
 
 for ($Start = 0; $Start -lt $Total; $Start += $BatchSize) {
+    Test-BatchStop
     $End = [math]::Min($Start + $BatchSize, $Total)
     $BatchNumber = [int]($Start / $BatchSize) + 1
     $Batch = @($Files[$Start..($End - 1)])
@@ -114,6 +126,7 @@ for ($Start = 0; $Start -lt $Total; $Start += $BatchSize) {
         continue
     }
 
+    Test-BatchStop
     $TempFile = [IO.Path]::GetTempFileName()
     try {
         $PathBytes = foreach ($File in $ValidBatch) {

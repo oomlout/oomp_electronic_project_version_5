@@ -9,6 +9,8 @@ Source · adafruit · 7ca0f4 · complete
 
 [Record](working.yaml) · [Analysis](../../../oomp_project_github_adafruit_4_channel_level_shifter_pcb_adafruit_fet_4_channel_shifter_current/oomp_normalized/analysis/functional_blocks.yaml)
 
+Original format and interface labels · interface
+
 ## Inside this example
 
 Select a block number to see its numbered circuit example and source references.

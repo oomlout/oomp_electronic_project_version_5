@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Connector standard
 
-[Atlas](../atlas/README.md) / [Connector standard](../../parts/connector_standard/README.md)
+[Navigation](../README.md) / [Connector standard](../../parts/connector_standard/README.md)
 
 A named convention for arranging signals on contacts. A matching pitch alone does not establish pin compatibility.
 

@@ -49,7 +49,7 @@ project_products:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 74a06de13c0d7dc2d0321093a428421df08fc92414cc2c31402e2cd1f9afe335
+  input_sha256: cc72f973eabb0ece8daa117d157259177e24f8f9588c226fd90869d2d5fd5efc
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: e3801828b52fbb62839a94f75f8b810be249e691d877cda71202633db33fc77f
   units: mm
@@ -60,9 +60,9 @@ cad:
     value: 0.1/1% (PT2512FK-070R1L)
     footprint: working-import-fps:2512
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_2512_0_1_ohm
+    status: matched
+    oomp_id: electronic_resistor_2512_0_1_ohm
+    candidate: null
   - reference: R1
     value: 10K
     footprint: working-import-fps:0805-THM
@@ -95,8 +95,8 @@ cad:
     value: INA169
     footprint: working-import-fps:SOT23-5
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_power_management_high_side_current_monitor_sot_23_5_texas_instruments_ina169na_3k
     candidate: null
   status: ready
   width: 22.86

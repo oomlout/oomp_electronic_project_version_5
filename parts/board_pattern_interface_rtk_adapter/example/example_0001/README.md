@@ -9,6 +9,8 @@ Source · sparkfun · 173bc5 · complete
 
 [Record](working.yaml) · [Analysis](../../../oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_external_connector_current/oomp_normalized/analysis/functional_blocks.yaml)
 
+Original format and interface labels · adapter · interface
+
 ## Inside this example
 
 Select a block number to see its numbered circuit example and source references.

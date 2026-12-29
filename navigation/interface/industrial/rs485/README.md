@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # RS-485
 
-[Atlas](../../../atlas/README.md) / [Interface](../../../../parts/interface/README.md) / [Field buses](../../../../parts/interface_industrial/README.md) / [RS-485](../../../../parts/interface_industrial_rs485/README.md)
+[Navigation](../../../README.md) / [Interface](../../../../parts/interface/README.md) / [Field buses](../../../../parts/interface_industrial/README.md) / [RS-485](../../../../parts/interface_industrial_rs485/README.md)
 
 A differential pair carries serial signals through a transceiver. Verify polarity and termination.
 

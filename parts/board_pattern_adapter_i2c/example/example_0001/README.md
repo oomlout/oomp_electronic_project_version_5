@@ -9,6 +9,8 @@ Source · adafruit · f8fdb2 · complete
 
 [Record](working.yaml) · [Analysis](../../../oomp_project_github_adafruit_adafruit_grove_and_stemma_qt_feather_wing_pcb_adafruit_grove_and_stemma_qt_feather_wing_current/oomp_normalized/analysis/functional_blocks.yaml)
 
+Original format and interface labels · adapter · i2c
+
 ## Inside this example
 
 Select a block number to see its numbered circuit example and source references.

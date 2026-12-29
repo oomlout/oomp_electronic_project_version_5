@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Tft
+# TFT
 
 [functional_block](../../../README.md) / [display](../../README.md) / [panel](../README.md) / [tft](README.md)
 

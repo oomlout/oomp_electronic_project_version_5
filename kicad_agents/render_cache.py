@@ -25,9 +25,8 @@ def decisions(references):
                    for ref, row in references.items()})
 
 
-def placement_inputs(analysis, models, bindings, files):
-    """Resolve only parts that can affect placement on this PCB."""
-    components = load_json(analysis)['components']
+def placement_key(components):
+    """The same placement fingerprint during matching and scene preparation."""
     placements = []
     identifiers = set()
     for component in components:
@@ -43,6 +42,13 @@ def placement_inputs(analysis, models, bindings, files):
         if approved and not excluded:
             identifiers.add(approved)
 
+    return digest(sorted(placements, key=lambda row: row[0])), identifiers
+
+
+def placement_inputs(analysis, models, bindings, files):
+    """Resolve only parts that can affect placement on this PCB."""
+    components = load_json(analysis)['components']
+    placement_hash, identifiers = placement_key(components)
     assets = {}
     resolved = {}
     for identifier in sorted(identifiers):
@@ -54,7 +60,7 @@ def placement_inputs(analysis, models, bindings, files):
         # not invalidate the selected model and its transform.
         resolved[identifier] = (reason or master, [(node, files.get(path)) for node, path, _ in selected])
     matched = decisions({c['reference']: c['oomp'] for c in components})
-    return digest(sorted(placements, key=lambda row: row[0])), digest(resolved), assets, matched
+    return placement_hash, digest(resolved), assets, matched
 
 
 def render_inputs(root, pcb, analysis, matches, models, blender, kicad, files, previous):

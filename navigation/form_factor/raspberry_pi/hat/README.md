@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Raspberry Pi HAT
 
-[Atlas](../../../atlas/README.md) / [Form factor](../../../../parts/form_factor/README.md) / [Raspberry Pi formats](../../../../parts/form_factor_raspberry_pi/README.md) / [Raspberry Pi HAT](../../../../parts/form_factor_raspberry_pi_hat/README.md)
+[Navigation](../../../README.md) / [Form factor](../../../../parts/form_factor/README.md) / [Raspberry Pi formats](../../../../parts/form_factor_raspberry_pi/README.md) / [Raspberry Pi HAT](../../../../parts/form_factor_raspberry_pi_hat/README.md)
 
 Full-size expansion boards identified as HATs. A matching header cannot establish HAT compliance.
 

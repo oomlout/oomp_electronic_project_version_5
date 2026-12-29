@@ -1,12 +1,12 @@
 <!-- pattern-examples:start -->
-# Analog multiplexer
+# Multiplexer
 
-[board_pattern](../../navigation/board_pattern/README.md) / [analog_multiplexer](../../navigation/board_pattern/analog_multiplexer/README.md)
+[board_pattern](../../navigation/board_pattern/README.md) / [analog](../../navigation/board_pattern/analog/README.md) / [multiplexer](../../navigation/board_pattern/analog/multiplexer/README.md)
 
 <!-- square:start -->
-[2 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/analog_multiplexer/README.md) · [AI notes](README_AI.md)
+[2 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/analog/multiplexer/README.md) · [AI notes](README_AI.md)
 
-[<img src="pattern.svg" width="390" alt="Analog multiplexer observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_analog_digital_mux_breakout_analog_digital_mux_breakout_current/oomp_normalized/presentation/module_square.svg" width="390" alt="371e1d board example">](example/example_0001/README.md)
+[<img src="pattern.svg" width="390" alt="Multiplexer observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_analog_digital_mux_breakout_analog_digital_mux_breakout_current/oomp_normalized/presentation/module_square.svg" width="390" alt="371e1d board example">](example/example_0001/README.md)
 
 <!-- square:end -->
 

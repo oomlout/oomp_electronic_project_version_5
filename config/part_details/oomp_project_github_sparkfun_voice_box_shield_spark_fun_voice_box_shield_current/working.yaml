@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: bfbf12e8fbebfb692d5a452bc1df741b216706dd5a6c4484cb396d3c9b33b4ab
+  input_sha256: 98a48a508d65c923e6a31cfe8a504eda0a0900dadddc0f86b95137ecc3a71b0d
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 5b6d3429c0389c078a8d7c0f94168cdab3ad0ba1e560d7dddb9890c9325f8b23
   units: mm
@@ -63,13 +63,6 @@ cad:
     side: front
     status: matched
     oomp_id: electronic_capacitor_0603_100_pico_farad
-    candidate: null
-  - reference: JP2
-    value: JUMPER-32-3
-    footprint: working-import-fps:SJ_3_PASTE2&3
-    side: front
-    status: unmatched
-    oomp_id: null
     candidate: null
   - reference: LED1
     value: Green
@@ -152,9 +145,9 @@ cad:
     value: 28k
     footprint: working-import-fps:0603-RES
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0603_28000_ohm
+    status: matched
+    oomp_id: electronic_resistor_0603_28000_ohm
+    candidate: null
   - reference: S1
     value: Reset Switch
     footprint: working-import-fps:TACTILE_SWITCH_SMD
@@ -187,9 +180,9 @@ cad:
     value: 28k
     footprint: working-import-fps:0603-RES
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0603_28000_ohm
+    status: matched
+    oomp_id: electronic_resistor_0603_28000_ohm
+    candidate: null
   - reference: R1
     value: 10k
     footprint: working-import-fps:0603-RES

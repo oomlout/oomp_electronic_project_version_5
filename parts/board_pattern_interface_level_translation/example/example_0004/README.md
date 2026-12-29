@@ -9,6 +9,8 @@ Source · sparkfun · 5c63b8 · complete
 
 [Record](working.yaml) · [Analysis](../../../oomp_project_github_sparkfun_single_supply_logic_level_converter_single_supply_logic_level_converter_current/oomp_normalized/analysis/functional_blocks.yaml)
 
+Original format and interface labels · interface
+
 ## Inside this example
 
 Select a block number to see its numbered circuit example and source references.

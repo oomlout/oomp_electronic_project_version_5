@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Dvi
+# DVI
 
 [functional_block](../../README.md) / [communication](../README.md) / [dvi](README.md)
 

@@ -54,7 +54,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: b8e1048e9db4334049f2abd07462b7db3b1975e6da92a079ba28bb7856d1bab6
+  input_sha256: 28f040b7332adc36bdc0b56e275973b77a17ee8255faded9199a50479d13aecc
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 70be4787204622a91da772d1702540e6b3b3e8f68a98300c845b82883254536d
   units: mm
@@ -88,13 +88,6 @@ cad:
     side: front
     status: matched
     oomp_id: electronic_crystal_3215_surface_mount_2_pin_32_768_khz_12_5_pf
-    candidate: null
-  - reference: SUPPLYTIE3
-    value: 2PT_GND_TIESMALL
-    footprint: working-import-fps:2PT_GND_TIE_SMALL
-    side: front
-    status: unmatched
-    oomp_id: null
     candidate: null
   - reference: C21
     value: 10uF
@@ -229,13 +222,6 @@ cad:
     status: matched
     oomp_id: electronic_led_0603
     candidate: null
-  - reference: SUPPLYTIE2
-    value: 2PT_GND_TIESMALL
-    footprint: working-import-fps:2PT_GND_TIE_SMALL
-    side: front
-    status: unmatched
-    oomp_id: null
-    candidate: null
   - reference: C22
     value: 0.1uF
     footprint: working-import-fps:0402-TIGHT
@@ -288,13 +274,6 @@ cad:
   - reference: J7
     value: MICRO-SDFRICTION
     footprint: working-import-fps:MICROSD_TINY
-    side: back
-    status: unmatched
-    oomp_id: null
-    candidate: null
-  - reference: J4
-    value: CONN_03X2
-    footprint: working-import-fps:PAD_05_03X2_TP
     side: back
     status: unmatched
     oomp_id: null
@@ -411,13 +390,6 @@ cad:
     status: unmatched
     oomp_id: null
     candidate: null
-  - reference: SUPPLYTIE1
-    value: 2PT_GND_TIESMALL
-    footprint: working-import-fps:2PT_GND_TIE_SMALL
-    side: back
-    status: unmatched
-    oomp_id: null
-    candidate: null
   - reference: FB1
     value: 120-OHM
     footprint: working-import-fps:0402-TIGHT
@@ -471,8 +443,8 @@ cad:
     value: LM66200
     footprint: working-import-fps:SOT8
     side: back
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_power_management_dual_ideal_diode_sot_583_8_texas_instruments_lm66200drlr
     candidate: null
   - reference: U3
     value: MCP73831
@@ -502,19 +474,12 @@ cad:
     status: matched
     oomp_id: electronic_resistor_0402_20000_ohm
     candidate: null
-  - reference: J5
-    value: ''
-    footprint: working-import-fps:PAD_05_03X2_TP_NO4
-    side: back
-    status: unmatched
-    oomp_id: null
-    candidate: null
   - reference: U7
     value: MAX17048
     footprint: working-import-fps:DFN-8
     side: back
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10
     candidate: null
   - reference: U6
     value: RT9080-33GJ5

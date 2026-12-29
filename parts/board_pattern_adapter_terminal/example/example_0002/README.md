@@ -9,6 +9,8 @@ Source · adafruit · b3aa8c · complete
 
 [Record](working.yaml) · [Analysis](../../../oomp_project_github_adafruit_adafruit_terminal_block_feather_wing_pcb_adafruit_terminal_feather_wing_current/oomp_normalized/analysis/functional_blocks.yaml)
 
+Original format and interface labels · adapter
+
 ## Inside this example
 
 Select a block number to see its numbered circuit example and source references.

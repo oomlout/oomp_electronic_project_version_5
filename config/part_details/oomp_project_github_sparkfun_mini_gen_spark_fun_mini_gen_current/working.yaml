@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: d836477ce09bc3cbcb0667279ecff7eb96344fbde3dd4341166be8b0d845c8c3
+  input_sha256: fe9ec12c6620558cdeb147688c2d6bc6b6f703b73954fa35865c56eeb10fc313
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: aa3b380ef78b86dfcabb790233c1b346d869da9ff7bd65ca9e81ca37b719618c
   units: mm
@@ -173,9 +173,9 @@ cad:
     value: '787'
     footprint: working-import-fps:0603-RES
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0603_787_ohm
+    status: matched
+    oomp_id: electronic_resistor_0603_787_ohm
+    candidate: null
   - reference: C2
     value: 10uF
     footprint: working-import-fps:EIA3528
@@ -243,15 +243,8 @@ cad:
     value: 2.55K
     footprint: working-import-fps:0603-RES
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0603_2550_ohm
-  - reference: SJ1
-    value: ''
-    footprint: working-import-fps:SJ_2
-    side: back
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_resistor_0603_2550_ohm
     candidate: null
   status: ready
   width: 17.78

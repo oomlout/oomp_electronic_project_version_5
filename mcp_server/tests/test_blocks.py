@@ -10,6 +10,24 @@ from mcp_server.functions.get_board_blocks.working import working as inspect
 from mcp_server.functions.search_board_patterns.working import working as search
 
 
+def test_pattern_search_matches_published_branches():
+    records = library.catalogue()[0]
+    from collections import Counter
+    roots = Counter(r["pattern_lineage"][1] for r in records.values() if not r["classification_pending"])
+    assert len(roots) == 24 and sum(roots.values()) == 1838
+    for root, count in roots.items():
+        assert search(pattern=root)["matching_boards"] == count
+    for name in ("eink", "display/e_paper", "display/epaper", "e-paper"):
+        assert search(pattern=name)["matching_boards"] == 15
+    assert search(functions=["display/eink"])["matching_boards"] == 15
+    assert search(pattern="sensor_breakout/i2c")["matching_boards"] == 331
+    for branch, count in (("environmental", 102), ("environmental/humidity", 22),
+                          ("optical", 105), ("optical/distance", 22),
+                          ("optical/distance/time_of_flight", 22), ("motion/imu", 41)):
+        assert search(pattern="sensor/" + branch)["matching_boards"] == count
+    assert search(pattern="lighting/addressable")["matching_boards"] == 34
+
+
 def test_catalogue_counts_and_cross_vendor_patterns():
     summary = library.summary()
     assert summary["boards"] == 1883
@@ -18,7 +36,7 @@ def test_catalogue_counts_and_cross_vendor_patterns():
     row = next(
         i
         for i in result["items"]
-        if i["pattern"] == "board_pattern_sensor_breakout_i2c"
+        if i["pattern"] == "board_pattern_sensor_environmental_multi_parameter"
     )
     assert {"adafruit", "sparkfun"} <= row["vendors"].keys()
     groups = search(group_by="function", query="bme680", limit=1)
@@ -50,6 +68,7 @@ def test_board_wide_requirements_and_ancestry():
         == 1
     )
     board = inspect(hit["project"])["board"]
+    assert board["pattern_roles"]["definition"] == "board_pattern_sensor_environmental_multi_parameter"
     assert board["pattern_roles"]["required"]["functional_block_sensor"] == ["B3"]
     assert board["pattern_evidence"] is None
     assert board["pilot"] and board["pcb_current"]
@@ -60,8 +79,9 @@ def test_proposed_rules_preserve_original_placement():
         group_by="board", pattern="lighting/addressable_led", query="9cb623"
     )
     row = result["items"][0]
-    assert row["pattern"] == "board_pattern_lighting"
-    assert row["proposed_pattern"] == "board_pattern_lighting_addressable_led"
+    assert row["pattern"] == "board_pattern_lighting_addressable_led"
+    assert row["recorded_pattern"].startswith("board_pattern_lighting")
+    assert not row["proposed_pattern"]
     board = inspect("5fe10d")["board"]
     rules = {m["path"][-1]: m for m in board["pattern_evidence"]["checks"]}
     assert rules["usb_c"]["qualifies"]

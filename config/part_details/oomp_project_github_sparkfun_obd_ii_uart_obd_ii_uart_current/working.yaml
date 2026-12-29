@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 8093f1c1caac96617c938338974517bff17ed29567b42d4740afa2dbf775b0ae
+  input_sha256: 710a889474d40b8ecd4a7edc64f997d3e8836e8e872882e513d62c6362a7d91e
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 1d11f40516c7ca6858e343a33152b214db4799110d9500066ab8671c28392a20
   units: mm
@@ -54,8 +54,8 @@ cad:
     value: MBRA140
     footprint: working-import-fps:SMA-DIODE
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_diode_schottky_sma_onsemi_mbra140t3g
     candidate: null
   - reference: LED4
     value: RED
@@ -166,9 +166,9 @@ cad:
     value: '240'
     footprint: working-import-fps:0402-RES
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0402_240_ohm
+    status: matched
+    oomp_id: electronic_resistor_0402_240_ohm
+    candidate: null
   - reference: C3
     value: 27pF
     footprint: working-import-fps:0402-CAP
@@ -336,7 +336,7 @@ cad:
     side: front
     status: unmatched
     oomp_id: null
-    candidate: electronic_diode_schottky_sod_323
+    candidate: electronic_diode_switching_sod_323_vishay_bas16ws_e3_08
   - reference: R29
     value: 10k
     footprint: working-import-fps:0402-RES
@@ -362,9 +362,9 @@ cad:
     value: 62K
     footprint: working-import-fps:0402-RES
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0402_62000_ohm
+    status: matched
+    oomp_id: electronic_resistor_0402_62000_ohm
+    candidate: null
   - reference: R11
     value: 510 0.5W
     footprint: working-import-fps:2010
@@ -481,9 +481,9 @@ cad:
     value: '374'
     footprint: working-import-fps:0402-RES
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0402_374_ohm
+    status: matched
+    oomp_id: electronic_resistor_0402_374_ohm
+    candidate: null
   - reference: IC3
     value: LM339PWR
     footprint: working-import-fps:TSSOP-14
@@ -497,28 +497,28 @@ cad:
     side: front
     status: unmatched
     oomp_id: null
-    candidate: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt
+    candidate: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj
   - reference: R19
     value: '866'
     footprint: working-import-fps:0402-RES
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0402_866_ohm
+    status: matched
+    oomp_id: electronic_resistor_0402_866_ohm
+    candidate: null
   - reference: C9
     value: 10uF
     footprint: working-import-fps:EIA3216
     side: front
     status: unmatched
     oomp_id: null
-    candidate: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt
+    candidate: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj
   - reference: D1
     value: BAS16
     footprint: working-import-fps:SOD-323
     side: front
     status: unmatched
     oomp_id: null
-    candidate: electronic_diode_schottky_sod_323
+    candidate: electronic_diode_switching_sod_323_vishay_bas16ws_e3_08
   - reference: U3
     value: 5V Reg.
     footprint: working-import-fps:SOT23-5
@@ -553,7 +553,7 @@ cad:
     side: front
     status: unmatched
     oomp_id: null
-    candidate: electronic_diode_schottky_sod_323
+    candidate: electronic_diode_switching_sod_323_vishay_bas16ws_e3_08
   - reference: LED3
     value: YELLOW
     footprint: working-import-fps:LED-0603

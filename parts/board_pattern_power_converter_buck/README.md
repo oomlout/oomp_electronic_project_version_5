@@ -1,10 +1,10 @@
 <!-- pattern-examples:start -->
 # Buck
 
-[board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [buck](../../navigation/board_pattern/power_converter/buck/README.md)
+[board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [converter](../../navigation/board_pattern/power/converter/README.md) / [buck](../../navigation/board_pattern/power/converter/buck/README.md)
 
 <!-- square:start -->
-[10 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/power_converter/buck/README.md) · [AI notes](README_AI.md)
+[10 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/power/converter/buck/README.md) · [AI notes](README_AI.md)
 
 [<img src="pattern.svg" width="390" alt="Buck observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_lm3671_buck_converter_pcb_adafruit_lm3671_buck_current/oomp_normalized/presentation/module_square.svg" width="390" alt="006fa0 board example">](example/example_0001/README.md)
 

@@ -16,4 +16,5 @@
 | [example_0009](example_0009/README.md) | Lily Pad Li Power · eefb8e | sparkfun | complete |
 | [example_0010](example_0010/README.md) | Lilypad Power Supply · f4f58b | sparkfun | complete |
 | [example_0011](example_0011/README.md) | mintyboostv2 · f6e36e | adafruit | complete |
+| [example_0012](example_0012/README.md) | Adafruit Power Boost Shield · a69ce1 | adafruit | complete |
 <!-- pattern-examples:end -->

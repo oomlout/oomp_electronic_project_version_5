@@ -1,0 +1,25 @@
+<!-- pattern-examples:start -->
+# Adafruit ADS1015 12 Bit I2 C ADC · example_0014
+
+[board_pattern_analog_adc](../../README.md) · [Compare examples](../README.md) · [Project](../../../oomp_project_github_adafruit_ads1_x15_breakout_board_pcbs_adafruit_ads1015_12_bit_i2_c_adc_current/README.md#inside-the-board) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc5ea6)
+
+[<img src="../../../oomp_project_github_adafruit_ads1_x15_breakout_board_pcbs_adafruit_ads1015_12_bit_i2_c_adc_current/oomp_normalized/presentation/module_square.svg" width="540" alt="cc5ea6 modules">](../../../oomp_project_github_adafruit_ads1_x15_breakout_board_pcbs_adafruit_ads1015_12_bit_i2_c_adc_current/README.md#inside-the-board)
+
+Source · adafruit · cc5ea6 · complete
+
+[Record](working.yaml) · [Analysis](../../../oomp_project_github_adafruit_ads1_x15_breakout_board_pcbs_adafruit_ads1015_12_bit_i2_c_adc_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+## Inside this example
+
+Select a block number to see its numbered circuit example and source references.
+
+| Function | Implementation | Blocks |
+|---|---|---|
+| [Pullups · I²C](../../../../navigation/functional_block/communication/i2c/pullups/README.md) | R1 · 10K | [B1](../../../functional_block_communication_i2c_pullups/example/example_0068/README.md) |
+| [Capacitor](../../../../navigation/functional_block/analog/capacitor/README.md) | C2 · 10µF | [B2](../../../functional_block_analog_capacitor/example/example_0467/README.md) |
+| [Converter](../../../../navigation/functional_block/analog/converter/ads1015/README.md) | U1 · ADS1015IDGST<br>Local bypass C1 (inferred) | [B3](../../../functional_block_analog_converter_ads1015/example/example_0004/README.md), [B7](../../../functional_block_power_supply_bypass/example/example_0704/README.md) |
+| [Address bias](../../../../navigation/functional_block/configuration/address_bias/README.md) | R3 · 10K | [B4](../../../functional_block_configuration_address_bias/example/example_0025/README.md) |
+| [Rail bias](../../../../navigation/functional_block/analog/rail_bias/README.md) | R4 · 10K | [B5](../../../functional_block_analog_rail_bias/example/example_0577/README.md) |
+| [I²C header](../../../../navigation/functional_block/connector/i2c/header/2_54_mm/README.md) | JP1 · 10 pads · 2.54 mm | [B6](../../../functional_block_connector_header/example/example_1038/README.md) |
+| [Ferrite](../../../../navigation/functional_block/power_supply/ferrite/README.md) | 2 × FERRITE | [B8](../../../functional_block_power_supply_ferrite/example/example_0091/README.md), [B9](../../../functional_block_power_supply_ferrite/example/example_0092/README.md) |
+<!-- pattern-examples:end -->

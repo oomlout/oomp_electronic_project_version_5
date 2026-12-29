@@ -1,12 +1,12 @@
 <!-- pattern-examples:start -->
-# Hdmi
+# HDMI
 
 [board_pattern](../../README.md) / [display](../README.md) / [hdmi](README.md)
 
 <!-- square:start -->
 [3 boards in this branch](../../../../parts/board_pattern_display_hdmi/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_display_hdmi/README_AI.md)
 
-[<img src="../../../../parts/board_pattern_display_hdmi/pattern.svg" width="390" alt="Hdmi observed module frequencies">](../../../../parts/board_pattern_display_hdmi/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_5_hdmi_backpack_pcb_adafruit_5in_hdmi_backpack_current/oomp_normalized/presentation/module_square.svg" width="390" alt="84953d board example">](../../../../parts/board_pattern_display_hdmi/example/example_0002/README.md)
+[<img src="../../../../parts/board_pattern_display_hdmi/pattern.svg" width="390" alt="HDMI observed module frequencies">](../../../../parts/board_pattern_display_hdmi/pattern.svg) [<img src="../../../../parts/oomp_project_github_adafruit_adafruit_5_hdmi_backpack_pcb_adafruit_5in_hdmi_backpack_current/oomp_normalized/presentation/module_square.svg" width="390" alt="84953d board example">](../../../../parts/board_pattern_display_hdmi/example/example_0002/README.md)
 
 <!-- square:end -->
 

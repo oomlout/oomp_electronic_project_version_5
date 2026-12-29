@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # MicroMod processor
 
-[Atlas](../../../atlas/README.md) / [Form factor](../../../../parts/form_factor/README.md) / [MicroMod](../../../../parts/form_factor_micromod/README.md) / [MicroMod processor](../../../../parts/form_factor_micromod_processor/README.md)
+[Navigation](../../../README.md) / [Form factor](../../../../parts/form_factor/README.md) / [MicroMod](../../../../parts/form_factor_micromod/README.md) / [MicroMod processor](../../../../parts/form_factor_micromod_processor/README.md)
 
 A removable processor card with a MicroMod edge connection.
 

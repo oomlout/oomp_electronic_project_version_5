@@ -8,11 +8,11 @@
 ## More specific functions
 
 - [Activity](activity/README.md)
-- [Addressable led](addressable_led/README.md)
+- [Addressable LED](addressable_led/README.md)
 - [Bicolor led](bicolor_led/README.md)
 - [Bidirectional](bidirectional/README.md)
 - [Charlieplex](charlieplex/README.md)
-- [Led matrix](led_matrix/README.md)
+- [LED matrix](led_matrix/README.md)
 - [Parallel](parallel/README.md)
 - [Port status](port_status/README.md)
 - [Rgb](rgb/README.md)

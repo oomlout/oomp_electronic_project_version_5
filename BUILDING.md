@@ -296,6 +296,10 @@ Project IDs and existing
 are derived from these definitions.
 Historical records have their own folders, saved Git references and review decisions.
 
+### Watched build with Git sync
+
+[watch_make_all.bat](watch_make_all.bat) starts the deferred-render run and then calls [action_commit_in_stages.ps1](action_commit_in_stages.ps1), even on build errors. This pushes existing commits and all eligible working tree changes to the current branch on origin. The script resets the staging area and commits up to 10,000 files per batch. Ctrl+C or Q stops after the active board or catalogue step and skips sync. During sync a stop takes effect between batches. A second watcher attaches without scheduling another sync.
+
 ### Local board builds
 
 Install the packages in `requirements.txt`. The following actions do not checkpoint or push.
@@ -304,6 +308,7 @@ Install the packages in `requirements.txt`. The following actions do not checkpo
 | --- | --- |
 | `make.bat <id>` | Populate one project from its definition, convert, match and refresh the board README and printable assets |
 | `make.bat all` | Run the local project build for every definition, then rebuild the shared catalogue and verify it |
+| `make_all.bat` | Run `make.bat all --skip-render`. Refresh matches and documentation while retaining existing Blender renders and KiCad exports. Rerun the same batch to resume. |
 | `make.bat all --assets-only` | Regenerate the presentation, diagrams, illustrated part families and documentation from saved boards and matches |
 | `make.bat all --catalogue-only` | Resume the shared diagrams, pages, contact sheets, navigation and validation after the individual projects are ready |
 | `make.bat <id> --fetch` | First recover the configured GitHub files if the original set is missing |

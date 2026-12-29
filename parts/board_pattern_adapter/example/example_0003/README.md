@@ -9,6 +9,8 @@ Source · sparkfun · 63581b · complete
 
 [Record](working.yaml) · [Analysis](../../../oomp_project_github_sparkfun_edison_pi_block_pi_block_current/oomp_normalized/analysis/functional_blocks.yaml)
 
+Original format and interface labels · adapter
+
 ## Inside this example
 
 Select a block number to see its numbered circuit example and source references.

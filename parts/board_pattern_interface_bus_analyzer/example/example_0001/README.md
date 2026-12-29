@@ -9,6 +9,8 @@ Source · dangerousprototypes · a452a8 · partial
 
 [Record](working.yaml) · [Analysis](../../../oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/oomp_normalized/analysis/functional_blocks.yaml)
 
+Original format and interface labels · interface
+
 ## Inside this example
 
 Select a block number to see its numbered circuit example and source references.

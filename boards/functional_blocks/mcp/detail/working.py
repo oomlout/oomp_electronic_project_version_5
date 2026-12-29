@@ -2,6 +2,7 @@
 
 import json
 from collections import Counter
+from ...patterns.classification.working import canonical_block
 
 import yaml
 
@@ -23,11 +24,17 @@ def pattern_roles(pattern, blocks):
     specs = yaml.load(
         path.read_bytes(), Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader)
     )
+    if pattern.startswith("board_pattern_sensor_"):
+        file = checked(ROOT, "config", "functional_blocks", "sensor_measurements.yaml")
+        measurements = yaml.load(file.read_bytes(), Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader))
+        specs.extend(dict(info, path=["board_pattern", *name.split("/")])
+                     for name, info in measurements.items())
     lineage = []
     for spec in specs:
         key = "_".join(spec["path"])
         if len(spec["path"]) > 1 and (pattern == key or pattern.startswith(key + "_")):
             lineage.append(spec)
+    lineage.sort(key=lambda spec: len(spec["path"]))
     if not lineage:
         return None
     paths = {b["id"]: ancestry(b["category_path"]) for b in blocks}
@@ -136,7 +143,7 @@ def overview(b):
         label=b["label"],
         description=b.get("description"),
         category=b["category"],
-        function_path=b["category_path"],
+        function_path="/".join(canonical_block(["functional_block", *b["category_path"].split("/")])[1:]),
         primary=b["primary"],
         references=references(b),
         layout=b["layout"],

@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: ae7d8cf966c92ce6208bd3325f67c9d560df4cd3396ce5d6ce3829c5d5dd9c97
+  input_sha256: 423e297bcfcaa682f10039a2423e2fce5e6b7f4aff02833f469a3001e02a9fcc
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 9f0b320b2a1ce23d9da3f91360e327ac1c8702f2ef2c3fdf35d6e797fc7518b8
   units: mm
@@ -85,23 +85,9 @@ cad:
     status: unmatched
     oomp_id: null
     candidate: null
-  - reference: ST4
-    value: TRIG5/RXI
-    footprint: working-import-fps:PETAL-LONG-1-2SIDE
-    side: front
-    status: unmatched
-    oomp_id: null
-    candidate: null
   - reference: C2
     value: 47uF
     footprint: working-import-fps:EIA3528
-    side: front
-    status: unmatched
-    oomp_id: null
-    candidate: null
-  - reference: ST6
-    value: SPKL+
-    footprint: working-import-fps:PETAL-LONG-1-2SIDE
     side: front
     status: unmatched
     oomp_id: null
@@ -117,15 +103,8 @@ cad:
     value: '20'
     footprint: working-import-fps:0402-RES
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0402_20_ohm
-  - reference: ST7
-    value: SPKR-
-    footprint: working-import-fps:PETAL-LONG-1-2SIDE
-    side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_resistor_0402_20_ohm
     candidate: null
   - reference: L4
     value: ''
@@ -151,13 +130,6 @@ cad:
   - reference: U7
     value: USD-SOCKET
     footprint: working-import-fps:MICRO-SD-SOCKET-PP
-    side: front
-    status: unmatched
-    oomp_id: null
-    candidate: null
-  - reference: ST9
-    value: 3.3V
-    footprint: working-import-fps:PETAL-LONG-1-2SIDE_1
     side: front
     status: unmatched
     oomp_id: null
@@ -189,13 +161,6 @@ cad:
     side: front
     status: matched
     oomp_id: electronic_capacitor_0402_1_micro_farad
-    candidate: null
-  - reference: ST8
-    value: SPKR+
-    footprint: working-import-fps:PETAL-LONG-1-2SIDE
-    side: front
-    status: unmatched
-    oomp_id: null
     candidate: null
   - reference: C9
     value: 4.7uF
@@ -232,13 +197,6 @@ cad:
     status: matched
     oomp_id: electronic_capacitor_0402_100_nano_farad
     candidate: null
-  - reference: ST1
-    value: TRIG2/SDA
-    footprint: working-import-fps:PETAL-LONG-1-2SIDE
-    side: front
-    status: unmatched
-    oomp_id: null
-    candidate: null
   - reference: R14
     value: 100k
     footprint: working-import-fps:0402-RES
@@ -246,20 +204,6 @@ cad:
     status: matched
     oomp_id: electronic_resistor_0402_100000_ohm
     candidate: null
-  - reference: ST3
-    value: TRIG4/TXO
-    footprint: working-import-fps:PETAL-LONG-1-2SIDE
-    side: front
-    status: unmatched
-    oomp_id: null
-    candidate: null
-  - reference: R1X0
-    value: DNP
-    footprint: working-import-fps:AXIAL-0.3
-    side: front
-    status: unmatched
-    oomp_id: null
-    candidate: mechanical_mounting_hole_0_9_mm_round_plated
   - reference: R22
     value: 10K
     footprint: working-import-fps:0402-RES
@@ -274,13 +218,6 @@ cad:
     status: matched
     oomp_id: electronic_resistor_0402_10_ohm
     candidate: null
-  - reference: ST11
-    value: GND
-    footprint: working-import-fps:PETAL-LONG-1-2SIDE
-    side: front
-    status: unmatched
-    oomp_id: null
-    candidate: null
   - reference: C31
     value: 1nF
     footprint: working-import-fps:0402-CAP
@@ -294,13 +231,6 @@ cad:
     side: front
     status: matched
     oomp_id: electronic_resistor_0402_2000_ohm
-    candidate: null
-  - reference: ST12
-    value: TRIG1
-    footprint: working-import-fps:PETAL-LONG-1-2SIDE
-    side: front
-    status: unmatched
-    oomp_id: null
     candidate: null
   - reference: R3
     value: 10K
@@ -364,7 +294,7 @@ cad:
     side: front
     status: unmatched
     oomp_id: null
-    candidate: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt
+    candidate: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj
   - reference: JP2
     value: FTDI
     footprint: working-import-fps:1X06-SMD
@@ -378,13 +308,6 @@ cad:
     side: front
     status: matched
     oomp_id: electronic_resistor_0402_4700_ohm
-    candidate: null
-  - reference: ST5
-    value: SPKL-
-    footprint: working-import-fps:PETAL-LONG-1-2SIDE
-    side: front
-    status: unmatched
-    oomp_id: null
     candidate: null
   - reference: R16
     value: 100k
@@ -403,13 +326,6 @@ cad:
   - reference: JP1
     value: LiPo
     footprint: working-import-fps:JST-2-SMD
-    side: front
-    status: unmatched
-    oomp_id: null
-    candidate: null
-  - reference: ST2
-    value: TRIG3/SCL
-    footprint: working-import-fps:PETAL-LONG-1-2SIDE
     side: front
     status: unmatched
     oomp_id: null
@@ -572,9 +488,9 @@ cad:
     value: 47nF
     footprint: working-import-fps:0402-CAP
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_capacitor_0402_47_nano_farad
+    status: matched
+    oomp_id: electronic_capacitor_0402_47_nano_farad
+    candidate: null
   - reference: JP3
     value: POWER
     footprint: working-import-fps:1X02
@@ -586,9 +502,9 @@ cad:
     value: '20'
     footprint: working-import-fps:0402-RES
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0402_20_ohm
+    status: matched
+    oomp_id: electronic_resistor_0402_20_ohm
+    candidate: null
   - reference: JP4
     value: PROG
     footprint: working-import-fps:2X3-NS
@@ -637,13 +553,6 @@ cad:
     side: front
     status: matched
     oomp_id: electronic_capacitor_0402_100_nano_farad
-    candidate: null
-  - reference: ST10
-    value: VIN
-    footprint: working-import-fps:PETAL-LONG-1-2SIDE
-    side: front
-    status: unmatched
-    oomp_id: null
     candidate: null
   - reference: L3
     value: ''
@@ -698,8 +607,8 @@ cad:
     value: POWER
     footprint: working-import-fps:AYZ0202
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
     candidate: null
   - reference: U3
     value: MIC5219 3.3V
@@ -784,20 +693,6 @@ cad:
     side: front
     status: matched
     oomp_id: electronic_led_0603_red
-    candidate: null
-  - reference: TP13
-    value: DTR
-    footprint: working-import-fps:PAD.03X.05
-    side: back
-    status: unmatched
-    oomp_id: null
-    candidate: null
-  - reference: TP14
-    value: 1.8V
-    footprint: working-import-fps:PAD.03X.05
-    side: back
-    status: unmatched
-    oomp_id: null
     candidate: null
   status: ready
   width: 68.58

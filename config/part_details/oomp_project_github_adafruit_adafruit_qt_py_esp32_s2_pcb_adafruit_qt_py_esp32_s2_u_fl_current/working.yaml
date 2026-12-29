@@ -44,7 +44,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: ef9be64d685971464bf226ee7d86a277858aad3bf855541e975651f6d8e07fb7
+  input_sha256: b759369db4adab4806e3c920e7f0f2e9b5170107d8d76b58381c1537371f9734
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: fcc25a193fda4a68229e74c6698f75f1bb39cf7aece98a4e8ba995060af3f49f
   units: mm
@@ -55,8 +55,8 @@ cad:
     value: reset
     footprint: working-import-fps:BTN_KMR2_4.6X2.8
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_switch_tactile_surface_mount_ck_kmr221nglfs
     candidate: null
   - reference: U1
     value: AP2112K-3.3
@@ -97,8 +97,8 @@ cad:
     value: BOOT0
     footprint: working-import-fps:BTN_KMR2_4.6X2.8
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_switch_tactile_surface_mount_ck_kmr221nglfs
     candidate: null
   - reference: X6
     value: USB TYPE C
@@ -106,7 +106,7 @@ cad:
     side: front
     status: unmatched
     oomp_id: null
-    candidate: electronic_connector_usb_c_surface_mount_16_pin
+    candidate: electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12
   - reference: C8
     value: 22uF
     footprint: working-import-fps:0805-NO
@@ -197,14 +197,7 @@ cad:
     side: back
     status: unmatched
     oomp_id: null
-    candidate: electronic_diode_schottky_sod_323
-  - reference: GND0
-    value: ''
-    footprint: working-import-fps:TESTPOINT_RECT_1X3MM
-    side: back
-    status: unmatched
-    oomp_id: null
-    candidate: null
+    candidate: electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g
   - reference: C11
     value: 0.1uF
     footprint: working-import-fps:_0402NO
@@ -218,13 +211,6 @@ cad:
     side: back
     status: matched
     oomp_id: electronic_capacitor_0402_100_nano_farad
-    candidate: null
-  - reference: VBAT0
-    value: ''
-    footprint: working-import-fps:TESTPOINT_RECT_1X3MM
-    side: back
-    status: unmatched
-    oomp_id: null
     candidate: null
   - reference: C18
     value: 16pF
@@ -344,7 +330,7 @@ cad:
     side: back
     status: unmatched
     oomp_id: null
-    candidate: electronic_diode_schottky_sod_323
+    candidate: electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g
   - reference: C17
     value: 16pF
     footprint: working-import-fps:_0402NO

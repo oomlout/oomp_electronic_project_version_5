@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: dbc02f2beeb8441e0fc73629a3dca84538a9f9cd6dd517e7f60166a760ce5f5c
+  input_sha256: 3869f024fc9197c02c755b4c1ec77a7598694db63561cf25de433df53da3ef99
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 4d294fc20e6cc92e8a43903b3f0c9f1f6a6117b0077c023f935b956bf24a5a7f
   units: mm
@@ -138,9 +138,9 @@ cad:
     value: 453k
     footprint: working-import-fps:0603
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0603_453000_ohm
+    status: matched
+    oomp_id: electronic_resistor_0603_453000_ohm
+    candidate: null
   - reference: C2
     value: 22pF
     footprint: working-import-fps:0402-TIGHT
@@ -152,8 +152,8 @@ cad:
     value: AP3429/A
     footprint: working-import-fps:SOT23-5
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_power_management_adjustable_buck_converter_tsot_23_5_diodes_incorporated_ap3429akttr_g1
     candidate: null
   - reference: J2
     value: POWER_JACKPOWER_JACK_SLOT_COMBO

@@ -49,7 +49,7 @@ project_products:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 199c6f40c7f6ad127941bc69ca82c80fe62f83a4e8bd0dac8f25e694d4ad5a2a
+  input_sha256: cf9307410ead8e9b44fe05a46ec4b3e61ebadc8a71a27fea3fcd306595dfd781
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 8e544dd3ca6ba648f2239a12b0830180374622f69f22e08b49ece8de5112c18e
   units: mm
@@ -305,9 +305,9 @@ cad:
     value: 1.1k
     footprint: working-import-fps:0603-RES_1
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0603_1100_ohm
+    status: matched
+    oomp_id: electronic_resistor_0603_1100_ohm
+    candidate: null
   - reference: JP11
     value: ''
     footprint: working-import-fps:1X02_NO_SILK
@@ -326,9 +326,9 @@ cad:
     value: '0.01'
     footprint: working-import-fps:1206
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_1206_0_01_ohm
+    status: matched
+    oomp_id: electronic_resistor_1206_0_01_ohm
+    candidate: null
   - reference: R5
     value: '590'
     footprint: working-import-fps:0603-RES_1

@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # LED current-limiting resistor
 
-[Atlas](../../../atlas/README.md) / [Component role](../../../../parts/component_role/README.md) / [Indication](../../../../parts/component_role_indicator/README.md) / [LED current-limiting resistor](../../../../parts/component_role_indicator_current_limiting_resistor/README.md)
+[Navigation](../../../README.md) / [Component role](../../../../parts/component_role/README.md) / [Indication](../../../../parts/component_role_indicator/README.md) / [LED current-limiting resistor](../../../../parts/component_role_indicator_current_limiting_resistor/README.md)
 
 Limits current flowing through an LED.
 

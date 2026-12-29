@@ -44,7 +44,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: a7e60a1eee8d409376e811414fbcb2de7387b1e6562c206ddeee89a90296fc35
+  input_sha256: 5da1fdc448843a5f582b4b56f6765ca62a397d20a372739a561fbce3ef76f52c
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 83d74129f4fb3535940e4cee56202a0bd933799e3a0a15bc22b9bd28f0113715
   units: mm
@@ -132,8 +132,8 @@ cad:
     value: AP2127K-1.8V
     footprint: working-import-fps:SOT23-5
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_power_management_linear_voltage_regulator_1_8_volt_sot_23_5_diodes_incorporated_ap2127k_1_8trg1
     candidate: null
   - reference: J24
     value: PTH
@@ -442,7 +442,7 @@ cad:
     side: front
     status: unmatched
     oomp_id: null
-    candidate: null
+    candidate: electronic_sensor_microphone_digital_pdm_bottom_port_lga_5_knowles_sph0641lm4h_1
   - reference: C7
     value: 0.1uF
     footprint: working-import-fps:0603
@@ -498,20 +498,6 @@ cad:
     side: front
     status: matched
     oomp_id: electronic_capacitor_0603_100_nano_farad
-    candidate: null
-  - reference: TP2
-    value: INTFC_SWDCLK
-    footprint: working-import-fps:PAD.03X.03
-    side: back
-    status: unmatched
-    oomp_id: null
-    candidate: null
-  - reference: TP1
-    value: INTFC_SWDIO
-    footprint: working-import-fps:PAD.03X.03
-    side: back
-    status: unmatched
-    oomp_id: null
     candidate: null
   status: ready
   width: 93.98

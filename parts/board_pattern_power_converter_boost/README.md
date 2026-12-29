@@ -1,10 +1,10 @@
 <!-- pattern-examples:start -->
 # Boost
 
-[board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [boost](../../navigation/board_pattern/power_converter/boost/README.md)
+[board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [converter](../../navigation/board_pattern/power/converter/README.md) / [boost](../../navigation/board_pattern/power/converter/boost/README.md)
 
 <!-- square:start -->
-[11 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/power_converter/boost/README.md) · [AI notes](README_AI.md)
+[12 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/power/converter/boost/README.md) · [AI notes](README_AI.md)
 
 [<img src="pattern.svg" width="390" alt="Boost observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_spark_fun_qwiic_5_v_boost_ap3012_k_spark_fun_qwiic_5_v_boost_ap3012_k_current/oomp_normalized/presentation/module_square.svg" width="390" alt="17a72f board example">](example/example_0001/README.md)
 
@@ -12,18 +12,18 @@
 
 ## What the boards share
 
-Most frequent functions across 11 examples at this level. Each board counts once per function. These counts describe the saved designs.
+Most frequent functions across 12 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
 | Function | Boards | Share |
 |---|---:|---:|
-| [Connector](../../navigation/functional_block/connector/README.md) | 11 | 100% |
-| [Power circuits](../../navigation/functional_block/power_supply/README.md) | 11 | 100% |
-| [Indicator](../../navigation/functional_block/indicator/README.md) | 6 | 55% |
-| [Communication](../../navigation/functional_block/communication/README.md) | 5 | 45% |
-| [Battery](../../navigation/functional_block/battery/README.md) | 3 | 27% |
-| [Test](../../navigation/functional_block/test/README.md) | 2 | 18% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 12 | 100% |
+| [Power circuits](../../navigation/functional_block/power_supply/README.md) | 12 | 100% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 7 | 58% |
+| [Communication](../../navigation/functional_block/communication/README.md) | 5 | 42% |
+| [Battery](../../navigation/functional_block/battery/README.md) | 4 | 33% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 2 | 17% |
 
-## [Examples · 11](example/README.md)
+## [Examples · 12](example/README.md)
 
 - [example_0001](example/example_0001/README.md) · SparkFun Qwiic 5V Boost - AP3012K · 17a72f
 - [example_0002](example/example_0002/README.md) · mintyboostv3 · 3f79f5

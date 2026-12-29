@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 06903cc7a11c469d4d211f1438f43f11976135a17873a8aab3fdf03fac84f5c4
+  input_sha256: 68bf0e3d50424b0d5675c50f2f1b02395ccedc2b6ba2f5f203f3407561c0ed49
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: e5f51a7a7f8d8def84f229731320b536bd986167889374cd3b73ff5bf546c63e
   units: mm
@@ -89,9 +89,9 @@ cad:
     value: 10uF
     footprint: working-import-fps:EIA3216
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt
+    status: matched
+    oomp_id: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj
+    candidate: null
   - reference: R2
     value: 10k
     footprint: working-import-fps:0603-RES
@@ -166,9 +166,9 @@ cad:
     value: 10uF
     footprint: working-import-fps:EIA3216
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt
+    status: matched
+    oomp_id: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj
+    candidate: null
   - reference: C1
     value: 1.0uF
     footprint: working-import-fps:0603-CAP
@@ -245,20 +245,6 @@ cad:
     side: front
     status: matched
     oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138
-    candidate: null
-  - reference: SJ2
-    value: ''
-    footprint: working-import-fps:SJ_3
-    side: back
-    status: unmatched
-    oomp_id: null
-    candidate: null
-  - reference: SJ1
-    value: ''
-    footprint: working-import-fps:SJ_3
-    side: back
-    status: unmatched
-    oomp_id: null
     candidate: null
   status: ready
   width: 59.69

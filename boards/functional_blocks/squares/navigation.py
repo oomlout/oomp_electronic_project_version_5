@@ -27,8 +27,9 @@ def main():
     )
     boards = lib["boards"]
     by = defaultdict(lambda: defaultdict(list))
+    from ..examples.working import canonical
     for raw, hits in lib["designs"].items():
-        path = raw.split("/")
+        path = canonical(raw.split("/"))
         by[path[1]][path[2]].extend(hits)
     changed = []
 

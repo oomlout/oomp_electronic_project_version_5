@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 5f33615654be16c03401256c7aaeb585269f100d64104b2ccf15454602daa0ba
+  input_sha256: 2535feb00db9e143a21248f3d61db25f0e226b2daa932890b77b29ea56398e4e
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: e73182e1dc236426577516d31b95a46701dc111e4816d6ef24f9c9e3a4313331
   units: mm
@@ -96,9 +96,9 @@ cad:
     value: '240'
     footprint: working-import-fps:0603-RES
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0603_240_ohm
+    status: matched
+    oomp_id: electronic_resistor_0603_240_ohm
+    candidate: null
   - reference: J1
     value: CORTEX_DEBUGPTH
     footprint: working-import-fps:2X5-PTH-1.27MM
@@ -119,7 +119,7 @@ cad:
     side: front
     status: unmatched
     oomp_id: null
-    candidate: null
+    candidate: electronic_ic_power_management_linear_voltage_regulator_adjustable_sot_223_3_texas_instruments_lm1117impx_adj_nopb
   - reference: C42
     value: 0.1uF
     footprint: working-import-fps:0603-CAP
@@ -187,8 +187,8 @@ cad:
     value: MBRA140
     footprint: working-import-fps:SMA-DIODE
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_diode_schottky_sma_onsemi_mbra140t3g
     candidate: null
   - reference: C25
     value: 1.0uF
@@ -238,7 +238,7 @@ cad:
     side: front
     status: unmatched
     oomp_id: null
-    candidate: null
+    candidate: electronic_ic_power_management_linear_voltage_regulator_adjustable_sot_223_3_texas_instruments_lm1117impx_adj_nopb
   - reference: C2
     value: 12pF
     footprint: working-import-fps:0603-CAP
@@ -250,9 +250,9 @@ cad:
     value: '240'
     footprint: working-import-fps:0603-RES
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0603_240_ohm
+    status: matched
+    oomp_id: electronic_resistor_0603_240_ohm
+    candidate: null
   - reference: R8
     value: 100k
     footprint: working-import-fps:0603-RES
@@ -306,9 +306,9 @@ cad:
     value: 5.62k
     footprint: working-import-fps:0603-RES
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0603_5620_ohm
+    status: matched
+    oomp_id: electronic_resistor_0603_5620_ohm
+    candidate: null
   - reference: C10
     value: 0.1uF
     footprint: working-import-fps:0603-CAP
@@ -334,8 +334,8 @@ cad:
     value: 2.5A/30V
     footprint: working-import-fps:SOT23-3
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7
     candidate: null
   - reference: R17
     value: '2.2'

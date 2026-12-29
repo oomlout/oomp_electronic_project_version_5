@@ -1,10 +1,10 @@
 <!-- pattern-examples:start -->
 # Buck boost
 
-[board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [buck_boost](../../navigation/board_pattern/power_converter/buck_boost/README.md)
+[board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [converter](../../navigation/board_pattern/power/converter/README.md) / [buck_boost](../../navigation/board_pattern/power/converter/buck_boost/README.md)
 
 <!-- square:start -->
-[2 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/power_converter/buck_boost/README.md) · [AI notes](README_AI.md)
+[2 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/power/converter/buck_boost/README.md) · [AI notes](README_AI.md)
 
 [<img src="pattern.svg" width="390" alt="Buck boost observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_buck_boost_spark_fun_buck_boost_current/oomp_normalized/presentation/module_square.svg" width="390" alt="7b93a2 board example">](example/example_0002/README.md)
 

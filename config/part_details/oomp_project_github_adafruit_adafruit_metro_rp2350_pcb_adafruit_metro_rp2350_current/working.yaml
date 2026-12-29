@@ -54,7 +54,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 2482e59068c63ade81f271abd5d69922c2877deb5262624c516d022551fd95c5
+  input_sha256: 4e604d6bcc7242b210655a49ef4a67d85b9d1c53ba4487679744b3691813f76f
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 7ec0c87c21aca8df3e37072004927ee893e8dd914948c5d067c9b072481e96e5
   units: mm
@@ -128,9 +128,9 @@ cad:
     value: USB Type C
     footprint: working-import-fps:USB_C_CUSB31-CFM2AX-01-X
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_connector_usb_c_surface_mount_16_pin
+    status: matched
+    oomp_id: electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12
+    candidate: null
   - reference: SW4
     value: DPDT
     footprint: working-import-fps:EG1390
@@ -450,8 +450,8 @@ cad:
     value: SPDT_RA
     footprint: working-import-fps:SPDT_SMT_SSSS811101
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_switch_slide_surface_mount_spdt_alps_alpine_ssss811101
     candidate: null
   - reference: R13
     value: 10K

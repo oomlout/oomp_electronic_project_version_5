@@ -49,7 +49,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 6309c4ac3d5091f05b4d60cf51cbfa4e6fb2c5bfa398e2d7757e4c47471f0d03
+  input_sha256: 93d26dcd28bcbcdf7cfdde214574cb246dca7b9d1e189f777d0168b840e99f84
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: b6c62a70d124c9ccbbfa5136f7910f0631ec1cd18955bc95bfb62e52b128445d
   units: mm
@@ -125,7 +125,7 @@ cad:
     side: front
     status: unmatched
     oomp_id: null
-    candidate: electronic_diode_schottky_sod_323
+    candidate: electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g
   - reference: C8
     value: 10uF
     footprint: working-import-fps:_0805MP
@@ -179,41 +179,13 @@ cad:
     value: USB TYPE C
     footprint: working-import-fps:USB_C_CUSB31-CFM2AX-01-X
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_connector_usb_c_surface_mount_16_pin
+    status: matched
+    oomp_id: electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12
+    candidate: null
   - reference: B1
     value: BTN_RST
     footprint: working-import-fps:BTN_RKB2_4.6X2.8
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: null
-  - reference: TP2
-    value: ''
-    footprint: working-import-fps:TESTPOINT_MINUS_1X3MM
-    side: back
-    status: unmatched
-    oomp_id: null
-    candidate: null
-  - reference: TP1
-    value: ''
-    footprint: working-import-fps:TESTPOINT_PLUS_1X3MM
-    side: back
-    status: unmatched
-    oomp_id: null
-    candidate: null
-  - reference: SWDIO0
-    value: SWDIO
-    footprint: working-import-fps:B1,27
-    side: back
-    status: unmatched
-    oomp_id: null
-    candidate: null
-  - reference: SWCLK0
-    value: SWCLK
-    footprint: working-import-fps:B1,27
-    side: back
     status: unmatched
     oomp_id: null
     candidate: null

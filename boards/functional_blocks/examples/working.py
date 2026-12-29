@@ -6,6 +6,7 @@ from functools import lru_cache
 import argparse, json, os, re, html
 from project_config import ROOT, PAGES_URL
 from ..common.working import CONFIG, REPORT, LIB, read
+from ..patterns.classification.working import canonical_block
 
 CAT = REPORT / "harvest/catalogue"
 NUMBERS = CONFIG / "example_numbers.json"
@@ -33,7 +34,7 @@ def canonical(path):
     )
     pos = [i for i, v in enumerate(path) if v in MAKERS]
     require(len(pos) == 1 and 2 < pos[0] < len(path) - 1, path)
-    return tuple(path[: pos[0]])
+    return canonical_block(path[: pos[0]])
 
 
 def uid(path):
@@ -51,20 +52,22 @@ def encode(data):
 def numbered(paths, prior):
     """Append to each family independently. A missing design keeps its reservation."""
     table = dict(prior)
+    retired = read_json(CONFIG / "retired_block_examples.json")
     last = Counter()
     require(len(set(table.values())) == len(table), "duplicate example address")
     for name, rel in table.items():
         m = re.fullmatch(
             r"(functional_block_[a-z0-9_]+)/example/example_([0-9]{4,})", rel
         )
-        require(m and name.startswith(m[1] + "_") and int(m[2]) > 0, (name, rel))
+        require(m and (name.startswith(m[1] + "_") or
+                name in paths and uid(canonical(paths[name])) == m[1]) and int(m[2]) > 0, (name, rel))
         last[m[1]] = max(last[m[1]], int(m[2]))
     for name, path in sorted(paths.items()):
         require(uid(path) == name, (name, path))
         family = uid(canonical(path))
-        if name in table:
-            require(table[name].split("/")[0] == family, "changed parent " + name)
-        else:
+        if name not in table or table[name].split("/")[0] != family:
+            if name in table:
+                require(retired.get(table[name]) == name, "changed parent " + name)
             last[family] += 1
             table[name] = f"{family}/example/example_{last[family]:04d}"
     return table
@@ -76,6 +79,12 @@ def lookup():
 
 
 def relative(name):
+    if name == "functional_block_display_eink":
+        return "functional_block_display_e_paper"
+    if name == "functional_block_lighting_addressable" or name in {
+        "functional_block_lighting_addressable_" + chip for chip in ("ws2812b", "ws2812", "apa102")
+    }:
+        return name.replace("lighting_addressable", "lighting_addressable_led")
     if not name.startswith("functional_block_") or not NUMBERS.exists():
         return name
     if name in lookup():
@@ -83,7 +92,7 @@ def relative(name):
     # A historic maker or product-line branch resolves to its nearest function.
     for maker in sorted(MAKERS, key=len, reverse=True):
         if ("_" + maker + "_") in (name + "_"):
-            return (name + "_").split("_" + maker + "_", 1)[0]
+            return relative((name + "_").split("_" + maker + "_", 1)[0])
     return name
 
 
@@ -126,6 +135,11 @@ def link(src, dest):
 
 
 def title(s):
+    labels = {"mcu":"MCU", "gnss":"GNSS", "e_paper":"E-paper", "addressable_led":"Addressable LED",
+              "usb_uart":"USB to UART", "adc_dac":"ADC and DAC", "oled":"OLED", "tft":"TFT", "lcd":"LCD",
+              "ch55":"CH55 series", "led_matrix":"LED matrix", "dvi":"DVI", "hdmi":"HDMI", "avr":"AVR"}
+    if s in labels:
+        return labels[s]
     if s in ("adc", "dac", "gpio", "jst", "spi", "swd", "uart", "isp", "jtag", "rf"):
         return s.upper()
     return (

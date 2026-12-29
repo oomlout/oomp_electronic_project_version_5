@@ -44,7 +44,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 345f34bd8cd096541e3a04ac996da3892c8926ab0c2a16af27a7f1376cadf3b1
+  input_sha256: b7254e4061b68d70136f33a76124a358fe40738eeb31fe870b72b6f875bb4407
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 210042ac5de756152c53b9ae480b3e4ab21c66f4261acced754feecfc3da3473
   units: mm
@@ -76,9 +76,9 @@ cad:
     value: 4.3K ±1%
     footprint: working-import-fps:0603
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0603_4300_ohm
+    status: matched
+    oomp_id: electronic_resistor_0603_4300_ohm
+    candidate: null
   - reference: C8
     value: 1uF ±10% 50V
     footprint: working-import-fps:0603
@@ -156,13 +156,6 @@ cad:
     status: unmatched
     oomp_id: null
     candidate: null
-  - reference: ADDR_RST0
-    value: ''
-    footprint: working-import-fps:1P-35MIL
-    side: front
-    status: unmatched
-    oomp_id: null
-    candidate: null
   - reference: R2
     value: 75K ±1%
     footprint: working-import-fps:0603
@@ -222,13 +215,6 @@ cad:
   - reference: U5
     value: ''
     footprint: working-import-fps:SOIC16
-    side: front
-    status: unmatched
-    oomp_id: null
-    candidate: null
-  - reference: J5
-    value: ''
-    footprint: working-import-fps:TEST_3.08_4P
     side: front
     status: unmatched
     oomp_id: null

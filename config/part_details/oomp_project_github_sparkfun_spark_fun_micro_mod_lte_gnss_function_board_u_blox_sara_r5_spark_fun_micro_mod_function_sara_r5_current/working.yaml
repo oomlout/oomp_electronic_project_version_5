@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: ebb8a5ccf361c2f48aa68db55ef6333962c24c54a7f67462b8ba72e7ebfc92a5
+  input_sha256: 23800af02cf68132aad1d8bdd4adf66f0b38f57fc12688035591be071fd1b75c
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 3fac5a0e0f4c174b792a3290024806060b32f9f9523848aec517bfbca8f7212d
   units: mm
@@ -103,9 +103,9 @@ cad:
     value: 68nH
     footprint: 0402_COILCRAFT
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_inductor_0402_68_nano_henry
+    status: matched
+    oomp_id: electronic_inductor_0402_68_nano_henry
+    candidate: null
   - reference: R11
     value: 10k
     footprint: 0402-TIGHT
@@ -187,8 +187,8 @@ cad:
     value: PESD0402-0402
     footprint: '0402'
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_diode_esd_0402_littelfuse_pesd0402
     candidate: null
   - reference: R6
     value: 2.2k
@@ -243,9 +243,9 @@ cad:
     value: 10uF
     footprint: EIA3216
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt
+    status: matched
+    oomp_id: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj
+    candidate: null
   - reference: C30
     value: 0.22uF
     footprint: '0603'
@@ -348,8 +348,8 @@ cad:
     value: SN74AVC4T774PW
     footprint: SOP65P640X120-16N
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_logic_quad_bus_transceiver_level_shifter_tssop_16_texas_instruments_sn74avc4t774pw
     candidate: null
   - reference: D1
     value: 3A/10V/280mV
@@ -383,8 +383,8 @@ cad:
     value: AP7361C-33FGE
     footprint: UDFN-8
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_power_management_linear_voltage_regulator_3_3_volt_u_dfn_8_diodes_incorporated_ap7361c_33fge_7
     candidate: null
   - reference: C24
     value: 8.2pF
@@ -523,8 +523,8 @@ cad:
     value: PESD0402-0402
     footprint: '0402'
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_diode_esd_0402_littelfuse_pesd0402
     candidate: null
   - reference: C36
     value: 0.1uF
@@ -551,16 +551,16 @@ cad:
     value: 74HC1G04
     footprint: SOT353
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_logic_single_inverter_sot_353_5_nexperia_74hc1g04gw_125
     candidate: null
   - reference: R43
     value: '240'
     footprint: '0603'
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0603_240_ohm
+    status: matched
+    oomp_id: electronic_resistor_0603_240_ohm
+    candidate: null
   - reference: J1
     value: MICROMOD_FUNCTION_STANDARD
     footprint: M.2-CARD-E-22_FUNCTION_STANDARD

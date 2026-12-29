@@ -44,7 +44,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: ca47a1a6dbc7afa00eb4f16ddf4b023892fffd569cc8c6049e39d82c4b6866ba
+  input_sha256: a8ac8a570cb5f508d898a6b5572cfabbf964b94db510040e82ca615bb106b5e5
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: b3a9b2d57e8ed20b80ee429bc58c9bcd58d2ba0633acbfa851d9d2807296b964
   units: mm
@@ -139,9 +139,9 @@ cad:
     value: 2.2nH
     footprint: working-import-fps:_0402
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_inductor_0402_2_2_nano_henry
+    status: matched
+    oomp_id: electronic_inductor_0402_2_2_nano_henry
+    candidate: null
   - reference: R3
     value: 10K
     footprint: working-import-fps:_0805MP
@@ -174,8 +174,8 @@ cad:
     value: 74AHC1G125
     footprint: working-import-fps:SOT23-5L
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125
     candidate: null
   - reference: LED1
     value: green
@@ -223,15 +223,15 @@ cad:
     value: SPST_TACT-EVQQ2
     footprint: working-import-fps:EVQ-Q2
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w
     candidate: null
   - reference: U3
     value: 74HC4050D
     footprint: working-import-fps:SOIC16
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653
     candidate: null
   - reference: R1
     value: 470 ohm

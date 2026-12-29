@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # USB data
 
-[Atlas](../../../atlas/README.md) / [Interface](../../../../parts/interface/README.md) / [Digital buses](../../../../parts/interface_digital/README.md) / [USB data](../../../../parts/interface_digital_usb/README.md)
+[Navigation](../../../README.md) / [Interface](../../../../parts/interface/README.md) / [Digital buses](../../../../parts/interface_digital/README.md) / [USB data](../../../../parts/interface_digital_usb/README.md)
 
 Look for a differential data pair. A USB-shaped power input alone does not establish a data connection.
 

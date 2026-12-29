@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: ebf8508bf14fbd8fe89ca1cb5242450965267437630f7c2b2509ea9b01e3d5eb
+  input_sha256: d2b382a68b1180a8997df730b48a4514fbb943c272115475d1da298775c81e0b
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: a8201ffb9b3ad8ec13aaab5f3e4dd0b9414b8487ff170c16aca6268c1ad5932f
   units: mm
@@ -175,7 +175,7 @@ cad:
     side: front
     status: unmatched
     oomp_id: null
-    candidate: null
+    candidate: electronic_ic_memory_serial_flash_32_megabit_soic_8_wide_winbond_w25q32fvssig
   - reference: U1
     value: MCP73831
     footprint: working-import-fps:SOT23-5
@@ -294,13 +294,13 @@ cad:
     side: front
     status: unmatched
     oomp_id: null
-    candidate: null
+    candidate: electronic_ic_microcontroller_arm_cortex_m0_plus_tqfp_48_microchip_atsamd21g18a_au
   - reference: Q1
     value: 2.5A/30V/105mΩ
     footprint: working-import-fps:SOT23-3
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7
     candidate: null
   - reference: R7
     value: 5.1k
@@ -322,41 +322,6 @@ cad:
     side: front
     status: matched
     oomp_id: electronic_capacitor_0603_100_nano_farad
-    candidate: null
-  - reference: TP3
-    value: TP-!RESET!
-    footprint: working-import-fps:PAD.03X.05
-    side: back
-    status: unmatched
-    oomp_id: null
-    candidate: null
-  - reference: TP4
-    value: TP-3.3V
-    footprint: working-import-fps:PAD.03X.05
-    side: back
-    status: unmatched
-    oomp_id: null
-    candidate: null
-  - reference: TP2
-    value: TP-SWCLK
-    footprint: working-import-fps:PAD.03X.05
-    side: back
-    status: unmatched
-    oomp_id: null
-    candidate: null
-  - reference: TP5
-    value: TP-GND
-    footprint: working-import-fps:PAD.03X.05
-    side: back
-    status: unmatched
-    oomp_id: null
-    candidate: null
-  - reference: TP1
-    value: TP-SWDIO
-    footprint: working-import-fps:PAD.03X.05
-    side: back
-    status: unmatched
-    oomp_id: null
     candidate: null
   status: ready
   width: 33.02

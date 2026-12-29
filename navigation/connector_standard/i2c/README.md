@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # I²C connectors
 
-[Atlas](../../atlas/README.md) / [Connector standard](../../../parts/connector_standard/README.md) / [I²C connectors](../../../parts/connector_standard_i2c/README.md)
+[Navigation](../../README.md) / [Connector standard](../../../parts/connector_standard/README.md) / [I²C connectors](../../../parts/connector_standard_i2c/README.md)
 
 Compare how plug-in sensor systems arrange data, clock, supply and return contacts.
 

@@ -19,7 +19,7 @@
 - [Bus channel](bus_channel/README.md)
 - [Dual channel](dual_channel/README.md)
 - [Dual i2c](dual_i2c/README.md)
-- [Gnss](gnss/README.md)
+- [GNSS](gnss/README.md)
 - [Reset](reset/README.md)
 - [UART](uart/README.md)
 <!-- block-examples:end -->

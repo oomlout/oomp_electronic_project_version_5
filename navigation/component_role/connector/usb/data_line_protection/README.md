@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # USB data-line protection device
 
-[Atlas](../../../../atlas/README.md) / [Component role](../../../../../parts/component_role/README.md) / [Connector circuitry](../../../../../parts/component_role_connector/README.md) / [USB connection](../../../../../parts/component_role_connector_usb/README.md) / [USB data-line protection device](../../../../../parts/component_role_connector_usb_data_line_protection/README.md)
+[Navigation](../../../../README.md) / [Component role](../../../../../parts/component_role/README.md) / [Connector circuitry](../../../../../parts/component_role_connector/README.md) / [USB connection](../../../../../parts/component_role_connector_usb/README.md) / [USB data-line protection device](../../../../../parts/component_role_connector_usb_data_line_protection/README.md)
 
 Diverts transient energy away from the data interface.
 

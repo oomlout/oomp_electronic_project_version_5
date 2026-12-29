@@ -9,6 +9,8 @@ Source · sparkfun · ecd2e3 · complete
 
 [Record](working.yaml) · [Analysis](../../../oomp_project_github_sparkfun_opto_isolator_breakout_spark_fun_opto_isolator_breakout_current/oomp_normalized/analysis/functional_blocks.yaml)
 
+Original format and interface labels · interface
+
 ## Inside this example
 
 Select a block number to see its numbered circuit example and source references.

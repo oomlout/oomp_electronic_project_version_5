@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Arduino Nano
 
-[Atlas](../../../atlas/README.md) / [Form factor](../../../../parts/form_factor/README.md) / [Arduino formats](../../../../parts/form_factor_arduino/README.md) / [Arduino Nano](../../../../parts/form_factor_arduino_nano/README.md)
+[Navigation](../../../README.md) / [Form factor](../../../../parts/form_factor/README.md) / [Arduino formats](../../../../parts/form_factor_arduino/README.md) / [Arduino Nano](../../../../parts/form_factor_arduino_nano/README.md)
 
 Compact boards and carriers using the paired Nano header rows.
 

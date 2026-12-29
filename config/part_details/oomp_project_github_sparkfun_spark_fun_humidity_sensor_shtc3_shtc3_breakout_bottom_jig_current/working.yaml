@@ -234,7 +234,7 @@ connector_overrides:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 23bd77e4ce4db2e031365accd25bb5a3ac38778b9e619cd73009cf807cec7a15
+  input_sha256: c24ab4b821152020e5fb7c9ebdd16647695b4febccf242abfe89b905d8b5ca19
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: dc43d4a92efb688a19f608e51f5737f7ba00967131c8effe5a984aaa35f38908
   units: mm
@@ -254,13 +254,6 @@ cad:
     side: front
     status: matched
     oomp_id: electronic_resistor_0603_330_ohm
-    candidate: null
-  - reference: BUTTON1
-    value: CAPSENSE_BUTTON_PAD_ONLY
-    footprint: working-import-fps:CAPSENSE_BUTTON_PADS_ONLY
-    side: front
-    status: unmatched
-    oomp_id: null
     candidate: null
   - reference: S4
     value: ''
@@ -290,13 +283,6 @@ cad:
     status: matched
     oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
     candidate: null
-  - reference: BUTTON2
-    value: CAPSENSE_BUTTON_PAD_ONLY
-    footprint: working-import-fps:CAPSENSE_BUTTON_PADS_ONLY
-    side: front
-    status: unmatched
-    oomp_id: null
-    candidate: null
   - reference: PT_FAIL0
     value: ''
     footprint: working-import-fps:LED-1206
@@ -308,8 +294,8 @@ cad:
     value: 74LVC4066
     footprint: working-import-fps:SO14
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_logic_quad_bilateral_switch_soic_14_nexperia_74lvc4066d_112
     candidate: null
   - reference: S3
     value: ''
@@ -378,8 +364,8 @@ cad:
     value: 74LVC4066
     footprint: working-import-fps:SO14
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_logic_quad_bilateral_switch_soic_14_nexperia_74lvc4066d_112
     candidate: null
   - reference: S2
     value: ''

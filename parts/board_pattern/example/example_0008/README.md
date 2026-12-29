@@ -1,0 +1,19 @@
+<!-- pattern-examples:start -->
+# teensyextender · example_0008
+
+[board_pattern](../../README.md) · [Compare examples](../README.md) · [Project](../../../oomp_project_github_adafruit_mcume_teensyextender_current/README.md#inside-the-board) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=164d24)
+
+[<img src="../../../oomp_project_github_adafruit_mcume_teensyextender_current/oomp_normalized/presentation/module_square.svg" width="540" alt="164d24 modules">](../../../oomp_project_github_adafruit_mcume_teensyextender_current/README.md#inside-the-board)
+
+Source · adafruit · 164d24 · partial
+
+[Record](working.yaml) · [Analysis](../../../oomp_project_github_adafruit_mcume_teensyextender_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+## Inside this example
+
+Select a block number to see its numbered circuit example and source references.
+
+| Function | Implementation | Blocks |
+|---|---|---|
+| [Removable](../../../../navigation/functional_block/memory/removable/README.md) | REF** · microSD_HC_Hirose_DM3D-SF | [B1](../../../functional_block_memory_removable/example/example_0007/README.md) |
+<!-- pattern-examples:end -->

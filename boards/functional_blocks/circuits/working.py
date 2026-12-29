@@ -302,7 +302,7 @@ def project(d, web):
             (ROOT / "config/functional_blocks/board_patterns.yaml").read_bytes()
         )
         pattern = next(
-            spec["path"] + [ex["vendor"]]
+            spec.get("source_path", spec["path"]) + [ex["vendor"]]
             for spec in specs
             for ex in spec.get("examples", [])
             if ex.get("source_pattern") == key

@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # USB-C CC termination resistor
 
-[Atlas](../../../../atlas/README.md) / [Component role](../../../../../parts/component_role/README.md) / [Connector circuitry](../../../../../parts/component_role_connector/README.md) / [USB connection](../../../../../parts/component_role_connector_usb/README.md) / [USB-C CC termination resistor](../../../../../parts/component_role_connector_usb_cc_termination_resistor/README.md)
+[Navigation](../../../../README.md) / [Component role](../../../../../parts/component_role/README.md) / [Connector circuitry](../../../../../parts/component_role_connector/README.md) / [USB connection](../../../../../parts/component_role_connector_usb/README.md) / [USB-C CC termination resistor](../../../../../parts/component_role_connector_usb_cc_termination_resistor/README.md)
 
 Biases a configuration channel for connection detection.
 

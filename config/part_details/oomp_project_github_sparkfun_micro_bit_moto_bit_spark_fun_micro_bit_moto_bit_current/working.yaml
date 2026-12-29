@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 18cd3510b19310988e3f1387db98e3044a9fcc59b5c979adcd41c9ba0c7ee13c
+  input_sha256: 1a1f88b2800903f957408187a8476edc51dd66f776bd58b9e81c838170cd98a2
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 8a597f332ab912575a5b3d277bf55afc9233b8570e972766e666d6b3e1e129e7
   units: mm
@@ -208,9 +208,9 @@ cad:
     value: 10uF
     footprint: working-import-fps:1210
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_capacitor_1210_10_micro_farad
+    status: matched
+    oomp_id: electronic_capacitor_1210_10_micro_farad
+    candidate: null
   - reference: J1
     value: POWER_JACKPTH_LOCK
     footprint: working-import-fps:POWER_JACK_PTH_LOCK
@@ -229,8 +229,8 @@ cad:
     value: TPS62172
     footprint: working-import-fps:WSON-8-PAD
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_power_management_buck_converter_3_3_volt_wson_8_texas_instruments_tps62172dsgr
     candidate: null
   - reference: C9
     value: 22uF
@@ -243,9 +243,9 @@ cad:
     value: 10uF
     footprint: working-import-fps:1210
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_capacitor_1210_10_micro_farad
+    status: matched
+    oomp_id: electronic_capacitor_1210_10_micro_farad
+    candidate: null
   - reference: D1
     value: RED
     footprint: working-import-fps:LED-0603

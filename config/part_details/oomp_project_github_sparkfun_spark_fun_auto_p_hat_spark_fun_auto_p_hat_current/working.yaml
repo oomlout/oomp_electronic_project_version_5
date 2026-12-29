@@ -44,7 +44,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 024bddc1fd54559c80f1daa231a8629398971adf85c2791bd545c5765f1a7c2f
+  input_sha256: f49d063a035e21d7da689c9f22a7d8c7af100162aa909dde3d65528d8f617ea6
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 4e3c1c81267de3d8865b5bcdc3e3c0c4ef0ea48963991945d58ea62919a50931
   units: mm
@@ -300,8 +300,8 @@ cad:
     value: PCA9685
     footprint: working-import-fps:TSSOP-28_4MM
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_driver_led_pwm_16_channel_tssop_28_nxp_pca9685pw_118
     candidate: null
   - reference: C19
     value: 1.0uF
@@ -771,20 +771,6 @@ cad:
     side: front
     status: matched
     oomp_id: electronic_resistor_0603_5100_ohm
-    candidate: null
-  - reference: TP8
-    value: ''
-    footprint: working-import-fps:PAD.03X.04
-    side: back
-    status: unmatched
-    oomp_id: null
-    candidate: null
-  - reference: TP7
-    value: ''
-    footprint: working-import-fps:PAD.03X.04
-    side: back
-    status: unmatched
-    oomp_id: null
     candidate: null
   status: ready
   width: 65.0508

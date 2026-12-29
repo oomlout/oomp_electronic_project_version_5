@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # FeatherWing
 
-[Atlas](../../../atlas/README.md) / [Form factor](../../../../parts/form_factor/README.md) / [Feather formats](../../../../parts/form_factor_feather/README.md) / [FeatherWing](../../../../parts/form_factor_feather_wing/README.md)
+[Navigation](../../../README.md) / [Form factor](../../../../parts/form_factor/README.md) / [Feather formats](../../../../parts/form_factor_feather/README.md) / [FeatherWing](../../../../parts/form_factor_feather_wing/README.md)
 
 An expansion board that mates with a Feather controller. Inspect stacking clearance.
 

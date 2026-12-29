@@ -92,6 +92,7 @@ def collect(d, circuit, title):
                 f"{x['basis'].capitalize()} association with {x['owner']} at {x['supply_pin']} on {x['rail']}",
                 block=bid,
             )
+    source_pattern = circuit.get("source_pattern", circuit["pattern"])
     text = title.upper()
     if re.search(r"\bFEATHER\s*WING\b", text):
         add("form_factor/feather/wing", None, "Project name indicates FeatherWing")
@@ -115,9 +116,9 @@ def collect(d, circuit, title):
                 None,
                 "Project name suggests this format. Check mechanical fit",
             )
-    if "MICROMOD" in text.replace(" ", "") or "micromod" in circuit["pattern"]:
+    if "MICROMOD" in text.replace(" ", "") or "micromod" in source_pattern:
         for key in ("processor", "carrier"):
-            if key.upper() in text or key in circuit["pattern"]:
+            if key.upper() in text or key in source_pattern:
                 add(
                     "form_factor/micromod/" + key,
                     None,
@@ -216,7 +217,7 @@ def collect(d, circuit, title):
                 if count == 40 and (
                     re.search("RASPBERRY|RPI", compact)
                     or (
-                        "raspberry_pi" in circuit["pattern"]
+                        "raspberry_pi" in source_pattern
                         and header.get("rows") == "dual_row"
                     )
                 ):

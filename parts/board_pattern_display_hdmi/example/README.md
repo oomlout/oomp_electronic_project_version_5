@@ -1,5 +1,5 @@
 <!-- pattern-examples:start -->
-# Hdmi examples
+# HDMI examples
 
 [Pattern](../README.md)
 

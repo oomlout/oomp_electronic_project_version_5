@@ -9,6 +9,8 @@ Source · sparkfun · b2418a · complete
 
 [Record](working.yaml) · [Analysis](../../../oomp_project_github_sparkfun_power_delivery_board_usb_c_spark_fun_stusb4500_usb_pd_current/oomp_normalized/analysis/functional_blocks.yaml)
 
+Original format and interface labels · usb
+
 ## Inside this example
 
 Select a block number to see its numbered circuit example and source references.

@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Programming connectors
 
-[Atlas](../../atlas/README.md) / [Connector standard](../../../parts/connector_standard/README.md) / [Programming connectors](../../../parts/connector_standard_programming/README.md)
+[Navigation](../../README.md) / [Connector standard](../../../parts/connector_standard/README.md) / [Programming connectors](../../../parts/connector_standard_programming/README.md)
 
 Pin arrangements used to attach a programmer or debugger.
 

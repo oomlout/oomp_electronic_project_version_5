@@ -8,7 +8,7 @@ import yaml
 
 from project_config import COMPONENT_PARTS, PAGES_URL, PROJECT_URL, ROOT
 from ..circuits.working import load_analysis, project, published
-from ..examples.working import lookup as registry
+from ..examples.working import canonical, lookup as registry
 
 CAT = ROOT / "report/functional_blocks/harvest/catalogue"
 OUT = ROOT / "report/functional_blocks/squares"
@@ -93,6 +93,8 @@ def main():
         boards=index,
         parts=components,
         designs=lookup,
+        renamed={path: canonical(path.split("/")) for path in lookup
+                 if not path.startswith("/".join(canonical(path.split("/"))) + "/")},
         examples={path: registry()[path.replace("/", "_")] for path in lookup},
         circuits=circuits,
         samples=featured,

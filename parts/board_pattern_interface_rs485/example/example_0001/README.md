@@ -9,6 +9,8 @@ Source · sparkfun · 542366 · partial
 
 [Record](working.yaml) · [Analysis](../../../oomp_project_github_sparkfun_rs_485_breakout_rs485_breakout_current/oomp_normalized/analysis/functional_blocks.yaml)
 
+Original format and interface labels · interface
+
 ## Inside this example
 
 Select a block number to see its numbered circuit example and source references.

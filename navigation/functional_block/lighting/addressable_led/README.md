@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Addressable led
+# Addressable LED
 
 [functional_block](../../README.md) / [lighting](../README.md) / [addressable_led](README.md)
 
@@ -7,6 +7,8 @@
 
 ## More specific functions
 
+- [Apa102](apa102/README.md)
 - [Sk6812](sk6812/README.md)
 - [Ws2812](ws2812/README.md)
+- [Ws2812b](ws2812b/README.md)
 <!-- block-examples:end -->

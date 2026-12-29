@@ -1,10 +1,10 @@
 <!-- pattern-examples:start -->
 # Led driver
 
-[board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [led_driver](../../navigation/board_pattern/power_converter/led_driver/README.md)
+[board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [converter](../../navigation/board_pattern/power/converter/README.md) / [led_driver](../../navigation/board_pattern/power/converter/led_driver/README.md)
 
 <!-- square:start -->
-[2 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/power_converter/led_driver/README.md) · [AI notes](README_AI.md)
+[2 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/power/converter/led_driver/README.md) · [AI notes](README_AI.md)
 
 [<img src="pattern.svg" width="390" alt="Led driver observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_pico_buck_pico_buck_current/oomp_normalized/presentation/module_square.svg" width="390" alt="60a77e board example">](example/example_0001/README.md)
 

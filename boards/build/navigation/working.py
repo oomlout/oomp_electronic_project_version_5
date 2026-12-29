@@ -10,7 +10,6 @@ from urllib.parse import unquote
 
 from boards.board_atlas.categories.working import definitions
 from boards.board_atlas.files import ROOT, digest, publish
-from boards.board_atlas.publish import FIELDS
 
 NAV = ROOT / "navigation"
 ARCHIVE = ROOT / "data_not_in_git/navigation_archive"
@@ -52,15 +51,6 @@ def required(project_pages):
         if (NAV / name / "CATALOGUE.md").is_file():
             pages.add(name + "/CATALOGUE.md")
     pages.update(p + "/README.md" for p in definitions())
-    pages.update(["atlas/README.md", "atlas/index.html"])
-    for field in FIELDS:
-        directory = "atlas/" + field + "/"
-        pages.add(directory + "README.md")
-        listing = (NAV / directory / "README.md").read_text(encoding="utf8")
-        leaves = set(re.findall(r"\]\((\d+\.md)#group-\d+\)", listing))
-        if not leaves:
-            raise ValueError("Empty atlas index " + field)
-        pages.update(directory + n for n in leaves)
     return pages
 
 
@@ -85,6 +75,14 @@ def generated(name, text):
         return (
             "[All header functions](../BY_FUNCTION.md)" in text
             and "| Signal access |" in text
+        )
+    # Recognize the retired report publisher on checkouts predating the move.
+    if name == "atlas/README.md":
+        return stripped.startswith("# OOMP board atlas") and "## Board lists and filters" in text
+    if name == "atlas/index.html":
+        return (
+            "<title>Board atlas · OOMP</title>" in text
+            and '<script type="application/json" id="data">' in text
         )
     if name.startswith("atlas/"):
         return (
@@ -147,7 +145,7 @@ def prune(nav, archive, expected):
     targets = {}
     with ThreadPoolExecutor(8) as pool:
         for name, sha, links in pool.map(
-            read, sorted(n for n in files if n.endswith(".md"))
+            read, sorted(n for n in files if n.endswith(".md") or n == "atlas/index.html")
         ):
             if sha:
                 candidates[name] = sha

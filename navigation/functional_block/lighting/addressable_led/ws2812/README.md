@@ -5,7 +5,7 @@
 
 [Part record](../../../../../parts/functional_block_lighting_addressable_led_ws2812/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-## [Examples · 99](../../../../../parts/functional_block_lighting_addressable_led_ws2812/example/README.md)
+## [Examples · 101](../../../../../parts/functional_block_lighting_addressable_led_ws2812/example/README.md)
 
 - [example_0001](../../../../../parts/functional_block_lighting_addressable_led_ws2812/example/example_0001/README.md) · Adafruit Matrix Portal S3 · B31
 - [example_0002](../../../../../parts/functional_block_lighting_addressable_led_ws2812/example/example_0002/README.md) · Adafruit Proto Tripler Pi Cowbell · B25

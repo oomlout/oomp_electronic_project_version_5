@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Reset bias resistor
 
-[Atlas](../../../atlas/README.md) / [Component role](../../../../parts/component_role/README.md) / [Reset and programming](../../../../parts/component_role_programming/README.md) / [Reset bias resistor](../../../../parts/component_role_programming_reset_bias_resistor/README.md)
+[Navigation](../../../README.md) / [Component role](../../../../parts/component_role/README.md) / [Reset and programming](../../../../parts/component_role_programming/README.md) / [Reset bias resistor](../../../../parts/component_role_programming_reset_bias_resistor/README.md)
 
 Sets the reset line's resting voltage.
 

@@ -1,0 +1,166 @@
+# Titles and scope for sensor subcategories in pattern_membership.yaml.
+sensor/environmental/air_quality:
+  description: Compare indoor air-quality and volatile compound sensing. An estimated CO₂ equivalent is not a direct
+    CO₂ measurement.
+  title: Air quality
+sensor/environmental/airflow:
+  description: Measure air movement through the sensing region.
+  title: Airflow
+sensor/environmental/atmospheric_pressure:
+  description: Compare barometers and altimeters. Check the pressure range and whether the board exposes a pressure port.
+  title: Atmospheric pressure
+sensor/environmental/carbon_dioxide:
+  description: CO₂ sensing, including modules with a separate humidity or temperature reference.
+  title: Carbon dioxide
+sensor/environmental/fluid_pressure:
+  description: Pressure applied through a port or medium. Check the mechanical connection and full-scale range.
+  title: Fluid pressure
+sensor/environmental/humidity:
+  description: Relative humidity is the main measurement. Temperature is often available from the same device.
+  title: Humidity
+sensor/environmental/lightning:
+  description: Detect signatures of lightning events in the surrounding environment.
+  title: Lightning detection
+sensor/environmental/multi_parameter:
+  description: Compare boards that combine several ambient measurements such as pressure, humidity, temperature and gas
+    response.
+  title: Multi-parameter environment
+sensor/environmental/particulate_matter:
+  description: Airborne particle sensing. Check the module interface and whether the sensing head is supplied.
+  title: Particulate matter
+sensor/environmental/weather:
+  description: Weather monitoring platforms combining environmental measurements and external connections.
+  title: Weather
+sensor/gas/alcohol:
+  description: Nominal sensing target. Responses can overlap across gases. Check the fitted sensor and its calibration.
+  title: Alcohol
+sensor/gas/ammonia:
+  description: Nominal sensing target. Responses can overlap across gases. Check the fitted sensor and its calibration.
+  title: Ammonia
+sensor/gas/carbon_monoxide:
+  description: Nominal sensing target. Responses can overlap across gases. Check the fitted sensor and its calibration.
+  title: Carbon monoxide
+sensor/gas/combustible:
+  description: Nominal sensing target. Responses can overlap across gases. Check the fitted sensor and its calibration.
+  title: Combustible gases
+sensor/gas/formaldehyde:
+  description: Nominal sensing target. Responses can overlap across gases. Check the fitted sensor and its calibration.
+  title: Formaldehyde
+sensor/gas/hydrogen:
+  description: Nominal sensing target. Responses can overlap across gases. Check the fitted sensor and its calibration.
+  title: Hydrogen
+sensor/gas/hydrogen_sulfide:
+  description: Nominal sensing target. Responses can overlap across gases. Check the fitted sensor and its calibration.
+  title: Hydrogen sulfide
+sensor/gas/multi_gas:
+  description: Nominal sensing target. Responses can overlap across gases. Check the fitted sensor and its calibration.
+  title: Multiple gases
+sensor/gas/nitrogen_dioxide:
+  description: Nominal sensing target. Responses can overlap across gases. Check the fitted sensor and its calibration.
+  title: Nitrogen dioxide
+sensor/gas/ozone:
+  description: Nominal sensing target. Responses can overlap across gases. Check the fitted sensor and its calibration.
+  title: Ozone
+sensor/gas/volatile_organic_compounds:
+  description: Nominal sensing target. Responses can overlap across gases. Check the fitted sensor and its calibration.
+  title: Volatile organic compounds
+sensor/heart_rate/optical:
+  description: Optical pulse sensing using light emitters and photodetection.
+  title: Optical pulse
+sensor/magnetic/compass:
+  description: Compare heading sensors and boards combining magnetic field with tilt information.
+  title: Compass
+sensor/magnetic/field:
+  description: Compare magnetometers and three-axis magnetic field measurements.
+  title: Magnetic field
+sensor/magnetic/hall_switch:
+  description: Provide a switching output in response to a magnetic field.
+  title: Hall switch
+sensor/magnetic/imaging:
+  description: Sample a spatial array of Hall elements through multiplexers and an ADC.
+  title: Magnetic imaging
+sensor/magnetic/linear_hall:
+  description: Provide an analogue output that varies with magnetic field.
+  title: Linear Hall effect
+sensor/moisture/soil:
+  description: Compare sensor electrodes and soil moisture interfaces.
+  title: Soil moisture
+sensor/motion/acceleration:
+  description: Measure changes in acceleration, including tilt and vibration applications.
+  title: Acceleration
+sensor/motion/angle:
+  description: Measure shaft position or inclination.
+  title: Angle
+sensor/motion/angular_velocity:
+  description: Use a gyroscope to measure rotation rate.
+  title: Angular velocity
+sensor/motion/imu:
+  description: Compare multi-axis motion instruments that combine several sensor types.
+  title: Inertial measurement
+sensor/motion/imu/nine_axis:
+  description: Compare motion assemblies combining accelerometer, gyroscope and magnetic field data.
+  title: Nine-axis IMU
+sensor/motion/imu/six_axis:
+  description: Compare acceleration and angular rate measurements on three axes each.
+  title: Six-axis IMU
+sensor/motion/orientation:
+  description: Compare boards providing orientation or sensor fusion.
+  title: Orientation
+sensor/motion/presence:
+  description: Detect movement within the field of a passive infrared sensor.
+  title: Motion detection
+sensor/optical/ambient_light:
+  description: Compare light level measurements and analogue light-sensitive outputs.
+  title: Ambient light
+sensor/optical/colour:
+  description: Measure colour channels or tristimulus values.
+  title: Colour
+sensor/optical/distance:
+  description: Compare optical ranging techniques and their measurement fields.
+  title: Distance
+sensor/optical/distance/time_of_flight:
+  description: Estimate distance from the flight time of emitted light. Compare single-zone and multi-zone sensing.
+  title: Time of flight
+sensor/optical/gesture:
+  description: Detect movement or direction from optical signals. These designs may also expose colour or proximity.
+  title: Gesture
+sensor/optical/infrared:
+  description: Infrared receivers and presence detectors. Temperature-only instruments are grouped by the quantity they
+    measure.
+  title: Infrared
+sensor/optical/infrared/presence:
+  description: Detect human presence or movement from infrared radiation.
+  title: Infrared presence
+sensor/optical/infrared/receiver:
+  description: Receive or demodulate infrared signals.
+  title: Infrared receiver
+sensor/optical/interrupter:
+  description: Detect an object breaking the optical path between emitter and receiver.
+  title: Beam interruption
+sensor/optical/proximity:
+  description: Detect nearby objects. These examples can combine proximity with ambient light or colour.
+  title: Proximity
+sensor/optical/reflective:
+  description: Use reflected light for line following, encoders or obstacle sensing.
+  title: Reflective sensing
+sensor/optical/spectral:
+  description: Compare measurements across multiple wavelength bands.
+  title: Spectral sensing
+sensor/optical/ultraviolet:
+  description: Compare UV-sensitive and UV index boards. Check whether the reported quantity is measured or estimated.
+  title: Ultraviolet
+sensor/temperature/contact:
+  description: Compare local temperature sensors with analogue or digital outputs.
+  title: Contact temperature
+sensor/temperature/infrared:
+  description: Measure target temperature without contact.
+  title: Infrared temperature
+sensor/temperature/rtd:
+  description: Read a resistive temperature probe through a dedicated interface.
+  title: Resistance temperature detector
+sensor/temperature/thermal_array:
+  description: Map temperatures over a grid of infrared sensing elements.
+  title: Thermal array
+sensor/temperature/thermocouple:
+  description: Read an external thermocouple. Compare supported probe types and compensation.
+  title: Thermocouple

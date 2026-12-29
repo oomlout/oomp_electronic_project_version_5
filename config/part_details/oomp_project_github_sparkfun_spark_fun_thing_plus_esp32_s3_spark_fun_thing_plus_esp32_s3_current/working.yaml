@@ -55,7 +55,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 5e6428f5817f8e07a1ab13c9931c86ee54f8d98cec28f96d0f6018f54f4f11a7
+  input_sha256: aea0d52820d772bebc4d37a7b7f4f629ce34cecea18ed87a539948de61ab69c8
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 38dbc5e1b5ebdc0f622ec8591afb2f30244c49ccfe7c8545d302fa5eb0cce3fc
   units: mm
@@ -80,8 +80,8 @@ cad:
     value: MAX17048
     footprint: SparkFun-Semiconductor-Standard:DFN-8
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10
     candidate: null
   - reference: D4
     value: Yellow
@@ -356,13 +356,6 @@ cad:
     status: matched
     oomp_id: electronic_resistor_0402_330_ohm
     candidate: null
-  - reference: TP2
-    value: 1.0mm
-    footprint: SparkFun-Connector:TestPoint-1.0mm
-    side: back
-    status: unmatched
-    oomp_id: null
-    candidate: null
   - reference: R5
     value: 10k
     footprint: SparkFun-Resistor:R_0402_1005Metric
@@ -397,13 +390,6 @@ cad:
     side: back
     status: matched
     oomp_id: electronic_resistor_0402_10000_ohm
-    candidate: null
-  - reference: TP1
-    value: 1.0mm
-    footprint: SparkFun-Connector:TestPoint-1.0mm
-    side: back
-    status: unmatched
-    oomp_id: null
     candidate: null
   - reference: C4
     value: 10uF

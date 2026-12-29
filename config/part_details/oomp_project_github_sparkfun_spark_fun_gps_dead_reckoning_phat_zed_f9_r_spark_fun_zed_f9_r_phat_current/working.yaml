@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: ff8f87ec94d192f21122e01a4285582ff2fac84129180015b82b4461ff8499c6
+  input_sha256: 91c8268260c56b9a914af742acd400b4168bfb757440c7bfefad195d131ca7a8
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 180da3e4ee6a1cd5fde1b77b28c9ab848682c3df35b662f2c5e975aebefb8b6e
   units: mm
@@ -77,7 +77,7 @@ cad:
     side: front
     status: unmatched
     oomp_id: null
-    candidate: electronic_diode_schottky_sod_323
+    candidate: electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115
   - reference: R13
     value: 2.2k
     footprint: working-import-fps:0603
@@ -131,9 +131,9 @@ cad:
     value: '910'
     footprint: working-import-fps:0603
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0603_910_ohm
+    status: matched
+    oomp_id: electronic_resistor_0603_910_ohm
+    candidate: null
   - reference: C9
     value: 2.2uF
     footprint: working-import-fps:0402-TIGHT
@@ -341,9 +341,9 @@ cad:
     value: '910'
     footprint: working-import-fps:0603
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0603_910_ohm
+    status: matched
+    oomp_id: electronic_resistor_0603_910_ohm
+    candidate: null
   - reference: R10
     value: 2.2k
     footprint: working-import-fps:0603

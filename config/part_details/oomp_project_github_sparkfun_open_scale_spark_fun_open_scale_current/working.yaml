@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: d4feb9343f8153bd898fc8ebd3e8b9067a2e9ce94b3df87a143115bd25d8d207
+  input_sha256: e41ca8e7cb050ebc21687929ea45400efb05b3e374834255662b141d75076fe4
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 4d4c519ac63684e7d4ace36bc38dafd683d178ec882719664bd2c7acbd5ad35b
   units: mm
@@ -236,8 +236,8 @@ cad:
     value: FT231XS
     footprint: working-import-fps:SSOP20_L
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_interface_usb_uart_full_handshake_ssop_20_ftdi_ft231xs_r
     candidate: null
   - reference: JP3
     value: Load
@@ -369,9 +369,9 @@ cad:
     value: 10uF
     footprint: working-import-fps:EIA3216
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt
+    status: matched
+    oomp_id: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj
+    candidate: null
   - reference: C1
     value: 0.1uF
     footprint: working-import-fps:0603-CAP
@@ -421,13 +421,6 @@ cad:
     status: matched
     oomp_id: electronic_led_1206_yellow
     candidate: null
-  - reference: JP6
-    value: JUMPER-PAD-3-2OF3_NC_BY_PASTE
-    footprint: working-import-fps:PAD-JUMPER-3-2OF3_NC_BY_PASTE_YES_SILK_FULL_BOX
-    side: front
-    status: unmatched
-    oomp_id: null
-    candidate: null
   - reference: R10
     value: 10K
     footprint: working-import-fps:0603-RES
@@ -439,8 +432,8 @@ cad:
     value: TMP102
     footprint: working-import-fps:SOT563
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_sensor_temperature_sot_563_texas_instruments_tmp102aidrlr
     candidate: null
   - reference: J4
     value: LL
@@ -455,13 +448,6 @@ cad:
     side: front
     status: matched
     oomp_id: electronic_capacitor_0603_100_nano_farad
-    candidate: null
-  - reference: SJ2
-    value: JUMPER-PAD-2-NC_BY_PASTE
-    footprint: working-import-fps:PAD-JUMPER-2-NC_BY_PASTE_YES_SILK
-    side: front
-    status: unmatched
-    oomp_id: null
     candidate: null
   - reference: JP11
     value: Screw Terminals

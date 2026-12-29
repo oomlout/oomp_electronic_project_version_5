@@ -1,12 +1,12 @@
 <!-- pattern-examples:start -->
-# Analog switch
+# Switch
 
-[board_pattern](../../navigation/board_pattern/README.md) / [analog_switch](../../navigation/board_pattern/analog_switch/README.md)
+[board_pattern](../../navigation/board_pattern/README.md) / [analog](../../navigation/board_pattern/analog/README.md) / [switch](../../navigation/board_pattern/analog/switch/README.md)
 
 <!-- square:start -->
-[3 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/analog_switch/README.md) · [AI notes](README_AI.md)
+[3 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/analog/switch/README.md) · [AI notes](README_AI.md)
 
-[<img src="pattern.svg" width="390" alt="Analog switch observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_adg729_dual_1_to_4_analog_matrix_switch_pcb_adafruit_adg729_dual_1_to_4_analog_switch_current/oomp_normalized/presentation/module_square.svg" width="390" alt="4fa532 board example">](example/example_0001/README.md)
+[<img src="pattern.svg" width="390" alt="Switch observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_adg729_dual_1_to_4_analog_matrix_switch_pcb_adafruit_adg729_dual_1_to_4_analog_switch_current/oomp_normalized/presentation/module_square.svg" width="390" alt="4fa532 board example">](example/example_0001/README.md)
 
 <!-- square:end -->
 

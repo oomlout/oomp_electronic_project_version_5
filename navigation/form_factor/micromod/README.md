@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # MicroMod
 
-[Atlas](../../atlas/README.md) / [Form factor](../../../parts/form_factor/README.md) / [MicroMod](../../../parts/form_factor_micromod/README.md)
+[Navigation](../../README.md) / [Form factor](../../../parts/form_factor/README.md) / [MicroMod](../../../parts/form_factor_micromod/README.md)
 
 A processor card and carrier use opposite sides of the MicroMod connection.
 

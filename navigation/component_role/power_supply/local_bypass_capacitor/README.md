@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Local bypass capacitor
 
-[Atlas](../../../atlas/README.md) / [Component role](../../../../parts/component_role/README.md) / [Supply and bypass](../../../../parts/component_role_power_supply/README.md) / [Local bypass capacitor](../../../../parts/component_role_power_supply_local_bypass_capacitor/README.md)
+[Navigation](../../../README.md) / [Component role](../../../../parts/component_role/README.md) / [Supply and bypass](../../../../parts/component_role_power_supply/README.md) / [Local bypass capacitor](../../../../parts/component_role_power_supply_local_bypass_capacitor/README.md)
 
 Stores charge near an IC supply pin. Proximity suggests an association but cannot prove design intent.
 

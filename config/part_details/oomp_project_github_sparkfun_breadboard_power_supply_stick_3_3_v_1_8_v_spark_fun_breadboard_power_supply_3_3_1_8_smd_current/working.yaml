@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: c4a3b53f5958240fa03cb8fcfc38b2c06c675395c6e24778ec707e3ba432c739
+  input_sha256: d39993d20360ab6ec14362585ea48bdccf58f7c49dfe4a99cfa2abc1f8e7e4cc
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: a4d667cbec0de5786b3361c14fcf63cb85f24084c257fa1c27d79db9915c0786
   units: mm
@@ -96,9 +96,9 @@ cad:
     value: '287'
     footprint: 0603-RES
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0603_287_ohm
+    status: matched
+    oomp_id: electronic_resistor_0603_287_ohm
+    candidate: null
   - reference: U1
     value: V_REG_317SMD
     footprint: SOT223
@@ -145,8 +145,8 @@ cad:
     value: On/Off
     footprint: AYZ0202
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
     candidate: null
   - reference: J1
     value: POWER_JACKOVERPASTE_REDBOARD_0603
@@ -189,14 +189,14 @@ cad:
     side: front
     status: unmatched
     oomp_id: null
-    candidate: null
+    candidate: electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
   - reference: R2
     value: '105'
     footprint: 0603-RES
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0603_105_ohm
+    status: matched
+    oomp_id: electronic_resistor_0603_105_ohm
+    candidate: null
   - reference: JP5
     value: ''
     footprint: 1X02

@@ -54,7 +54,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: bfa61cf9c9fa542a676b2a8202c69cb1ec277028861ca308d99d8ec923069a24
+  input_sha256: a61e2f3fcebc5c6742defd05321d462be15b1fb8d74b574744e5a6d3fd167f83
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 8ebd7d6693c532b9fc12e30b66ae3d32fc6333eed120b24ad4921ef7bebac51d
   units: mm
@@ -65,8 +65,8 @@ cad:
     value: AP3012
     footprint: SparkFun-Semiconductor-Standard:SOT23-5
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_power_management_boost_converter_adjustable_sot_23_5_diodes_incorporated_ap3012ktr_g1
     candidate: null
   - reference: R10
     value: 10k
@@ -128,9 +128,9 @@ cad:
     value: 549k
     footprint: SparkFun-Resistor:R_0603_1608Metric
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0603_549000_ohm
+    status: matched
+    oomp_id: electronic_resistor_0603_549000_ohm
+    candidate: null
   - reference: R5
     value: 2.2k
     footprint: SparkFun-Resistor:R_0603_1608Metric
@@ -191,9 +191,9 @@ cad:
     value: PMEG4005EJ
     footprint: SparkFun-Semiconductor-Standard:SOD-323
     side: front
-    status: matched
-    oomp_id: electronic_diode_schottky_sod_323_bat54w
-    candidate: null
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115
   - reference: R1
     value: 18k
     footprint: SparkFun-Resistor:R_0603_1608Metric
@@ -205,22 +205,15 @@ cad:
     value: 2.1k
     footprint: SparkFun-Resistor:R_0603_1608Metric
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0603_2100_ohm
+    status: matched
+    oomp_id: electronic_resistor_0603_2100_ohm
+    candidate: null
   - reference: C2
     value: 1.0uF
     footprint: SparkFun-Capacitor:C_0603_1608Metric
     side: front
     status: matched
     oomp_id: electronic_capacitor_0603_1_micro_farad
-    candidate: null
-  - reference: TP1
-    value: 1.0mm
-    footprint: SparkFun-Connector:TestPoint-1.0mm
-    side: back
-    status: unmatched
-    oomp_id: null
     candidate: null
   status: ready
   width: 34.29

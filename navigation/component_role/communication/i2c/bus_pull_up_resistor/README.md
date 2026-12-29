@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # I²C bus pull-up resistor
 
-[Atlas](../../../../atlas/README.md) / [Component role](../../../../../parts/component_role/README.md) / [Bus configuration](../../../../../parts/component_role_communication/README.md) / [I²C configuration](../../../../../parts/component_role_communication_i2c/README.md) / [I²C bus pull-up resistor](../../../../../parts/component_role_communication_i2c_bus_pull_up_resistor/README.md)
+[Navigation](../../../../README.md) / [Component role](../../../../../parts/component_role/README.md) / [Bus configuration](../../../../../parts/component_role_communication/README.md) / [I²C configuration](../../../../../parts/component_role_communication_i2c/README.md) / [I²C bus pull-up resistor](../../../../../parts/component_role_communication_i2c_bus_pull_up_resistor/README.md)
 
 Returns an open-drain bus line to its high state.
 

@@ -9,6 +9,8 @@ Source · adafruit · 82a7cf · complete
 
 [Record](working.yaml) · [Analysis](../../../oomp_project_github_adafruit_adafruit_txb0104_level_shifter_breakout_pcb_adafruit_txb0104_current/oomp_normalized/analysis/functional_blocks.yaml)
 
+Original format and interface labels · interface
+
 ## Inside this example
 
 Select a block number to see its numbered circuit example and source references.

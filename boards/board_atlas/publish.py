@@ -5,7 +5,7 @@ from html import escape
 import io
 import json
 from pathlib import Path
-from .files import INDEX, NAV, REPORT, STATUS, encode, publish
+from .files import INDEX, REPORT, STATUS, encode, publish
 from .survey import AXES, STATES
 
 FIELDS = ("manufacturer", "board_pattern", "block_part_id", "interface", "connector_standard", "form_factor", "component_role", "component", "function", "orientation", "complexity", "gaps")
@@ -42,7 +42,7 @@ def reports(rows):
     totals["Outline overlays not applicable"] = sum(
         r["applicability"].get("outline_overlay") == "not applicable" for r in rows)
     publish(REPORT/"summary.json", encode(dict(boards=len(rows), coverage=totals, status=counts))+"\n")
-    lines = ["# Documentation survey", "", "[Atlas](../../navigation/atlas/README.md) · [CSV](boards.csv) · "
+    lines = ["# Documentation survey", "", "[Browse boards](catalogue.md) · [CSV](boards.csv) · "
              "[Full evidence](boards.json) · [Counts](summary.json) · [Pilot contact sheet](contact.png)", "",
              f"{len(rows):,} boards. Verification is limited to the stated document or identity check. "
              "The survey cannot establish circuit correctness, manufacturability or human approval.", "",
@@ -71,7 +71,7 @@ def browse(rows, field, title):
         tags = value if isinstance(value, list) else [value]
         for tag in tags or ([] if field == "block_part_id" else ["Unresolved"]):
             groups[tag].append(row)
-    index = [f"# {title}", "", "[Atlas](../README.md) · [Search](../index.html)", "",
+    index = [f"# {title}", "", "[Catalogue](../catalogue.md) · [Search](../index.html)", "",
              "Function provenance follows MCP. Interface, form and complexity are inferred. "
              "Manufacturer uses repository ownership. Component groups prefer matched IDs, then values or footprints.", ""]
     if not groups:
@@ -94,7 +94,7 @@ def browse(rows, field, title):
                 more = f" · [OOMP part](https://oom.lt/{name})"
             index.append(f"- [{md(name)}]({len(batches):03}.md#{anchor}) · {start+1}–{start+len(subset)} of {len(members)}"+more)
     for i, batch in enumerate(batches, 1):
-        lines = [f"# {title}", "", "[All groups](README.md) · [Atlas](../README.md)", "",
+        lines = [f"# {title}", "", "[All groups](README.md) · [Catalogue](../catalogue.md)", "",
                  "Interface, form and complexity are inferred. Manufacturer is the repository owner.", ""]
         for anchor, name, subset in batch:
             lines += [f'<a id="{anchor}"></a>', "", f"## {md(name)}", "",
@@ -105,31 +105,31 @@ def browse(rows, field, title):
                 lines.append(f"| [{md(r['title'])}](../../../parts/{r['id']}/README.md) | {md(r['manufacturer'])} | "
                              f"{md(r['revision'])} | {r['components']} | {r['pins']} | {bounds} | {r['function_source']} |")
             lines.append("")
-        publish(NAV/field/f"{i:03}.md", "\n".join(lines))
-    publish(NAV/field/"README.md", "\n".join(index)+"\n")
+        publish(REPORT/field/f"{i:03}.md", "\n".join(lines))
+    publish(REPORT/field/"README.md", "\n".join(index)+"\n")
     return len(groups)
 
 
 def catalogue(rows):
     rows = sorted(rows, key=lambda r: (r["title"].casefold(), r["id"]))
     lines = ["# OOMP board atlas", "", f"[Search and compare {len(rows):,} boards offline](index.html) · "
-             "[Documentation coverage](../../report/board_atlas/README.md) · [Terra guide](../../boards/board_atlas/README.md)",
+             "[Documentation coverage](README.md) · [Terra guide](../../boards/board_atlas/README.md)",
              "", "Open index.html in a local checkout. Search includes component IDs and board revisions. "
              "Manufacturer uses the source owner. Function tags retain MCP provenance. Interfaces, complexity and form factors are inferred.",
              "", "## Browse by design question", "",
              "| Question | Part family | Example |","|---|---|---|",
-             "| What kind of board is this? | [Board pattern](../board_pattern/README.md) | [I²C sensor breakout](../../parts/board_pattern_sensor_breakout_i2c/README.md) |",
-             "| Which circuit does the work? | [Functional block](../functional_block/README.md) | [Linear regulator](../../parts/functional_block_power_supply_linear_regulator/README.md) |",
-             "| How does it communicate? | [Interface](../interface/README.md) | [I²C](../../parts/interface_digital_i2c/README.md) |",
-             "| Which footprint does it fit? | [Form factor](../form_factor/README.md) | [Arduino Uno](../../parts/form_factor_arduino_uno/README.md) |",
-             "| How are the contacts arranged? | [Connector standard](../connector_standard/README.md) | [Qwiic](../../parts/connector_standard_i2c_qwiic/README.md) |",
-             "| Why is this component here? | [Component role](../component_role/README.md) | [Input bypass](../../parts/component_role_power_supply_input_bypass_capacitor/README.md) |",
-             "", "[![Examples of the four part families](../../report/board_atlas/categories.png)](../../report/board_atlas/categories.png)",
+             "| What kind of board is this? | [Board pattern](../../navigation/board_pattern/README.md) | [Environmental sensor](../../parts/board_pattern_sensor_environmental/README.md) |",
+             "| Which circuit does the work? | [Functional block](../../navigation/functional_block/README.md) | [Linear regulator](../../parts/functional_block_power_supply_linear_regulator/README.md) |",
+             "| How does it communicate? | [Interface](../../navigation/interface/README.md) | [I²C](../../parts/interface_digital_i2c/README.md) |",
+             "| Which footprint does it fit? | [Form factor](../../navigation/form_factor/README.md) | [Arduino Uno](../../parts/form_factor_arduino_uno/README.md) |",
+             "| How are the contacts arranged? | [Connector standard](../../navigation/connector_standard/README.md) | [Qwiic](../../parts/connector_standard_i2c_qwiic/README.md) |",
+             "| Why is this component here? | [Component role](../../navigation/component_role/README.md) | [Input bypass](../../parts/component_role_power_supply_input_bypass_capacitor/README.md) |",
+             "", "[![Examples of the four part families](categories.png)](categories.png)",
              "", "## Board lists and filters", ""]
     for field, label in zip(FIELDS, LABELS):
         n = browse(rows, field, label)
         lines.append(f"- [{label}]({field}/README.md) · {n:,} groups")
-    lines += ["", "## Drawing pilot", "", "[All pages](../../report/board_atlas/contact.png)", "",
+    lines += ["", "## Drawing pilot", "", "[All pages](contact.png)", "",
               "| Guide | Board | Evidence |", "|---|---|---|"]
     terms = {e["id"]: e["_terms"] for e in json.loads(INDEX.read_bytes())["boards"]}
     public = []
@@ -145,6 +145,6 @@ def catalogue(rows):
         item["values"] = [v for v in terms[r["id"]] if ":" not in v and not v.startswith("electronic_")]
         item["assets"] = dict(assets, status=STATUS)
         public.append(item)
-    publish(NAV/"README.md", "\n".join(lines)+"\n")
+    publish(REPORT/"catalogue.md", "\n".join(lines)+"\n")
     template = Path(__file__).with_name("catalogue.html").read_text("utf8")
-    publish(NAV/"index.html", template.replace("__DATA__", encode(public).replace("<", "\\u003c")))
+    publish(REPORT/"index.html", template.replace("__DATA__", encode(public).replace("<", "\\u003c")))

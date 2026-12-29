@@ -68,6 +68,17 @@ def records():
             check(set(ex['blocks'])<=modules,key)
             for n in range(1,len(path)+1):
                 table['_'.join(path[:n])]['examples'].append(ex)
+    # Reviewed examples describe only a subset of the published hierarchy.
+    from .classification.working import membership
+    paths = membership().values()
+    for name, record in table.items():
+        path = [record[f"taxonomy_{i}"] for i in range(1, 16) if record.get(f"taxonomy_{i}")]
+        n = len(path)
+        rows = [p for p in paths if p[:n] == path]
+        check(rows, name)
+        record["children"] = sorted({"_".join(p[:n+1]) for p in rows if len(p) > n})
+        record["board_count"] = len(rows)
+        record["example_count"] = sum(len(p) == n for p in rows)
     return table
 
 

@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: 3fe881a8207597628b62863593e5266498e9eae7171df3a8ef1e04f28564399b
+  input_sha256: d621d81579cc092358d89cd2ecd26aafe212b1b293a969f0a6e844eb2c537334
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 83e4b4fa696b9a8d96c3c48229f1ff930d80ed72f54653058c404337879d8077
   units: mm
@@ -194,8 +194,8 @@ cad:
     value: AP3012
     footprint: working-import-fps:SOT23-5
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_power_management_boost_converter_adjustable_sot_23_5_diodes_incorporated_ap3012ktr_g1
     candidate: null
   - reference: R4
     value: 100k
@@ -231,13 +231,6 @@ cad:
     side: front
     status: matched
     oomp_id: electronic_capacitor_0603_4_7_micro_farad
-    candidate: null
-  - reference: TP1
-    value: 12V
-    footprint: working-import-fps:PAD.03X.03
-    side: back
-    status: unmatched
-    oomp_id: null
     candidate: null
   status: ready
   width: 25.4

@@ -43,7 +43,7 @@ source:
 
 # BEGIN generated CAD (edit connector_overrides above this line)
 cad:
-  input_sha256: de289e56b61d48cd61a4aa9782bba1617c3f3e8b1d34cb482072998f50f7ea88
+  input_sha256: af71f1f6419cfa96f375fb0572f7b511576562fac60f8ee27018f4c934c450ff
   pcb: original_converted/working.kicad_pcb
   pcb_sha256: 41d9560fc2757feca15d5b7beed0bb500ce5110a4aef0f256a6469a2c46e2411
   units: mm
@@ -56,7 +56,7 @@ cad:
     side: front
     status: unmatched
     oomp_id: null
-    candidate: electronic_diode_schottky_sod_323
+    candidate: electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g
   - reference: L1
     value: 252012CDMCDDS-2R2MC
     footprint: working-import-fps:INDUCTOR_TAIYOYUDEN_NRH2412T
@@ -84,7 +84,7 @@ cad:
     side: front
     status: unmatched
     oomp_id: null
-    candidate: electronic_diode_schottky_sod_323
+    candidate: electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g
   - reference: C3
     value: 22uF
     footprint: working-import-fps:0805-NO
@@ -145,9 +145,9 @@ cad:
     value: 453K
     footprint: working-import-fps:_0402NO
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0402_453000_ohm
+    status: matched
+    oomp_id: electronic_resistor_0402_453000_ohm
+    candidate: null
   - reference: R20
     value: '600'
     footprint: working-import-fps:_0402NO
@@ -159,8 +159,8 @@ cad:
     value: BQ25185
     footprint: working-import-fps:WSON10
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_power_management_single_cell_linear_battery_charger_wson_10_texas_instruments_bq25185dlhr
     candidate: null
   - reference: R13
     value: 10K
@@ -201,9 +201,9 @@ cad:
     value: USB C
     footprint: working-import-fps:USB_C_CUSB31-CFM2AX-01-X
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_connector_usb_c_surface_mount_16_pin
+    status: matched
+    oomp_id: electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12
+    candidate: null
   - reference: R6
     value: 5.1K
     footprint: working-import-fps:_0402NO
@@ -215,9 +215,9 @@ cad:
     value: 13K
     footprint: working-import-fps:_0402NO
     side: front
-    status: unmatched
-    oomp_id: null
-    candidate: electronic_resistor_0402_13000_ohm
+    status: matched
+    oomp_id: electronic_resistor_0402_13000_ohm
+    candidate: null
   - reference: C4
     value: 22uF
     footprint: working-import-fps:0805-NO
@@ -236,8 +236,8 @@ cad:
     value: TLV62569
     footprint: working-import-fps:SOT23-5
     side: front
-    status: unmatched
-    oomp_id: null
+    status: matched
+    oomp_id: electronic_ic_power_management_buck_converter_adjustable_sot_23_5_texas_instruments_tlv62569dbvr
     candidate: null
   - reference: C5
     value: 22uF
