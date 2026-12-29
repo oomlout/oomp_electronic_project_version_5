@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/matthewlai/WiredHut.git
+upstream_commit: 4069e2f66f0b599333a93f7cbb159d4dd55c0648
+upstream_ref: 4069e2f66f0b599333a93f7cbb159d4dd55c0648
+upstream_design: hardware/temp_sensor/temp_sensor
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/matthewlai/WiredHut/4069e2f66f0b599333a93f7cbb159d4dd55c0648/hardware/temp_sensor/temp_sensor.kicad_pcb
+  sha256: 91b7e42d32cf186ee70b6008dd19e0116697aabf8ba29359ec27bc7477669ad2
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/matthewlai/WiredHut/4069e2f66f0b599333a93f7cbb159d4dd55c0648/hardware/temp_sensor/temp_sensor.sch
+  sha256: 3c653b7f2070108c6ce63597bec22140fa900b953ea539477f3f4a6184516381
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/matthewlai/WiredHut/4069e2f66f0b599333a93f7cbb159d4dd55c0648/hardware/temp_sensor/temp_sensor.pro
+  sha256: ecd1854632b371ae2b4f3c0691d70fc9bd4f343d672c367abf0e6b959ebd3a2f
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/matthewlai/WiredHut/4069e2f66f0b599333a93f7cbb159d4dd55c0648/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/matthewlai/WiredHut/4069e2f66f0b599333a93f7cbb159d4dd55c0648/README.md
+  sha256: 748ac7cd1d9cca3468d75b7cc94d6adaf3c8781b20b2c16514329b32e04f5d6b
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 4737eb2de767
+  cache_sha256: c4cd8564bbb254b488ace34440093cb2b24e0c0140a98786e54f478fe6df1789
+  evidence_sha256: a9353a42b26e4a14e9e7067fd91baa77646553319ac55a74ad985a4742ccc5a6
+  nets: 17
+  connectivity: 84b400157c418771610b2f0c4813ae986f9581daa58ad1d3d0fecf85f75ce3b6
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

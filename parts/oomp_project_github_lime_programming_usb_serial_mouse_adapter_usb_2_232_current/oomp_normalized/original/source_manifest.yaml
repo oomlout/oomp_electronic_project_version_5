@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/LimeProgramming/USB-serial-mouse-adapter.git
+upstream_commit: 9d8004c8cc5f0a4b19f4dc7db74506b0b48741ab
+upstream_ref: 9d8004c8cc5f0a4b19f4dc7db74506b0b48741ab
+upstream_design: KiCad/Phat/USB-2-232
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/LimeProgramming/USB-serial-mouse-adapter/9d8004c8cc5f0a4b19f4dc7db74506b0b48741ab/KiCad/Phat/USB-2-232.kicad_pcb
+  sha256: e3b539ff43268490fe0b6d5a8026689a1491d04a9eed7a01a78570010c113e85
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/LimeProgramming/USB-serial-mouse-adapter/9d8004c8cc5f0a4b19f4dc7db74506b0b48741ab/KiCad/Phat/USB-2-232.sch
+  sha256: c81ea3d768b1d837c65ffdde247f40c8778f7f6f139545a632a590382a2bb3a0
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/LimeProgramming/USB-serial-mouse-adapter/9d8004c8cc5f0a4b19f4dc7db74506b0b48741ab/KiCad/Phat/USB-2-232.pro
+  sha256: a76a498e82b9fc72d49ede862b100c3f9ea9f5ddaf72654e6e99c841ccecf68f
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/LimeProgramming/USB-serial-mouse-adapter/9d8004c8cc5f0a4b19f4dc7db74506b0b48741ab/LICENSE
+  sha256: 1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/LimeProgramming/USB-serial-mouse-adapter/9d8004c8cc5f0a4b19f4dc7db74506b0b48741ab/README.md
+  sha256: 8ff5f5ab49ad9cdd1782f5560a5cb5e01ff37dcecf3b2f28ed473cb50d8b0bf7
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: '922805120139'
+  cache_sha256: bb1f886799cb4011ede78848cfc794ce40ea204f8d626e4053f94c28e1c9f274
+  evidence_sha256: c721b3c4d1175c82c52fd242468092112a340f2d1bdbd1ae64f5a3cb0c726f08
+  nets: 33
+  connectivity: 379f78a4d5900ec2fcf1d5161d8e6ef4be8eae30e52c96df8762249276a950c2
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

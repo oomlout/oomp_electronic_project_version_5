@@ -1,0 +1,218 @@
+{
+  "catalogue_sha256": "2f0c7d1392aa002f095071449e8a49724232630e769a2f8d3ddd7cc7375766af",
+  "analysis_sha256": "bbbb00e7d6d135d2abddac6e6c69c69061839a2366a43164484354db0931ec0e",
+  "pcb_sha256": "a586c62457b8f0664fc08224d4a6cd6d8a33f0409dc2076203aeb4943fe5eacb",
+  "references": {
+    "#GND1": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "GND",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "C1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "capacitor",
+        "package_size": null,
+        "value": "100uF 25V",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_capacitor_7343_avx_e_tantalum_100_micro_farad_25_volt_avx_taje107m025rnej",
+          "score": 0.7086,
+          "reasons": [
+            "same component family",
+            "same normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_6_3_mm_diameter_7_7_mm_tall_electrolytic_100_micro_farad_25_volt",
+          "score": 0.7085,
+          "reasons": [
+            "same component family",
+            "same normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_8_mm_diameter_12_mm_tall_electrolytic_100_micro_farad_50_volt",
+          "score": 0.7077,
+          "reasons": [
+            "same component family",
+            "same normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_7343_avx_d_tantalum_100_micro_farad_20_volt_avx_tajd107k020rnej",
+          "score": 0.7075,
+          "reasons": [
+            "same component family",
+            "same normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_8_mm_diameter_10_2_mm_tall_electrolytic_100_micro_farad_50_volt",
+          "score": 0.7075,
+          "reasons": [
+            "same component family",
+            "same normalized value"
+          ]
+        }
+      ]
+    },
+    "C2": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "capacitor",
+        "package_size": "1206",
+        "value": "10uF 1206",
+        "mpn": null
+      },
+      "reasons": [
+        "Polarized EIA-3216 requires a compatible polarized capacitor with a verified voltage rating."
+      ],
+      "candidates": []
+    },
+    "J1": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_4_pin",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_4_pin",
+      "inferred": {
+        "kind": "connector_header",
+        "package_size": null,
+        "value": "PoE Header",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "J2": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_1_pin",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_1_pin",
+      "inferred": {
+        "kind": "connector_header",
+        "package_size": null,
+        "value": "M01-PLAIN",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "J3": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_1_pin",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_1_pin",
+      "inferred": {
+        "kind": "connector_header",
+        "package_size": null,
+        "value": "M01-PLAIN",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "LED1": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_led_0603_blue",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_led_0603_blue",
+      "inferred": {
+        "kind": "led",
+        "package_size": "0603",
+        "value": "BLUE",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "R1": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_4700_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_0603_4700_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "0603",
+        "value": "4K7",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "REG1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "resistor",
+        "package_size": null,
+        "value": "AG9912LP",
+        "mpn": null
+      },
+      "reasons": [
+        "PCB pad count or mounting type conflicts with the inferred part."
+      ],
+      "candidates": []
+    },
+    "SJ1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "SJC-NORMAL",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    }
+  }
+}

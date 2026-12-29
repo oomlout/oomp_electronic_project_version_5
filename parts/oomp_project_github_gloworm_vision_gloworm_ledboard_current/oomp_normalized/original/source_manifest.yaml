@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/gloworm-vision/gloworm.git
+upstream_commit: 016d5e808887e1e0e5b233c69f605bd2b659a5b7
+upstream_ref: 016d5e808887e1e0e5b233c69f605bd2b659a5b7
+upstream_design: pcb/ledboard/ledboard
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/gloworm-vision/gloworm/016d5e808887e1e0e5b233c69f605bd2b659a5b7/pcb/ledboard/ledboard.kicad_pcb
+  sha256: 8ec7561b6f89b6210e81f2afd8657dae63d4b0081f0fdbbd91f58b9906c1104a
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/gloworm-vision/gloworm/016d5e808887e1e0e5b233c69f605bd2b659a5b7/pcb/ledboard/ledboard.sch
+  sha256: e715ca9478bfb4c690146b56071630a118469a9ec972528ff6e3b2a6a4c14a8d
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/gloworm-vision/gloworm/016d5e808887e1e0e5b233c69f605bd2b659a5b7/pcb/ledboard/ledboard.pro
+  sha256: d93c6383f75063d00e0c49c9ed8984d24a38e7ba54b52b7682d718a43ce82ed6
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/gloworm-vision/gloworm/016d5e808887e1e0e5b233c69f605bd2b659a5b7/pcb/ledboard/ledboard-cache.lib
+  sha256: b9c46caba5d7e54c379fecca6630465df4cdbf862e6dc286acb1eb401a33a499
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/gloworm-vision/gloworm/016d5e808887e1e0e5b233c69f605bd2b659a5b7/LICENSE.md
+  sha256: 41d5a73ceefceed86297e1a0bbe58c76aa55f09adb42f128f3e265d4280bea58
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/gloworm-vision/gloworm/016d5e808887e1e0e5b233c69f605bd2b659a5b7/README.md
+  sha256: 787fc119dc1e1bd4b1cb270a4b6203b420d7b406b4358691eb1f0001943fc5f2
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

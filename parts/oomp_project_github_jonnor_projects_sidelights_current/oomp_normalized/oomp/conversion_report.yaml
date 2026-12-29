@@ -1,0 +1,110 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 7016ff23fd1599fd252327c096a8542aaecb0f2bda5ea2848cd5abf345ea0d04
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-remv2frj\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 9878cf681a003361b9cfce9400026e67ef50ab476549458b5b9b8de7f2ac33c6
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-remv2frj\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 87c9d95e9ed8fa3080738939403a9a6c69af50342cdeb5ce6f80cffc3e36159e
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-remv2frj\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 048b7ccd07afab797e04defe8016c531ea5e8861fb737af9c60be0d33cf8afca
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-remv2frj\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: eb2ba999e97ebbbc51efc00ef549d2d8ac248e2cebce6012b138ccf0a63977cb
+  working.kicad_sch: ceb4af9895ec869426b9ed7416cd580696cc1244659e122bee067c30e3ad0fc6
+  working.kicad_pro: 87c9d95e9ed8fa3080738939403a9a6c69af50342cdeb5ce6f80cffc3e36159e
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 6
+  symbols_converted: 0
+  symbols_skipped: 6
+footprints:
+- reference: J1
+  source: Pin_Headers:Pin_Header_Straight_1x01_Pitch1.27mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: D1
+  source: LEDs:LED_1206
+  status: skipped
+  oomp_id: electronic_led_1206
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005b433520
+- reference: D2
+  source: LEDs:LED_1206
+  status: skipped
+  oomp_id: electronic_led_1206
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005b433534
+- reference: D3
+  source: LEDs:LED_1206
+  status: skipped
+  oomp_id: electronic_led_1206
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005b433548
+- reference: D4
+  source: LEDs:LED_1206
+  status: skipped
+  oomp_id: electronic_led_1206
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005b4335d6
+- reference: J2
+  source: Pin_Headers:Pin_Header_Straight_1x01_Pitch1.27mm
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - D1
+  source: cache:device_LED
+  status: skipped
+  oomp_id: electronic_led_1206
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 39724a58-5744-530f-b257-d261f17071bf
+  file: kicad_file.kicad_sch
+- references:
+  - D2
+  source: cache:device_LED
+  status: skipped
+  oomp_id: electronic_led_1206
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 014d2385-4b1b-51c9-92ba-3744e5e34bbc
+  file: kicad_file.kicad_sch
+- references:
+  - D3
+  source: cache:device_LED
+  status: skipped
+  oomp_id: electronic_led_1206
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: e7d1e79e-1fea-570b-a914-3b24735946ca
+  file: kicad_file.kicad_sch
+- references:
+  - D4
+  source: cache:device_LED
+  status: skipped
+  oomp_id: electronic_led_1206
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 84685db6-11c7-5b5d-b550-69ce9b4afa84
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: cache:conn_Conn_01x01
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: cache:conn_Conn_01x01
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 6
+  netlist_nets: 5
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

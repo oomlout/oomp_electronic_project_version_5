@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/Icenowy/Icenowy-PCBs.git
+upstream_commit: 2ff1d0da752810fb13a307c2c135e4c2c407f8a9
+upstream_ref: 2ff1d0da752810fb13a307c2c135e4c2c407f8a9
+upstream_design: aw-sd-dbg/aw-sd-dbg
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Icenowy/Icenowy-PCBs/2ff1d0da752810fb13a307c2c135e4c2c407f8a9/aw-sd-dbg/aw-sd-dbg.kicad_pcb
+  sha256: bfe40cfbfefcda8733f359e3d621bb221d08cd94494e14e13087a3faa5b64c3d
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Icenowy/Icenowy-PCBs/2ff1d0da752810fb13a307c2c135e4c2c407f8a9/aw-sd-dbg/aw-sd-dbg.sch
+  sha256: c767ab4bae88d933c14d8e4864ec8cc81efbcad7353fda2ccfa1643eb76b8fb0
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Icenowy/Icenowy-PCBs/2ff1d0da752810fb13a307c2c135e4c2c407f8a9/aw-sd-dbg/aw-sd-dbg.pro
+  sha256: 89fa55a72e7ff715e2cf991e020aedf8527dfcaf19fd56dddd69eb0267a16e94
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/Icenowy/Icenowy-PCBs/2ff1d0da752810fb13a307c2c135e4c2c407f8a9/README.md
+  sha256: 7a79a5d8a075824a2e03bf4396e828c549c6d52b43e7a8a23ef38416e83df75f
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: d94425dcfa6e
+  cache_sha256: 559c6f770abede46af5d3b08b4a0f38b708c31d893153bb5b45209cb99481111
+  evidence_sha256: 18cd2eac494b142cba9d7dc79df7cb88092cfef90b6e6d078a10e14dab5aa83b
+  nets: 12
+  connectivity: 4ffae17cd04da6cd6efff0b9d7d0e65f5384f0f65eed2b1cee53d2d959ee30a1
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

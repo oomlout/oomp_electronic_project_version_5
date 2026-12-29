@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/hoglet67/AtomBusMon.git
+upstream_commit: 7d0a837a778f521ea33adb6fde1a31a4faefe3da
+upstream_ref: 7d0a837a778f521ea33adb6fde1a31a4faefe3da
+upstream_design: kicad/6502/v1/6502_adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/hoglet67/AtomBusMon/7d0a837a778f521ea33adb6fde1a31a4faefe3da/kicad/6502/v1/6502_adapter.kicad_pcb
+  sha256: c04e56852bf44a88a7db95f1dfe4ec03e9e50db3bb73af5d079d1cbf77185ab4
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/hoglet67/AtomBusMon/7d0a837a778f521ea33adb6fde1a31a4faefe3da/kicad/6502/v1/6502_adapter.sch
+  sha256: e9f216a884ab920607172273dec537ea7c68c821885897ec36abe928e493ea63
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/hoglet67/AtomBusMon/7d0a837a778f521ea33adb6fde1a31a4faefe3da/kicad/6502/v1/6502_adapter.pro
+  sha256: 7b9a96c8f02dfe012bb15a1c0d8e15ce4e51734ab65477e5dbb22f6ac172f2f9
+- path: upstream/1-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/hoglet67/AtomBusMon/7d0a837a778f521ea33adb6fde1a31a4faefe3da/LICENSE.txt
+  sha256: 8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/hoglet67/AtomBusMon/7d0a837a778f521ea33adb6fde1a31a4faefe3da/README.md
+  sha256: c6cc05cc8b724acfe65f0e9f9d094ef0b1419d1ba939ba0a905fe65fe0913c37
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: c15f8a44bc5d
+  cache_sha256: a5c5994843247281a63c8262bc32dd55ae110c758332a307f320794f37258aa2
+  evidence_sha256: 435c03923f176a4711b04093ce02d70ef4c711899cac7fa149f438d2d1963d95
+  nets: 107
+  connectivity: 4f0da69889bb26d27890fb34917c4da3fdc9dee448402057884eb0f69b27032a
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

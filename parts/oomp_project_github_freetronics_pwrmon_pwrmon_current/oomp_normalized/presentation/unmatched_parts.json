@@ -1,0 +1,104 @@
+{
+  "count": 2,
+  "components": [
+    {
+      "reference": "LTC2945",
+      "fields": {
+        "reference": "LTC2945",
+        "value": "LTC2945_SMD",
+        "footprint": "QFN-12",
+        "library_id": "working-eagle-import:LTC2945_SMD",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "LTC2945_SMD",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/LTC2945"
+    },
+    {
+      "reference": "R75",
+      "fields": {
+        "reference": "R75",
+        "value": "0.02R 2010",
+        "footprint": "R2010",
+        "library_id": "working-eagle-import:freetronics-original_RESISTOR2010",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "resistor",
+          "package_size": null,
+          "value": "0.02R 2010",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_0603_0_015_ohm",
+            "score": 0.6216,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_2512_0_015_ohm",
+            "score": 0.6216,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_0_012_ohm",
+            "score": 0.5561,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_1206_0_01_ohm",
+            "score": 0.4986,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_0_05_ohm",
+            "score": 0.4307,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/R75"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+format: eagle
+upstream_repository: https://github.com/freetronics/POEREG.git
+upstream_commit: 5120999bed9b5e3e5d29492cad3888533dd744aa
+upstream_ref: 5120999bed9b5e3e5d29492cad3888533dd744aa
+upstream_design: Hardware/POEREG
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/freetronics/POEREG/5120999bed9b5e3e5d29492cad3888533dd744aa/Hardware/POEREG.brd
+  sha256: 5d928b107eb7e4e60066b1cd5ee36745ebe8245002143c49e095a08f3f534951
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/freetronics/POEREG/5120999bed9b5e3e5d29492cad3888533dd744aa/Hardware/POEREG.sch
+  sha256: a1a9ca60239ae4544da752f534e82ae5782f21f9a74820d9501b5d228deeed41
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/freetronics/POEREG/5120999bed9b5e3e5d29492cad3888533dd744aa/README.md
+  sha256: 69a6d4a91cfd7ebdde76c5ad2f6b460660074ec3a32f1d0c3fafab4ac1d8434e
+- path: upstream/2-Contrib.txt
+  source_url: https://raw.githubusercontent.com/freetronics/POEREG/5120999bed9b5e3e5d29492cad3888533dd744aa/license/Contrib.txt
+  sha256: d62a9c2933d0709da549b295d844447608a6fed2b4b964aff0c5b89564f7503d
+- path: upstream/3-License_TAPR.txt
+  source_url: https://raw.githubusercontent.com/freetronics/POEREG/5120999bed9b5e3e5d29492cad3888533dd744aa/license/License_TAPR.txt
+  sha256: fb4f4bbe0c9027d8a04f889f1de9af79915d4ccb31423e2bf4414d97e03ce539
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

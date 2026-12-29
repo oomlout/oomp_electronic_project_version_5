@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/jonnor/projects.git
+upstream_commit: 88bf59accd405e3e42babad0dd5706febb1889a0
+upstream_ref: 88bf59accd405e3e42babad0dd5706febb1889a0
+upstream_design: jewelry/pendantlight/pendantlight
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/jonnor/projects/88bf59accd405e3e42babad0dd5706febb1889a0/jewelry/pendantlight/pendantlight.kicad_pcb
+  sha256: 64c1cbdf39be8f93c794a0760f9eb42ecf283537500e9db0aa9b377b1e38d2f0
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/jonnor/projects/88bf59accd405e3e42babad0dd5706febb1889a0/jewelry/pendantlight/pendantlight.sch
+  sha256: 81a5636679d9e20c470dacb3f9c470d4744e9cc69f5dd10034ef2df4bc6b1842
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/jonnor/projects/88bf59accd405e3e42babad0dd5706febb1889a0/jewelry/pendantlight/pendantlight.pro
+  sha256: 988bddc0647768e983757407db4d31c0ec192b94f55efc09c80f7f7e6233cffc
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/jonnor/projects/88bf59accd405e3e42babad0dd5706febb1889a0/README.md
+  sha256: 6b6d3cc9cfe70297e4b1c8d18a91934da3f8fe82c6423cc1ab654698b1078ebe
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/jonnor/projects/88bf59accd405e3e42babad0dd5706febb1889a0/jewelry/README.md
+  sha256: 2e412f01df1779558115460545d00dcbdc642431ed83e89a1d7aa653a34b9a2a
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: e376b4e7c087
+  cache_sha256: bff5239eca793ca5f2ec6f8bfc330ffd46bde4b7bcdcd1c961224d390e08e6fb
+  evidence_sha256: 41453a559a98adb0f4462ed733632a304f7d083844b0a7da2007f08b7752536b
+  nets: 7
+  connectivity: 924c8594d021bf783f96ea6efbc339cb4ac4b95baa564a0b924d00ecfba5afe3
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 2

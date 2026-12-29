@@ -1,0 +1,26 @@
+format: eagle
+upstream_repository: https://github.com/freetronics/TerminalShield.git
+upstream_commit: 6ab37c9df5f9c82303cacd219fcb35f4556734f8
+upstream_ref: 6ab37c9df5f9c82303cacd219fcb35f4556734f8
+upstream_design: TerminalShield
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/freetronics/TerminalShield/6ab37c9df5f9c82303cacd219fcb35f4556734f8/TerminalShield.brd
+  sha256: f5be70a112efa9a3740921827fdf6a379eb938c93af4561d058c0cf5db77199d
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/freetronics/TerminalShield/6ab37c9df5f9c82303cacd219fcb35f4556734f8/TerminalShield.sch
+  sha256: 26714b7ea6dcbab6df0a640b4e1ba106ba34a235802221d1a747c229ee051b91
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/freetronics/TerminalShield/6ab37c9df5f9c82303cacd219fcb35f4556734f8/README.md
+  sha256: 753f27edfcb98802b1e8e9e19d2e3bd02dafad63fceef472d25256377b89a806
+- path: upstream/2-Changes.txt
+  source_url: https://raw.githubusercontent.com/freetronics/TerminalShield/6ab37c9df5f9c82303cacd219fcb35f4556734f8/license/Changes.txt
+  sha256: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+- path: upstream/3-Contrib.txt
+  source_url: https://raw.githubusercontent.com/freetronics/TerminalShield/6ab37c9df5f9c82303cacd219fcb35f4556734f8/license/Contrib.txt
+  sha256: e06346a75ecc2119abdb205fa4f702c950c5f3a8298374c8c1f2ecf42db583b3
+- path: upstream/4-License_TAPR.txt
+  source_url: https://raw.githubusercontent.com/freetronics/TerminalShield/6ab37c9df5f9c82303cacd219fcb35f4556734f8/license/License_TAPR.txt
+  sha256: fb4f4bbe0c9027d8a04f889f1de9af79915d4ccb31423e2bf4414d97e03ce539
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

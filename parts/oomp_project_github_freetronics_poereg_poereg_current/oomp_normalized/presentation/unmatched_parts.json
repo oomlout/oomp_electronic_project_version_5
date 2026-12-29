@@ -1,0 +1,162 @@
+{
+  "count": 4,
+  "components": [
+    {
+      "reference": "C1",
+      "fields": {
+        "reference": "C1",
+        "value": "100uF 25V",
+        "footprint": "PANASONIC_D",
+        "library_id": "working-eagle-import:CAP_POLD",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "capacitor",
+          "package_size": null,
+          "value": "100uF 25V",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_capacitor_7343_avx_e_tantalum_100_micro_farad_25_volt_avx_taje107m025rnej",
+            "score": 0.7086,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_6_3_mm_diameter_7_7_mm_tall_electrolytic_100_micro_farad_25_volt",
+            "score": 0.7085,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_8_mm_diameter_12_mm_tall_electrolytic_100_micro_farad_50_volt",
+            "score": 0.7077,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_7343_avx_d_tantalum_100_micro_farad_20_volt_avx_tajd107k020rnej",
+            "score": 0.7075,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_8_mm_diameter_10_2_mm_tall_electrolytic_100_micro_farad_50_volt",
+            "score": 0.7075,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/C1"
+    },
+    {
+      "reference": "C2",
+      "fields": {
+        "reference": "C2",
+        "value": "10uF 1206",
+        "footprint": "EIA3216",
+        "library_id": "working-eagle-import:CAP_POL1206",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "capacitor",
+          "package_size": "1206",
+          "value": "10uF 1206",
+          "mpn": null
+        },
+        "reasons": [
+          "Polarized EIA-3216 requires a compatible polarized capacitor with a verified voltage rating."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/C2"
+    },
+    {
+      "reference": "REG1",
+      "fields": {
+        "reference": "REG1",
+        "value": "AG9912LP",
+        "footprint": "AG9900LP",
+        "library_id": "working-eagle-import:AG9900-LP",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "resistor",
+          "package_size": null,
+          "value": "AG9912LP",
+          "mpn": null
+        },
+        "reasons": [
+          "PCB pad count or mounting type conflicts with the inferred part."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/REG1"
+    },
+    {
+      "reference": "SJ1",
+      "fields": {
+        "reference": "SJ1",
+        "value": "SJC-NORMAL",
+        "footprint": "SJC",
+        "library_id": "working-eagle-import:SJC-NORMAL",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "SJC-NORMAL",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/SJ1"
+    }
+  ]
+}

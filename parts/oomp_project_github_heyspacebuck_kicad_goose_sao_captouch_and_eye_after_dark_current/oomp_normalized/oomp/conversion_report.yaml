@@ -1,0 +1,179 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: d7cffba2532146a211c9bc88e043f7611e4e301aabedd9ab91879bee358bf209
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-21jkmrnc\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 6aeef478621ab32d7900c0e30937f84c07336f15682556fa07c5c72bbda8dbf0
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-21jkmrnc\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: a32da2a835cd08717ea0d84476e893f863b95864a9efc752e54e3bab6dc9bf57
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-21jkmrnc\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 055bf878d2b7ade4ea9e04f905a9e0b29c7039dca2b09486d220c57663a2ffdd
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-21jkmrnc\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 8df4952161a95a5bba4cf4010e64165ad0a50dc3e8681b129573f010d70c3eb7
+  working.kicad_sch: 23d3497b4c9dab4f8cc5d004008f38b7c3d31b2a25f76753686c9b5093b2342b
+  working.kicad_pro: a32da2a835cd08717ea0d84476e893f863b95864a9efc752e54e3bab6dc9bf57
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 12
+  symbols_converted: 0
+  symbols_skipped: 10
+footprints:
+- reference: svg2mod
+  source: label
+  status: skipped
+  reason: No approved OOMP match.
+- reference: GOOSE1
+  source: goose:honk_captouch_scaled_afterdark
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-000061234a52
+- reference: C1
+  source: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-000061243e92
+- reference: C3
+  source: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+  status: skipped
+  oomp_id: electronic_capacitor_0805_10_pico_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-000061243ec2
+- reference: C2
+  source: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+  status: skipped
+  oomp_id: electronic_capacitor_0805_10_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-000061243ef2
+- reference: R1
+  source: Resistor_SMD:R_0805_2012Metric
+  status: skipped
+  oomp_id: electronic_resistor_0805_1000_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-000061243f22
+- reference: U1
+  source: Package_TO_SOT_SMD:SOT-23-6
+  status: skipped
+  reason: No approved OOMP match.
+- reference: D1
+  source: LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+  status: skipped
+  oomp_id: electronic_led_0805_red
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-000061244a2b
+- reference: Q1
+  source: Package_TO_SOT_SMD:SOT-23
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R2
+  source: Resistor_SMD:R_0805_2012Metric
+  status: skipped
+  oomp_id: electronic_resistor_0805_91_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-000061244aa1
+- reference: R3
+  source: Resistor_SMD:R_0805_2012Metric
+  status: skipped
+  oomp_id: electronic_resistor_0805_1000_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-000061244ab2
+symbols:
+- references:
+  - U1
+  source: cache:Sensor_Touch_AT42QT1011-TSHR
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C2
+  source: cache:Device_C_Small
+  status: skipped
+  oomp_id: electronic_capacitor_0805_10_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 7cc25b12-71a2-5c48-911b-f598fbacf424
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: cache:Device_C_Small
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 67654961-5f0d-5797-a82e-4079cc92a8a6
+  file: kicad_file.kicad_sch
+- references:
+  - C3
+  source: cache:Device_C_Small
+  status: skipped
+  oomp_id: electronic_capacitor_0805_10_pico_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 92478102-d91a-510a-827d-3302fc885aaf
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: cache:goose_R_Goose
+  status: skipped
+  oomp_id: electronic_resistor_0805_1000_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 014eda87-08b5-5f9c-8b03-547628dbd75e
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: cache:Connector_Generic_Conn_02x03_Odd_Even
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 8e0b990b-71d0-5fed-9de4-c2d0b5599133
+  file: kicad_file.kicad_sch
+- references:
+  - D1
+  source: cache:Device_LED
+  status: skipped
+  oomp_id: electronic_led_0805_red
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 93a09b6f-d1b2-5d97-aa2e-6ed1d0dea864
+  file: kicad_file.kicad_sch
+- references:
+  - R2
+  source: cache:Device_R
+  status: skipped
+  oomp_id: electronic_resistor_0805_91_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 9721f580-828c-511f-afd3-b7da5b2b8bcf
+  file: kicad_file.kicad_sch
+- references:
+  - Q1
+  source: cache:Device_Q_NMOS_GSD
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R3
+  source: cache:Device_R
+  status: skipped
+  oomp_id: electronic_resistor_0805_1000_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 79c4a463-2fd2-5e63-843c-917bfc38a25a
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 10
+  netlist_nets: 12
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

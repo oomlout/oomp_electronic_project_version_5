@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/google/mozc-devices.git
+upstream_commit: 1e93c1bc9940063c4c4f65b5f211232dd4895f1b
+upstream_ref: 1e93c1bc9940063c4c4f65b5f211232dd4895f1b
+upstream_design: mozc-yunomi/board/key/yunomi
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-yunomi/board/key/yunomi.kicad_pcb
+  sha256: 6875763f8808d2573a2ddf7b963099cf3ce569e68a0cdf6f17bfc8e53f15fbb2
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-yunomi/board/key/yunomi.sch
+  sha256: 272d0e8a854fd9089f2c0af7d973bb83b81a35dd7b15ea21cfd36296218063a9
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-yunomi/board/key/yunomi.pro
+  sha256: b983293041f5507eda5e81b401b73c0e6192014a170b3e33a965e6219c119047
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/LICENSE
+  sha256: 58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/README.md
+  sha256: e39fff435c8e5ccc8435d49c2b0b6e948f185db958483a1670dadd26e9b74a16
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-yunomi/README.md
+  sha256: 37173cefa0ccedac2095c8f20a6bf895b32d7a8b63d63bdc9fd937645ca1818e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 991dd9ff9d0f
+  cache_sha256: f2d4ca8a681a0c52f427631c540b34f3904e72a069706b6ca3d30b29c5810c26
+  evidence_sha256: 74cd6d0131ecbfe436ca257b12d91a1f35c6581acffd71434cdccbdb078f8716
+  nets: 11
+  connectivity: 2dd54a1fdeb1d4538aa8b2a3baf0bb6dc119f885aa0f4a45f5385478b0b9be90
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

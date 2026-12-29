@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/mzuelch/CATs-Eurosynth.git
+upstream_commit: ee70506817f1fb5fa16a87c3e2a54a6ded8ee441
+upstream_ref: ee70506817f1fb5fa16a87c3e2a54a6ded8ee441
+upstream_design: Modules/Standard Line/LFO/Electronics/Main/LFO Main
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/Standard%20Line/LFO/Electronics/Main/LFO%20Main.kicad_pcb
+  sha256: 061a58f1159018e9f7943224555d23d0ef848e48a73415f858fc877b1524f2b6
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/Standard%20Line/LFO/Electronics/Main/LFO%20Main.sch
+  sha256: 69341d41a6569b5376cc01bae87ad137bd8b18e1e24568102a89f57f7e6519e7
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/Standard%20Line/LFO/Electronics/Main/LFO%20Main.pro
+  sha256: 9dce6d4b671d024c8061a90e6dfa74b2074d00e3d728142982f6748f9522f9d6
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/LICENSE
+  sha256: b6423d43d0826c618f840bf7a028a7badc87d7ccf7b61e791a1abedb00f52946
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/Standard%20Line/LFO/README.md
+  sha256: b22c9ca6e468c946165e5229b0f9bc5dc996e2862a139a30dd6097bab21e554a
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/README.md
+  sha256: cba074ba507f311e3599a046acf9089dae46aa41f554d3ece8a1526c1838457c
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: b0d0f5dd1394
+  cache_sha256: 0902131c7f546e236293deb5ce2d2fd380cf60800941ddb8b02a9b34af441280
+  evidence_sha256: 8ddd3bc81fe50ac7c2dbe974d53187ea6f00758be96424d4bfef6ef1f67bb05e
+  nets: 31
+  connectivity: f3b0f20da5a2db249933ad17d7ef0b18283217022eb81cb1f227d4240841ae75
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

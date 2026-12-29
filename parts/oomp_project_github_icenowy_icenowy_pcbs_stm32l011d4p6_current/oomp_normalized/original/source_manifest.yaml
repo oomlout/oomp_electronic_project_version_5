@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/Icenowy/Icenowy-PCBs.git
+upstream_commit: 2ff1d0da752810fb13a307c2c135e4c2c407f8a9
+upstream_ref: 2ff1d0da752810fb13a307c2c135e4c2c407f8a9
+upstream_design: stm32l011d4p6/stm32l011d4p6
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Icenowy/Icenowy-PCBs/2ff1d0da752810fb13a307c2c135e4c2c407f8a9/stm32l011d4p6/stm32l011d4p6.kicad_pcb
+  sha256: aac5d5dd953cb3de4d65591b9706b27b605324e339a2ad839389107edfcc7081
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Icenowy/Icenowy-PCBs/2ff1d0da752810fb13a307c2c135e4c2c407f8a9/stm32l011d4p6/stm32l011d4p6.sch
+  sha256: 8fc9f3b1a7258c99e37509b12bb90ad3b26e659b6b69df2b8c1041b73c551df9
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Icenowy/Icenowy-PCBs/2ff1d0da752810fb13a307c2c135e4c2c407f8a9/stm32l011d4p6/stm32l011d4p6.pro
+  sha256: c2ea8e6b842a900fdd40bfb23162a4d2b8822347e02e2db5ba04ced74df6fcc1
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/Icenowy/Icenowy-PCBs/2ff1d0da752810fb13a307c2c135e4c2c407f8a9/README.md
+  sha256: 7a79a5d8a075824a2e03bf4396e828c549c6d52b43e7a8a23ef38416e83df75f
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: a8d7b903825e
+  cache_sha256: 9e0e79cbd4688957dd67ce0ee3ec9228be3feb3e2a7ecaf713bf97b6447259a5
+  evidence_sha256: 92c83855a85b645f295baa15772b5eea964739b39f290af41afaef76efe00ac1
+  nets: 17
+  connectivity: 9b309fb45631146098aec4995351b1562c71d8083e3c5f8d40dd5c17d3f4e72a
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

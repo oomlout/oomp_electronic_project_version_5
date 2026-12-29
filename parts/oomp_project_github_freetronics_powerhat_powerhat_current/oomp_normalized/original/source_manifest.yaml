@@ -1,0 +1,23 @@
+format: eagle
+upstream_repository: https://github.com/freetronics/POWERHAT.git
+upstream_commit: 3ee6c2d3fb7962576f302a6010a2fcbc36afabd5
+upstream_ref: 3ee6c2d3fb7962576f302a6010a2fcbc36afabd5
+upstream_design: POWERHAT
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/freetronics/POWERHAT/3ee6c2d3fb7962576f302a6010a2fcbc36afabd5/POWERHAT.brd
+  sha256: c026ba24ff151f86ce76e7ee29c49c5146a9abef9e8a2077dc5ff5d10f7dc59a
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/freetronics/POWERHAT/3ee6c2d3fb7962576f302a6010a2fcbc36afabd5/POWERHAT.sch
+  sha256: 6d0d78b4578a8b9cbe0b9aedd26865fe861a12388e79e47f4fd1eb4de4a964c1
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/freetronics/POWERHAT/3ee6c2d3fb7962576f302a6010a2fcbc36afabd5/README.md
+  sha256: 0b020466d3b56d7a58bab5e4213dc245ef8cc151a61a9f476faf0403c7190928
+- path: upstream/2-Changes.txt
+  source_url: https://raw.githubusercontent.com/freetronics/POWERHAT/3ee6c2d3fb7962576f302a6010a2fcbc36afabd5/license/Changes.txt
+  sha256: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+- path: upstream/3-License_TAPR.txt
+  source_url: https://raw.githubusercontent.com/freetronics/POWERHAT/3ee6c2d3fb7962576f302a6010a2fcbc36afabd5/license/License_TAPR.txt
+  sha256: fb4f4bbe0c9027d8a04f889f1de9af79915d4ccb31423e2bf4414d97e03ce539
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
